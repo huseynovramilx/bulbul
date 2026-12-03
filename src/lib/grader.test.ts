@@ -1,0 +1,172 @@
+import { describe, expect, it } from "vitest";
+import { gradeAnswer, levenshteinDistance, matchAzerbaijaniToken } from "./grader";
+
+describe("Smart Answer Grader (grader.ts)", () => {
+  describe("Punctuation, casing, and whitespace normalization", () => {
+    it("strips extra punctuation and normalizes case in English", () => {
+      const res = gradeAnswer("  hello,   WORLD!!  ", "Hello world.", {
+        targetLanguage: "en",
+      });
+      expect(res.isCorrect).toBe(true);
+      expect(res.isExact).toBe(true);
+      expect(res.diacriticReminder).toBe(false);
+    });
+
+    it("handles Azerbaijani locale casing (İ -> i, Ə -> ə)", () => {
+      const res = gradeAnswer("MƏN İNGİLİSCƏ DANIŞIRAM!", "Mən ingiliscə danışıram.", {
+        targetLanguage: "az",
+      });
+      expect(res.isCorrect).toBe(true);
+      expect(res.isExact).toBe(true);
+      expect(res.diacriticReminder).toBe(false);
+    });
+  });
+
+  describe("English contraction equivalence", () => {
+    it("treats she's and she is as equivalent in both directions", () => {
+      expect(
+        gradeAnswer("She's a doctor", "She is a doctor.", { targetLanguage: "en" }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("She is a doctor", "She's a doctor.", { targetLanguage: "en" }).isCorrect
+      ).toBe(true);
+    });
+
+    it("treats i'm and i am as equivalent", () => {
+      expect(
+        gradeAnswer("I'm from Baku", "I am from Baku", { targetLanguage: "en" }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("I am from Baku", "I'm from Baku", { targetLanguage: "en" }).isCorrect
+      ).toBe(true);
+    });
+
+    it("treats don't <-> do not and doesn't <-> does not as equivalent", () => {
+      expect(
+        gradeAnswer("I don't drink coffee", "I do not drink coffee.", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("He does not want tea", "He doesn't want tea.", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+    });
+
+    it("normalizes curly mobile apostrophes in contractions", () => {
+      const res = gradeAnswer("She’s a teacher", "She is a teacher", {
+        targetLanguage: "en",
+      });
+      expect(res.isCorrect).toBe(true);
+    });
+  });
+
+  describe("Azerbaijani ASCII keyboard normalization & diacriticReminder", () => {
+    it("accepts e->ə, sh->ş, ch->ç with diacriticReminder = true", () => {
+      const res = gradeAnswer("Men chay ichirem", "Mən çay içirəm", {
+        targetLanguage: "az",
+      });
+      expect(res.isCorrect).toBe(true);
+      expect(res.diacriticReminder).toBe(true);
+      expect(res.missedDiacritics).toEqual(["ə", "ç"]);
+      expect(res.diacriticMessageAz).toContain("Əla! Hərflərə diqqət yetir:");
+    });
+
+    it("accepts gh/g->ğ, i->ı, o->ö, u->ü", () => {
+      const resGh = gradeAnswer("Oghlan chorek yeyir", "Oğlan çörək yeyir", {
+        targetLanguage: "az",
+      });
+      expect(resGh.isCorrect).toBe(true);
+      expect(resGh.diacriticReminder).toBe(true);
+      expect(resGh.missedDiacritics).toEqual(["ğ", "ç", "ö", "ə"]);
+
+      const resG = gradeAnswer("Oglan qadin uzum", "Oğlan qadın üzüm", {
+        targetLanguage: "az",
+      });
+      expect(resG.isCorrect).toBe(true);
+      expect(resG.diacriticReminder).toBe(true);
+      expect(resG.missedDiacritics).toEqual(["ğ", "ı", "ü"]);
+    });
+
+    it("accepts sh->ş in multi-diacritic words like şəhər / təşəkkür", () => {
+      const match = matchAzerbaijaniToken("teshekkur", "təşəkkür");
+      expect(match.matched).toBe(true);
+      expect(match.missedDiacritics).toEqual(["ə", "ş", "ü"]);
+    });
+
+    it("does NOT trigger diacriticReminder when user types proper Azerbaijani letters", () => {
+      const res = gradeAnswer("Təşəkkür edirəm!", "Təşəkkür edirəm.", {
+        targetLanguage: "az",
+      });
+      expect(res.isCorrect).toBe(true);
+      expect(res.diacriticReminder).toBe(false);
+      expect(res.missedDiacritics).toEqual([]);
+    });
+  });
+
+  describe("Typo tolerance (>4 chars) vs. Strict Grammar Tokens", () => {
+    it("accepts 1-character typo on non-grammar words longer than 4 chars", () => {
+      expect(levenshteinDistance("doctr", "doctor")).toBe(1);
+      const res = gradeAnswer("She is a doctr", "She is a doctor", {
+        targetLanguage: "en",
+      });
+      expect(res.isCorrect).toBe(true);
+      expect(res.hasTypo).toBe(true);
+    });
+
+    it("rejects wrong articles (a vs an vs the)", () => {
+      expect(
+        gradeAnswer("I eat a apple", "I eat an apple", { targetLanguage: "en" }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("I eat the apple", "I eat an apple", { targetLanguage: "en" }).isCorrect
+      ).toBe(false);
+    });
+
+    it("rejects wrong copulas (am / is / are) and missing copula", () => {
+      expect(
+        gradeAnswer("He are a doctor", "He is a doctor", { targetLanguage: "en" }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("He a doctor", "He is a doctor", { targetLanguage: "en" }).isCorrect
+      ).toBe(false);
+    });
+
+    it("rejects wrong gendered pronouns (he vs she vs it)", () => {
+      expect(
+        gradeAnswer("He is a woman", "She is a woman", { targetLanguage: "en" }).isCorrect
+      ).toBe(false);
+    });
+
+    it("rejects wrong auxiliaries (do vs does) and prepositions (in vs on vs at)", () => {
+      expect(
+        gradeAnswer("Do she speak English?", "Does she speak English?", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("She is on Baku", "She is in Baku", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+    });
+
+    it("rejects typos on strict 5-letter grammar words like where / their", () => {
+      expect(
+        gradeAnswer("Whre is the hotel", "Where is the hotel", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+    });
+
+    it("supports multiple acceptedAnswers cleanly", () => {
+      const res = gradeAnswer("Hi!", "Hello!", {
+        targetLanguage: "en",
+        acceptedAnswers: ["Hi!"],
+      });
+      expect(res.isCorrect).toBe(true);
+      expect(res.matchedAnswer).toBe("Hi!");
+    });
+  });
+});

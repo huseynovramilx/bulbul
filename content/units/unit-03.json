@@ -1,0 +1,779 @@
+{
+  "id": "unit-3",
+  "number": 3,
+  "titleAz": "Ətrafımız və Ailə",
+  "titleEn": "Family & Places",
+  "descriptionAz": "Ailə üzvləri, «his / her» (onun), rəqəmlər, «in / on / at / to» məkan sözönləri və suallar.",
+  "theme": "coral",
+  "grammarTip": {
+    "titleAz": "Bölmə 3 Qrammatika İpucu: «his / her», Məkan Sözönləri və Sual Sözləri",
+    "summaryAz": "Azərbaycancadakı «onun» və hal şəkilçilərinin (-da/-də, -a/-ə) İngiliscə qarşılıqlarını öyrənək!",
+    "sections": [
+      {
+        "headingAz": "1. «Onun» tələsi: «his» yoxsa «her»?",
+        "explanationAz": "Azərbaycan dilində bir dənə «onun» sözü var. İngiliscədə isə SAHİB OLAN ŞƏXSİN cinsinə baxırıq — əşyanın və ya qohumun cinsinə yox!",
+        "contrastPairs": [
+          {
+            "az": "Muradın bacısı -> Onun bacısı",
+            "en": "His sister",
+            "wrongEn": "Her sister (əgər sahib Muraddırsa!)",
+            "noteAz": "Bacı qadın olsa da, sahib Murad (kişi) olduğu üçün «His sister» deyilir!"
+          },
+          {
+            "az": "Leylanın qardaşı -> Onun qardaşı",
+            "en": "Her brother",
+            "noteAz": "Sahib Leyla (qadın) olduğu üçün «Her brother» deyilir."
+          }
+        ]
+      },
+      {
+        "headingAz": "2. «-da / -də» və «-a / -ə»: «in, on, at, to»",
+        "explanationAz": "Biz bütün məkanlara «-da/-də» şəkilçisi artırırıq, İngiliscədə isə məkanın növünə görə sözönü seçilir:",
+        "contrastPairs": [
+          {
+            "az": "Bakıda / şəhərdə",
+            "en": "in Baku / in the city",
+            "noteAz": "Ölkə, şəhər və qapalı böyük məkanlar üçün «in»"
+          },
+          {
+            "az": "bu küçədə / masanın üstündə",
+            "en": "on this street / on the table",
+            "noteAz": "Səth və küçə adları üçün «on»"
+          },
+          {
+            "az": "evdə / işdə / məktəbdə",
+            "en": "at home / at work / at school",
+            "noteAz": "Sabit gündəlik məkan nöqtələri üçün «at» (artiklsız: at home!)"
+          },
+          {
+            "az": "məktəbə / Bakıya (istiqamət)",
+            "en": "to school / to Baku",
+            "noteAz": "Yönlük hal (-a/-ə, haraya?) üçün «to» (istisna: «go home» — «to» olmadan!)"
+          }
+        ]
+      },
+      {
+        "headingAz": "3. Sual Cümlələrində «is / are» önə keçir",
+        "explanationAz": "«Where, What, Who, How much» sual sözlərindən dərhal sonra xəbər («is / are») mübtədanın önünə keçir:",
+        "contrastPairs": [
+          {
+            "az": "Otel haradadır?",
+            "en": "Where is the hotel?",
+            "wrongEn": "Where the hotel is?"
+          },
+          {
+            "az": "Bu çay neçəyədir?",
+            "en": "How much is this tea?",
+            "noteAz": "Qiymət soruşmağın ən təbii forması: «How much is...?»"
+          }
+        ],
+        "phoneticNoteAz": "Yalançı dost hərf: İngilis «six» (6) sözündəki «x» hərfi bizim «x» deyil, «ks» (/sɪks/) kimi oxunur!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "3-1",
+      "unitId": "unit-3",
+      "order": 1,
+      "titleAz": "Ailəm",
+      "titleEn": "Family & Possessives",
+      "subtitleAz": "Ailə üzvləri və «my, your, his, her» iyəlik əvəzlikləri",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u3-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_my", "lex_mother"],
+          "wordEn": "my mother",
+          "audioText": "my mother",
+          "icon": "woman",
+          "phoneticHintAz": "«may MA-zə» — ortadakı «th» (/ð/) yumşaq cingiltilidir",
+          "promptAz": "«my mother» ifadəsinin tərcüməsi nədir?",
+          "options": ["mənim anam", "sənin atan", "onun bacısı", "mənim qardaşım"],
+          "correctAnswer": "mənim anam",
+          "explanationAz": "Azərbaycancada həm «mənim», həm də «ana-m» şəkilçisi var; İngiliscədə təkcə «my mother» kifayətdir!"
+        },
+        {
+          "id": "u3-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_father", "lex_brother", "lex_sister"],
+          "wordEn": "father, brother, sister",
+          "audioText": "father, brother, sister",
+          "icon": "users",
+          "promptAz": "Bu üç ailə üzvünün düzgün ardıcıllığını seçin:",
+          "options": [
+            "ata, qardaş, bacı",
+            "ana, bacı, qardaş",
+            "qardaş, ata, ana",
+            "bacı, müəllim, həkim"
+          ],
+          "correctAnswer": "ata, qardaş, bacı",
+          "explanationAz": "«father» — ata, «brother» — qardaş, «sister» — bacı."
+        },
+        {
+          "id": "u3-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_his", "lex_sister"],
+          "wordEn": "his sister",
+          "audioText": "his sister",
+          "icon": "woman",
+          "phoneticHintAz": "«hiz SİS-tə» — sahib kişidir (məsələn, Muradın bacısı)",
+          "promptAz": "Murad haqqında danışırıq: «His sister is a doctor.» Bu nə deməkdir?",
+          "options": [
+            "Onun (Muradın) bacısı həkimdir",
+            "Onun (Leylanın) bacısı həkimdir",
+            "Mənim bacım həkimdir",
+            "Sənin qardaşın həkimdir"
+          ],
+          "correctAnswer": "Onun (Muradın) bacısı həkimdir",
+          "explanationAz": "«his» sahib olan şəxsin kişi olduğunu göstərir!"
+        },
+        {
+          "id": "u3-l1-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_her", "lex_brother"],
+          "promptAz": "Leylanın qardaşı haqqında: «Onun qardaşı tələbədir.»",
+          "translationAz": "Onun (Leylanın — qadın) qardaşı tələbədir.",
+          "sentenceBefore": "",
+          "sentenceAfter": "brother is a student.",
+          "audioText": "Her brother is a student.",
+          "options": ["Her", "His", "She"],
+          "correctAnswer": "Her",
+          "explanationAz": "Qardaş kişi olsa da, sahib Leyla (qadın) olduğu üçün «Her brother» seçilir! («She brother» demək olmaz)."
+        },
+        {
+          "id": "u3-l1-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_his", "lex_mother"],
+          "promptAz": "Kamranın anası haqqında: «Onun anası Bakıdandır.»",
+          "translationAz": "Onun (Kamranın — kişi) anası Bakıdandır.",
+          "sentenceBefore": "",
+          "sentenceAfter": "mother is from Baku.",
+          "audioText": "His mother is from Baku.",
+          "options": ["His", "Her", "He"],
+          "correctAnswer": "His",
+          "explanationAz": "Sahib Kamran (kişi) olduğu üçün «His mother» işlənir."
+        },
+        {
+          "id": "u3-l1-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_my", "lex_father", "lex_is", "lex_teacher"],
+          "prompt": "Mənim atam müəllimdir.",
+          "audioText": "My father is a teacher.",
+          "correctSentence": "My father is a teacher",
+          "tiles": ["My", "father", "is", "a", "teacher", "am", "Your"],
+          "explanationAz": "«My father» (3-cü şəxsin təki = he) olduğu üçün «is a teacher» işlənir."
+        },
+        {
+          "id": "u3-l1-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_your", "lex_family", "lex_is", "lex_happy"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Your family is happy.",
+          "meaningAz": "Sənin ailən xoşbəxtdir.",
+          "correctSentence": "Your family is happy",
+          "tiles": ["Your", "family", "is", "happy", "You", "my", "cat"],
+          "explanationAz": "«Your family is happy.» — «Sənin ailən xoşbəxtdir.»"
+        },
+        {
+          "id": "u3-l1-e08",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_mother", "lex_father", "lex_sister", "lex_brother", "lex_family"],
+          "promptAz": "Ailə sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "ana", "en": "mother", "audioText": "mother" },
+            { "id": "p2", "az": "ata", "en": "father", "audioText": "father" },
+            { "id": "p3", "az": "bacı", "en": "sister", "audioText": "sister" },
+            { "id": "p4", "az": "qardaş", "en": "brother", "audioText": "brother" },
+            { "id": "p5", "az": "ailə", "en": "family", "audioText": "family" }
+          ],
+          "explanationAz": "Ailə lüğətini tam mənimsədiniz!"
+        },
+        {
+          "id": "u3-l1-e09",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_my", "lex_sister", "lex_is", "lex_doctor"],
+          "prompt": "My sister is a doctor.",
+          "audioText": "My sister is a doctor.",
+          "correctAnswer": "Mənim bacım həkimdir",
+          "acceptedAnswers": ["Bacım həkimdir"],
+          "explanationAz": "«My sister is a doctor» — «Mənim bacım həkimdir»."
+        },
+        {
+          "id": "u3-l1-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_her", "lex_mother", "lex_is", "lex_happy"],
+          "prompt": "Onun anası xoşbəxtdir.",
+          "contextHintAz": "Leylanın anası (sahib qadındır)",
+          "audioText": "Her mother is happy.",
+          "correctAnswer": "Her mother is happy",
+          "explanationAz": "Leyla qadın olduğu üçün «Her mother is happy»!"
+        }
+      ]
+    },
+    {
+      "id": "3-2",
+      "unitId": "unit-3",
+      "order": 2,
+      "titleAz": "Rəqəmlər və Qiymət",
+      "titleEn": "Numbers & Café Ordering",
+      "subtitleAz": "Saylar (1–6), cəm şəkilçisi «-s» və kafedə sifariş",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u3-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_one", "lex_two", "lex_three"],
+          "wordEn": "one, two, three",
+          "audioText": "one, two, three",
+          "icon": "hash",
+          "phoneticHintAz": "«van, tu:, thri:» — «one» /w/ ilə, «three» isə /θ/ ilə başlanır!",
+          "promptAz": "«one, two, three» hansı rəqəmlərdir?",
+          "options": ["bir, iki, üç", "iki, üç, beş", "bir, beş, altı", "üç, iki, bir"],
+          "correctAnswer": "bir, iki, üç",
+          "explanationAz": "1 — one, 2 — two, 3 — three."
+        },
+        {
+          "id": "u3-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_five", "lex_six"],
+          "wordEn": "five and six",
+          "audioText": "five and six",
+          "icon": "coin",
+          "phoneticHintAz": "«fayv ənd siks» — «six» sözündəki «x» hərfi «ks» səsini verir!",
+          "promptAz": "«five and six» hansı rəqəmlərdir?",
+          "options": ["beş və altı", "bir və iki", "üç və beş", "iki və altı"],
+          "correctAnswer": "beş və altı",
+          "explanationAz": "5 — five, 6 — six."
+        },
+        {
+          "id": "u3-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_two", "lex_apple"],
+          "wordEn": "two apples",
+          "audioText": "two apples",
+          "icon": "apple",
+          "promptAz": "Azərbaycancada «iki alma» deyirik (təkdə qalır). Bəs İngiliscədə?",
+          "options": [
+            "Saydan sonra isim cəmlənir: «two apples»",
+            "İsim təkdə qalır: «two apple»",
+            "Artikl qalır: «two an apple»",
+            "Fel əlavə olunur"
+          ],
+          "correctAnswer": "Saydan sonra isim cəmlənir: «two apples»",
+          "explanationAz": "Çox vacib fərq: Azərbaycancada «iki kitab» deyirik, İngiliscədə isə 1-dən böyük rəqəmlərlə isim MÜTLƏQ «-s» cəm şəkilçisi alır: «two books, three apples»!"
+        },
+        {
+          "id": "u3-l2-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_three", "lex_book"],
+          "promptAz": "Cəm şəkilçisinə diqqət edin: «Mən üç kitab istəyirəm.»",
+          "translationAz": "Mən üç kitab istəyirəm.",
+          "sentenceBefore": "I want three",
+          "sentenceAfter": ".",
+          "audioText": "I want three books.",
+          "options": ["books", "book", "a book"],
+          "correctAnswer": "books",
+          "explanationAz": "«three» (3) birdən çox olduğu üçün «books» cəm formada işlənir!"
+        },
+        {
+          "id": "u3-l2-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_two", "lex_tea", "lex_please"],
+          "prompt": "İki çay, zəhmət olmasa.",
+          "contextHintAz": "Kafedə iki fincan çay sifariş edərkən (two teas)",
+          "audioText": "Two teas, please.",
+          "correctSentence": "Two teas please",
+          "tiles": ["Two", "teas", "please", "One", "a", "three"],
+          "explanationAz": "Kafedə içki porsiyası sifariş edərkən «Two teas, please» («İki porsiya/fincan çay») deyilir!"
+        },
+        {
+          "id": "u3-l2-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_one", "lex_coffee", "lex_please"],
+          "prompt": "Bir qəhvə, zəhmət olmasa.",
+          "audioText": "One coffee, please.",
+          "correctSentence": "One coffee please",
+          "tiles": ["One", "coffee", "please", "Two", "coffees", "no"],
+          "explanationAz": "«One coffee, please.» — kafedə ən rahat sifariş ifadəsi."
+        },
+        {
+          "id": "u3-l2-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_six", "lex_egg"],
+          "promptAz": "Dinləyin və eşitdiyiniz ifadəni yığın:",
+          "audioText": "I want six eggs.",
+          "meaningAz": "Mən altı yumurta istəyirəm.",
+          "correctSentence": "I want six eggs",
+          "tiles": ["I", "want", "six", "eggs", "egg", "five", "an"],
+          "explanationAz": "«I want six eggs.» — saydan sonra «eggs» cəmlənir."
+        },
+        {
+          "id": "u3-l2-e08",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_one", "lex_two", "lex_three", "lex_five", "lex_six"],
+          "promptAz": "Rəqəmləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "bir", "en": "one", "audioText": "one" },
+            { "id": "p2", "az": "iki", "en": "two", "audioText": "two" },
+            { "id": "p3", "az": "üç", "en": "three", "audioText": "three" },
+            { "id": "p4", "az": "beş", "en": "five", "audioText": "five" },
+            { "id": "p5", "az": "altı", "en": "six", "audioText": "six" }
+          ],
+          "explanationAz": "Rəqəmləri əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u3-l2-e09",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_five", "lex_book"],
+          "prompt": "Five books.",
+          "audioText": "Five books.",
+          "correctAnswer": "Beş kitab",
+          "explanationAz": "Azərbaycancada saydan sonra isim təkdə qalır: «Beş kitab»."
+        },
+        {
+          "id": "u3-l2-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_two", "lex_apple"],
+          "prompt": "İki alma.",
+          "audioText": "Two apples.",
+          "correctAnswer": "Two apples",
+          "explanationAz": "Əla! İngiliscədə cəm «-s» unudulmur: «Two apples»."
+        }
+      ]
+    },
+    {
+      "id": "3-3",
+      "unitId": "unit-3",
+      "order": 3,
+      "titleAz": "Şəhərdə",
+      "titleEn": "Places & Prepositions",
+      "subtitleAz": "«in, on, at, to» məkan sözönləri və şəhər məkanları",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u3-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_in", "lex_city"],
+          "wordEn": "in the city",
+          "audioText": "in the city",
+          "icon": "city",
+          "phoneticHintAz": "«in zə Sİ-ti» — «city» sözündə «c» -> «s» kimi oxunur!",
+          "promptAz": "«in the city» nə deməkdir?",
+          "options": ["şəhərdə", "evə", "küçədən", "məktəb"],
+          "correctAnswer": "şəhərdə",
+          "explanationAz": "Şəhər və ölkə daxilində olmağı bildirmək üçün «in» sözönü işlənir."
+        },
+        {
+          "id": "u3-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_at", "lex_home", "lex_school"],
+          "wordEn": "at home / at school",
+          "audioText": "at home, at school",
+          "icon": "home",
+          "phoneticHintAz": "«ət houm, ət sku:l»",
+          "promptAz": "«I am at home» cümləsinin mənası nədir?",
+          "options": ["Mən evdəyəm", "Mən evə gedirəm", "Mən oteldənəm", "Sən məktəbdəsən"],
+          "correctAnswer": "Mən evdəyəm",
+          "explanationAz": "«Evdəyəm, işdəyəm, məktəbdəyəm» sabit ifadələrində «at» artiklsız işlənir: «at home, at school»."
+        },
+        {
+          "id": "u3-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_hotel", "lex_on", "lex_street"],
+          "wordEn": "The hotel is on this street.",
+          "audioText": "The hotel is on this street.",
+          "icon": "building",
+          "promptAz": "Bu cümlənin tərcüməsi hansıdır?",
+          "options": [
+            "Otel bu küçədədir",
+            "Otel Bakıdadır",
+            "Mən oteldəyəm",
+            "Məktəb haradadır?"
+          ],
+          "correctAnswer": "Otel bu küçədədir",
+          "explanationAz": "Küçə üzərində yerləşən məkanlar üçün İngiliscədə «on» işlənir: «on this street»."
+        },
+        {
+          "id": "u3-l3-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_in", "lex_baku"],
+          "promptAz": "Şəhər adları ilə hansı sözönü işlənir? «Bacım Bakıdadır.»",
+          "translationAz": "Mənim bacım Bakıdadır.",
+          "sentenceBefore": "My sister is",
+          "sentenceAfter": "Baku.",
+          "audioText": "My sister is in Baku.",
+          "options": ["in", "on", "to"],
+          "correctAnswer": "in",
+          "explanationAz": "Şəhər və ölkələrdə («Bakıda, Londonda») həmişə «in» işlənir: «in Baku»."
+        },
+        {
+          "id": "u3-l3-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_at", "lex_home"],
+          "promptAz": "Sabit ifadəni tamamlayın: «O (kişi), evdədir.»",
+          "translationAz": "O (kişi), evdədir.",
+          "sentenceBefore": "He is",
+          "sentenceAfter": "home.",
+          "audioText": "He is at home.",
+          "options": ["at", "on", "to"],
+          "correctAnswer": "at",
+          "explanationAz": "«Evdə» mənasında «at home» işlənir."
+        },
+        {
+          "id": "u3-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_to", "lex_school"],
+          "promptAz": "İstiqamət (-a/-ə): «O (qadın), məktəbə gedir.»",
+          "translationAz": "O (qadın), məktəbə gedir.",
+          "sentenceBefore": "She goes",
+          "sentenceAfter": "school.",
+          "audioText": "She goes to school.",
+          "options": ["to", "in", "on"],
+          "correctAnswer": "to",
+          "explanationAz": "Azərbaycancadakı yönlük hal («məktəb-ə») İngiliscədə «to» sözönü ilə deyilir: «goes to school»."
+        },
+        {
+          "id": "u3-l3-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_book", "lex_is", "lex_on"],
+          "prompt": "Kitab masanın üstündədir.",
+          "audioText": "The book is on the table.",
+          "correctSentence": "The book is on the table",
+          "tiles": ["The", "book", "is", "on", "the", "table", "in", "to"],
+          "explanationAz": "Səth üzərində olmağı bildirmək üçün «on» işlənir: «on the table»."
+        },
+        {
+          "id": "u3-l3-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_my", "lex_brother", "lex_is", "lex_at", "lex_school"],
+          "promptAz": "Dinləyin və sözlərdən cümlə qurun:",
+          "audioText": "My brother is at school.",
+          "meaningAz": "Mənim qardaşım məktəbdədir.",
+          "correctSentence": "My brother is at school",
+          "tiles": ["My", "brother", "is", "at", "school", "on", "city"],
+          "explanationAz": "«My brother is at school.» — «Mənim qardaşım məktəbdədir.»"
+        },
+        {
+          "id": "u3-l3-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_city", "lex_school", "lex_home", "lex_hotel", "lex_street"],
+          "promptAz": "Məkan sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "şəhər", "en": "city", "audioText": "city" },
+            { "id": "p2", "az": "məktəb", "en": "school", "audioText": "school" },
+            { "id": "p3", "az": "ev", "en": "home", "audioText": "home" },
+            { "id": "p4", "az": "otel", "en": "hotel", "audioText": "hotel" },
+            { "id": "p5", "az": "küçə", "en": "street", "audioText": "street" }
+          ],
+          "explanationAz": "Şəhər məkanlarını əla öyrəndiniz!"
+        },
+        {
+          "id": "u3-l3-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_am", "lex_at", "lex_home"],
+          "prompt": "Mən evdəyəm.",
+          "audioText": "I am at home.",
+          "correctAnswer": "I am at home",
+          "acceptedAnswers": ["I'm at home"],
+          "explanationAz": "Əla! «I am at home» / «I'm at home»."
+        }
+      ]
+    },
+    {
+      "id": "3-4",
+      "unitId": "unit-3",
+      "order": 4,
+      "titleAz": "Suallar",
+      "titleEn": "Questions: Where, What, Who, How much?",
+      "subtitleAz": "Məkan, şəxs, əşya və qiymət soruşmaq",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u3-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_where", "lex_hotel"],
+          "wordEn": "Where is the hotel?",
+          "audioText": "Where is the hotel?",
+          "icon": "map",
+          "phoneticHintAz": "«veə iz zə hou-TEL» — «where» sözündə «h» səsi oxunmur!",
+          "promptAz": "Səyahətdə ən lazımlı sual: «Where is the hotel?» nə deməkdir?",
+          "options": [
+            "Otel haradadır?",
+            "Otel neçəyədir?",
+            "O kimdir?",
+            "Sənin adın nədir?"
+          ],
+          "correctAnswer": "Otel haradadır?",
+          "explanationAz": "«Where» — harada; sualda «is» mübtədadan («the hotel») əvvəl gəlir."
+        },
+        {
+          "id": "u3-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_what", "lex_your"],
+          "wordEn": "What is your name?",
+          "audioText": "What is your name?",
+          "icon": "question",
+          "promptAz": "«What is your name?» sualının tərcüməsi nədir?",
+          "options": [
+            "Sənin adın nədir?",
+            "Sən haralısan?",
+            "O kimdir?",
+            "Məktəb haradadır?"
+          ],
+          "correctAnswer": "Sənin adın nədir?",
+          "explanationAz": "«What» — nə; «What is your name?» — «Sənin adın nədir?»"
+        },
+        {
+          "id": "u3-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_who", "lex_how_much"],
+          "wordEn": "How much is the tea?",
+          "audioText": "How much is the tea?",
+          "icon": "coin",
+          "phoneticHintAz": "«hau maç iz zə ti:»",
+          "promptAz": "Mağazada və ya kafedə «How much is the tea?» nə deməkdir?",
+          "options": [
+            "Çay neçəyədir?",
+            "Çay haradadır?",
+            "Sən çay istəyirsən?",
+            "Çay kimindir?"
+          ],
+          "correctAnswer": "Çay neçəyədir?",
+          "explanationAz": "Qiymət soruşarkən «How much is...?» ifadəsi işlənir."
+        },
+        {
+          "id": "u3-l4-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_who", "lex_he"],
+          "promptAz": "Şəxsi soruşuruq: «O (kişi) kimdir?»",
+          "translationAz": "O (kişi) kimdir?",
+          "sentenceBefore": "",
+          "sentenceAfter": "is he?",
+          "audioText": "Who is he?",
+          "options": ["Who", "Where", "What"],
+          "correctAnswer": "Who",
+          "explanationAz": "İnsan haqqında «kim?» soruşduqda «Who» işlənir: «Who is he?»"
+        },
+        {
+          "id": "u3-l4-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_where", "lex_your", "lex_school"],
+          "promptAz": "Məkanı soruşuruq: «Sənin məktəbin haradadır?»",
+          "translationAz": "Sənin məktəbin haradadır?",
+          "sentenceBefore": "",
+          "sentenceAfter": "is your school?",
+          "audioText": "Where is your school?",
+          "options": ["Where", "Who", "Do"],
+          "correctAnswer": "Where",
+          "explanationAz": "«haradadır?» -> «Where is...?»"
+        },
+        {
+          "id": "u3-l4-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_how_much", "lex_is", "lex_the", "lex_coffee"],
+          "prompt": "Qəhvə neçəyədir?",
+          "contextHintAz": "Konkret sifariş olunan qəhvənin qiyməti",
+          "audioText": "How much is the coffee?",
+          "correctSentence": "How much is the coffee",
+          "tiles": ["How", "much", "is", "the", "coffee", "Where", "are"],
+          "explanationAz": "«How much is the coffee?» — «Qəhvə neçəyədir?»"
+        },
+        {
+          "id": "u3-l4-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_who", "lex_is", "lex_she"],
+          "promptAz": "Dinləyin və sualı qurun:",
+          "audioText": "Who is she?",
+          "meaningAz": "O (qadın) kimdir?",
+          "correctSentence": "Who is she",
+          "tiles": ["Who", "is", "she", "Where", "he", "are"],
+          "explanationAz": "«Who is she?» — «O (qadın) kimdir?»"
+        },
+        {
+          "id": "u3-l4-e08",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_where", "lex_what", "lex_who", "lex_how_much", "lex_from"],
+          "promptAz": "Sual sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "harada", "en": "where", "audioText": "where" },
+            { "id": "p2", "az": "nə", "en": "what", "audioText": "what" },
+            { "id": "p3", "az": "kim", "en": "who", "audioText": "who" },
+            { "id": "p4", "az": "neçəyə", "en": "how much", "audioText": "how much" },
+            { "id": "p5", "az": "haradan (-dan)", "en": "from", "audioText": "from" }
+          ],
+          "explanationAz": "Bütün əsas sual sözlərini artıq bilirsiniz!"
+        },
+        {
+          "id": "u3-l4-e09",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_where", "lex_is", "lex_the", "lex_hotel"],
+          "prompt": "Where is the hotel?",
+          "audioText": "Where is the hotel?",
+          "correctAnswer": "Otel haradadır",
+          "acceptedAnswers": ["Mehmanxana haradadır"],
+          "explanationAz": "«Where is the hotel?» — «Otel haradadır?»"
+        },
+        {
+          "id": "u3-l4-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_where", "lex_is", "lex_my", "lex_book"],
+          "prompt": "Mənim kitabım haradadır?",
+          "audioText": "Where is my book?",
+          "correctAnswer": "Where is my book",
+          "acceptedAnswers": ["Where's my book"],
+          "explanationAz": "«Where is my book?» / «Where's my book?» — tam doğrudur!"
+        }
+      ]
+    },
+    {
+      "id": "3-5",
+      "unitId": "unit-3",
+      "order": 5,
+      "titleAz": "Bölmə İcmalı",
+      "titleEn": "Unit 3 Checkpoint",
+      "subtitleAz": "Bütün 3 bölmənin yekun Bülbül sınağı!",
+      "xpReward": 25,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u3-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_his", "lex_sister"],
+          "promptAz": "Muradın bacısı haqqında: «Onun bacısı Londondadır.»",
+          "translationAz": "Onun (Muradın — kişi) bacısı Londondadır.",
+          "sentenceBefore": "",
+          "sentenceAfter": "sister is in London.",
+          "audioText": "His sister is in London.",
+          "options": ["His", "Her", "He"],
+          "correctAnswer": "His",
+          "explanationAz": "Sahib Murad (kişi) olduğu üçün «His sister» deyilir."
+        },
+        {
+          "id": "u3-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_on", "lex_street"],
+          "promptAz": "Küçə sözönünü seçin: «Otel bu küçədədir.»",
+          "translationAz": "Otel bu küçədədir.",
+          "sentenceBefore": "The hotel is",
+          "sentenceAfter": "this street.",
+          "audioText": "The hotel is on this street.",
+          "options": ["on", "at", "to"],
+          "correctAnswer": "on",
+          "explanationAz": "Küçə üzərində yerləşən binalar üçün «on this street» işlənir."
+        },
+        {
+          "id": "u3-l5-e03",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_where", "lex_is", "lex_your", "lex_brother"],
+          "prompt": "Sənin qardaşın haradadır?",
+          "audioText": "Where is your brother?",
+          "correctSentence": "Where is your brother",
+          "acceptedAnswers": ["Where's your brother"],
+          "tiles": ["Where", "is", "your", "brother", "are", "Who", "my"],
+          "explanationAz": "«Where + is + your brother?» — tək şəxs olduğu üçün «is» önə keçir."
+        },
+        {
+          "id": "u3-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_how_much", "lex_is", "lex_the", "lex_book"],
+          "prompt": "Kitab neçəyədir?",
+          "contextHintAz": "Konkret həmin kitabın qiyməti",
+          "audioText": "How much is the book?",
+          "correctSentence": "How much is the book",
+          "tiles": ["How", "much", "is", "the", "book", "books", "Where"],
+          "explanationAz": "«How much is the book?» — mağazada qiymət soruşmaq üçün əla qəlib!"
+        },
+        {
+          "id": "u3-l5-e05",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_her", "lex_father", "lex_is", "lex_at", "lex_home"],
+          "promptAz": "Dinləyin və sözlərdən cümlə qurun:",
+          "audioText": "Her father is at home.",
+          "meaningAz": "Onun (qadının) atası evdədir.",
+          "correctSentence": "Her father is at home",
+          "tiles": ["Her", "father", "is", "at", "home", "in", "His"],
+          "explanationAz": "«Her father is at home.» — həm «Her», həm də «at home» bir cümlədə!"
+        },
+        {
+          "id": "u3-l5-e06",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_his", "lex_her", "lex_in", "lex_at", "lex_where"],
+          "promptAz": "Qrammatik açar sözləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "onun (kişi)", "en": "his", "audioText": "his" },
+            { "id": "p2", "az": "onun (qadın)", "en": "her", "audioText": "her" },
+            { "id": "p3", "az": "Bakıda", "en": "in Baku", "audioText": "in Baku" },
+            { "id": "p4", "az": "evdə", "en": "at home", "audioText": "at home" },
+            { "id": "p5", "az": "harada", "en": "where", "audioText": "where" }
+          ],
+          "explanationAz": "Əla! Məkan və iyəlik fərqlərini tam mənimsədiniz."
+        },
+        {
+          "id": "u3-l5-e07",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_three", "lex_coffee", "lex_please"],
+          "prompt": "Three coffees, please.",
+          "audioText": "Three coffees, please.",
+          "correctSentence": "Üç qəhvə zəhmət olmasa",
+          "acceptedAnswers": ["Üç qəhvə, zəhmət olmasa"],
+          "tiles": ["Üç", "qəhvə", "zəhmət", "olmasa", "İki", "çay"],
+          "explanationAz": "«Three coffees, please» — «Üç qəhvə, zəhmət olmasa»."
+        },
+        {
+          "id": "u3-l5-e08",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_my", "lex_mother", "lex_is", "lex_in", "lex_baku"],
+          "prompt": "My mother is in Baku.",
+          "audioText": "My mother is in Baku.",
+          "correctAnswer": "Mənim anam Bakıdadır",
+          "acceptedAnswers": ["Anam Bakıdadır"],
+          "explanationAz": "«My mother is in Baku» — «Mənim anam Bakıdadır»."
+        },
+        {
+          "id": "u3-l5-e09",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_her", "lex_brother", "lex_speak", "lex_english"],
+          "prompt": "Onun qardaşı ingiliscə danışır.",
+          "contextHintAz": "Leylanın qardaşı (sahib qadındır)",
+          "audioText": "Her brother speaks English.",
+          "correctAnswer": "Her brother speaks English",
+          "explanationAz": "Sahib qadındır («Her brother») və 3-cü şəxsin təkində fel «-s» alır («speaks English»)!"
+        },
+        {
+          "id": "u3-l5-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_where", "lex_is", "lex_the", "lex_hotel"],
+          "prompt": "Otel haradadır?",
+          "audioText": "Where is the hotel?",
+          "correctAnswer": "Where is the hotel",
+          "acceptedAnswers": ["Where's the hotel"],
+          "explanationAz": "Möhtəşəm uğur! Bülbülün ilk 3 bölməsini (15 dərsi) tamamilə bitirdiniz!"
+        }
+      ]
+    }
+  ]
+}

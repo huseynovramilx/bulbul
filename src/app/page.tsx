@@ -1,0 +1,364 @@
+"use client";
+
+import { useState } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { ArrowRight, Check, Clock, Compass, Sparkles, Volume2 } from "lucide-react";
+import { BulbulMascot } from "@/components/BulbulMascot";
+import {
+  type DailyGoalMinutes,
+  GOAL_MINUTES_TO_XP,
+  useLearnerStore,
+} from "@/lib/store";
+import { playTapSfx } from "@/lib/audio";
+import { initAnalytics, trackEvent } from "@/lib/analytics";
+
+const DAILY_GOALS: Array<{
+  minutes: DailyGoalMinutes;
+  labelAz: string;
+  descAz: string;
+}> = [
+  { minutes: 5, labelAz: "5 dəq / gün", descAz: "Rahat başlanğıc" },
+  { minutes: 10, labelAz: "10 dəq / gün", descAz: "Müntəzəm vərdiş" },
+  { minutes: 15, labelAz: "15 dəq / gün", descAz: "Sürətli inkişaf" },
+];
+
+export default function HomePage() {
+  const router = useRouter();
+  const hasHydrated = useLearnerStore((s) => s.hasHydrated);
+  const hasCompletedOnboarding = useLearnerStore(
+    (s) => s.hasCompletedOnboarding
+  );
+  const storedGoal = useLearnerStore((s) => s.dailyGoalMinutes);
+  const totalXp = useLearnerStore((s) => s.totalXp);
+  const currentStreak = useLearnerStore((s) => s.currentStreak);
+  const soundEnabled = useLearnerStore((s) => s.soundEnabled);
+  const completeOnboarding = useLearnerStore((s) => s.completeOnboarding);
+
+  const [selectedGoal, setSelectedGoal] = useState<DailyGoalMinutes>(
+    storedGoal || 5
+  );
+
+  const handleStartFromScratch = () => {
+    initAnalytics();
+    playTapSfx(soundEnabled);
+    completeOnboarding({ dailyGoalMinutes: selectedGoal, unlockedUnit: 1 });
+    trackEvent("onboarding_completed", {
+      path: "scratch",
+      dailyGoalMinutes: selectedGoal,
+    });
+    router.push("/lesson/1-1");
+  };
+
+  const handlePlacementCheck = () => {
+    initAnalytics();
+    playTapSfx(soundEnabled);
+    completeOnboarding({ dailyGoalMinutes: selectedGoal });
+    trackEvent("onboarding_placement_started", {
+      dailyGoalMinutes: selectedGoal,
+    });
+    router.push("/placement");
+  };
+
+  return (
+    <main
+      style={{
+        flex: 1,
+        display: "flex",
+        flexDirection: "column",
+        padding: "22px 20px 32px",
+        gap: 22,
+      }}
+    >
+      {/* Top Brand Bar */}
+      <header
+        style={{
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+        }}
+      >
+        <div style={{ display: "flex", alignItems: "center", gap: 9 }}>
+          <span
+            style={{
+              width: 34,
+              height: 34,
+              borderRadius: 10,
+              backgroundColor: "var(--emerald-500)",
+              color: "#fff",
+              fontWeight: 900,
+              fontSize: "1.05rem",
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+            }}
+          >
+            B
+          </span>
+          <span
+            style={{
+              fontSize: "1.3rem",
+              fontWeight: 900,
+              letterSpacing: "-0.02em",
+              color: "var(--emerald-500)",
+            }}
+          >
+            Bülbül
+          </span>
+        </div>
+
+        <span
+          style={{
+            fontSize: "0.78rem",
+            fontWeight: 800,
+            padding: "5px 11px",
+            borderRadius: 999,
+            backgroundColor: "var(--emerald-50)",
+            color: "var(--emerald-600)",
+            border: "1.5px solid var(--emerald-100)",
+          }}
+        >
+          🇦🇿 100% Pulsuz Beta
+        </span>
+      </header>
+
+      {/* Returning Learner Fast-Resume Banner */}
+      {hasHydrated && hasCompletedOnboarding && (
+        <section
+          className="card"
+          style={{
+            backgroundColor: "var(--emerald-50)",
+            borderColor: "var(--emerald-500)",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: 12,
+          }}
+        >
+          <div>
+            <div
+              style={{
+                fontSize: "0.8rem",
+                fontWeight: 800,
+                color: "var(--emerald-600)",
+              }}
+            >
+              Xoş qayıtdın! 🔥 {currentStreak} gün • ⚡ {totalXp} XP
+            </div>
+            <div style={{ fontSize: "1rem", fontWeight: 900 }}>
+              Qaldığın yerdən davam et
+            </div>
+          </div>
+          <Link
+            id="resume-learning-btn"
+            href="/learn"
+            className="btn btn-primary"
+            style={{ width: "auto", minHeight: 44, paddingInline: 16 }}
+          >
+            Davam et <ArrowRight size={17} />
+          </Link>
+        </section>
+      )}
+
+      {/* Hero Mascot + Tagline */}
+      <section
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          textAlign: "center",
+          gap: 12,
+          paddingTop: 4,
+        }}
+      >
+        <BulbulMascot pose="encouraging" size={146} />
+        <h1
+          style={{
+            fontSize: "1.88rem",
+            fontWeight: 900,
+            lineHeight: 1.18,
+            letterSpacing: "-0.02em",
+          }}
+        >
+          İngiliscə bülbül kimi danış!
+        </h1>
+        <p
+          style={{
+            fontSize: "1.03rem",
+            fontWeight: 600,
+            color: "var(--ink-secondary)",
+            maxWidth: 380,
+          }}
+        >
+          Öz ana dilində, gündə cəmi 5 dəqiqəyə öyrən. Qeydiyyatsız — dərhal
+          başla!
+        </p>
+      </section>
+
+      {/* Instant 15-Second Onboarding: Pick Daily Goal + Start */}
+      <section className="card" style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+          }}
+        >
+          <span
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 6,
+              fontSize: "0.9rem",
+              fontWeight: 900,
+            }}
+          >
+            <Clock size={17} color="var(--teal-500)" /> Gündəlik hədəfini seç:
+          </span>
+          <span
+            style={{
+              fontSize: "0.8rem",
+              fontWeight: 800,
+              color: "var(--teal-600)",
+            }}
+          >
+            {GOAL_MINUTES_TO_XP[selectedGoal]} XP / gün
+          </span>
+        </div>
+
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 8 }}>
+          {DAILY_GOALS.map((g) => {
+            const active = selectedGoal === g.minutes;
+            return (
+              <button
+                key={g.minutes}
+                type="button"
+                id={`goal-${g.minutes}-btn`}
+                onClick={() => {
+                  playTapSfx(soundEnabled);
+                  setSelectedGoal(g.minutes);
+                }}
+                style={{
+                  padding: "10px 8px",
+                  borderRadius: 14,
+                  border: `2px solid ${
+                    active ? "var(--emerald-500)" : "var(--border-card)"
+                  }`,
+                  backgroundColor: active ? "var(--emerald-50)" : "var(--bg-card)",
+                  boxShadow: active
+                    ? "0 3px 0 var(--emerald-500)"
+                    : "0 3px 0 var(--border-card-lip)",
+                  cursor: "pointer",
+                  textAlign: "center",
+                }}
+              >
+                <div
+                  style={{
+                    fontSize: "0.94rem",
+                    fontWeight: 900,
+                    color: active ? "var(--emerald-600)" : "var(--ink-primary)",
+                  }}
+                >
+                  {g.labelAz}
+                </div>
+                <div
+                  style={{
+                    fontSize: "0.73rem",
+                    fontWeight: 700,
+                    color: "var(--ink-secondary)",
+                    marginTop: 2,
+                  }}
+                >
+                  {g.descAz}
+                </div>
+              </button>
+            );
+          })}
+        </div>
+
+        <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 4 }}>
+          <button
+            type="button"
+            id="start-from-scratch-btn"
+            className="btn btn-primary"
+            onClick={handleStartFromScratch}
+          >
+            Sıfırdan başla (Dərs 1.1)
+            <ArrowRight size={19} />
+          </button>
+
+          <button
+            type="button"
+            id="placement-check-btn"
+            className="btn btn-secondary"
+            onClick={handlePlacementCheck}
+          >
+            <Compass size={19} color="var(--teal-500)" />
+            Səviyyəni yoxla (8 sual)
+          </button>
+        </div>
+
+        <div style={{ textAlign: "center" }}>
+          <Link
+            href="/learn"
+            id="browse-curriculum-link"
+            style={{
+              fontSize: "0.85rem",
+              fontWeight: 800,
+              color: "var(--ink-secondary)",
+              textDecoration: "underline",
+            }}
+          >
+            Bütün dərslərə və tədris xəritəsinə bax
+          </Link>
+        </div>
+      </section>
+
+      {/* Why Bülbül for Azerbaijani Speakers */}
+      <section style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+        <h2 style={{ fontSize: "1.02rem", fontWeight: 900, color: "var(--ink-primary)" }}>
+          Niyə məhz Bülbül?
+        </h2>
+
+        <div className="card" style={{ padding: 14, display: "flex", gap: 12, alignItems: "flex-start" }}>
+          <Sparkles size={22} color="var(--emerald-500)" style={{ flexShrink: 0, marginTop: 2 }} />
+          <div>
+            <div style={{ fontWeight: 800, fontSize: "0.95rem" }}>
+              Azərbaycan dilinin məntiqinə uyğun izahlar
+            </div>
+            <p style={{ fontSize: "0.85rem", color: "var(--ink-secondary)", marginTop: 2 }}>
+              «O» və «onun» fərqi (he/she/it), mütləq «am/is/are», «alma» ilə
+              «almanı» (a/an/the) və bizim «ə» səsimizlə tələffüz körpüləri.
+            </p>
+          </div>
+        </div>
+
+        <div className="card" style={{ padding: 14, display: "flex", gap: 12, alignItems: "flex-start" }}>
+          <Check size={22} color="var(--teal-500)" style={{ flexShrink: 0, marginTop: 2 }} />
+          <div>
+            <div style={{ fontWeight: 800, fontSize: "0.95rem" }}>
+              Cəzalandıran «Ürəklər» yoxdur
+            </div>
+            <p style={{ fontSize: "0.85rem", color: "var(--ink-secondary)", marginTop: 2 }}>
+              Səhv etdikdə bloklanmırsan — səhv suallar dərsin sonunda yenidən
+              qarşına çıxır ki, 100% öyrənəsən.
+            </p>
+          </div>
+        </div>
+
+        <div className="card" style={{ padding: 14, display: "flex", gap: 12, alignItems: "flex-start" }}>
+          <Volume2 size={22} color="var(--amber-500)" style={{ flexShrink: 0, marginTop: 2 }} />
+          <div>
+            <div style={{ fontWeight: 800, fontSize: "0.95rem" }}>
+              Normal (1.0x) və Yavaş Tısbağa (0.72x) Dinləmə
+            </div>
+            <p style={{ fontSize: "0.85rem", color: "var(--ink-secondary)", marginTop: 2 }}>
+              İngiliscə danışıq səsini həm təbii sürətdə, həm də təmiz yavaşladılmış
+              rejimdə dinlə və qur.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}

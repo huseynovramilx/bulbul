@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Bülbül">
+  <rect width="256" height="256" rx="56" fill="#189952" />
+  <circle cx="128" cy="132" r="88" fill="#FAF8F5" opacity="0.16" />
+  <!-- Tail feather -->
+  <path d="M74 176 L44 202 L68 208 L92 184 Z" fill="#8A3E16" />
+  <!-- Wings -->
+  <ellipse cx="74" cy="138" rx="28" ry="42" transform="rotate(-24 74 138)" fill="#B85D28" />
+  <ellipse cx="182" cy="138" rx="28" ry="42" transform="rotate(24 182 138)" fill="#B85D28" />
+  <!-- Nightingale body -->
+  <ellipse cx="128" cy="136" rx="60" ry="62" fill="#9C4A1E" />
+  <!-- Warm cream chest -->
+  <ellipse cx="128" cy="154" rx="42" ry="40" fill="#FFF5E4" />
+  <!-- Crown leaf-feather -->
+  <path d="M128 52 C116 58, 116 74, 128 80 C140 74, 140 58, 128 52 Z" fill="#FBBF24" />
+  <!-- Eyes -->
+  <circle cx="106" cy="116" r="12" fill="#FFFFFF" />
+  <circle cx="150" cy="116" r="12" fill="#FFFFFF" />
+  <circle cx="108" cy="116" r="7" fill="#1C2421" />
+  <circle cx="148" cy="116" r="7" fill="#1C2421" />
+  <circle cx="110" cy="113" r="2.5" fill="#FFFFFF" />
+  <circle cx="150" cy="113" r="2.5" fill="#FFFFFF" />
+  <!-- Golden singing beak -->
+  <path d="M116 126 L140 126 L128 144 Z" fill="#F59E0B" />
+  <!-- Musical note -->
+  <circle cx="196" cy="70" r="8" fill="#FDE68A" />
+  <path d="M202 70 V44 L218 49 V58 L202 53" fill="#FDE68A" stroke="#FDE68A" stroke-width="3" stroke-linejoin="round" />
+</svg>

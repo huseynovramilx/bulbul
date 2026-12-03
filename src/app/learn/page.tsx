@@ -1,0 +1,511 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import {
+  BookOpen,
+  Check,
+  Crown,
+  Dumbbell,
+  Flame,
+  Gem,
+  Lock,
+  Share2,
+  Shield,
+  Star,
+  Zap,
+} from "lucide-react";
+import { UNITS, isLessonUnlocked } from "@/lib/curriculum";
+import type { GrammarTip } from "@/lib/schema";
+import {
+  STREAK_FREEZE_COST_GEMS,
+  getLocalDateKey,
+  useLearnerStore,
+} from "@/lib/store";
+import { selectWeakLexemeIds } from "@/lib/srs";
+import { playCorrectSfx, playTapSfx } from "@/lib/audio";
+import { BulbulMascot } from "@/components/BulbulMascot";
+import { BottomNav } from "@/components/BottomNav";
+import { GrammarTipDrawer } from "@/components/GrammarTipDrawer";
+import { StreakShareModal } from "@/components/StreakShareModal";
+
+const NODE_OFFSETS = [0, -34, 0, 34, 0];
+
+export default function LearnPage() {
+  const router = useRouter();
+
+  const totalXp = useLearnerStore((s) => s.totalXp);
+  const dailyGoalXp = useLearnerStore((s) => s.dailyGoalXp);
+  const dailyXpHistory = useLearnerStore((s) => s.dailyXpHistory);
+  const currentStreak = useLearnerStore((s) => s.currentStreak);
+  const gems = useLearnerStore((s) => s.gems);
+  const streakFreezes = useLearnerStore((s) => s.streakFreezes);
+  const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
+  const completedLessons = useLearnerStore((s) => s.completedLessons);
+  const srs = useLearnerStore((s) => s.srs);
+  const soundEnabled = useLearnerStore((s) => s.soundEnabled);
+  const purchaseStreakFreeze = useLearnerStore((s) => s.purchaseStreakFreeze);
+
+  const [activeTip, setActiveTip] = useState<{
+    tip: GrammarTip;
+    unitNumber: number;
+  } | null>(null);
+  const [shareOpen, setShareOpen] = useState(false);
+  const [freezeToast, setFreezeToast] = useState<string | null>(null);
+
+  const completedIds = useMemo(
+    () => Object.keys(completedLessons),
+    [completedLessons]
+  );
+
+  const todayKey = getLocalDateKey();
+  const todayXp = dailyXpHistory[todayKey] ?? 0;
+  const goalPct = Math.min(100, Math.round((todayXp / Math.max(1, dailyGoalXp)) * 100));
+
+  const weakLexemeIds = useMemo(() => selectWeakLexemeIds(srs, new Date(), 20), [srs]);
+
+  // Identify the next uncompleted unlocked lesson to highlight with pulsing halo & Bülbül
+  const nextActiveLessonId = useMemo(() => {
+    for (const unit of UNITS) {
+      for (const lesson of unit.lessons) {
+        const unlocked = isLessonUnlocked(
+          lesson.id,
+          completedIds,
+          unlockedUnit
+        );
+        if (unlocked && !completedLessons[lesson.id]) {
+          return lesson.id;
+        }
+      }
+    }
+    return "1-1";
+  }, [completedIds, completedLessons, unlockedUnit]);
+
+  const handleBuyFreeze = () => {
+    const ok = purchaseStreakFreeze();
+    if (ok) {
+      playCorrectSfx(soundEnabled);
+      setFreezeToast("✓ Yeni Seriya Qoruyucusu aktivləşdirildi!");
+    } else {
+      playTapSfx(soundEnabled);
+      setFreezeToast(`Kifayət qədər daş yoxdur (${STREAK_FREEZE_COST_GEMS} 💎 lazımdır).`);
+    }
+    setTimeout(() => setFreezeToast(null), 2800);
+  };
+
+  // Circular progress ring geometry
+  const radius = 26;
+  const circumference = 2 * Math.PI * radius;
+  const dashOffset = circumference - (goalPct / 100) * circumference;
+
+  return (
+    <>
+      {/* Sticky Top Header */}
+      <header className="top-stats-bar">
+        <button
+          type="button"
+          id="header-streak-btn"
+          className="stat-pill"
+          style={{ cursor: "pointer", color: "var(--amber-600)" }}
+          onClick={() => {
+            playTapSfx(soundEnabled);
+            setShareOpen(true);
+          }}
+          title="Seriyanı paylaş"
+        >
+          <Flame size={17} color="var(--amber-500)" fill="var(--amber-500)" />
+          <span>{currentStreak}</span>
+          <Share2 size={13} style={{ marginLeft: 2, opacity: 0.7 }} />
+        </button>
+
+        <div className="stat-pill" style={{ color: "var(--teal-600)" }}>
+          <Gem size={16} color="var(--teal-500)" />
+          <span>{gems}</span>
+        </div>
+
+        <div className="stat-pill" style={{ color: "var(--emerald-600)" }}>
+          <Zap size={16} color="var(--emerald-500)" fill="var(--emerald-500)" />
+          <span>{totalXp} XP</span>
+        </div>
+      </header>
+
+      <main
+        style={{
+          flex: 1,
+          padding: "16px 16px 24px",
+          display: "flex",
+          flexDirection: "column",
+          gap: 18,
+        }}
+      >
+        {/* Daily Goal Ring + Streak Freeze Card */}
+        <section className="card" style={{ padding: 15, display: "flex", flexDirection: "column", gap: 12 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
+            <div style={{ position: "relative", width: 64, height: 64, flexShrink: 0 }}>
+              <svg width="64" height="64" viewBox="0 0 64 64">
+                <circle
+                  cx="32"
+                  cy="32"
+                  r={radius}
+                  stroke="var(--bg-muted)"
+                  strokeWidth="6"
+                  fill="none"
+                />
+                <circle
+                  cx="32"
+                  cy="32"
+                  r={radius}
+                  stroke="var(--emerald-500)"
+                  strokeWidth="6"
+                  fill="none"
+                  strokeLinecap="round"
+                  strokeDasharray={circumference}
+                  strokeDashoffset={dashOffset}
+                  transform="rotate(-90 32 32)"
+                  style={{ transition: "stroke-dashoffset 0.4s ease" }}
+                />
+              </svg>
+              <div
+                style={{
+                  position: "absolute",
+                  inset: 0,
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  fontSize: "0.78rem",
+                  fontWeight: 900,
+                  color: "var(--emerald-600)",
+                }}
+              >
+                {goalPct >= 100 ? <Check size={20} /> : `${goalPct}%`}
+              </div>
+            </div>
+
+            <div style={{ flex: 1 }}>
+              <div style={{ fontSize: "0.98rem", fontWeight: 900 }}>
+                {goalPct >= 100
+                  ? "Gündəlik hədəf tamamlandı! 🎉"
+                  : "Gündəlik XP Hədəfi"}
+              </div>
+              <div
+                style={{
+                  fontSize: "0.85rem",
+                  fontWeight: 700,
+                  color: "var(--ink-secondary)",
+                }}
+              >
+                Bu gün: {todayXp} / {dailyGoalXp} XP
+              </div>
+            </div>
+          </div>
+
+          {/* Streak Freeze (Seriya Qoruyucusu) Bar */}
+          <div
+            style={{
+              padding: "9px 12px",
+              borderRadius: 12,
+              backgroundColor: "var(--bg-subtle)",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              gap: 8,
+            }}
+          >
+            <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+              <Shield size={18} color="var(--teal-500)" />
+              <div>
+                <div style={{ fontSize: "0.83rem", fontWeight: 800 }}>
+                  Seriya Qoruyucusu: {streakFreezes} aktiv
+                </div>
+                <div style={{ fontSize: "0.73rem", color: "var(--ink-secondary)" }}>
+                  1 buraxılan gündə seriyanı qoruyur
+                </div>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              id="buy-streak-freeze-btn"
+              onClick={handleBuyFreeze}
+              style={{
+                padding: "6px 11px",
+                borderRadius: 10,
+                border: "1.5px solid var(--teal-500)",
+                backgroundColor: "var(--bg-card)",
+                color: "var(--teal-600)",
+                fontSize: "0.78rem",
+                fontWeight: 900,
+                cursor: "pointer",
+                flexShrink: 0,
+              }}
+            >
+              + Al ({STREAK_FREEZE_COST_GEMS} 💎)
+            </button>
+          </div>
+
+          {freezeToast && (
+            <div
+              style={{
+                fontSize: "0.8rem",
+                fontWeight: 800,
+                color: "var(--teal-600)",
+                textAlign: "center",
+              }}
+            >
+              {freezeToast}
+            </div>
+          )}
+        </section>
+
+        {/* SRS Weak Words Practice CTA ("Zəif sözləri təkrarla") */}
+        <Link
+          href="/practice"
+          id="weak-words-practice-btn"
+          className="card"
+          style={{
+            padding: "13px 16px",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: 12,
+            backgroundColor: "var(--teal-50)",
+            borderColor: "var(--teal-500)",
+          }}
+        >
+          <div style={{ display: "flex", alignItems: "center", gap: 11 }}>
+            <div
+              style={{
+                width: 40,
+                height: 40,
+                borderRadius: 12,
+                backgroundColor: "var(--teal-500)",
+                color: "#fff",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                flexShrink: 0,
+              }}
+            >
+              <Dumbbell size={20} />
+            </div>
+            <div>
+              <div style={{ fontSize: "0.96rem", fontWeight: 900, color: "var(--teal-600)" }}>
+                Zəif sözləri təkrarla
+              </div>
+              <div style={{ fontSize: "0.8rem", fontWeight: 700, color: "var(--ink-secondary)" }}>
+                {weakLexemeIds.length > 0
+                  ? `${weakLexemeIds.length} söz SM-2 təkrarı gözləyir`
+                  : "Ağıllı SM-2 aralığı ilə sürətli məşq (+15 XP)"}
+              </div>
+            </div>
+          </div>
+
+          <span
+            style={{
+              padding: "5px 10px",
+              borderRadius: 999,
+              backgroundColor: "var(--teal-500)",
+              color: "#fff",
+              fontSize: "0.76rem",
+              fontWeight: 900,
+              flexShrink: 0,
+            }}
+          >
+            Başla
+          </span>
+        </Link>
+
+        {/* 3 Units Skill Path */}
+        <h1 style={{ fontSize: "1.12rem", fontWeight: 900, marginBottom: -6 }}>
+          Tədris Xəritəsi (Bölmə 1–3)
+        </h1>
+
+        {UNITS.map((unit) => (
+          <section key={unit.id} style={{ display: "flex", flexDirection: "column" }}>
+            {/* Unit Banner */}
+            <div className={`unit-banner ${unit.theme}`}>
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "flex-start",
+                  justifyContent: "space-between",
+                  gap: 10,
+                }}
+              >
+                <div>
+                  <div
+                    style={{
+                      fontSize: "0.76rem",
+                      fontWeight: 900,
+                      textTransform: "uppercase",
+                      letterSpacing: "0.05em",
+                      opacity: 0.9,
+                    }}
+                  >
+                    Bölmə {unit.number} • {unit.titleEn}
+                  </div>
+                  <h2 style={{ fontSize: "1.3rem", fontWeight: 900, lineHeight: 1.2 }}>
+                    {unit.titleAz}
+                  </h2>
+                </div>
+
+                <button
+                  type="button"
+                  id={`grammar-tip-unit-${unit.number}-btn`}
+                  onClick={() => {
+                    playTapSfx(soundEnabled);
+                    setActiveTip({
+                      tip: unit.grammarTip,
+                      unitNumber: unit.number,
+                    });
+                  }}
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 6,
+                    padding: "8px 12px",
+                    borderRadius: 12,
+                    border: "2px solid rgba(255,255,255,0.45)",
+                    backgroundColor: "rgba(255,255,255,0.16)",
+                    color: "#ffffff",
+                    fontSize: "0.8rem",
+                    fontWeight: 800,
+                    cursor: "pointer",
+                    flexShrink: 0,
+                  }}
+                >
+                  <BookOpen size={15} />
+                  Qrammatika İpucu
+                </button>
+              </div>
+
+              <p style={{ fontSize: "0.86rem", fontWeight: 600, opacity: 0.94 }}>
+                {unit.descriptionAz}
+              </p>
+            </div>
+
+            {/* 5 Lesson Nodes */}
+            <div className="lesson-path-list">
+              {unit.lessons.map((lesson, idx) => {
+                const record = completedLessons[lesson.id];
+                const isCompleted = Boolean(record);
+                const unlocked = isLessonUnlocked(
+                  lesson.id,
+                  completedIds,
+                  unlockedUnit
+                );
+                const isCurrent = lesson.id === nextActiveLessonId;
+                const offsetX = NODE_OFFSETS[idx % NODE_OFFSETS.length];
+
+                return (
+                  <div
+                    key={lesson.id}
+                    className="lesson-node-wrapper"
+                    style={{
+                      transform: `translateX(${offsetX}px)`,
+                      position: "relative",
+                    }}
+                  >
+                    {isCurrent && (
+                      <div
+                        style={{
+                          padding: "4px 12px",
+                          borderRadius: 999,
+                          backgroundColor: "var(--bg-card)",
+                          border: "2px solid var(--amber-500)",
+                          color: "var(--amber-600)",
+                          fontSize: "0.75rem",
+                          fontWeight: 900,
+                          marginBottom: 4,
+                          boxShadow: "0 3px 0 var(--border-card)",
+                        }}
+                      >
+                        BAŞLA
+                      </div>
+                    )}
+
+                    <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                      <button
+                        type="button"
+                        id={`lesson-node-${lesson.id}`}
+                        disabled={!unlocked}
+                        onClick={() => {
+                          playTapSfx(soundEnabled);
+                          router.push(`/lesson/${lesson.id}`);
+                        }}
+                        className={`lesson-node-btn ${
+                          isCompleted
+                            ? "completed"
+                            : unlocked
+                            ? `unlocked ${unit.theme}`
+                            : "locked"
+                        } ${isCurrent ? "current-pulse" : ""}`}
+                        aria-label={`Dərs ${lesson.id}: ${lesson.titleAz}`}
+                      >
+                        {isCompleted ? (
+                          <Check size={32} strokeWidth={3} />
+                        ) : !unlocked ? (
+                          <Lock size={26} />
+                        ) : lesson.isReview ? (
+                          <Crown size={30} />
+                        ) : (
+                          <Star size={30} fill="currentColor" />
+                        )}
+                      </button>
+
+                      {isCurrent && <BulbulMascot pose="idle" size={64} />}
+                    </div>
+
+                    <div style={{ textAlign: "center", maxWidth: 190, marginTop: 2 }}>
+                      <div
+                        style={{
+                          fontSize: "0.88rem",
+                          fontWeight: 900,
+                          color: unlocked
+                            ? "var(--ink-primary)"
+                            : "var(--ink-muted)",
+                        }}
+                      >
+                        {lesson.id.replace("-", ".")} {lesson.titleAz}
+                      </div>
+                      {record && (
+                        <div
+                          style={{
+                            fontSize: "0.73rem",
+                            fontWeight: 800,
+                            color: "var(--amber-600)",
+                          }}
+                        >
+                          ✓ {record.bestAccuracy}% dəqiqlik
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        ))}
+      </main>
+
+      <BottomNav />
+
+      <GrammarTipDrawer
+        tip={activeTip?.tip ?? null}
+        unitNumber={activeTip?.unitNumber}
+        onClose={() => setActiveTip(null)}
+      />
+
+      <StreakShareModal
+        isOpen={shareOpen}
+        onClose={() => setShareOpen(false)}
+        stats={{
+          streakDays: currentStreak,
+          totalXp,
+          completedLessonsCount: completedIds.length,
+        }}
+      />
+    </>
+  );
+}

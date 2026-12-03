@@ -1,0 +1,100 @@
+{
+  "titleAz": "Səviyyəni Yoxla",
+  "subtitleAz": "8 qısa sualla hansı bölmədən başlayacağını müəyyən edək!",
+  "questions": [
+    {
+      "id": "pl-1",
+      "difficultyUnit": 1,
+      "promptAz": "«Sabahın xeyir!» ifadəsinin İngiliscə tərcüməsi hansıdır?",
+      "sentenceContext": "___, Leyla!",
+      "audioText": "Good morning, Leyla!",
+      "options": ["Good morning", "Goodbye", "Thank you", "Please"],
+      "correctAnswer": "Good morning",
+      "explanationAz": "«Good morning» — «Sabahın xeyir» deməkdir."
+    },
+    {
+      "id": "pl-2",
+      "difficultyUnit": 1,
+      "promptAz": "Boşluğu doldurun: «O, həkimdir» (Leyla haqqında — qadın)",
+      "sentenceContext": "She ___ a doctor.",
+      "contextHintAz": "Leyla haqqında (qadın)",
+      "audioText": "She is a doctor.",
+      "options": ["is", "am", "are", "be"],
+      "correctAnswer": "is",
+      "explanationAz": "İngiliscədə «he / she / it» ilə mütləq «is» xəbər bağlayıcısı işlənir («She doctor» demək olmaz!)."
+    },
+    {
+      "id": "pl-3",
+      "difficultyUnit": 1,
+      "promptAz": "Murad haqqında danışırıq: «O, Bakıdandır.» Hansı cümlə doğrudur?",
+      "sentenceContext": "Murad -> ___",
+      "contextHintAz": "Murad (kişi)",
+      "audioText": "He is from Baku.",
+      "options": [
+        "He is from Baku.",
+        "She is from Baku.",
+        "It from Baku.",
+        "He are from Baku."
+      ],
+      "correctAnswer": "He is from Baku.",
+      "explanationAz": "Kişi cinsində «o» üçün «he», xəbər üçün «is», «-dan/-dən» üçün isə «from» işlənir."
+    },
+    {
+      "id": "pl-4",
+      "difficultyUnit": 2,
+      "promptAz": "«Mən alma yeyirəm» cümləsini düzgün söz sırası (SVO) və artiklla seçin:",
+      "sentenceContext": "Mən alma yeyirəm.",
+      "audioText": "I eat an apple.",
+      "options": [
+        "I eat an apple.",
+        "I an apple eat.",
+        "I eat a apple.",
+        "I am eat apple."
+      ],
+      "correctAnswer": "I eat an apple.",
+      "explanationAz": "İngiliscədə fel («eat») mübtədadan («I») dərhal sonra gəlir və saitlə başlayan «apple» qarşısında «an» işlənir."
+    },
+    {
+      "id": "pl-5",
+      "difficultyUnit": 2,
+      "promptAz": "«Mən almanı yeyirəm» (konkret həmin almanı) necə deyilir?",
+      "sentenceContext": "I eat ___ apple.",
+      "audioText": "I eat the apple.",
+      "options": ["the", "a", "an", "to"],
+      "correctAnswer": "the",
+      "explanationAz": "Azərbaycancadakı müəyyən təsirlik şəkilçisi («alma-nı») İngiliscədə «the» müəyyənlik artiklı ilə ifadə olunur."
+    },
+    {
+      "id": "pl-6",
+      "difficultyUnit": 2,
+      "promptAz": "Sual cümləsini tamamlayın: «O (qadın) ingiliscə danışır?»",
+      "sentenceContext": "___ she speak English?",
+      "contextHintAz": "qadın haqqında",
+      "audioText": "Does she speak English?",
+      "options": ["Does", "Do", "Is", "Are"],
+      "correctAnswer": "Does",
+      "explanationAz": "Hərəkət felləri («speak») ilə «he / she / it» üçün sualda «Does» köməkçi feli işlənir."
+    },
+    {
+      "id": "pl-7",
+      "difficultyUnit": 3,
+      "promptAz": "Kamran öz bacısından danışır: «Onun bacısı müəllimdir.»",
+      "sentenceContext": "___ sister is a teacher.",
+      "contextHintAz": "Kamranın bacısı (sahib kişidir)",
+      "audioText": "His sister is a teacher.",
+      "options": ["His", "Her", "My", "He"],
+      "correctAnswer": "His",
+      "explanationAz": "İngiliscədə «his / her» əşyanın yox, sahib olan şəxsin cinsinə görə seçilir! Kamran kişi olduğu üçün «His sister» deyilir."
+    },
+    {
+      "id": "pl-8",
+      "difficultyUnit": 3,
+      "promptAz": "Məkan sözönünü seçin: «Mən hazırda evdəyəm.»",
+      "sentenceContext": "I am ___ home.",
+      "audioText": "I am at home.",
+      "options": ["at", "on", "to", "from"],
+      "correctAnswer": "at",
+      "explanationAz": "«Evdəyəm / işdəyəm» deyərkən sabit ifadə kimi «at home» və «at work» işlənir."
+    }
+  ]
+}
