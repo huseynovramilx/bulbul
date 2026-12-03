@@ -1,12 +1,16 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import {
+  ArrowLeft,
   Check,
+  Compass,
   Flag,
   Flame,
+  Lock,
   RotateCcw,
   Share2,
   Sparkles,
@@ -17,6 +21,11 @@ import {
   Zap,
 } from "lucide-react";
 import type { Exercise } from "@/lib/schema";
+import { isLessonUnlocked } from "@/lib/curriculum";
+import {
+  formatHelperTokenForInput,
+  resolveLexemeIdsForPairs,
+} from "@/lib/lessonHelpers";
 import { gradeAnswer, type GradeResult } from "@/lib/grader";
 import {
   playCorrectSfx,
@@ -74,15 +83,27 @@ export function LessonPlayer({
   exercises,
 }: LessonPlayerProps) {
   const router = useRouter();
+  const hasHydrated = useLearnerStore((s) => s.hasHydrated);
+  const completedLessons = useLearnerStore((s) => s.completedLessons);
+  const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const toggleSound = useLearnerStore((s) => s.toggleSound);
   const recordExerciseReview = useLearnerStore((s) => s.recordExerciseReview);
   const completeLessonSession = useLearnerStore((s) => s.completeLessonSession);
   const addContentReport = useLearnerStore((s) => s.addContentReport);
-  const completedLessonsCount = useLearnerStore(
-    (s) => Object.keys(s.completedLessons).length
-  );
   const totalXpInStore = useLearnerStore((s) => s.totalXp);
+
+  const completedIds = useMemo(
+    () => Object.keys(completedLessons),
+    [completedLessons]
+  );
+  const completedLessonsCount = completedIds.length;
+
+  const isLockedRoute = useMemo(() => {
+    if (lessonId === "practice") return false;
+    if (!hasHydrated) return false;
+    return !isLessonUnlocked(lessonId, completedIds, unlockedUnit);
+  }, [lessonId, hasHydrated, completedIds, unlockedUnit]);
 
   const initialCount = exercises.length;
 
@@ -107,11 +128,13 @@ export function LessonPlayer({
   const [selectedAzPairId, setSelectedAzPairId] = useState<string | null>(null);
   const [selectedEnPairId, setSelectedEnPairId] = useState<string | null>(null);
   const [matchedPairIds, setMatchedPairIds] = useState<string[]>([]);
+  const [mismatchedPairIds, setMismatchedPairIds] = useState<string[]>([]);
   const [wrongFlashPair, setWrongFlashPair] = useState<{
     azId: string;
     enId: string;
   } | null>(null);
   const [pairMistakes, setPairMistakes] = useState(0);
+  const wrongFlashTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const [feedback, setFeedback] = useState<{
     isCorrect: boolean;
@@ -164,9 +187,20 @@ export function LessonPlayer({
     return deterministicShuffle(currentEx.pairs, `${currentItem.itemKey}_en`);
   }, [currentEx, currentItem]);
 
-  // Auto-play English audio when entering a new exercise
+  // Clean up flash timer on unmount
   useEffect(() => {
-    if (!currentEx) return;
+    return () => {
+      if (wrongFlashTimerRef.current) {
+        clearTimeout(wrongFlashTimerRef.current);
+      }
+    };
+  }, []);
+
+  // Auto-play English audio when entering a new unlocked exercise
+  useEffect(() => {
+    if (!currentEx || (lessonId !== "practice" && !hasHydrated) || isLockedRoute) {
+      return;
+    }
 
     if (
       currentEx.type === "multiple_choice_intro" ||
@@ -179,7 +213,7 @@ export function LessonPlayer({
     ) {
       playEnglishAudio(currentEx.audioText);
     }
-  }, [currentItem?.itemKey, currentEx]);
+  }, [currentItem?.itemKey, currentEx, lessonId, hasHydrated, isLockedRoute]);
 
   const handlePairSelect = (
     side: "az" | "en",
@@ -195,6 +229,15 @@ export function LessonPlayer({
       return;
     }
 
+    // Cancel any active wrong-flash highlight immediately so new clicks never lag or get wiped (Bug #10)
+    if (wrongFlashTimerRef.current) {
+      clearTimeout(wrongFlashTimerRef.current);
+      wrongFlashTimerRef.current = null;
+    }
+    if (wrongFlashPair) {
+      setWrongFlashPair(null);
+    }
+
     playTapSfx(soundEnabled);
     if (side === "en" && audioText) {
       playEnglishAudio(audioText);
@@ -203,29 +246,33 @@ export function LessonPlayer({
     const nextAz = side === "az" ? pairId : selectedAzPairId;
     const nextEn = side === "en" ? pairId : selectedEnPairId;
 
-    if (side === "az") setSelectedAzPairId(pairId);
-    if (side === "en") setSelectedEnPairId(pairId);
+    if (!nextAz || !nextEn) {
+      if (side === "az") setSelectedAzPairId(pairId);
+      if (side === "en") setSelectedEnPairId(pairId);
+      return;
+    }
 
-    if (nextAz && nextEn) {
-      if (nextAz === nextEn) {
-        const updatedMatched = [...matchedPairIds, nextAz];
-        setMatchedPairIds(updatedMatched);
-        setSelectedAzPairId(null);
-        setSelectedEnPairId(null);
+    // Both sides selected — clear active selection synchronously!
+    setSelectedAzPairId(null);
+    setSelectedEnPairId(null);
 
-        if (updatedMatched.length === currentEx.pairs.length) {
+    if (nextAz === nextEn) {
+      const updatedMatched = [...matchedPairIds, nextAz];
+      setMatchedPairIds(updatedMatched);
+
+      if (updatedMatched.length === currentEx.pairs.length) {
+        if (pairMistakes === 0) {
           playCorrectSfx(soundEnabled);
           const nextCombo = combo + 1;
           setCombo(nextCombo);
           setMaxCombo((m) => Math.max(m, nextCombo));
           setSolvedCount((c) => c + 1);
-          if (!currentItem?.isRetry && pairMistakes === 0) {
+          if (!currentItem?.isRetry) {
             setFirstTryCorrectCount((c) => c + 1);
           }
           recordExerciseReview(currentEx.lexemeIds, {
             isCorrect: true,
             isRetry: currentItem?.isRetry,
-            hasImperfection: pairMistakes >= 2,
           });
           setFeedback({
             isCorrect: true,
@@ -233,17 +280,41 @@ export function LessonPlayer({
             canonicalAnswer: "5 / 5 cütlük",
             explanationAz: currentEx.explanationAz,
           });
+        } else {
+          // Mistakes occurred during match_pairs: mark missed lexemes weak & re-queue (Bug #8)!
+          const failedLexemes = resolveLexemeIdsForPairs(
+            currentEx,
+            new Set(mismatchedPairIds)
+          );
+          recordExerciseReview(failedLexemes, { isCorrect: false });
+          setQueue((prev) => [
+            ...prev,
+            {
+              itemKey: `${currentEx.id}_retry_${prev.length}`,
+              exercise: currentEx,
+              isRetry: true,
+            },
+          ]);
+          setFeedback({
+            isCorrect: false,
+            userAnswer: `${pairMistakes} xəta ilə tamamlandı`,
+            canonicalAnswer: "Bütün 5 cütlüyü səhvsiz birləşdirin",
+            explanationAz: `${pairMistakes} yanlış cəhd oldu — dərsin sonunda bu cütlükləri yenidən təkrar edəcəyik!`,
+          });
         }
-      } else {
-        playMistakeSfx(soundEnabled);
-        setPairMistakes((m) => m + 1);
-        setWrongFlashPair({ azId: nextAz, enId: nextEn });
-        setTimeout(() => {
-          setWrongFlashPair(null);
-          setSelectedAzPairId(null);
-          setSelectedEnPairId(null);
-        }, 420);
       }
+    } else {
+      playMistakeSfx(soundEnabled);
+      setCombo(0);
+      setPairMistakes((m) => m + 1);
+      setMismatchedPairIds((prev) =>
+        Array.from(new Set([...prev, nextAz, nextEn]))
+      );
+      setWrongFlashPair({ azId: nextAz, enId: nextEn });
+      wrongFlashTimerRef.current = setTimeout(() => {
+        setWrongFlashPair(null);
+        wrongFlashTimerRef.current = null;
+      }, 360);
     }
   };
 
@@ -357,12 +428,17 @@ export function LessonPlayer({
 
   const handleContinue = () => {
     if (cursor + 1 < queue.length) {
+      if (wrongFlashTimerRef.current) {
+        clearTimeout(wrongFlashTimerRef.current);
+        wrongFlashTimerRef.current = null;
+      }
       setSelectedOption(null);
       setSelectedTileIndices([]);
       setTypedText("");
       setSelectedAzPairId(null);
       setSelectedEnPairId(null);
       setMatchedPairIds([]);
+      setMismatchedPairIds([]);
       setWrongFlashPair(null);
       setPairMistakes(0);
       setFeedback(null);
@@ -392,6 +468,7 @@ export function LessonPlayer({
     syncGuestToAccount(useLearnerStore.getState()).then((syncRes) => {
       if (syncRes.synced && syncRes.merged) {
         useLearnerStore.getState().applyMergedSnapshot(syncRes.merged);
+        useLearnerStore.getState().reconcileStreakForDate();
       }
     });
 
@@ -404,25 +481,34 @@ export function LessonPlayer({
     });
   };
 
-  const handleInsertAzChar = (ch: string) => {
+  /**
+   * Inserts either a single Azerbaijani diacritic letter or an English contraction helper chip,
+   * capitalizing ONLY the first character when at index 0 (fixes Bug #9: I'm -> I'm, don't -> Don't).
+   */
+  const handleInsertHelperToken = (
+    rawToken: string,
+    mode: "az_char" | "en_chip"
+  ) => {
     playTapSfx(soundEnabled);
     const el = inputRef.current;
-    if (!el) {
-      setTypedText((prev) => prev + ch);
-      return;
-    }
-    const start = el.selectionStart ?? typedText.length;
-    const end = el.selectionEnd ?? typedText.length;
-    const charToInsert =
-      start === 0 && typedText.length === 0 ? ch.toLocaleUpperCase("az") : ch;
-    const nextVal =
-      typedText.slice(0, start) + charToInsert + typedText.slice(end);
-    setTypedText(nextVal);
-    requestAnimationFrame(() => {
-      el.focus();
-      const nextPos = start + charToInsert.length;
-      el.setSelectionRange(nextPos, nextPos);
+    const start = el?.selectionStart ?? typedText.length;
+    const end = el?.selectionEnd ?? typedText.length;
+
+    const { nextValue, nextCursorPos } = formatHelperTokenForInput({
+      rawToken,
+      mode,
+      currentValue: typedText,
+      selectionStart: start,
+      selectionEnd: end,
     });
+    setTypedText(nextValue);
+
+    if (el) {
+      requestAnimationFrame(() => {
+        el.focus();
+        el.setSelectionRange(nextCursorPos, nextCursorPos);
+      });
+    }
   };
 
   const handleReportIssue = () => {
@@ -436,6 +522,103 @@ export function LessonPlayer({
     pushContentReportToSupabase(report);
     setFeedback({ ...feedback, reported: true });
   };
+
+  // Wait for IndexedDB hydration on curriculum lessons before checking lock status
+  if (lessonId !== "practice" && !hasHydrated) {
+    return (
+      <main
+        style={{
+          flex: 1,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          padding: 24,
+          color: "var(--ink-secondary)",
+          fontWeight: 800,
+        }}
+      >
+        Dərs yüklənir...
+      </main>
+    );
+  }
+
+  // Direct-URL guard for locked lessons (Bug #5)
+  if (isLockedRoute && !completionSummary) {
+    return (
+      <main
+        style={{
+          flex: 1,
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          padding: "28px 20px",
+          textAlign: "center",
+          gap: 14,
+        }}
+      >
+        <BulbulMascot pose="grammar-tip" size={132} />
+        <span
+          style={{
+            display: "inline-flex",
+            alignItems: "center",
+            gap: 6,
+            padding: "5px 12px",
+            borderRadius: 999,
+            backgroundColor: "var(--bg-subtle)",
+            color: "var(--ink-secondary)",
+            fontSize: "0.82rem",
+            fontWeight: 900,
+          }}
+        >
+          <Lock size={14} /> Dərs {lessonId.replace("-", ".")} kilidlidir
+        </span>
+
+        <h1 style={{ fontSize: "1.45rem", fontWeight: 900, lineHeight: 1.25 }}>
+          Bu dərs hələ açılmayıb
+        </h1>
+
+        <p
+          style={{
+            color: "var(--ink-secondary)",
+            fontWeight: 600,
+            fontSize: "0.94rem",
+            maxWidth: 360,
+          }}
+        >
+          Dərsləri ardıcıllıqla tamamladıqca yeni dərslər açılır. Əgər bu
+          mövzunu artıq bilirsənsə, 8 suallıq səviyyə yoxlamasından keçərək
+          bölməni dərhal aça bilərsən!
+        </p>
+
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: 10,
+            width: "100%",
+            marginTop: 8,
+          }}
+        >
+          <Link
+            href="/learn"
+            id="locked-back-to-learn-btn"
+            className="btn btn-primary"
+          >
+            <ArrowLeft size={18} /> Tədris yoluna qayıt
+          </Link>
+
+          <Link
+            href="/placement"
+            id="locked-go-placement-btn"
+            className="btn btn-secondary"
+          >
+            <Compass size={18} color="var(--saffron-500)" /> Səviyyəni yoxla
+          </Link>
+        </div>
+      </main>
+    );
+  }
 
   // Celebration Screen
   if (completionSummary) {
@@ -654,7 +837,7 @@ export function LessonPlayer({
         minHeight: "100dvh",
       }}
     >
-      {/* Top Lesson Progress Header (Caspian Sapphire bar + step counter) */}
+      {/* Top Lesson Progress Header */}
       <header
         style={{
           padding: "14px 16px 10px",
@@ -684,7 +867,6 @@ export function LessonPlayer({
           <X size={19} color="var(--ink-secondary)" />
         </button>
 
-        {/* Caspian Progress Bar */}
         <div
           style={{
             flex: 1,
@@ -1244,7 +1426,7 @@ export function LessonPlayer({
                           key={`az-${p.id}`}
                           type="button"
                           id={`pair-az-${p.id}`}
-                          disabled={isMatched}
+                          disabled={isMatched || Boolean(feedback)}
                           className={`option-card ${cls}`}
                           style={{
                             justifyContent: "center",
@@ -1284,7 +1466,7 @@ export function LessonPlayer({
                           key={`en-${p.id}`}
                           type="button"
                           id={`pair-en-${p.id}`}
-                          disabled={isMatched}
+                          disabled={isMatched || Boolean(feedback)}
                           className={`option-card ${cls}`}
                           style={{
                             justifyContent: "center",
@@ -1495,7 +1677,9 @@ export function LessonPlayer({
                             id={`az-chip-${ch}`}
                             disabled={Boolean(feedback)}
                             className="az-char-chip"
-                            onClick={() => handleInsertAzChar(ch)}
+                            onClick={() =>
+                              handleInsertHelperToken(ch, "az_char")
+                            }
                           >
                             {ch}
                           </button>
@@ -1510,19 +1694,12 @@ export function LessonPlayer({
                         <button
                           key={token}
                           type="button"
+                          id={`en-chip-${token.replace("'", "") || "apostrophe"}`}
                           disabled={Boolean(feedback)}
                           className="az-char-chip"
                           style={{ fontSize: "0.88rem", paddingInline: 12 }}
                           onClick={() =>
-                            handleInsertAzChar(
-                              token === "'"
-                                ? "'"
-                                : `${
-                                    typedText && !typedText.endsWith(" ")
-                                      ? " "
-                                      : ""
-                                  }${token}`
-                            )
+                            handleInsertHelperToken(token, "en_chip")
                           }
                         >
                           {token}
@@ -1603,7 +1780,7 @@ export function LessonPlayer({
                 </strong>
               </div>
 
-              {!feedback.isCorrect && (
+              {!feedback.isCorrect && currentEx.type !== "match_pairs" && (
                 <button
                   type="button"
                   id="report-answer-btn"

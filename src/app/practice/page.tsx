@@ -1,25 +1,176 @@
 "use client";
 
-import { useMemo } from "react";
-import { buildSrsPracticeExercises } from "@/lib/curriculum";
+import { useState } from "react";
+import Link from "next/link";
+import { ArrowLeft, RefreshCw } from "lucide-react";
+import {
+  buildGeneralReviewExercises,
+  buildSrsPracticeExercises,
+} from "@/lib/curriculum";
+import type { Exercise } from "@/lib/schema";
 import { selectWeakLexemeIds } from "@/lib/srs";
 import { useLearnerStore } from "@/lib/store";
 import { LessonPlayer } from "@/components/LessonPlayer";
+import { BulbulMascot } from "@/components/BulbulMascot";
+import { BottomNav } from "@/components/BottomNav";
 
-export default function PracticePage() {
-  const srs = useLearnerStore((s) => s.srs);
+function HydratedPracticeSession() {
+  // Snapshot weak exercises once on mount (after IndexedDB hydration is guaranteed)
+  // so mid-session SRS updates do not mutate the active exercise list.
+  const [initialWeakExercises] = useState<Exercise[]>(() => {
+    const state = useLearnerStore.getState();
+    const weakIds = selectWeakLexemeIds(state.srs, new Date(), 10);
+    return buildSrsPracticeExercises(weakIds, {
+      completedLessons: Object.keys(state.completedLessons),
+      unlockedUnit: state.unlockedUnit,
+      maxCount: 8,
+    });
+  });
 
-  const practiceExercises = useMemo(() => {
-    const weakIds = selectWeakLexemeIds(srs, new Date(), 10);
-    return buildSrsPracticeExercises(weakIds);
-  }, [srs]);
+  const [generalExercises, setGeneralExercises] = useState<Exercise[] | null>(
+    null
+  );
+
+  if (initialWeakExercises.length > 0) {
+    return (
+      <LessonPlayer
+        key="weak-srs-session"
+        lessonId="practice"
+        titleAz="Zəif Sözlərin Təkrarı (SM-2)"
+        xpReward={15}
+        exercises={initialWeakExercises}
+      />
+    );
+  }
+
+  if (generalExercises && generalExercises.length > 0) {
+    return (
+      <LessonPlayer
+        key="general-review-session"
+        lessonId="practice"
+        titleAz="Ümumi Təkrar Məşqi"
+        xpReward={10}
+        exercises={generalExercises}
+      />
+    );
+  }
+
+  const handleStartGeneralReview = () => {
+    const state = useLearnerStore.getState();
+    const mixed = buildGeneralReviewExercises({
+      completedLessons: Object.keys(state.completedLessons),
+      unlockedUnit: state.unlockedUnit,
+      seed: `review-${Date.now()}`,
+      maxCount: 8,
+    });
+    setGeneralExercises(mixed);
+  };
 
   return (
-    <LessonPlayer
-      lessonId="practice"
-      titleAz="Zəif Sözlərin Təkrarı (SM-2)"
-      xpReward={15}
-      exercises={practiceExercises}
-    />
+    <>
+      <header className="top-stats-bar">
+        <h1 style={{ fontSize: "1.14rem", fontWeight: 900 }}>
+          🏋️ SM-2 Söz Təkrarı
+        </h1>
+      </header>
+
+      <main
+        style={{
+          flex: 1,
+          padding: "28px 20px 26px",
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          textAlign: "center",
+          gap: 14,
+        }}
+      >
+        <BulbulMascot pose="celebrating" size={142} />
+        <span
+          style={{
+            padding: "4px 12px",
+            borderRadius: 999,
+            backgroundColor: "var(--brand-100)",
+            color: "var(--brand-600)",
+            fontSize: "0.82rem",
+            fontWeight: 900,
+          }}
+        >
+          ✓ Hazırda zəif söz yoxdur!
+        </span>
+
+        <h2 style={{ fontSize: "1.45rem", fontWeight: 900, lineHeight: 1.25 }}>
+          Bütün sözlərin möhkəmdir!
+        </h2>
+
+        <p
+          style={{
+            fontSize: "0.94rem",
+            color: "var(--ink-secondary)",
+            fontWeight: 600,
+            maxWidth: 360,
+          }}
+        >
+          SM-2 təkrar cədvəlinə görə hazırda təcili təkrar gözləyən zəif sözün
+          yoxdur. İstəsən ümumi qarışıq məşq edə və ya yeni dərsə keçə bilərsən.
+        </p>
+
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: 10,
+            width: "100%",
+            marginTop: 8,
+          }}
+        >
+          <button
+            type="button"
+            id="start-general-review-btn"
+            className="btn btn-primary"
+            onClick={handleStartGeneralReview}
+          >
+            <RefreshCw size={18} />
+            Ümumi təkrar məşqi başlat (+10 XP)
+          </button>
+
+          <Link
+            href="/learn"
+            id="practice-back-to-learn-btn"
+            className="btn btn-secondary"
+          >
+            <ArrowLeft size={18} />
+            Tədris yoluna qayıt
+          </Link>
+        </div>
+      </main>
+
+      <BottomNav />
+    </>
   );
+}
+
+export default function PracticePage() {
+  const hasHydrated = useLearnerStore((s) => s.hasHydrated);
+
+  if (!hasHydrated) {
+    return (
+      <main
+        style={{
+          flex: 1,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          padding: 24,
+          color: "var(--ink-secondary)",
+          fontWeight: 800,
+        }}
+      >
+        Yaddaş yüklənir...
+      </main>
+    );
+  }
+
+  return <HydratedPracticeSession />;
 }

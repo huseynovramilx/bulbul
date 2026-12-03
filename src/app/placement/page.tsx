@@ -18,15 +18,20 @@ import { BulbulMascot } from "@/components/BulbulMascot";
 export default function PlacementPage() {
   const router = useRouter();
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
-  const setUnlockedUnit = useLearnerStore((s) => s.setUnlockedUnit);
-  const completeLessonSession = useLearnerStore((s) => s.completeLessonSession);
+  const completePlacementCheck = useLearnerStore(
+    (s) => s.completePlacementCheck
+  );
 
   const questions = PLACEMENT_TEST.questions;
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
   const [checked, setChecked] = useState(false);
   const [correctCount, setCorrectCount] = useState(0);
-  const [finishedUnit, setFinishedUnit] = useState<1 | 2 | 3 | null>(null);
+  const [finishedResult, setFinishedResult] = useState<{
+    unit: 1 | 2 | 3;
+    rewarded: boolean;
+    earnedXp: number;
+  } | null>(null);
 
   const q = questions[index];
 
@@ -53,27 +58,31 @@ export default function PlacementPage() {
 
     const unlocked: 1 | 2 | 3 =
       correctCount >= 7 ? 3 : correctCount >= 4 ? 2 : 1;
-    setUnlockedUnit(unlocked);
     const bonusXp = unlocked === 3 ? 40 : unlocked === 2 ? 25 : 15;
-    completeLessonSession({
-      lessonId: "practice",
-      baseXp: bonusXp,
-      comboBonusXp: 0,
+    const rewardRes = completePlacementCheck({
+      unlockedUnit: unlocked,
+      bonusXp,
       accuracy: Math.round((correctCount / questions.length) * 100),
     });
+
     playFanfareSfx(soundEnabled);
     trackEvent("placement_completed", {
       correctCount,
       unlockedUnit: unlocked,
+      rewarded: rewardRes.rewarded,
     });
-    setFinishedUnit(unlocked);
+    setFinishedResult({
+      unit: unlocked,
+      rewarded: rewardRes.rewarded,
+      earnedXp: rewardRes.earnedXp,
+    });
   };
 
-  if (finishedUnit) {
+  if (finishedResult) {
     const unitName =
-      finishedUnit === 3
+      finishedResult.unit === 3
         ? "Bölmə 3 — Ətrafımız və Ailə"
-        : finishedUnit === 2
+        : finishedResult.unit === 2
         ? "Bölmə 2 — Gündəlik Həyat"
         : "Bölmə 1 — İlk Addımlar";
 
@@ -115,10 +124,29 @@ export default function PlacementPage() {
           </h1>
 
           <p style={{ color: "var(--ink-secondary)", fontWeight: 600 }}>
-            {finishedUnit === 1
+            {finishedResult.unit === 1
               ? "Ən möhkəm təməldən — Dərs 1.1-dən başlayaraq addım-addım irəliləyək!"
-              : `Əvvəlki bölmələr də açıqdır! İstəsən birbaşa ${finishedUnit}-ci Bölmədən başlaya bilərsən.`}
+              : `Əvvəlki bölmələr də açıqdır! İstəsən birbaşa ${finishedResult.unit}-ci Bölmədən başlaya bilərsən.`}
           </p>
+
+          <div
+            className="card"
+            style={{
+              padding: "10px 16px",
+              backgroundColor: finishedResult.rewarded
+                ? "var(--saffron-50)"
+                : "var(--bg-subtle)",
+              fontSize: "0.86rem",
+              fontWeight: 800,
+              color: finishedResult.rewarded
+                ? "var(--saffron-600)"
+                : "var(--ink-secondary)",
+            }}
+          >
+            {finishedResult.rewarded
+              ? `⚡ İlk səviyyə sınağı mükafatı: +${finishedResult.earnedXp} XP`
+              : "✓ Səviyyəniz yeniləndi (ilk sınaq mükafatı artıq alınıb)"}
+          </div>
         </div>
 
         <button

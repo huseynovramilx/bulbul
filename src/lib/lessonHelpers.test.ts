@@ -1,0 +1,58 @@
+import { describe, expect, it } from "vitest";
+import {
+  formatHelperTokenForInput,
+  resolveLexemeIdsForPairs,
+} from "./lessonHelpers";
+import { getLessonById } from "./curriculum";
+import type { MatchPairsExercise } from "./schema";
+
+describe("Lesson Helpers: Chip Casing & Match-Pairs SRS Mapping", () => {
+  it("inserts I'm, don't, and doesn't with proper casing instead of I'M / DON'T (Bug #9)", () => {
+    const imStart = formatHelperTokenForInput({
+      rawToken: "I'm",
+      mode: "en_chip",
+      currentValue: "",
+      selectionStart: 0,
+      selectionEnd: 0,
+    });
+    expect(imStart.nextValue).toBe("I'm");
+
+    const dontStart = formatHelperTokenForInput({
+      rawToken: "don't",
+      mode: "en_chip",
+      currentValue: "",
+      selectionStart: 0,
+      selectionEnd: 0,
+    });
+    expect(dontStart.nextValue).toBe("Don't");
+
+    const dontMid = formatHelperTokenForInput({
+      rawToken: "don't",
+      mode: "en_chip",
+      currentValue: "I",
+      selectionStart: 1,
+      selectionEnd: 1,
+    });
+    expect(dontMid.nextValue).toBe("I don't");
+
+    const azSchwaStart = formatHelperTokenForInput({
+      rawToken: "ə",
+      mode: "az_char",
+      currentValue: "",
+      selectionStart: 0,
+      selectionEnd: 0,
+    });
+    expect(azSchwaStart.nextValue).toBe("Ə");
+  });
+
+  it("maps mismatched pairs in match_pairs to their exact lexemeIds (Bug #8)", () => {
+    const lesson1 = getLessonById("1-1")!;
+    const matchEx = lesson1.exercises.find(
+      (e) => e.type === "match_pairs"
+    ) as MatchPairsExercise;
+
+    // Pair p1 = salam/hello, p4 = bəli/yes
+    const failed = resolveLexemeIdsForPairs(matchEx, new Set(["p1", "p4"]));
+    expect(failed).toEqual(["lex_hello", "lex_yes"]);
+  });
+});

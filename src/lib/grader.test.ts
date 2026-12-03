@@ -95,6 +95,23 @@ describe("Smart Answer Grader (grader.ts)", () => {
       expect(match.missedDiacritics).toEqual(["ə", "ş", "ü"]);
     });
 
+    it("accepts uppercase ASCII I in all-caps or capitalized Azerbaijani answers (Bug #3)", () => {
+      const allCaps = gradeAnswer("TESHEKKUR EDIREM", "Təşəkkür edirəm", {
+        targetLanguage: "az",
+      });
+      expect(allCaps.isCorrect).toBe(true);
+      expect(allCaps.diacriticReminder).toBe(true);
+      expect(allCaps.hasTypo).toBe(false);
+
+      const capIki = gradeAnswer("Iki", "İki", { targetLanguage: "az" });
+      expect(capIki.isCorrect).toBe(true);
+      expect(capIki.diacriticReminder).toBe(true);
+
+      const capIt = gradeAnswer("It", "İt", { targetLanguage: "az" });
+      expect(capIt.isCorrect).toBe(true);
+      expect(capIt.diacriticReminder).toBe(true);
+    });
+
     it("does NOT trigger diacriticReminder when user types proper Azerbaijani letters", () => {
       const res = gradeAnswer("Təşəkkür edirəm!", "Təşəkkür edirəm.", {
         targetLanguage: "az",

@@ -8,11 +8,16 @@ import {
   LogOut,
   Mail,
   RefreshCw,
+  RotateCcw,
   Share2,
   Shield,
   Zap,
 } from "lucide-react";
-import { type DailyGoalMinutes, useLearnerStore } from "@/lib/store";
+import {
+  computeLiveStreak,
+  type DailyGoalMinutes,
+  useLearnerStore,
+} from "@/lib/store";
 import {
   getSupabaseClient,
   isSupabaseConfigured,
@@ -29,6 +34,7 @@ export default function ProfilePage() {
   const totalXp = useLearnerStore((s) => s.totalXp);
   const currentStreak = useLearnerStore((s) => s.currentStreak);
   const longestStreak = useLearnerStore((s) => s.longestStreak);
+  const lastActiveDate = useLearnerStore((s) => s.lastActiveDate);
   const gems = useLearnerStore((s) => s.gems);
   const streakFreezes = useLearnerStore((s) => s.streakFreezes);
   const dailyGoalMinutes = useLearnerStore((s) => s.dailyGoalMinutes);
@@ -36,6 +42,10 @@ export default function ProfilePage() {
   const reports = useLearnerStore((s) => s.reports);
   const setDailyGoalMinutes = useLearnerStore((s) => s.setDailyGoalMinutes);
   const applyMergedSnapshot = useLearnerStore((s) => s.applyMergedSnapshot);
+  const reconcileStreakForDate = useLearnerStore(
+    (s) => s.reconcileStreakForDate
+  );
+  const resetGuestProgress = useLearnerStore((s) => s.resetGuestProgress);
 
   const [shareOpen, setShareOpen] = useState(false);
   const [authEmail, setAuthEmail] = useState("");
@@ -44,8 +54,14 @@ export default function ProfilePage() {
   const [userEmail, setUserEmail] = useState<string | null>(null);
   const [syncMessage, setSyncMessage] = useState<string>("");
   const [busy, setBusy] = useState(false);
+  const [confirmReset, setConfirmReset] = useState(false);
 
   const completedCount = Object.keys(completedLessons).length;
+  const liveStreak = computeLiveStreak({
+    currentStreak,
+    lastActiveDate,
+    streakFreezes,
+  });
 
   useEffect(() => {
     const supabase = getSupabaseClient();
@@ -74,6 +90,7 @@ export default function ProfilePage() {
     const res = await syncGuestToAccount(useLearnerStore.getState());
     if (res.synced && res.merged) {
       applyMergedSnapshot(res.merged);
+      reconcileStreakForDate();
       setSyncMessage("✓ Buludla uğurla sinxronlaşdırıldı!");
     } else if (res.error) {
       setSyncMessage(`Xəta: ${res.error}`);
@@ -193,7 +210,7 @@ export default function ProfilePage() {
               <Flame size={15} /> GÜN SERİYASI
             </div>
             <div style={{ fontSize: "1.42rem", fontWeight: 900, marginTop: 4 }}>
-              {currentStreak} gün
+              {liveStreak} gün
             </div>
             <div
               style={{
@@ -455,6 +472,57 @@ export default function ProfilePage() {
             </div>
           </section>
         )}
+
+        {/* Two-step Confirmed Local Progress Reset */}
+        <section className="card" style={{ padding: 14 }}>
+          {!confirmReset ? (
+            <button
+              type="button"
+              id="reset-progress-btn"
+              className="btn btn-secondary"
+              style={{ minHeight: 44, fontSize: "0.88rem", color: "var(--pomegranate-600)" }}
+              onClick={() => setConfirmReset(true)}
+            >
+              <RotateCcw size={16} /> Yerli tərəqqini sıfırla
+            </button>
+          ) : (
+            <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+              <div
+                style={{
+                  fontSize: "0.85rem",
+                  fontWeight: 800,
+                  color: "var(--pomegranate-600)",
+                }}
+              >
+                Əminsiniz? Bu cihazdakı bütün tamamlanmış dərslər, XP və seriya sıfırlanacaq.
+              </div>
+              <div style={{ display: "flex", gap: 8 }}>
+                <button
+                  type="button"
+                  id="confirm-reset-progress-btn"
+                  className="btn btn-pomegranate"
+                  style={{ minHeight: 42, fontSize: "0.86rem" }}
+                  onClick={() => {
+                    resetGuestProgress();
+                    setConfirmReset(false);
+                    setSyncMessage("Yerli tərəqqi sıfırlandı.");
+                  }}
+                >
+                  Bəli, sıfırla
+                </button>
+                <button
+                  type="button"
+                  id="cancel-reset-progress-btn"
+                  className="btn btn-secondary"
+                  style={{ minHeight: 42, fontSize: "0.86rem" }}
+                  onClick={() => setConfirmReset(false)}
+                >
+                  Ləğv et
+                </button>
+              </div>
+            </div>
+          )}
+        </section>
       </main>
 
       <BottomNav />
@@ -463,7 +531,7 @@ export default function ProfilePage() {
         isOpen={shareOpen}
         onClose={() => setShareOpen(false)}
         stats={{
-          streakDays: currentStreak,
+          streakDays: liveStreak,
           totalXp,
           completedLessonsCount: completedCount,
         }}

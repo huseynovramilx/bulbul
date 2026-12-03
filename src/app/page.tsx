@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { BulbulMascot } from "@/components/BulbulMascot";
 import {
+  computeLiveStreak,
   type DailyGoalMinutes,
   GOAL_MINUTES_TO_XP,
   useLearnerStore,
@@ -39,20 +40,30 @@ export default function HomePage() {
   const storedGoal = useLearnerStore((s) => s.dailyGoalMinutes);
   const totalXp = useLearnerStore((s) => s.totalXp);
   const currentStreak = useLearnerStore((s) => s.currentStreak);
+  const lastActiveDate = useLearnerStore((s) => s.lastActiveDate);
+  const streakFreezes = useLearnerStore((s) => s.streakFreezes);
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const completeOnboarding = useLearnerStore((s) => s.completeOnboarding);
 
-  const [selectedGoal, setSelectedGoal] = useState<DailyGoalMinutes>(
-    storedGoal || 5
-  );
+  // Derive goal from hydrated store unless user explicitly clicks a different goal (fixes Bug #4)
+  const [customGoal, setCustomGoal] = useState<DailyGoalMinutes | null>(null);
+  const selectedGoal: DailyGoalMinutes = customGoal ?? storedGoal ?? 5;
+
+  const liveStreak = computeLiveStreak({
+    currentStreak,
+    lastActiveDate,
+    streakFreezes,
+  });
 
   const handleStartFromScratch = () => {
     initAnalytics();
     playTapSfx(soundEnabled);
-    completeOnboarding({ dailyGoalMinutes: selectedGoal, unlockedUnit: 1 });
+    const goalToSave =
+      customGoal ?? useLearnerStore.getState().dailyGoalMinutes ?? 5;
+    completeOnboarding({ dailyGoalMinutes: goalToSave, unlockedUnit: 1 });
     trackEvent("onboarding_completed", {
       path: "scratch",
-      dailyGoalMinutes: selectedGoal,
+      dailyGoalMinutes: goalToSave,
     });
     router.push("/lesson/1-1");
   };
@@ -60,9 +71,11 @@ export default function HomePage() {
   const handlePlacementCheck = () => {
     initAnalytics();
     playTapSfx(soundEnabled);
-    completeOnboarding({ dailyGoalMinutes: selectedGoal });
+    const goalToSave =
+      customGoal ?? useLearnerStore.getState().dailyGoalMinutes ?? 5;
+    completeOnboarding({ dailyGoalMinutes: goalToSave });
     trackEvent("onboarding_placement_started", {
-      dailyGoalMinutes: selectedGoal,
+      dailyGoalMinutes: goalToSave,
     });
     router.push("/placement");
   };
@@ -150,7 +163,7 @@ export default function HomePage() {
                 color: "var(--brand-600)",
               }}
             >
-              Xoş qayıtdın! 🔥 {currentStreak} gün • ⚡ {totalXp} XP
+              Xoş qayıtdın! 🔥 {liveStreak} gün • ⚡ {totalXp} XP
             </div>
             <div style={{ fontSize: "1rem", fontWeight: 900 }}>
               Qaldığın yerdən davam et
@@ -252,7 +265,7 @@ export default function HomePage() {
                 id={`goal-${g.minutes}-btn`}
                 onClick={() => {
                   playTapSfx(soundEnabled);
-                  setSelectedGoal(g.minutes);
+                  setCustomGoal(g.minutes);
                 }}
                 style={{
                   padding: "10px 8px",

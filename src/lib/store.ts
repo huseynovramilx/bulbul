@@ -1,5 +1,9 @@
 import { create } from "zustand";
-import { createJSONStorage, persist, type StateStorage } from "zustand/middleware";
+import {
+  createJSONStorage,
+  persist,
+  type StateStorage,
+} from "zustand/middleware";
 import { del, get, set } from "idb-keyval";
 import {
   gradeAttemptToSm2Quality,
@@ -36,6 +40,7 @@ export const STREAK_FREEZE_COST_GEMS = 40;
 
 export interface LearnerSnapshot {
   hasCompletedOnboarding: boolean;
+  placementRewardClaimed: boolean;
   dailyGoalMinutes: DailyGoalMinutes;
   dailyGoalXp: number;
   unlockedUnit: 1 | 2 | 3;
@@ -55,12 +60,22 @@ export interface LearnerSnapshot {
 export interface LearnerStore extends LearnerSnapshot {
   hasHydrated: boolean;
   setHasHydrated: (hydrated: boolean) => void;
+  reconcileStreakForDate: (todayKey?: string) => void;
   completeOnboarding: (params: {
     dailyGoalMinutes: DailyGoalMinutes;
     unlockedUnit?: 1 | 2 | 3;
   }) => void;
   setDailyGoalMinutes: (minutes: DailyGoalMinutes) => void;
   setUnlockedUnit: (unit: 1 | 2 | 3) => void;
+  completePlacementCheck: (params: {
+    unlockedUnit: 1 | 2 | 3;
+    bonusXp: number;
+    accuracy: number;
+  }) => {
+    rewarded: boolean;
+    earnedXp: number;
+    gemsEarned: number;
+  };
   toggleSound: () => void;
   recordExerciseReview: (
     lexemeIds: string[],
@@ -71,6 +86,7 @@ export interface LearnerStore extends LearnerSnapshot {
     baseXp: number;
     comboBonusXp: number;
     accuracy: number;
+    todayOverride?: string;
   }) => {
     totalEarnedXp: number;
     gemsEarned: number;
@@ -95,12 +111,39 @@ export function getLocalDateKey(date: Date = new Date()): string {
   return `${y}-${m}-${d}`;
 }
 
-function diffDaysBetweenKeys(prevKey: string, nextKey: string): number {
+export function diffDaysBetweenKeys(prevKey: string, nextKey: string): number {
   const [py, pm, pd] = prevKey.split("-").map(Number);
   const [ny, nm, nd] = nextKey.split("-").map(Number);
   const prevUtc = Date.UTC(py, pm - 1, pd);
   const nextUtc = Date.UTC(ny, nm - 1, nd);
   return Math.round((nextUtc - prevUtc) / 86_400_000);
+}
+
+/**
+ * Computes the live streak as of `todayKey`, resetting to 0 when missed days exceed protection:
+ * - Active today or yesterday (dayDiff <= 1): streak remains intact
+ * - Missed 1 day with an active Streak Freeze (dayDiff === 2 && streakFreezes > 0): protected today
+ * - Missed >= 2 days, or missed 1 day with 0 freezes: streak is broken -> 0
+ */
+export function computeLiveStreak(
+  params: {
+    currentStreak: number;
+    lastActiveDate: string | null;
+    streakFreezes: number;
+  },
+  todayKey: string = getLocalDateKey()
+): number {
+  if (!params.lastActiveDate || params.currentStreak <= 0) {
+    return 0;
+  }
+  const dayDiff = diffDaysBetweenKeys(params.lastActiveDate, todayKey);
+  if (dayDiff <= 1) {
+    return params.currentStreak;
+  }
+  if (dayDiff === 2 && params.streakFreezes > 0) {
+    return params.currentStreak;
+  }
+  return 0;
 }
 
 const idbStorage: StateStorage = {
@@ -132,6 +175,7 @@ const idbStorage: StateStorage = {
 
 export const INITIAL_SNAPSHOT: LearnerSnapshot = {
   hasCompletedOnboarding: false,
+  placementRewardClaimed: false,
   dailyGoalMinutes: 5,
   dailyGoalXp: 15,
   unlockedUnit: 1,
@@ -156,6 +200,15 @@ export const useLearnerStore = create<LearnerStore>()(
 
       setHasHydrated: (hydrated) => setState({ hasHydrated: hydrated }),
 
+      reconcileStreakForDate: (todayKey = getLocalDateKey()) =>
+        setState((state) => {
+          const live = computeLiveStreak(state, todayKey);
+          if (live !== state.currentStreak) {
+            return { currentStreak: live };
+          }
+          return {};
+        }),
+
       completeOnboarding: ({ dailyGoalMinutes, unlockedUnit }) =>
         setState((state) => ({
           hasCompletedOnboarding: true,
@@ -179,6 +232,41 @@ export const useLearnerStore = create<LearnerStore>()(
           unlockedUnit: unit > state.unlockedUnit ? unit : state.unlockedUnit,
         })),
 
+      completePlacementCheck: ({ unlockedUnit, bonusXp, accuracy }) => {
+        const state = getState();
+        const nextUnlocked =
+          unlockedUnit > state.unlockedUnit ? unlockedUnit : state.unlockedUnit;
+
+        if (state.placementRewardClaimed) {
+          setState({
+            hasCompletedOnboarding: true,
+            unlockedUnit: nextUnlocked,
+          });
+          return {
+            rewarded: false,
+            earnedXp: 0,
+            gemsEarned: 0,
+          };
+        }
+
+        const res = getState().completeLessonSession({
+          lessonId: "practice",
+          baseXp: bonusXp,
+          comboBonusXp: 0,
+          accuracy,
+        });
+        setState({
+          hasCompletedOnboarding: true,
+          placementRewardClaimed: true,
+          unlockedUnit: nextUnlocked,
+        });
+        return {
+          rewarded: true,
+          earnedXp: res.totalEarnedXp,
+          gemsEarned: res.gemsEarned,
+        };
+      },
+
       toggleSound: () =>
         setState((state) => ({ soundEnabled: !state.soundEnabled })),
 
@@ -194,31 +282,37 @@ export const useLearnerStore = create<LearnerStore>()(
         });
       },
 
-      completeLessonSession: ({ lessonId, baseXp, comboBonusXp, accuracy }) => {
+      completeLessonSession: ({
+        lessonId,
+        baseXp,
+        comboBonusXp,
+        accuracy,
+        todayOverride,
+      }) => {
         const state = getState();
         const now = new Date();
-        const todayKey = getLocalDateKey(now);
+        const todayKey = todayOverride ?? getLocalDateKey(now);
         const totalEarnedXp = Math.max(5, baseXp + comboBonusXp);
         const gemsEarned = accuracy >= 90 ? 10 : 5;
 
-        let newStreak = state.currentStreak;
+        const liveStreakBefore = computeLiveStreak(state, todayKey);
+        let newStreak = liveStreakBefore;
         let nextFreezes = state.streakFreezes;
         let streakFreezeUsed = false;
 
-        if (!state.lastActiveDate) {
+        if (!state.lastActiveDate || liveStreakBefore === 0) {
           newStreak = 1;
         } else {
           const dayDiff = diffDaysBetweenKeys(state.lastActiveDate, todayKey);
           if (dayDiff === 0) {
-            newStreak = Math.max(1, state.currentStreak);
+            newStreak = Math.max(1, liveStreakBefore);
           } else if (dayDiff === 1) {
-            newStreak = state.currentStreak + 1;
+            newStreak = liveStreakBefore + 1;
           } else if (dayDiff === 2 && state.streakFreezes > 0) {
-            // Missed 1 day — Seriya Qoruyucusu (Streak Freeze) protects the streak!
             nextFreezes = state.streakFreezes - 1;
-            newStreak = state.currentStreak + 1;
+            newStreak = liveStreakBefore + 1;
             streakFreezeUsed = true;
-          } else if (dayDiff > 1) {
+          } else {
             newStreak = 1;
           }
         }
@@ -246,7 +340,6 @@ export const useLearnerStore = create<LearnerStore>()(
           };
         }
 
-        // Auto-unlock next unit when lesson X-5 is completed!
         let nextUnlockedUnit = state.unlockedUnit;
         if (lessonId === "1-5" && nextUnlockedUnit < 2) nextUnlockedUnit = 2;
         if (lessonId === "2-5" && nextUnlockedUnit < 3) nextUnlockedUnit = 3;
@@ -316,6 +409,7 @@ export const useLearnerStore = create<LearnerStore>()(
       storage: createJSONStorage(() => idbStorage),
       partialize: (state) => ({
         hasCompletedOnboarding: state.hasCompletedOnboarding,
+        placementRewardClaimed: state.placementRewardClaimed,
         dailyGoalMinutes: state.dailyGoalMinutes,
         dailyGoalXp: state.dailyGoalXp,
         unlockedUnit: state.unlockedUnit,
@@ -332,7 +426,10 @@ export const useLearnerStore = create<LearnerStore>()(
         soundEnabled: state.soundEnabled,
       }),
       onRehydrateStorage: () => (state) => {
-        state?.setHasHydrated(true);
+        if (state) {
+          state.reconcileStreakForDate();
+          state.setHasHydrated(true);
+        }
       },
     }
   )

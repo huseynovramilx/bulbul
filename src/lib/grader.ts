@@ -153,6 +153,7 @@ const AZ_TRANSLITERATION_RULES: Record<string, string[]> = {
   ç: ["ch", "c"],
   ğ: ["gh", "g"],
   ı: ["i"],
+  i: ["ı"],
   ö: ["o"],
   ü: ["u"],
 };

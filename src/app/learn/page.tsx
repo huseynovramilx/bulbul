@@ -20,6 +20,7 @@ import {
 import { UNITS, isLessonUnlocked } from "@/lib/curriculum";
 import type { GrammarTip } from "@/lib/schema";
 import {
+  computeLiveStreak,
   STREAK_FREEZE_COST_GEMS,
   getLocalDateKey,
   useLearnerStore,
@@ -38,6 +39,7 @@ export default function LearnPage() {
   const dailyGoalXp = useLearnerStore((s) => s.dailyGoalXp);
   const dailyXpHistory = useLearnerStore((s) => s.dailyXpHistory);
   const currentStreak = useLearnerStore((s) => s.currentStreak);
+  const lastActiveDate = useLearnerStore((s) => s.lastActiveDate);
   const gems = useLearnerStore((s) => s.gems);
   const streakFreezes = useLearnerStore((s) => s.streakFreezes);
   const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
@@ -45,6 +47,12 @@ export default function LearnPage() {
   const srs = useLearnerStore((s) => s.srs);
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const purchaseStreakFreeze = useLearnerStore((s) => s.purchaseStreakFreeze);
+
+  const liveStreak = computeLiveStreak({
+    currentStreak,
+    lastActiveDate,
+    streakFreezes,
+  });
 
   const [activeTip, setActiveTip] = useState<{
     tip: GrammarTip;
@@ -120,7 +128,7 @@ export default function LearnPage() {
           title="Seriyanı paylaş"
         >
           <Flame size={16} color="var(--saffron-500)" fill="var(--saffron-500)" />
-          <span>{currentStreak}</span>
+          <span>{liveStreak}</span>
           <Share2 size={13} style={{ marginLeft: 2, opacity: 0.7 }} />
         </button>
 
@@ -623,7 +631,7 @@ export default function LearnPage() {
         isOpen={shareOpen}
         onClose={() => setShareOpen(false)}
         stats={{
-          streakDays: currentStreak,
+          streakDays: liveStreak,
           totalXp,
           completedLessonsCount: completedIds.length,
         }}

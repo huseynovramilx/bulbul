@@ -26,7 +26,8 @@ export const UNITS: Unit[] = [
   UnitSchema.parse(unit3Raw),
 ];
 
-export const PLACEMENT_TEST: PlacementTest = PlacementTestSchema.parse(placementRaw);
+export const PLACEMENT_TEST: PlacementTest =
+  PlacementTestSchema.parse(placementRaw);
 
 export const ALL_LESSONS: Lesson[] = UNITS.flatMap((u) => u.lessons);
 
@@ -52,7 +53,6 @@ export function isLessonUnlocked(
   const lessonIdxInUnit = unit.lessons.findIndex((l) => l.id === lessonId);
   if (lessonIdxInUnit === -1) return false;
 
-  // First lesson of any unit <= unlockedUnit is immediately unlocked!
   if (lessonIdxInUnit === 0) {
     if (unit.number <= unlockedUnit) return true;
     const prevUnit = UNITS.find((u) => u.number === unit.number - 1);
@@ -61,8 +61,6 @@ export function isLessonUnlocked(
     return completedLessons.includes(lastLessonOfPrevUnit.id);
   }
 
-  // Subsequent lessons in a unit unlock once the previous lesson in that unit is completed
-  // OR if a higher unit was unlocked via placement test (so earlier units are freely browsable!)
   if (unit.number < unlockedUnit) {
     return true;
   }
@@ -71,38 +69,144 @@ export function isLessonUnlocked(
   return completedLessons.includes(prevLesson.id);
 }
 
-/**
- * Generates a dynamic 8-exercise Spaced Repetition review session from weak/due lexeme IDs.
- */
-export function buildSrsPracticeExercises(targetLexemeIds: string[]): Exercise[] {
-  // Gather all exercises from curriculum that touch any of targetLexemeIds
-  const targetSet = new Set(targetLexemeIds);
-  const matchingPool: Exercise[] = [];
+const EXERCISE_TYPE_PRIORITY: Record<Exercise["type"], number> = {
+  type_answer: 1,
+  word_bank: 2,
+  fill_blank: 3,
+  listen_and_build: 4,
+  multiple_choice_intro: 5,
+  match_pairs: 6,
+};
 
-  for (const lesson of ALL_LESSONS) {
-    for (const ex of lesson.exercises) {
-      if (ex.lexemeIds.some((id) => targetSet.has(id))) {
-        matchingPool.push(ex);
+export interface PracticeBuildOptions {
+  completedLessons?: string[];
+  unlockedUnit?: number;
+  maxCount?: number;
+}
+
+/**
+ * Builds a targeted SM-2 practice session strictly from weak/due lexeme IDs.
+ * - Returns [] when targetLexemeIds is empty so UI can show an "All caught up!" empty state.
+ * - Round-robins across targetLexemeIds in urgency order, prioritizing unlocked lessons and
+ *   active recall exercises (type_answer, word_bank, fill_blank...) so even 1 weak word
+ *   (e.g. lex_thank_you with 5 exercises including Q10) produces a focused session containing all of them.
+ */
+export function buildSrsPracticeExercises(
+  targetLexemeIds: string[],
+  options: PracticeBuildOptions = {}
+): Exercise[] {
+  if (targetLexemeIds.length === 0) {
+    return [];
+  }
+
+  const {
+    completedLessons = [],
+    unlockedUnit = 1,
+    maxCount = 8,
+  } = options;
+
+  // Build ordered exercise buckets per weak lexeme
+  const buckets = new Map<string, Exercise[]>();
+
+  for (const lexId of targetLexemeIds) {
+    const unlockedMatches: Exercise[] = [];
+    const lockedMatches: Exercise[] = [];
+
+    for (const lesson of ALL_LESSONS) {
+      const lessonOpen =
+        completedLessons.includes(lesson.id) ||
+        isLessonUnlocked(lesson.id, completedLessons, unlockedUnit);
+
+      for (const ex of lesson.exercises) {
+        if (ex.lexemeIds.includes(lexId)) {
+          if (lessonOpen) {
+            unlockedMatches.push(ex);
+          } else {
+            lockedMatches.push(ex);
+          }
+        }
+      }
+    }
+
+    const byActiveRecall = (a: Exercise, b: Exercise) =>
+      EXERCISE_TYPE_PRIORITY[a.type] - EXERCISE_TYPE_PRIORITY[b.type];
+
+    unlockedMatches.sort(byActiveRecall);
+    lockedMatches.sort(byActiveRecall);
+
+    // Prefer unlocked lesson exercises; only fall back to locked if zero unlocked exercises exist for this lexeme
+    buckets.set(
+      lexId,
+      unlockedMatches.length > 0 ? unlockedMatches : lockedMatches
+    );
+  }
+
+  const selected: Exercise[] = [];
+  const seenIds = new Set<string>();
+  let addedInPass = true;
+
+  while (selected.length < maxCount && addedInPass) {
+    addedInPass = false;
+    for (const lexId of targetLexemeIds) {
+      if (selected.length >= maxCount) break;
+      const list = buckets.get(lexId);
+      if (!list || list.length === 0) continue;
+
+      while (list.length > 0) {
+        const candidate = list.shift()!;
+        if (!seenIds.has(candidate.id)) {
+          seenIds.add(candidate.id);
+          selected.push(candidate);
+          addedInPass = true;
+          break;
+        }
       }
     }
   }
 
-  // Fallback to Unit 1 core exercises if user hasn't accumulated SRS history yet
-  const sourcePool =
-    matchingPool.length >= 6
-      ? matchingPool
-      : ALL_LESSONS.slice(0, 3).flatMap((l) => l.exercises);
+  return selected;
+}
 
-  // Deduplicate by exercise ID and pick a balanced variety up to 8 exercises
-  const seen = new Set<string>();
-  const selected: Exercise[] = [];
-  for (const ex of sourcePool) {
-    if (!seen.has(ex.id)) {
-      seen.add(ex.id);
-      selected.push(ex);
-    }
-    if (selected.length >= 8) break;
+/**
+ * Builds an optional general mixed review session from completed or unlocked lessons
+ * when the learner has 0 weak words but still wants extra practice.
+ */
+export function buildGeneralReviewExercises(params: {
+  completedLessons: string[];
+  unlockedUnit: number;
+  seed?: string;
+  maxCount?: number;
+}): Exercise[] {
+  const { completedLessons, unlockedUnit, seed = "general", maxCount = 8 } = params;
+
+  const completedPool = ALL_LESSONS.filter((l) =>
+    completedLessons.includes(l.id)
+  ).flatMap((l) => l.exercises);
+
+  const unlockedPool = ALL_LESSONS.filter((l) =>
+    isLessonUnlocked(l.id, completedLessons, unlockedUnit)
+  ).flatMap((l) => l.exercises);
+
+  const rawPool =
+    completedPool.length >= 6
+      ? completedPool
+      : unlockedPool.length > 0
+      ? unlockedPool
+      : ALL_LESSONS[0].exercises;
+
+  const copy = [...rawPool];
+  let hash = 2166136261;
+  for (let i = 0; i < seed.length; i++) {
+    hash ^= seed.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  for (let i = copy.length - 1; i > 0; i--) {
+    hash ^= hash << 13;
+    hash ^= hash >>> 17;
+    hash ^= hash << 5;
+    const j = Math.abs(hash) % (i + 1);
+    [copy[i], copy[j]] = [copy[j], copy[i]];
   }
 
-  return selected;
+  return copy.slice(0, maxCount);
 }

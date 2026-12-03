@@ -1,0 +1,78 @@
+import { beforeEach, describe, expect, it } from "vitest";
+import { computeLiveStreak, useLearnerStore } from "./store";
+
+describe("Learner Store: Placement Reward Guard & Streak Expiration (store.ts)", () => {
+  beforeEach(() => {
+    useLearnerStore.getState().resetGuestProgress();
+  });
+
+  it("awards placement XP & gems only once while still allowing higher unit unlocks on retake (Bug #6)", () => {
+    const first = useLearnerStore.getState().completePlacementCheck({
+      unlockedUnit: 2,
+      bonusXp: 25,
+      accuracy: 62,
+    });
+    expect(first.rewarded).toBe(true);
+    expect(first.earnedXp).toBe(25);
+    expect(useLearnerStore.getState().totalXp).toBe(25);
+    expect(useLearnerStore.getState().unlockedUnit).toBe(2);
+    const gemsAfterFirst = useLearnerStore.getState().gems;
+
+    // Retaking placement check unlocks Unit 3 if score improves, but grants 0 repeat XP/gems
+    const second = useLearnerStore.getState().completePlacementCheck({
+      unlockedUnit: 3,
+      bonusXp: 40,
+      accuracy: 100,
+    });
+    expect(second.rewarded).toBe(false);
+    expect(second.earnedXp).toBe(0);
+    expect(useLearnerStore.getState().totalXp).toBe(25);
+    expect(useLearnerStore.getState().gems).toBe(gemsAfterFirst);
+    expect(useLearnerStore.getState().unlockedUnit).toBe(3);
+  });
+
+  it("expires stale streaks to 0 after missed days while honoring 1-day Streak Freeze protection (Bug #7)", () => {
+    // Active yesterday -> alive
+    expect(
+      computeLiveStreak(
+        { currentStreak: 5, lastActiveDate: "2026-12-02", streakFreezes: 0 },
+        "2026-12-03"
+      )
+    ).toBe(5);
+
+    // Missed 1 full day (dayDiff = 2) WITHOUT freeze -> expired (0)
+    expect(
+      computeLiveStreak(
+        { currentStreak: 5, lastActiveDate: "2026-12-01", streakFreezes: 0 },
+        "2026-12-03"
+      )
+    ).toBe(0);
+
+    // Missed 1 full day (dayDiff = 2) WITH freeze -> protected today (5)
+    expect(
+      computeLiveStreak(
+        { currentStreak: 5, lastActiveDate: "2026-12-01", streakFreezes: 1 },
+        "2026-12-03"
+      )
+    ).toBe(5);
+
+    // Missed 2+ full days (dayDiff >= 3) even with 1 freeze -> expired (0)
+    expect(
+      computeLiveStreak(
+        { currentStreak: 5, lastActiveDate: "2026-11-30", streakFreezes: 1 },
+        "2026-12-03"
+      )
+    ).toBe(0);
+
+    // Store reconciliation resets currentStreak to 0
+    useLearnerStore.setState({
+      currentStreak: 7,
+      longestStreak: 7,
+      lastActiveDate: "2026-11-25",
+      streakFreezes: 1,
+    });
+    useLearnerStore.getState().reconcileStreakForDate("2026-12-03");
+    expect(useLearnerStore.getState().currentStreak).toBe(0);
+    expect(useLearnerStore.getState().longestStreak).toBe(7);
+  });
+});

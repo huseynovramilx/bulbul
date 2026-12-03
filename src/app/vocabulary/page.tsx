@@ -5,11 +5,18 @@ import { Search, Turtle, Volume2 } from "lucide-react";
 import { LEXEMES } from "@/lib/curriculum";
 import { playEnglishAudio } from "@/lib/audio";
 import { useLearnerStore } from "@/lib/store";
-import { isLexemeDueOrWeak } from "@/lib/srs";
+import { getLexemeMasteryTier, type LexemeMasteryTier } from "@/lib/srs";
 import { BottomNav } from "@/components/BottomNav";
 import { VocabIllustration } from "@/components/VocabIllustration";
 
 type FilterTab = "all" | "weak" | "1" | "2" | "3";
+
+const TIER_LABELS: Record<LexemeMasteryTier, string> = {
+  new: "Yeni",
+  weak: "Təkrar lazımdır",
+  learning: "Öyrənilir",
+  strong: "Möhkəm",
+};
 
 export default function VocabularyPage() {
   const srs = useLearnerStore((s) => s.srs);
@@ -24,8 +31,7 @@ export default function VocabularyPage() {
       if (filter === "2" && lex.unit !== 2) return false;
       if (filter === "3" && lex.unit !== 3) return false;
       if (filter === "weak") {
-        const st = srs[lex.id];
-        if (!st || !isLexemeDueOrWeak(st, now)) return false;
+        if (getLexemeMasteryTier(srs[lex.id], now) !== "weak") return false;
       }
       if (q) {
         return (
@@ -36,6 +42,8 @@ export default function VocabularyPage() {
       return true;
     });
   }, [filter, query, srs]);
+
+  const now = new Date();
 
   return (
     <>
@@ -114,19 +122,15 @@ export default function VocabularyPage() {
             className="card"
             style={{ textAlign: "center", color: "var(--ink-secondary)" }}
           >
-            Bu filtrə uyğun söz tapılmadı.
+            {filter === "weak"
+              ? "Hazırda zəif söz yoxdur — bütün öyrəndiyiniz sözlər möhkəmdir!"
+              : "Bu filtrə uyğun söz tapılmadı."}
           </div>
         ) : (
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
             {filteredLexemes.map((lex) => {
-              const srsState = srs[lex.id];
-              const masteryLabel = !srsState
-                ? "Yeni"
-                : srsState.repetitions >= 3
-                ? "Möhkəm"
-                : srsState.repetitions >= 1
-                ? "Öyrənilir"
-                : "Təkrar lazımdır";
+              const tier = getLexemeMasteryTier(srs[lex.id], now);
+              const masteryLabel = TIER_LABELS[tier];
 
               return (
                 <article
@@ -173,16 +177,20 @@ export default function VocabularyPage() {
                           padding: "3px 8px",
                           borderRadius: 999,
                           backgroundColor:
-                            masteryLabel === "Möhkəm"
+                            tier === "strong"
                               ? "var(--brand-100)"
-                              : masteryLabel === "Öyrənilir"
+                              : tier === "learning"
                               ? "var(--saffron-100)"
+                              : tier === "weak"
+                              ? "var(--pomegranate-100)"
                               : "var(--bg-subtle)",
                           color:
-                            masteryLabel === "Möhkəm"
+                            tier === "strong"
                               ? "var(--brand-600)"
-                              : masteryLabel === "Öyrənilir"
+                              : tier === "learning"
                               ? "var(--saffron-600)"
+                              : tier === "weak"
+                              ? "var(--pomegranate-600)"
                               : "var(--ink-secondary)",
                         }}
                       >
