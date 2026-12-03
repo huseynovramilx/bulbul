@@ -12,10 +12,7 @@ import {
   Shield,
   Zap,
 } from "lucide-react";
-import {
-  type DailyGoalMinutes,
-  useLearnerStore,
-} from "@/lib/store";
+import { type DailyGoalMinutes, useLearnerStore } from "@/lib/store";
 import {
   getSupabaseClient,
   isSupabaseConfigured,
@@ -60,9 +57,11 @@ export default function ProfilePage() {
       }
     });
 
-    const { data: listener } = supabase.auth.onAuthStateChange((_event, session) => {
-      setUserEmail(session?.user?.email ?? null);
-    });
+    const { data: listener } = supabase.auth.onAuthStateChange(
+      (_event, session) => {
+        setUserEmail(session?.user?.email ?? null);
+      }
+    );
 
     return () => {
       listener.subscription.unsubscribe();
@@ -121,7 +120,7 @@ export default function ProfilePage() {
   return (
     <>
       <header className="top-stats-bar">
-        <h1 style={{ fontSize: "1.15rem", fontWeight: 900 }}>
+        <h1 style={{ fontSize: "1.14rem", fontWeight: 900 }}>
           👤 Profil və Tənzimləmələr
         </h1>
       </header>
@@ -135,7 +134,6 @@ export default function ProfilePage() {
           gap: 16,
         }}
       >
-        {/* Learner Summary Banner */}
         <section
           className="card"
           style={{
@@ -148,7 +146,7 @@ export default function ProfilePage() {
           <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
             <BulbulMascot pose="idle" size={72} />
             <div>
-              <div style={{ fontSize: "1.12rem", fontWeight: 900 }}>
+              <div style={{ fontSize: "1.1rem", fontWeight: 900 }}>
                 {userEmail ? userEmail : "Bülbül Öyrənci (Qonaq)"}
               </div>
               <div
@@ -174,7 +172,6 @@ export default function ProfilePage() {
           </button>
         </section>
 
-        {/* Key Statistics Grid */}
         <section
           style={{
             display: "grid",
@@ -183,52 +180,108 @@ export default function ProfilePage() {
           }}
         >
           <div className="card" style={{ padding: 14 }}>
-            <div style={{ display: "flex", alignItems: "center", gap: 6, color: "var(--amber-600)", fontWeight: 800, fontSize: "0.82rem" }}>
-              <Flame size={16} /> GÜN SERİYASI
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 6,
+                color: "var(--saffron-600)",
+                fontWeight: 800,
+                fontSize: "0.8rem",
+              }}
+            >
+              <Flame size={15} /> GÜN SERİYASI
             </div>
-            <div style={{ fontSize: "1.45rem", fontWeight: 900, marginTop: 4 }}>
+            <div style={{ fontSize: "1.42rem", fontWeight: 900, marginTop: 4 }}>
               {currentStreak} gün
             </div>
-            <div style={{ fontSize: "0.75rem", color: "var(--ink-muted)", fontWeight: 700 }}>
+            <div
+              style={{
+                fontSize: "0.75rem",
+                color: "var(--ink-muted)",
+                fontWeight: 700,
+              }}
+            >
               Rekord: {longestStreak} gün
             </div>
           </div>
 
           <div className="card" style={{ padding: 14 }}>
-            <div style={{ display: "flex", alignItems: "center", gap: 6, color: "var(--emerald-600)", fontWeight: 800, fontSize: "0.82rem" }}>
-              <Zap size={16} /> ÜMUMİ XP
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 6,
+                color: "var(--brand-600)",
+                fontWeight: 800,
+                fontSize: "0.8rem",
+              }}
+            >
+              <Zap size={15} /> ÜMUMİ XP
             </div>
-            <div style={{ fontSize: "1.45rem", fontWeight: 900, marginTop: 4 }}>
+            <div style={{ fontSize: "1.42rem", fontWeight: 900, marginTop: 4 }}>
               {totalXp} XP
             </div>
-            <div style={{ fontSize: "0.75rem", color: "var(--ink-muted)", fontWeight: 700 }}>
+            <div
+              style={{
+                fontSize: "0.75rem",
+                color: "var(--ink-muted)",
+                fontWeight: 700,
+              }}
+            >
               {completedCount} dərs bitib
             </div>
           </div>
 
           <div className="card" style={{ padding: 14 }}>
-            <div style={{ display: "flex", alignItems: "center", gap: 6, color: "var(--teal-600)", fontWeight: 800, fontSize: "0.82rem" }}>
-              <Gem size={16} /> MÜKAFAT DAŞLARI
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 6,
+                color: "var(--pomegranate-600)",
+                fontWeight: 800,
+                fontSize: "0.8rem",
+              }}
+            >
+              <Gem size={15} /> MÜKAFAT DAŞLARI
             </div>
-            <div style={{ fontSize: "1.45rem", fontWeight: 900, marginTop: 4 }}>
+            <div style={{ fontSize: "1.42rem", fontWeight: 900, marginTop: 4 }}>
               {gems} 💎
             </div>
           </div>
 
           <div className="card" style={{ padding: 14 }}>
-            <div style={{ display: "flex", alignItems: "center", gap: 6, color: "var(--teal-600)", fontWeight: 800, fontSize: "0.82rem" }}>
-              <Shield size={16} /> QORUYUCULAR
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 6,
+                color: "var(--brand-600)",
+                fontWeight: 800,
+                fontSize: "0.8rem",
+              }}
+            >
+              <Shield size={15} /> QORUYUCULAR
             </div>
-            <div style={{ fontSize: "1.45rem", fontWeight: 900, marginTop: 4 }}>
+            <div style={{ fontSize: "1.42rem", fontWeight: 900, marginTop: 4 }}>
               {streakFreezes} ədəd
             </div>
           </div>
         </section>
 
-        {/* Daily Goal Selector */}
-        <section className="card" style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+        <section
+          className="card"
+          style={{ display: "flex", flexDirection: "column", gap: 10 }}
+        >
           <h2 style={{ fontSize: "1rem", fontWeight: 900 }}>Gündəlik Hədəf</h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 8 }}>
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(3, 1fr)",
+              gap: 8,
+            }}
+          >
             {([5, 10, 15] as DailyGoalMinutes[]).map((m) => {
               const active = dailyGoalMinutes === m;
               return (
@@ -239,15 +292,15 @@ export default function ProfilePage() {
                   onClick={() => setDailyGoalMinutes(m)}
                   style={{
                     padding: "10px 8px",
-                    borderRadius: 12,
-                    border: `2px solid ${
-                      active ? "var(--emerald-500)" : "var(--border-card)"
+                    borderRadius: 11,
+                    border: `1.5px solid ${
+                      active ? "var(--brand-500)" : "var(--border-card)"
                     }`,
                     backgroundColor: active
-                      ? "var(--emerald-50)"
+                      ? "var(--brand-50)"
                       : "var(--bg-card)",
                     fontWeight: 900,
-                    color: active ? "var(--emerald-600)" : "var(--ink-primary)",
+                    color: active ? "var(--brand-600)" : "var(--ink-primary)",
                     cursor: "pointer",
                   }}
                 >
@@ -258,18 +311,26 @@ export default function ProfilePage() {
           </div>
         </section>
 
-        {/* Cloud Sync (Supabase Google OAuth + Email OTP) */}
-        <section className="card" style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+        <section
+          className="card"
+          style={{ display: "flex", flexDirection: "column", gap: 12 }}
+        >
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <Cloud size={20} color="var(--teal-500)" />
+            <Cloud size={20} color="var(--brand-500)" />
             <h2 style={{ fontSize: "1rem", fontWeight: 900 }}>
               Yaddaş və Bulud Sinxronizasiyası
             </h2>
           </div>
 
-          <p style={{ fontSize: "0.86rem", color: "var(--ink-secondary)", fontWeight: 600 }}>
-            Bütün dərslərin, XP və SM-2 söz tarixçən bu cihazın <strong>IndexedDB</strong> yaddaşında
-            avtomatik qorunur.
+          <p
+            style={{
+              fontSize: "0.86rem",
+              color: "var(--ink-secondary)",
+              fontWeight: 600,
+            }}
+          >
+            Bütün dərslərin, XP və SM-2 söz tarixçən bu cihazın{" "}
+            <strong>IndexedDB</strong> yaddaşında avtomatik qorunur.
           </p>
 
           {!isSupabaseConfigured ? (
@@ -283,17 +344,17 @@ export default function ProfilePage() {
                 color: "var(--ink-secondary)",
               }}
             >
-              ✓ Qonaq Rejimi (IndexedDB) tam aktivdir. Cihazlararası hesab sinxronizasiyası
-              üçün <code>NEXT_PUBLIC_SUPABASE_URL</code> və{" "}
-              <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> mühit dəyişənləri qoşulduqda Google
-              və E-poçt girişi avtomatik aktivləşir.
+              ✓ Qonaq Rejimi (IndexedDB) tam aktivdir. Cihazlararası hesab
+              sinxronizasiyası üçün <code>NEXT_PUBLIC_SUPABASE_URL</code> və{" "}
+              <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> mühit dəyişənləri
+              qoşulduqda Google və E-poçt girişi avtomatik aktivləşir.
             </div>
           ) : userEmail ? (
             <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
               <button
                 type="button"
                 id="sync-now-btn"
-                className="btn btn-teal"
+                className="btn btn-primary"
                 disabled={busy}
                 onClick={handleSyncNow}
               >
@@ -313,7 +374,7 @@ export default function ProfilePage() {
               <button
                 type="button"
                 id="google-oauth-btn"
-                className="btn btn-teal"
+                className="btn btn-primary"
                 disabled={busy}
                 onClick={() => signInWithGoogleOAuth()}
               >
@@ -373,7 +434,7 @@ export default function ProfilePage() {
               style={{
                 fontSize: "0.84rem",
                 fontWeight: 800,
-                color: "var(--teal-600)",
+                color: "var(--brand-600)",
               }}
             >
               {syncMessage}
@@ -383,7 +444,13 @@ export default function ProfilePage() {
 
         {reports.length > 0 && (
           <section className="card" style={{ padding: 14 }}>
-            <div style={{ fontSize: "0.85rem", fontWeight: 800, color: "var(--ink-secondary)" }}>
+            <div
+              style={{
+                fontSize: "0.85rem",
+                fontWeight: 800,
+                color: "var(--ink-secondary)",
+              }}
+            >
               Göndərdiyiniz cavab bildirişləri: {reports.length}
             </div>
           </section>

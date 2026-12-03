@@ -4,16 +4,17 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
+  ArrowRight,
+  Award,
   BookOpen,
   Check,
-  Crown,
+  ChevronRight,
   Dumbbell,
   Flame,
   Gem,
   Lock,
   Share2,
   Shield,
-  Star,
   Zap,
 } from "lucide-react";
 import { UNITS, isLessonUnlocked } from "@/lib/curriculum";
@@ -29,8 +30,6 @@ import { BulbulMascot } from "@/components/BulbulMascot";
 import { BottomNav } from "@/components/BottomNav";
 import { GrammarTipDrawer } from "@/components/GrammarTipDrawer";
 import { StreakShareModal } from "@/components/StreakShareModal";
-
-const NODE_OFFSETS = [0, -34, 0, 34, 0];
 
 export default function LearnPage() {
   const router = useRouter();
@@ -61,11 +60,16 @@ export default function LearnPage() {
 
   const todayKey = getLocalDateKey();
   const todayXp = dailyXpHistory[todayKey] ?? 0;
-  const goalPct = Math.min(100, Math.round((todayXp / Math.max(1, dailyGoalXp)) * 100));
+  const goalPct = Math.min(
+    100,
+    Math.round((todayXp / Math.max(1, dailyGoalXp)) * 100)
+  );
 
-  const weakLexemeIds = useMemo(() => selectWeakLexemeIds(srs, new Date(), 20), [srs]);
+  const weakLexemeIds = useMemo(
+    () => selectWeakLexemeIds(srs, new Date(), 20),
+    [srs]
+  );
 
-  // Identify the next uncompleted unlocked lesson to highlight with pulsing halo & Bülbül
   const nextActiveLessonId = useMemo(() => {
     for (const unit of UNITS) {
       for (const lesson of unit.lessons) {
@@ -89,12 +93,13 @@ export default function LearnPage() {
       setFreezeToast("✓ Yeni Seriya Qoruyucusu aktivləşdirildi!");
     } else {
       playTapSfx(soundEnabled);
-      setFreezeToast(`Kifayət qədər daş yoxdur (${STREAK_FREEZE_COST_GEMS} 💎 lazımdır).`);
+      setFreezeToast(
+        `Kifayət qədər daş yoxdur (${STREAK_FREEZE_COST_GEMS} 💎 lazımdır).`
+      );
     }
     setTimeout(() => setFreezeToast(null), 2800);
   };
 
-  // Circular progress ring geometry
   const radius = 26;
   const circumference = 2 * Math.PI * radius;
   const dashOffset = circumference - (goalPct / 100) * circumference;
@@ -107,25 +112,25 @@ export default function LearnPage() {
           type="button"
           id="header-streak-btn"
           className="stat-pill"
-          style={{ cursor: "pointer", color: "var(--amber-600)" }}
+          style={{ cursor: "pointer", color: "var(--saffron-600)" }}
           onClick={() => {
             playTapSfx(soundEnabled);
             setShareOpen(true);
           }}
           title="Seriyanı paylaş"
         >
-          <Flame size={17} color="var(--amber-500)" fill="var(--amber-500)" />
+          <Flame size={16} color="var(--saffron-500)" fill="var(--saffron-500)" />
           <span>{currentStreak}</span>
           <Share2 size={13} style={{ marginLeft: 2, opacity: 0.7 }} />
         </button>
 
-        <div className="stat-pill" style={{ color: "var(--teal-600)" }}>
-          <Gem size={16} color="var(--teal-500)" />
+        <div className="stat-pill" style={{ color: "var(--pomegranate-600)" }}>
+          <Gem size={15} color="var(--pomegranate-500)" />
           <span>{gems}</span>
         </div>
 
-        <div className="stat-pill" style={{ color: "var(--emerald-600)" }}>
-          <Zap size={16} color="var(--emerald-500)" fill="var(--emerald-500)" />
+        <div className="stat-pill" style={{ color: "var(--brand-600)" }}>
+          <Zap size={15} color="var(--brand-500)" fill="var(--brand-500)" />
           <span>{totalXp} XP</span>
         </div>
       </header>
@@ -133,16 +138,31 @@ export default function LearnPage() {
       <main
         style={{
           flex: 1,
-          padding: "16px 16px 24px",
+          padding: "16px 16px 26px",
           display: "flex",
           flexDirection: "column",
           gap: 18,
         }}
       >
         {/* Daily Goal Ring + Streak Freeze Card */}
-        <section className="card" style={{ padding: 15, display: "flex", flexDirection: "column", gap: 12 }}>
+        <section
+          className="card"
+          style={{
+            padding: 15,
+            display: "flex",
+            flexDirection: "column",
+            gap: 12,
+          }}
+        >
           <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-            <div style={{ position: "relative", width: 64, height: 64, flexShrink: 0 }}>
+            <div
+              style={{
+                position: "relative",
+                width: 64,
+                height: 64,
+                flexShrink: 0,
+              }}
+            >
               <svg width="64" height="64" viewBox="0 0 64 64">
                 <circle
                   cx="32"
@@ -156,7 +176,7 @@ export default function LearnPage() {
                   cx="32"
                   cy="32"
                   r={radius}
-                  stroke="var(--emerald-500)"
+                  stroke="var(--brand-500)"
                   strokeWidth="6"
                   fill="none"
                   strokeLinecap="round"
@@ -175,7 +195,7 @@ export default function LearnPage() {
                   justifyContent: "center",
                   fontSize: "0.78rem",
                   fontWeight: 900,
-                  color: "var(--emerald-600)",
+                  color: "var(--brand-600)",
                 }}
               >
                 {goalPct >= 100 ? <Check size={20} /> : `${goalPct}%`}
@@ -213,12 +233,14 @@ export default function LearnPage() {
             }}
           >
             <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-              <Shield size={18} color="var(--teal-500)" />
+              <Shield size={18} color="var(--brand-500)" />
               <div>
                 <div style={{ fontSize: "0.83rem", fontWeight: 800 }}>
                   Seriya Qoruyucusu: {streakFreezes} aktiv
                 </div>
-                <div style={{ fontSize: "0.73rem", color: "var(--ink-secondary)" }}>
+                <div
+                  style={{ fontSize: "0.73rem", color: "var(--ink-secondary)" }}
+                >
                   1 buraxılan gündə seriyanı qoruyur
                 </div>
               </div>
@@ -231,9 +253,9 @@ export default function LearnPage() {
               style={{
                 padding: "6px 11px",
                 borderRadius: 10,
-                border: "1.5px solid var(--teal-500)",
+                border: "1.5px solid var(--brand-500)",
                 backgroundColor: "var(--bg-card)",
-                color: "var(--teal-600)",
+                color: "var(--brand-600)",
                 fontSize: "0.78rem",
                 fontWeight: 900,
                 cursor: "pointer",
@@ -249,7 +271,7 @@ export default function LearnPage() {
               style={{
                 fontSize: "0.8rem",
                 fontWeight: 800,
-                color: "var(--teal-600)",
+                color: "var(--brand-600)",
                 textAlign: "center",
               }}
             >
@@ -269,8 +291,8 @@ export default function LearnPage() {
             alignItems: "center",
             justifyContent: "space-between",
             gap: 12,
-            backgroundColor: "var(--teal-50)",
-            borderColor: "var(--teal-500)",
+            backgroundColor: "var(--saffron-50)",
+            borderColor: "var(--saffron-500)",
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: 11 }}>
@@ -279,7 +301,7 @@ export default function LearnPage() {
                 width: 40,
                 height: 40,
                 borderRadius: 12,
-                backgroundColor: "var(--teal-500)",
+                backgroundColor: "var(--saffron-500)",
                 color: "#fff",
                 display: "inline-flex",
                 alignItems: "center",
@@ -290,10 +312,22 @@ export default function LearnPage() {
               <Dumbbell size={20} />
             </div>
             <div>
-              <div style={{ fontSize: "0.96rem", fontWeight: 900, color: "var(--teal-600)" }}>
+              <div
+                style={{
+                  fontSize: "0.96rem",
+                  fontWeight: 900,
+                  color: "var(--saffron-600)",
+                }}
+              >
                 Zəif sözləri təkrarla
               </div>
-              <div style={{ fontSize: "0.8rem", fontWeight: 700, color: "var(--ink-secondary)" }}>
+              <div
+                style={{
+                  fontSize: "0.8rem",
+                  fontWeight: 700,
+                  color: "var(--ink-secondary)",
+                }}
+              >
                 {weakLexemeIds.length > 0
                   ? `${weakLexemeIds.length} söz SM-2 təkrarı gözləyir`
                   : "Ağıllı SM-2 aralığı ilə sürətli məşq (+15 XP)"}
@@ -303,9 +337,9 @@ export default function LearnPage() {
 
           <span
             style={{
-              padding: "5px 10px",
+              padding: "5px 11px",
               borderRadius: 999,
-              backgroundColor: "var(--teal-500)",
+              backgroundColor: "var(--saffron-500)",
               color: "#fff",
               fontSize: "0.76rem",
               fontWeight: 900,
@@ -316,14 +350,17 @@ export default function LearnPage() {
           </span>
         </Link>
 
-        {/* 3 Units Skill Path */}
+        {/* 3 Units Journey Timeline */}
         <h1 style={{ fontSize: "1.12rem", fontWeight: 900, marginBottom: -6 }}>
-          Tədris Xəritəsi (Bölmə 1–3)
+          Tədris Yolu (Bölmə 1–3)
         </h1>
 
         {UNITS.map((unit) => (
-          <section key={unit.id} style={{ display: "flex", flexDirection: "column" }}>
-            {/* Unit Banner */}
+          <section
+            key={unit.id}
+            style={{ display: "flex", flexDirection: "column" }}
+          >
+            {/* Unit Chapter Banner */}
             <div className={`unit-banner ${unit.theme}`}>
               <div
                 style={{
@@ -345,7 +382,13 @@ export default function LearnPage() {
                   >
                     Bölmə {unit.number} • {unit.titleEn}
                   </div>
-                  <h2 style={{ fontSize: "1.3rem", fontWeight: 900, lineHeight: 1.2 }}>
+                  <h2
+                    style={{
+                      fontSize: "1.28rem",
+                      fontWeight: 900,
+                      lineHeight: 1.2,
+                    }}
+                  >
                     {unit.titleAz}
                   </h2>
                 </div>
@@ -365,8 +408,8 @@ export default function LearnPage() {
                     alignItems: "center",
                     gap: 6,
                     padding: "8px 12px",
-                    borderRadius: 12,
-                    border: "2px solid rgba(255,255,255,0.45)",
+                    borderRadius: 11,
+                    border: "1.5px solid rgba(255,255,255,0.48)",
                     backgroundColor: "rgba(255,255,255,0.16)",
                     color: "#ffffff",
                     fontSize: "0.8rem",
@@ -385,9 +428,9 @@ export default function LearnPage() {
               </p>
             </div>
 
-            {/* 5 Lesson Nodes */}
-            <div className="lesson-path-list">
-              {unit.lessons.map((lesson, idx) => {
+            {/* Vertical Connected Journey Timeline */}
+            <div className="journey-timeline">
+              {unit.lessons.map((lesson) => {
                 const record = completedLessons[lesson.id];
                 const isCompleted = Boolean(record);
                 const unlocked = isLessonUnlocked(
@@ -396,91 +439,170 @@ export default function LearnPage() {
                   unlockedUnit
                 );
                 const isCurrent = lesson.id === nextActiveLessonId;
-                const offsetX = NODE_OFFSETS[idx % NODE_OFFSETS.length];
+                const displayNumber = lesson.id.replace("-", ".");
 
                 return (
-                  <div
-                    key={lesson.id}
-                    className="lesson-node-wrapper"
-                    style={{
-                      transform: `translateX(${offsetX}px)`,
-                      position: "relative",
-                    }}
-                  >
-                    {isCurrent && (
-                      <div
-                        style={{
-                          padding: "4px 12px",
-                          borderRadius: 999,
-                          backgroundColor: "var(--bg-card)",
-                          border: "2px solid var(--amber-500)",
-                          color: "var(--amber-600)",
-                          fontSize: "0.75rem",
-                          fontWeight: 900,
-                          marginBottom: 4,
-                          boxShadow: "0 3px 0 var(--border-card)",
-                        }}
-                      >
-                        BAŞLA
-                      </div>
-                    )}
-
-                    <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                      <button
-                        type="button"
-                        id={`lesson-node-${lesson.id}`}
-                        disabled={!unlocked}
-                        onClick={() => {
-                          playTapSfx(soundEnabled);
-                          router.push(`/lesson/${lesson.id}`);
-                        }}
-                        className={`lesson-node-btn ${
-                          isCompleted
-                            ? "completed"
-                            : unlocked
-                            ? `unlocked ${unit.theme}`
-                            : "locked"
-                        } ${isCurrent ? "current-pulse" : ""}`}
-                        aria-label={`Dərs ${lesson.id}: ${lesson.titleAz}`}
-                      >
-                        {isCompleted ? (
-                          <Check size={32} strokeWidth={3} />
-                        ) : !unlocked ? (
-                          <Lock size={26} />
-                        ) : lesson.isReview ? (
-                          <Crown size={30} />
-                        ) : (
-                          <Star size={30} fill="currentColor" />
-                        )}
-                      </button>
-
-                      {isCurrent && <BulbulMascot pose="idle" size={64} />}
-                    </div>
-
-                    <div style={{ textAlign: "center", maxWidth: 190, marginTop: 2 }}>
-                      <div
-                        style={{
-                          fontSize: "0.88rem",
-                          fontWeight: 900,
-                          color: unlocked
-                            ? "var(--ink-primary)"
-                            : "var(--ink-muted)",
-                        }}
-                      >
-                        {lesson.id.replace("-", ".")} {lesson.titleAz}
-                      </div>
-                      {record && (
-                        <div
-                          style={{
-                            fontSize: "0.73rem",
-                            fontWeight: 800,
-                            color: "var(--amber-600)",
-                          }}
-                        >
-                          ✓ {record.bestAccuracy}% dəqiqlik
-                        </div>
+                  <div key={lesson.id} className="journey-row">
+                    {/* Spine Milestone Marker */}
+                    <div
+                      className={`journey-marker ${
+                        isCompleted
+                          ? "completed"
+                          : isCurrent
+                          ? "current"
+                          : unlocked
+                          ? `unlocked ${unit.theme}`
+                          : ""
+                      }`}
+                      aria-hidden="true"
+                    >
+                      {isCompleted ? (
+                        <Check size={20} strokeWidth={3} />
+                      ) : !unlocked ? (
+                        <Lock size={17} />
+                      ) : lesson.isReview ? (
+                        <Award size={20} />
+                      ) : (
+                        displayNumber
                       )}
                     </div>
+
+                    {/* Structured Lesson Card */}
+                    <button
+                      type="button"
+                      id={`lesson-node-${lesson.id}`}
+                      disabled={!unlocked}
+                      onClick={() => {
+                        playTapSfx(soundEnabled);
+                        router.push(`/lesson/${lesson.id}`);
+                      }}
+                      className={`journey-card ${
+                        isCurrent
+                          ? "active-card"
+                          : lesson.isReview && unlocked
+                          ? "checkpoint-card"
+                          : ""
+                      }`}
+                    >
+                      <div
+                        style={{
+                          display: "flex",
+                          alignItems: "flex-start",
+                          justifyContent: "space-between",
+                          gap: 10,
+                          width: "100%",
+                        }}
+                      >
+                        <div style={{ flex: 1 }}>
+                          <div
+                            style={{
+                              display: "flex",
+                              alignItems: "center",
+                              gap: 7,
+                              flexWrap: "wrap",
+                            }}
+                          >
+                            <span
+                              style={{
+                                fontSize: "0.75rem",
+                                fontWeight: 900,
+                                color: isCurrent
+                                  ? "var(--brand-600)"
+                                  : lesson.isReview
+                                  ? "var(--saffron-600)"
+                                  : "var(--ink-muted)",
+                                textTransform: "uppercase",
+                                letterSpacing: "0.03em",
+                              }}
+                            >
+                              {lesson.isReview
+                                ? `Bölmə Sınağı • ${displayNumber}`
+                                : `Dərs ${displayNumber}`}
+                            </span>
+
+                            {record && (
+                              <span
+                                style={{
+                                  fontSize: "0.72rem",
+                                  fontWeight: 800,
+                                  padding: "1px 7px",
+                                  borderRadius: 999,
+                                  backgroundColor: "var(--saffron-100)",
+                                  color: "var(--saffron-600)",
+                                }}
+                              >
+                                ✓ {record.bestAccuracy}%
+                              </span>
+                            )}
+                          </div>
+
+                          <div
+                            style={{
+                              fontSize: "1.04rem",
+                              fontWeight: 900,
+                              color: "var(--ink-primary)",
+                              marginTop: 2,
+                            }}
+                          >
+                            {lesson.titleAz}
+                          </div>
+
+                          <div
+                            style={{
+                              fontSize: "0.82rem",
+                              fontWeight: 600,
+                              color: "var(--ink-secondary)",
+                              marginTop: 2,
+                            }}
+                          >
+                            {lesson.subtitleAz}
+                          </div>
+                        </div>
+
+                        {isCurrent ? (
+                          <BulbulMascot pose="idle" size={58} />
+                        ) : (
+                          <div
+                            style={{
+                              display: "inline-flex",
+                              alignItems: "center",
+                              gap: 4,
+                              fontSize: "0.78rem",
+                              fontWeight: 800,
+                              color: unlocked
+                                ? "var(--brand-600)"
+                                : "var(--ink-muted)",
+                              flexShrink: 0,
+                              marginTop: 2,
+                            }}
+                          >
+                            <span>+{lesson.xpReward} XP</span>
+                            {unlocked && <ChevronRight size={16} />}
+                          </div>
+                        )}
+                      </div>
+
+                      {isCurrent && (
+                        <div
+                          style={{
+                            marginTop: 4,
+                            padding: "9px 14px",
+                            borderRadius: 10,
+                            backgroundColor: "var(--brand-500)",
+                            color: "#ffffff",
+                            fontSize: "0.88rem",
+                            fontWeight: 800,
+                            display: "inline-flex",
+                            alignItems: "center",
+                            justifyContent: "space-between",
+                            width: "100%",
+                          }}
+                        >
+                          <span>Dərsə başla (+{lesson.xpReward} XP)</span>
+                          <ArrowRight size={17} />
+                        </div>
+                      )}
+                    </button>
                   </div>
                 );
               })}

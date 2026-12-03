@@ -3,7 +3,14 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowRight, Check, Clock, Compass, Sparkles, Volume2 } from "lucide-react";
+import {
+  ArrowRight,
+  Check,
+  Clock,
+  Compass,
+  Sparkles,
+  Volume2,
+} from "lucide-react";
 import { BulbulMascot } from "@/components/BulbulMascot";
 import {
   type DailyGoalMinutes,
@@ -84,7 +91,7 @@ export default function HomePage() {
               width: 34,
               height: 34,
               borderRadius: 10,
-              backgroundColor: "var(--emerald-500)",
+              backgroundColor: "var(--brand-500)",
               color: "#fff",
               fontWeight: 900,
               fontSize: "1.05rem",
@@ -97,10 +104,10 @@ export default function HomePage() {
           </span>
           <span
             style={{
-              fontSize: "1.3rem",
+              fontSize: "1.32rem",
               fontWeight: 900,
               letterSpacing: "-0.02em",
-              color: "var(--emerald-500)",
+              color: "var(--brand-500)",
             }}
           >
             Bülbül
@@ -113,9 +120,9 @@ export default function HomePage() {
             fontWeight: 800,
             padding: "5px 11px",
             borderRadius: 999,
-            backgroundColor: "var(--emerald-50)",
-            color: "var(--emerald-600)",
-            border: "1.5px solid var(--emerald-100)",
+            backgroundColor: "var(--saffron-50)",
+            color: "var(--saffron-600)",
+            border: "1.5px solid var(--saffron-100)",
           }}
         >
           🇦🇿 100% Pulsuz Beta
@@ -127,8 +134,8 @@ export default function HomePage() {
         <section
           className="card"
           style={{
-            backgroundColor: "var(--emerald-50)",
-            borderColor: "var(--emerald-500)",
+            backgroundColor: "var(--brand-50)",
+            borderColor: "var(--brand-500)",
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
@@ -140,7 +147,7 @@ export default function HomePage() {
               style={{
                 fontSize: "0.8rem",
                 fontWeight: 800,
-                color: "var(--emerald-600)",
+                color: "var(--brand-600)",
               }}
             >
               Xoş qayıtdın! 🔥 {currentStreak} gün • ⚡ {totalXp} XP
@@ -171,7 +178,7 @@ export default function HomePage() {
           paddingTop: 4,
         }}
       >
-        <BulbulMascot pose="encouraging" size={146} />
+        <BulbulMascot pose="encouraging" size={148} />
         <h1
           style={{
             fontSize: "1.88rem",
@@ -184,7 +191,7 @@ export default function HomePage() {
         </h1>
         <p
           style={{
-            fontSize: "1.03rem",
+            fontSize: "1.02rem",
             fontWeight: 600,
             color: "var(--ink-secondary)",
             maxWidth: 380,
@@ -196,7 +203,10 @@ export default function HomePage() {
       </section>
 
       {/* Instant 15-Second Onboarding: Pick Daily Goal + Start */}
-      <section className="card" style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+      <section
+        className="card"
+        style={{ display: "flex", flexDirection: "column", gap: 14 }}
+      >
         <div
           style={{
             display: "flex",
@@ -213,20 +223,26 @@ export default function HomePage() {
               fontWeight: 900,
             }}
           >
-            <Clock size={17} color="var(--teal-500)" /> Gündəlik hədəfini seç:
+            <Clock size={17} color="var(--brand-500)" /> Gündəlik hədəfini seç:
           </span>
           <span
             style={{
               fontSize: "0.8rem",
               fontWeight: 800,
-              color: "var(--teal-600)",
+              color: "var(--brand-600)",
             }}
           >
             {GOAL_MINUTES_TO_XP[selectedGoal]} XP / gün
           </span>
         </div>
 
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 8 }}>
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(3, 1fr)",
+            gap: 8,
+          }}
+        >
           {DAILY_GOALS.map((g) => {
             const active = selectedGoal === g.minutes;
             return (
@@ -240,23 +256,23 @@ export default function HomePage() {
                 }}
                 style={{
                   padding: "10px 8px",
-                  borderRadius: 14,
-                  border: `2px solid ${
-                    active ? "var(--emerald-500)" : "var(--border-card)"
+                  borderRadius: 12,
+                  border: `1.5px solid ${
+                    active ? "var(--brand-500)" : "var(--border-card)"
                   }`,
-                  backgroundColor: active ? "var(--emerald-50)" : "var(--bg-card)",
+                  backgroundColor: active ? "var(--brand-50)" : "var(--bg-card)",
                   boxShadow: active
-                    ? "0 3px 0 var(--emerald-500)"
-                    : "0 3px 0 var(--border-card-lip)",
+                    ? "0 2px 0 var(--brand-500)"
+                    : "0 2px 0 var(--border-card-lip)",
                   cursor: "pointer",
                   textAlign: "center",
                 }}
               >
                 <div
                   style={{
-                    fontSize: "0.94rem",
+                    fontSize: "0.93rem",
                     fontWeight: 900,
-                    color: active ? "var(--emerald-600)" : "var(--ink-primary)",
+                    color: active ? "var(--brand-600)" : "var(--ink-primary)",
                   }}
                 >
                   {g.labelAz}
@@ -276,7 +292,14 @@ export default function HomePage() {
           })}
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 4 }}>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: 10,
+            marginTop: 4,
+          }}
+        >
           <button
             type="button"
             id="start-from-scratch-btn"
@@ -293,7 +316,7 @@ export default function HomePage() {
             className="btn btn-secondary"
             onClick={handlePlacementCheck}
           >
-            <Compass size={19} color="var(--teal-500)" />
+            <Compass size={19} color="var(--saffron-500)" />
             Səviyyəni yoxla (8 sual)
           </button>
         </div>
@@ -309,52 +332,112 @@ export default function HomePage() {
               textDecoration: "underline",
             }}
           >
-            Bütün dərslərə və tədris xəritəsinə bax
+            Bütün dərslərə və tədris yoluna bax
           </Link>
         </div>
       </section>
 
       {/* Why Bülbül for Azerbaijani Speakers */}
       <section style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-        <h2 style={{ fontSize: "1.02rem", fontWeight: 900, color: "var(--ink-primary)" }}>
+        <h2
+          style={{
+            fontSize: "1.02rem",
+            fontWeight: 900,
+            color: "var(--ink-primary)",
+          }}
+        >
           Niyə məhz Bülbül?
         </h2>
 
-        <div className="card" style={{ padding: 14, display: "flex", gap: 12, alignItems: "flex-start" }}>
-          <Sparkles size={22} color="var(--emerald-500)" style={{ flexShrink: 0, marginTop: 2 }} />
+        <div
+          className="card"
+          style={{
+            padding: 14,
+            display: "flex",
+            gap: 12,
+            alignItems: "flex-start",
+          }}
+        >
+          <Sparkles
+            size={21}
+            color="var(--brand-500)"
+            style={{ flexShrink: 0, marginTop: 2 }}
+          />
           <div>
             <div style={{ fontWeight: 800, fontSize: "0.95rem" }}>
               Azərbaycan dilinin məntiqinə uyğun izahlar
             </div>
-            <p style={{ fontSize: "0.85rem", color: "var(--ink-secondary)", marginTop: 2 }}>
+            <p
+              style={{
+                fontSize: "0.85rem",
+                color: "var(--ink-secondary)",
+                marginTop: 2,
+              }}
+            >
               «O» və «onun» fərqi (he/she/it), mütləq «am/is/are», «alma» ilə
               «almanı» (a/an/the) və bizim «ə» səsimizlə tələffüz körpüləri.
             </p>
           </div>
         </div>
 
-        <div className="card" style={{ padding: 14, display: "flex", gap: 12, alignItems: "flex-start" }}>
-          <Check size={22} color="var(--teal-500)" style={{ flexShrink: 0, marginTop: 2 }} />
+        <div
+          className="card"
+          style={{
+            padding: 14,
+            display: "flex",
+            gap: 12,
+            alignItems: "flex-start",
+          }}
+        >
+          <Check
+            size={21}
+            color="var(--pomegranate-500)"
+            style={{ flexShrink: 0, marginTop: 2 }}
+          />
           <div>
             <div style={{ fontWeight: 800, fontSize: "0.95rem" }}>
-              Cəzalandıran «Ürəklər» yoxdur
+              Cəzasız, fasiləsiz öyrənmə mühiti
             </div>
-            <p style={{ fontSize: "0.85rem", color: "var(--ink-secondary)", marginTop: 2 }}>
+            <p
+              style={{
+                fontSize: "0.85rem",
+                color: "var(--ink-secondary)",
+                marginTop: 2,
+              }}
+            >
               Səhv etdikdə bloklanmırsan — səhv suallar dərsin sonunda yenidən
-              qarşına çıxır ki, 100% öyrənəsən.
+              qarşına çıxır ki, 100% mənimsəyəsən.
             </p>
           </div>
         </div>
 
-        <div className="card" style={{ padding: 14, display: "flex", gap: 12, alignItems: "flex-start" }}>
-          <Volume2 size={22} color="var(--amber-500)" style={{ flexShrink: 0, marginTop: 2 }} />
+        <div
+          className="card"
+          style={{
+            padding: 14,
+            display: "flex",
+            gap: 12,
+            alignItems: "flex-start",
+          }}
+        >
+          <Volume2
+            size={21}
+            color="var(--saffron-500)"
+            style={{ flexShrink: 0, marginTop: 2 }}
+          />
           <div>
             <div style={{ fontWeight: 800, fontSize: "0.95rem" }}>
-              Normal (1.0x) və Yavaş Tısbağa (0.72x) Dinləmə
+              Normal (1.0x) və Yavaş (0.72x) Dinləmə
             </div>
-            <p style={{ fontSize: "0.85rem", color: "var(--ink-secondary)", marginTop: 2 }}>
-              İngiliscə danışıq səsini həm təbii sürətdə, həm də təmiz yavaşladılmış
-              rejimdə dinlə və qur.
+            <p
+              style={{
+                fontSize: "0.85rem",
+                color: "var(--ink-secondary)",
+                marginTop: 2,
+              }}
+            >
+              İngiliscə danışıq səsini həm təbii sürətdə, həm də təmiz
+              yavaşladılmış rejimdə dinlə və qur.
             </p>
           </div>
         </div>

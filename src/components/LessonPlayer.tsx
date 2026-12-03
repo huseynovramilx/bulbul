@@ -61,11 +61,7 @@ function deterministicShuffle<T>(arr: T[], seedStr: string): T[] {
     const j = Math.abs(seed) % (i + 1);
     [copy[i], copy[j]] = [copy[j], copy[i]];
   }
-  // Ensure shuffled word order isn't accidentally identical when length >= 3
-  if (
-    copy.length >= 3 &&
-    copy.every((item, idx) => item === arr[idx])
-  ) {
+  if (copy.length >= 3 && copy.every((item, idx) => item === arr[idx])) {
     [copy[0], copy[1]] = [copy[1], copy[0]];
   }
   return copy;
@@ -103,13 +99,11 @@ export function LessonPlayer({
   const [combo, setCombo] = useState(0);
   const [maxCombo, setMaxCombo] = useState(0);
 
-  // Per-exercise interaction state
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [selectedTileIndices, setSelectedTileIndices] = useState<number[]>([]);
   const [typedText, setTypedText] = useState("");
   const inputRef = useRef<HTMLInputElement | null>(null);
 
-  // Match pairs state
   const [selectedAzPairId, setSelectedAzPairId] = useState<string | null>(null);
   const [selectedEnPairId, setSelectedEnPairId] = useState<string | null>(null);
   const [matchedPairIds, setMatchedPairIds] = useState<string[]>([]);
@@ -119,7 +113,6 @@ export function LessonPlayer({
   } | null>(null);
   const [pairMistakes, setPairMistakes] = useState(0);
 
-  // Feedback sheet state
   const [feedback, setFeedback] = useState<{
     isCorrect: boolean;
     userAnswer: string;
@@ -130,7 +123,6 @@ export function LessonPlayer({
     reported?: boolean;
   } | null>(null);
 
-  // Celebration screen state
   const [completionSummary, setCompletionSummary] = useState<{
     totalEarnedXp: number;
     comboBonusXp: number;
@@ -189,9 +181,17 @@ export function LessonPlayer({
     }
   }, [currentItem?.itemKey, currentEx]);
 
-  // Handle Match Pairs selection logic
-  const handlePairSelect = (side: "az" | "en", pairId: string, audioText?: string) => {
-    if (feedback || matchedPairIds.includes(pairId) || !currentEx || currentEx.type !== "match_pairs") {
+  const handlePairSelect = (
+    side: "az" | "en",
+    pairId: string,
+    audioText?: string
+  ) => {
+    if (
+      feedback ||
+      matchedPairIds.includes(pairId) ||
+      !currentEx ||
+      currentEx.type !== "match_pairs"
+    ) {
       return;
     }
 
@@ -214,7 +214,6 @@ export function LessonPlayer({
         setSelectedEnPairId(null);
 
         if (updatedMatched.length === currentEx.pairs.length) {
-          // Completed all 5 pairs!
           playCorrectSfx(soundEnabled);
           const nextCombo = combo + 1;
           setCombo(nextCombo);
@@ -260,7 +259,7 @@ export function LessonPlayer({
       case "type_answer":
         return typedText.trim().length > 0;
       case "match_pairs":
-        return false; // Auto-completes when all 5 pairs match
+        return false;
     }
   }, [currentEx, feedback, selectedOption, selectedTileIndices, typedText]);
 
@@ -336,7 +335,6 @@ export function LessonPlayer({
       playMistakeSfx(soundEnabled);
       setCombo(0);
       recordExerciseReview(currentEx.lexemeIds, { isCorrect: false });
-      // Re-queue missed exercise to the end of the lesson until answered 100% correctly!
       setQueue((prev) => [
         ...prev,
         {
@@ -372,7 +370,6 @@ export function LessonPlayer({
       return;
     }
 
-    // Lesson finished 100%!
     const accuracy = Math.round((firstTryCorrectCount / initialCount) * 100);
     const comboBonusXp =
       accuracy === 100 ? 5 : maxCombo >= 5 ? 3 : maxCombo >= 3 ? 2 : 0;
@@ -392,7 +389,6 @@ export function LessonPlayer({
       streak: result.newStreak,
     });
 
-    // Trigger background Supabase sync if configured & logged in
     syncGuestToAccount(useLearnerStore.getState()).then((syncRes) => {
       if (syncRes.synced && syncRes.merged) {
         useLearnerStore.getState().applyMergedSnapshot(syncRes.merged);
@@ -417,7 +413,8 @@ export function LessonPlayer({
     }
     const start = el.selectionStart ?? typedText.length;
     const end = el.selectionEnd ?? typedText.length;
-    const charToInsert = start === 0 && typedText.length === 0 ? ch.toLocaleUpperCase("az") : ch;
+    const charToInsert =
+      start === 0 && typedText.length === 0 ? ch.toLocaleUpperCase("az") : ch;
     const nextVal =
       typedText.slice(0, start) + charToInsert + typedText.slice(end);
     setTypedText(nextVal);
@@ -440,7 +437,7 @@ export function LessonPlayer({
     setFeedback({ ...feedback, reported: true });
   };
 
-  // Render Celebration Screen when lesson is completed!
+  // Celebration Screen
   if (completionSummary) {
     return (
       <div
@@ -467,15 +464,15 @@ export function LessonPlayer({
             style={{
               padding: "5px 14px",
               borderRadius: 999,
-              backgroundColor: "var(--amber-100)",
-              color: "var(--amber-600)",
+              backgroundColor: "var(--saffron-100)",
+              color: "var(--saffron-600)",
               fontWeight: 800,
               fontSize: "0.86rem",
             }}
           >
             🎉 Dərs Tamamlandı!
           </span>
-          <h1 style={{ fontSize: "1.8rem", fontWeight: 900, lineHeight: 1.2 }}>
+          <h1 style={{ fontSize: "1.78rem", fontWeight: 900, lineHeight: 1.2 }}>
             Afərin! Bülbül kimi öyrənirsən!
           </h1>
           <p style={{ color: "var(--ink-secondary)", fontWeight: 600 }}>
@@ -491,68 +488,120 @@ export function LessonPlayer({
               marginTop: 14,
             }}
           >
-            <div className="card" style={{ padding: "14px 10px", textAlign: "center" }}>
-              <div style={{ fontSize: "0.76rem", fontWeight: 800, color: "var(--ink-muted)" }}>
+            <div
+              className="card"
+              style={{ padding: "14px 10px", textAlign: "center" }}
+            >
+              <div
+                style={{
+                  fontSize: "0.75rem",
+                  fontWeight: 800,
+                  color: "var(--ink-muted)",
+                }}
+              >
                 QAZANILAN XP
               </div>
               <div
                 style={{
                   fontSize: "1.35rem",
                   fontWeight: 900,
-                  color: "var(--emerald-500)",
+                  color: "var(--brand-500)",
                   marginTop: 4,
                 }}
               >
                 +{completionSummary.totalEarnedXp}
               </div>
               {completionSummary.comboBonusXp > 0 && (
-                <div style={{ fontSize: "0.72rem", fontWeight: 800, color: "var(--amber-600)" }}>
+                <div
+                  style={{
+                    fontSize: "0.72rem",
+                    fontWeight: 800,
+                    color: "var(--saffron-600)",
+                  }}
+                >
                   +{completionSummary.comboBonusXp} kombo!
                 </div>
               )}
             </div>
 
-            <div className="card" style={{ padding: "14px 10px", textAlign: "center" }}>
-              <div style={{ fontSize: "0.76rem", fontWeight: 800, color: "var(--ink-muted)" }}>
+            <div
+              className="card"
+              style={{ padding: "14px 10px", textAlign: "center" }}
+            >
+              <div
+                style={{
+                  fontSize: "0.75rem",
+                  fontWeight: 800,
+                  color: "var(--ink-muted)",
+                }}
+              >
                 DƏQİQLİK
               </div>
               <div
                 style={{
                   fontSize: "1.35rem",
                   fontWeight: 900,
-                  color: "var(--teal-500)",
+                  color: "var(--pomegranate-500)",
                   marginTop: 4,
                 }}
               >
                 {completionSummary.accuracy}%
               </div>
-              <div style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--ink-secondary)" }}>
+              <div
+                style={{
+                  fontSize: "0.72rem",
+                  fontWeight: 700,
+                  color: "var(--ink-secondary)",
+                }}
+              >
                 İlk cəhddən
               </div>
             </div>
 
-            <div className="card" style={{ padding: "14px 10px", textAlign: "center" }}>
-              <div style={{ fontSize: "0.76rem", fontWeight: 800, color: "var(--ink-muted)" }}>
+            <div
+              className="card"
+              style={{ padding: "14px 10px", textAlign: "center" }}
+            >
+              <div
+                style={{
+                  fontSize: "0.75rem",
+                  fontWeight: 800,
+                  color: "var(--ink-muted)",
+                }}
+              >
                 SERİYA
               </div>
               <div
                 style={{
                   fontSize: "1.35rem",
                   fontWeight: 900,
-                  color: "var(--amber-500)",
+                  color: "var(--saffron-500)",
                   marginTop: 4,
                 }}
               >
                 🔥 {completionSummary.newStreak}
               </div>
-              <div style={{ fontSize: "0.72rem", fontWeight: 700, color: "var(--ink-secondary)" }}>
+              <div
+                style={{
+                  fontSize: "0.72rem",
+                  fontWeight: 700,
+                  color: "var(--ink-secondary)",
+                }}
+              >
                 +{completionSummary.gemsEarned} 💎 daş
               </div>
             </div>
           </div>
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 24 }}>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: 10,
+            marginTop: 24,
+          }}
+        >
           <button
             type="button"
             id="celebration-share-streak-btn"
@@ -590,7 +639,10 @@ export function LessonPlayer({
     return null;
   }
 
-  const progressPct = Math.min(100, Math.round((solvedCount / initialCount) * 100));
+  const progressPct = Math.min(
+    100,
+    Math.round((solvedCount / initialCount) * 100)
+  );
 
   return (
     <div
@@ -602,13 +654,13 @@ export function LessonPlayer({
         minHeight: "100dvh",
       }}
     >
-      {/* Top Lesson Progress Header */}
+      {/* Top Lesson Progress Header (Caspian Sapphire bar + step counter) */}
       <header
         style={{
           padding: "14px 16px 10px",
           display: "flex",
           alignItems: "center",
-          gap: 12,
+          gap: 10,
         }}
       >
         <button
@@ -617,10 +669,10 @@ export function LessonPlayer({
           onClick={() => router.push("/learn")}
           aria-label="Dərsdən çıx"
           style={{
-            width: 38,
-            height: 38,
-            borderRadius: "50%",
-            border: "2px solid var(--border-card)",
+            width: 36,
+            height: 36,
+            borderRadius: 10,
+            border: "1.5px solid var(--border-card)",
             backgroundColor: "var(--bg-card)",
             display: "inline-flex",
             alignItems: "center",
@@ -629,14 +681,14 @@ export function LessonPlayer({
             flexShrink: 0,
           }}
         >
-          <X size={20} color="var(--ink-secondary)" />
+          <X size={19} color="var(--ink-secondary)" />
         </button>
 
-        {/* Progress Bar */}
+        {/* Caspian Progress Bar */}
         <div
           style={{
             flex: 1,
-            height: 14,
+            height: 10,
             borderRadius: 999,
             backgroundColor: "var(--bg-muted)",
             overflow: "hidden",
@@ -653,10 +705,21 @@ export function LessonPlayer({
             style={{
               height: "100%",
               borderRadius: 999,
-              backgroundColor: "var(--emerald-500)",
+              backgroundColor: "var(--brand-500)",
             }}
           />
         </div>
+
+        <span
+          style={{
+            fontSize: "0.78rem",
+            fontWeight: 900,
+            color: "var(--ink-secondary)",
+            flexShrink: 0,
+          }}
+        >
+          {solvedCount}/{initialCount}
+        </span>
 
         {combo >= 2 && (
           <span
@@ -664,16 +727,16 @@ export function LessonPlayer({
               display: "inline-flex",
               alignItems: "center",
               gap: 3,
-              padding: "4px 9px",
+              padding: "3px 8px",
               borderRadius: 999,
-              backgroundColor: "var(--amber-100)",
-              color: "var(--amber-600)",
-              fontSize: "0.8rem",
+              backgroundColor: "var(--saffron-100)",
+              color: "var(--saffron-600)",
+              fontSize: "0.78rem",
               fontWeight: 900,
               flexShrink: 0,
             }}
           >
-            <Flame size={14} /> {combo}x
+            <Flame size={13} /> {combo}x
           </span>
         )}
 
@@ -681,12 +744,14 @@ export function LessonPlayer({
           type="button"
           id="toggle-sound-btn"
           onClick={toggleSound}
-          aria-label={soundEnabled ? "Səs effektlərini söndür" : "Səs effektlərini yandır"}
+          aria-label={
+            soundEnabled ? "Səs effektlərini söndür" : "Səs effektlərini yandır"
+          }
           style={{
-            width: 38,
-            height: 38,
-            borderRadius: "50%",
-            border: "2px solid var(--border-card)",
+            width: 36,
+            height: 36,
+            borderRadius: 10,
+            border: "1.5px solid var(--border-card)",
             backgroundColor: "var(--bg-card)",
             display: "inline-flex",
             alignItems: "center",
@@ -696,15 +761,22 @@ export function LessonPlayer({
           }}
         >
           {soundEnabled ? (
-            <Volume2 size={18} color="var(--teal-500)" />
+            <Volume2 size={17} color="var(--brand-500)" />
           ) : (
-            <VolumeX size={18} color="var(--ink-muted)" />
+            <VolumeX size={17} color="var(--ink-muted)" />
           )}
         </button>
       </header>
 
       {/* Main Exercise Body */}
-      <main style={{ flex: 1, padding: "8px 18px 20px", display: "flex", flexDirection: "column" }}>
+      <main
+        style={{
+          flex: 1,
+          padding: "8px 18px 20px",
+          display: "flex",
+          flexDirection: "column",
+        }}
+      >
         <AnimatePresence mode="wait">
           <motion.div
             key={currentItem.itemKey}
@@ -712,7 +784,12 @@ export function LessonPlayer({
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -18 }}
             transition={{ duration: 0.2 }}
-            style={{ display: "flex", flexDirection: "column", gap: 16, flex: 1 }}
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              gap: 16,
+              flex: 1,
+            }}
           >
             {currentItem.isRetry && (
               <div
@@ -723,8 +800,8 @@ export function LessonPlayer({
                   gap: 6,
                   padding: "4px 12px",
                   borderRadius: 999,
-                  backgroundColor: "var(--amber-100)",
-                  color: "var(--amber-600)",
+                  backgroundColor: "var(--saffron-100)",
+                  color: "var(--saffron-600)",
                   fontSize: "0.8rem",
                   fontWeight: 800,
                 }}
@@ -738,16 +815,22 @@ export function LessonPlayer({
               <>
                 <span
                   style={{
-                    fontSize: "0.8rem",
+                    fontSize: "0.78rem",
                     fontWeight: 900,
-                    color: "var(--emerald-500)",
+                    color: "var(--brand-500)",
                     textTransform: "uppercase",
                     letterSpacing: "0.04em",
                   }}
                 >
                   ✨ Yeni Söz və İfadə
                 </span>
-                <h1 style={{ fontSize: "1.3rem", fontWeight: 900, lineHeight: 1.3 }}>
+                <h1
+                  style={{
+                    fontSize: "1.28rem",
+                    fontWeight: 900,
+                    lineHeight: 1.3,
+                  }}
+                >
                   {currentEx.promptAz}
                 </h1>
 
@@ -762,14 +845,14 @@ export function LessonPlayer({
                 >
                   <VocabIllustration icon={currentEx.icon} />
                   <div style={{ flex: 1 }}>
-                    <div style={{ fontSize: "1.35rem", fontWeight: 900 }}>
+                    <div style={{ fontSize: "1.34rem", fontWeight: 900 }}>
                       {currentEx.wordEn}
                     </div>
                     <div style={{ display: "flex", gap: 8, marginTop: 8 }}>
                       <button
                         type="button"
                         className="audio-btn"
-                        style={{ padding: "6px 12px", fontSize: "0.86rem" }}
+                        style={{ padding: "6px 12px", fontSize: "0.85rem" }}
                         onClick={() => playEnglishAudio(currentEx.audioText)}
                       >
                         <Volume2 size={16} /> Dinlə
@@ -777,7 +860,7 @@ export function LessonPlayer({
                       <button
                         type="button"
                         className="audio-btn turtle"
-                        style={{ padding: "6px 11px", fontSize: "0.86rem" }}
+                        style={{ padding: "6px 11px", fontSize: "0.85rem" }}
                         onClick={() =>
                           playEnglishAudio(currentEx.audioText, { slow: true })
                         }
@@ -793,9 +876,10 @@ export function LessonPlayer({
                   <div
                     style={{
                       padding: "10px 13px",
-                      borderRadius: 14,
-                      backgroundColor: "var(--amber-100)",
-                      color: "var(--amber-600)",
+                      borderRadius: 12,
+                      backgroundColor: "var(--saffron-50)",
+                      border: "1.5px solid var(--saffron-100)",
+                      color: "var(--saffron-600)",
                       fontSize: "0.86rem",
                       fontWeight: 700,
                     }}
@@ -804,7 +888,9 @@ export function LessonPlayer({
                   </div>
                 )}
 
-                <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                <div
+                  style={{ display: "flex", flexDirection: "column", gap: 10 }}
+                >
                   {shuffledMcOptions.map((opt, idx) => {
                     const isSel = selectedOption === opt;
                     const cls = feedback
@@ -831,14 +917,14 @@ export function LessonPlayer({
                         <span>{opt}</span>
                         <span
                           style={{
-                            width: 26,
-                            height: 26,
-                            borderRadius: 8,
+                            width: 25,
+                            height: 25,
+                            borderRadius: 7,
                             border: "1.5px solid var(--border-card)",
                             display: "inline-flex",
                             alignItems: "center",
                             justifyContent: "center",
-                            fontSize: "0.8rem",
+                            fontSize: "0.78rem",
                             color: "var(--ink-muted)",
                           }}
                         >
@@ -854,19 +940,13 @@ export function LessonPlayer({
             {/* 2. WORD BANK */}
             {currentEx.type === "word_bank" && (
               <>
-                <h1 style={{ fontSize: "1.28rem", fontWeight: 900 }}>
+                <h1 style={{ fontSize: "1.26rem", fontWeight: 900 }}>
                   {currentEx.direction === "az_to_en"
                     ? "Bu cümləni İngiliscə qurun:"
                     : "Bu cümləni Azərbaycanca qurun:"}
                 </h1>
 
-                <div
-                  style={{
-                    display: "flex",
-                    alignItems: "center",
-                    gap: 12,
-                  }}
-                >
+                <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
                   <BulbulMascot pose="encouraging" size={76} />
                   <div className="card" style={{ flex: 1, padding: "12px 15px" }}>
                     <div
@@ -877,18 +957,23 @@ export function LessonPlayer({
                         gap: 8,
                       }}
                     >
-                      <span style={{ fontSize: "1.08rem", fontWeight: 800 }}>
+                      <span style={{ fontSize: "1.06rem", fontWeight: 800 }}>
                         {currentEx.prompt}
                       </span>
                       {currentEx.direction === "en_to_az" && (
                         <button
                           type="button"
                           className="audio-btn"
-                          style={{ width: 38, height: 38, padding: 0, flexShrink: 0 }}
+                          style={{
+                            width: 36,
+                            height: 36,
+                            padding: 0,
+                            flexShrink: 0,
+                          }}
                           onClick={() => playEnglishAudio(currentEx.audioText)}
                           aria-label="Cümləni dinlə"
                         >
-                          <Volume2 size={18} />
+                          <Volume2 size={17} />
                         </button>
                       )}
                     </div>
@@ -898,7 +983,7 @@ export function LessonPlayer({
                           marginTop: 6,
                           fontSize: "0.82rem",
                           fontWeight: 800,
-                          color: "var(--teal-600)",
+                          color: "var(--brand-600)",
                         }}
                       >
                         👤 İpucu: {currentEx.contextHintAz}
@@ -910,11 +995,11 @@ export function LessonPlayer({
                 {/* Selected Tiles Tray */}
                 <div
                   style={{
-                    minHeight: 76,
+                    minHeight: 74,
                     padding: 12,
-                    borderRadius: 16,
+                    borderRadius: 14,
                     backgroundColor: "var(--bg-subtle)",
-                    border: "2px dashed var(--border-card-lip)",
+                    border: "1.5px dashed var(--border-card-lip)",
                     display: "flex",
                     flexWrap: "wrap",
                     gap: 8,
@@ -989,7 +1074,7 @@ export function LessonPlayer({
             {/* 3. LISTEN AND BUILD */}
             {currentEx.type === "listen_and_build" && (
               <>
-                <h1 style={{ fontSize: "1.28rem", fontWeight: 900 }}>
+                <h1 style={{ fontSize: "1.26rem", fontWeight: 900 }}>
                   {currentEx.promptAz}
                 </h1>
 
@@ -999,18 +1084,18 @@ export function LessonPlayer({
                     alignItems: "center",
                     justifyContent: "center",
                     gap: 14,
-                    padding: "14px 0 6px",
+                    padding: "12px 0 6px",
                   }}
                 >
                   <button
                     type="button"
                     id="listen-normal-btn"
                     className="audio-btn"
-                    style={{ width: 84, height: 84, borderRadius: 24 }}
+                    style={{ width: 82, height: 82, borderRadius: 22 }}
                     onClick={() => playEnglishAudio(currentEx.audioText)}
                     aria-label="Normal sürətlə dinlə (1.0x)"
                   >
-                    <Volume2 size={36} />
+                    <Volume2 size={34} />
                   </button>
 
                   <button
@@ -1018,9 +1103,9 @@ export function LessonPlayer({
                     id="listen-slow-btn"
                     className="audio-btn turtle"
                     style={{
-                      height: 84,
+                      height: 82,
                       paddingInline: 18,
-                      borderRadius: 24,
+                      borderRadius: 22,
                       flexDirection: "column",
                       gap: 3,
                     }}
@@ -1029,8 +1114,8 @@ export function LessonPlayer({
                     }
                     aria-label="Yavaş sürətlə dinlə (0.72x)"
                   >
-                    <Turtle size={28} />
-                    <span style={{ fontSize: "0.76rem", fontWeight: 900 }}>
+                    <Turtle size={26} />
+                    <span style={{ fontSize: "0.75rem", fontWeight: 900 }}>
                       0.72x Yavaş
                     </span>
                   </button>
@@ -1039,11 +1124,11 @@ export function LessonPlayer({
                 {/* Selected Tiles Tray */}
                 <div
                   style={{
-                    minHeight: 76,
+                    minHeight: 74,
                     padding: 12,
-                    borderRadius: 16,
+                    borderRadius: 14,
                     backgroundColor: "var(--bg-subtle)",
-                    border: "2px dashed var(--border-card-lip)",
+                    border: "1.5px dashed var(--border-card-lip)",
                     display: "flex",
                     flexWrap: "wrap",
                     gap: 8,
@@ -1113,11 +1198,18 @@ export function LessonPlayer({
             {/* 4. MATCH PAIRS (5 AZ <-> 5 EN) */}
             {currentEx.type === "match_pairs" && (
               <>
-                <h1 style={{ fontSize: "1.28rem", fontWeight: 900 }}>
+                <h1 style={{ fontSize: "1.26rem", fontWeight: 900 }}>
                   {currentEx.promptAz}
                 </h1>
-                <p style={{ fontSize: "0.88rem", color: "var(--ink-secondary)", marginTop: -8 }}>
-                  Sol sütundakı Azərbaycanca sözü sağdakı İngiliscə qarşılığı ilə birləşdirin:
+                <p
+                  style={{
+                    fontSize: "0.88rem",
+                    color: "var(--ink-secondary)",
+                    marginTop: -8,
+                  }}
+                >
+                  Sol sütundakı Azərbaycanca sözü sağdakı İngiliscə qarşılığı ilə
+                  birləşdirin:
                 </p>
 
                 <div
@@ -1128,8 +1220,13 @@ export function LessonPlayer({
                     marginTop: 4,
                   }}
                 >
-                  {/* Left: Azerbaijani */}
-                  <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                  <div
+                    style={{
+                      display: "flex",
+                      flexDirection: "column",
+                      gap: 10,
+                    }}
+                  >
                     {currentEx.pairs.map((p) => {
                       const isMatched = matchedPairIds.includes(p.id);
                       const isSelected = selectedAzPairId === p.id;
@@ -1152,7 +1249,7 @@ export function LessonPlayer({
                           style={{
                             justifyContent: "center",
                             textAlign: "center",
-                            minHeight: 54,
+                            minHeight: 52,
                             opacity: isMatched ? 0.58 : 1,
                           }}
                           onClick={() => handlePairSelect("az", p.id)}
@@ -1163,8 +1260,13 @@ export function LessonPlayer({
                     })}
                   </div>
 
-                  {/* Right: English */}
-                  <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                  <div
+                    style={{
+                      display: "flex",
+                      flexDirection: "column",
+                      gap: 10,
+                    }}
+                  >
                     {shuffledRightPairs.map((p) => {
                       const isMatched = matchedPairIds.includes(p.id);
                       const isSelected = selectedEnPairId === p.id;
@@ -1187,7 +1289,7 @@ export function LessonPlayer({
                           style={{
                             justifyContent: "center",
                             textAlign: "center",
-                            minHeight: 54,
+                            minHeight: 52,
                             opacity: isMatched ? 0.58 : 1,
                           }}
                           onClick={() =>
@@ -1206,7 +1308,7 @@ export function LessonPlayer({
             {/* 5. FILL BLANK */}
             {currentEx.type === "fill_blank" && (
               <>
-                <h1 style={{ fontSize: "1.25rem", fontWeight: 900 }}>
+                <h1 style={{ fontSize: "1.24rem", fontWeight: 900 }}>
                   {currentEx.promptAz}
                 </h1>
 
@@ -1223,7 +1325,7 @@ export function LessonPlayer({
                   </div>
                   <div
                     style={{
-                      fontSize: "1.25rem",
+                      fontSize: "1.24rem",
                       fontWeight: 900,
                       lineHeight: 1.6,
                       display: "flex",
@@ -1240,12 +1342,12 @@ export function LessonPlayer({
                         minWidth: 74,
                         padding: "3px 14px",
                         borderRadius: 10,
-                        borderBottom: "3px solid var(--teal-500)",
+                        borderBottom: "2.5px solid var(--brand-500)",
                         backgroundColor: selectedOption
-                          ? "var(--teal-50)"
+                          ? "var(--brand-50)"
                           : "var(--bg-subtle)",
                         color: selectedOption
-                          ? "var(--teal-600)"
+                          ? "var(--brand-600)"
                           : "var(--ink-muted)",
                         textAlign: "center",
                       }}
@@ -1258,7 +1360,9 @@ export function LessonPlayer({
                   </div>
                 </div>
 
-                <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                <div
+                  style={{ display: "flex", flexDirection: "column", gap: 10 }}
+                >
                   {shuffledMcOptions.map((opt, idx) => {
                     const isSel = selectedOption === opt;
                     const cls = feedback
@@ -1293,7 +1397,7 @@ export function LessonPlayer({
             {/* 6. TYPE ANSWER */}
             {currentEx.type === "type_answer" && (
               <>
-                <h1 style={{ fontSize: "1.26rem", fontWeight: 900 }}>
+                <h1 style={{ fontSize: "1.25rem", fontWeight: 900 }}>
                   {currentEx.direction === "az_to_en"
                     ? "İngiliscə tərcüməni yazın:"
                     : "Azərbaycanca tərcüməni yazın:"}
@@ -1310,14 +1414,19 @@ export function LessonPlayer({
                         gap: 8,
                       }}
                     >
-                      <span style={{ fontSize: "1.08rem", fontWeight: 800 }}>
+                      <span style={{ fontSize: "1.06rem", fontWeight: 800 }}>
                         {currentEx.prompt}
                       </span>
                       {currentEx.direction === "en_to_az" && (
                         <button
                           type="button"
                           className="audio-btn"
-                          style={{ width: 36, height: 36, padding: 0, flexShrink: 0 }}
+                          style={{
+                            width: 36,
+                            height: 36,
+                            padding: 0,
+                            flexShrink: 0,
+                          }}
                           onClick={() => playEnglishAudio(currentEx.audioText)}
                           aria-label="Tələffüzü dinlə"
                         >
@@ -1331,7 +1440,7 @@ export function LessonPlayer({
                           marginTop: 6,
                           fontSize: "0.82rem",
                           fontWeight: 800,
-                          color: "var(--teal-600)",
+                          color: "var(--brand-600)",
                         }}
                       >
                         👤 İpucu: {currentEx.contextHintAz}
@@ -1395,7 +1504,6 @@ export function LessonPlayer({
                     </div>
                   )}
 
-                  {/* Helpful apostrophe chip for English contractions */}
                   {currentEx.direction === "az_to_en" && (
                     <div className="az-char-bar">
                       {["'", "I'm", "don't", "doesn't"].map((token) => (
@@ -1407,7 +1515,13 @@ export function LessonPlayer({
                           style={{ fontSize: "0.88rem", paddingInline: 12 }}
                           onClick={() =>
                             handleInsertAzChar(
-                              token === "'" ? "'" : `${typedText && !typedText.endsWith(" ") ? " " : ""}${token}`
+                              token === "'"
+                                ? "'"
+                                : `${
+                                    typedText && !typedText.endsWith(" ")
+                                      ? " "
+                                      : ""
+                                  }${token}`
                             )
                           }
                         >
@@ -1423,16 +1537,10 @@ export function LessonPlayer({
         </AnimatePresence>
       </main>
 
-      {/* Bottom Action Bar OR Feedback Sheet */}
+      {/* Bottom Action Bar OR Elevated Feedback Callout Card */}
       {!feedback ? (
         currentEx.type !== "match_pairs" && (
-          <footer
-            style={{
-              padding: "14px 18px calc(16px + env(safe-area-inset-bottom, 0px))",
-              borderTop: "2px solid var(--border-card)",
-              backgroundColor: "var(--bg-shell)",
-            }}
-          >
+          <footer className="feedback-footer-wrap">
             <button
               type="button"
               id="check-answer-btn"
@@ -1446,142 +1554,149 @@ export function LessonPlayer({
         )
       ) : (
         <motion.footer
-          initial={{ y: 40, opacity: 0 }}
+          initial={{ y: 24, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
-          transition={{ duration: 0.18 }}
-          className={`feedback-sheet ${feedback.isCorrect ? "correct" : "wrong"}`}
+          transition={{ duration: 0.16 }}
+          className="feedback-footer-wrap"
         >
           <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "space-between",
-              gap: 10,
-              marginBottom: 8,
-            }}
+            className={`feedback-callout ${
+              feedback.isCorrect ? "correct" : "wrong"
+            }`}
           >
-            <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-              <span
-                style={{
-                  width: 30,
-                  height: 30,
-                  borderRadius: "50%",
-                  backgroundColor: feedback.isCorrect
-                    ? "var(--emerald-500)"
-                    : "var(--coral-500)",
-                  color: "#fff",
-                  display: "inline-flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                }}
-              >
-                {feedback.isCorrect ? <Check size={18} /> : <X size={18} />}
-              </span>
-              <strong
-                style={{
-                  fontSize: "1.12rem",
-                  fontWeight: 900,
-                  color: feedback.isCorrect
-                    ? "var(--emerald-600)"
-                    : "var(--coral-600)",
-                }}
-              >
-                {feedback.isCorrect ? "Əla!" : "Doğru cavab:"}
-              </strong>
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: 10,
+                marginBottom: 6,
+              }}
+            >
+              <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                <span
+                  style={{
+                    width: 26,
+                    height: 26,
+                    borderRadius: 8,
+                    backgroundColor: feedback.isCorrect
+                      ? "var(--valid-500)"
+                      : "var(--invalid-500)",
+                    color: "#fff",
+                    display: "inline-flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                  }}
+                >
+                  {feedback.isCorrect ? <Check size={16} /> : <X size={16} />}
+                </span>
+                <strong
+                  style={{
+                    fontSize: "1.05rem",
+                    fontWeight: 900,
+                    color: feedback.isCorrect
+                      ? "var(--valid-600)"
+                      : "var(--invalid-600)",
+                  }}
+                >
+                  {feedback.isCorrect ? "Əla!" : "Doğru cavab:"}
+                </strong>
+              </div>
+
+              {!feedback.isCorrect && (
+                <button
+                  type="button"
+                  id="report-answer-btn"
+                  onClick={handleReportIssue}
+                  disabled={Boolean(feedback.reported)}
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 5,
+                    padding: "4px 9px",
+                    borderRadius: 8,
+                    border: "1.5px solid var(--invalid-500)",
+                    backgroundColor: "#ffffff",
+                    color: "var(--invalid-600)",
+                    fontSize: "0.74rem",
+                    fontWeight: 800,
+                    cursor: feedback.reported ? "default" : "pointer",
+                  }}
+                >
+                  <Flag size={12} />
+                  {feedback.reported
+                    ? "Bildiriş göndərildi ✓"
+                    : "Cavabım qəbul edilməli idi"}
+                </button>
+              )}
             </div>
 
             {!feedback.isCorrect && (
-              <button
-                type="button"
-                id="report-answer-btn"
-                onClick={handleReportIssue}
-                disabled={Boolean(feedback.reported)}
+              <div
                 style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  gap: 5,
-                  padding: "5px 10px",
-                  borderRadius: 10,
-                  border: "1.5px solid var(--coral-500)",
-                  backgroundColor: "rgba(255,255,255,0.78)",
-                  color: "var(--coral-600)",
-                  fontSize: "0.76rem",
-                  fontWeight: 800,
-                  cursor: feedback.reported ? "default" : "pointer",
+                  fontSize: "1.02rem",
+                  fontWeight: 900,
+                  color: "var(--invalid-600)",
+                  marginBottom: 6,
                 }}
               >
-                <Flag size={13} />
-                {feedback.reported
-                  ? "Bildiriş göndərildi ✓"
-                  : "Cavabım qəbul edilməli idi"}
-              </button>
+                {feedback.canonicalAnswer}
+              </div>
             )}
-          </div>
 
-          {!feedback.isCorrect && (
-            <div
-              style={{
-                fontSize: "1.05rem",
-                fontWeight: 900,
-                color: "var(--coral-600)",
-                marginBottom: 6,
-              }}
-            >
-              {feedback.canonicalAnswer}
-            </div>
-          )}
+            {feedback.diacriticMessageAz && (
+              <div
+                style={{
+                  padding: "7px 11px",
+                  borderRadius: 10,
+                  backgroundColor: "var(--saffron-100)",
+                  color: "var(--saffron-600)",
+                  fontSize: "0.86rem",
+                  fontWeight: 800,
+                  marginBottom: 6,
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 6,
+                }}
+              >
+                <Sparkles size={15} />
+                <span>
+                  {feedback.diacriticMessageAz} («{feedback.canonicalAnswer}»)
+                </span>
+              </div>
+            )}
 
-          {feedback.diacriticMessageAz && (
-            <div
+            {feedback.hasTypo && (
+              <div
+                style={{
+                  fontSize: "0.84rem",
+                  fontWeight: 800,
+                  color: "var(--valid-600)",
+                  marginBottom: 6,
+                }}
+              >
+                <Zap size={14} style={{ verticalAlign: "middle" }} /> Kiçik hərf
+                xətası bağışlandı — dəqiq yazılış: «{feedback.canonicalAnswer}»
+              </div>
+            )}
+
+            <p
               style={{
-                padding: "8px 12px",
-                borderRadius: 12,
-                backgroundColor: "var(--amber-100)",
-                color: "var(--amber-600)",
                 fontSize: "0.88rem",
-                fontWeight: 800,
-                marginBottom: 8,
-                display: "flex",
-                alignItems: "center",
-                gap: 6,
+                fontWeight: 700,
+                color: "var(--ink-primary)",
               }}
             >
-              <Sparkles size={16} />
-              <span>
-                {feedback.diacriticMessageAz} («{feedback.canonicalAnswer}»)
-              </span>
-            </div>
-          )}
-
-          {feedback.hasTypo && (
-            <div
-              style={{
-                fontSize: "0.85rem",
-                fontWeight: 800,
-                color: "var(--emerald-600)",
-                marginBottom: 6,
-              }}
-            >
-              <Zap size={14} style={{ verticalAlign: "middle" }} /> Kiçik hərf
-              xətası bağışlandı — dəqiq yazılış: «{feedback.canonicalAnswer}»
-            </div>
-          )}
-
-          <p
-            style={{
-              fontSize: "0.9rem",
-              fontWeight: 700,
-              color: "var(--ink-primary)",
-              marginBottom: 14,
-            }}
-          >
-            💡 {feedback.explanationAz}
-          </p>
+              💡 {feedback.explanationAz}
+            </p>
+          </div>
 
           <button
             type="button"
             id="continue-feedback-btn"
-            className={`btn ${feedback.isCorrect ? "btn-primary" : "btn-coral"}`}
+            className={`btn ${
+              feedback.isCorrect ? "btn-valid" : "btn-pomegranate"
+            }`}
             onClick={handleContinue}
           >
             Davam et

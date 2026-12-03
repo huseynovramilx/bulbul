@@ -1,27 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Bülbül">
-  <rect width="256" height="256" rx="56" fill="#189952" />
-  <circle cx="128" cy="132" r="88" fill="#FAF8F5" opacity="0.16" />
-  <!-- Tail feather -->
-  <path d="M74 176 L44 202 L68 208 L92 184 Z" fill="#8A3E16" />
-  <!-- Wings -->
-  <ellipse cx="74" cy="138" rx="28" ry="42" transform="rotate(-24 74 138)" fill="#B85D28" />
-  <ellipse cx="182" cy="138" rx="28" ry="42" transform="rotate(24 182 138)" fill="#B85D28" />
-  <!-- Nightingale body -->
-  <ellipse cx="128" cy="136" rx="60" ry="62" fill="#9C4A1E" />
-  <!-- Warm cream chest -->
-  <ellipse cx="128" cy="154" rx="42" ry="40" fill="#FFF5E4" />
-  <!-- Crown leaf-feather -->
-  <path d="M128 52 C116 58, 116 74, 128 80 C140 74, 140 58, 128 52 Z" fill="#FBBF24" />
-  <!-- Eyes -->
-  <circle cx="106" cy="116" r="12" fill="#FFFFFF" />
-  <circle cx="150" cy="116" r="12" fill="#FFFFFF" />
-  <circle cx="108" cy="116" r="7" fill="#1C2421" />
-  <circle cx="148" cy="116" r="7" fill="#1C2421" />
-  <circle cx="110" cy="113" r="2.5" fill="#FFFFFF" />
-  <circle cx="150" cy="113" r="2.5" fill="#FFFFFF" />
-  <!-- Golden singing beak -->
-  <path d="M116 126 L140 126 L128 144 Z" fill="#F59E0B" />
-  <!-- Musical note -->
-  <circle cx="196" cy="70" r="8" fill="#FDE68A" />
-  <path d="M202 70 V44 L218 49 V58 L202 53" fill="#FDE68A" stroke="#FDE68A" stroke-width="3" stroke-linejoin="round" />
+  <!-- Deep Caspian Sapphire Icon Tile (Zero Green) -->
+  <rect width="256" height="256" rx="56" fill="#0B6E8C" />
+  <!-- Subtle Azerbaijani 8-Pointed Star Geometric Medallion -->
+  <rect x="54" y="54" width="148" height="148" rx="16" fill="#0E82A3" />
+  <rect x="54" y="54" width="148" height="148" rx="16" transform="rotate(45 128 128)" fill="#0E82A3" />
+  <circle cx="128" cy="128" r="78" fill="#FAF7F2" />
+  <!-- Nightingale Long Rufous Tail -->
+  <path d="M92 158 L54 190 C54 196, 64 198, 72 191 L104 164 Z" fill="#7C3414" />
+  <!-- Slender Nightingale Body & Cinnamon Crest -->
+  <path d="M90 134 C90 94, 106 68, 130 68 C154 68, 166 94, 164 134 C163 162, 146 176, 126 176 C104 176, 90 160, 90 134 Z" fill="#A64E24" />
+  <path d="M122 69 C116 54, 126 49, 132 62 C137 52, 145 56, 138 70 Z" fill="#8A3B16" />
+  <!-- Warm Cream Breast -->
+  <ellipse cx="132" cy="142" rx="25" ry="28" fill="#FFF7EB" />
+  <!-- Folded Wing -->
+  <path d="M96 116 C82 130, 84 156, 102 164 C110 152, 112 132, 96 116 Z" fill="#8A3B16" />
+  <!-- Pomegranate Neckerchief Accent -->
+  <path d="M104 118 Q130 130 156 118 L151 128 Q130 138 109 128 Z" fill="#B8332A" />
+  <!-- Separated Songbird Eyes & Golden Beak -->
+  <circle cx="118" cy="96" r="6.5" fill="#1A262B" />
+  <circle cx="144" cy="96" r="6.5" fill="#1A262B" />
+  <circle cx="120" cy="93.8" r="2.2" fill="#FFFFFF" />
+  <circle cx="146" cy="93.8" r="2.2" fill="#FFFFFF" />
+  <path d="M128 102 L148 106 L130 112 Z" fill="#E08E00" />
+  <!-- Golden Song Note -->
+  <circle cx="182" cy="78" r="7" fill="#C97A00" />
+  <path d="M187 78 V54 L202 59 V66 L187 61" fill="#C97A00" stroke="#C97A00" stroke-width="2.5" stroke-linejoin="round" />
 </svg>

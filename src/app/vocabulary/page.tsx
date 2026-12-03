@@ -40,7 +40,7 @@ export default function VocabularyPage() {
   return (
     <>
       <header className="top-stats-bar">
-        <h1 style={{ fontSize: "1.15rem", fontWeight: 900 }}>
+        <h1 style={{ fontSize: "1.14rem", fontWeight: 900 }}>
           📖 Bülbül Lüğəti ({LEXEMES.length} söz)
         </h1>
       </header>
@@ -54,7 +54,6 @@ export default function VocabularyPage() {
           gap: 14,
         }}
       >
-        {/* Search Input */}
         <div style={{ position: "relative" }}>
           <Search
             size={18}
@@ -72,7 +71,6 @@ export default function VocabularyPage() {
           />
         </div>
 
-        {/* Unit & Weak Filter Chips */}
         <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
           {(
             [
@@ -93,13 +91,13 @@ export default function VocabularyPage() {
                 style={{
                   padding: "6px 12px",
                   borderRadius: 999,
-                  border: `2px solid ${
-                    active ? "var(--emerald-500)" : "var(--border-card)"
+                  border: `1.5px solid ${
+                    active ? "var(--brand-500)" : "var(--border-card)"
                   }`,
                   backgroundColor: active
-                    ? "var(--emerald-50)"
+                    ? "var(--brand-50)"
                     : "var(--bg-card)",
-                  color: active ? "var(--emerald-600)" : "var(--ink-secondary)",
+                  color: active ? "var(--brand-600)" : "var(--ink-secondary)",
                   fontSize: "0.82rem",
                   fontWeight: 800,
                   cursor: "pointer",
@@ -111,9 +109,11 @@ export default function VocabularyPage() {
           })}
         </div>
 
-        {/* Lexeme Cards */}
         {filteredLexemes.length === 0 ? (
-          <div className="card" style={{ textAlign: "center", color: "var(--ink-secondary)" }}>
+          <div
+            className="card"
+            style={{ textAlign: "center", color: "var(--ink-secondary)" }}
+          >
             Bu filtrə uyğun söz tapılmadı.
           </div>
         ) : (
@@ -132,7 +132,12 @@ export default function VocabularyPage() {
                 <article
                   key={lex.id}
                   className="card"
-                  style={{ padding: 14, display: "flex", gap: 12, alignItems: "flex-start" }}
+                  style={{
+                    padding: 14,
+                    display: "flex",
+                    gap: 12,
+                    alignItems: "flex-start",
+                  }}
                 >
                   <VocabIllustration icon={lex.icon} />
                   <div style={{ flex: 1 }}>
@@ -145,7 +150,7 @@ export default function VocabularyPage() {
                       }}
                     >
                       <div>
-                        <strong style={{ fontSize: "1.08rem", fontWeight: 900 }}>
+                        <strong style={{ fontSize: "1.06rem", fontWeight: 900 }}>
                           {lex.en}
                         </strong>{" "}
                         {lex.ipa && (
@@ -169,15 +174,15 @@ export default function VocabularyPage() {
                           borderRadius: 999,
                           backgroundColor:
                             masteryLabel === "Möhkəm"
-                              ? "var(--emerald-100)"
+                              ? "var(--brand-100)"
                               : masteryLabel === "Öyrənilir"
-                              ? "var(--teal-100)"
+                              ? "var(--saffron-100)"
                               : "var(--bg-subtle)",
                           color:
                             masteryLabel === "Möhkəm"
-                              ? "var(--emerald-600)"
+                              ? "var(--brand-600)"
                               : masteryLabel === "Öyrənilir"
-                              ? "var(--teal-600)"
+                              ? "var(--saffron-600)"
                               : "var(--ink-secondary)",
                         }}
                       >
@@ -189,7 +194,7 @@ export default function VocabularyPage() {
                       style={{
                         fontSize: "0.94rem",
                         fontWeight: 700,
-                        color: "var(--emerald-600)",
+                        color: "var(--brand-600)",
                         marginTop: 2,
                       }}
                     >
@@ -200,7 +205,7 @@ export default function VocabularyPage() {
                       <div
                         style={{
                           fontSize: "0.78rem",
-                          color: "var(--amber-600)",
+                          color: "var(--saffron-600)",
                           fontWeight: 700,
                           marginTop: 4,
                         }}
@@ -232,7 +237,9 @@ export default function VocabularyPage() {
                         type="button"
                         className="audio-btn turtle"
                         style={{ padding: "5px 10px", fontSize: "0.78rem" }}
-                        onClick={() => playEnglishAudio(lex.exampleEn, { slow: true })}
+                        onClick={() =>
+                          playEnglishAudio(lex.exampleEn, { slow: true })
+                        }
                       >
                         <Turtle size={14} /> Nümunə (0.72x)
                       </button>

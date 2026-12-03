@@ -73,10 +73,15 @@ export function StreakShareModal({
               }}
             >
               <div>
-                <h2 style={{ fontSize: "1.2rem", fontWeight: 900 }}>
+                <h2 style={{ fontSize: "1.18rem", fontWeight: 900 }}>
                   Seriya Uğur Kartı
                 </h2>
-                <p style={{ fontSize: "0.88rem", color: "var(--ink-secondary)" }}>
+                <p
+                  style={{
+                    fontSize: "0.88rem",
+                    color: "var(--ink-secondary)",
+                  }}
+                >
                   Dostlarınla uğurunu paylaş və motivasiyanı qoru!
                 </p>
               </div>
@@ -88,8 +93,8 @@ export function StreakShareModal({
                 style={{
                   width: 36,
                   height: 36,
-                  borderRadius: "50%",
-                  border: "2px solid var(--border-card)",
+                  borderRadius: 10,
+                  border: "1.5px solid var(--border-card)",
                   backgroundColor: "var(--bg-card)",
                   display: "inline-flex",
                   alignItems: "center",
@@ -104,9 +109,9 @@ export function StreakShareModal({
             {previewUrl && (
               <div
                 style={{
-                  borderRadius: 18,
+                  borderRadius: 16,
                   overflow: "hidden",
-                  border: "2px solid var(--border-card)",
+                  border: "1.5px solid var(--border-card)",
                   marginBottom: 16,
                 }}
               >
@@ -124,8 +129,8 @@ export function StreakShareModal({
                 style={{
                   padding: "10px 14px",
                   borderRadius: 12,
-                  backgroundColor: "var(--emerald-100)",
-                  color: "var(--emerald-600)",
+                  backgroundColor: "var(--brand-100)",
+                  color: "var(--brand-600)",
                   fontWeight: 800,
                   fontSize: "0.9rem",
                   marginBottom: 12,

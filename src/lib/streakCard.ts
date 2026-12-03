@@ -6,7 +6,7 @@ export interface StreakCardStats {
 
 /**
  * Renders a crisp 1080x1080 shareable Bülbül Streak Milestone card onto an HTML5 Canvas
- * and returns a PNG Blob + Data URL for Web Share API or direct download.
+ * featuring Caspian Sapphire, Absheron Saffron, 8-pointed star geometry, and the Bülbül songbird.
  */
 export async function renderStreakShareCard(
   stats: StreakCardStats
@@ -20,130 +20,156 @@ export async function renderStreakShareCard(
     return { dataUrl: "", blob: null };
   }
 
-  // Warm cream & emerald celebration backdrop
-  ctx.fillStyle = "#FAF8F5";
+  // Warm Baku Limestone backdrop
+  ctx.fillStyle = "#FAF7F2";
   ctx.fillRect(0, 0, 1080, 1080);
 
-  // Subtle decorative warm sun circles
-  ctx.fillStyle = "#E8F6EE";
-  ctx.beginPath();
-  ctx.arc(540, 410, 340, 0, Math.PI * 2);
-  ctx.fill();
-
-  ctx.fillStyle = "#FFF4D9";
-  ctx.beginPath();
-  ctx.arc(540, 410, 235, 0, Math.PI * 2);
-  ctx.fill();
-
-  // Outer card frame
-  ctx.strokeStyle = "#189952";
+  // Outer Caspian Sapphire architectural frame
+  ctx.strokeStyle = "#0B6E8C";
   ctx.lineWidth = 10;
   ctx.beginPath();
-  ctx.roundRect(48, 48, 984, 984, 48);
+  ctx.roundRect(44, 44, 992, 992, 42);
   ctx.stroke();
 
+  // Inner subtle Pomegranate accent border
+  ctx.strokeStyle = "#E5DDD0";
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.roundRect(68, 68, 944, 944, 32);
+  ctx.stroke();
+
+  // 8-Pointed Azerbaijani Star Geometric Medallion behind Bülbül
+  ctx.save();
+  ctx.translate(540, 345);
+  ctx.fillStyle = "#DFF1F7";
+  ctx.fillRect(-135, -135, 270, 270);
+  ctx.rotate(Math.PI / 4);
+  ctx.fillRect(-135, -135, 270, 270);
+  ctx.restore();
+
+  ctx.fillStyle = "#FFF9EB";
+  ctx.beginPath();
+  ctx.arc(540, 345, 138, 0, Math.PI * 2);
+  ctx.fill();
+
   // Top brand header
-  ctx.fillStyle = "#189952";
-  ctx.font = "800 54px Nunito, system-ui, sans-serif";
+  ctx.fillStyle = "#0B6E8C";
+  ctx.font = "900 50px Nunito, system-ui, sans-serif";
   ctx.textAlign = "center";
   ctx.fillText("BÜLBÜL • İNGİLİS DİLİ", 540, 145);
 
-  // Draw stylized Bülbül nightingale emblem in center-top
+  // Draw Slender Songbird Bülbül Emblem
   ctx.save();
-  ctx.translate(540, 335);
+  ctx.translate(540, 340);
 
-  // Wings spread in celebration
-  ctx.fillStyle = "#B85D28";
+  // Long rufous tail
+  ctx.fillStyle = "#7C3414";
   ctx.beginPath();
-  ctx.ellipse(-95, -5, 65, 32, -0.45, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.beginPath();
-  ctx.ellipse(95, -5, 65, 32, 0.45, 0, Math.PI * 2);
-  ctx.fill();
-
-  // Nightingale body
-  ctx.fillStyle = "#9C4A1E";
-  ctx.beginPath();
-  ctx.ellipse(0, 10, 82, 76, 0, 0, Math.PI * 2);
+  ctx.moveTo(-42, 48);
+  ctx.lineTo(-108, 98);
+  ctx.lineTo(-82, 106);
+  ctx.lineTo(-24, 58);
+  ctx.closePath();
   ctx.fill();
 
-  // Warm cream belly
-  ctx.fillStyle = "#FFF5E4";
+  // Slender upright songbird body
+  ctx.fillStyle = "#A64E24";
   ctx.beginPath();
-  ctx.ellipse(0, 28, 56, 48, 0, 0, Math.PI * 2);
+  ctx.ellipse(6, 5, 58, 78, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Cinnamon crest
+  ctx.fillStyle = "#8A3B16";
+  ctx.beginPath();
+  ctx.moveTo(-8, -70);
+  ctx.lineTo(0, -98);
+  ctx.lineTo(14, -78);
+  ctx.lineTo(26, -94);
+  ctx.lineTo(20, -68);
+  ctx.closePath();
+  ctx.fill();
+
+  // Warm cream breast
+  ctx.fillStyle = "#FFF7EB";
+  ctx.beginPath();
+  ctx.ellipse(16, 24, 38, 44, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Pomegranate neckerchief
+  ctx.fillStyle = "#B8332A";
+  ctx.beginPath();
+  ctx.moveTo(-36, -12);
+  ctx.lineTo(48, -12);
+  ctx.lineTo(40, 6);
+  ctx.lineTo(-28, 6);
+  ctx.closePath();
   ctx.fill();
 
   // Eyes
-  ctx.fillStyle = "#1F2937";
+  ctx.fillStyle = "#1A262B";
   ctx.beginPath();
-  ctx.arc(-28, -14, 11, 0, Math.PI * 2);
-  ctx.arc(28, -14, 11, 0, Math.PI * 2);
+  ctx.arc(-10, -40, 9.5, 0, Math.PI * 2);
+  ctx.arc(28, -40, 9.5, 0, Math.PI * 2);
   ctx.fill();
 
   ctx.fillStyle = "#FFFFFF";
   ctx.beginPath();
-  ctx.arc(-24, -18, 4, 0, Math.PI * 2);
-  ctx.arc(32, -18, 4, 0, Math.PI * 2);
+  ctx.arc(-6, -44, 3.5, 0, Math.PI * 2);
+  ctx.arc(32, -44, 3.5, 0, Math.PI * 2);
   ctx.fill();
 
-  // Golden beak
-  ctx.fillStyle = "#F59E0B";
+  // Slender songbird beak
+  ctx.fillStyle = "#E08E00";
   ctx.beginPath();
-  ctx.moveTo(-14, 2);
-  ctx.lineTo(14, 2);
-  ctx.lineTo(0, 22);
+  ctx.moveTo(6, -30);
+  ctx.lineTo(38, -24);
+  ctx.lineTo(10, -16);
   ctx.closePath();
-  ctx.fill();
-
-  // Crown feather tuft
-  ctx.fillStyle = "#189952";
-  ctx.beginPath();
-  ctx.ellipse(0, -72, 14, 26, 0.15, 0, Math.PI * 2);
   ctx.fill();
 
   ctx.restore();
 
-  // Big Streak Number Pill
-  ctx.fillStyle = "#E59500";
+  // Big Streak Number Banner (Saffron / Ochre)
+  ctx.fillStyle = "#C97A00";
   ctx.beginPath();
-  ctx.roundRect(270, 470, 540, 170, 40);
+  ctx.roundRect(250, 520, 580, 156, 32);
   ctx.fill();
 
   ctx.fillStyle = "#FFFFFF";
-  ctx.font = "900 96px Nunito, system-ui, sans-serif";
-  ctx.fillText(`🔥 ${stats.streakDays} GÜN`, 540, 585);
+  ctx.font = "900 90px Nunito, system-ui, sans-serif";
+  ctx.fillText(`🔥 ${stats.streakDays} GÜN`, 540, 628);
 
   // Subtitle
-  ctx.fillStyle = "#1C2421";
-  ctx.font = "800 50px Nunito, system-ui, sans-serif";
-  ctx.fillText("Ardıcıl Öyrənmə Seriyası!", 540, 725);
+  ctx.fillStyle = "#192A32";
+  ctx.font = "800 46px Nunito, system-ui, sans-serif";
+  ctx.fillText("Ardıcıl Öyrənmə Seriyası!", 540, 748);
 
   // Stats pills row
   ctx.fillStyle = "#FFFFFF";
-  ctx.strokeStyle = "#E6E1D6";
-  ctx.lineWidth = 5;
+  ctx.strokeStyle = "#DFD7C8";
+  ctx.lineWidth = 4;
 
   ctx.beginPath();
-  ctx.roundRect(140, 785, 370, 120, 28);
+  ctx.roundRect(140, 800, 370, 114, 24);
   ctx.fill();
   ctx.stroke();
 
   ctx.beginPath();
-  ctx.roundRect(570, 785, 370, 120, 28);
+  ctx.roundRect(570, 800, 370, 114, 24);
   ctx.fill();
   ctx.stroke();
 
-  ctx.fillStyle = "#189952";
+  ctx.fillStyle = "#0B6E8C";
   ctx.font = "800 42px Nunito, system-ui, sans-serif";
-  ctx.fillText(`⚡ ${stats.totalXp} XP`, 325, 860);
+  ctx.fillText(`⚡ ${stats.totalXp} XP`, 325, 872);
 
-  ctx.fillStyle = "#0E7C90";
-  ctx.fillText(`📚 ${stats.completedLessonsCount} Dərs`, 755, 860);
+  ctx.fillStyle = "#B8332A";
+  ctx.fillText(`📚 ${stats.completedLessonsCount} Dərs`, 755, 872);
 
   // Tagline footer
-  ctx.fillStyle = "#5A6560";
+  ctx.fillStyle = "#536770";
   ctx.font = "700 32px Nunito, system-ui, sans-serif";
-  ctx.fillText("İngiliscə bülbül kimi danış!", 540, 975);
+  ctx.fillText("İngiliscə bülbül kimi danış!", 540, 978);
 
   const dataUrl = canvas.toDataURL("image/png");
   const blob = await new Promise<Blob | null>((resolve) =>
@@ -178,7 +204,7 @@ export async function shareOrDownloadStreakCard(
         return "shared";
       }
     } catch {
-      // User cancelled or file share unsupported — fall back to PNG download
+      // Fall back to PNG download
     }
   }
 

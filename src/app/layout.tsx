@@ -21,13 +21,16 @@ export const metadata: Metadata = {
     title: "Bülbül",
   },
   icons: {
-    icon: withBasePath("/icon.svg"),
-    apple: withBasePath("/icon.svg"),
+    icon: [
+      { url: withBasePath("/icon.svg"), type: "image/svg+xml" },
+      { url: withBasePath("/icon-192.png"), sizes: "192x192", type: "image/png" },
+    ],
+    apple: withBasePath("/icon-192.png"),
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#189952",
+  themeColor: "#0B6E8C",
   width: "device-width",
   initialScale: 1,
 };

@@ -52,16 +52,24 @@ export function GrammarTipDrawer({
                 <div>
                   <span
                     style={{
-                      fontSize: "0.78rem",
+                      fontSize: "0.76rem",
                       fontWeight: 800,
                       textTransform: "uppercase",
                       letterSpacing: "0.04em",
-                      color: "var(--teal-500)",
+                      color: "var(--brand-500)",
                     }}
                   >
-                    {unitNumber ? `Bölmə ${unitNumber} • Qrammatika İpucu` : "Qrammatika İpucu"}
+                    {unitNumber
+                      ? `Bölmə ${unitNumber} • Qrammatika İpucu`
+                      : "Qrammatika İpucu"}
                   </span>
-                  <h2 style={{ fontSize: "1.2rem", fontWeight: 900, lineHeight: 1.25 }}>
+                  <h2
+                    style={{
+                      fontSize: "1.18rem",
+                      fontWeight: 900,
+                      lineHeight: 1.25,
+                    }}
+                  >
                     {tip.titleAz}
                   </h2>
                 </div>
@@ -73,10 +81,10 @@ export function GrammarTipDrawer({
                 onClick={onClose}
                 aria-label="Bağla"
                 style={{
-                  width: 38,
-                  height: 38,
-                  borderRadius: "50%",
-                  border: "2px solid var(--border-card)",
+                  width: 36,
+                  height: 36,
+                  borderRadius: 10,
+                  border: "1.5px solid var(--border-card)",
                   backgroundColor: "var(--bg-card)",
                   display: "inline-flex",
                   alignItems: "center",
@@ -85,14 +93,14 @@ export function GrammarTipDrawer({
                   flexShrink: 0,
                 }}
               >
-                <X size={20} />
+                <X size={19} />
               </button>
             </div>
 
             <p
               style={{
                 color: "var(--ink-secondary)",
-                fontSize: "0.95rem",
+                fontSize: "0.94rem",
                 fontWeight: 600,
                 marginBottom: 18,
               }}
@@ -115,7 +123,7 @@ export function GrammarTipDrawer({
                   </h3>
                   <p
                     style={{
-                      fontSize: "0.92rem",
+                      fontSize: "0.91rem",
                       color: "var(--ink-secondary)",
                       marginBottom: 12,
                     }}
@@ -123,9 +131,13 @@ export function GrammarTipDrawer({
                     {sec.explanationAz}
                   </p>
 
-                  <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                  <div
+                    style={{ display: "flex", flexDirection: "column", gap: 10 }}
+                  >
                     {sec.contrastPairs.map((pair, pIdx) => {
-                      const cleanSpeakableEn = pair.en.replace(/\s*\(.*?\)/g, "").trim();
+                      const cleanSpeakableEn = pair.en
+                        .replace(/\s*\(.*?\)/g, "")
+                        .trim();
                       return (
                         <div
                           key={pIdx}
@@ -158,7 +170,7 @@ export function GrammarTipDrawer({
                               style={{
                                 fontSize: "0.98rem",
                                 fontWeight: 800,
-                                color: "var(--emerald-600)",
+                                color: "var(--brand-600)",
                               }}
                             >
                               🇬🇧 {pair.en}
@@ -170,9 +182,9 @@ export function GrammarTipDrawer({
                               style={{
                                 width: 32,
                                 height: 32,
-                                borderRadius: 10,
+                                borderRadius: 9,
                                 border: "none",
-                                backgroundColor: "var(--teal-500)",
+                                backgroundColor: "var(--brand-500)",
                                 color: "#fff",
                                 display: "inline-flex",
                                 alignItems: "center",
@@ -191,10 +203,13 @@ export function GrammarTipDrawer({
                                 marginTop: 6,
                                 fontSize: "0.84rem",
                                 fontWeight: 700,
-                                color: "var(--coral-600)",
+                                color: "var(--pomegranate-600)",
                               }}
                             >
-                              ✗ Yanlış: <span style={{ textDecoration: "line-through" }}>{pair.wrongEn}</span>
+                              ✗ Yanlış:{" "}
+                              <span style={{ textDecoration: "line-through" }}>
+                                {pair.wrongEn}
+                              </span>
                             </div>
                           )}
 
@@ -220,10 +235,11 @@ export function GrammarTipDrawer({
                         marginTop: 12,
                         padding: "10px 12px",
                         borderRadius: 12,
-                        backgroundColor: "var(--amber-100)",
+                        backgroundColor: "var(--saffron-50)",
+                        border: "1.5px solid var(--saffron-100)",
                         fontSize: "0.86rem",
                         fontWeight: 700,
-                        color: "var(--amber-600)",
+                        color: "var(--saffron-600)",
                       }}
                     >
                       🔊 {sec.phoneticNoteAz}
