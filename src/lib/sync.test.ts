@@ -99,5 +99,11 @@ describe("Guest-to-Account Sync Merge (sync.ts)", () => {
     ]);
     expect(merged.completedLessons["1-1"].bestAccuracy).toBe(100);
     expect(merged.srs.lex_hello.repetitions).toBe(2);
+
+    const higherMerged = mergeLearnerData(
+      { ...local, unlockedUnit: 5 },
+      { ...remote, unlockedUnit: 6 }
+    );
+    expect(higherMerged.unlockedUnit).toBe(6);
   });
 });

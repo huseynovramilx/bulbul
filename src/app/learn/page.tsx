@@ -358,9 +358,9 @@ export default function LearnPage() {
           </span>
         </Link>
 
-        {/* 3 Units Journey Timeline */}
+        {/* Dynamic Units Journey Timeline */}
         <h1 style={{ fontSize: "1.12rem", fontWeight: 900, marginBottom: -6 }}>
-          Tədris Yolu (Bölmə 1–3)
+          Tədris Yolu (Bölmə 1–{UNITS.length})
         </h1>
 
         {UNITS.map((unit) => (

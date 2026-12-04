@@ -1,19 +1,9 @@
 {
   "titleAz": "Səviyyəni Yoxla",
-  "subtitleAz": "8 qısa sualla hansı bölmədən başlayacağını müəyyən edək!",
+  "subtitleAz": "12 qısa sualla hansı bölmədən başlayacağını müəyyən edək!",
   "questions": [
     {
       "id": "pl-1",
-      "difficultyUnit": 1,
-      "promptAz": "«Sabahın xeyir!» ifadəsinin İngiliscə tərcüməsi hansıdır?",
-      "sentenceContext": "___, Leyla!",
-      "audioText": "Good morning, Leyla!",
-      "options": ["Good morning", "Goodbye", "Thank you", "Please"],
-      "correctAnswer": "Good morning",
-      "explanationAz": "«Good morning» — «Sabahın xeyir» deməkdir."
-    },
-    {
-      "id": "pl-2",
       "difficultyUnit": 1,
       "promptAz": "Boşluğu doldurun: «O, həkimdir» (Leyla haqqında — qadın)",
       "sentenceContext": "She ___ a doctor.",
@@ -24,7 +14,7 @@
       "explanationAz": "İngiliscədə «he / she / it» ilə mütləq «is» xəbər bağlayıcısı işlənir («She doctor» demək olmaz!)."
     },
     {
-      "id": "pl-3",
+      "id": "pl-2",
       "difficultyUnit": 1,
       "promptAz": "Murad haqqında danışırıq: «O, Bakıdandır.» Hansı cümlə doğrudur?",
       "sentenceContext": "Murad -> ___",
@@ -40,22 +30,7 @@
       "explanationAz": "Kişi cinsində «o» üçün «he», xəbər üçün «is», «-dan/-dən» üçün isə «from» işlənir."
     },
     {
-      "id": "pl-4",
-      "difficultyUnit": 2,
-      "promptAz": "«Mən alma yeyirəm» cümləsini düzgün söz sırası (SVO) və artiklla seçin:",
-      "sentenceContext": "Mən alma yeyirəm.",
-      "audioText": "I eat an apple.",
-      "options": [
-        "I eat an apple.",
-        "I an apple eat.",
-        "I eat a apple.",
-        "I am eat apple."
-      ],
-      "correctAnswer": "I eat an apple.",
-      "explanationAz": "İngiliscədə fel («eat») mübtədadan («I») dərhal sonra gəlir və saitlə başlayan «apple» qarşısında «an» işlənir."
-    },
-    {
-      "id": "pl-5",
+      "id": "pl-3",
       "difficultyUnit": 2,
       "promptAz": "«Mən almanı yeyirəm» (konkret həmin almanı) necə deyilir?",
       "sentenceContext": "I eat ___ apple.",
@@ -65,7 +40,7 @@
       "explanationAz": "Azərbaycancadakı müəyyən təsirlik şəkilçisi («alma-nı») İngiliscədə «the» müəyyənlik artiklı ilə ifadə olunur."
     },
     {
-      "id": "pl-6",
+      "id": "pl-4",
       "difficultyUnit": 2,
       "promptAz": "Sual cümləsini tamamlayın: «O (qadın) ingiliscə danışır?»",
       "sentenceContext": "___ she speak English?",
@@ -76,7 +51,7 @@
       "explanationAz": "Hərəkət felləri («speak») ilə «he / she / it» üçün sualda «Does» köməkçi feli işlənir."
     },
     {
-      "id": "pl-7",
+      "id": "pl-5",
       "difficultyUnit": 3,
       "promptAz": "Kamran öz bacısından danışır: «Onun bacısı müəllimdir.»",
       "sentenceContext": "___ sister is a teacher.",
@@ -87,14 +62,87 @@
       "explanationAz": "İngiliscədə «his / her» əşyanın yox, sahib olan şəxsin cinsinə görə seçilir! Kamran kişi olduğu üçün «His sister» deyilir."
     },
     {
-      "id": "pl-8",
+      "id": "pl-6",
       "difficultyUnit": 3,
       "promptAz": "Məkan sözönünü seçin: «Mən hazırda evdəyəm.»",
       "sentenceContext": "I am ___ home.",
       "audioText": "I am at home.",
       "options": ["at", "on", "to", "from"],
       "correctAnswer": "at",
-      "explanationAz": "«Evdəyəm / işdəyəm» deyərkən sabit ifadə kimi «at home» və «at work» işlənir."
+      "explanationAz": "«Evdəyəm / məktəbdəyəm» sabit ifadələrində «at home» və «at school» işlənir."
+    },
+    {
+      "id": "pl-7",
+      "difficultyUnit": 4,
+      "promptAz": "Leylanın yeni maşını var: «Onun yeni maşını var.»",
+      "sentenceContext": "She ___ a new car.",
+      "contextHintAz": "Leyla haqqında (qadın)",
+      "audioText": "She has a new car.",
+      "options": ["has", "have", "is", "are"],
+      "correctAnswer": "has",
+      "explanationAz": "Azərbaycancadakı «... var» (sahiblik) İngiliscədə «have / has» ilə ifadə olunur; «he / she / it» ilə «has» seçilir."
+    },
+    {
+      "id": "pl-8",
+      "difficultyUnit": 4,
+      "promptAz": "Sual cümləsini seçin: «Onlar hazırdırlar?»",
+      "sentenceContext": "Onlar hazırdırlar?",
+      "audioText": "Are they ready?",
+      "options": [
+        "Are they ready?",
+        "Do they ready?",
+        "Is they ready?",
+        "They are ready?"
+      ],
+      "correctAnswer": "Are they ready?",
+      "explanationAz": "Sifətlə («ready») sual qurduqda «Do» deyil, «Are» əvəzliyin önünə keçir: «Are they ready?»"
+    },
+    {
+      "id": "pl-9",
+      "difficultyUnit": 5,
+      "promptAz": "«Burada iki kafe var» cümləsini düzgün tamamlayın:",
+      "sentenceContext": "___ two cafes here.",
+      "audioText": "There are two cafes here.",
+      "options": ["There are", "There is", "They have", "It is"],
+      "correctAnswer": "There are",
+      "explanationAz": "Bir məkanda cəm əşyaların mövcudluğunu bildirmək üçün «There are» işlənir."
+    },
+    {
+      "id": "pl-10",
+      "difficultyUnit": 5,
+      "promptAz": "Vaxt sözönünü seçin: «Mən bazar ertəsi saat səkkizdə işləyirəm.»",
+      "sentenceContext": "I work ___ Monday ___ eight o'clock.",
+      "audioText": "I work on Monday at eight o'clock.",
+      "options": ["on ... at", "in ... on", "at ... in", "to ... at"],
+      "correctAnswer": "on ... at",
+      "explanationAz": "Həftənin günləri ilə «on» («on Monday»), dəqiq saatlarla isə «at» («at eight o'clock») işlənir!"
+    },
+    {
+      "id": "pl-11",
+      "difficultyUnit": 6,
+      "promptAz": "Elə İNDİ baş verən hərəkəti seçin: «O (qadın), indi kitab oxuyur.»",
+      "sentenceContext": "She ___ a book now.",
+      "contextHintAz": "Elə indi davam edir (now)",
+      "audioText": "She is reading a book now.",
+      "options": ["is reading", "reads", "reading", "is read"],
+      "correctAnswer": "is reading",
+      "explanationAz": "Elə indi baş verən hərəkətlərdə həm «am/is/are», həm də «-ing» mütləqdir: «She is reading»!"
+    },
+    {
+      "id": "pl-12",
+      "difficultyUnit": 6,
+      "promptAz": "«O (kişi), maşın sürə bilir» cümləsinin düzgün variantı hansıdır?",
+      "sentenceContext": "Murad -> ___",
+      "contextHintAz": "Murad (kişi)",
+      "audioText": "He can drive.",
+      "options": [
+        "He can drive.",
+        "He cans drive.",
+        "He can to drive.",
+        "He is can drive."
+      ],
+      "correctAnswer": "He can drive.",
+      "explanationAz": "«can» modal feli bütün şəxslərlə dəyişmir («-s» və «to» qəbul etmir): «He can drive.»"
     }
   ]
 }

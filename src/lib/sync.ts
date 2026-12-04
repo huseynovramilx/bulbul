@@ -1,4 +1,5 @@
 import { getSupabaseClient } from "./supabase";
+import { MAX_UNIT_NUMBER } from "./curriculum";
 import type {
   CompletedLessonRecord,
   ContentReportRecord,
@@ -14,7 +15,7 @@ export interface SyncableData {
   lastActiveDate: string | null;
   gems: number;
   streakFreezes: number;
-  unlockedUnit: 1 | 2 | 3;
+  unlockedUnit: number;
   dailyXpHistory: Record<string, number>;
   completedLessons: Record<string, CompletedLessonRecord>;
   srs: Record<string, LexemeSrsState>;
@@ -77,9 +78,9 @@ export function mergeLearnerData(
       : local.lastActiveDate || remote.lastActiveDate;
 
   const maxUnlocked = Math.min(
-    3,
-    Math.max(local.unlockedUnit, remote.unlockedUnit)
-  ) as 1 | 2 | 3;
+    MAX_UNIT_NUMBER,
+    Math.max(1, local.unlockedUnit, remote.unlockedUnit)
+  );
 
   return {
     totalXp: Math.max(local.totalXp, remote.totalXp),
@@ -165,7 +166,10 @@ export async function syncGuestToAccount(
         lastActiveDate: profileRes.data.last_active_date ?? null,
         gems: Number(profileRes.data.gems ?? 50),
         streakFreezes: Number(profileRes.data.streak_freezes ?? 0),
-        unlockedUnit: (Number(profileRes.data.unlocked_unit ?? 1) as 1 | 2 | 3) || 1,
+        unlockedUnit: Math.min(
+          MAX_UNIT_NUMBER,
+          Math.max(1, Number(profileRes.data.unlocked_unit ?? 1) || 1)
+        ),
         dailyXpHistory:
           (profileRes.data.daily_xp_history as Record<string, number>) ?? {},
         completedLessons: remoteLessons,

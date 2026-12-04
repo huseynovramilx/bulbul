@@ -6,7 +6,8 @@ import {
   UnitSchema,
   type Exercise,
 } from "../src/lib/schema";
-import { gradeAnswer } from "../src/lib/grader";
+import { gradeAnswer, normalizeText } from "../src/lib/grader";
+import { SUPPORTED_VOCAB_ICONS } from "../src/components/VocabIllustration";
 
 const ROOT = path.resolve(__dirname, "..");
 
@@ -16,15 +17,27 @@ function readJson(relPath: string): unknown {
 
   // Guard against accidental Cyrillic lookalike characters in az-Latn text
   if (/[\u0400-\u04FF]/.test(raw)) {
-    throw new Error(`Cyrillic characters detected in ${relPath}! Must be 100% az-Latn / English.`);
+    throw new Error(
+      `Cyrillic characters detected in ${relPath}! Must be 100% az-Latn / English.`
+    );
   }
 
   return JSON.parse(raw);
 }
 
+function discoverUnitFiles(): string[] {
+  const unitsDir = path.join(ROOT, "content", "units");
+  return fs
+    .readdirSync(unitsDir)
+    .filter((f) => /^unit-\d+\.json$/.test(f))
+    .sort()
+    .map((f) => path.join("content", "units", f));
+}
+
 function stripPunctKeepContraction(s: string, lang: "en" | "az"): string {
   const unified = s.replace(/[\u2018\u2019\u02BC`´]/g, "'");
-  const lowered = lang === "az" ? unified.toLocaleLowerCase("az") : unified.toLowerCase();
+  const lowered =
+    lang === "az" ? unified.toLocaleLowerCase("az") : unified.toLowerCase();
   return lowered
     .replace(/[.,!?;:()[\]{}/\\—–\-…"]/g, " ")
     .replace(/\s+/g, " ")
@@ -57,18 +70,29 @@ function validateOAndOnunDisambiguation(ex: Exercise, lessonId: string): void {
   if (ex.type !== "word_bank" && ex.type !== "type_answer") return;
   if (ex.direction !== "az_to_en") return;
 
-  const hasAmbiguousAzPronoun = /(^|[\s«"(])(o|onun)([\s,.:;?!»")']|$)/i.test(ex.prompt);
+  const hasAmbiguousAzPronoun = /(^|[\s«"(])(o|onun|onu|ona)([\s,.:;?!»")']|$)/i.test(
+    ex.prompt
+  );
   if (!hasAmbiguousAzPronoun) return;
 
   const combinedContext = `${ex.prompt} ${ex.contextHintAz ?? ""}`;
   const hasDisambiguation =
-    /(kişi|qadın|əşya|heyvan|murad|leyla|kamran|nigar|yumurta|alma|kitab|pişik)/i.test(
+    /(kişi|qadın|əşya|heyvan|uzaq|murad|leyla|kamran|nigar|yumurta|alma|kitab|pişik|otel|avtobus|bilet)/i.test(
       combinedContext
     );
 
   if (!hasDisambiguation) {
     throw new Error(
-      `[${lessonId} / ${ex.id}] Ambiguous Azerbaijani 'o' or 'onun' in az_to_en prompt "${ex.prompt}" without gender/persona disambiguation!`
+      `[${lessonId} / ${ex.id}] Ambiguous Azerbaijani 'o/onun' in az_to_en prompt "${ex.prompt}" without gender/persona disambiguation!`
+    );
+  }
+}
+
+function assertNoStrayEnglishNot(text: string | undefined, label: string): void {
+  if (!text) return;
+  if (/\bNOT\b/.test(text)) {
+    throw new Error(
+      `[${label}] Stray English uppercase "NOT" found inside Azerbaijani text: "${text}"`
     );
   }
 }
@@ -76,32 +100,55 @@ function validateOAndOnunDisambiguation(ex: Exercise, lessonId: string): void {
 function main() {
   console.log("🔍 Validating Bülbül curriculum...");
 
+  const supportedIcons = new Set(SUPPORTED_VOCAB_ICONS);
+
   // 1. Validate lexemes
   const lexemes = LexemeSchema.array().parse(readJson("content/lexemes.json"));
-  const lexemeIds = new Set<string>();
+  const lexemeMap = new Map<string, (typeof lexemes)[number]>();
   for (const lex of lexemes) {
-    if (lexemeIds.has(lex.id)) {
+    if (lexemeMap.has(lex.id)) {
       throw new Error(`Duplicate lexeme ID: ${lex.id}`);
     }
-    lexemeIds.add(lex.id);
+    if (!supportedIcons.has(lex.icon)) {
+      throw new Error(`Lexeme "${lex.id}" uses unsupported icon "${lex.icon}"!`);
+    }
+    if (!lex.ipa) {
+      throw new Error(`Lexeme "${lex.id}" is missing IPA pronunciation!`);
+    }
+    if (!lex.phoneticHintAz) {
+      throw new Error(`Lexeme "${lex.id}" is missing phoneticHintAz!`);
+    }
+    assertNoStrayEnglishNot(lex.phoneticHintAz, `lexeme:${lex.id}`);
+    lexemeMap.set(lex.id, lex);
   }
-  console.log(`  ✓ Validated ${lexemes.length} unique lexemes`);
+  console.log(`  ✓ Validated ${lexemes.length} unique lexemes (all with IPA, hints, & icons)`);
 
-  // 2. Validate placement test
-  const placement = PlacementTestSchema.parse(readJson("content/placement-test.json"));
+  // 2. Discover & validate all units dynamically
+  const unitFiles = discoverUnitFiles();
+  if (unitFiles.length === 0) {
+    throw new Error("No content/units/unit-*.json files found!");
+  }
+
+  // 3. Validate placement test
+  const placement = PlacementTestSchema.parse(
+    readJson("content/placement-test.json")
+  );
   for (const q of placement.questions) {
     if (!q.options.includes(q.correctAnswer)) {
-      throw new Error(`Placement question ${q.id} correctAnswer not in options!`);
+      throw new Error(
+        `Placement question ${q.id} correctAnswer not in options!`
+      );
     }
+    if (q.difficultyUnit > unitFiles.length) {
+      throw new Error(
+        `Placement question ${q.id} references difficultyUnit=${q.difficultyUnit}, but only ${unitFiles.length} units exist!`
+      );
+    }
+    assertNoStrayEnglishNot(q.explanationAz, `placement:${q.id}`);
   }
-  console.log(`  ✓ Validated ${placement.questions.length}-question placement check`);
-
-  // 3. Validate 3 units = 15 lessons
-  const unitFiles = [
-    "content/units/unit-01.json",
-    "content/units/unit-02.json",
-    "content/units/unit-03.json",
-  ];
+  console.log(
+    `  ✓ Validated ${placement.questions.length}-question placement check`
+  );
 
   const exerciseIds = new Set<string>();
   const exerciseTypeCounts: Record<string, number> = {
@@ -112,6 +159,8 @@ function main() {
     fill_blank: 0,
     type_answer: 0,
   };
+  const lexemeUsageCounts = new Map<string, number>();
+  const lexemeFirstUnit = new Map<string, number>();
 
   let totalLessons = 0;
   let totalExercises = 0;
@@ -119,11 +168,27 @@ function main() {
   unitFiles.forEach((file, idx) => {
     const unit = UnitSchema.parse(readJson(file));
     if (unit.number !== idx + 1) {
-      throw new Error(`${file}: expected unit.number=${idx + 1}, got ${unit.number}`);
+      throw new Error(
+        `${file}: expected unit.number=${idx + 1}, got ${unit.number}`
+      );
+    }
+
+    for (const sec of unit.grammarTip.sections) {
+      assertNoStrayEnglishNot(sec.explanationAz, `unit-${unit.number}:grammarTip`);
+      assertNoStrayEnglishNot(sec.phoneticNoteAz, `unit-${unit.number}:grammarTip`);
+      for (const pair of sec.contrastPairs) {
+        assertNoStrayEnglishNot(pair.noteAz, `unit-${unit.number}:grammarTip`);
+      }
     }
 
     for (const lesson of unit.lessons) {
       totalLessons += 1;
+      const expectedPrefix = `${unit.number}-`;
+      if (!lesson.id.startsWith(expectedPrefix)) {
+        throw new Error(
+          `${file}: lesson "${lesson.id}" does not match unit ${unit.number}`
+        );
+      }
 
       for (const ex of lesson.exercises) {
         totalExercises += 1;
@@ -133,29 +198,65 @@ function main() {
         exerciseIds.add(ex.id);
         exerciseTypeCounts[ex.type] = (exerciseTypeCounts[ex.type] ?? 0) + 1;
 
+        assertNoStrayEnglishNot(ex.explanationAz, `${lesson.id}/${ex.id}`);
+
         for (const lid of ex.lexemeIds) {
-          if (!lexemeIds.has(lid)) {
+          if (!lexemeMap.has(lid)) {
             throw new Error(
               `[${lesson.id} / ${ex.id}] Unknown lexemeId "${lid}" (not in content/lexemes.json)`
             );
           }
+          lexemeUsageCounts.set(lid, (lexemeUsageCounts.get(lid) ?? 0) + 1);
+          if (!lexemeFirstUnit.has(lid)) {
+            lexemeFirstUnit.set(lid, unit.number);
+          }
         }
 
         if (ex.type === "multiple_choice_intro") {
+          if (!supportedIcons.has(ex.icon)) {
+            throw new Error(
+              `[${lesson.id} / ${ex.id}] Unsupported icon "${ex.icon}"`
+            );
+          }
           if (!ex.options.includes(ex.correctAnswer)) {
-            throw new Error(`[${lesson.id} / ${ex.id}] correctAnswer not found in options`);
+            throw new Error(
+              `[${lesson.id} / ${ex.id}] correctAnswer not found in options`
+            );
           }
         }
 
         if (ex.type === "fill_blank") {
           if (!ex.options.includes(ex.correctAnswer)) {
-            throw new Error(`[${lesson.id} / ${ex.id}] correctAnswer not found in options`);
+            throw new Error(
+              `[${lesson.id} / ${ex.id}] correctAnswer not found in options`
+            );
+          }
+        }
+
+        if (ex.type === "match_pairs") {
+          for (const pair of ex.pairs) {
+            if (pair.lexemeId) {
+              if (!lexemeMap.has(pair.lexemeId)) {
+                throw new Error(
+                  `[${lesson.id} / ${ex.id}] Pair ${pair.id} references unknown lexemeId "${pair.lexemeId}"`
+                );
+              }
+              if (!ex.lexemeIds.includes(pair.lexemeId)) {
+                throw new Error(
+                  `[${lesson.id} / ${ex.id}] Pair ${pair.id} lexemeId "${pair.lexemeId}" must be listed in exercise.lexemeIds`
+                );
+              }
+            }
           }
         }
 
         if (ex.type === "word_bank") {
           const targetLang = ex.direction === "az_to_en" ? "en" : "az";
-          const check = canBuildFromTiles(ex.correctSentence, ex.tiles, targetLang);
+          const check = canBuildFromTiles(
+            ex.correctSentence,
+            ex.tiles,
+            targetLang
+          );
           if (!check.ok) {
             throw new Error(
               `[${lesson.id} / ${ex.id}] Cannot build "${ex.correctSentence}" from tiles! Missing token: "${check.missingToken}"`
@@ -166,12 +267,32 @@ function main() {
               `[${lesson.id} / ${ex.id}] Expected at least 2 distractor tiles, got ${check.distractorCount}`
             );
           }
-          const selfGrade = gradeAnswer(ex.correctSentence, ex.correctSentence, {
-            targetLanguage: targetLang,
-            acceptedAnswers: ex.acceptedAnswers,
-          });
+          const selfGrade = gradeAnswer(
+            ex.correctSentence,
+            ex.correctSentence,
+            {
+              targetLanguage: targetLang,
+              acceptedAnswers: ex.acceptedAnswers,
+            }
+          );
           if (!selfGrade.isCorrect) {
             throw new Error(`[${lesson.id} / ${ex.id}] Self-grade failed!`);
+          }
+          if (ex.acceptedAnswers) {
+            const normPrimary = normalizeText(ex.correctSentence, targetLang);
+            for (const alt of ex.acceptedAnswers) {
+              if (normalizeText(alt, targetLang) === normPrimary) {
+                throw new Error(
+                  `[${lesson.id} / ${ex.id}] Redundant acceptedAnswer "${alt}" duplicates primary "${ex.correctSentence}" after normalization`
+                );
+              }
+              const altCheck = canBuildFromTiles(alt, ex.tiles, targetLang);
+              if (!altCheck.ok) {
+                throw new Error(
+                  `[${lesson.id} / ${ex.id}] Unreachable word_bank acceptedAnswer "${alt}" (missing tile "${altCheck.missingToken}")`
+                );
+              }
+            }
           }
         }
 
@@ -189,19 +310,71 @@ function main() {
           }
         }
 
+        if (ex.type === "type_answer") {
+          const targetLang = ex.direction === "az_to_en" ? "en" : "az";
+          const selfGrade = gradeAnswer(ex.correctAnswer, ex.correctAnswer, {
+            targetLanguage: targetLang,
+            acceptedAnswers: ex.acceptedAnswers,
+          });
+          if (!selfGrade.isCorrect) {
+            throw new Error(`[${lesson.id} / ${ex.id}] Self-grade failed!`);
+          }
+          if (ex.acceptedAnswers) {
+            const seenNorms = new Set([
+              normalizeText(ex.correctAnswer, targetLang),
+            ]);
+            for (const alt of ex.acceptedAnswers) {
+              const normAlt = normalizeText(alt, targetLang);
+              if (seenNorms.has(normAlt)) {
+                throw new Error(
+                  `[${lesson.id} / ${ex.id}] Redundant acceptedAnswer "${alt}" duplicates an existing answer after normalization`
+                );
+              }
+              seenNorms.add(normAlt);
+              const altGrade = gradeAnswer(alt, ex.correctAnswer, {
+                targetLanguage: targetLang,
+                acceptedAnswers: ex.acceptedAnswers,
+              });
+              if (!altGrade.isCorrect) {
+                throw new Error(
+                  `[${lesson.id} / ${ex.id}] acceptedAnswer "${alt}" failed self-grade!`
+                );
+              }
+            }
+          }
+        }
+
         validateOAndOnunDisambiguation(ex, lesson.id);
       }
     }
   });
 
+  // 4. Verify lexeme coverage & unit ordering
+  for (const lex of lexemes) {
+    const count = lexemeUsageCounts.get(lex.id) ?? 0;
+    if (count < 2) {
+      throw new Error(
+        `Lexeme "${lex.id}" (${lex.en}) appears in only ${count} exercise(s) — minimum 2 required for SRS!`
+      );
+    }
+    const firstUnit = lexemeFirstUnit.get(lex.id)!;
+    if (firstUnit < lex.unit) {
+      throw new Error(
+        `Lexeme "${lex.id}" (${lex.en}) is tagged unit=${lex.unit}, but first appears earlier in unit ${firstUnit}!`
+      );
+    }
+  }
+
   for (const [type, count] of Object.entries(exerciseTypeCounts)) {
     if (count === 0) {
-      throw new Error(`Exercise type "${type}" has 0 instances across curriculum!`);
+      throw new Error(
+        `Exercise type "${type}" has 0 instances across curriculum!`
+      );
     }
   }
 
   console.log(
-    `  ✓ Validated 3 units, ${totalLessons} lessons, and ${totalExercises} exercises!`
+    `  ✓ Validated ${unitFiles.length} units, ${totalLessons} lessons, and ${totalExercises} exercises!`
   );
   console.log("  ✓ Exercise distribution:", exerciseTypeCounts);
   console.log("✅ All curriculum checks passed!");

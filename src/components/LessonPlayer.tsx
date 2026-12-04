@@ -21,7 +21,7 @@ import {
   Zap,
 } from "lucide-react";
 import type { Exercise } from "@/lib/schema";
-import { isLessonUnlocked } from "@/lib/curriculum";
+import { isLessonUnlocked, PLACEMENT_TEST } from "@/lib/curriculum";
 import {
   formatHelperTokenForInput,
   resolveLexemeIdsForPairs,
@@ -587,8 +587,8 @@ export function LessonPlayer({
           }}
         >
           Dərsləri ardıcıllıqla tamamladıqca yeni dərslər açılır. Əgər bu
-          mövzunu artıq bilirsənsə, 8 suallıq səviyyə yoxlamasından keçərək
-          bölməni dərhal aça bilərsən!
+          mövzunu artıq bilirsənsə, {PLACEMENT_TEST.questions.length} suallıq
+          səviyyə yoxlamasından keçərək bölməni dərhal aça bilərsən!
         </p>
 
         <div
@@ -1690,7 +1690,15 @@ export function LessonPlayer({
 
                   {currentEx.direction === "az_to_en" && (
                     <div className="az-char-bar">
-                      {["'", "I'm", "don't", "doesn't"].map((token) => (
+                      {[
+                        "'",
+                        "I'm",
+                        "isn't",
+                        "aren't",
+                        "don't",
+                        "doesn't",
+                        "can't",
+                      ].map((token) => (
                         <button
                           key={token}
                           type="button"

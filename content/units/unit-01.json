@@ -16,18 +16,21 @@
           {
             "az": "Mən xoşbəxtəm.",
             "en": "I am happy.",
+            "audioText": "I am happy.",
             "wrongEn": "I happy.",
             "noteAz": "«I» ilə həmişə «am» işlənir."
           },
           {
             "az": "Sən Bakıdansan.",
             "en": "You are from Baku.",
+            "audioText": "You are from Baku.",
             "wrongEn": "You from Baku.",
             "noteAz": "«You» ilə həmişə «are» işlənir."
           },
           {
             "az": "Murad həkimdir.",
             "en": "Murad is a doctor.",
+            "audioText": "Murad is a doctor.",
             "wrongEn": "Murad doctor.",
             "noteAz": "Tək şəxs və peşə adlarında həm «is», həm də «a» artiklı lazımdır!"
           }
@@ -40,16 +43,19 @@
           {
             "az": "O, müəllimdir. (kişi — Murad)",
             "en": "He is a teacher.",
+            "audioText": "He is a teacher.",
             "noteAz": "Kişi cinsində «He»"
           },
           {
             "az": "O, həkimdir. (qadın — Leyla)",
             "en": "She is a doctor.",
+            "audioText": "She is a doctor.",
             "noteAz": "Qadın cinsində «She»"
           },
           {
             "az": "O, pişikdir. (heyvan / əşya)",
             "en": "It is a cat.",
+            "audioText": "It is a cat.",
             "noteAz": "Cansız əşya və heyvanlar üçün «It»"
           }
         ]
@@ -61,11 +67,13 @@
           {
             "az": "ə (/æ/) -> cat, man, happy, am",
             "en": "cat /kæt/ («kət»), man /mæn/ («mən»)",
+            "audioText": "cat, man",
             "noteAz": "İngilis «c» hərfi bizim «c» deyil! Burada «k» səsini verir."
           },
           {
             "az": "th (/θ/) -> thank you",
             "en": "thank /θæŋk/",
+            "audioText": "thank you",
             "noteAz": "Dilin ucunu üst və alt dişlərin arasına yüngülcə toxundurub hava üfür."
           }
         ],
@@ -93,7 +101,7 @@
           "icon": "wave",
           "phoneticHintAz": "«hə-LOU» — səmimi və universal salamlaşma",
           "promptAz": "«Hello!» sözünün mənası nədir?",
-          "options": ["Salam!", "Sağ ol!", "Bəli", "Xeyr"],
+          "options": ["Salam!", "Hələlik!", "Bəli", "Xeyr"],
           "correctAnswer": "Salam!",
           "explanationAz": "«Hello!» İngiliscədə «Salam!» deməkdir."
         },
@@ -117,7 +125,7 @@
           "wordEn": "Thank you",
           "audioText": "Thank you",
           "icon": "heart",
-          "phoneticHintAz": "«thənk yu» — «th» (/θ/) dilin ucu dişlərin arasında, «a» isə bizim «ə» kimi!",
+          "phoneticHintAz": "«thənk yu:» — «th» (/θ/) dilin ucu dişlərin arasında, «a» isə bizim «ə» kimi!",
           "promptAz": "«Thank you» nə deməkdir?",
           "options": ["Təşəkkür edirəm", "Sabahın xeyir", "Xeyr", "Salam"],
           "correctAnswer": "Təşəkkür edirəm",
@@ -137,6 +145,19 @@
           "explanationAz": "Azərbaycan dilindəki «Zəhmət olmasa» İngiliscədə bir sözlə — «Please» ilə deyilir."
         },
         {
+          "id": "u1-l1-e04b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_goodbye"],
+          "wordEn": "Goodbye!",
+          "audioText": "Goodbye!",
+          "icon": "door",
+          "phoneticHintAz": "«qud-BAY» — vidalaşarkən işlənir",
+          "promptAz": "Ayrılarkən deyilən «Goodbye!» ifadəsinin mənası nədir?",
+          "options": ["Hələlik / Sağ ol", "Salam", "Zəhmət olmasa", "Təşəkkür edirəm"],
+          "correctAnswer": "Hələlik / Sağ ol",
+          "explanationAz": "Vidalaşarkən «Goodbye» («Hələlik / Sağ ol») deyilir; təşəkkür üçün isə «Thank you» işlənir."
+        },
+        {
           "id": "u1-l1-e05",
           "type": "word_bank",
           "direction": "en_to_az",
@@ -144,7 +165,6 @@
           "prompt": "Yes, thank you.",
           "audioText": "Yes, thank you.",
           "correctSentence": "Bəli təşəkkür edirəm",
-          "acceptedAnswers": ["Bəli, təşəkkür edirəm", "Bəli çox sağ ol"],
           "tiles": ["Bəli", "təşəkkür", "edirəm", "Xeyr", "sabahın", "hələlik"],
           "explanationAz": "«Yes» — «Bəli», «thank you» — «təşəkkür edirəm» deməkdir."
         },
@@ -156,7 +176,6 @@
           "prompt": "Xeyr, təşəkkür edirəm.",
           "audioText": "No, thank you.",
           "correctSentence": "No thank you",
-          "acceptedAnswers": ["No, thank you."],
           "tiles": ["No", "thank", "you", "Yes", "morning", "goodbye"],
           "explanationAz": "Nəzakətlə imtina edərkən «No, thank you» ifadəsi işlənir."
         },
@@ -177,11 +196,11 @@
           "lexemeIds": ["lex_hello", "lex_goodbye", "lex_please", "lex_yes", "lex_no"],
           "promptAz": "Azərbaycanca və İngiliscə sözləri uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "salam", "en": "hello", "audioText": "hello" },
-            { "id": "p2", "az": "hələlik", "en": "goodbye", "audioText": "goodbye" },
-            { "id": "p3", "az": "zəhmət olmasa", "en": "please", "audioText": "please" },
-            { "id": "p4", "az": "bəli", "en": "yes", "audioText": "yes" },
-            { "id": "p5", "az": "xeyr", "en": "no", "audioText": "no" }
+            { "id": "p1", "az": "salam", "en": "hello", "audioText": "hello", "lexemeId": "lex_hello" },
+            { "id": "p2", "az": "hələlik", "en": "goodbye", "audioText": "goodbye", "lexemeId": "lex_goodbye" },
+            { "id": "p3", "az": "zəhmət olmasa", "en": "please", "audioText": "please", "lexemeId": "lex_please" },
+            { "id": "p4", "az": "bəli", "en": "yes", "audioText": "yes", "lexemeId": "lex_yes" },
+            { "id": "p5", "az": "xeyr", "en": "no", "audioText": "no", "lexemeId": "lex_no" }
           ],
           "explanationAz": "Əsas salamlaşma və nəzakət sözlərini əla uyğunlaşdırdınız!"
         },
@@ -206,8 +225,14 @@
           "prompt": "Thank you!",
           "audioText": "Thank you!",
           "correctAnswer": "Təşəkkür edirəm",
-          "acceptedAnswers": ["Çox sağ ol", "Sağ ol", "Təşəkkürlər"],
-          "explanationAz": "«Thank you!» — «Təşəkkür edirəm!» və ya «Çox sağ ol!» kimi tərcümə olunur."
+          "acceptedAnswers": [
+            "Çox sağ ol",
+            "Çox sağ olun",
+            "Sağ ol",
+            "Sağ olun",
+            "Təşəkkürlər"
+          ],
+          "explanationAz": "«Thank you!» — «Təşəkkür edirəm!» və ya «Çox sağ ol / olun!» kimi tərcümə olunur."
         }
       ]
     },
@@ -290,11 +315,10 @@
           "id": "u1-l2-e06",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_am", "lex_happy"],
+          "lexemeIds": ["lex_hello", "lex_i", "lex_am", "lex_happy"],
           "prompt": "Salam, mən xoşbəxtəm!",
           "audioText": "Hello, I am happy!",
           "correctSentence": "Hello I am happy",
-          "acceptedAnswers": ["Hello, I'm happy!"],
           "tiles": ["Hello", "I", "am", "happy", "are", "you", "no"],
           "explanationAz": "«Mən xoşbəxtəm» -> «I am happy». Bağlayıcı «am» sözünü unutmayın!"
         },
@@ -313,11 +337,10 @@
           "id": "u1-l2-e08",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_i", "lex_am", "lex_happy"],
+          "lexemeIds": ["lex_yes", "lex_i", "lex_am", "lex_happy"],
           "prompt": "Yes, I am happy.",
           "audioText": "Yes, I am happy.",
           "correctSentence": "Bəli mən xoşbəxtəm",
-          "acceptedAnswers": ["Bəli, mən şadam"],
           "tiles": ["Bəli", "mən", "xoşbəxtəm", "sən", "xeyr", "hələlik"],
           "explanationAz": "«Yes, I am happy» — «Bəli, mən xoşbəxtəm»."
         },
@@ -327,11 +350,11 @@
           "lexemeIds": ["lex_i", "lex_you", "lex_happy", "lex_yes", "lex_please"],
           "promptAz": "Cütlükləri tapın:",
           "pairs": [
-            { "id": "p1", "az": "mən", "en": "I", "audioText": "I" },
-            { "id": "p2", "az": "sən", "en": "you", "audioText": "you" },
-            { "id": "p3", "az": "xoşbəxt", "en": "happy", "audioText": "happy" },
-            { "id": "p4", "az": "bəli", "en": "yes", "audioText": "yes" },
-            { "id": "p5", "az": "zəhmət olmasa", "en": "please", "audioText": "please" }
+            { "id": "p1", "az": "mən", "en": "I", "audioText": "I", "lexemeId": "lex_i" },
+            { "id": "p2", "az": "sən", "en": "you", "audioText": "you", "lexemeId": "lex_you" },
+            { "id": "p3", "az": "xoşbəxt", "en": "happy", "audioText": "happy", "lexemeId": "lex_happy" },
+            { "id": "p4", "az": "bəli", "en": "yes", "audioText": "yes", "lexemeId": "lex_yes" },
+            { "id": "p5", "az": "zəhmət olmasa", "en": "please", "audioText": "please", "lexemeId": "lex_please" }
           ],
           "explanationAz": "Əvəzlikləri və açar sözləri düzgün tapdınız!"
         },
@@ -343,7 +366,6 @@
           "prompt": "Mən xoşbəxtəm.",
           "audioText": "I am happy.",
           "correctAnswer": "I am happy",
-          "acceptedAnswers": ["I'm happy"],
           "explanationAz": "Həm «I am happy», həm də qısaldılmış «I'm happy» tam doğrudur!"
         }
       ]
@@ -361,7 +383,7 @@
         {
           "id": "u1-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_he", "lex_man"],
+          "lexemeIds": ["lex_he", "lex_is", "lex_a", "lex_man"],
           "wordEn": "He is a man",
           "audioText": "He is a man",
           "icon": "man",
@@ -374,11 +396,11 @@
         {
           "id": "u1-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_she", "lex_woman"],
+          "lexemeIds": ["lex_she", "lex_is", "lex_a", "lex_woman"],
           "wordEn": "She is a woman",
           "audioText": "She is a woman",
           "icon": "woman",
-          "phoneticHintAz": "«şi: iz ə VU-mən»",
+          "phoneticHintAz": "«şi: iz ə wU-mən» — «w» dodaqları yumrulayaraq deyilir",
           "promptAz": "«She is a woman» cümləsinin tərcüməsi nədir?",
           "options": ["O, qadındır", "O, kişidir", "Sən qadınsan", "O, pişikdir"],
           "correctAnswer": "O, qadındır",
@@ -387,7 +409,7 @@
         {
           "id": "u1-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_it", "lex_cat"],
+          "lexemeIds": ["lex_it", "lex_is", "lex_a", "lex_cat"],
           "wordEn": "It is a cat",
           "audioText": "It is a cat",
           "icon": "cat",
@@ -400,7 +422,7 @@
         {
           "id": "u1-l3-e04",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_is"],
+          "lexemeIds": ["lex_she", "lex_is", "lex_happy"],
           "promptAz": "Leyla (qadın) haqqında danışırıq:",
           "translationAz": "O (qadın — Leyla), xoşbəxtdir.",
           "sentenceBefore": "",
@@ -413,7 +435,7 @@
         {
           "id": "u1-l3-e05",
           "type": "fill_blank",
-          "lexemeIds": ["lex_he", "lex_is"],
+          "lexemeIds": ["lex_he", "lex_is", "lex_happy"],
           "promptAz": "Murad (kişi) haqqında danışırıq:",
           "translationAz": "O (kişi — Murad), xoşbəxtdir.",
           "sentenceBefore": "",
@@ -427,12 +449,11 @@
           "id": "u1-l3-e06",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_is", "lex_woman"],
+          "lexemeIds": ["lex_she", "lex_is", "lex_a", "lex_woman"],
           "prompt": "O, qadındır.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She is a woman.",
           "correctSentence": "She is a woman",
-          "acceptedAnswers": ["She's a woman"],
           "tiles": ["She", "is", "a", "woman", "He", "are", "man"],
           "explanationAz": "Tək sayılan isimlərdən («woman») əvvəl «is a» işlənir: «She is a woman»."
         },
@@ -440,22 +461,21 @@
           "id": "u1-l3-e07",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_it", "lex_is", "lex_cat"],
+          "lexemeIds": ["lex_it", "lex_is", "lex_a", "lex_cat"],
           "prompt": "O, pişikdir.",
           "contextHintAz": "Heyvan haqqında",
           "audioText": "It is a cat.",
           "correctSentence": "It is a cat",
-          "acceptedAnswers": ["It's a cat"],
           "tiles": ["It", "is", "a", "cat", "He", "She", "am"],
           "explanationAz": "Heyvan haqqında ümumi danışarkən «It is a cat» deyilir."
         },
         {
           "id": "u1-l3-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_he", "lex_is", "lex_man"],
+          "lexemeIds": ["lex_he", "lex_is", "lex_a", "lex_man"],
           "promptAz": "Eşitdiyiniz cümləni qurun:",
           "audioText": "He is a man.",
-          "meaningAz": "O (kişi), kişidir.",
+          "meaningAz": "O, bir kişidir.",
           "correctSentence": "He is a man",
           "tiles": ["He", "is", "a", "man", "She", "are", "cat"],
           "explanationAz": "«He is a man.» — «is» və «a» artiklı birlikdə işlənir."
@@ -466,11 +486,11 @@
           "lexemeIds": ["lex_he", "lex_she", "lex_it", "lex_man", "lex_cat"],
           "promptAz": "Uyğun cütlükləri birləşdirin:",
           "pairs": [
-            { "id": "p1", "az": "o (kişi)", "en": "he", "audioText": "he" },
-            { "id": "p2", "az": "o (qadın)", "en": "she", "audioText": "she" },
-            { "id": "p3", "az": "o (əşya/heyvan)", "en": "it", "audioText": "it" },
-            { "id": "p4", "az": "kişi", "en": "man", "audioText": "man" },
-            { "id": "p5", "az": "pişik", "en": "cat", "audioText": "cat" }
+            { "id": "p1", "az": "o (kişi)", "en": "he", "audioText": "he", "lexemeId": "lex_he" },
+            { "id": "p2", "az": "o (qadın)", "en": "she", "audioText": "she", "lexemeId": "lex_she" },
+            { "id": "p3", "az": "o (əşya/heyvan)", "en": "it", "audioText": "it", "lexemeId": "lex_it" },
+            { "id": "p4", "az": "kişi", "en": "man", "audioText": "man", "lexemeId": "lex_man" },
+            { "id": "p5", "az": "pişik", "en": "cat", "audioText": "cat", "lexemeId": "lex_cat" }
           ],
           "explanationAz": "«he / she / it» fərqini artıq əla bilirsiniz!"
         },
@@ -483,7 +503,6 @@
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She is happy.",
           "correctAnswer": "She is happy",
-          "acceptedAnswers": ["She's happy"],
           "explanationAz": "Qadın haqqında: «She is happy» (və ya «She's happy»)."
         }
       ]
@@ -505,6 +524,7 @@
           "wordEn": "from Baku",
           "audioText": "from Baku",
           "icon": "city",
+          "phoneticHintAz": "«fram ba-KU:»",
           "promptAz": "«I am from Baku» cümləsi nə deməkdir?",
           "options": ["Mən Bakıdanam", "Mən Londondanam", "Mən həkiməm", "Sabahın xeyir, Bakı"],
           "correctAnswer": "Mən Bakıdanam",
@@ -513,11 +533,11 @@
         {
           "id": "u1-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_doctor"],
+          "lexemeIds": ["lex_a", "lex_doctor"],
           "wordEn": "a doctor",
           "audioText": "a doctor",
           "icon": "stethoscope",
-          "phoneticHintAz": "«ə DOK-tə»",
+          "phoneticHintAz": "«ə DAK-tər» — Amerika tələffüzündə açıq «a» və yumşaq «r»",
           "promptAz": "«She is a doctor» nə deməkdir?",
           "options": ["O, həkimdir", "O, müəllimdir", "O, tələbədir", "O, Bakıdandır"],
           "correctAnswer": "O, həkimdir",
@@ -526,15 +546,28 @@
         {
           "id": "u1-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_teacher", "lex_student"],
+          "lexemeIds": ["lex_a", "lex_teacher"],
           "wordEn": "a teacher",
           "audioText": "a teacher",
           "icon": "book",
-          "phoneticHintAz": "«ə Tİ:-çə»",
+          "phoneticHintAz": "«ə Tİ:-çər»",
           "promptAz": "«teacher» sözünün tərcüməsini seçin:",
           "options": ["müəllim", "tələbə", "həkim", "pişik"],
           "correctAnswer": "müəllim",
-          "explanationAz": "«teacher» — «müəllim», «student» isə «tələbə» deməkdir."
+          "explanationAz": "«teacher» — «müəllim» deməkdir."
+        },
+        {
+          "id": "u1-l4-e03b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_a", "lex_student"],
+          "wordEn": "a student",
+          "audioText": "a student",
+          "icon": "graduation",
+          "phoneticHintAz": "«ə STU:-dənt»",
+          "promptAz": "«I am a student» cümləsindəki «student» nə deməkdir?",
+          "options": ["tələbə", "müəllim", "həkim", "qadın"],
+          "correctAnswer": "tələbə",
+          "explanationAz": "«student» — «tələbə» deməkdir. Tək şəxs üçün «a student» deyilir."
         },
         {
           "id": "u1-l4-e04",
@@ -557,7 +590,6 @@
           "prompt": "Mən Bakıdanam.",
           "audioText": "I am from Baku.",
           "correctSentence": "I am from Baku",
-          "acceptedAnswers": ["I'm from Baku"],
           "tiles": ["I", "am", "from", "Baku", "are", "a", "London"],
           "explanationAz": "«Mən Bakıdanam» -> «I am from Baku». Şəhər adları qarşısında «a» artiklı işlənmir!"
         },
@@ -570,14 +602,13 @@
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She is from London.",
           "correctSentence": "She is from London",
-          "acceptedAnswers": ["She's from London"],
           "tiles": ["She", "is", "from", "London", "He", "are", "Baku"],
           "explanationAz": "Qadın üçün «She», xəbər üçün «is», «-dan/-dən» üçün «from London»."
         },
         {
           "id": "u1-l4-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_i", "lex_am", "lex_student"],
+          "lexemeIds": ["lex_i", "lex_am", "lex_a", "lex_student"],
           "promptAz": "Səsi dinləyin və cümləni yığın:",
           "audioText": "I am a student.",
           "meaningAz": "Mən tələbəyəm.",
@@ -588,14 +619,14 @@
         {
           "id": "u1-l4-e08",
           "type": "match_pairs",
-          "lexemeIds": ["lex_doctor", "lex_teacher", "lex_student", "lex_from", "lex_baku"],
+          "lexemeIds": ["lex_doctor", "lex_teacher", "lex_student", "lex_from", "lex_london"],
           "promptAz": "Sözləri uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "həkim", "en": "doctor", "audioText": "doctor" },
-            { "id": "p2", "az": "müəllim", "en": "teacher", "audioText": "teacher" },
-            { "id": "p3", "az": "tələbə", "en": "student", "audioText": "student" },
-            { "id": "p4", "az": "-dan / -dən", "en": "from", "audioText": "from" },
-            { "id": "p5", "az": "Bakı", "en": "Baku", "audioText": "Baku" }
+            { "id": "p1", "az": "həkim", "en": "doctor", "audioText": "doctor", "lexemeId": "lex_doctor" },
+            { "id": "p2", "az": "müəllim", "en": "teacher", "audioText": "teacher", "lexemeId": "lex_teacher" },
+            { "id": "p3", "az": "tələbə", "en": "student", "audioText": "student", "lexemeId": "lex_student" },
+            { "id": "p4", "az": "-dan / -dən", "en": "from", "audioText": "from", "lexemeId": "lex_from" },
+            { "id": "p5", "az": "London", "en": "London", "audioText": "London", "lexemeId": "lex_london" }
           ],
           "explanationAz": "Peşələr və məkan sözlərini əla öyrəndiniz!"
         },
@@ -607,19 +638,18 @@
           "prompt": "He is a teacher.",
           "audioText": "He is a teacher.",
           "correctAnswer": "O müəllimdir",
-          "acceptedAnswers": ["O, müəllimdir", "O bir müəllimdir"],
+          "acceptedAnswers": ["Müəllimdir", "O bir müəllimdir"],
           "explanationAz": "«He is a teacher» — «O, müəllimdir»."
         },
         {
           "id": "u1-l4-e10",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_is", "lex_doctor"],
+          "lexemeIds": ["lex_she", "lex_is", "lex_a", "lex_doctor"],
           "prompt": "O həkimdir.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She is a doctor.",
           "correctAnswer": "She is a doctor",
-          "acceptedAnswers": ["She's a doctor"],
           "explanationAz": "Əla! «She is a doctor» / «She's a doctor» — həm «is», həm də «a» öz yerindədir."
         }
       ]
@@ -637,7 +667,7 @@
         {
           "id": "u1-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_you", "lex_are", "lex_student"],
+          "lexemeIds": ["lex_you", "lex_are", "lex_a", "lex_student"],
           "promptAz": "Cümləni tamamlayın:",
           "translationAz": "Sən tələbəsən.",
           "sentenceBefore": "You",
@@ -655,14 +685,13 @@
           "prompt": "Sabahın xeyir, mən Bakıdanam.",
           "audioText": "Good morning, I am from Baku.",
           "correctSentence": "Good morning I am from Baku",
-          "acceptedAnswers": ["Good morning I'm from Baku"],
           "tiles": ["Good", "morning", "I", "am", "from", "Baku", "is", "are", "London"],
           "explanationAz": "Özünü təqdim etməyin ən təbii yolu: «Good morning, I am from Baku.»"
         },
         {
           "id": "u1-l5-e03",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_she", "lex_is", "lex_teacher"],
+          "lexemeIds": ["lex_she", "lex_is", "lex_a", "lex_teacher"],
           "promptAz": "Dinləyin və sözlərdən cümlə qurun:",
           "audioText": "She is a teacher.",
           "meaningAz": "O (qadın), müəllimdir.",
@@ -673,7 +702,7 @@
         {
           "id": "u1-l5-e04",
           "type": "fill_blank",
-          "lexemeIds": ["lex_it", "lex_is", "lex_cat"],
+          "lexemeIds": ["lex_it", "lex_is", "lex_a", "lex_cat"],
           "promptAz": "Pişik haqqında danışırıq:",
           "translationAz": "O (heyvan), pişikdir.",
           "sentenceBefore": "",
@@ -691,21 +720,20 @@
           "prompt": "He is from London.",
           "audioText": "He is from London.",
           "correctSentence": "O Londondandır",
-          "acceptedAnswers": ["O, Londondandır"],
           "tiles": ["O", "Londondandır", "Bakıdanam", "Mən", "həkimdir", "qadındır"],
           "explanationAz": "«He is from London» — «O, Londondandır»."
         },
         {
           "id": "u1-l5-e06",
           "type": "match_pairs",
-          "lexemeIds": ["lex_good_morning", "lex_thank_you", "lex_woman", "lex_doctor", "lex_happy"],
+          "lexemeIds": ["lex_good_morning", "lex_thank_you", "lex_woman", "lex_doctor", "lex_no"],
           "promptAz": "Bölmənin əsas sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "sabahın xeyir", "en": "good morning", "audioText": "good morning" },
-            { "id": "p2", "az": "təşəkkür edirəm", "en": "thank you", "audioText": "thank you" },
-            { "id": "p3", "az": "qadın", "en": "woman", "audioText": "woman" },
-            { "id": "p4", "az": "həkim", "en": "doctor", "audioText": "doctor" },
-            { "id": "p5", "az": "xoşbəxt", "en": "happy", "audioText": "happy" }
+            { "id": "p1", "az": "sabahın xeyir", "en": "good morning", "audioText": "good morning", "lexemeId": "lex_good_morning" },
+            { "id": "p2", "az": "təşəkkür edirəm", "en": "thank you", "audioText": "thank you", "lexemeId": "lex_thank_you" },
+            { "id": "p3", "az": "qadın", "en": "woman", "audioText": "woman", "lexemeId": "lex_woman" },
+            { "id": "p4", "az": "həkim", "en": "doctor", "audioText": "doctor", "lexemeId": "lex_doctor" },
+            { "id": "p5", "az": "xeyr", "en": "no", "audioText": "no", "lexemeId": "lex_no" }
           ],
           "explanationAz": "Möhtəşəm! Bütün cütlükləri düzgün tapdınız."
         },
@@ -728,19 +756,18 @@
           "prompt": "I am a student.",
           "audioText": "I am a student.",
           "correctAnswer": "Mən tələbəyəm",
-          "acceptedAnswers": ["Mən bir tələbəyəm"],
+          "acceptedAnswers": ["Tələbəyəm", "Mən bir tələbəyəm"],
           "explanationAz": "«I am a student» — «Mən tələbəyəm»."
         },
         {
           "id": "u1-l5-e09",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_is", "lex_teacher"],
+          "lexemeIds": ["lex_he", "lex_is", "lex_a", "lex_teacher"],
           "prompt": "O müəllimdir.",
           "contextHintAz": "Murad haqqında (kişi)",
           "audioText": "He is a teacher.",
           "correctAnswer": "He is a teacher",
-          "acceptedAnswers": ["He's a teacher"],
           "explanationAz": "Murad kişi olduğu üçün «He is a teacher» (və ya «He's a teacher») yazılır."
         },
         {
@@ -751,7 +778,6 @@
           "prompt": "Mən Bakıdanam.",
           "audioText": "I am from Baku.",
           "correctAnswer": "I am from Baku",
-          "acceptedAnswers": ["I'm from Baku"],
           "explanationAz": "Təbriklər! 1-ci Bölməni uğurla başa vurursunuz: «I am from Baku»!"
         }
       ]

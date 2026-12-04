@@ -46,10 +46,14 @@ function speakWithBrowserTts(text: string, slow: boolean): void {
     const preferredVoice =
       voices.find(
         (v) =>
-          (v.lang === "en-US" || v.lang === "en-GB") &&
-          /natural|google|samantha|daniel|aria/i.test(v.name)
+          v.lang === "en-US" &&
+          /natural|google|samantha|aria|jenny|guy/i.test(v.name)
       ) ||
-      voices.find((v) => v.lang === "en-US" || v.lang === "en-GB") ||
+      voices.find((v) => v.lang === "en-US") ||
+      voices.find(
+        (v) =>
+          v.lang === "en-GB" && /natural|google|daniel|serena/i.test(v.name)
+      ) ||
       voices.find((v) => v.lang.toLowerCase().startsWith("en"));
 
     if (preferredVoice) {

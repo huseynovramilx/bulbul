@@ -1,0 +1,772 @@
+{
+  "id": "unit-5",
+  "number": 5,
+  "titleAz": "Vaxt və Gündəlik Rejim",
+  "titleEn": "Time & Daily Routines",
+  "descriptionAz": "«There is / There are» (var / yoxdur), rəqəmlər (7–100), saat, həftənin günləri və gündəlik fellər.",
+  "theme": "plum",
+  "grammarTip": {
+    "titleAz": "Bölmə 5 Qrammatika İpucu: «There is / are», Vaxt Sözönləri və Gündəlik Rejim",
+    "summaryAz": "«Burada ... var» qəlibini, saat və günlərlə «at / on / in» seçimini və gündəlik felləri öyrənək!",
+    "sections": [
+      {
+        "headingAz": "1. «have» yoxsa «There is / There are»?",
+        "explanationAz": "Azərbaycancada hər ikisi «var» deyilir, amma İngiliscədə kimin sahibliyi ilə məkanda mövcudluq ayrılır: sahiblik üçün «have/has», bir yerdə mövcudluq üçün isə «There is / There are» işlənir!",
+        "contrastPairs": [
+          {
+            "az": "Parkda kafe var. (tək)",
+            "en": "There is a cafe in the park.",
+            "audioText": "There is a cafe in the park.",
+            "wrongEn": "In the park has a cafe.",
+            "noteAz": "Tək isim üçün «There is» (qısası: «There's»), inkar: «There isn't»."
+          },
+          {
+            "az": "Burada iki mağaza var. (cəm)",
+            "en": "There are two shops here.",
+            "audioText": "There are two shops here.",
+            "noteAz": "Cəm isim üçün «There are»! Təsdiqdə «some» (bir neçə/bir az), sual və inkarda «any» (heç) işlənir."
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Vaxtda «-da / -də»: «at», «on» və «in»",
+        "explanationAz": "Azərbaycancada saat, gün və səhər-axşamın hamısına «-da/-də» deyirik. İngiliscədə isə 3 aydın qayda var:",
+        "contrastPairs": [
+          {
+            "az": "saat səkkizdə / gecə",
+            "en": "at eight o'clock / at night",
+            "audioText": "at eight o'clock, at night",
+            "noteAz": "Dəqiq saatlar və istisna olaraq «night» üçün «at» işlənir."
+          },
+          {
+            "az": "bazar ertəsi / şənbə günü",
+            "en": "on Monday / on Saturday",
+            "audioText": "on Monday, on Saturday",
+            "noteAz": "Həftənin günləri üçün «on» işlənir və gün adları HƏMİŞƏ böyük hərflə yazılır!"
+          },
+          {
+            "az": "səhər / axşam",
+            "en": "in the morning / in the evening",
+            "audioText": "in the morning, in the evening",
+            "noteAz": "Günün hissələri üçün «in the ...» («today» və «tomorrow» qarşısında isə sözönü olmur!)."
+          }
+        ]
+      },
+      {
+        "headingAz": "3. «always» harada durur?",
+        "explanationAz": "Tezlik zərfi «always» (həmişə) hərəkət fellərindən ƏVVƏL, amma «am / is / are» bağlayıcısından SONRA gəlir:",
+        "contrastPairs": [
+          {
+            "az": "Mən səhər həmişə çay içirəm.",
+            "en": "I always drink tea in the morning.",
+            "audioText": "I always drink tea in the morning.",
+            "wrongEn": "I drink always tea."
+          },
+          {
+            "az": "O (qadın) həmişə xoşbəxtdir.",
+            "en": "She is always happy.",
+            "audioText": "She is always happy.",
+            "noteAz": "«is» bağlayıcısından sonra: «She is always...»"
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz tələləri: «Wednesday» -> «WENZ-dey» («d» oxunmur!), «eight» -> «eyt» («gh» oxunmur!), «write» -> «rayt» («w» oxunmur!)."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "5-1",
+      "unitId": "unit-5",
+      "order": 1,
+      "titleAz": "Burada Nə Var?",
+      "titleEn": "There is / There are & some/any",
+      "subtitleAz": "Məkanda mövcudluq («There is / are») və «some / any» fərqi",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u5-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_there", "lex_park"],
+          "wordEn": "There is a park here.",
+          "audioText": "There is a park here.",
+          "icon": "trees",
+          "phoneticHintAz": "«ðer iz ə pa:rk hir»",
+          "promptAz": "«There is a park here» cümləsi nə deməkdir?",
+          "options": ["Burada park var", "Mənim parkım var", "Park haradadır?", "Burada park yoxdur"],
+          "correctAnswer": "Burada park var",
+          "explanationAz": "Bir məkanda nəyinsə mövcud olduğunu bildirmək üçün «There is» (tək) işlənir."
+        },
+        {
+          "id": "u5-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_cafe", "lex_shop"],
+          "wordEn": "a cafe and a shop",
+          "audioText": "a cafe and a shop",
+          "icon": "store",
+          "phoneticHintAz": "«ə kə-FEY ənd ə şap»",
+          "promptAz": "«cafe» və «shop» sözlərinin tərcüməsi nədir?",
+          "options": ["kafe və mağaza", "otaq və park", "otel və küçə", "ev və məktəb"],
+          "correctAnswer": "kafe və mağaza",
+          "explanationAz": "«cafe» — kafe, «shop» — mağaza / dükan."
+        },
+        {
+          "id": "u5-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_room", "lex_some", "lex_any"],
+          "wordEn": "some / any (in the room)",
+          "audioText": "There are some books in the room. Are there any cafes?",
+          "icon": "door",
+          "phoneticHintAz": "«sam» (təsdiqdə) | «E-ni» (inkar və sualda) | «ru:m» (otaq)",
+          "promptAz": "«some» və «any» nə vaxt işlənir?",
+          "options": [
+            "«some» təsdiqdə, «any» sual və inkarda",
+            "«any» təsdiqdə, «some» inkarda",
+            "İkisi də yalnız tək isimlərlə",
+            "Yalnız şəxslər üçün"
+          ],
+          "correctAnswer": "«some» təsdiqdə, «any» sual və inkarda",
+          "explanationAz": "Təsdiqdə «some» («bir neçə / bir az»), sual və inkarda isə «any» («heç») seçilir!"
+        },
+        {
+          "id": "u5-l1-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_there", "lex_are", "lex_shop"],
+          "promptAz": "Cəm isimlə hansı forma seçilir? «Burada iki mağaza var.»",
+          "translationAz": "Burada iki mağaza var.",
+          "sentenceBefore": "There",
+          "sentenceAfter": "two shops here.",
+          "audioText": "There are two shops here.",
+          "options": ["are", "is", "have"],
+          "correctAnswer": "are",
+          "explanationAz": "«two shops» cəm olduğu üçün «There are» işlənir!"
+        },
+        {
+          "id": "u5-l1-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_some", "lex_water"],
+          "promptAz": "Təsdiq cümləsini tamamlayın: «Masanın üstündə bir az su var.»",
+          "translationAz": "Masanın üstündə bir az su var.",
+          "sentenceBefore": "There is",
+          "sentenceAfter": "water on the table.",
+          "audioText": "There is some water on the table.",
+          "options": ["some", "any", "a"],
+          "correctAnswer": "some",
+          "explanationAz": "Təsdiq cümləsində sayılmayan «water» qarşısında «some» işlənir («a water» olmaz!)."
+        },
+        {
+          "id": "u5-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_any", "lex_cafe"],
+          "promptAz": "Sual cümləsi: «Burada heç kafe var?»",
+          "translationAz": "Burada heç kafe var?",
+          "sentenceBefore": "Are there",
+          "sentenceAfter": "cafes here?",
+          "audioText": "Are there any cafes here?",
+          "options": ["any", "some", "a"],
+          "correctAnswer": "any",
+          "explanationAz": "Sualda və inkarda cəm və sayılmayan isimlərlə «any» işlənir: «Are there any cafes here?»"
+        },
+        {
+          "id": "u5-l1-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_there", "lex_is", "lex_table", "lex_in", "lex_room"],
+          "prompt": "Otaqda masa var.",
+          "audioText": "There is a table in the room.",
+          "correctSentence": "There is a table in the room",
+          "tiles": ["There", "is", "a", "table", "in", "the", "room", "are", "have"],
+          "explanationAz": "«There is a table in the room.» — «Otaqda (bir) masa var.»"
+        },
+        {
+          "id": "u5-l1-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_there", "lex_is", "lex_cafe", "lex_park"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "There is a cafe in the park.",
+          "meaningAz": "Parkda kafe var.",
+          "correctSentence": "There is a cafe in the park",
+          "tiles": ["There", "is", "a", "cafe", "in", "the", "park", "are", "shop"],
+          "explanationAz": "«There is a cafe in the park.» — «Parkda kafe var.»"
+        },
+        {
+          "id": "u5-l1-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_room", "lex_park", "lex_cafe", "lex_shop", "lex_some"],
+          "promptAz": "Sözləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "otaq", "en": "room", "audioText": "room", "lexemeId": "lex_room" },
+            { "id": "p2", "az": "park", "en": "park", "audioText": "park", "lexemeId": "lex_park" },
+            { "id": "p3", "az": "kafe", "en": "cafe", "audioText": "cafe", "lexemeId": "lex_cafe" },
+            { "id": "p4", "az": "mağaza", "en": "shop", "audioText": "shop", "lexemeId": "lex_shop" },
+            { "id": "p5", "az": "bir neçə / bir az", "en": "some", "audioText": "some", "lexemeId": "lex_some" }
+          ],
+          "explanationAz": "Məkan və miqdar sözlərini əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u5-l1-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_there", "lex_is", "lex_big", "lex_park"],
+          "prompt": "Burada böyük park var.",
+          "audioText": "There is a big park here.",
+          "correctAnswer": "There is a big park here",
+          "explanationAz": "Həm «There is a big park here», həm də «There's a big park here» tam doğrudur!"
+        }
+      ]
+    },
+    {
+      "id": "5-2",
+      "unitId": "unit-5",
+      "order": 2,
+      "titleAz": "Rəqəmlər və Saat",
+      "titleEn": "Numbers 7–100 & Telling Time",
+      "subtitleAz": "7–10, onluqlar (20, 30, 50, 100) və «What time is it?»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u5-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_seven", "lex_eight", "lex_nine", "lex_ten"],
+          "wordEn": "seven, eight, nine, ten",
+          "audioText": "seven, eight, nine, ten",
+          "icon": "hash",
+          "phoneticHintAz": "«SE-vən, eyt, nayn, ten» — «eight» sözündə «gh» oxunmur!",
+          "promptAz": "«seven, eight, nine, ten» hansı rəqəmlərdir?",
+          "options": ["7, 8, 9, 10", "4, 5, 6, 7", "10, 20, 30, 50", "6, 7, 8, 9"],
+          "correctAnswer": "7, 8, 9, 10",
+          "explanationAz": "7 — seven, 8 — eight, 9 — nine, 10 — ten."
+        },
+        {
+          "id": "u5-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_twenty", "lex_thirty", "lex_fifty", "lex_hundred"],
+          "wordEn": "twenty, thirty, fifty, hundred",
+          "audioText": "twenty, thirty, fifty, one hundred",
+          "icon": "coin",
+          "phoneticHintAz": "«TWEN-ti, THÖR-ti, FİF-ti, HAN-drəd»",
+          "promptAz": "Bu rəqəmlərin düzgün ardıcıllığı hansıdır?",
+          "options": ["20, 30, 50, 100", "10, 20, 30, 50", "20, 40, 60, 100", "7, 8, 9, 10"],
+          "correctAnswer": "20, 30, 50, 100",
+          "explanationAz": "20 — twenty, 30 — thirty, 50 — fifty, 100 — one hundred."
+        },
+        {
+          "id": "u5-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_time", "lex_oclock"],
+          "wordEn": "What time is it? / o'clock",
+          "audioText": "What time is it? It is eight o'clock.",
+          "icon": "clock",
+          "phoneticHintAz": "«wAt taym iz it» | «ə-KLAK»",
+          "promptAz": "«What time is it?» sualı nə deməkdir?",
+          "options": ["Saat neçədir?", "Bu neçəyədir?", "Otel haradadır?", "Bu gün hansı gündür?"],
+          "correctAnswer": "Saat neçədir?",
+          "explanationAz": "Saatı soruşmaq üçün «What time is it?» deyilir; tam saat cavabı isə «It is eight o'clock» olur."
+        },
+        {
+          "id": "u5-l2-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_at", "lex_seven", "lex_oclock"],
+          "promptAz": "Saatın önündə hansı sözönü işlənir? «Saat yeddidə»:",
+          "translationAz": "Mən saat yeddidə məktəbə gedirəm.",
+          "sentenceBefore": "I go to school",
+          "sentenceAfter": "seven o'clock.",
+          "audioText": "I go to school at seven o'clock.",
+          "options": ["at", "on", "in"],
+          "correctAnswer": "at",
+          "explanationAz": "Dəqiq saatlarla həmişə «at» işlənir: «at seven o'clock»!"
+        },
+        {
+          "id": "u5-l2-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_what", "lex_time", "lex_is", "lex_it"],
+          "prompt": "Saat neçədir?",
+          "audioText": "What time is it?",
+          "correctSentence": "What time is it",
+          "tiles": ["What", "time", "is", "it", "Where", "are", "clock"],
+          "explanationAz": "«What time is it?» — İngiliscədə saat soruşmağın əsas qəlibi!"
+        },
+        {
+          "id": "u5-l2-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_it", "lex_is", "lex_nine", "lex_oclock"],
+          "prompt": "Saat doqquzdur.",
+          "audioText": "It is nine o'clock.",
+          "correctSentence": "It is nine o'clock",
+          "tiles": ["It", "is", "nine", "o'clock", "ten", "at", "are"],
+          "explanationAz": "Saatı deyərkən «It is ... o'clock» işlənir: «It is nine o'clock.»"
+        },
+        {
+          "id": "u5-l2-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_there", "lex_are", "lex_thirty", "lex_student"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "There are thirty students.",
+          "meaningAz": "Otuz tələbə var.",
+          "correctSentence": "There are thirty students",
+          "tiles": ["There", "are", "thirty", "students", "twenty", "is", "student"],
+          "explanationAz": "«There are thirty students.» — 30 (thirty) cəm olduğu üçün «students»!"
+        },
+        {
+          "id": "u5-l2-e08",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_seven", "lex_eight", "lex_ten", "lex_twenty", "lex_fifty"],
+          "promptAz": "Rəqəmləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "yeddi (7)", "en": "seven", "audioText": "seven", "lexemeId": "lex_seven" },
+            { "id": "p2", "az": "səkkiz (8)", "en": "eight", "audioText": "eight", "lexemeId": "lex_eight" },
+            { "id": "p3", "az": "on (10)", "en": "ten", "audioText": "ten", "lexemeId": "lex_ten" },
+            { "id": "p4", "az": "iyirmi (20)", "en": "twenty", "audioText": "twenty", "lexemeId": "lex_twenty" },
+            { "id": "p5", "az": "əlli (50)", "en": "fifty", "audioText": "fifty", "lexemeId": "lex_fifty" }
+          ],
+          "explanationAz": "Rəqəmləri əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u5-l2-e09",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_one", "lex_hundred", "lex_book"],
+          "prompt": "One hundred books.",
+          "audioText": "One hundred books.",
+          "correctAnswer": "Yüz kitab",
+          "acceptedAnswers": ["Bir yüz kitab", "100 kitab"],
+          "explanationAz": "«One hundred books» — «Yüz kitab»."
+        },
+        {
+          "id": "u5-l2-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_it", "lex_is", "lex_eight", "lex_oclock"],
+          "prompt": "Saat səkkizdir.",
+          "audioText": "It is eight o'clock.",
+          "correctAnswer": "It is eight o'clock",
+          "acceptedAnswers": ["It is 8 o'clock", "It is 8:00"],
+          "explanationAz": "Həm «It is eight o'clock», həm də «It's eight o'clock» tam doğrudur!"
+        }
+      ]
+    },
+    {
+      "id": "5-3",
+      "unitId": "unit-5",
+      "order": 3,
+      "titleAz": "Həftənin Günləri",
+      "titleEn": "Days of the Week & on/at/in",
+      "subtitleAz": "Monday–Sunday, «today / tomorrow» və günlərlə «on» qaydası",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u5-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_monday", "lex_tuesday", "lex_wednesday"],
+          "wordEn": "Monday, Tuesday, Wednesday",
+          "audioText": "Monday, Tuesday, Wednesday",
+          "icon": "calendar",
+          "phoneticHintAz": "«MAN-dey, TU:Z-dey, WENZ-dey» — «Wednesday» sözündə «d» oxunmur!",
+          "promptAz": "Bu 3 günün düzgün ardıcıllığı hansıdır?",
+          "options": [
+            "Bazar ertəsi, Çərşənbə axşamı, Çərşənbə",
+            "Cümə axşamı, Cümə, Şənbə",
+            "Şənbə, Bazar, Bazar ertəsi",
+            "Çərşənbə, Cümə, Bazar"
+          ],
+          "correctAnswer": "Bazar ertəsi, Çərşənbə axşamı, Çərşənbə",
+          "explanationAz": "Monday — bazar ertəsi, Tuesday — çərşənbə axşamı, Wednesday — çərşənbə."
+        },
+        {
+          "id": "u5-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_thursday", "lex_friday", "lex_saturday", "lex_sunday"],
+          "wordEn": "Thursday, Friday, Saturday, Sunday",
+          "audioText": "Thursday, Friday, Saturday, Sunday",
+          "icon": "calendar",
+          "phoneticHintAz": "«THÖRZ-dey, FRAY-dey, SƏ-tər-dey, SAN-dey»",
+          "promptAz": "«Saturday» və «Sunday» həftəsonu hansı günlərdir?",
+          "options": ["Şənbə və Bazar", "Cümə və Şənbə", "Bazar ertəsi və Çərşənbə axşamı", "Cümə axşamı və Cümə"],
+          "correctAnswer": "Şənbə və Bazar",
+          "explanationAz": "Thursday — cümə axşamı, Friday — cümə, Saturday — şənbə, Sunday — bazar."
+        },
+        {
+          "id": "u5-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_today", "lex_tomorrow", "lex_day"],
+          "wordEn": "today / tomorrow",
+          "audioText": "Today is Friday. Tomorrow is Saturday.",
+          "icon": "sun",
+          "phoneticHintAz": "«tə-DEY» (bu gün) | «tə-MO-rou» (sabah) | «dey» (gün)",
+          "promptAz": "«Today is Friday. Tomorrow is Saturday.» nə deməkdir?",
+          "options": [
+            "Bu gün cümədir. Sabah şənbədir.",
+            "Sabah cümədir. Bu gün bazardır.",
+            "Bu gün bazar ertəsidir.",
+            "Sabah iş günüdür."
+          ],
+          "correctAnswer": "Bu gün cümədir. Sabah şənbədir.",
+          "explanationAz": "«today» — bu gün, «tomorrow» — sabah, «day» — gün."
+        },
+        {
+          "id": "u5-l3-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_on", "lex_monday"],
+          "promptAz": "Həftənin günləri ilə hansı sözönü işlənir? «Bazar ertəsi»:",
+          "translationAz": "Biz bazar ertəsi məktəbə gedirik.",
+          "sentenceBefore": "We go to school",
+          "sentenceAfter": "Monday.",
+          "audioText": "We go to school on Monday.",
+          "options": ["on", "in", "at"],
+          "correctAnswer": "on",
+          "explanationAz": "Bütün həftənin günləri ilə «on» işlənir: «on Monday», «on Friday»!"
+        },
+        {
+          "id": "u5-l3-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_on", "lex_sunday"],
+          "promptAz": "«Bazar günü evdəyik»:",
+          "translationAz": "Biz bazar günü evdəyik.",
+          "sentenceBefore": "We are at home",
+          "sentenceAfter": "Sunday.",
+          "audioText": "We are at home on Sunday.",
+          "options": ["on", "at", "to"],
+          "correctAnswer": "on",
+          "explanationAz": "«Bazar günü» -> «on Sunday»."
+        },
+        {
+          "id": "u5-l3-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_today", "lex_is", "lex_wednesday"],
+          "prompt": "Bu gün çərşənbədir.",
+          "audioText": "Today is Wednesday.",
+          "correctSentence": "Today is Wednesday",
+          "tiles": ["Today", "is", "Wednesday", "Tomorrow", "on", "Tuesday"],
+          "explanationAz": "«Today» qarşısında sözönü işlənmir: «Today is Wednesday.»"
+        },
+        {
+          "id": "u5-l3-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_tomorrow", "lex_is", "lex_thursday"],
+          "prompt": "Sabah cümə axşamıdır.",
+          "audioText": "Tomorrow is Thursday.",
+          "correctSentence": "Tomorrow is Thursday",
+          "tiles": ["Tomorrow", "is", "Thursday", "Today", "Tuesday", "are"],
+          "explanationAz": "«Thursday» (cümə axşamı) ilə «Tuesday» (çərşənbə axşamı) fərqinə diqqət edin!"
+        },
+        {
+          "id": "u5-l3-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_it", "lex_is", "lex_good", "lex_day"],
+          "promptAz": "Dinləyin və cümləni yığın:",
+          "audioText": "It is a good day.",
+          "meaningAz": "Yaxşı gündür.",
+          "correctSentence": "It is a good day",
+          "tiles": ["It", "is", "a", "good", "day", "bad", "today"],
+          "explanationAz": "«It is a good day.» — «Yaxşı gündür.»"
+        },
+        {
+          "id": "u5-l3-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_tuesday", "lex_friday", "lex_saturday", "lex_today", "lex_tomorrow"],
+          "promptAz": "Gün və zaman sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "çərşənbə axşamı", "en": "Tuesday", "audioText": "Tuesday", "lexemeId": "lex_tuesday" },
+            { "id": "p2", "az": "cümə", "en": "Friday", "audioText": "Friday", "lexemeId": "lex_friday" },
+            { "id": "p3", "az": "şənbə", "en": "Saturday", "audioText": "Saturday", "lexemeId": "lex_saturday" },
+            { "id": "p4", "az": "bu gün", "en": "today", "audioText": "today", "lexemeId": "lex_today" },
+            { "id": "p5", "az": "sabah", "en": "tomorrow", "audioText": "tomorrow", "lexemeId": "lex_tomorrow" }
+          ],
+          "explanationAz": "Həftənin günlərini əla yadda saxladınız!"
+        },
+        {
+          "id": "u5-l3-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_today", "lex_is", "lex_monday"],
+          "prompt": "Bu gün bazar ertəsidir.",
+          "audioText": "Today is Monday.",
+          "correctAnswer": "Today is Monday",
+          "explanationAz": "«Today is Monday» — həftənin günləri böyük hərflə yazılır!"
+        }
+      ]
+    },
+    {
+      "id": "5-4",
+      "unitId": "unit-5",
+      "order": 4,
+      "titleAz": "Gündəlik Rejimim",
+      "titleEn": "Daily Routine Verbs",
+      "subtitleAz": "live, work, study, read, write, sleep, like, love və «morning / evening / night»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u5-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_live", "lex_work", "lex_study"],
+          "wordEn": "live, work, study",
+          "audioText": "live, work, study",
+          "icon": "briefcase",
+          "phoneticHintAz": "«liv, wörk, STA-di»",
+          "promptAz": "«live, work, study» felləri hansı ardıcıllıqla tərcümə olunur?",
+          "options": [
+            "yaşamaq, işləmək, oxumaq (təhsil almaq)",
+            "yemək, içmək, yatmaq",
+            "yazmaq, sevmək, getmək",
+            "oxumaq, danışmaq, istəmək"
+          ],
+          "correctAnswer": "yaşamaq, işləmək, oxumaq (təhsil almaq)",
+          "explanationAz": "«live» — yaşamaq, «work» — işləmək, «study» — təhsil almaq / dərs oxumaq."
+        },
+        {
+          "id": "u5-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_read", "lex_write", "lex_sleep"],
+          "wordEn": "read, write, sleep",
+          "audioText": "read, write, sleep",
+          "icon": "pen",
+          "phoneticHintAz": "«ri:d, rayt, sli:p» — «write» sözündə «w» oxunmur!",
+          "promptAz": "«read, write, sleep» fellərinin mənası nədir?",
+          "options": ["oxumaq, yazmaq, yatmaq", "işləmək, yaşamaq, sevmək", "yemək, içmək, getmək", "danışmaq, istəmək, xoşlamaq"],
+          "correctAnswer": "oxumaq, yazmaq, yatmaq",
+          "explanationAz": "«read» — kitab/mətn oxumaq, «write» — yazmaq, «sleep» — yatmaq."
+        },
+        {
+          "id": "u5-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_like", "lex_love", "lex_always"],
+          "wordEn": "like, love, always",
+          "audioText": "I always like tea. I love my family.",
+          "icon": "heart",
+          "phoneticHintAz": "«layk» (xoşlamaq) | «lav» (sevmək) | «O:L-weyz» (həmişə)",
+          "promptAz": "«I love my family» cümləsi nə deməkdir?",
+          "options": ["Mən ailəmi sevirəm", "Mən ailəmlə yaşayıram", "Mən səhər işləyirəm", "Mən kitab oxuyuram"],
+          "correctAnswer": "Mən ailəmi sevirəm",
+          "explanationAz": "«like» — xoşlamaq, «love» — sevmək, «always» — həmişə."
+        },
+        {
+          "id": "u5-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_morning", "lex_evening", "lex_night"],
+          "wordEn": "in the morning / evening / at night",
+          "audioText": "in the morning, in the evening, at night",
+          "icon": "sunrise",
+          "phoneticHintAz": "«MOR-ninq» (səhər) | «İ:V-ninq» (axşam) | «nayt» (gecə)",
+          "promptAz": "Günün hissələri ilə hansı birləşmə DOĞRUDUR?",
+          "options": [
+            "in the morning, in the evening, at night",
+            "at morning, at evening, in night",
+            "on the morning, on the night",
+            "to morning, to evening, to night"
+          ],
+          "correctAnswer": "in the morning, in the evening, at night",
+          "explanationAz": "«səhər» -> «in the morning», «axşam» -> «in the evening», istisna olaraq «gecə» -> «at night»!"
+        },
+        {
+          "id": "u5-l4-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_at", "lex_night", "lex_sleep"],
+          "promptAz": "İstisna qaydası: «Mən gecə yatıram.»",
+          "translationAz": "Mən gecə yatıram.",
+          "sentenceBefore": "I sleep",
+          "sentenceAfter": "night.",
+          "audioText": "I sleep at night.",
+          "options": ["at", "in", "on"],
+          "correctAnswer": "at",
+          "explanationAz": "«in the morning / evening» deyilsə də, «gecə» üçün həmişə «at night» işlənir!"
+        },
+        {
+          "id": "u5-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_always", "lex_drink", "lex_morning"],
+          "promptAz": "«always» əsas feldən ƏVVƏL gəlir: «Mən səhər həmişə çay içirəm.»",
+          "translationAz": "Mən səhər həmişə çay içirəm.",
+          "sentenceBefore": "I",
+          "sentenceAfter": "tea in the morning.",
+          "audioText": "I always drink tea in the morning.",
+          "options": ["always drink", "drink always", "am always drink"],
+          "correctAnswer": "always drink",
+          "explanationAz": "Hərəkət fellərində «always» feldən əvvəl gəlir: «I always drink tea»!"
+        },
+        {
+          "id": "u5-l4-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_live", "lex_in", "lex_baku"],
+          "prompt": "Biz Bakıda yaşayırıq.",
+          "audioText": "We live in Baku.",
+          "correctSentence": "We live in Baku",
+          "tiles": ["We", "live", "in", "Baku", "lives", "on", "are"],
+          "explanationAz": "«We live in Baku.» — «We» ilə feldə «-s» olmur və şəhərlə «in» işlənir."
+        },
+        {
+          "id": "u5-l4-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_she", "lex_read", "lex_book", "lex_evening"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "She reads a book in the evening.",
+          "meaningAz": "O (qadın), axşam kitab oxuyur.",
+          "correctSentence": "She reads a book in the evening",
+          "tiles": ["She", "reads", "a", "book", "in", "the", "evening", "read", "at"],
+          "explanationAz": "«She reads a book in the evening.» — 3-cü şəxsin təkində «reads»!"
+        },
+        {
+          "id": "u5-l4-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_work", "lex_study", "lex_write", "lex_like", "lex_love"],
+          "promptAz": "Gündəlik felləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "işləmək", "en": "work", "audioText": "work", "lexemeId": "lex_work" },
+            { "id": "p2", "az": "təhsil almaq / oxumaq", "en": "study", "audioText": "study", "lexemeId": "lex_study" },
+            { "id": "p3", "az": "yazmaq", "en": "write", "audioText": "write", "lexemeId": "lex_write" },
+            { "id": "p4", "az": "xoşlamaq", "en": "like", "audioText": "like", "lexemeId": "lex_like" },
+            { "id": "p5", "az": "sevmək", "en": "love", "audioText": "love", "lexemeId": "lex_love" }
+          ],
+          "explanationAz": "Gündəlik rejim fellərini əla öyrəndiniz!"
+        },
+        {
+          "id": "u5-l4-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_love", "lex_my", "lex_family"],
+          "prompt": "Mən ailəmi sevirəm.",
+          "audioText": "I love my family.",
+          "correctAnswer": "I love my family",
+          "explanationAz": "«I love my family!» — çox səmimi və təbii İngiliscə cümlə!"
+        }
+      ]
+    },
+    {
+      "id": "5-5",
+      "unitId": "unit-5",
+      "order": 5,
+      "titleAz": "Bölmə İcmalı",
+      "titleEn": "Unit 5 Checkpoint",
+      "subtitleAz": "«There is / are», saat, günlər və gündəlik rejim icmalı!",
+      "xpReward": 25,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u5-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_there", "lex_any", "lex_shop"],
+          "promptAz": "İnkar cümləsi: «Bu küçədə heç mağaza yoxdur.»",
+          "translationAz": "Bu küçədə heç mağaza yoxdur.",
+          "sentenceBefore": "There aren't",
+          "sentenceAfter": "shops on this street.",
+          "audioText": "There aren't any shops on this street.",
+          "options": ["any", "some", "a"],
+          "correctAnswer": "any",
+          "explanationAz": "İnkarda «some» deyil, «any» işlənir: «There aren't any shops»!"
+        },
+        {
+          "id": "u5-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_study", "lex_on", "lex_tuesday"],
+          "promptAz": "«O (qadın), çərşənbə axşamı ingilis dili oxuyur.»",
+          "translationAz": "O (qadın), çərşənbə axşamı ingilis dili oxuyur.",
+          "sentenceBefore": "She studies English",
+          "sentenceAfter": "Tuesday.",
+          "audioText": "She studies English on Tuesday.",
+          "options": ["on", "at", "in"],
+          "correctAnswer": "on",
+          "explanationAz": "Gün adlarının önündə həmişə «on» işlənir: «on Tuesday»."
+        },
+        {
+          "id": "u5-l5-e03",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_work", "lex_at", "lex_nine", "lex_oclock"],
+          "prompt": "Mən saat doqquzda işləyirəm.",
+          "audioText": "I work at nine o'clock.",
+          "correctSentence": "I work at nine o'clock",
+          "tiles": ["I", "work", "at", "nine", "o'clock", "on", "ten"],
+          "explanationAz": "Saatın önündə «at» işlənir: «I work at nine o'clock.»"
+        },
+        {
+          "id": "u5-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_he", "lex_write", "lex_in", "lex_english"],
+          "prompt": "O, ingiliscə yazır.",
+          "contextHintAz": "Murad haqqında (kişi)",
+          "audioText": "He writes in English.",
+          "correctSentence": "He writes in English",
+          "tiles": ["He", "writes", "in", "English", "write", "She", "on"],
+          "explanationAz": "3-cü şəxsin təkində «writes» («w» oxunmur!)."
+        },
+        {
+          "id": "u5-l5-e05",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_we", "lex_dont", "lex_work", "lex_saturday", "lex_sunday"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "We don't work on Saturday and Sunday.",
+          "meaningAz": "Biz şənbə və bazar günləri işləmirik.",
+          "correctSentence": "We don't work on Saturday and Sunday",
+          "tiles": ["We", "don't", "work", "on", "Saturday", "and", "Sunday", "at", "Monday"],
+          "explanationAz": "«We don't work on Saturday and Sunday.» — həftəsonu istirahəti!"
+        },
+        {
+          "id": "u5-l5-e06",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_thirty", "lex_hundred", "lex_wednesday", "lex_thursday", "lex_sleep"],
+          "promptAz": "5-ci Bölmənin sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "otuz (30)", "en": "thirty", "audioText": "thirty", "lexemeId": "lex_thirty" },
+            { "id": "p2", "az": "yüz (100)", "en": "hundred", "audioText": "hundred", "lexemeId": "lex_hundred" },
+            { "id": "p3", "az": "çərşənbə", "en": "Wednesday", "audioText": "Wednesday", "lexemeId": "lex_wednesday" },
+            { "id": "p4", "az": "cümə axşamı", "en": "Thursday", "audioText": "Thursday", "lexemeId": "lex_thursday" },
+            { "id": "p5", "az": "yatmaq", "en": "sleep", "audioText": "sleep", "lexemeId": "lex_sleep" }
+          ],
+          "explanationAz": "Çətin tələffüzlü sözləri belə əla mənimsədiniz!"
+        },
+        {
+          "id": "u5-l5-e07",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_i", "lex_like", "lex_saturday", "lex_evening"],
+          "prompt": "I like Saturday evening.",
+          "audioText": "I like Saturday evening.",
+          "correctSentence": "Mən şənbə axşamını xoşlayıram",
+          "acceptedAnswers": ["Şənbə axşamını xoşlayıram"],
+          "tiles": ["Mən", "şənbə", "axşamını", "xoşlayıram", "səhərini", "yatıram"],
+          "explanationAz": "«Saturday evening» — şənbə axşamı; «I like» — xoşlayıram."
+        },
+        {
+          "id": "u5-l5-e08",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_we", "lex_live", "lex_in", "lex_baku"],
+          "prompt": "We live in Baku.",
+          "audioText": "We live in Baku.",
+          "correctAnswer": "Biz Bakıda yaşayırıq",
+          "acceptedAnswers": ["Bakıda yaşayırıq"],
+          "explanationAz": "«We live in Baku» — «Biz Bakıda yaşayırıq»."
+        },
+        {
+          "id": "u5-l5-e09",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_read", "lex_a", "lex_book", "lex_at", "lex_night"],
+          "prompt": "Mən gecə kitab oxuyuram.",
+          "audioText": "I read a book at night.",
+          "correctAnswer": "I read a book at night",
+          "acceptedAnswers": ["I read books at night"],
+          "explanationAz": "«I read a book at night» — «at night» sabit ifadəsi ilə!"
+        },
+        {
+          "id": "u5-l5-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_always", "lex_drink", "lex_tea", "lex_in", "lex_morning"],
+          "prompt": "Mən səhər həmişə çay içirəm.",
+          "audioText": "I always drink tea in the morning.",
+          "correctAnswer": "I always drink tea in the morning",
+          "explanationAz": "Əla! 5-ci Bölməni tamamladınız — indi son A1 bölməsi olan 6-cı Bölməyə keçə bilərsiniz!"
+        }
+      ]
+    }
+  ]
+}

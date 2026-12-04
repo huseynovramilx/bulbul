@@ -3,7 +3,11 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowRight, Check, Volume2, X } from "lucide-react";
-import { PLACEMENT_TEST } from "@/lib/curriculum";
+import {
+  getUnitByNumber,
+  MAX_UNIT_NUMBER,
+  PLACEMENT_TEST,
+} from "@/lib/curriculum";
 import {
   playCorrectSfx,
   playEnglishAudio,
@@ -14,6 +18,28 @@ import {
 import { useLearnerStore } from "@/lib/store";
 import { trackEvent } from "@/lib/analytics";
 import { BulbulMascot } from "@/components/BulbulMascot";
+
+function computePlacementOutcome(
+  correctCount: number,
+  totalQuestions: number
+): { unlockedUnit: number; bonusXp: number } {
+  const ratio = totalQuestions > 0 ? correctCount / totalQuestions : 0;
+  // Map accuracy cleanly onto [1, MAX_UNIT_NUMBER]: e.g. for 12 questions & 6 units:
+  // 0-2 -> U1, 3-4 -> U2, 5-6 -> U3, 7-8 -> U4, 9-10 -> U5, 11-12 -> U6
+  const bucket = Math.min(
+    MAX_UNIT_NUMBER,
+    Math.max(1, Math.floor((correctCount + 1) / 2))
+  );
+  const unlockedUnit =
+    totalQuestions === MAX_UNIT_NUMBER * 2
+      ? bucket
+      : Math.min(
+          MAX_UNIT_NUMBER,
+          Math.max(1, Math.round(ratio * (MAX_UNIT_NUMBER - 1)) + 1)
+        );
+  const bonusXp = Math.min(45, 10 + unlockedUnit * 5 + (unlockedUnit === MAX_UNIT_NUMBER ? 5 : 0));
+  return { unlockedUnit, bonusXp };
+}
 
 export default function PlacementPage() {
   const router = useRouter();
@@ -28,7 +54,7 @@ export default function PlacementPage() {
   const [checked, setChecked] = useState(false);
   const [correctCount, setCorrectCount] = useState(0);
   const [finishedResult, setFinishedResult] = useState<{
-    unit: 1 | 2 | 3;
+    unit: number;
     rewarded: boolean;
     earnedXp: number;
   } | null>(null);
@@ -56,9 +82,10 @@ export default function PlacementPage() {
       return;
     }
 
-    const unlocked: 1 | 2 | 3 =
-      correctCount >= 7 ? 3 : correctCount >= 4 ? 2 : 1;
-    const bonusXp = unlocked === 3 ? 40 : unlocked === 2 ? 25 : 15;
+    const { unlockedUnit: unlocked, bonusXp } = computePlacementOutcome(
+      correctCount,
+      questions.length
+    );
     const rewardRes = completePlacementCheck({
       unlockedUnit: unlocked,
       bonusXp,
@@ -79,12 +106,10 @@ export default function PlacementPage() {
   };
 
   if (finishedResult) {
-    const unitName =
-      finishedResult.unit === 3
-        ? "Bölmə 3 — Ətrafımız və Ailə"
-        : finishedResult.unit === 2
-        ? "Bölmə 2 — Gündəlik Həyat"
-        : "Bölmə 1 — İlk Addımlar";
+    const targetUnit = getUnitByNumber(finishedResult.unit);
+    const unitName = targetUnit
+      ? `Bölmə ${targetUnit.number} — ${targetUnit.titleAz}`
+      : `Bölmə ${finishedResult.unit}`;
 
     return (
       <main
@@ -126,7 +151,7 @@ export default function PlacementPage() {
           <p style={{ color: "var(--ink-secondary)", fontWeight: 600 }}>
             {finishedResult.unit === 1
               ? "Ən möhkəm təməldən — Dərs 1.1-dən başlayaraq addım-addım irəliləyək!"
-              : `Əvvəlki bölmələr də açıqdır! İstəsən birbaşa ${finishedResult.unit}-ci Bölmədən başlaya bilərsən.`}
+              : `Əvvəlki bölmələr də açıqdır! İstəsən birbaşa Bölmə ${finishedResult.unit}-dən başlaya bilərsən.`}
           </p>
 
           <div

@@ -55,4 +55,22 @@ describe("Lesson Helpers: Chip Casing & Match-Pairs SRS Mapping", () => {
     const failed = resolveLexemeIdsForPairs(matchEx, new Set(["p1", "p4"]));
     expect(failed).toEqual(["lex_hello", "lex_yes"]);
   });
+
+  it("maps u2-l4-e08 pairs cleanly without lex_do falsely matching don't/does/doesn't", () => {
+    const lesson24 = getLessonById("2-4")!;
+    const matchEx = lesson24.exercises.find(
+      (e) => e.type === "match_pairs"
+    ) as MatchPairsExercise;
+
+    // p1 = I don't want (lex_dont), p2 = she doesn't want (lex_doesnt), p4 = does he want? (lex_does)
+    expect(resolveLexemeIdsForPairs(matchEx, new Set(["p1"]))).toEqual([
+      "lex_dont",
+    ]);
+    expect(resolveLexemeIdsForPairs(matchEx, new Set(["p2"]))).toEqual([
+      "lex_doesnt",
+    ]);
+    expect(resolveLexemeIdsForPairs(matchEx, new Set(["p4"]))).toEqual([
+      "lex_does",
+    ]);
+  });
 });

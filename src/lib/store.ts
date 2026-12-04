@@ -10,6 +10,7 @@ import {
   type LexemeSrsState,
   updateSm2,
 } from "./srs";
+import { MAX_UNIT_NUMBER } from "./curriculum";
 
 export interface CompletedLessonRecord {
   lessonId: string;
@@ -43,7 +44,7 @@ export interface LearnerSnapshot {
   placementRewardClaimed: boolean;
   dailyGoalMinutes: DailyGoalMinutes;
   dailyGoalXp: number;
-  unlockedUnit: 1 | 2 | 3;
+  unlockedUnit: number;
   totalXp: number;
   dailyXpHistory: Record<string, number>;
   currentStreak: number;
@@ -63,12 +64,12 @@ export interface LearnerStore extends LearnerSnapshot {
   reconcileStreakForDate: (todayKey?: string) => void;
   completeOnboarding: (params: {
     dailyGoalMinutes: DailyGoalMinutes;
-    unlockedUnit?: 1 | 2 | 3;
+    unlockedUnit?: number;
   }) => void;
   setDailyGoalMinutes: (minutes: DailyGoalMinutes) => void;
-  setUnlockedUnit: (unit: 1 | 2 | 3) => void;
+  setUnlockedUnit: (unit: number) => void;
   completePlacementCheck: (params: {
-    unlockedUnit: 1 | 2 | 3;
+    unlockedUnit: number;
     bonusXp: number;
     accuracy: number;
   }) => {
@@ -210,15 +211,18 @@ export const useLearnerStore = create<LearnerStore>()(
         }),
 
       completeOnboarding: ({ dailyGoalMinutes, unlockedUnit }) =>
-        setState((state) => ({
-          hasCompletedOnboarding: true,
-          dailyGoalMinutes,
-          dailyGoalXp: GOAL_MINUTES_TO_XP[dailyGoalMinutes],
-          unlockedUnit:
-            unlockedUnit && unlockedUnit > state.unlockedUnit
-              ? unlockedUnit
-              : state.unlockedUnit,
-        })),
+        setState((state) => {
+          const clamped = unlockedUnit
+            ? Math.min(MAX_UNIT_NUMBER, Math.max(1, unlockedUnit))
+            : state.unlockedUnit;
+          return {
+            hasCompletedOnboarding: true,
+            dailyGoalMinutes,
+            dailyGoalXp: GOAL_MINUTES_TO_XP[dailyGoalMinutes],
+            unlockedUnit:
+              clamped > state.unlockedUnit ? clamped : state.unlockedUnit,
+          };
+        }),
 
       setDailyGoalMinutes: (minutes) =>
         setState({
@@ -227,15 +231,20 @@ export const useLearnerStore = create<LearnerStore>()(
         }),
 
       setUnlockedUnit: (unit) =>
-        setState((state) => ({
-          hasCompletedOnboarding: true,
-          unlockedUnit: unit > state.unlockedUnit ? unit : state.unlockedUnit,
-        })),
+        setState((state) => {
+          const clamped = Math.min(MAX_UNIT_NUMBER, Math.max(1, unit));
+          return {
+            hasCompletedOnboarding: true,
+            unlockedUnit:
+              clamped > state.unlockedUnit ? clamped : state.unlockedUnit,
+          };
+        }),
 
       completePlacementCheck: ({ unlockedUnit, bonusXp, accuracy }) => {
         const state = getState();
+        const clamped = Math.min(MAX_UNIT_NUMBER, Math.max(1, unlockedUnit));
         const nextUnlocked =
-          unlockedUnit > state.unlockedUnit ? unlockedUnit : state.unlockedUnit;
+          clamped > state.unlockedUnit ? clamped : state.unlockedUnit;
 
         if (state.placementRewardClaimed) {
           setState({
@@ -341,8 +350,14 @@ export const useLearnerStore = create<LearnerStore>()(
         }
 
         let nextUnlockedUnit = state.unlockedUnit;
-        if (lessonId === "1-5" && nextUnlockedUnit < 2) nextUnlockedUnit = 2;
-        if (lessonId === "2-5" && nextUnlockedUnit < 3) nextUnlockedUnit = 3;
+        const finalLessonMatch = /^(\d+)-5$/.exec(lessonId);
+        if (finalLessonMatch) {
+          const completedUnitNum = Number(finalLessonMatch[1]);
+          const candidateNext = Math.min(MAX_UNIT_NUMBER, completedUnitNum + 1);
+          if (candidateNext > nextUnlockedUnit) {
+            nextUnlockedUnit = candidateNext;
+          }
+        }
 
         setState({
           hasCompletedOnboarding: true,

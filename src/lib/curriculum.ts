@@ -3,6 +3,9 @@ import placementRaw from "@content/placement-test.json";
 import unit1Raw from "@content/units/unit-01.json";
 import unit2Raw from "@content/units/unit-02.json";
 import unit3Raw from "@content/units/unit-03.json";
+import unit4Raw from "@content/units/unit-04.json";
+import unit5Raw from "@content/units/unit-05.json";
+import unit6Raw from "@content/units/unit-06.json";
 import {
   type Exercise,
   type Lesson,
@@ -24,12 +27,21 @@ export const UNITS: Unit[] = [
   UnitSchema.parse(unit1Raw),
   UnitSchema.parse(unit2Raw),
   UnitSchema.parse(unit3Raw),
+  UnitSchema.parse(unit4Raw),
+  UnitSchema.parse(unit5Raw),
+  UnitSchema.parse(unit6Raw),
 ];
+
+export const MAX_UNIT_NUMBER: number = UNITS.length;
 
 export const PLACEMENT_TEST: PlacementTest =
   PlacementTestSchema.parse(placementRaw);
 
 export const ALL_LESSONS: Lesson[] = UNITS.flatMap((u) => u.lessons);
+
+export function getUnitByNumber(unitNumber: number): Unit | undefined {
+  return UNITS.find((unit) => unit.number === unitNumber);
+}
 
 export function getLessonById(lessonId: string): Lesson | undefined {
   return ALL_LESSONS.find((lesson) => lesson.id === lessonId);

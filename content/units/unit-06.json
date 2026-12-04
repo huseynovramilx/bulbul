@@ -1,0 +1,782 @@
+{
+  "id": "unit-6",
+  "number": 6,
+  "titleAz": "İndi, Bacarıqlar və Səyahət",
+  "titleEn": "Now, Abilities & Travel",
+  "descriptionAz": "Davam edən indiki zaman (-ing), «can / can't» (bacarmaq), «this / that / these / those» və səyahət.",
+  "theme": "copper",
+  "grammarTip": {
+    "titleAz": "Bölmə 6 Qrammatika İpucu: İndi (-ing) vs. Vərdiş, «can» və Səyahət",
+    "summaryAz": "Azərbaycancadakı «-ır/-ir» şəkilçisinin İngiliscədə 2 fərqli zamana bölünməsini və «can» qaydalarını öyrənək!",
+    "sections": [
+      {
+        "headingAz": "1. «İndi» (-ing) yoxsa «Adətən» (Sadə İndiki)?",
+        "explanationAz": "Azərbaycancada «Mən çay içirəm» həm adətən, həm də elə indi baş verən hərəkət deməkdir. İngiliscədə isə elə İNDİ baş verən hərəkət üçün MÜTLƏQ «am / is / are + fel-ing» işlənir!",
+        "contrastPairs": [
+          {
+            "az": "Mən adətən çay içirəm. (vərdiş)",
+            "en": "I usually drink tea.",
+            "audioText": "I usually drink tea.",
+            "noteAz": "Vərdiş və gündəlik rejim (always, usually) -> sadə indiki zaman."
+          },
+          {
+            "az": "Mən indi çay içirəm. (elə indi!)",
+            "en": "I am drinking tea now.",
+            "audioText": "I am drinking tea now.",
+            "wrongEn": "I drinking tea now. / I am drink tea now.",
+            "noteAz": "Həm «am/is/are», həm də «-ing» birlikdə olmalıdır!"
+          }
+        ]
+      },
+      {
+        "headingAz": "2. «-(y)ə bilmək» körpüsü: «can / can't»",
+        "explanationAz": "«can» modal feli bütün şəxslərlə eyni qalır — nə «-s», nə də «to» qəbul etmir!",
+        "contrastPairs": [
+          {
+            "az": "O (qadın), üzə bilir.",
+            "en": "She can swim.",
+            "audioText": "She can swim.",
+            "wrongEn": "She cans swim. / She can to swim.",
+            "noteAz": "«can» + sadə fel! İnkar: «can't» («cannot»), sual: «Can you...?»"
+          },
+          {
+            "az": "Burada ödəyə bilərəm?",
+            "en": "Can I pay here?",
+            "audioText": "Can I pay here?",
+            "noteAz": "Kafedə və mağazada nəzakətli xahiş üçün «Can I...?» işlənir."
+          }
+        ]
+      },
+      {
+        "headingAz": "3. «this / that» (tək) və «these / those» (cəm)",
+        "explanationAz": "Azərbaycancada «bu kitab» da, «bu kitablar» da eyni «bu» ilə deyilir. İngiliscədə isə yaxın-uzaq və tək-cəm fərqlənir:",
+        "contrastPairs": [
+          {
+            "az": "bu kitab (yaxın, tək) / bu kitablar (yaxın, cəm)",
+            "en": "this book / these books",
+            "audioText": "this book, these books",
+            "wrongEn": "this books"
+          },
+          {
+            "az": "o otel (uzaq, tək) / o biletlər (uzaq, cəm)",
+            "en": "that hotel / those tickets",
+            "audioText": "that hotel, those tickets",
+            "wrongEn": "that tickets"
+          }
+        ],
+        "phoneticNoteAz": "Səssiz hərflərə diqqət: «listen» -> «Lİ-sən» («t» oxunmur!), «walk» -> «wO:k» («l» oxunmur!), «right» -> «rayt» («gh» oxunmur!)."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "6-1",
+      "unitId": "unit-6",
+      "order": 1,
+      "titleAz": "İndi Nə Edirsən?",
+      "titleEn": "Present Continuous: Right Now",
+      "subtitleAz": "Elə indi baş verən hərəkətlər: «am / is / are + fel-ing»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u6-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_now", "lex_work"],
+          "wordEn": "I am working now.",
+          "audioText": "I am working now.",
+          "icon": "clock",
+          "phoneticHintAz": "«ay əm WÖR-kinq nau» — «now» = indi",
+          "promptAz": "«I am working now» nə deməkdir?",
+          "options": ["Mən indi işləyirəm", "Mən hər gün işləyirəm", "Mən işləmirəm", "O, indi yatır"],
+          "correctAnswer": "Mən indi işləyirəm",
+          "explanationAz": "Elə indi davam edən hərəkət üçün «am / is / are + fel-ing» işlənir!"
+        },
+        {
+          "id": "u6-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_watch", "lex_listen", "lex_cook"],
+          "wordEn": "watch, listen, cook",
+          "audioText": "watch, listen, cook",
+          "icon": "headphones",
+          "phoneticHintAz": "«wAç» (baxmaq) | «Lİ-sən» (dinləmək, «t» oxunmur!) | «kuk» (bişirmək)",
+          "promptAz": "«watch, listen, cook» fellərinin düzgün ardıcıllığı hansıdır?",
+          "options": [
+            "baxmaq, dinləmək, bişirmək",
+            "gəzmək, oynamaq, gözləmək",
+            "üzmək, sürmək, açmaq",
+            "almaq, ödəmək, kömək etmək"
+          ],
+          "correctAnswer": "baxmaq, dinləmək, bişirmək",
+          "explanationAz": "«watch» — izləmək/baxmaq, «listen» — dinləmək, «cook» — bişirmək."
+        },
+        {
+          "id": "u6-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_walk", "lex_play", "lex_wait"],
+          "wordEn": "walk, play, wait",
+          "audioText": "walk, play, wait",
+          "icon": "footprints",
+          "phoneticHintAz": "«wO:k» («l» oxunmur!) | «pley» | «weyt»",
+          "promptAz": "«walk, play, wait» felləri nə deməkdir?",
+          "options": [
+            "gəzmək, oynamaq, gözləmək",
+            "bişirmək, baxmaq, yatmaq",
+            "oxumaq, yazmaq, yaşamaq",
+            "yemək, içmək, istəmək"
+          ],
+          "correctAnswer": "gəzmək, oynamaq, gözləmək",
+          "explanationAz": "«walk» — piyada gəzmək, «play» — oynamaq, «wait» — gözləmək."
+        },
+        {
+          "id": "u6-l1-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_is", "lex_cook", "lex_now"],
+          "promptAz": "Elə indi davam edir! «Mənim anam indi bişirir.»",
+          "translationAz": "Mənim anam indi yemək bişirir.",
+          "sentenceBefore": "My mother",
+          "sentenceAfter": "now.",
+          "audioText": "My mother is cooking now.",
+          "options": ["is cooking", "cooking", "is cook"],
+          "correctAnswer": "is cooking",
+          "explanationAz": "Davam edən indiki zamanda həm «is», həm də «-ing» mütləqdir: «is cooking»!"
+        },
+        {
+          "id": "u6-l1-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_are", "lex_play", "lex_park"],
+          "promptAz": "Cəm mübtəda ilə: «Onlar parkda oynayırlar.»",
+          "translationAz": "Onlar indi parkda oynayırlar.",
+          "sentenceBefore": "They",
+          "sentenceAfter": "in the park.",
+          "audioText": "They are playing in the park.",
+          "options": ["are playing", "is playing", "playing"],
+          "correctAnswer": "are playing",
+          "explanationAz": "«They» ilə «are + fel-ing» işlənir: «They are playing»."
+        },
+        {
+          "id": "u6-l1-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_he", "lex_is", "lex_walk", "lex_in", "lex_park"],
+          "prompt": "O, indi parkda gəzir.",
+          "contextHintAz": "Murad haqqında (kişi)",
+          "audioText": "He is walking in the park.",
+          "correctSentence": "He is walking in the park",
+          "tiles": ["He", "is", "walking", "in", "the", "park", "walk", "are"],
+          "explanationAz": "«He is walking in the park.» — elə indi baş verir!"
+        },
+        {
+          "id": "u6-l1-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_am", "lex_wait", "lex_here"],
+          "prompt": "Mən burada gözləyirəm.",
+          "contextHintAz": "Elə indi gözləyirəm (-ing)",
+          "audioText": "I am waiting here.",
+          "correctSentence": "I am waiting here",
+          "tiles": ["I", "am", "waiting", "here", "wait", "is", "there"],
+          "explanationAz": "«I am waiting here.» — «am» + «waiting»!"
+        },
+        {
+          "id": "u6-l1-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_she", "lex_is", "lex_listen", "lex_now"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "She is listening now.",
+          "meaningAz": "O (qadın), indi qulaq asır.",
+          "correctSentence": "She is listening now",
+          "tiles": ["She", "is", "listening", "now", "listen", "are", "He"],
+          "explanationAz": "«She is listening now.» — «listen» sözündə «t» oxunmur!"
+        },
+        {
+          "id": "u6-l1-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_watch", "lex_listen", "lex_walk", "lex_cook", "lex_wait"],
+          "promptAz": "Hərəkət fellərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "baxmaq / izləmək", "en": "watch", "audioText": "watch", "lexemeId": "lex_watch" },
+            { "id": "p2", "az": "dinləmək", "en": "listen", "audioText": "listen", "lexemeId": "lex_listen" },
+            { "id": "p3", "az": "gəzmək", "en": "walk", "audioText": "walk", "lexemeId": "lex_walk" },
+            { "id": "p4", "az": "bişirmək", "en": "cook", "audioText": "cook", "lexemeId": "lex_cook" },
+            { "id": "p5", "az": "gözləmək", "en": "wait", "audioText": "wait", "lexemeId": "lex_wait" }
+          ],
+          "explanationAz": "Yeni hərəkət fellərini əla mənimsədiniz!"
+        },
+        {
+          "id": "u6-l1-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_are", "lex_watch", "lex_now"],
+          "prompt": "Biz indi baxırıq.",
+          "audioText": "We are watching now.",
+          "correctAnswer": "We are watching now",
+          "explanationAz": "«We are watching now» / «We're watching now» — əla!"
+        }
+      ]
+    },
+    {
+      "id": "6-2",
+      "unitId": "unit-6",
+      "order": 2,
+      "titleAz": "İndi yoxsa Hər Gün?",
+      "titleEn": "Present Continuous vs. Present Simple",
+      "subtitleAz": "«usually» (vərdiş) ilə «now» (indi) fərqi və «but / or / because» bağlayıcıları",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u6-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_usually", "lex_but"],
+          "wordEn": "usually / but",
+          "audioText": "I usually drink tea, but I am drinking coffee now.",
+          "icon": "repeat",
+          "phoneticHintAz": "«YU:-ju-ə-li» (adətən) | «bat» (amma)",
+          "promptAz": "«I usually drink tea, but I am drinking coffee now» nə deməkdir?",
+          "options": [
+            "Mən adətən çay içirəm, amma indi qəhvə içirəm",
+            "Mən indi çay içirəm və qəhvə istəyirəm",
+            "Mən heç vaxt çay içmirəm",
+            "O, adətən qəhvə içir"
+          ],
+          "correctAnswer": "Mən adətən çay içirəm, amma indi qəhvə içirəm",
+          "explanationAz": "«usually» (adətən) -> sadə zaman («drink»); «now» (indi) -> davam edən zaman («am drinking»); «but» -> amma!"
+        },
+        {
+          "id": "u6-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_or", "lex_because"],
+          "wordEn": "or / because",
+          "audioText": "Tea or coffee? I am eating because I am hungry.",
+          "icon": "message",
+          "phoneticHintAz": "«o:r» (və ya / yoxsa) | «bi-KO:Z» (çünki)",
+          "promptAz": "«or» və «because» bağlayıcılarının mənası nədir?",
+          "options": ["yoxsa / çünki", "amma / və", "indi / adətən", "harada / niyə"],
+          "correctAnswer": "yoxsa / çünki",
+          "explanationAz": "«or» — və ya / yoxsa, «because» — çünki."
+        },
+        {
+          "id": "u6-l2-e03",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_usually", "lex_drink"],
+          "promptAz": "Vərdiş («usually»)! Hansı forma doğrudur?",
+          "translationAz": "O (qadın), adətən səhər çay içir.",
+          "sentenceBefore": "She usually",
+          "sentenceAfter": "tea in the morning.",
+          "audioText": "She usually drinks tea in the morning.",
+          "options": ["drinks", "is drinking", "drinking"],
+          "correctAnswer": "drinks",
+          "explanationAz": "«usually» vərdiş bildirdiyi üçün sadə indiki zaman («drinks») seçilir!"
+        },
+        {
+          "id": "u6-l2-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_now", "lex_read"],
+          "promptAz": "İndi («now»)! Hansı forma doğrudur?",
+          "translationAz": "O (qadın), indi kitab oxuyur.",
+          "sentenceBefore": "She",
+          "sentenceAfter": "a book now.",
+          "audioText": "She is reading a book now.",
+          "options": ["is reading", "reads", "read"],
+          "correctAnswer": "is reading",
+          "explanationAz": "«now» elə indi baş verən hərəkəti göstərir -> «is reading»!"
+        },
+        {
+          "id": "u6-l2-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_because", "lex_hungry"],
+          "promptAz": "Səbəb bağlayıcısını seçin: «Mən yeyirəm, çünki acam.»",
+          "translationAz": "Mən indi yeyirəm, çünki acam.",
+          "sentenceBefore": "I am eating",
+          "sentenceAfter": "I am hungry.",
+          "audioText": "I am eating because I am hungry.",
+          "options": ["because", "but", "or"],
+          "correctAnswer": "because",
+          "explanationAz": "Səbəb bildirərkən «because» («çünki») işlənir!"
+        },
+        {
+          "id": "u6-l2-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_do", "lex_you", "lex_want", "lex_tea", "lex_or", "lex_coffee"],
+          "prompt": "Sən çay, yoxsa qəhvə istəyirsən?",
+          "audioText": "Do you want tea or coffee?",
+          "correctSentence": "Do you want tea or coffee",
+          "tiles": ["Do", "you", "want", "tea", "or", "coffee", "but", "and"],
+          "explanationAz": "Seçim suallarında «or» (yoxsa) işlənir: «Do you want tea or coffee?»"
+        },
+        {
+          "id": "u6-l2-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_like", "lex_tea", "lex_but", "lex_dont", "lex_coffee"],
+          "prompt": "Mən çayı xoşlayıram, amma qəhvəni xoşlamıram.",
+          "audioText": "I like tea, but I don't like coffee.",
+          "correctSentence": "I like tea but I don't like coffee",
+          "tiles": ["I", "like", "tea", "but", "I", "don't", "like", "coffee", "or", "because"],
+          "explanationAz": "Ziddiyyət bildirmək üçün «but» («amma») işlənir!"
+        },
+        {
+          "id": "u6-l2-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_he", "lex_usually", "lex_walk", "lex_to", "lex_work"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "He usually walks to work.",
+          "meaningAz": "O (kişi), adətən işə piyada gedir.",
+          "correctSentence": "He usually walks to work",
+          "tiles": ["He", "usually", "walks", "to", "work", "walking", "is"],
+          "explanationAz": "«He usually walks to work.» — vərdiş olduğu üçün sadə zaman («walks»)!"
+        },
+        {
+          "id": "u6-l2-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_now", "lex_usually", "lex_but", "lex_or", "lex_because"],
+          "promptAz": "Zaman və bağlayıcı sözləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "indi", "en": "now", "audioText": "now", "lexemeId": "lex_now" },
+            { "id": "p2", "az": "adətən", "en": "usually", "audioText": "usually", "lexemeId": "lex_usually" },
+            { "id": "p3", "az": "amma", "en": "but", "audioText": "but", "lexemeId": "lex_but" },
+            { "id": "p4", "az": "yoxsa / və ya", "en": "or", "audioText": "or", "lexemeId": "lex_or" },
+            { "id": "p5", "az": "çünki", "en": "because", "audioText": "because", "lexemeId": "lex_because" }
+          ],
+          "explanationAz": "Cümlələri bağlayan əsas sözləri mükəmməl öyrəndiniz!"
+        },
+        {
+          "id": "u6-l2-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_am", "lex_study", "lex_english", "lex_now"],
+          "prompt": "Mən indi ingilis dili oxuyuram.",
+          "audioText": "I am studying English now.",
+          "correctAnswer": "I am studying English now",
+          "explanationAz": "Əla! «I am studying English now» / «I'm studying English now»!"
+        }
+      ]
+    },
+    {
+      "id": "6-3",
+      "unitId": "unit-6",
+      "order": 3,
+      "titleAz": "Bacarıram (can / can't)",
+      "titleEn": "Abilities & Polite Requests",
+      "subtitleAz": "«can / can't», nəzakətli xahişlər və «excuse me / sorry»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u6-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_can", "lex_swim"],
+          "wordEn": "She can swim.",
+          "audioText": "She can swim.",
+          "icon": "waves",
+          "phoneticHintAz": "«şi: kən swim» — «can» heç vaxt «-s» qəbul etmir!",
+          "promptAz": "«She can swim» cümləsi nə deməkdir?",
+          "options": ["O (qadın), üzə bilir", "O (qadın), üzə bilmir", "O (qadın), maşın sürür", "O, indi üzür"],
+          "correctAnswer": "O (qadın), üzə bilir",
+          "explanationAz": "«can» — bacarmaq / -(y)ə bilmək, «swim» — üzmək."
+        },
+        {
+          "id": "u6-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_cant", "lex_drive"],
+          "wordEn": "He can't drive.",
+          "audioText": "He can't drive.",
+          "icon": "car",
+          "phoneticHintAz": "«hi: kənt drayv»",
+          "promptAz": "«He can't drive» nə deməkdir?",
+          "options": [
+            "O (kişi), maşın sürə bilmir",
+            "O (kişi), maşın sürə bilir",
+            "Onun maşını yoxdur",
+            "Mən maşın sürə bilmirəm"
+          ],
+          "correctAnswer": "O (kişi), maşın sürə bilmir",
+          "explanationAz": "«can't» (= cannot) — bacarmamaq; «drive» — maşın sürmək."
+        },
+        {
+          "id": "u6-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_help", "lex_open"],
+          "wordEn": "help / open",
+          "audioText": "Can you help? The shop is open.",
+          "icon": "door",
+          "phoneticHintAz": "«help» (kömək etmək) | «OU-pən» (açmaq / açıq)",
+          "promptAz": "«The shop is open now» cümləsi nə deməkdir?",
+          "options": ["Mağaza indi açıqdır", "Mağaza bağlıdır", "Kömək edə bilərsən?", "Otel buradadır"],
+          "correctAnswer": "Mağaza indi açıqdır",
+          "explanationAz": "«open» həm «açmaq», həm də «açıq» mənasında işlənir; «help» — kömək etmək."
+        },
+        {
+          "id": "u6-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_excuse_me", "lex_sorry"],
+          "wordEn": "Excuse me / Sorry",
+          "audioText": "Excuse me. Sorry, I can't help.",
+          "icon": "message",
+          "phoneticHintAz": "«ik-SKYU:Z mi:» (müraciət edərkən) | «SA-ri» (üzr istəyərkən)",
+          "promptAz": "Küçədə birindən yol soruşmazdan əvvəl hansını deyirik?",
+          "options": ["Excuse me", "Goodbye", "Usually", "Because"],
+          "correctAnswer": "Excuse me",
+          "explanationAz": "Diqqət çəkmək / müraciət üçün «Excuse me», səhvə və ya imtinaya görə üzr üçün «Sorry» deyilir!"
+        },
+        {
+          "id": "u6-l3-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_can", "lex_drive"],
+          "promptAz": "«can» qaydalarına diqqət! «Atam maşın sürə bilir.»",
+          "translationAz": "Mənim atam maşın sürə bilir.",
+          "sentenceBefore": "My father",
+          "sentenceAfter": "drive.",
+          "audioText": "My father can drive.",
+          "options": ["can", "cans", "can to"],
+          "correctAnswer": "can",
+          "explanationAz": "«can» heç vaxt «-s» və ya «to» qəbul etmir: «My father can drive»!"
+        },
+        {
+          "id": "u6-l3-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_can", "lex_you", "lex_help"],
+          "prompt": "Kömək edə bilərsən?",
+          "audioText": "Can you help?",
+          "correctSentence": "Can you help",
+          "tiles": ["Can", "you", "help", "Do", "to", "helps"],
+          "explanationAz": "«can» ilə sualda «Do» işlənmir — «Can» özü əvvələ keçir: «Can you help?»"
+        },
+        {
+          "id": "u6-l3-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_sorry", "lex_i", "lex_cant", "lex_swim"],
+          "prompt": "Üzr istəyirəm, mən üzə bilmirəm.",
+          "audioText": "Sorry, I can't swim.",
+          "correctSentence": "Sorry I can't swim",
+          "tiles": ["Sorry", "I", "can't", "swim", "can", "don't", "drive"],
+          "explanationAz": "«Sorry, I can't swim.» — «can't» = «cannot»."
+        },
+        {
+          "id": "u6-l3-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_excuse_me", "lex_is", "lex_shop", "lex_open"],
+          "promptAz": "Dinləyin və sualı qurun:",
+          "audioText": "Excuse me, is the shop open?",
+          "meaningAz": "Bağışlayın, mağaza açıqdır?",
+          "correctSentence": "Excuse me is the shop open",
+          "tiles": ["Excuse", "me", "is", "the", "shop", "open", "Sorry", "are"],
+          "explanationAz": "«Excuse me, is the shop open?» — səyahətdə çox faydalı sual!"
+        },
+        {
+          "id": "u6-l3-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_can", "lex_cant", "lex_swim", "lex_drive", "lex_sorry"],
+          "promptAz": "Bacarıq və nəzakət sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "bacarmaq", "en": "can", "audioText": "can", "lexemeId": "lex_can" },
+            { "id": "p2", "az": "bacarmamaq", "en": "can't", "audioText": "can't", "lexemeId": "lex_cant" },
+            { "id": "p3", "az": "üzmək", "en": "swim", "audioText": "swim", "lexemeId": "lex_swim" },
+            { "id": "p4", "az": "sürmək (maşın)", "en": "drive", "audioText": "drive", "lexemeId": "lex_drive" },
+            { "id": "p5", "az": "üzr istəyirəm", "en": "sorry", "audioText": "sorry", "lexemeId": "lex_sorry" }
+          ],
+          "explanationAz": "«can / can't» və nəzakət ifadələrini əla öyrəndiniz!"
+        },
+        {
+          "id": "u6-l3-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_can", "lex_speak", "lex_english"],
+          "prompt": "Mən ingiliscə danışa bilirəm.",
+          "audioText": "I can speak English.",
+          "correctAnswer": "I can speak English",
+          "explanationAz": "Bülbül kimi! «I can speak English!»"
+        }
+      ]
+    },
+    {
+      "id": "6-4",
+      "unitId": "unit-6",
+      "order": 4,
+      "titleAz": "Səyahət və Alış-veriş",
+      "titleEn": "Travel, Directions & Demonstratives",
+      "subtitleAz": "«this / that / these / those», nəqliyyat, istiqamət və «when / why»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u6-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_that", "lex_these", "lex_those"],
+          "wordEn": "this / that / these / those",
+          "audioText": "this book, that hotel, these books, those tickets",
+          "icon": "layers",
+          "phoneticHintAz": "«ðis» (bu) | «ðət» (o — uzaq) | «ði:z» (bunlar) | «ðouz» (onlar — uzaq)",
+          "promptAz": "Yaxındakı cəm əşyalar üçün («bu kitablar») hansı söz seçilir?",
+          "options": ["these books", "this books", "that books", "those book"],
+          "correctAnswer": "these books",
+          "explanationAz": "Yaxın cəm -> «these», uzaq cəm -> «those», uzaq tək -> «that»!"
+        },
+        {
+          "id": "u6-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_airport", "lex_bus", "lex_train", "lex_ticket"],
+          "wordEn": "airport, bus, train, ticket",
+          "audioText": "airport, bus, train, ticket",
+          "icon": "plane",
+          "phoneticHintAz": "«ER-po:rt, bas, treyn, Tİ-kit»",
+          "promptAz": "«airport, bus, train, ticket» sözlərinin düzgün ardıcıllığı hansıdır?",
+          "options": [
+            "hava limanı, avtobus, qatar, bilet",
+            "otel, küçə, park, mağaza",
+            "maşın, açar, çanta, telefon",
+            "sağ, sol, yaxın, indi"
+          ],
+          "correctAnswer": "hava limanı, avtobus, qatar, bilet",
+          "explanationAz": "Səyahətdə ən çox lazım olan 4 söz: airport, bus, train, ticket!"
+        },
+        {
+          "id": "u6-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_left", "lex_right", "lex_near"],
+          "wordEn": "on the left / on the right / near",
+          "audioText": "on the left, on the right, near the park",
+          "icon": "compass",
+          "phoneticHintAz": "«left» (sol) | «rayt» (sağ, «gh» oxunmur!) | «nir» (yaxın)",
+          "promptAz": "«The cafe is on the left, near the hotel» nə deməkdir?",
+          "options": [
+            "Kafe soldadır, otelin yanındadır",
+            "Kafe sağdadır, parkdadır",
+            "Hava limanı soldadır",
+            "Avtobus buradadır"
+          ],
+          "correctAnswer": "Kafe soldadır, otelin yanındadır",
+          "explanationAz": "«on the left» — solda, «on the right» — sağda, «near» — yaxın / yanında."
+        },
+        {
+          "id": "u6-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_buy", "lex_pay", "lex_when", "lex_why"],
+          "wordEn": "buy, pay, when, why",
+          "audioText": "buy a ticket, pay here, when, why",
+          "icon": "shopping",
+          "phoneticHintAz": "«bay» (almaq) | «pey» (ödəmək) | «wen» (nə vaxt) | «way» (niyə)",
+          "promptAz": "«when» və «why» sual sözləri nə deməkdir?",
+          "options": ["nə vaxt və niyə", "harada və kim", "nə və neçəyə", "almaq və ödəmək"],
+          "correctAnswer": "nə vaxt və niyə",
+          "explanationAz": "«buy» — almaq, «pay» — ödəmək, «when» — nə vaxt, «why» — niyə."
+        },
+        {
+          "id": "u6-l4-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_these", "lex_book"],
+          "promptAz": "Yaxındakı cəm: «Bu kitablar yenidir.»",
+          "translationAz": "Bu kitablar yenidir.",
+          "sentenceBefore": "",
+          "sentenceAfter": "books are new.",
+          "audioText": "These books are new.",
+          "options": ["These", "This", "That"],
+          "correctAnswer": "These",
+          "explanationAz": "«books» cəm olduğu üçün «This» yox, «These» seçilir: «These books are new»!"
+        },
+        {
+          "id": "u6-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_when", "lex_train"],
+          "promptAz": "Vaxtı soruşuruq: «Qatar nə vaxtdır?»",
+          "translationAz": "Qatar nə vaxtdır?",
+          "sentenceBefore": "",
+          "sentenceAfter": "is the train?",
+          "audioText": "When is the train?",
+          "options": ["When", "Why", "Who"],
+          "correctAnswer": "When",
+          "explanationAz": "«Nə vaxt?» -> «When is the train?»"
+        },
+        {
+          "id": "u6-l4-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_can", "lex_i", "lex_pay", "lex_here"],
+          "prompt": "Burada ödəyə bilərəm?",
+          "audioText": "Can I pay here?",
+          "correctSentence": "Can I pay here",
+          "tiles": ["Can", "I", "pay", "here", "buy", "Do", "there"],
+          "explanationAz": "Mağazada və kafedə çox lazımlı sual: «Can I pay here?»"
+        },
+        {
+          "id": "u6-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_want", "lex_to", "lex_buy", "lex_ticket"],
+          "prompt": "Mən bir bilet almaq istəyirəm.",
+          "audioText": "I want to buy a ticket.",
+          "correctSentence": "I want to buy a ticket",
+          "tiles": ["I", "want", "to", "buy", "a", "ticket", "pay", "bus"],
+          "explanationAz": "«want to + fel»: «I want to buy a ticket.»"
+        },
+        {
+          "id": "u6-l4-e09",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_the", "lex_bus", "lex_is", "lex_near", "lex_airport"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "The bus is near the airport.",
+          "meaningAz": "Avtobus hava limanının yanındadır.",
+          "correctSentence": "The bus is near the airport",
+          "tiles": ["The", "bus", "is", "near", "the", "airport", "train", "left"],
+          "explanationAz": "«The bus is near the airport.» — «Avtobus hava limanının yanındadır.»"
+        },
+        {
+          "id": "u6-l4-e10",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_that", "lex_those", "lex_left", "lex_right", "lex_why"],
+          "promptAz": "Sözləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "o (uzaq, tək)", "en": "that", "audioText": "that", "lexemeId": "lex_that" },
+            { "id": "p2", "az": "o / onlar (uzaq, cəm)", "en": "those", "audioText": "those", "lexemeId": "lex_those" },
+            { "id": "p3", "az": "sol", "en": "left", "audioText": "left", "lexemeId": "lex_left" },
+            { "id": "p4", "az": "sağ", "en": "right", "audioText": "right", "lexemeId": "lex_right" },
+            { "id": "p5", "az": "niyə", "en": "why", "audioText": "why", "lexemeId": "lex_why" }
+          ],
+          "explanationAz": "İstiqamət və işarə əvəzliklərini əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u6-l4-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_where", "lex_is", "lex_the", "lex_airport"],
+          "prompt": "Hava limanı haradadır?",
+          "audioText": "Where is the airport?",
+          "correctAnswer": "Where is the airport",
+          "explanationAz": "«Where is the airport?» / «Where's the airport?» — səyahətdə əla sual!"
+        }
+      ]
+    },
+    {
+      "id": "6-5",
+      "unitId": "unit-6",
+      "order": 5,
+      "titleAz": "A1 Final Sınağı",
+      "titleEn": "Unit 6 & CEFR A1 Capstone",
+      "subtitleAz": "Bütün 6 bölmənin yekun A1 Bülbül sınağı!",
+      "xpReward": 30,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u6-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_now", "lex_cook"],
+          "promptAz": "Elə indi davam edir: «O (kişi), indi yemək bişirir.»",
+          "translationAz": "O (kişi), indi bişirir.",
+          "sentenceBefore": "He",
+          "sentenceAfter": "now.",
+          "audioText": "He is cooking now.",
+          "options": ["is cooking", "cooks", "cooking"],
+          "correctAnswer": "is cooking",
+          "explanationAz": "«now» ilə «is cooking» işlənir!"
+        },
+        {
+          "id": "u6-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_those", "lex_ticket", "lex_cheap"],
+          "promptAz": "Uzaqdakı cəm: «O biletlər ucuzdur.»",
+          "translationAz": "O (uzaqdakı) biletlər ucuzdur.",
+          "sentenceBefore": "",
+          "sentenceAfter": "tickets are cheap.",
+          "audioText": "Those tickets are cheap.",
+          "options": ["Those", "That", "This"],
+          "correctAnswer": "Those",
+          "explanationAz": "Uzaqdakı cəm əşyalar üçün «Those» işlənir: «Those tickets are cheap»!"
+        },
+        {
+          "id": "u6-l5-e03",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_excuse_me", "lex_when", "lex_is", "lex_the", "lex_train"],
+          "prompt": "Bağışlayın, qatar nə vaxtdır?",
+          "audioText": "Excuse me, when is the train?",
+          "correctSentence": "Excuse me when is the train",
+          "tiles": ["Excuse", "me", "when", "is", "the", "train", "Sorry", "bus"],
+          "explanationAz": "«Excuse me, when is the train?» — nəzakətli və dəqiq səyahət sualı!"
+        },
+        {
+          "id": "u6-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_why", "lex_are", "lex_you", "lex_wait", "lex_here"],
+          "prompt": "Sən niyə burada gözləyirsən?",
+          "audioText": "Why are you waiting here?",
+          "correctSentence": "Why are you waiting here",
+          "tiles": ["Why", "are", "you", "waiting", "here", "When", "wait"],
+          "explanationAz": "«Why + are + you + waiting + here?» — davam edən zamanda sual quruluşu!"
+        },
+        {
+          "id": "u6-l5-e05",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_the", "lex_hotel", "lex_is", "lex_on", "lex_right"],
+          "promptAz": "Dinləyin və istiqaməti qurun:",
+          "audioText": "The hotel is on the right.",
+          "meaningAz": "Otel sağdadır.",
+          "correctSentence": "The hotel is on the right",
+          "tiles": ["The", "hotel", "is", "on", "the", "right", "left", "in"],
+          "explanationAz": "«The hotel is on the right.» — «Otel sağdadır.»"
+        },
+        {
+          "id": "u6-l5-e06",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_play", "lex_help", "lex_open", "lex_buy", "lex_pay"],
+          "promptAz": "6-cı Bölmənin əsas fellərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "oynamaq", "en": "play", "audioText": "play", "lexemeId": "lex_play" },
+            { "id": "p2", "az": "kömək etmək", "en": "help", "audioText": "help", "lexemeId": "lex_help" },
+            { "id": "p3", "az": "açmaq / açıq", "en": "open", "audioText": "open", "lexemeId": "lex_open" },
+            { "id": "p4", "az": "almaq", "en": "buy", "audioText": "buy", "lexemeId": "lex_buy" },
+            { "id": "p5", "az": "ödəmək", "en": "pay", "audioText": "pay", "lexemeId": "lex_pay" }
+          ],
+          "explanationAz": "Bütün yeni felləri əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u6-l5-e07",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_that", "lex_bus", "lex_go", "lex_to", "lex_airport"],
+          "prompt": "That bus goes to the airport.",
+          "audioText": "That bus goes to the airport.",
+          "correctSentence": "O avtobus hava limanına gedir",
+          "tiles": ["O", "avtobus", "hava", "limanına", "gedir", "qatar", "oteldən"],
+          "explanationAz": "«That bus goes to the airport» — «O avtobus hava limanına gedir»."
+        },
+        {
+          "id": "u6-l5-e08",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_the", "lex_cafe", "lex_is", "lex_near", "lex_park"],
+          "prompt": "The cafe is near the park.",
+          "audioText": "The cafe is near the park.",
+          "correctAnswer": "Kafe parkın yanındadır",
+          "acceptedAnswers": ["Kafe parka yaxındır", "Kafe parkın yaxınlığındadır"],
+          "explanationAz": "«The cafe is near the park» — «Kafe parkın yanındadır / parka yaxındır»."
+        },
+        {
+          "id": "u6-l5-e09",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_these", "lex_apple", "lex_are", "lex_good"],
+          "prompt": "Bu almalar yaxşıdır.",
+          "contextHintAz": "Yaxındakı cəm (these)",
+          "audioText": "These apples are good.",
+          "correctAnswer": "These apples are good",
+          "explanationAz": "«These apples are good» — yaxın cəm «these» + «are»!"
+        },
+        {
+          "id": "u6-l5-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_can", "lex_read", "lex_and", "lex_speak", "lex_english"],
+          "prompt": "Mən ingiliscə oxuya və danışa bilirəm.",
+          "audioText": "I can read and speak English.",
+          "correctAnswer": "I can read and speak English",
+          "explanationAz": "Təbriklər! Bülbülün bütün 6 bölməsini (30 dərsi, tam A1 səviyyəsini) möhtəşəm şəkildə başa vurdunuz!"
+        }
+      ]
+    }
+  ]
+}

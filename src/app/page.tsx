@@ -20,6 +20,7 @@ import {
 } from "@/lib/store";
 import { playTapSfx } from "@/lib/audio";
 import { initAnalytics, trackEvent } from "@/lib/analytics";
+import { PLACEMENT_TEST } from "@/lib/curriculum";
 
 const DAILY_GOALS: Array<{
   minutes: DailyGoalMinutes;
@@ -330,7 +331,7 @@ export default function HomePage() {
             onClick={handlePlacementCheck}
           >
             <Compass size={19} color="var(--saffron-500)" />
-            Səviyyəni yoxla (8 sual)
+            Səviyyəni yoxla ({PLACEMENT_TEST.questions.length} sual)
           </button>
         </div>
 

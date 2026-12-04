@@ -2,14 +2,14 @@
 
 import { useMemo, useState } from "react";
 import { Search, Turtle, Volume2 } from "lucide-react";
-import { LEXEMES } from "@/lib/curriculum";
+import { LEXEMES, UNITS } from "@/lib/curriculum";
 import { playEnglishAudio } from "@/lib/audio";
 import { useLearnerStore } from "@/lib/store";
 import { getLexemeMasteryTier, type LexemeMasteryTier } from "@/lib/srs";
 import { BottomNav } from "@/components/BottomNav";
 import { VocabIllustration } from "@/components/VocabIllustration";
 
-type FilterTab = "all" | "weak" | "1" | "2" | "3";
+type FilterTab = "all" | "weak" | `unit-${number}`;
 
 const TIER_LABELS: Record<LexemeMasteryTier, string> = {
   new: "Yeni",
@@ -23,13 +23,26 @@ export default function VocabularyPage() {
   const [filter, setFilter] = useState<FilterTab>("all");
   const [query, setQuery] = useState("");
 
+  const filterTabs = useMemo(
+    () => [
+      { id: "all" as FilterTab, label: "Hamısı" },
+      { id: "weak" as FilterTab, label: "Zəif sözlər" },
+      ...UNITS.map((u) => ({
+        id: `unit-${u.number}` as FilterTab,
+        label: `Bölmə ${u.number}`,
+      })),
+    ],
+    []
+  );
+
   const filteredLexemes = useMemo(() => {
     const now = new Date();
     const q = query.trim().toLocaleLowerCase("az");
     return LEXEMES.filter((lex) => {
-      if (filter === "1" && lex.unit !== 1) return false;
-      if (filter === "2" && lex.unit !== 2) return false;
-      if (filter === "3" && lex.unit !== 3) return false;
+      if (filter.startsWith("unit-")) {
+        const unitNum = Number(filter.replace("unit-", ""));
+        if (lex.unit !== unitNum) return false;
+      }
       if (filter === "weak") {
         if (getLexemeMasteryTier(srs[lex.id], now) !== "weak") return false;
       }
@@ -80,21 +93,16 @@ export default function VocabularyPage() {
         </div>
 
         <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
-          {(
-            [
-              { id: "all", label: "Hamısı" },
-              { id: "weak", label: "Zəif sözlər" },
-              { id: "1", label: "Bölmə 1" },
-              { id: "2", label: "Bölmə 2" },
-              { id: "3", label: "Bölmə 3" },
-            ] as const
-          ).map((tab) => {
+          {filterTabs.map((tab) => {
             const active = filter === tab.id;
+            const tabDomId = tab.id.startsWith("unit-")
+              ? `vocab-filter-${tab.id.replace("unit-", "")}`
+              : `vocab-filter-${tab.id}`;
             return (
               <button
                 key={tab.id}
                 type="button"
-                id={`vocab-filter-${tab.id}`}
+                id={tabDomId}
                 onClick={() => setFilter(tab.id)}
                 style={{
                   padding: "6px 12px",

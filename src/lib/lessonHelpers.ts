@@ -43,6 +43,19 @@ export function formatHelperTokenForInput(params: {
   };
 }
 
+function escapeRegex(s: string): string {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function containsWholePhrase(haystack: string, needle: string): boolean {
+  if (!needle) return false;
+  const pattern = new RegExp(
+    `(?:^|[\\s,.:;?!()«»"])${escapeRegex(needle)}(?:$|[\\s,.:;?!()«»"])`,
+    "i"
+  );
+  return pattern.test(haystack);
+}
+
 /**
  * Maps mismatched pair IDs in a `match_pairs` exercise back to their corresponding
  * curriculum lexeme IDs so failed pairs are marked weak in SM-2 SRS (Bug #8).
@@ -55,20 +68,45 @@ export function resolveLexemeIdsForPairs(
 
   ex.pairs.forEach((pair, idx) => {
     if (!pairIds.has(pair.id)) return;
-    const cleanPairEn = pair.en.toLowerCase().trim();
-    const directMatch = ex.lexemeIds.find((lid) => {
-      const lex = LEXEME_MAP[lid];
-      if (!lex) return false;
-      const lexEn = lex.en.toLowerCase().trim();
-      return (
-        cleanPairEn === lexEn ||
-        cleanPairEn.includes(lexEn) ||
-        pair.az.toLocaleLowerCase("az").includes(lex.az.toLocaleLowerCase("az"))
-      );
-    });
 
-    if (directMatch) {
-      matchedLexemes.add(directMatch);
+    // 1. Prefer explicit per-pair lexemeId when defined in curriculum JSON
+    if (pair.lexemeId && LEXEME_MAP[pair.lexemeId]) {
+      matchedLexemes.add(pair.lexemeId);
+      return;
+    }
+
+    const cleanPairEn = pair.en.toLowerCase().replace(/[?!.,]/g, "").trim();
+    const cleanPairAz = pair.az.toLocaleLowerCase("az").trim();
+
+    // 2. Exact English match first
+    const exactMatch = ex.lexemeIds.find((lid) => {
+      const lex = LEXEME_MAP[lid];
+      return lex && cleanPairEn === lex.en.toLowerCase().trim();
+    });
+    if (exactMatch) {
+      matchedLexemes.add(exactMatch);
+      return;
+    }
+
+    // 3. Longest whole-word/phrase boundary match (prevents "do" matching "does"/"don't" or "a" matching "apple")
+    const boundaryMatches = ex.lexemeIds
+      .map((lid) => ({ lid, lex: LEXEME_MAP[lid] }))
+      .filter(
+        (item): item is { lid: string; lex: NonNullable<typeof item.lex> } =>
+          Boolean(item.lex)
+      )
+      .filter(({ lex }) => {
+        const lexEn = lex.en.toLowerCase().trim();
+        const lexAz = lex.az.toLocaleLowerCase("az").trim();
+        return (
+          containsWholePhrase(cleanPairEn, lexEn) ||
+          cleanPairAz === lexAz
+        );
+      })
+      .sort((a, b) => b.lex.en.length - a.lex.en.length);
+
+    if (boundaryMatches.length > 0) {
+      matchedLexemes.add(boundaryMatches[0].lid);
     } else if (ex.lexemeIds[idx]) {
       matchedLexemes.add(ex.lexemeIds[idx]);
     }

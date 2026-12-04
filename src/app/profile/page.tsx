@@ -13,6 +13,7 @@ import {
   Shield,
   Zap,
 } from "lucide-react";
+import { ALL_LESSONS } from "@/lib/curriculum";
 import {
   computeLiveStreak,
   type DailyGoalMinutes,
@@ -173,7 +174,7 @@ export default function ProfilePage() {
                   color: "var(--ink-secondary)",
                 }}
               >
-                {completedCount} / 15 dərs tamamlanıb
+                {completedCount} / {ALL_LESSONS.length} dərs tamamlanıb
               </div>
             </div>
           </div>

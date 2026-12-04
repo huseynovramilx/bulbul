@@ -1,0 +1,775 @@
+{
+  "id": "unit-4",
+  "number": 4,
+  "titleAz": "Biz, Mülkiyyət və Sifətlər",
+  "titleEn": "We, Possession & Descriptions",
+  "descriptionAz": "«we / they», «be» ilə inkar və sual, «have / has» (mənim ... var) və gündəlik sifətlər.",
+  "theme": "lapis",
+  "grammarTip": {
+    "titleAz": "Bölmə 4 Qrammatika İpucu: «have / has», «be» İnkarı və Sifətlər",
+    "summaryAz": "Azərbaycancadakı «Mənim ... var» qəlibini və «deyil» inkarını İngiliscənin məntiqi ilə qurmağı öyrənək!",
+    "sections": [
+      {
+        "headingAz": "1. «deyil» və Sual: «am not / isn't / aren't»",
+        "explanationAz": "Azərbaycancada «deyil» sözü sona gəlir, sual isə intonasiya ilə düzəlir. İngiliscədə «not» «am/is/are» sözündən dərhal sonra gəlir, sualda isə «Am/Is/Are» cümlənin əvvəlinə keçir:",
+        "contrastPairs": [
+          {
+            "az": "Mən yorğun deyiləm.",
+            "en": "I am not tired.",
+            "audioText": "I am not tired.",
+            "wrongEn": "I not tired.",
+            "noteAz": "Qısa formalar: «is not» -> «isn't», «are not» -> «aren't»."
+          },
+          {
+            "az": "Onlar hazırdırlar?",
+            "en": "Are they ready?",
+            "audioText": "Are they ready?",
+            "wrongEn": "They are ready?",
+            "noteAz": "«be» ilə sual qurarkən «Do» işlənmir — «Are / Is» önə keçir!"
+          }
+        ]
+      },
+      {
+        "headingAz": "2. «Mənim ... var» körpüsü: «have» və «has»",
+        "explanationAz": "Azərbaycancada «Mənim maşınım var» deyirik (hərfi: «Mənim maşınım mövcuddur»). İngiliscədə isə «Mən sahibəm» məntiqi ilə «I have...» işlənir!",
+        "contrastPairs": [
+          {
+            "az": "Mənim yeni telefonum var.",
+            "en": "I have a new phone.",
+            "audioText": "I have a new phone.",
+            "wrongEn": "My phone is. / I am have a phone.",
+            "noteAz": "I / you / we / they -> «have»"
+          },
+          {
+            "az": "Onun (Leylanın) böyük çantası var.",
+            "en": "She has a big bag.",
+            "audioText": "She has a big bag.",
+            "wrongEn": "She haves a big bag.",
+            "noteAz": "He / she / it -> «has» (amma sual və inkarda: «Does she have?», «She doesn't have»!)."
+          }
+        ]
+      },
+      {
+        "headingAz": "3. Sifətlər isimdən əvvəl gəlir və cəmlənmir!",
+        "explanationAz": "İngiliscədə sifət həmişə ismin qarşısında gəlir və isim cəm olsa belə sifətə «-s» artırılmır:",
+        "contrastPairs": [
+          {
+            "az": "İki böyük maşın",
+            "en": "two big cars",
+            "audioText": "two big cars",
+            "wrongEn": "two bigs cars",
+            "noteAz": "Cəm «-s» yalnız ismə («cars») artırılır, sifətə («big») yox!"
+          },
+          {
+            "az": "Çay çox istidir.",
+            "en": "The tea is very hot.",
+            "audioText": "The tea is very hot.",
+            "noteAz": "«very» (çox) sifətdən əvvəl gəlir: «very hot», «very nice»."
+          }
+        ],
+        "phoneticNoteAz": "Səs körpüsü: «have» (/hæv/), «has» (/hæz/), «bag» (/bæɡ/) və «bad» (/bæd/) sözlərinin hamısında bizim «ə» səsi var!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "4-1",
+      "unitId": "unit-4",
+      "order": 1,
+      "titleAz": "Biz və Onlar",
+      "titleEn": "We, They & Our/Their",
+      "subtitleAz": "Cəm əvəzliklər («we, they»), «our / their» və yeni dostlar",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u4-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_we", "lex_are"],
+          "wordEn": "We are from Baku.",
+          "audioText": "We are from Baku.",
+          "icon": "users",
+          "phoneticHintAz": "«wi: a:r fram ba-KU:» — «we» yumru dodaqla (/w/) başlanır",
+          "promptAz": "«We are from Baku» cümləsi nə deməkdir?",
+          "options": ["Biz Bakıdanıq", "Onlar Bakıdandırlar", "Mən Bakıdanam", "Sən Bakıdansan"],
+          "correctAnswer": "Biz Bakıdanıq",
+          "explanationAz": "«We» (biz) əvəzliyi həmişə «are» ilə işlənir."
+        },
+        {
+          "id": "u4-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_they", "lex_friend"],
+          "wordEn": "They are my friends.",
+          "audioText": "They are my friends.",
+          "icon": "users",
+          "phoneticHintAz": "«ðey a:r may frendz» — «friend» sözündəki «i» oxunmur!",
+          "promptAz": "«They are my friends» nə deməkdir?",
+          "options": [
+            "Onlar mənim dostlarımdır",
+            "Biz mənim dostlarıq",
+            "O, mənim qardaşımdır",
+            "Onlar müəllimdirlər"
+          ],
+          "correctAnswer": "Onlar mənim dostlarımdır",
+          "explanationAz": "«They» — onlar, «friend» — dost (cəmdə «friends»)."
+        },
+        {
+          "id": "u4-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_our", "lex_their"],
+          "wordEn": "our / their",
+          "audioText": "our family, their family",
+          "icon": "users",
+          "phoneticHintAz": "«AU-ər» (bizim) | «ðer» (onların)",
+          "promptAz": "«our» və «their» sözlərinin düzgün tərcüməsi hansıdır?",
+          "options": ["bizim / onların", "mənim / sənin", "onun / bizim", "biz / onlar"],
+          "correctAnswer": "bizim / onların",
+          "explanationAz": "«we» -> «our» (bizim), «they» -> «their» (onların)."
+        },
+        {
+          "id": "u4-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_people", "lex_nice"],
+          "wordEn": "nice people",
+          "audioText": "nice people",
+          "icon": "smile",
+          "phoneticHintAz": "«nays Pİ:-pəl» — «people» artıq cəm isimdir!",
+          "promptAz": "«The people are nice» cümləsinin mənası nədir?",
+          "options": [
+            "İnsanlar mehribandır",
+            "Dostlar evdədir",
+            "Tələbələr Bakıdandır",
+            "Ailəmiz xoşbəxtdir"
+          ],
+          "correctAnswer": "İnsanlar mehribandır",
+          "explanationAz": "«people» (insanlar) artıq cəm olduğu üçün «are» ilə işlənir; «nice» — xoş / mehriban."
+        },
+        {
+          "id": "u4-l1-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_they", "lex_are", "lex_student"],
+          "promptAz": "Cəm mübtəda üçün düzgün bağlayıcını seçin:",
+          "translationAz": "Onlar tələbədirlər.",
+          "sentenceBefore": "They",
+          "sentenceAfter": "students.",
+          "audioText": "They are students.",
+          "options": ["are", "is", "am"],
+          "correctAnswer": "are",
+          "explanationAz": "«we / you / they» ilə həmişə «are» işlənir (cəm isimlərdə «a» artiklı olmur!)."
+        },
+        {
+          "id": "u4-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_our", "lex_teacher", "lex_nice"],
+          "promptAz": "«Bizim müəllimimiz mehribandır»:",
+          "translationAz": "Bizim müəllimimiz mehribandır.",
+          "sentenceBefore": "",
+          "sentenceAfter": "teacher is nice.",
+          "audioText": "Our teacher is nice.",
+          "options": ["Our", "We", "Their"],
+          "correctAnswer": "Our",
+          "explanationAz": "«Bizim» demək üçün «Our» işlənir («We teacher» demək olmaz)."
+        },
+        {
+          "id": "u4-l1-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_their", "lex_family", "lex_is", "lex_in", "lex_baku"],
+          "prompt": "Onların ailəsi Bakıdadır.",
+          "audioText": "Their family is in Baku.",
+          "correctSentence": "Their family is in Baku",
+          "tiles": ["Their", "family", "is", "in", "Baku", "They", "are"],
+          "explanationAz": "«Their family» (onların ailəsi) tək qrup sayıldığı üçün «is in Baku» işlənir."
+        },
+        {
+          "id": "u4-l1-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_we", "lex_are", "lex_friend"],
+          "promptAz": "Dinləyin və cümləni sözlərdən yığın:",
+          "audioText": "We are good friends.",
+          "meaningAz": "Biz yaxşı dostlarıq.",
+          "correctSentence": "We are good friends",
+          "tiles": ["We", "are", "good", "friends", "They", "is", "friend"],
+          "explanationAz": "«We are good friends.» — cəm olduğu üçün «friends»!"
+        },
+        {
+          "id": "u4-l1-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_we", "lex_they", "lex_our", "lex_their", "lex_people"],
+          "promptAz": "Sözləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "biz", "en": "we", "audioText": "we", "lexemeId": "lex_we" },
+            { "id": "p2", "az": "onlar", "en": "they", "audioText": "they", "lexemeId": "lex_they" },
+            { "id": "p3", "az": "bizim", "en": "our", "audioText": "our", "lexemeId": "lex_our" },
+            { "id": "p4", "az": "onların", "en": "their", "audioText": "their", "lexemeId": "lex_their" },
+            { "id": "p5", "az": "insanlar", "en": "people", "audioText": "people", "lexemeId": "lex_people" }
+          ],
+          "explanationAz": "Cəm əvəzlikləri və iyəlik sözlərini əla öyrəndiniz!"
+        },
+        {
+          "id": "u4-l1-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_are", "lex_from", "lex_baku"],
+          "prompt": "Biz Bakıdanıq.",
+          "audioText": "We are from Baku.",
+          "correctAnswer": "We are from Baku",
+          "explanationAz": "Həm «We are from Baku», həm də «We're from Baku» tam doğrudur!"
+        }
+      ]
+    },
+    {
+      "id": "4-2",
+      "unitId": "unit-4",
+      "order": 2,
+      "titleAz": "Deyil və Sual",
+      "titleEn": "Be Negatives & Yes/No Questions",
+      "subtitleAz": "«am not / isn't / aren't» və «Are you...? / Is she...?» sualları",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u4-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_not", "lex_tired"],
+          "wordEn": "I am not tired.",
+          "audioText": "I am not tired.",
+          "icon": "battery_low",
+          "phoneticHintAz": "«ay əm nat TAY-ərd»",
+          "promptAz": "«I am not tired» nə deməkdir?",
+          "options": ["Mən yorğun deyiləm", "Mən yorğunam", "Mən acam", "Mən hazıram"],
+          "correctAnswer": "Mən yorğun deyiləm",
+          "explanationAz": "«not» — deyil; «tired» — yorğun. «am» sözündən sonra «not» artırılır."
+        },
+        {
+          "id": "u4-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_isnt", "lex_here"],
+          "wordEn": "He isn't here.",
+          "audioText": "He isn't here.",
+          "icon": "pin",
+          "phoneticHintAz": "«hi: İZ-ənt hir»",
+          "promptAz": "«He isn't here» cümləsinin tərcüməsi hansıdır?",
+          "options": [
+            "O (kişi), burada deyil",
+            "O (kişi), buradadır",
+            "Onlar burada deyillər",
+            "Mən burada deyiləm"
+          ],
+          "correctAnswer": "O (kişi), burada deyil",
+          "explanationAz": "«isn't» = «is not» (deyil), «here» = burada."
+        },
+        {
+          "id": "u4-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_arent", "lex_ready", "lex_hungry"],
+          "wordEn": "Are you ready? / hungry",
+          "audioText": "Are you ready? I am hungry.",
+          "icon": "check",
+          "phoneticHintAz": "«RE-di» (hazır) | «HANQ-ri» (ac)",
+          "promptAz": "«ready» və «hungry» sifətləri nə deməkdir?",
+          "options": ["hazır və ac", "yorğun və xoşbəxt", "yaxşı və mehriban", "böyük və kiçik"],
+          "correctAnswer": "hazır və ac",
+          "explanationAz": "«ready» — hazır, «hungry» — ac. Sualda «Are» önə keçir: «Are you ready?»"
+        },
+        {
+          "id": "u4-l2-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_arent", "lex_they", "lex_ready"],
+          "promptAz": "Cəm inkar: «Onlar hazır deyillər.»",
+          "translationAz": "Onlar hazır deyillər.",
+          "sentenceBefore": "They",
+          "sentenceAfter": "ready.",
+          "audioText": "They aren't ready.",
+          "options": ["aren't", "isn't", "don't"],
+          "correctAnswer": "aren't",
+          "explanationAz": "«ready» sifət olduğu üçün «don't» yox, «aren't» (are not) işlənir!"
+        },
+        {
+          "id": "u4-l2-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_is", "lex_she", "lex_here"],
+          "promptAz": "Sual qurun: «O (qadın) buradadır?»",
+          "translationAz": "O (qadın) buradadır?",
+          "sentenceBefore": "",
+          "sentenceAfter": "she here?",
+          "audioText": "Is she here?",
+          "options": ["Is", "Does", "Are"],
+          "correctAnswer": "Is",
+          "explanationAz": "Hərəkət feli olmadıqda sual «Does» ilə deyil, «Is» ilə qurulur: «Is she here?»"
+        },
+        {
+          "id": "u4-l2-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_are", "lex_you", "lex_hungry"],
+          "prompt": "Sən acsan?",
+          "audioText": "Are you hungry?",
+          "correctSentence": "Are you hungry",
+          "tiles": ["Are", "you", "hungry", "Do", "Is", "tired"],
+          "explanationAz": "«Are + you + hungry?» — sifətlərlə sualda «Are» önə keçir!"
+        },
+        {
+          "id": "u4-l2-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_we", "lex_arent", "lex_tired"],
+          "promptAz": "Dinləyin və inkar cümləsini yığın:",
+          "audioText": "We aren't tired.",
+          "meaningAz": "Biz yorğun deyilik.",
+          "correctSentence": "We aren't tired",
+          "tiles": ["We", "aren't", "tired", "isn't", "ready", "They"],
+          "explanationAz": "«We aren't tired.» («We are not tired.») — «Biz yorğun deyilik.»"
+        },
+        {
+          "id": "u4-l2-e08",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_not", "lex_isnt", "lex_tired", "lex_hungry", "lex_ready"],
+          "promptAz": "Sözləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "deyil (hissəcik)", "en": "not", "audioText": "not", "lexemeId": "lex_not" },
+            { "id": "p2", "az": "deyil (he/she/it)", "en": "isn't", "audioText": "isn't", "lexemeId": "lex_isnt" },
+            { "id": "p3", "az": "yorğun", "en": "tired", "audioText": "tired", "lexemeId": "lex_tired" },
+            { "id": "p4", "az": "ac", "en": "hungry", "audioText": "hungry", "lexemeId": "lex_hungry" },
+            { "id": "p5", "az": "hazır", "en": "ready", "audioText": "ready", "lexemeId": "lex_ready" }
+          ],
+          "explanationAz": "«be» inkarlarını və əhval-ruhiyyə sözlərini əla öyrəndiniz!"
+        },
+        {
+          "id": "u4-l2-e09",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_are", "lex_you", "lex_ready"],
+          "prompt": "Are you ready?",
+          "audioText": "Are you ready?",
+          "correctAnswer": "Sən hazırsan",
+          "acceptedAnswers": ["Hazırsan", "Siz hazırsınız", "Hazırsınız"],
+          "explanationAz": "«Are you ready?» — «Sən hazırsan?» / «Siz hazırsınız?»"
+        },
+        {
+          "id": "u4-l2-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_he", "lex_isnt", "lex_here"],
+          "prompt": "O burada deyil.",
+          "contextHintAz": "Murad haqqında (kişi)",
+          "audioText": "He isn't here.",
+          "correctAnswer": "He isn't here",
+          "explanationAz": "Həm «He isn't here», həm «He is not here», həm də «He's not here» qəbul olunur!"
+        }
+      ]
+    },
+    {
+      "id": "4-3",
+      "unitId": "unit-4",
+      "order": 3,
+      "titleAz": "Mənim ... Var",
+      "titleEn": "Possession: have & has",
+      "subtitleAz": "«I have» / «She has» — Azərbaycancadakı «... var» qəlibi",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u4-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_have", "lex_car"],
+          "wordEn": "I have a car.",
+          "audioText": "I have a car.",
+          "icon": "car",
+          "phoneticHintAz": "«ay həv ə ka:r» — «have» sözündə bizim «ə» səsi var!",
+          "promptAz": "«I have a car» cümləsi nə deməkdir?",
+          "options": ["Mənim maşınım var", "Mən maşındayam", "Mən maşın istəyirəm", "Onun maşını var"],
+          "correctAnswer": "Mənim maşınım var",
+          "explanationAz": "Azərbaycancadakı «Mənim ... var» İngiliscədə «I have ...» qəlibi ilə ifadə olunur!"
+        },
+        {
+          "id": "u4-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_has", "lex_phone"],
+          "wordEn": "She has a phone.",
+          "audioText": "She has a phone.",
+          "icon": "phone",
+          "phoneticHintAz": "«şi: həz ə foun» — «ph» həmişə «f» oxunur!",
+          "promptAz": "«She has a phone» nə deməkdir?",
+          "options": [
+            "Onun (qadının) telefonu var",
+            "Onun (kişinin) telefonu var",
+            "Mənim telefonum var",
+            "Telefon buradadır"
+          ],
+          "correctAnswer": "Onun (qadının) telefonu var",
+          "explanationAz": "3-cü şəxsin təkində («he / she / it») «have» yox, «has» işlənir!"
+        },
+        {
+          "id": "u4-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_bag", "lex_key"],
+          "wordEn": "a bag and a key",
+          "audioText": "a bag and a key",
+          "icon": "bag",
+          "phoneticHintAz": "«ə bəq ənd ə ki:»",
+          "promptAz": "«bag» və «key» sözlərinin tərcüməsi nədir?",
+          "options": ["çanta və açar", "maşın və telefon", "ev və it", "kitab və masa"],
+          "correctAnswer": "çanta və açar",
+          "explanationAz": "«bag» — çanta, «key» — açar."
+        },
+        {
+          "id": "u4-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_dog", "lex_house"],
+          "wordEn": "a dog and a house",
+          "audioText": "a dog and a house",
+          "icon": "dog",
+          "phoneticHintAz": "«ə do:q ənd ə haus»",
+          "promptAz": "«They have a dog and a house» nə deməkdir?",
+          "options": [
+            "Onların iti və evi var",
+            "Onların pişiyi və maşını var",
+            "Bizim evimiz var",
+            "İt evdədir"
+          ],
+          "correctAnswer": "Onların iti və evi var",
+          "explanationAz": "«dog» — it, «house» — ev (bina)."
+        },
+        {
+          "id": "u4-l3-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_has", "lex_he", "lex_car"],
+          "promptAz": "Düzgün feli seçin: «Onun (Muradın) maşını var.»",
+          "translationAz": "Onun (kişinin) maşını var.",
+          "sentenceBefore": "He",
+          "sentenceAfter": "a car.",
+          "audioText": "He has a car.",
+          "options": ["has", "have", "is"],
+          "correctAnswer": "has",
+          "explanationAz": "«He / she / it» ilə təsdiq cümləsində mütləq «has» işlənir!"
+        },
+        {
+          "id": "u4-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_doesnt", "lex_have", "lex_key"],
+          "promptAz": "İnkar tələsi! «Onun (Leylanın) açarı yoxdur.»",
+          "translationAz": "Onun (qadının) açarı yoxdur.",
+          "sentenceBefore": "She doesn't",
+          "sentenceAfter": "the key.",
+          "audioText": "She doesn't have the key.",
+          "options": ["have", "has", "is"],
+          "correctAnswer": "have",
+          "explanationAz": "DİQQƏT: «doesn't» və «Does» gəldikdə «has» yenidən sadə «have» formasına qayıdır!"
+        },
+        {
+          "id": "u4-l3-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_have", "lex_house"],
+          "prompt": "Bizim evimiz var.",
+          "audioText": "We have a house.",
+          "correctSentence": "We have a house",
+          "tiles": ["We", "have", "a", "house", "has", "Our", "are"],
+          "explanationAz": "«Bizim evimiz var» -> «We have a house» («Our house is» demirik!)."
+        },
+        {
+          "id": "u4-l3-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_do", "lex_you", "lex_have", "lex_phone"],
+          "promptAz": "Dinləyin və sualı qurun:",
+          "audioText": "Do you have a phone?",
+          "meaningAz": "Sənin telefonun var?",
+          "correctSentence": "Do you have a phone",
+          "tiles": ["Do", "you", "have", "a", "phone", "Are", "has"],
+          "explanationAz": "«Do you have a phone?» — «Sənin telefonun var?»"
+        },
+        {
+          "id": "u4-l3-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_car", "lex_phone", "lex_bag", "lex_key", "lex_dog"],
+          "promptAz": "Əşya və heyvan sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "maşın", "en": "car", "audioText": "car", "lexemeId": "lex_car" },
+            { "id": "p2", "az": "telefon", "en": "phone", "audioText": "phone", "lexemeId": "lex_phone" },
+            { "id": "p3", "az": "çanta", "en": "bag", "audioText": "bag", "lexemeId": "lex_bag" },
+            { "id": "p4", "az": "açar", "en": "key", "audioText": "key", "lexemeId": "lex_key" },
+            { "id": "p5", "az": "it", "en": "dog", "audioText": "dog", "lexemeId": "lex_dog" }
+          ],
+          "explanationAz": "Gündəlik əşya sözlərini əla öyrəndiniz!"
+        },
+        {
+          "id": "u4-l3-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_have", "lex_a", "lex_bag"],
+          "prompt": "Mənim çantam var.",
+          "audioText": "I have a bag.",
+          "correctAnswer": "I have a bag",
+          "explanationAz": "Əla! «Mənim çantam var» -> «I have a bag»."
+        }
+      ]
+    },
+    {
+      "id": "4-4",
+      "unitId": "unit-4",
+      "order": 4,
+      "titleAz": "Necədir? (Sifətlər)",
+      "titleEn": "Everyday Adjectives",
+      "subtitleAz": "Əks mənalı sifətlər: big/small, hot/cold, new/old, cheap/expensive",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u4-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_big", "lex_small"],
+          "wordEn": "big / small",
+          "audioText": "big, small",
+          "icon": "maximize",
+          "phoneticHintAz": "«biq» (böyük) | «smo:l» (balaca)",
+          "promptAz": "«big» və «small» sifətləri nə deməkdir?",
+          "options": ["böyük / kiçik", "isti / soyuq", "yeni / köhnə", "ucuz / baha"],
+          "correctAnswer": "böyük / kiçik",
+          "explanationAz": "«big» — böyük, «small» — kiçik / balaca."
+        },
+        {
+          "id": "u4-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_hot", "lex_cold"],
+          "wordEn": "hot tea / cold water",
+          "audioText": "hot tea, cold water",
+          "icon": "flame",
+          "phoneticHintAz": "«hat ti:» (isti çay) | «kould wO-tər» (soyuq su)",
+          "promptAz": "«hot tea» və «cold water» nə deməkdir?",
+          "options": [
+            "isti çay və soyuq su",
+            "soyuq çay və isti su",
+            "yeni çay və köhnə su",
+            "yaxşı çay və pis su"
+          ],
+          "correctAnswer": "isti çay və soyuq su",
+          "explanationAz": "«hot» — isti, «cold» — soyuq."
+        },
+        {
+          "id": "u4-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_new", "lex_old", "lex_bad"],
+          "wordEn": "new, old, bad",
+          "audioText": "new, old, bad",
+          "icon": "sparkles",
+          "phoneticHintAz": "«nu:, ould, bəd» — «bad» bizim «ə» ilə!",
+          "promptAz": "«new, old, bad» sözlərinin düzgün ardıcıllığını seçin:",
+          "options": ["yeni, köhnə, pis", "köhnə, yeni, yaxşı", "böyük, kiçik, baha", "isti, soyuq, ucuz"],
+          "correctAnswer": "yeni, köhnə, pis",
+          "explanationAz": "«new» — yeni, «old» — köhnə, «bad» — pis."
+        },
+        {
+          "id": "u4-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_expensive", "lex_cheap", "lex_very"],
+          "wordEn": "very expensive / cheap",
+          "audioText": "very expensive, cheap",
+          "icon": "wallet",
+          "phoneticHintAz": "«VE-ri ik-SPEN-siv» | «çi:p»",
+          "promptAz": "«The hotel is very expensive» cümləsi nə deməkdir?",
+          "options": ["Otel çox bahadır", "Otel çox ucuzdur", "Otel çox böyükdür", "Otel çox köhnədir"],
+          "correctAnswer": "Otel çox bahadır",
+          "explanationAz": "«very» — çox, «expensive» — baha, «cheap» — ucuz."
+        },
+        {
+          "id": "u4-l4-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_big", "lex_car"],
+          "promptAz": "Sifət cəmlənmir! «İki böyük maşın»:",
+          "translationAz": "Bizim iki böyük maşınımız var.",
+          "sentenceBefore": "We have two",
+          "sentenceAfter": "cars.",
+          "audioText": "We have two big cars.",
+          "options": ["big", "bigs", "a big"],
+          "correctAnswer": "big",
+          "explanationAz": "İngiliscədə sifətlərə heç vaxt «-s» artırılmır: «two big cars»!"
+        },
+        {
+          "id": "u4-l4-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_tea", "lex_is", "lex_very", "lex_hot"],
+          "prompt": "Çay çox istidir.",
+          "audioText": "The tea is very hot.",
+          "correctSentence": "The tea is very hot",
+          "tiles": ["The", "tea", "is", "very", "hot", "cold", "are"],
+          "explanationAz": "«The tea is very hot.» — «very» sifətdən («hot») əvvəl gəlir."
+        },
+        {
+          "id": "u4-l4-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_want", "lex_cold", "lex_water"],
+          "prompt": "Mən soyuq su istəyirəm.",
+          "audioText": "I want cold water.",
+          "correctSentence": "I want cold water",
+          "tiles": ["I", "want", "cold", "water", "hot", "a", "am"],
+          "explanationAz": "«water» sayılmayan isim olduğu üçün «cold water» artiklsız işlənir."
+        },
+        {
+          "id": "u4-l4-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_this", "lex_bag", "lex_is", "lex_cheap"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "This bag is cheap.",
+          "meaningAz": "Bu çanta ucuzdur.",
+          "correctSentence": "This bag is cheap",
+          "tiles": ["This", "bag", "is", "cheap", "expensive", "are", "car"],
+          "explanationAz": "«This bag is cheap.» — «Bu çanta ucuzdur.»"
+        },
+        {
+          "id": "u4-l4-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_small", "lex_new", "lex_old", "lex_bad", "lex_expensive"],
+          "promptAz": "Sifətləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "kiçik / balaca", "en": "small", "audioText": "small", "lexemeId": "lex_small" },
+            { "id": "p2", "az": "yeni", "en": "new", "audioText": "new", "lexemeId": "lex_new" },
+            { "id": "p3", "az": "köhnə", "en": "old", "audioText": "old", "lexemeId": "lex_old" },
+            { "id": "p4", "az": "pis", "en": "bad", "audioText": "bad", "lexemeId": "lex_bad" },
+            { "id": "p5", "az": "baha", "en": "expensive", "audioText": "expensive", "lexemeId": "lex_expensive" }
+          ],
+          "explanationAz": "Ən vacib gündəlik sifətləri əla yadda saxladınız!"
+        },
+        {
+          "id": "u4-l4-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_have", "lex_a", "lex_new", "lex_phone"],
+          "prompt": "Mənim yeni telefonum var.",
+          "audioText": "I have a new phone.",
+          "correctAnswer": "I have a new phone",
+          "explanationAz": "«a + sifət + isim»: «I have a new phone»!"
+        }
+      ]
+    },
+    {
+      "id": "4-5",
+      "unitId": "unit-4",
+      "order": 5,
+      "titleAz": "Bölmə İcmalı",
+      "titleEn": "Unit 4 Checkpoint",
+      "subtitleAz": "«we / they», «be» inkar-sualı, «have / has» və sifətlər icmalı!",
+      "xpReward": 25,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u4-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_has", "lex_she", "lex_big", "lex_house"],
+          "promptAz": "Leylanın evi haqqında: «Onun böyük evi var.»",
+          "translationAz": "Onun (qadının) böyük evi var.",
+          "sentenceBefore": "She",
+          "sentenceAfter": "a big house.",
+          "audioText": "She has a big house.",
+          "options": ["has", "have", "is"],
+          "correctAnswer": "has",
+          "explanationAz": "«She» ilə təsdiqdə «has» işlənir: «She has a big house»."
+        },
+        {
+          "id": "u4-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_arent", "lex_they", "lex_hungry"],
+          "promptAz": "Cəm inkar: «Onlar ac deyillər.»",
+          "translationAz": "Onlar ac deyillər.",
+          "sentenceBefore": "They",
+          "sentenceAfter": "hungry.",
+          "audioText": "They aren't hungry.",
+          "options": ["aren't", "don't", "isn't"],
+          "correctAnswer": "aren't",
+          "explanationAz": "«They» və sifət («hungry») ilə inkar «aren't» olur."
+        },
+        {
+          "id": "u4-l5-e03",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_our", "lex_car", "lex_isnt", "lex_old"],
+          "prompt": "Bizim maşınımız köhnə deyil.",
+          "audioText": "Our car isn't old.",
+          "correctSentence": "Our car isn't old",
+          "tiles": ["Our", "car", "isn't", "old", "aren't", "new", "We"],
+          "explanationAz": "«Our car» (tək əşya = it) olduğu üçün «isn't old» işlənir."
+        },
+        {
+          "id": "u4-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_their", "lex_dog", "lex_is", "lex_very", "lex_small"],
+          "prompt": "Onların iti çox balacadır.",
+          "audioText": "Their dog is very small.",
+          "correctSentence": "Their dog is very small",
+          "tiles": ["Their", "dog", "is", "very", "small", "They", "big"],
+          "explanationAz": "«Their dog is very small.» — həm «their», həm də «very small» bir cümlədə!"
+        },
+        {
+          "id": "u4-l5-e05",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_the", "lex_people", "lex_here", "lex_are", "lex_nice"],
+          "promptAz": "Dinləyin və cümləni sözlərdən qurun:",
+          "audioText": "The people here are nice.",
+          "meaningAz": "Buradakı insanlar mehribandır.",
+          "correctSentence": "The people here are nice",
+          "tiles": ["The", "people", "here", "are", "nice", "is", "bad"],
+          "explanationAz": "«people» cəm olduğu üçün «are nice» işlənir."
+        },
+        {
+          "id": "u4-l5-e06",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_have", "lex_has", "lex_cheap", "lex_hot", "lex_cold"],
+          "promptAz": "Bölmənin əsas sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "var (I/we/they)", "en": "have", "audioText": "have", "lexemeId": "lex_have" },
+            { "id": "p2", "az": "var (he/she/it)", "en": "has", "audioText": "has", "lexemeId": "lex_has" },
+            { "id": "p3", "az": "ucuz", "en": "cheap", "audioText": "cheap", "lexemeId": "lex_cheap" },
+            { "id": "p4", "az": "isti", "en": "hot", "audioText": "hot", "lexemeId": "lex_hot" },
+            { "id": "p5", "az": "soyuq", "en": "cold", "audioText": "cold", "lexemeId": "lex_cold" }
+          ],
+          "explanationAz": "4-cü Bölmənin açar sözlərini tam mənimsədiniz!"
+        },
+        {
+          "id": "u4-l5-e07",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_the", "lex_coffee", "lex_is", "lex_not", "lex_bad"],
+          "prompt": "The coffee is not bad.",
+          "audioText": "The coffee is not bad.",
+          "correctSentence": "Qəhvə pis deyil",
+          "tiles": ["Qəhvə", "pis", "deyil", "çay", "yaxşıdır", "istidir"],
+          "explanationAz": "«The coffee is not bad» — «Qəhvə pis deyil»."
+        },
+        {
+          "id": "u4-l5-e08",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_she", "lex_is", "lex_my", "lex_friend"],
+          "prompt": "She is my friend.",
+          "audioText": "She is my friend.",
+          "correctAnswer": "O mənim dostumdur",
+          "acceptedAnswers": ["Mənim dostumdur", "Dostumdur"],
+          "explanationAz": "«She is my friend» — «O, mənim dostumdur»."
+        },
+        {
+          "id": "u4-l5-e09",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_do", "lex_you", "lex_have", "lex_the", "lex_key"],
+          "prompt": "Açar səndə var?",
+          "contextHintAz": "Konkret həmin açar (the key)",
+          "audioText": "Do you have the key?",
+          "correctAnswer": "Do you have the key",
+          "explanationAz": "«Do you have the key?» — «have» ilə sual «Do / Does» vasitəsilə qurulur!"
+        },
+        {
+          "id": "u4-l5-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_hotel", "lex_is", "lex_very", "lex_expensive"],
+          "prompt": "Otel çox bahadır.",
+          "audioText": "The hotel is very expensive.",
+          "correctAnswer": "The hotel is very expensive",
+          "explanationAz": "Təbriklər! 4-cü Bölməni bitirdiniz — növbəti dayanacaq: Vaxt və Gündəlik Rejim!"
+        }
+      ]
+    }
+  ]
+}

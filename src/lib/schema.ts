@@ -11,6 +11,8 @@ export const LexemeSchema = z.object({
     "verb",
     "pronoun",
     "adjective",
+    "adverb",
+    "conjunction",
     "phrase",
     "determiner",
     "preposition",
@@ -18,7 +20,7 @@ export const LexemeSchema = z.object({
     "question",
     "auxiliary",
   ]),
-  unit: z.number().int().min(1).max(3),
+  unit: z.number().int().min(1).max(20),
   icon: z.string().min(1),
   exampleEn: z.string().min(1),
   exampleAz: z.string().min(1),
@@ -78,6 +80,7 @@ export const MatchPairsExerciseSchema = z.object({
         az: z.string().min(1),
         en: z.string().min(1),
         audioText: z.string().optional(),
+        lexemeId: z.string().min(1).optional(),
       })
     )
     .length(5),
@@ -124,13 +127,13 @@ export type FillBlankExercise = z.infer<typeof FillBlankExerciseSchema>;
 export type TypeAnswerExercise = z.infer<typeof TypeAnswerExerciseSchema>;
 
 export const LessonSchema = z.object({
-  id: z.string().regex(/^[1-3]-[1-5]$/),
+  id: z.string().regex(/^\d+-[1-5]$/),
   unitId: z.string().min(1),
   order: z.number().int().min(1).max(5),
   titleAz: z.string().min(1),
   titleEn: z.string().min(1),
   subtitleAz: z.string().min(1),
-  xpReward: z.number().int().min(10).max(30),
+  xpReward: z.number().int().min(10).max(35),
   isReview: z.boolean().default(false),
   exercises: z.array(ExerciseSchema).min(10).max(12),
 });
@@ -145,6 +148,7 @@ export const GrammarTipSectionSchema = z.object({
       z.object({
         az: z.string().min(1),
         en: z.string().min(1),
+        audioText: z.string().min(1).optional(),
         wrongEn: z.string().optional(),
         noteAz: z.string().optional(),
       })
@@ -163,11 +167,11 @@ export type GrammarTip = z.infer<typeof GrammarTipSchema>;
 
 export const UnitSchema = z.object({
   id: z.string().min(1),
-  number: z.number().int().min(1).max(3),
+  number: z.number().int().min(1).max(20),
   titleAz: z.string().min(1),
   titleEn: z.string().min(1),
   descriptionAz: z.string().min(1),
-  theme: z.enum(["caspian", "saffron", "pomegranate"]),
+  theme: z.enum(["caspian", "saffron", "pomegranate", "lapis", "plum", "copper"]),
   grammarTip: GrammarTipSchema,
   lessons: z.array(LessonSchema).length(5),
 });
@@ -176,7 +180,7 @@ export type Unit = z.infer<typeof UnitSchema>;
 
 export const PlacementQuestionSchema = z.object({
   id: z.string().min(1),
-  difficultyUnit: z.number().int().min(1).max(3),
+  difficultyUnit: z.number().int().min(1).max(20),
   promptAz: z.string().min(1),
   sentenceContext: z.string().min(1),
   contextHintAz: z.string().optional(),
@@ -191,7 +195,7 @@ export type PlacementQuestion = z.infer<typeof PlacementQuestionSchema>;
 export const PlacementTestSchema = z.object({
   titleAz: z.string().min(1),
   subtitleAz: z.string().min(1),
-  questions: z.array(PlacementQuestionSchema).length(8),
+  questions: z.array(PlacementQuestionSchema).min(8).max(20),
 });
 
 export type PlacementTest = z.infer<typeof PlacementTestSchema>;

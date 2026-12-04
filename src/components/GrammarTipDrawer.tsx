@@ -135,9 +135,14 @@ export function GrammarTipDrawer({
                     style={{ display: "flex", flexDirection: "column", gap: 10 }}
                   >
                     {sec.contrastPairs.map((pair, pIdx) => {
-                      const cleanSpeakableEn = pair.en
-                        .replace(/\s*\(.*?\)/g, "")
-                        .trim();
+                      const cleanSpeakableEn = (
+                        pair.audioText ||
+                        pair.en
+                          .replace(/\/[^/]+\//g, "")
+                          .replace(/\s*\(.*?\)/g, "")
+                          .replace(/\s*\/\s*/g, ", ")
+                          .replace(/\s+/g, " ")
+                      ).trim();
                       return (
                         <div
                           key={pIdx}

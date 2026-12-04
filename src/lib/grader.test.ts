@@ -185,5 +185,43 @@ describe("Smart Answer Grader (grader.ts)", () => {
       expect(res.isCorrect).toBe(true);
       expect(res.matchedAnswer).toBe("Hi!");
     });
+
+    it("supports Units 4–6 contractions (isn't, aren't, can't, there's, haven't) and strict tokens", () => {
+      expect(
+        gradeAnswer("He is not here", "He isn't here", { targetLanguage: "en" })
+          .isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("We are not tired", "We aren't tired", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("I cannot swim", "I can't swim", { targetLanguage: "en" })
+          .isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("There's a big park here", "There is a big park here", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("I haven't a key", "I have not a key", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+
+      // Strict tokens (>4 chars) must reject typos: these vs those, there vs their
+      expect(
+        gradeAnswer("Those books are new", "These books are new", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("Their is a park here", "There is a park here", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+    });
   });
 });

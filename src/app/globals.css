@@ -33,6 +33,19 @@
   --pomegranate-100: #fce7e5;
   --pomegranate-50: #fef4f3;
 
+  /* Unit 4–6 Stationery Accents (Lapis, Plum, Lahıc Copper — Zero Green Chrome) */
+  --lapis-500: #2b4c7e;
+  --lapis-600: #1e375c;
+  --lapis-50: #eef3fa;
+
+  --plum-500: #6b3a5e;
+  --plum-600: #4f2845;
+  --plum-50: #f7f0f5;
+
+  --copper-500: #a64e24;
+  --copper-600: #7c3818;
+  --copper-50: #fbf2ec;
+
   /* Exercise Validation Only (Strictly inside answer feedback, never brand chrome) */
   --valid-500: #1f8a5b;
   --valid-600: #15623f;
@@ -429,6 +442,21 @@ input {
   border: 1.5px solid var(--pomegranate-600);
 }
 
+.unit-banner.lapis {
+  background-color: var(--lapis-500);
+  border: 1.5px solid var(--lapis-600);
+}
+
+.unit-banner.plum {
+  background-color: var(--plum-500);
+  border: 1.5px solid var(--plum-600);
+}
+
+.unit-banner.copper {
+  background-color: var(--copper-500);
+  border: 1.5px solid var(--copper-600);
+}
+
 /* Vertical Connected Journey Timeline (/learn) */
 .journey-timeline {
   position: relative;
@@ -495,6 +523,24 @@ input {
   background-color: var(--pomegranate-50);
   border-color: var(--pomegranate-500);
   color: var(--pomegranate-600);
+}
+
+.journey-marker.unlocked.lapis {
+  background-color: var(--lapis-50);
+  border-color: var(--lapis-500);
+  color: var(--lapis-600);
+}
+
+.journey-marker.unlocked.plum {
+  background-color: var(--plum-50);
+  border-color: var(--plum-500);
+  color: var(--plum-600);
+}
+
+.journey-marker.unlocked.copper {
+  background-color: var(--copper-50);
+  border-color: var(--copper-500);
+  color: var(--copper-600);
 }
 
 .journey-marker.current {
