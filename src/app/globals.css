@@ -63,6 +63,10 @@
   --radius-pill: 9999px;
 
   --shell-max-width: 480px;
+
+  /* Android 15/16 Edge-to-Edge & iOS Safe Area Insets (Capacitor 8 SystemBars + CSS env) */
+  --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
 }
 
 *,
@@ -81,6 +85,7 @@ body {
   font-family: var(--font-nunito), system-ui, -apple-system, BlinkMacSystemFont,
     "Segoe UI", Roboto, sans-serif;
   line-height: 1.5;
+  overscroll-behavior-y: none;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   -webkit-tap-highlight-color: transparent;
@@ -112,7 +117,6 @@ input {
   display: flex;
   flex-direction: column;
   position: relative;
-  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 @media (min-width: 520px) {
@@ -362,7 +366,7 @@ input {
   background-color: rgba(253, 251, 247, 0.94);
   backdrop-filter: blur(8px);
   border-bottom: 1.5px solid var(--border-card);
-  padding: 11px 16px;
+  padding: calc(11px + var(--sat)) 16px 11px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -388,7 +392,7 @@ input {
   z-index: 20;
   background-color: var(--bg-card);
   border-top: 1.5px solid var(--border-card);
-  padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+  padding: 8px 12px calc(8px + var(--sab));
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 6px;
@@ -605,7 +609,7 @@ input {
   border-top-left-radius: var(--radius-xl);
   border-top-right-radius: var(--radius-xl);
   border-top: 1.5px solid var(--border-card);
-  padding: 22px 18px calc(24px + env(safe-area-inset-bottom, 0px));
+  padding: 22px 18px calc(24px + var(--sab));
 }
 
 /* Lesson Player Input */
@@ -630,7 +634,7 @@ input {
 
 /* Elevated Floating Feedback Callout Card */
 .feedback-footer-wrap {
-  padding: 10px 16px calc(16px + env(safe-area-inset-bottom, 0px));
+  padding: 10px 16px calc(16px + var(--sab));
   background-color: var(--bg-shell);
   border-top: 1.5px solid var(--border-card);
 }

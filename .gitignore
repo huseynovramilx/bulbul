@@ -40,3 +40,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# android / capacitor build artifacts & secrets (never commit keystores!)
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties
+/android/key.properties
+/android/app/src/main/assets/public/
+/android/app/src/main/assets/capacitor.config.json
+/android/capacitor-cordova-android-plugins/
+*.jks
+*.keystore
+

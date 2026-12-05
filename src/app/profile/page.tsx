@@ -1,7 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import Link from "next/link";
 import {
+  Bell,
   Cloud,
   Flame,
   Gem,
@@ -11,6 +13,8 @@ import {
   RotateCcw,
   Share2,
   Shield,
+  ShieldCheck,
+  Trash2,
   Zap,
 } from "lucide-react";
 import { ALL_LESSONS } from "@/lib/curriculum";
@@ -20,16 +24,25 @@ import {
   useLearnerStore,
 } from "@/lib/store";
 import {
+  deleteCloudAccount,
   getSupabaseClient,
   isSupabaseConfigured,
   sendEmailOtp,
   signInWithGoogleOAuth,
   verifyEmailOtpCode,
 } from "@/lib/supabase";
+import {
+  APP_VERSION,
+  disableDailyStreakReminder,
+  enableDailyStreakReminder,
+  isDailyReminderSupported,
+} from "@/lib/native";
 import { syncGuestToAccount } from "@/lib/sync";
 import { BottomNav } from "@/components/BottomNav";
 import { BulbulMascot } from "@/components/BulbulMascot";
 import { StreakShareModal } from "@/components/StreakShareModal";
+
+const subscribeNoop = () => () => {};
 
 export default function ProfilePage() {
   const totalXp = useLearnerStore((s) => s.totalXp);
@@ -39,9 +52,13 @@ export default function ProfilePage() {
   const gems = useLearnerStore((s) => s.gems);
   const streakFreezes = useLearnerStore((s) => s.streakFreezes);
   const dailyGoalMinutes = useLearnerStore((s) => s.dailyGoalMinutes);
+  const dailyReminderEnabled = useLearnerStore((s) => s.dailyReminderEnabled);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
   const reports = useLearnerStore((s) => s.reports);
   const setDailyGoalMinutes = useLearnerStore((s) => s.setDailyGoalMinutes);
+  const setDailyReminderEnabled = useLearnerStore(
+    (s) => s.setDailyReminderEnabled
+  );
   const applyMergedSnapshot = useLearnerStore((s) => s.applyMergedSnapshot);
   const reconcileStreakForDate = useLearnerStore(
     (s) => s.reconcileStreakForDate
@@ -54,8 +71,16 @@ export default function ProfilePage() {
   const [otpSent, setOtpSent] = useState(false);
   const [userEmail, setUserEmail] = useState<string | null>(null);
   const [syncMessage, setSyncMessage] = useState<string>("");
+  const [reminderMessage, setReminderMessage] = useState<string>("");
   const [busy, setBusy] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [confirmDeleteAccount, setConfirmDeleteAccount] = useState(false);
+
+  const reminderSupported = useSyncExternalStore(
+    subscribeNoop,
+    isDailyReminderSupported,
+    () => false
+  );
 
   const completedCount = Object.keys(completedLessons).length;
   const liveStreak = computeLiveStreak({
@@ -84,6 +109,24 @@ export default function ProfilePage() {
       listener.subscription.unsubscribe();
     };
   }, []);
+
+  const handleToggleReminder = async () => {
+    setReminderMessage("");
+    if (dailyReminderEnabled) {
+      await disableDailyStreakReminder();
+      setDailyReminderEnabled(false);
+      setReminderMessage("Gündəlik xatırlatma söndürüldü.");
+      return;
+    }
+
+    const res = await enableDailyStreakReminder(20, 0);
+    if (res.enabled) {
+      setDailyReminderEnabled(true);
+      setReminderMessage("✓ Hər gün saat 20:00-da seriya xatırlatması aktivdir!");
+    } else if (res.reason) {
+      setReminderMessage(res.reason);
+    }
+  };
 
   const handleSyncNow = async () => {
     setBusy(true);
@@ -132,7 +175,23 @@ export default function ProfilePage() {
     if (!supabase) return;
     await supabase.auth.signOut();
     setUserEmail(null);
+    setConfirmDeleteAccount(false);
     setSyncMessage("Hesabdan çıxıldı (yerli tərəqqi qorunub saxlanılır).");
+  };
+
+  const handleDeleteCloudAccount = async () => {
+    setBusy(true);
+    setSyncMessage("");
+    const { error } = await deleteCloudAccount();
+    setBusy(false);
+    if (error) {
+      setSyncMessage(`Hesab silinərkən xəta: ${error}`);
+      return;
+    }
+    resetGuestProgress();
+    setUserEmail(null);
+    setConfirmDeleteAccount(false);
+    setSyncMessage("✓ Hesabınız və bütün bulud məlumatlarınız birdəfəlik silindi.");
   };
 
   return (
@@ -329,6 +388,62 @@ export default function ProfilePage() {
           </div>
         </section>
 
+        {reminderSupported && (
+          <section
+            className="card"
+            style={{ display: "flex", flexDirection: "column", gap: 10 }}
+          >
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: 10,
+              }}
+            >
+              <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                <Bell size={19} color="var(--saffron-500)" />
+                <div>
+                  <h2 style={{ fontSize: "0.98rem", fontWeight: 900 }}>
+                    Gündəlik Xatırlatma (20:00)
+                  </h2>
+                  <p
+                    style={{
+                      fontSize: "0.8rem",
+                      color: "var(--ink-secondary)",
+                      fontWeight: 600,
+                    }}
+                  >
+                    Seriyanı itirməmək üçün hər axşam mehriban bildiriş al.
+                  </p>
+                </div>
+              </div>
+              <button
+                type="button"
+                id="toggle-daily-reminder-btn"
+                className={`btn ${
+                  dailyReminderEnabled ? "btn-primary" : "btn-secondary"
+                }`}
+                style={{ width: "auto", minHeight: 40, paddingInline: 14, fontSize: "0.84rem" }}
+                onClick={handleToggleReminder}
+              >
+                {dailyReminderEnabled ? "Aktivdir" : "Aç"}
+              </button>
+            </div>
+            {reminderMessage && (
+              <div
+                style={{
+                  fontSize: "0.82rem",
+                  fontWeight: 800,
+                  color: "var(--brand-600)",
+                }}
+              >
+                {reminderMessage}
+              </div>
+            )}
+          </section>
+        )}
+
         <section
           className="card"
           style={{ display: "flex", flexDirection: "column", gap: 12 }}
@@ -336,7 +451,7 @@ export default function ProfilePage() {
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
             <Cloud size={20} color="var(--brand-500)" />
             <h2 style={{ fontSize: "1rem", fontWeight: 900 }}>
-              Yaddaş və Bulud Sinxronizasiyası
+              Yaddaş və Sinxronizasiya
             </h2>
           </div>
 
@@ -347,8 +462,8 @@ export default function ProfilePage() {
               fontWeight: 600,
             }}
           >
-            Bütün dərslərin, XP və SM-2 söz tarixçən bu cihazın{" "}
-            <strong>IndexedDB</strong> yaddaşında avtomatik qorunur.
+            Bütün dərslərin, XP balın və SM-2 söz tarixçən bu cihazda avtomatik
+            olaraq qorunur və <strong>100% oflayn</strong> işləyir.
           </p>
 
           {!isSupabaseConfigured ? (
@@ -362,10 +477,8 @@ export default function ProfilePage() {
                 color: "var(--ink-secondary)",
               }}
             >
-              ✓ Qonaq Rejimi (IndexedDB) tam aktivdir. Cihazlararası hesab
-              sinxronizasiyası üçün <code>NEXT_PUBLIC_SUPABASE_URL</code> və{" "}
-              <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> mühit dəyişənləri
-              qoşulduqda Google və E-poçt girişi avtomatik aktivləşir.
+              ✓ Qonaq rejimi aktivdir — qeydiyyatsız və internetsiz bütün 6
+              bölməni (30 dərs) rahatlıqla öyrənə bilərsən.
             </div>
           ) : userEmail ? (
             <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
@@ -382,10 +495,73 @@ export default function ProfilePage() {
                 type="button"
                 id="sign-out-btn"
                 className="btn btn-secondary"
+                disabled={busy}
                 onClick={handleSignOut}
               >
                 <LogOut size={17} /> Hesabdan çıx
               </button>
+
+              {!confirmDeleteAccount ? (
+                <button
+                  type="button"
+                  id="delete-cloud-account-btn"
+                  className="btn btn-secondary"
+                  style={{
+                    minHeight: 42,
+                    fontSize: "0.85rem",
+                    color: "var(--pomegranate-600)",
+                  }}
+                  disabled={busy}
+                  onClick={() => setConfirmDeleteAccount(true)}
+                >
+                  <Trash2 size={16} /> Hesabı və bulud məlumatlarını sil
+                </button>
+              ) : (
+                <div
+                  style={{
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: 8,
+                    padding: 12,
+                    borderRadius: 12,
+                    backgroundColor: "var(--pomegranate-50)",
+                    border: "1.5px solid var(--pomegranate-500)",
+                  }}
+                >
+                  <div
+                    style={{
+                      fontSize: "0.84rem",
+                      fontWeight: 800,
+                      color: "var(--pomegranate-600)",
+                    }}
+                  >
+                    Əminsiniz? Bulud hesabınız, XP və bütün sinxronlaşdırılmış
+                    məlumatlar birdəfəlik silinəcək.
+                  </div>
+                  <div style={{ display: "flex", gap: 8 }}>
+                    <button
+                      type="button"
+                      id="confirm-delete-cloud-account-btn"
+                      className="btn btn-pomegranate"
+                      style={{ minHeight: 40, fontSize: "0.84rem" }}
+                      disabled={busy}
+                      onClick={handleDeleteCloudAccount}
+                    >
+                      Bəli, birdəfəlik sil
+                    </button>
+                    <button
+                      type="button"
+                      id="cancel-delete-cloud-account-btn"
+                      className="btn btn-secondary"
+                      style={{ minHeight: 40, fontSize: "0.84rem" }}
+                      disabled={busy}
+                      onClick={() => setConfirmDeleteAccount(false)}
+                    >
+                      Ləğv et
+                    </button>
+                  </div>
+                </div>
+              )}
             </div>
           ) : (
             <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
@@ -473,6 +649,56 @@ export default function ProfilePage() {
             </div>
           </section>
         )}
+
+        {/* Legal, Privacy & App Version (Google Play Compliance) */}
+        <section
+          className="card"
+          style={{ display: "flex", flexDirection: "column", gap: 10, padding: 14 }}
+        >
+          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+            <ShieldCheck size={18} color="var(--brand-500)" />
+            <h2 style={{ fontSize: "0.95rem", fontWeight: 900 }}>
+              Məxfilik və Haqqında
+            </h2>
+          </div>
+
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+            <Link
+              href="/privacy"
+              id="profile-privacy-link"
+              style={{
+                fontSize: "0.85rem",
+                fontWeight: 800,
+                color: "var(--brand-600)",
+                textDecoration: "underline",
+              }}
+            >
+              Məxfilik Siyasəti
+            </Link>
+            <Link
+              href="/delete-account"
+              id="profile-delete-account-link"
+              style={{
+                fontSize: "0.85rem",
+                fontWeight: 800,
+                color: "var(--brand-600)",
+                textDecoration: "underline",
+              }}
+            >
+              Hesabın və Məlumatların Silinməsi
+            </Link>
+          </div>
+
+          <div
+            style={{
+              fontSize: "0.78rem",
+              fontWeight: 700,
+              color: "var(--ink-muted)",
+            }}
+          >
+            Bülbül v{APP_VERSION} • az.bulbul.app
+          </div>
+        </section>
 
         {/* Two-step Confirmed Local Progress Reset */}
         <section className="card" style={{ padding: 14 }}>

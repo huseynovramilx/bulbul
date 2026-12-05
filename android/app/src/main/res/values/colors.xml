@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#0B6E8C</color>
+    <color name="colorPrimaryDark">#074D63</color>
+    <color name="colorAccent">#C97A00</color>
+    <color name="splashBackground">#FAF7F2</color>
+</resources>

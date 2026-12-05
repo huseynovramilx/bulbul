@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Nunito } from "next/font/google";
 import { withBasePath } from "@/lib/basePath";
+import { NativeBridge } from "@/components/NativeBridge";
 import "./globals.css";
 
 const nunito = Nunito({
@@ -33,6 +34,8 @@ export const viewport: Viewport = {
   themeColor: "#0B6E8C",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
+  interactiveWidget: "resizes-content",
 };
 
 export default function RootLayout({
@@ -44,7 +47,10 @@ export default function RootLayout({
     <html lang="az" className={nunito.variable}>
       <body>
         <div className="app-outer">
-          <div className="app-shell">{children}</div>
+          <div className="app-shell">
+            <NativeBridge />
+            {children}
+          </div>
         </div>
       </body>
     </html>

@@ -56,6 +56,7 @@ export interface LearnerSnapshot {
   srs: Record<string, LexemeSrsState>;
   reports: ContentReportRecord[];
   soundEnabled: boolean;
+  dailyReminderEnabled: boolean;
 }
 
 export interface LearnerStore extends LearnerSnapshot {
@@ -78,6 +79,7 @@ export interface LearnerStore extends LearnerSnapshot {
     gemsEarned: number;
   };
   toggleSound: () => void;
+  setDailyReminderEnabled: (enabled: boolean) => void;
   recordExerciseReview: (
     lexemeIds: string[],
     outcome: { isCorrect: boolean; isRetry?: boolean; hasImperfection?: boolean }
@@ -191,6 +193,7 @@ export const INITIAL_SNAPSHOT: LearnerSnapshot = {
   srs: {},
   reports: [],
   soundEnabled: true,
+  dailyReminderEnabled: false,
 };
 
 export const useLearnerStore = create<LearnerStore>()(
@@ -278,6 +281,9 @@ export const useLearnerStore = create<LearnerStore>()(
 
       toggleSound: () =>
         setState((state) => ({ soundEnabled: !state.soundEnabled })),
+
+      setDailyReminderEnabled: (enabled) =>
+        setState({ dailyReminderEnabled: enabled }),
 
       recordExerciseReview: (lexemeIds, outcome) => {
         const now = new Date();
@@ -439,6 +445,7 @@ export const useLearnerStore = create<LearnerStore>()(
         srs: state.srs,
         reports: state.reports,
         soundEnabled: state.soundEnabled,
+        dailyReminderEnabled: state.dailyReminderEnabled,
       }),
       onRehydrateStorage: () => (state) => {
         if (state) {

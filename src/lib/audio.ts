@@ -1,10 +1,34 @@
 import audioManifest from "../../public/audio/manifest.json";
 import { withBasePath } from "./basePath";
+import {
+  isNativeApp,
+  speakNativeTts,
+  stopNativeTts,
+  triggerHapticCelebration,
+  triggerHapticSuccess,
+  triggerHapticTap,
+  triggerHapticWarning,
+} from "./native";
 
 const AVAILABLE_AUDIO_HASHES = new Set<string>(audioManifest.hashes || []);
 
 let currentHtmlAudio: HTMLAudioElement | null = null;
 let sharedAudioCtx: AudioContext | null = null;
+
+export function stopAllAudio(): void {
+  if (currentHtmlAudio) {
+    currentHtmlAudio.pause();
+    currentHtmlAudio = null;
+  }
+  if (typeof window !== "undefined" && "speechSynthesis" in window) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch {
+      // Ignore speechSynthesis cancel errors
+    }
+  }
+  void stopNativeTts();
+}
 
 function getAudioContext(): AudioContext | null {
   if (typeof window === "undefined") return null;
@@ -73,8 +97,10 @@ function speakWithBrowserTts(text: string, slow: boolean): void {
 
 /**
  * Plays English phrase audio at normal (1.0x) or slow turtle (0.72x, pitch-preserved) speed.
- * Uses pre-generated /public/audio/<sha256>.mp3 when present in manifest, and automatically
- * falls back to browser Web Speech API (speechSynthesis) at $0 cost.
+ * Resolution order:
+ * 1. Pre-generated static /public/audio/<sha256>.mp3 (when present in manifest)
+ * 2. Native Android/iOS TextToSpeech engine when running inside Capacitor
+ * 3. Browser Web Speech API (speechSynthesis) fallback at $0 cost
  */
 export async function playEnglishAudio(
   text: string,
@@ -83,10 +109,7 @@ export async function playEnglishAudio(
   if (typeof window === "undefined" || !text.trim()) return;
   const slow = Boolean(options.slow);
 
-  if (currentHtmlAudio) {
-    currentHtmlAudio.pause();
-    currentHtmlAudio = null;
-  }
+  stopAllAudio();
 
   const hash = await sha256Hex(text);
   if (hash && AVAILABLE_AUDIO_HASHES.has(hash)) {
@@ -100,8 +123,13 @@ export async function playEnglishAudio(
       await audio.play();
       return;
     } catch {
-      // Fall through to browser speechSynthesis
+      // Fall through to native TTS / browser speechSynthesis
     }
+  }
+
+  if (isNativeApp()) {
+    const spokeNatively = await speakNativeTts(text, slow);
+    if (spokeNatively) return;
   }
 
   speakWithBrowserTts(text, slow);
@@ -139,11 +167,13 @@ function playTone(
 }
 
 export function playTapSfx(enabled = true): void {
+  triggerHapticTap();
   if (!enabled) return;
   playTone(520, 0, 0.055, "sine", 0.06);
 }
 
 export function playCorrectSfx(enabled = true): void {
+  triggerHapticSuccess();
   if (!enabled) return;
   // Bright ascending major chime: E5 -> B5
   playTone(659.25, 0, 0.14, "triangle", 0.14);
@@ -151,6 +181,7 @@ export function playCorrectSfx(enabled = true): void {
 }
 
 export function playMistakeSfx(enabled = true): void {
+  triggerHapticWarning();
   if (!enabled) return;
   // Soft warm wooden thud: G3 -> E3 (non-harsh)
   playTone(196.0, 0, 0.14, "sine", 0.14);
@@ -158,6 +189,7 @@ export function playMistakeSfx(enabled = true): void {
 }
 
 export function playFanfareSfx(enabled = true): void {
+  triggerHapticCelebration();
   if (!enabled) return;
   // Nightingale celebratory arpeggio: C5 -> E5 -> G5 -> C6
   playTone(523.25, 0, 0.14, "triangle", 0.14);

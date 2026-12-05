@@ -1,3 +1,5 @@
+import { isNativeApp, sharePngDataUrlNative } from "./native";
+
 export interface StreakCardStats {
   streakDays: number;
   totalXp: number;
@@ -183,18 +185,33 @@ export async function shareOrDownloadStreakCard(
   stats: StreakCardStats
 ): Promise<"shared" | "downloaded"> {
   const { dataUrl, blob } = await renderStreakShareCard(stats);
+  const fileName = `bulbul-seriya-${stats.streakDays}-gun.png`;
+  const title = "Bülbül — İngilis Dili";
+  const text = `Bülbül ilə ardıcıl ${stats.streakDays} gündür İngilis dili öyrənirəm! (${stats.totalXp} XP)`;
+
+  if (isNativeApp() && dataUrl) {
+    const sharedNatively = await sharePngDataUrlNative({
+      dataUrl,
+      fileName,
+      title,
+      text,
+    });
+    if (sharedNatively) {
+      return "shared";
+    }
+  }
 
   if (
     blob &&
     typeof navigator !== "undefined" &&
     typeof navigator.share === "function"
   ) {
-    const file = new File([blob], `bulbul-seriya-${stats.streakDays}-gun.png`, {
+    const file = new File([blob], fileName, {
       type: "image/png",
     });
     const shareData: ShareData = {
-      title: "Bülbül — İngilis Dili",
-      text: `Bülbül ilə ardıcıl ${stats.streakDays} gündür İngilis dili öyrənirəm! (${stats.totalXp} XP)`,
+      title,
+      text,
       files: [file],
     };
 
@@ -210,7 +227,7 @@ export async function shareOrDownloadStreakCard(
 
   const link = document.createElement("a");
   link.href = dataUrl;
-  link.download = `bulbul-seriya-${stats.streakDays}-gun.png`;
+  link.download = fileName;
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);

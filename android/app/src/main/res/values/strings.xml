@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bülbül</string>
+    <string name="title_activity_main">Bülbül</string>
+    <string name="package_name">az.bulbul.app</string>
+    <string name="custom_url_scheme">az.bulbul.app</string>
+</resources>

@@ -200,7 +200,7 @@ export default function PlacementPage() {
     >
       <header
         style={{
-          padding: "16px 18px 10px",
+          padding: "calc(16px + var(--sat)) 18px 10px",
           display: "flex",
           alignItems: "center",
           gap: 12,

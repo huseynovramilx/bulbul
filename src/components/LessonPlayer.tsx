@@ -840,7 +840,7 @@ export function LessonPlayer({
       {/* Top Lesson Progress Header */}
       <header
         style={{
-          padding: "14px 16px 10px",
+          padding: "calc(14px + var(--sat)) 16px 10px",
           display: "flex",
           alignItems: "center",
           gap: 10,

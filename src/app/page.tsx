@@ -87,7 +87,7 @@ export default function HomePage() {
         flex: 1,
         display: "flex",
         flexDirection: "column",
-        padding: "22px 20px 32px",
+        padding: "calc(22px + var(--sat)) 20px calc(32px + var(--sab))",
         gap: 22,
       }}
     >
@@ -139,7 +139,7 @@ export default function HomePage() {
             border: "1.5px solid var(--saffron-100)",
           }}
         >
-          🇦🇿 100% Pulsuz Beta
+          🇦🇿 100% Pulsuz
         </span>
       </header>
 
