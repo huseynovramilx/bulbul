@@ -121,8 +121,18 @@ Internal testing lets you upload your signed `.aab` and install Bülbül via Goo
 3. Under **Releases**, click **Create new release**:
    - If prompted for **App signing**, keep the default **Use Google-generated key (Play App Signing)**.
    - Drag and drop your signed `app-release.aab` (from Section 2).
-   - **Release name:** `1.0.0 (1)`
-   - **Release notes (`az-AZ`):** `İlk daxili test buraxılışı (Bölmə 1–6, oflayn rejim).`
+   - **Release name:** `1.0.0` *(or keep Play Console's auto-filled `1 (1.0.0)`)*
+   - **Release notes (`az-AZ`, ≤ 500 chars):**
+     ```text
+     <az-AZ>
+     Bülbül 1.0.0 — İlk buraxılış!
+     • 6 tam CEFR A1 bölməsi, 30 dərs və 183 söz (Azərbaycanca → İngiliscə izahlarla)
+     • 12 suallıq başlanğıc səviyyə yoxlaması
+     • 6 tapşırıq növü: söz bankı, dinlə və qur (1.0x və 0.72x yavaş), uyğunlaşdırma, boşluq və yazma (ə, ı, ö, ü, ğ, ş, ç)
+     • SM-2 aralıqlı təkrar məşqi, cəzasız və fasiləsiz öyrənmə
+     • 100% oflayn işləmə, gündəlik xatırlatma və seriya paylaşım kartı
+     </az-AZ>
+     ```
    - Click **Next → Save → Start rollout to Internal testing**.
 4. Go back to **Testers → How testers join your test**, copy the **Copy link** URL, open it on your Android phone, tap **Accept invite**, and install Bülbül from Google Play.
 5. **Quick On-Device Smoke Test (5 min):**
@@ -189,8 +199,8 @@ Open **Dashboard → Finish setting up your app → View tasks** and complete ev
     – Artikllar («alma» — an apple vs. «almanı» — the apple)
     – Fonetik körpülər (bizim «ə» səsimizlə /æ/ tələffüzü və th, w/v qeydləri)
   • 6 Tam CEFR A1 Bölməsi (30 Dərs, 183 Söz, 300+ Tapşırıq): Başlanğıc səviyyə yoxlaması, söz bankı, dinlə və qur (normal 1.0x və yavaş 0.72x sürət), cütləri uyğunlaşdır, boşluğu doldur və klaviatura ilə yazma (ekranüstü ə, ı, ö, ü, ğ, ş, ç düymələri ilə).
-  • Ağıllı SM-2 Təkrar Sistemi: Çətinlik çəkdiyin sözlər elmi aralıklı təkrar alqoritmi ilə vaxtında qarşına çıxır.
-  • Cəzasız, Ürəksiz Öyrənmə: Səhv cavablar səni bloklamır — dərsin sonunda yenidən qarşına çıxır ki, 100% mənimsəyəsən.
+  • Ağıllı SM-2 Təkrar Sistemi: Çətinlik çəkdiyin sözlər elmi aralıqlı təkrar alqoritmi ilə vaxtında qarşına çıxır.
+  • Cəzasız, Fasiləsiz Öyrənmə: Səhv cavablar səni bloklamır (can/limit yoxdur) — dərsin sonunda yenidən qarşına çıxır ki, 100% mənimsəyəsən.
   • 100% Oflayn və Qeydiyyatsız: İnternet olmadan metroda, yolda və istənilən yerdə gündə cəmi 5 dəqiqə məşq et.
 
   Gündəlik hədəfini seç, seriyanı qoru və İngilis dilini sevərək öyrən!
