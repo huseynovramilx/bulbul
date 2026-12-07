@@ -6,15 +6,16 @@ if (keyPropsFile.exists()) {
     keyPropsFile.withInputStream { keyProps.load(it) }
 }
 
-def keystorePath = System.getenv('ANDROID_KEYSTORE_PATH') ?: keyProps.getProperty('storeFile')
-def keystorePassword = System.getenv('ANDROID_KEYSTORE_PASSWORD') ?: keyProps.getProperty('storePassword')
-def releaseKeyAlias = System.getenv('ANDROID_KEY_ALIAS') ?: keyProps.getProperty('keyAlias')
-def releaseKeyPassword = System.getenv('ANDROID_KEY_PASSWORD') ?: keyProps.getProperty('keyPassword')
+def keystorePath = System.getenv('ANDROID_KEYSTORE_PATH')?.trim() ?: keyProps.getProperty('storeFile')?.trim()
+def keystorePassword = System.getenv('ANDROID_KEYSTORE_PASSWORD')?.trim() ?: keyProps.getProperty('storePassword')?.trim()
+def releaseKeyAlias = System.getenv('ANDROID_KEY_ALIAS')?.trim() ?: keyProps.getProperty('keyAlias')?.trim()
+// Modern JDK (PKCS12) keystores use a single password for both keystore and key
+def releaseKeyPassword = System.getenv('ANDROID_KEY_PASSWORD')?.trim() ?: keyProps.getProperty('keyPassword')?.trim() ?: keystorePassword
 def hasReleaseSigning = Boolean.valueOf(
-    keystorePath != null && !keystorePath.trim().isEmpty() &&
-    keystorePassword != null && !keystorePassword.trim().isEmpty() &&
-    releaseKeyAlias != null && !releaseKeyAlias.trim().isEmpty() &&
-    releaseKeyPassword != null && !releaseKeyPassword.trim().isEmpty()
+    keystorePath != null && !keystorePath.isEmpty() &&
+    keystorePassword != null && !keystorePassword.isEmpty() &&
+    releaseKeyAlias != null && !releaseKeyAlias.isEmpty() &&
+    releaseKeyPassword != null && !releaseKeyPassword.isEmpty()
 )
 
 def resolvedVersionCode = (project.findProperty('versionCode') ?: '1').toString().toInteger()
