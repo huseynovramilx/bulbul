@@ -18,9 +18,9 @@ import {
   Shield,
   Zap,
 } from "lucide-react";
-import { UNITS, isLessonUnlocked } from "@/lib/curriculum";
+import { CEFR_TIER_GROUPS, UNITS, isLessonUnlocked } from "@/lib/curriculum";
 import { computeLearnerLevel } from "@/lib/levels";
-import type { GrammarTip } from "@/lib/schema";
+import type { CefrLevel, GrammarTip } from "@/lib/schema";
 import {
   computeLiveStreak,
   STREAK_FREEZE_COST_GEMS,
@@ -65,6 +65,7 @@ export default function LearnPage() {
   } | null>(null);
   const [shareOpen, setShareOpen] = useState(false);
   const [freezeToast, setFreezeToast] = useState<string | null>(null);
+  const [selectedTier, setSelectedTier] = useState<"all" | CefrLevel>("all");
 
   const completedIds = useMemo(
     () => Object.keys(completedLessons),
@@ -424,264 +425,404 @@ export default function LearnPage() {
         </Link>
 
         {/* Dynamic Units Journey Timeline */}
-        <h1 style={{ fontSize: "1.12rem", fontWeight: 900, marginBottom: -6 }}>
-          Tədris Yolu (Bölmə 1–{UNITS.length})
-        </h1>
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: 10,
+            marginBottom: -6,
+          }}
+        >
+          <h1 style={{ fontSize: "1.12rem", fontWeight: 900 }}>
+            Tədris Yolu (Bölmə 1–{UNITS.length})
+          </h1>
 
-        {UNITS.map((unit) => (
-          <section
-            key={unit.id}
-            style={{ display: "flex", flexDirection: "column" }}
+          <div
+            className="chip-scroller"
+            role="group"
+            aria-label="CEFR səviyyə mərhələsi filtri"
           >
-            {/* Unit Chapter Banner */}
-            <div className={`unit-banner ${unit.theme}`}>
+            <button
+              type="button"
+              id="learn-tier-filter-all"
+              className="chip-pill"
+              aria-pressed={selectedTier === "all"}
+              onClick={(e) => {
+                playTapSfx(soundEnabled);
+                setSelectedTier("all");
+                e.currentTarget.scrollIntoView({
+                  block: "nearest",
+                  inline: "nearest",
+                });
+              }}
+            >
+              {selectedTier === "all" && <Check size={13} strokeWidth={3} />}
+              <span>Hamısı (1–{UNITS.length})</span>
+            </button>
+
+            {CEFR_TIER_GROUPS.map((group) => {
+              const active = selectedTier === group.cefrLevel;
+              return (
+                <button
+                  key={group.cefrLevel}
+                  type="button"
+                  id={`learn-tier-filter-${group.cefrLevel}`}
+                  className="chip-pill"
+                  aria-pressed={active}
+                  onClick={(e) => {
+                    playTapSfx(soundEnabled);
+                    setSelectedTier(group.cefrLevel);
+                    e.currentTarget.scrollIntoView({
+                      block: "nearest",
+                      inline: "nearest",
+                    });
+                  }}
+                >
+                  {active && <Check size={13} strokeWidth={3} />}
+                  <span>
+                    {group.cefrLevel} • {group.nameAz} ({group.firstUnitNumber}–
+                    {group.lastUnitNumber})
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {(selectedTier === "all"
+          ? CEFR_TIER_GROUPS
+          : CEFR_TIER_GROUPS.filter((g) => g.cefrLevel === selectedTier)
+        ).map((group) => {
+          const creditedInTier = group.units.reduce((sum, u) => {
+            const bypassed = u.number < unlockedUnit;
+            return (
+              sum +
+              u.lessons.filter((l) => bypassed || Boolean(completedLessons[l.id]))
+                .length
+            );
+          }, 0);
+
+          return (
+            <div
+              key={group.cefrLevel}
+              style={{ display: "flex", flexDirection: "column", gap: 14 }}
+            >
               <div
-                style={{
-                  display: "flex",
-                  alignItems: "flex-start",
-                  justifyContent: "space-between",
-                  gap: 10,
-                }}
+                className={`cefr-stage-card ${
+                  group.cefrLevel === "A2" ? "a2" : ""
+                }`}
               >
                 <div>
                   <div
                     style={{
-                      fontSize: "0.76rem",
+                      fontSize: "0.73rem",
                       fontWeight: 900,
                       textTransform: "uppercase",
-                      letterSpacing: "0.05em",
-                      opacity: 0.9,
+                      letterSpacing: "0.04em",
+                      color:
+                        group.cefrLevel === "A2"
+                          ? "var(--saffron-600)"
+                          : "var(--brand-600)",
                     }}
                   >
-                    Bölmə {unit.number} • CEFR {unit.cefrLevel} • {unit.titleEn}
+                    CEFR {group.cefrLevel} — {group.nameAz}
                   </div>
-                  <h2
+                  <div
                     style={{
-                      fontSize: "1.28rem",
-                      fontWeight: 900,
-                      lineHeight: 1.2,
+                      fontSize: "0.86rem",
+                      fontWeight: 800,
+                      color: "var(--ink-primary)",
+                      marginTop: 1,
                     }}
                   >
-                    {unit.titleAz}
-                  </h2>
+                    {group.ieltsRangeAz} • Bölmə {group.firstUnitNumber}–
+                    {group.lastUnitNumber}
+                  </div>
                 </div>
 
-                <button
-                  type="button"
-                  id={`grammar-tip-unit-${unit.number}-btn`}
-                  onClick={() => {
-                    playTapSfx(soundEnabled);
-                    setActiveTip({
-                      tip: unit.grammarTip,
-                      unitNumber: unit.number,
-                    });
-                  }}
+                <span
                   style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: 6,
-                    padding: "8px 12px",
-                    borderRadius: 11,
-                    border: "1.5px solid rgba(255,255,255,0.48)",
-                    backgroundColor: "rgba(255,255,255,0.16)",
-                    color: "#ffffff",
-                    fontSize: "0.8rem",
-                    fontWeight: 800,
-                    cursor: "pointer",
+                    fontSize: "0.78rem",
+                    fontWeight: 900,
+                    padding: "4px 10px",
+                    borderRadius: 999,
+                    backgroundColor:
+                      group.cefrLevel === "A2"
+                        ? "var(--saffron-50)"
+                        : "var(--brand-50)",
+                    color:
+                      group.cefrLevel === "A2"
+                        ? "var(--saffron-600)"
+                        : "var(--brand-600)",
+                    border: `1px solid ${
+                      group.cefrLevel === "A2"
+                        ? "var(--saffron-100)"
+                        : "var(--brand-100)"
+                    }`,
                     flexShrink: 0,
                   }}
                 >
-                  <BookOpen size={15} />
-                  Qrammatika İpucu
-                </button>
+                  {creditedInTier} / {group.totalLessons} dərs
+                </span>
               </div>
 
-              <p style={{ fontSize: "0.86rem", fontWeight: 600, opacity: 0.94 }}>
-                {unit.descriptionAz}
-              </p>
-            </div>
-
-            {/* Vertical Connected Journey Timeline */}
-            <div className="journey-timeline">
-              {unit.lessons.map((lesson) => {
-                const record = completedLessons[lesson.id];
-                const isCompleted = Boolean(record);
-                const unlocked = isLessonUnlocked(
-                  lesson.id,
-                  completedIds,
-                  unlockedUnit
-                );
-                const isCurrent = lesson.id === nextActiveLessonId;
-                const displayNumber = lesson.id.replace("-", ".");
-
-                return (
-                  <div key={lesson.id} className="journey-row">
-                    {/* Spine Milestone Marker */}
+              {group.units.map((unit) => (
+                <section
+                  key={unit.id}
+                  style={{ display: "flex", flexDirection: "column" }}
+                >
+                  {/* Unit Chapter Banner */}
+                  <div className={`unit-banner ${unit.theme}`}>
                     <div
-                      className={`journey-marker ${
-                        isCompleted
-                          ? "completed"
-                          : isCurrent
-                          ? "current"
-                          : unlocked
-                          ? `unlocked ${unit.theme}`
-                          : ""
-                      }`}
-                      aria-hidden="true"
-                    >
-                      {isCompleted ? (
-                        <Check size={20} strokeWidth={3} />
-                      ) : !unlocked ? (
-                        <Lock size={17} />
-                      ) : lesson.isReview ? (
-                        <Award size={20} />
-                      ) : (
-                        displayNumber
-                      )}
-                    </div>
-
-                    {/* Structured Lesson Card */}
-                    <button
-                      type="button"
-                      id={`lesson-node-${lesson.id}`}
-                      disabled={!unlocked}
-                      onClick={() => {
-                        playTapSfx(soundEnabled);
-                        router.push(`/lesson/${lesson.id}`);
+                      style={{
+                        display: "flex",
+                        alignItems: "flex-start",
+                        justifyContent: "space-between",
+                        gap: 10,
                       }}
-                      className={`journey-card ${
-                        isCurrent
-                          ? "active-card"
-                          : lesson.isReview && unlocked
-                          ? "checkpoint-card"
-                          : ""
-                      }`}
                     >
-                      <div
+                      <div>
+                        <div
+                          style={{
+                            fontSize: "0.76rem",
+                            fontWeight: 900,
+                            textTransform: "uppercase",
+                            letterSpacing: "0.05em",
+                            opacity: 0.9,
+                          }}
+                        >
+                          Bölmə {unit.number} • CEFR {unit.cefrLevel} • {unit.titleEn}
+                        </div>
+                        <h2
+                          style={{
+                            fontSize: "1.28rem",
+                            fontWeight: 900,
+                            lineHeight: 1.2,
+                          }}
+                        >
+                          {unit.titleAz}
+                        </h2>
+                      </div>
+
+                      <button
+                        type="button"
+                        id={`grammar-tip-unit-${unit.number}-btn`}
+                        onClick={() => {
+                          playTapSfx(soundEnabled);
+                          setActiveTip({
+                            tip: unit.grammarTip,
+                            unitNumber: unit.number,
+                          });
+                        }}
                         style={{
-                          display: "flex",
-                          alignItems: "flex-start",
-                          justifyContent: "space-between",
-                          gap: 10,
-                          width: "100%",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: 6,
+                          padding: "8px 12px",
+                          borderRadius: 11,
+                          border: "1.5px solid rgba(255,255,255,0.48)",
+                          backgroundColor: "rgba(255,255,255,0.16)",
+                          color: "#ffffff",
+                          fontSize: "0.8rem",
+                          fontWeight: 800,
+                          cursor: "pointer",
+                          flexShrink: 0,
                         }}
                       >
-                        <div style={{ flex: 1 }}>
-                          <div
-                            style={{
-                              display: "flex",
-                              alignItems: "center",
-                              gap: 7,
-                              flexWrap: "wrap",
-                            }}
-                          >
-                            <span
-                              style={{
-                                fontSize: "0.75rem",
-                                fontWeight: 900,
-                                color: isCurrent
-                                  ? "var(--brand-600)"
-                                  : lesson.isReview
-                                  ? "var(--saffron-600)"
-                                  : "var(--ink-muted)",
-                                textTransform: "uppercase",
-                                letterSpacing: "0.03em",
-                              }}
-                            >
-                              {lesson.isReview
-                                ? `Bölmə Sınağı • ${displayNumber}`
-                                : `Dərs ${displayNumber}`}
-                            </span>
+                        <BookOpen size={15} />
+                        Qrammatika İpucu
+                      </button>
+                    </div>
 
-                            {record && (
-                              <span
-                                style={{
-                                  fontSize: "0.72rem",
-                                  fontWeight: 800,
-                                  padding: "1px 7px",
-                                  borderRadius: 999,
-                                  backgroundColor: "var(--saffron-100)",
-                                  color: "var(--saffron-600)",
-                                }}
-                              >
-                                ✓ {record.bestAccuracy}%
-                              </span>
+                    <p style={{ fontSize: "0.86rem", fontWeight: 600, opacity: 0.94 }}>
+                      {unit.descriptionAz}
+                    </p>
+                  </div>
+
+                  {/* Vertical Connected Journey Timeline */}
+                  <div className="journey-timeline">
+                    {unit.lessons.map((lesson) => {
+                      const record = completedLessons[lesson.id];
+                      const isCompleted = Boolean(record);
+                      const unlocked = isLessonUnlocked(
+                        lesson.id,
+                        completedIds,
+                        unlockedUnit
+                      );
+                      const isCurrent = lesson.id === nextActiveLessonId;
+                      const displayNumber = lesson.id.replace("-", ".");
+
+                      return (
+                        <div key={lesson.id} className="journey-row">
+                          {/* Spine Milestone Marker */}
+                          <div
+                            className={`journey-marker ${
+                              isCompleted
+                                ? "completed"
+                                : isCurrent
+                                ? "current"
+                                : unlocked
+                                ? `unlocked ${unit.theme}`
+                                : ""
+                            }`}
+                            aria-hidden="true"
+                          >
+                            {isCompleted ? (
+                              <Check size={20} strokeWidth={3} />
+                            ) : !unlocked ? (
+                              <Lock size={17} />
+                            ) : lesson.isReview ? (
+                              <Award size={20} />
+                            ) : (
+                              displayNumber
                             )}
                           </div>
 
-                          <div
-                            style={{
-                              fontSize: "1.04rem",
-                              fontWeight: 900,
-                              color: "var(--ink-primary)",
-                              marginTop: 2,
+                          {/* Structured Lesson Card */}
+                          <button
+                            type="button"
+                            id={`lesson-node-${lesson.id}`}
+                            disabled={!unlocked}
+                            onClick={() => {
+                              playTapSfx(soundEnabled);
+                              router.push(`/lesson/${lesson.id}`);
                             }}
+                            className={`journey-card ${
+                              isCurrent
+                                ? "active-card"
+                                : lesson.isReview && unlocked
+                                ? "checkpoint-card"
+                                : ""
+                            }`}
                           >
-                            {lesson.titleAz}
-                          </div>
+                            <div
+                              style={{
+                                display: "flex",
+                                alignItems: "flex-start",
+                                justifyContent: "space-between",
+                                gap: 10,
+                                width: "100%",
+                              }}
+                            >
+                              <div style={{ flex: 1 }}>
+                                <div
+                                  style={{
+                                    display: "flex",
+                                    alignItems: "center",
+                                    gap: 7,
+                                    flexWrap: "wrap",
+                                  }}
+                                >
+                                  <span
+                                    style={{
+                                      fontSize: "0.75rem",
+                                      fontWeight: 900,
+                                      color: isCurrent
+                                        ? "var(--brand-600)"
+                                        : lesson.isReview
+                                        ? "var(--saffron-600)"
+                                        : "var(--ink-muted)",
+                                      textTransform: "uppercase",
+                                      letterSpacing: "0.03em",
+                                    }}
+                                  >
+                                    {lesson.isReview
+                                      ? `Bölmə Sınağı • ${displayNumber}`
+                                      : `Dərs ${displayNumber}`}
+                                  </span>
 
-                          <div
-                            style={{
-                              fontSize: "0.82rem",
-                              fontWeight: 600,
-                              color: "var(--ink-secondary)",
-                              marginTop: 2,
-                            }}
-                          >
-                            {lesson.subtitleAz}
-                          </div>
+                                  {record && (
+                                    <span
+                                      style={{
+                                        fontSize: "0.72rem",
+                                        fontWeight: 800,
+                                        padding: "1px 7px",
+                                        borderRadius: 999,
+                                        backgroundColor: "var(--saffron-100)",
+                                        color: "var(--saffron-600)",
+                                      }}
+                                    >
+                                      ✓ {record.bestAccuracy}%
+                                    </span>
+                                  )}
+                                </div>
+
+                                <div
+                                  style={{
+                                    fontSize: "1.04rem",
+                                    fontWeight: 900,
+                                    color: "var(--ink-primary)",
+                                    marginTop: 2,
+                                  }}
+                                >
+                                  {lesson.titleAz}
+                                </div>
+
+                                <div
+                                  style={{
+                                    fontSize: "0.82rem",
+                                    fontWeight: 600,
+                                    color: "var(--ink-secondary)",
+                                    marginTop: 2,
+                                  }}
+                                >
+                                  {lesson.subtitleAz}
+                                </div>
+                              </div>
+
+                              {isCurrent ? (
+                                <BulbulMascot pose="idle" size={58} />
+                              ) : (
+                                <div
+                                  style={{
+                                    display: "inline-flex",
+                                    alignItems: "center",
+                                    gap: 4,
+                                    fontSize: "0.78rem",
+                                    fontWeight: 800,
+                                    color: unlocked
+                                      ? "var(--brand-600)"
+                                      : "var(--ink-muted)",
+                                    flexShrink: 0,
+                                    marginTop: 2,
+                                  }}
+                                >
+                                  <span>+{lesson.xpReward} XP</span>
+                                  {unlocked && <ChevronRight size={16} />}
+                                </div>
+                              )}
+                            </div>
+
+                            {isCurrent && (
+                              <div
+                                style={{
+                                  marginTop: 4,
+                                  padding: "9px 14px",
+                                  borderRadius: 10,
+                                  backgroundColor: "var(--brand-500)",
+                                  color: "#ffffff",
+                                  fontSize: "0.88rem",
+                                  fontWeight: 800,
+                                  display: "inline-flex",
+                                  alignItems: "center",
+                                  justifyContent: "space-between",
+                                  width: "100%",
+                                }}
+                              >
+                                <span>Dərsə başla (+{lesson.xpReward} XP)</span>
+                                <ArrowRight size={17} />
+                              </div>
+                            )}
+                          </button>
                         </div>
-
-                        {isCurrent ? (
-                          <BulbulMascot pose="idle" size={58} />
-                        ) : (
-                          <div
-                            style={{
-                              display: "inline-flex",
-                              alignItems: "center",
-                              gap: 4,
-                              fontSize: "0.78rem",
-                              fontWeight: 800,
-                              color: unlocked
-                                ? "var(--brand-600)"
-                                : "var(--ink-muted)",
-                              flexShrink: 0,
-                              marginTop: 2,
-                            }}
-                          >
-                            <span>+{lesson.xpReward} XP</span>
-                            {unlocked && <ChevronRight size={16} />}
-                          </div>
-                        )}
-                      </div>
-
-                      {isCurrent && (
-                        <div
-                          style={{
-                            marginTop: 4,
-                            padding: "9px 14px",
-                            borderRadius: 10,
-                            backgroundColor: "var(--brand-500)",
-                            color: "#ffffff",
-                            fontSize: "0.88rem",
-                            fontWeight: 800,
-                            display: "inline-flex",
-                            alignItems: "center",
-                            justifyContent: "space-between",
-                            width: "100%",
-                          }}
-                        >
-                          <span>Dərsə başla (+{lesson.xpReward} XP)</span>
-                          <ArrowRight size={17} />
-                        </div>
-                      )}
-                    </button>
+                      );
+                    })}
                   </div>
-                );
-              })}
+                </section>
+              ))}
             </div>
-          </section>
-        ))}
+          );
+        })}
       </main>
 
       <BottomNav />

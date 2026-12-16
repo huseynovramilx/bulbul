@@ -5,10 +5,13 @@ import { useRouter } from "next/navigation";
 import { ArrowRight, Check, Volume2, X } from "lucide-react";
 import {
   getUnitByNumber,
-  MAX_UNIT_NUMBER,
   PLACEMENT_TEST,
 } from "@/lib/curriculum";
 import { compareLevelTransition, computeLearnerLevel } from "@/lib/levels";
+import {
+  computePlacementOutcome,
+  type PlacementAnswerRecord,
+} from "@/lib/placement";
 import {
   playCorrectSfx,
   playEnglishAudio,
@@ -20,28 +23,6 @@ import { useLearnerStore } from "@/lib/store";
 import { trackEvent } from "@/lib/analytics";
 import { BulbulMascot } from "@/components/BulbulMascot";
 import { LevelProgressCard } from "@/components/LevelProgressCard";
-
-function computePlacementOutcome(
-  correctCount: number,
-  totalQuestions: number
-): { unlockedUnit: number; bonusXp: number } {
-  const ratio = totalQuestions > 0 ? correctCount / totalQuestions : 0;
-  // Map accuracy cleanly onto [1, MAX_UNIT_NUMBER]: e.g. for 12 questions & 6 units:
-  // 0-2 -> U1, 3-4 -> U2, 5-6 -> U3, 7-8 -> U4, 9-10 -> U5, 11-12 -> U6
-  const bucket = Math.min(
-    MAX_UNIT_NUMBER,
-    Math.max(1, Math.floor((correctCount + 1) / 2))
-  );
-  const unlockedUnit =
-    totalQuestions === MAX_UNIT_NUMBER * 2
-      ? bucket
-      : Math.min(
-          MAX_UNIT_NUMBER,
-          Math.max(1, Math.round(ratio * (MAX_UNIT_NUMBER - 1)) + 1)
-        );
-  const bonusXp = Math.min(45, 10 + unlockedUnit * 5 + (unlockedUnit === MAX_UNIT_NUMBER ? 5 : 0));
-  return { unlockedUnit, bonusXp };
-}
 
 export default function PlacementPage() {
   const router = useRouter();
@@ -58,27 +39,42 @@ export default function PlacementPage() {
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
   const [checked, setChecked] = useState(false);
-  const [correctCount, setCorrectCount] = useState(0);
+  const [answersByIndex, setAnswersByIndex] = useState<
+    Record<number, PlacementAnswerRecord>
+  >({});
   const [finishedResult, setFinishedResult] = useState<{
     unit: number;
     rewarded: boolean;
     earnedXp: number;
+    a1Correct: number;
+    a1Total: number;
+    a2Correct: number;
+    a2Total: number;
     preCompletedIds: string[];
     preUnlockedUnit: number;
   } | null>(null);
 
   const q = questions[index];
+  const correctCount = Object.values(answersByIndex).filter(
+    (a) => a.isCorrect
+  ).length;
 
   const handleVerify = () => {
     if (!selected || checked) return;
     const isRight = selected === q.correctAnswer;
     if (isRight) {
       playCorrectSfx(soundEnabled);
-      setCorrectCount((c) => c + 1);
       if (q.audioText) playEnglishAudio(q.audioText);
     } else {
       playMistakeSfx(soundEnabled);
     }
+    setAnswersByIndex((prev) => ({
+      ...prev,
+      [index]: {
+        difficultyUnit: q.difficultyUnit,
+        isCorrect: isRight,
+      },
+    }));
     setChecked(true);
   };
 
@@ -94,26 +90,39 @@ export default function PlacementPage() {
     const preCompletedIds = Object.keys(preState.completedLessons);
     const preUnlockedUnit = preState.unlockedUnit;
 
-    const { unlockedUnit: unlocked, bonusXp } = computePlacementOutcome(
-      correctCount,
-      questions.length
-    );
+    const finalRecords = questions.map((item, idx) => {
+      const recorded = answersByIndex[idx];
+      if (recorded) return recorded;
+      return {
+        difficultyUnit: item.difficultyUnit,
+        isCorrect: idx === index ? selected === item.correctAnswer : false,
+      };
+    });
+
+    const outcome = computePlacementOutcome(finalRecords);
+    const totalCorrect = outcome.a1Correct + outcome.a2Correct;
     const rewardRes = completePlacementCheck({
-      unlockedUnit: unlocked,
-      bonusXp,
-      accuracy: Math.round((correctCount / questions.length) * 100),
+      unlockedUnit: outcome.unlockedUnit,
+      bonusXp: outcome.bonusXp,
+      accuracy: Math.round((totalCorrect / questions.length) * 100),
     });
 
     playFanfareSfx(soundEnabled);
     trackEvent("placement_completed", {
-      correctCount,
-      unlockedUnit: unlocked,
+      correctCount: totalCorrect,
+      unlockedUnit: outcome.unlockedUnit,
+      a1Correct: outcome.a1Correct,
+      a2Correct: outcome.a2Correct,
       rewarded: rewardRes.rewarded,
     });
     setFinishedResult({
-      unit: unlocked,
+      unit: outcome.unlockedUnit,
       rewarded: rewardRes.rewarded,
       earnedXp: rewardRes.earnedXp,
+      a1Correct: outcome.a1Correct,
+      a1Total: outcome.a1Total,
+      a2Correct: outcome.a2Correct,
+      a2Total: outcome.a2Total,
       preCompletedIds,
       preUnlockedUnit,
     });
@@ -121,6 +130,7 @@ export default function PlacementPage() {
 
   if (finishedResult) {
     const targetUnit = getUnitByNumber(finishedResult.unit);
+    const unitCefr = targetUnit?.cefrLevel ?? (finishedResult.unit <= 8 ? "A1" : "A2");
     const unitName = targetUnit
       ? `Bölmə ${targetUnit.number} — ${targetUnit.titleAz}`
       : `Bölmə ${finishedResult.unit}`;
@@ -157,18 +167,34 @@ export default function PlacementPage() {
           }}
         >
           <BulbulMascot pose="celebrating" size={142} />
-          <span
-            style={{
-              padding: "5px 14px",
-              borderRadius: 999,
-              backgroundColor: "var(--brand-100)",
-              color: "var(--brand-600)",
-              fontWeight: 900,
-              fontSize: "0.85rem",
-            }}
-          >
-            Nəticə: {correctCount} / {questions.length} doğru
-          </span>
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", justifyContent: "center" }}>
+            <span
+              style={{
+                padding: "5px 14px",
+                borderRadius: 999,
+                backgroundColor: "var(--brand-100)",
+                color: "var(--brand-600)",
+                fontWeight: 900,
+                fontSize: "0.85rem",
+              }}
+            >
+              Nəticə: {correctCount} / {questions.length} doğru
+            </span>
+            <span
+              style={{
+                padding: "5px 14px",
+                borderRadius: 999,
+                backgroundColor:
+                  unitCefr === "A2" ? "var(--saffron-100)" : "var(--bg-subtle)",
+                color:
+                  unitCefr === "A2" ? "var(--saffron-600)" : "var(--ink-secondary)",
+                fontWeight: 900,
+                fontSize: "0.85rem",
+              }}
+            >
+              CEFR {unitCefr}
+            </span>
+          </div>
 
           <h1 style={{ fontSize: "1.6rem", fontWeight: 900, lineHeight: 1.2 }}>
             Sənin üçün açıldı: {unitName}!
@@ -177,7 +203,7 @@ export default function PlacementPage() {
           <p style={{ color: "var(--ink-secondary)", fontWeight: 600 }}>
             {finishedResult.unit === 1
               ? "Ən möhkəm təməldən — Dərs 1.1-dən başlayaraq addım-addım irəliləyək!"
-              : `Əvvəlki bölmələr də açıqdır! İstəsən birbaşa Bölmə ${finishedResult.unit}-dən başlaya bilərsən.`}
+              : `A1: ${finishedResult.a1Correct}/${finishedResult.a1Total} • A2: ${finishedResult.a2Correct}/${finishedResult.a2Total}. Əvvəlki bölmələr də açıqdır — istəsən birbaşa Bölmə ${finishedResult.unit}-dən başla!`}
           </p>
 
           <LevelProgressCard
@@ -308,11 +334,12 @@ export default function PlacementPage() {
               style={{
                 fontSize: "0.75rem",
                 fontWeight: 900,
-                color: "var(--brand-500)",
+                color: q.difficultyUnit <= 8 ? "var(--brand-500)" : "var(--saffron-600)",
                 textTransform: "uppercase",
               }}
             >
-              Səviyyə Yoxlaması • Bölmə {q.difficultyUnit}
+              Səviyyə Yoxlaması • CEFR {q.difficultyUnit <= 8 ? "A1" : "A2"} • Bölmə{" "}
+              {q.difficultyUnit}
             </div>
             <h1
               style={{ fontSize: "1.18rem", fontWeight: 900, lineHeight: 1.3 }}

@@ -78,7 +78,7 @@ function validateOAndOnunDisambiguation(ex: Exercise, lessonId: string): void {
 
   const combinedContext = `${ex.prompt} ${ex.contextHintAz ?? ""}`;
   const hasDisambiguation =
-    /(kişi|qadın|əşya|heyvan|uzaq|murad|leyla|kamran|nigar|yumurta|alma|kitab|pişik|otel|avtobus|bilet)/i.test(
+    /(kişi|qadın|əşya|heyvan|uzaq|murad|leyla|kamran|nigar|yumurta|alma|kitab|pişik|otel|avtobus|bilet|geyim|paltar|köynək|gödəkçə|ayaqqabı|dərman|kompüter|məktub|uçuş|muzey|hekayə|film|iş|ofis|şirkət|yemək|şorba)/i.test(
       combinedContext
     );
 

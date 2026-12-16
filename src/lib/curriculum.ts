@@ -8,7 +8,17 @@ import unit5Raw from "@content/units/unit-05.json";
 import unit6Raw from "@content/units/unit-06.json";
 import unit7Raw from "@content/units/unit-07.json";
 import unit8Raw from "@content/units/unit-08.json";
+import unit9Raw from "@content/units/unit-09.json";
+import unit10Raw from "@content/units/unit-10.json";
+import unit11Raw from "@content/units/unit-11.json";
+import unit12Raw from "@content/units/unit-12.json";
+import unit13Raw from "@content/units/unit-13.json";
+import unit14Raw from "@content/units/unit-14.json";
+import unit15Raw from "@content/units/unit-15.json";
+import unit16Raw from "@content/units/unit-16.json";
 import {
+  CEFR_LEVEL_VALUES,
+  type CefrLevel,
   type Exercise,
   type Lesson,
   type Lexeme,
@@ -34,6 +44,14 @@ export const UNITS: Unit[] = [
   UnitSchema.parse(unit6Raw),
   UnitSchema.parse(unit7Raw),
   UnitSchema.parse(unit8Raw),
+  UnitSchema.parse(unit9Raw),
+  UnitSchema.parse(unit10Raw),
+  UnitSchema.parse(unit11Raw),
+  UnitSchema.parse(unit12Raw),
+  UnitSchema.parse(unit13Raw),
+  UnitSchema.parse(unit14Raw),
+  UnitSchema.parse(unit15Raw),
+  UnitSchema.parse(unit16Raw),
 ];
 
 export const MAX_UNIT_NUMBER: number = UNITS.length;
@@ -42,6 +60,47 @@ export const PLACEMENT_TEST: PlacementTest =
   PlacementTestSchema.parse(placementRaw);
 
 export const ALL_LESSONS: Lesson[] = UNITS.flatMap((u) => u.lessons);
+
+export interface CefrTierGroup {
+  cefrLevel: CefrLevel;
+  nameAz: string;
+  ieltsRangeAz: string;
+  units: Unit[];
+  firstUnitNumber: number;
+  lastUnitNumber: number;
+  totalLessons: number;
+}
+
+const CEFR_TIER_META: Record<
+  CefrLevel,
+  { nameAz: string; ieltsRangeAz: string }
+> = {
+  A1: { nameAz: "Başlanğıc", ieltsRangeAz: "IELTS 1.0 → 3.0" },
+  A2: { nameAz: "Təməl", ieltsRangeAz: "IELTS 3.0 → 4.0" },
+  B1: { nameAz: "Orta", ieltsRangeAz: "IELTS 4.0 → 5.5" },
+  B2: { nameAz: "Yuxarı Orta", ieltsRangeAz: "IELTS 5.5 → 7.0" },
+  C1: { nameAz: "İrəli", ieltsRangeAz: "IELTS 7.0 → 8.5" },
+  C2: { nameAz: "Sərbəst", ieltsRangeAz: "IELTS 8.5 → 9.0" },
+};
+
+export const CEFR_TIER_GROUPS: CefrTierGroup[] = CEFR_LEVEL_VALUES.flatMap(
+  (cefrLevel) => {
+    const tierUnits = UNITS.filter((u) => u.cefrLevel === cefrLevel);
+    if (tierUnits.length === 0) return [];
+    const meta = CEFR_TIER_META[cefrLevel];
+    return [
+      {
+        cefrLevel,
+        nameAz: meta.nameAz,
+        ieltsRangeAz: meta.ieltsRangeAz,
+        units: tierUnits,
+        firstUnitNumber: tierUnits[0].number,
+        lastUnitNumber: tierUnits[tierUnits.length - 1].number,
+        totalLessons: tierUnits.reduce((sum, u) => sum + u.lessons.length, 0),
+      },
+    ];
+  }
+);
 
 export function getUnitByNumber(unitNumber: number): Unit | undefined {
   return UNITS.find((unit) => unit.number === unitNumber);

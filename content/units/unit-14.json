@@ -1,0 +1,981 @@
+{
+  "id": "unit-14",
+  "number": 14,
+  "cefrLevel": "A2",
+  "titleAz": "İş, Təhsil və Rəqəmsal Dünya",
+  "titleEn": "Work, Study & Digital Life",
+  "descriptionAz": "Ofis və texnologiya sözləri, «need / plan / decide / hope / learn + to V», «enjoy / finish / stop + V-ing» və «Could you...?» xahişləri.",
+  "theme": "copper",
+  "grammarTip": {
+    "titleAz": "Bölmə 14 Qrammatika İpucu: İş, Rəqəmsal Sözönüləri və «to V» vs «V-ing»",
+    "summaryAz": "Ofis və texnologiya lüğətini, «job / work» fərqini, «to + fel» ilə «-ing» qəliblərinin ayrımını və «Could you...?» xahişlərini öyrənək!",
+    "sections": [
+      {
+        "headingAz": "1. «job» (sayılan) vs «work» (sayılmayan) və «on the internet / on the screen»",
+        "explanationAz": "İngiliscədə «job» konkret vəzifə / iş yeridir və sayılır («a good job, two jobs»). «work» isə ümumi əmək / iş prosesidir və SAYILMIR — heç vaxt «a work» və ya «works» (bu mənada) deyilmir! Rəqəmsal məkanlarda «in» əvəzinə «on» işlənir:",
+        "contrastPairs": [
+          {
+            "az": "Murad yeni iş tapdı. / Bu gün çox işim var.",
+            "en": "Murad found a new job. / I have much work today.",
+            "audioText": "Murad found a new job. I have much work today.",
+            "wrongEn": "Murad found a new work.",
+            "noteAz": "«a new job» doğrudur; sayılmayan «work» qarşısında «a / an» işlənmir!"
+          },
+          {
+            "az": "Bu saytı internetdə tapdım. / Mesaj ekrandadır.",
+            "en": "I found this website on the internet. / The message is on the screen.",
+            "audioText": "I found this website on the internet. The message is on the screen.",
+            "wrongEn": "I found this website in the internet.",
+            "noteAz": "«on the internet», «on a website», «on the screen», «on my laptop» həmişə «on» sözönü ilə deyilir!"
+          }
+        ]
+      },
+      {
+        "headingAz": "2. «-maq / -mək» ayrımı: «need / plan / decide / hope / learn + to V» vs «enjoy / finish / stop + V-ing»",
+        "explanationAz": "Azərbaycancada «oxumaq / işləmək» kimi eyni məsdər forması ingiliscədə iki qrupa bölünür. Bəzi fellər «to + V» (məsdər), bəziləri isə mütləq «V-ing» (cerund) tələb edir:",
+        "contrastPairs": [
+          {
+            "az": "Bu gün işləməliyəm (ehtiyacım var). / İngiliscə öyrənməyə qərar verdik.",
+            "en": "I need to work today. / We decided to learn English.",
+            "audioText": "I need to work today. We decided to learn English.",
+            "wrongEn": "I need working today.",
+            "noteAz": "«need, plan, decide, hope, learn, want» fellərindən sonra «to + fel» gəlir!"
+          },
+          {
+            "az": "Burada işləməkdən zövq alıram. / Kitabı oxumağı bitirdik.",
+            "en": "I enjoy working here. / We finished reading the book.",
+            "audioText": "I enjoy working here. We finished reading the book.",
+            "wrongEn": "I enjoy to work here. / We finished to read the book.",
+            "noteAz": "«enjoy, finish, stop» (bir işi tərgitmək / dayandırmaq) fellərindən sonra «to» YOX, «-ing» gəlir!"
+          }
+        ]
+      },
+      {
+        "headingAz": "3. Nəzakətli Xahişlər: «Could you...?»",
+        "explanationAz": "İşdə və gündəlik ünsiyyətdə kimdənsə nəzakətlə bir şey xahiş edərkən «Could you + sadə fel...?» qəlibindən istifadə edirik. «Could you»dan sonra «to» əlavə olunmur:",
+        "contrastPairs": [
+          {
+            "az": "Zəhmət olmasa, mənə mesaj göndərə bilərsinizmi?",
+            "en": "Could you send me a message, please?",
+            "audioText": "Could you send me a message, please?",
+            "wrongEn": "Could you to send me a message, please?",
+            "noteAz": "«Could you» birbaşa sadə fellə («send, check, help, open») işlənir."
+          },
+          {
+            "az": "E-poçtumu yoxlaya bilərsinizmi?",
+            "en": "Could you check my email?",
+            "audioText": "Could you check my email?",
+            "noteAz": "«Can you...?» ifadəsindən daha nəzakətli və peşəkar səslənir!"
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz tələləri: «busy» («Bİ-zi») sözündə «u» hərfi «i» kimi oxunur! «colleague» («KO-li:q») sözündə sondakı «ue» oxunmur! «could» («kud») sözündə «l» hərfi səssizdir!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "14-1",
+      "unitId": "unit-14",
+      "order": 1,
+      "titleAz": "Ofis və Karyera",
+      "titleEn": "Office, Colleagues & Career",
+      "subtitleAz": "«job, company, office, manager, colleague, meeting, salary, career»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u14-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_job", "lex_company"],
+          "wordEn": "job / company",
+          "audioText": "job, company",
+          "icon": "briefcase",
+          "phoneticHintAz": "«cob» (iş / vəzifə — sayılan isim!) | «KAM-pa-ni» (şirkət)",
+          "promptAz": "«job» və «company» sözlərinin mənası nədir?",
+          "options": [
+            "iş (vəzifə) və şirkət",
+            "ofis və iclas",
+            "maaş və karyera",
+            "kompüter və ekran"
+          ],
+          "correctAnswer": "iş (vəzifə) və şirkət",
+          "explanationAz": "«job» sayılan isimdir («a new job»), «work» isə sayılmır! «company» — şirkət."
+        },
+        {
+          "id": "u14-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_office", "lex_meeting"],
+          "wordEn": "office / meeting",
+          "audioText": "office, meeting",
+          "icon": "building",
+          "phoneticHintAz": "«O-fis» (ofis — «at the office») | «Mİ:-tinq» (iclas / görüş)",
+          "promptAz": "«office» və «meeting» sözləri nə deməkdir?",
+          "options": [
+            "ofis və iclas (görüş)",
+            "şirkət və maaş",
+            "menecer və həmkar",
+            "layihə və şifrə"
+          ],
+          "correctAnswer": "ofis və iclas (görüş)",
+          "explanationAz": "«at the office» = ofisdə, «have a meeting» = iclas keçirmək."
+        },
+        {
+          "id": "u14-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_manager", "lex_salary"],
+          "wordEn": "manager / salary",
+          "audioText": "manager, salary",
+          "icon": "wallet",
+          "phoneticHintAz": "«MƏ-ni-cır» (menecer / müdir) | «SƏ-la-ri» (maaş — ilk saitlər bizim «ə»dir)",
+          "promptAz": "«manager» və «salary» sözlərinin tərcüməsi nədir?",
+          "options": [
+            "menecer (müdir) və maaş",
+            "həmkar və şirkət",
+            "tələbə və müəllim",
+            "karyera və layihə"
+          ],
+          "correctAnswer": "menecer (müdir) və maaş",
+          "explanationAz": "«manager» — menecer / müdir, «salary» — əməkhaqqı / maaş."
+        },
+        {
+          "id": "u14-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_colleague"],
+          "wordEn": "colleague",
+          "audioText": "colleague",
+          "icon": "users",
+          "phoneticHintAz": "«KO-li:q» — sondakı «ue» oxunmur!",
+          "promptAz": "«colleague» sözünün mənası nədir?",
+          "options": [
+            "həmkar / iş yoldaşı",
+            "menecer / müdir",
+            "şirkət",
+            "iclas"
+          ],
+          "correctAnswer": "həmkar / iş yoldaşı",
+          "explanationAz": "«colleague» — həmkar / iş yoldaşı («my colleagues» = həmkarlarım). Sonda «ue» səssizdir!"
+        },
+        {
+          "id": "u14-l1-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_career"],
+          "wordEn": "career",
+          "audioText": "career",
+          "icon": "trophy",
+          "phoneticHintAz": "«ka-RİR» — vurğu ikinci hecadadır",
+          "promptAz": "«career» sözü nə deməkdir?",
+          "options": [
+            "karyera / peşə yolu",
+            "maaş",
+            "layihə",
+            "ofis"
+          ],
+          "correctAnswer": "karyera / peşə yolu",
+          "explanationAz": "«career» — karyera / peşəkar yüksəliş yolu."
+        },
+        {
+          "id": "u14-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_has", "lex_a", "lex_new", "lex_job"],
+          "promptAz": "Sayılan isim qaydasına diqqət edin: «Muradın yeni işi var.»",
+          "translationAz": "Muradın yeni işi var.",
+          "sentenceBefore": "Murad has a new",
+          "sentenceAfter": ".",
+          "audioText": "Murad has a new job.",
+          "options": ["job", "work", "office"],
+          "correctAnswer": "job",
+          "explanationAz": "«a new» artiklı olduğu üçün sayılan «job» seçilir (sayılmayan «work» artiklsız işlənir)."
+        },
+        {
+          "id": "u14-l1-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_she", "lex_want", "lex_a", "lex_good", "lex_career", "lex_in", "lex_london"],
+          "promptAz": "Boşluğu doldurun: «O (qadın) Londonda yaxşı karyera istəyir.»",
+          "translationAz": "O (qadın) Londonda yaxşı karyera istəyir.",
+          "sentenceBefore": "She wants a good",
+          "sentenceAfter": "in London.",
+          "audioText": "She wants a good career in London.",
+          "options": ["career", "meeting", "office"],
+          "correctAnswer": "career",
+          "explanationAz": "«a good career» — yaxşı karyera / peşə yolu."
+        },
+        {
+          "id": "u14-l1-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_my", "lex_manager", "lex_is", "lex_at", "lex_the", "lex_office"],
+          "prompt": "Mənim menecerim ofisdədir.",
+          "audioText": "My manager is at the office.",
+          "correctSentence": "My manager is at the office",
+          "tiles": ["My", "manager", "is", "at", "the", "office", "company", "are"],
+          "explanationAz": "«My manager is at the office.» — ofisdə olmaq üçün «at the office» işlənir."
+        },
+        {
+          "id": "u14-l1-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_my", "lex_colleague", "lex_are", "lex_in", "lex_a", "lex_meeting"],
+          "prompt": "Həmkarlarım iclasdadırlar.",
+          "audioText": "My colleagues are in a meeting.",
+          "correctSentence": "My colleagues are in a meeting",
+          "tiles": ["My", "colleagues", "are", "in", "a", "meeting", "is", "office"],
+          "explanationAz": "«My colleagues are in a meeting.» — iclasda olmaq üçün «in a meeting» deyilir."
+        },
+        {
+          "id": "u14-l1-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_the", "lex_new", "lex_job", "lex_has", "lex_a", "lex_good", "lex_salary"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "The new job has a good salary.",
+          "meaningAz": "Yeni işin yaxşı maaşı var.",
+          "correctSentence": "The new job has a good salary",
+          "tiles": ["The", "new", "job", "has", "a", "good", "salary", "have", "career"],
+          "explanationAz": "«The new job has a good salary.» — «Yeni işin yaxşı maaşı var.»"
+        },
+        {
+          "id": "u14-l1-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_company", "lex_manager", "lex_colleague", "lex_salary", "lex_career"],
+          "promptAz": "İş və ofis sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "şirkət", "en": "company", "audioText": "company", "lexemeId": "lex_company" },
+            { "id": "p2", "az": "menecer / müdir", "en": "manager", "audioText": "manager", "lexemeId": "lex_manager" },
+            { "id": "p3", "az": "həmkar", "en": "colleague", "audioText": "colleague", "lexemeId": "lex_colleague" },
+            { "id": "p4", "az": "maaş", "en": "salary", "audioText": "salary", "lexemeId": "lex_salary" },
+            { "id": "p5", "az": "karyera", "en": "career", "audioText": "career", "lexemeId": "lex_career" }
+          ],
+          "explanationAz": "Əla! Ofis və karyera lüğətini tam mənimsədiniz."
+        },
+        {
+          "id": "u14-l1-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_work", "lex_for", "lex_a", "lex_big", "lex_company"],
+          "prompt": "O, böyük bir şirkətdə işləyir.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "She works for a big company.",
+          "correctAnswer": "She works for a big company",
+          "acceptedAnswers": ["She works in a big company"],
+          "explanationAz": "«She works for a big company.» — bir şirkətdə işləmək üçün «work for a company» çox təbii ifadədir!"
+        }
+      ]
+    },
+    {
+      "id": "14-2",
+      "unitId": "unit-14",
+      "order": 2,
+      "titleAz": "Rəqəmsal Dünya",
+      "titleEn": "Digital Life & Prepositions",
+      "subtitleAz": "«computer, laptop, internet, email, message, website, password, screen» və «on»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u14-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_computer", "lex_screen"],
+          "wordEn": "computer / screen",
+          "audioText": "computer, screen",
+          "icon": "laptop",
+          "phoneticHintAz": "«kım-PYU:-tır» (kompüter) | «skri:n» (ekran — «on the screen»)",
+          "promptAz": "«computer» və «screen» sözlərinin mənası nədir?",
+          "options": [
+            "kompüter və ekran",
+            "telefon və açar",
+            "noutbuk və şifrə",
+            "mesaj və e-poçt"
+          ],
+          "correctAnswer": "kompüter və ekran",
+          "explanationAz": "«computer» — kompüter, «screen» — ekran («on the screen» = ekranda)."
+        },
+        {
+          "id": "u14-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_laptop"],
+          "wordEn": "laptop",
+          "audioText": "laptop",
+          "icon": "laptop",
+          "phoneticHintAz": "«LƏP-top» — ilk sait bizim «ə» səsidir!",
+          "promptAz": "«laptop» nə deməkdir?",
+          "options": [
+            "noutbuk / dizüstü kompüter",
+            "masaüstü telefon",
+            "veb-sayt",
+            "ofis masası"
+          ],
+          "correctAnswer": "noutbuk / dizüstü kompüter",
+          "explanationAz": "«laptop» — noutbuk («work on my laptop» = noutbukumda işləmək)."
+        },
+        {
+          "id": "u14-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_internet", "lex_website"],
+          "wordEn": "internet / website",
+          "audioText": "on the internet, website",
+          "icon": "wifi",
+          "phoneticHintAz": "«İN-tır-net» (internet — «on the internet»!) | «WEB-sayt» (veb-sayt)",
+          "promptAz": "«internet» və «website» sözlərinin tərcüməsi nədir?",
+          "options": [
+            "internet və veb-sayt",
+            "e-poçt və mesaj",
+            "şifrə və ekran",
+            "şirkət və layihə"
+          ],
+          "correctAnswer": "internet və veb-sayt",
+          "explanationAz": "Yadda saxlayın: «internetdə» və «saytda» üçün «in» yox, «on» işlənir — «on the internet», «on a website»!"
+        },
+        {
+          "id": "u14-l2-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_email", "lex_message"],
+          "wordEn": "email / message",
+          "audioText": "email, message",
+          "icon": "mail",
+          "phoneticHintAz": "«İ:-meyl» (e-poçt) | «ME-sic» (mesaj / ismarıc)",
+          "promptAz": "«email» və «message» sözləri nə deməkdir?",
+          "options": [
+            "e-poçt və mesaj",
+            "şifrə və ekran",
+            "kompüter və noutbuk",
+            "iclas və layihə"
+          ],
+          "correctAnswer": "e-poçt və mesaj",
+          "explanationAz": "«email» — elektron məktub / e-poçt; «message» — qısa mesaj / ismarıc."
+        },
+        {
+          "id": "u14-l2-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_password"],
+          "wordEn": "password",
+          "audioText": "password",
+          "icon": "key",
+          "phoneticHintAz": "«PƏS-wö:rd» — ilk sait bizim «ə»dir",
+          "promptAz": "«password» sözünün mənası nədir?",
+          "options": [
+            "şifrə / parol",
+            "veb-sayt",
+            "e-poçt ünvanı",
+            "ekran"
+          ],
+          "correctAnswer": "şifrə / parol",
+          "explanationAz": "«password» — şifrə / parol («I have forgotten my password»)."
+        },
+        {
+          "id": "u14-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_saw", "lex_this", "lex_website", "lex_on", "lex_the", "lex_internet"],
+          "promptAz": "Rəqəmsal sözönünü seçin: «Bu veb-saytı internetdə gördüm.»",
+          "translationAz": "Bu veb-saytı internetdə gördüm.",
+          "sentenceBefore": "I saw this website",
+          "sentenceAfter": "the internet.",
+          "audioText": "I saw this website on the internet.",
+          "options": ["on", "in", "at"],
+          "correctAnswer": "on",
+          "explanationAz": "«internetdə» ingiliscədə «on the internet» deyilir («in» işlənmir)!"
+        },
+        {
+          "id": "u14-l2-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_my", "lex_message", "lex_is", "lex_on", "lex_the", "lex_screen"],
+          "promptAz": "Sözönünü tamamlayın: «Mesajım ekrandadır.»",
+          "translationAz": "Mənim mesajım ekrandadır.",
+          "sentenceBefore": "My message is",
+          "sentenceAfter": "the screen.",
+          "audioText": "My message is on the screen.",
+          "options": ["on", "in", "to"],
+          "correctAnswer": "on",
+          "explanationAz": "«ekranda» — «on the screen»!"
+        },
+        {
+          "id": "u14-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_am", "lex_work", "lex_on", "lex_my", "lex_laptop", "lex_now"],
+          "prompt": "Mən indi noutbukumda işləyirəm.",
+          "audioText": "I am working on my laptop now.",
+          "correctSentence": "I am working on my laptop now",
+          "tiles": ["I", "am", "working", "on", "my", "laptop", "now", "in", "work"],
+          "explanationAz": "«I am working on my laptop now.» — noutbukda işləmək üçün də «on» işlənir!"
+        },
+        {
+          "id": "u14-l2-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_there", "lex_are", "lex_new", "lex_computer", "lex_in", "lex_this", "lex_office"],
+          "prompt": "Bu ofisdə yeni kompüterlər var.",
+          "audioText": "There are new computers in this office.",
+          "correctSentence": "There are new computers in this office",
+          "tiles": ["There", "are", "new", "computers", "in", "this", "office", "is", "laptop"],
+          "explanationAz": "Cəm isimlə («new computers») «There are» işlənir!"
+        },
+        {
+          "id": "u14-l2-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_i", "lex_have", "lex_forgotten", "lex_my", "lex_email", "lex_password"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "I have forgotten my email password.",
+          "meaningAz": "E-poçt şifrəmi unutmuşam.",
+          "correctSentence": "I have forgotten my email password",
+          "tiles": ["I", "have", "forgotten", "my", "email", "password", "remember", "website"],
+          "explanationAz": "«I have forgotten my email password.» — «E-poçt şifrəmi unutmuşam.»"
+        },
+        {
+          "id": "u14-l2-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_computer", "lex_internet", "lex_website", "lex_password", "lex_screen"],
+          "promptAz": "Texnologiya sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "kompüter", "en": "computer", "audioText": "computer", "lexemeId": "lex_computer" },
+            { "id": "p2", "az": "internet", "en": "internet", "audioText": "internet", "lexemeId": "lex_internet" },
+            { "id": "p3", "az": "veb-sayt", "en": "website", "audioText": "website", "lexemeId": "lex_website" },
+            { "id": "p4", "az": "şifrə / parol", "en": "password", "audioText": "password", "lexemeId": "lex_password" },
+            { "id": "p5", "az": "ekran", "en": "screen", "audioText": "screen", "lexemeId": "lex_screen" }
+          ],
+          "explanationAz": "Əla! Rəqəmsal dünya lüğətini tam öyrəndiniz."
+        },
+        {
+          "id": "u14-l2-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_has", "lex_written", "lex_two", "lex_email", "lex_today"],
+          "prompt": "O bu gün iki e-poçt yazıb.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "She has written two emails today.",
+          "correctAnswer": "She has written two emails today",
+          "explanationAz": "«She has written two emails today.» — «today» açıq vaxt olduğu üçün Present Perfect işlənir!"
+        }
+      ]
+    },
+    {
+      "id": "14-3",
+      "unitId": "unit-14",
+      "order": 3,
+      "titleAz": "Layihələr və Planlar (to + fel)",
+      "titleEn": "Projects & Verbs + to Infinitive",
+      "subtitleAz": "«project, important, busy» və «need / plan / decide / hope + to V»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u14-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_project", "lex_important"],
+          "wordEn": "project / important",
+          "audioText": "an important project",
+          "icon": "target",
+          "phoneticHintAz": "«PRO-cekt» (layihə) | «im-POR-tınt» (vacib / əhəmiyyətli)",
+          "promptAz": "«an important project» ifadəsi nə deməkdir?",
+          "options": [
+            "vacib bir layihə",
+            "məşğul bir gün",
+            "yeni bir şirkət",
+            "böyük bir ekran"
+          ],
+          "correctAnswer": "vacib bir layihə",
+          "explanationAz": "«project» — layihə, «important» — vacib / əhəmiyyətli (saitlə başladığı üçün «an important» deyilir!)."
+        },
+        {
+          "id": "u14-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_busy"],
+          "wordEn": "busy",
+          "audioText": "I am very busy this week.",
+          "icon": "clock",
+          "phoneticHintAz": "«Bİ-zi» — DİQQƏT: «u» hərfi «i» kimi oxunur!",
+          "promptAz": "«I am very busy this week» cümləsi nə deməkdir?",
+          "options": [
+            "Bu həftə çox məşğulam",
+            "Bu həftə çox xoşbəxtəm",
+            "Bu həftə evdəyəm",
+            "Bu həftə işsizəm"
+          ],
+          "correctAnswer": "Bu həftə çox məşğulam",
+          "explanationAz": "«busy» — məşğul (və ya küçə/gün üçün «sıx»)."
+        },
+        {
+          "id": "u14-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_need", "lex_hope"],
+          "wordEn": "need / hope",
+          "audioText": "need, hope",
+          "icon": "sun",
+          "phoneticHintAz": "«ni:d» (ehtiyacı olmaq / lazım olmaq) | «houp» (ümid etmək — ikisi də + to V!)",
+          "promptAz": "«need» və «hope» fellərinin mənası nədir?",
+          "options": [
+            "ehtiyacı olmaq və ümid etmək",
+            "planlaşdırmaq və unutmaq",
+            "zövq almaq və dayanmaq",
+            "yoxlamaq və göndərmək"
+          ],
+          "correctAnswer": "ehtiyacı olmaq və ümid etmək",
+          "explanationAz": "Başqa fellə birləşdikdə ikisi də «to» alır: «I need to work», «I hope to see you»!"
+        },
+        {
+          "id": "u14-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_plan"],
+          "wordEn": "plan",
+          "audioText": "We plan to open a new office.",
+          "icon": "calendar",
+          "phoneticHintAz": "«plən» — bizim «ə» səsi ilə; sonra «to + fel» gəlir!",
+          "promptAz": "«We plan to open a new office» nə deməkdir?",
+          "options": [
+            "Yeni ofis açmağı planlaşdırırıq",
+            "Yeni ofisi bağladıq",
+            "Yeni ofisi unutduq",
+            "Yeni ofisdə işləyirdik"
+          ],
+          "correctAnswer": "Yeni ofis açmağı planlaşdırırıq",
+          "explanationAz": "«plan» — planlaşdırmaq (və ya «plan»). Başqa fellə «plan to + V» kimi işlənir."
+        },
+        {
+          "id": "u14-l3-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_decide"],
+          "wordEn": "decide",
+          "audioText": "decide",
+          "icon": "compass",
+          "phoneticHintAz": "«di-SAYD» — qərar vermək (sonra «to + fel» gəlir!)",
+          "promptAz": "«decide» felinin tərcüməsi nədir?",
+          "options": [
+            "qərar vermək",
+            "zövq almaq",
+            "göndərmək",
+            "xatırlamaq"
+          ],
+          "correctAnswer": "qərar vermək",
+          "explanationAz": "«decide» — qərar vermək («She decided to go», «We plan to decide soon»)."
+        },
+        {
+          "id": "u14-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_need", "lex_to", "lex_read", "lex_this", "lex_book", "lex_today"],
+          "promptAz": "«need»dən sonra düzgün formanı seçin: «Mən bu gün bu kitabı oxumalıyam (ehtiyacım var).»",
+          "translationAz": "Bu gün bu kitabı oxumalıyam.",
+          "sentenceBefore": "I need",
+          "sentenceAfter": "this book today.",
+          "audioText": "I need to read this book today.",
+          "options": ["to read", "reading", "read"],
+          "correctAnswer": "to read",
+          "explanationAz": "«need» felindən sonra məsdər «to + fel» gəlir: «need to read»!"
+        },
+        {
+          "id": "u14-l3-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_we", "lex_plan", "lex_to", "lex_open", "lex_a", "lex_new", "lex_office"],
+          "promptAz": "«plan»dan sonra düzgün formanı seçin: «Biz yeni ofis açmağı planlaşdırırıq.»",
+          "translationAz": "Biz yeni ofis açmağı planlaşdırırıq.",
+          "sentenceBefore": "We plan",
+          "sentenceAfter": "a new office.",
+          "audioText": "We plan to open a new office.",
+          "options": ["to open", "opening", "open"],
+          "correctAnswer": "to open",
+          "explanationAz": "«plan» felindən sonra da «to + fel» işlənir: «plan to open»!"
+        },
+        {
+          "id": "u14-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_am", "lex_very", "lex_busy", "lex_this", "lex_week"],
+          "prompt": "Mən bu həftə çox məşğulam.",
+          "audioText": "I am very busy this week.",
+          "correctSentence": "I am very busy this week",
+          "tiles": ["I", "am", "very", "busy", "this", "week", "important", "are"],
+          "explanationAz": "«I am very busy this week.» — «busy» sözü «Bİ-zi» kimi oxunur!"
+        },
+        {
+          "id": "u14-l3-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_is", "lex_an", "lex_important", "lex_project"],
+          "prompt": "Bu, vacib bir layihədir.",
+          "audioText": "This is an important project.",
+          "correctSentence": "This is an important project",
+          "tiles": ["This", "is", "an", "important", "project", "a", "busy"],
+          "explanationAz": "«important» saitlə başladığı üçün qarşısında «a» yox, «an» işlənir: «an important project»!"
+        },
+        {
+          "id": "u14-l3-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_i", "lex_hope", "lex_to", "lex_see", "lex_you", "lex_tomorrow"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "I hope to see you tomorrow.",
+          "meaningAz": "Ümid edirəm ki, sabah səni görəcəyəm.",
+          "correctSentence": "I hope to see you tomorrow",
+          "tiles": ["I", "hope", "to", "see", "you", "tomorrow", "seeing", "plan"],
+          "explanationAz": "«I hope to see you tomorrow.» — «hope» felindən sonra «to + fel» gəlir!"
+        },
+        {
+          "id": "u14-l3-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_project", "lex_important", "lex_busy", "lex_plan", "lex_decide"],
+          "promptAz": "Sözləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "layihə", "en": "project", "audioText": "project", "lexemeId": "lex_project" },
+            { "id": "p2", "az": "vacib / əhəmiyyətli", "en": "important", "audioText": "important", "lexemeId": "lex_important" },
+            { "id": "p3", "az": "məşğul", "en": "busy", "audioText": "busy", "lexemeId": "lex_busy" },
+            { "id": "p4", "az": "planlaşdırmaq", "en": "plan", "audioText": "plan", "lexemeId": "lex_plan" },
+            { "id": "p5", "az": "qərar vermək", "en": "decide", "audioText": "decide", "lexemeId": "lex_decide" }
+          ],
+          "explanationAz": "Əla! İş planları və «+ to V» fellərini mənimsədiniz."
+        },
+        {
+          "id": "u14-l3-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_they", "lex_decide", "lex_to", "lex_visit", "lex_baku"],
+          "prompt": "Onlar Bakıya baş çəkməyə qərar verdilər.",
+          "audioText": "They decided to visit Baku.",
+          "correctAnswer": "They decided to visit Baku",
+          "acceptedAnswers": ["They have decided to visit Baku"],
+          "explanationAz": "«They decided to visit Baku.» — «decide + to + V» və «visit»dən sonra «to» yoxdur!"
+        }
+      ]
+    },
+    {
+      "id": "14-4",
+      "unitId": "unit-14",
+      "order": 4,
+      "titleAz": "«to V» vs «V-ing» və Nəzakətli Xahişlər",
+      "titleEn": "Gerunds (V-ing) & Could you...?",
+      "subtitleAz": "«learn + to V», «enjoy / stop + V-ing», «send / sent / check» və «Could you...?»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u14-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_learn", "lex_enjoy"],
+          "wordEn": "learn / enjoy",
+          "audioText": "learn, enjoy",
+          "icon": "graduation",
+          "phoneticHintAz": "«lö:rn» (öyrənmək — + to V!) | «in-COY» (zövq almaq — + V-ing!)",
+          "promptAz": "«learn» və «enjoy» fellərinin mənası və fərqi nədir?",
+          "options": [
+            "öyrənmək (+ to V) və zövq almaq (+ V-ing)",
+            "göndərmək və yoxlamaq",
+            "unutmaq və xatırlamaq",
+            "dayanmaq və başlamaq"
+          ],
+          "correctAnswer": "öyrənmək (+ to V) və zövq almaq (+ V-ing)",
+          "explanationAz": "Diqqət: «learn to drive» («to» ilə!), amma «enjoy reading» («-ing» ilə)!"
+        },
+        {
+          "id": "u14-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_stop"],
+          "wordEn": "stop",
+          "audioText": "stop",
+          "icon": "close",
+          "phoneticHintAz": "«stop» — bir işə son qoyanda sonra «-ing» gəlir: «stop drinking»",
+          "promptAz": "«stop» feli nə deməkdir və başqa hərəkəti dayandırarkən necə işlənir?",
+          "options": [
+            "dayandırmaq / tərgitmək (+ V-ing)",
+            "ümid etmək (+ to V)",
+            "planlaşdırmaq (+ to V)",
+            "ehtiyacı olmaq (+ to V)"
+          ],
+          "correctAnswer": "dayandırmaq / tərgitmək (+ V-ing)",
+          "explanationAz": "Bir hərəkəti dayandırmaq və ya tərgitmək mənasında «stop + V-ing» işlənir!"
+        },
+        {
+          "id": "u14-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_send", "lex_sent"],
+          "wordEn": "send / sent",
+          "audioText": "send, sent",
+          "icon": "mail",
+          "phoneticHintAz": "«send» (göndərmək) | «sent» (göndərdi / göndərmiş — V2/V3)",
+          "promptAz": "«send» və «sent» sözlərinin mənası nədir?",
+          "options": [
+            "göndərmək və göndərdi (göndərmiş)",
+            "yoxlamaq və yoxladı",
+            "yazmaq və yazmış",
+            "almaq və aldı"
+          ],
+          "correctAnswer": "göndərmək və göndərdi (göndərmiş)",
+          "explanationAz": "«send» (göndərmək) qaydasız feldir: keçmiş (V2) və 3-cü (V3) forması «sent»dir."
+        },
+        {
+          "id": "u14-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_check"],
+          "wordEn": "check",
+          "audioText": "check",
+          "icon": "check",
+          "phoneticHintAz": "«çek» — «ch» bizim «ç» səsidir",
+          "promptAz": "«Please check your email» cümləsi nə deməkdir?",
+          "options": [
+            "Zəhmət olmasa, e-poçtunu yoxla",
+            "Zəhmət olmasa, şifrəni unut",
+            "Zəhmət olmasa, ofisə get",
+            "Zəhmət olmasa, noutbuku bağla"
+          ],
+          "correctAnswer": "Zəhmət olmasa, e-poçtunu yoxla",
+          "explanationAz": "«check» — yoxlamaq (mesajı, e-poçtu, bileti və s.)."
+        },
+        {
+          "id": "u14-l4-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_could"],
+          "wordEn": "Could you...?",
+          "audioText": "Could you help me?",
+          "icon": "message",
+          "phoneticHintAz": "«kud yu:» — «could» sözündə «l» oxunmur!",
+          "promptAz": "«Could you help me?» sualı nə bildirir?",
+          "options": [
+            "Mənə kömək edə bilərsinizmi? (nəzakətli xahiş)",
+            "Mənə kömək etməməlisiniz",
+            "Siz dünən işlədinizmi?",
+            "Siz ofisdəsinizmi?"
+          ],
+          "correctAnswer": "Mənə kömək edə bilərsinizmi? (nəzakətli xahiş)",
+          "explanationAz": "«Could you...?» — nəzakətli xahiş formasıdır və «could» sözündəki «l» hərfi tələffüz olunmur!"
+        },
+        {
+          "id": "u14-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_enjoy", "lex_work", "lex_with", "lex_my", "lex_colleague"],
+          "promptAz": "«enjoy» felindən sonra düzgün formanı seçin:",
+          "translationAz": "Mən həmkarlarımla işləməkdən zövq alıram.",
+          "sentenceBefore": "I enjoy",
+          "sentenceAfter": "with my colleagues.",
+          "audioText": "I enjoy working with my colleagues.",
+          "options": ["working", "to work", "work"],
+          "correctAnswer": "working",
+          "explanationAz": "«enjoy» felindən sonra «to» gəlmir — həmişə «-ing» işlənir: «enjoy working»!"
+        },
+        {
+          "id": "u14-l4-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_please", "lex_stop", "lex_drink", "lex_coffee", "lex_at", "lex_night"],
+          "promptAz": "«stop» felindən sonra düzgün formanı seçin: «Zəhmət olmasa, gecə qəhvə içməyi dayandır.»",
+          "translationAz": "Zəhmət olmasa, gecə qəhvə içməyi dayandır.",
+          "sentenceBefore": "Please stop",
+          "sentenceAfter": "coffee at night.",
+          "audioText": "Please stop drinking coffee at night.",
+          "options": ["drinking", "to drink", "drink"],
+          "correctAnswer": "drinking",
+          "explanationAz": "Bir vərdişi və ya işi dayandırmaq üçün «stop + V-ing» işlənir: «stop drinking»!"
+        },
+        {
+          "id": "u14-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_he", "lex_want", "lex_to", "lex_learn", "lex_swim"],
+          "prompt": "O, üzməyi öyrənmək istəyir.",
+          "contextHintAz": "Murad haqqında (kişi)",
+          "audioText": "He wants to learn to swim.",
+          "correctSentence": "He wants to learn to swim",
+          "tiles": ["He", "wants", "to", "learn", "to", "swim", "swimming", "enjoy"],
+          "explanationAz": "Həm «want», həm də «learn» sonra «to» alır: «He wants to learn to swim.»"
+        },
+        {
+          "id": "u14-l4-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_could", "lex_you", "lex_check", "lex_my", "lex_email"],
+          "prompt": "E-poçtumu yoxlaya bilərsinizmi?",
+          "audioText": "Could you check my email?",
+          "correctSentence": "Could you check my email",
+          "tiles": ["Could", "you", "check", "my", "email", "to", "send"],
+          "explanationAz": "«Could you check my email?» — «Could you»dan sonra «to» işlənmir!"
+        },
+        {
+          "id": "u14-l4-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_i", "lex_have", "lex_already", "lex_sent", "lex_the", "lex_message"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "I have already sent the message.",
+          "meaningAz": "Artıq mesajı göndərmişəm.",
+          "correctSentence": "I have already sent the message",
+          "tiles": ["I", "have", "already", "sent", "the", "message", "send", "yet"],
+          "explanationAz": "«I have already sent the message.» — «send» felinin V3 forması «sent»dir."
+        },
+        {
+          "id": "u14-l4-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_learn", "lex_enjoy", "lex_stop", "lex_send", "lex_could"],
+          "promptAz": "Felləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "öyrənmək (+ to V)", "en": "learn", "audioText": "learn", "lexemeId": "lex_learn" },
+            { "id": "p2", "az": "zövq almaq (+ V-ing)", "en": "enjoy", "audioText": "enjoy", "lexemeId": "lex_enjoy" },
+            { "id": "p3", "az": "dayandırmaq (+ V-ing)", "en": "stop", "audioText": "stop", "lexemeId": "lex_stop" },
+            { "id": "p4", "az": "göndərmək", "en": "send", "audioText": "send", "lexemeId": "lex_send" },
+            { "id": "p5", "az": "bilərsiniz? (xahiş)", "en": "could", "audioText": "could", "lexemeId": "lex_could" }
+          ],
+          "explanationAz": "Əla! «to V» və «V-ing» fellərini dəqiq fərqləndirirsiniz."
+        },
+        {
+          "id": "u14-l4-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_could", "lex_you", "lex_send", "lex_me", "lex_a", "lex_message", "lex_please"],
+          "prompt": "Zəhmət olmasa, mənə mesaj göndərə bilərsinizmi?",
+          "audioText": "Could you send me a message, please?",
+          "correctAnswer": "Could you send me a message please",
+          "acceptedAnswers": ["Could you please send me a message", "Could you send me a message"],
+          "explanationAz": "«Could you send me a message, please?» — işdə və gündəlik həyatda ən nəzakətli xahiş!"
+        }
+      ]
+    },
+    {
+      "id": "14-5",
+      "unitId": "unit-14",
+      "order": 5,
+      "titleAz": "Bölmə 14 Təkrar Sınağı",
+      "titleEn": "Unit 14 Review: Work & Digital Life",
+      "subtitleAz": "«job / work», «on the internet», «to V / V-ing» ayrımı və «Could you...?» xahişləri!",
+      "xpReward": 25,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u14-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_this", "lex_is", "lex_a", "lex_very", "lex_good", "lex_job"],
+          "promptAz": "«job» və «work» fərqini seçin: «Bu, çox yaxşı işdir.»",
+          "translationAz": "Bu, çox yaxşı bir işdir.",
+          "sentenceBefore": "This is a very good",
+          "sentenceAfter": ".",
+          "audioText": "This is a very good job.",
+          "options": ["job", "work", "busy"],
+          "correctAnswer": "job",
+          "explanationAz": "«a» artiklı olduğuna görə sayılan «job» seçilir!"
+        },
+        {
+          "id": "u14-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_read", "lex_this", "lex_news", "lex_on", "lex_the", "lex_internet"],
+          "promptAz": "Düzgün sözönünü seçin: «Bu xəbəri internetdə oxudum.»",
+          "translationAz": "Bu xəbəri internetdə oxudum.",
+          "sentenceBefore": "I read this news",
+          "sentenceAfter": "the internet.",
+          "audioText": "I read this news on the internet.",
+          "options": ["on", "in", "at"],
+          "correctAnswer": "on",
+          "explanationAz": "«internetdə» həmişə «on the internet» deyilir!"
+        },
+        {
+          "id": "u14-l5-e03",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_we", "lex_finish", "lex_read", "lex_this", "lex_book"],
+          "promptAz": "«finish» felindən sonra düzgün formanı seçin: «Biz bu kitabı oxumağı bitirdik.»",
+          "translationAz": "Biz bu kitabı oxumağı bitirdik.",
+          "sentenceBefore": "We finished",
+          "sentenceAfter": "this book.",
+          "audioText": "We finished reading this book.",
+          "options": ["reading", "to read", "read"],
+          "correctAnswer": "reading",
+          "explanationAz": "«enjoy, finish, stop» fellərindən sonra «to» deyil, «-ing» gəlir: «finished reading»!"
+        },
+        {
+          "id": "u14-l5-e04",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_hope", "lex_to", "lex_see", "lex_you", "lex_at", "lex_the", "lex_office"],
+          "promptAz": "«hope» felindən sonra düzgün formanı seçin: «Səni ofisdə görməyə ümid edirəm.»",
+          "translationAz": "Səni ofisdə görməyə ümid edirəm.",
+          "sentenceBefore": "I hope",
+          "sentenceAfter": "you at the office.",
+          "audioText": "I hope to see you at the office.",
+          "options": ["to see", "seeing", "see"],
+          "correctAnswer": "to see",
+          "explanationAz": "«hope» felindən sonra «to + fel» gəlir: «hope to see»!"
+        },
+        {
+          "id": "u14-l5-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_could", "lex_you", "lex_check", "lex_the", "lex_email", "lex_on", "lex_the", "lex_computer"],
+          "prompt": "Kompüterdə e-poçtu yoxlaya bilərsinizmi?",
+          "audioText": "Could you check the email on the computer?",
+          "correctSentence": "Could you check the email on the computer",
+          "tiles": ["Could", "you", "check", "the", "email", "on", "the", "computer", "in", "send"],
+          "explanationAz": "«Could you check the email on the computer?» — nəzakətli xahiş və «on the computer»!"
+        },
+        {
+          "id": "u14-l5-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_enjoy", "lex_work", "lex_in", "lex_a", "lex_new", "lex_company"],
+          "prompt": "Mən yeni şirkətdə işləməkdən zövq alıram.",
+          "audioText": "I enjoy working in a new company.",
+          "correctSentence": "I enjoy working in a new company",
+          "tiles": ["I", "enjoy", "working", "in", "a", "new", "company", "to", "work"],
+          "explanationAz": "«enjoy»dan sonra həmişə «-ing» gəlir: «I enjoy working in a new company.»"
+        },
+        {
+          "id": "u14-l5-e07",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_she", "lex_decide", "lex_to", "lex_learn", "lex_english"],
+          "prompt": "She decided to learn English.",
+          "audioText": "She decided to learn English.",
+          "correctSentence": "O ingilis dili öyrənməyə qərar verdi",
+          "tiles": ["O", "ingilis", "dili", "öyrənməyə", "qərar", "verdi", "ümid", "etdi"],
+          "explanationAz": "«She decided to learn English.» — «O, ingilis dili öyrənməyə qərar verdi.»"
+        },
+        {
+          "id": "u14-l5-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_we", "lex_plan", "lex_to", "lex_finish", "lex_this", "lex_important", "lex_project", "lex_today"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "We plan to finish this important project today.",
+          "meaningAz": "Bu gün bu vacib layihəni bitirməyi planlaşdırırıq.",
+          "correctSentence": "We plan to finish this important project today",
+          "tiles": ["We", "plan", "to", "finish", "this", "important", "project", "today", "finishing", "busy"],
+          "explanationAz": "«We plan to finish this important project today.» — «plan + to + V»!"
+        },
+        {
+          "id": "u14-l5-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_salary", "lex_career", "lex_website", "lex_password", "lex_busy"],
+          "promptAz": "Bölmə 14 sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "maaş", "en": "salary", "audioText": "salary", "lexemeId": "lex_salary" },
+            { "id": "p2", "az": "karyera", "en": "career", "audioText": "career", "lexemeId": "lex_career" },
+            { "id": "p3", "az": "veb-sayt", "en": "website", "audioText": "website", "lexemeId": "lex_website" },
+            { "id": "p4", "az": "şifrə / parol", "en": "password", "audioText": "password", "lexemeId": "lex_password" },
+            { "id": "p5", "az": "məşğul", "en": "busy", "audioText": "busy", "lexemeId": "lex_busy" }
+          ],
+          "explanationAz": "Əla! Bütün əsas sözləri dəqiq uyğunlaşdırdınız."
+        },
+        {
+          "id": "u14-l5-e10",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_my", "lex_colleague", "lex_has", "lex_already", "lex_sent", "lex_the", "lex_message"],
+          "prompt": "My colleague has already sent the message.",
+          "audioText": "My colleague has already sent the message.",
+          "correctAnswer": "Həmkarım artıq mesajı göndərib",
+          "acceptedAnswers": [
+            "Mənim həmkarım artıq mesajı göndərib",
+            "Həmkarım mesajı artıq göndərib",
+            "Mənim həmkarım mesajı artıq göndərib"
+          ],
+          "explanationAz": "«My colleague has already sent the message.» — «Həmkarım artıq mesajı göndərib.»"
+        },
+        {
+          "id": "u14-l5-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_have", "lex_an", "lex_important", "lex_meeting", "lex_at", "lex_two"],
+          "prompt": "Bizim saat ikidə vacib iclasımız var.",
+          "audioText": "We have an important meeting at two.",
+          "correctAnswer": "We have an important meeting at two",
+          "acceptedAnswers": ["We have an important meeting at two o'clock"],
+          "explanationAz": "«We have an important meeting at two.» — saatla «at», «important» qarşısında isə «an» işlənir!"
+        },
+        {
+          "id": "u14-l5-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_need", "lex_to", "lex_work", "lex_on", "lex_my", "lex_laptop"],
+          "prompt": "Mən noutbukumda işləməliyəm.",
+          "audioText": "I need to work on my laptop.",
+          "correctAnswer": "I need to work on my laptop",
+          "explanationAz": "Təbriklər! 14-cü Bölməni (iş və rəqəmsal dünya, «to V / V-ing», «Could you...?») möhtəşəm şəkildə başa vurdunuz!"
+        }
+      ]
+    }
+  ]
+}

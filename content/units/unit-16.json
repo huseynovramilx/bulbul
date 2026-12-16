@@ -1,0 +1,957 @@
+{
+  "id": "unit-16",
+  "number": 16,
+  "cefrLevel": "A2",
+  "titleAz": "Hekayə, Nisbi Cümlələr və A2 Zirvəsi",
+  "titleEn": "Past Continuous, Relative Clauses & A2 Capstone",
+  "descriptionAz": "Davam edən keçmiş zaman («was / were + -ing» ilə «while / when»), «who / which / that / where» nisbi cümlələri, hisslər, «-ly» zərfləri və A2 yekun sınağı.",
+  "theme": "walnut",
+  "grammarTip": {
+    "titleAz": "Bölmə 16 Qrammatika İpucu: Davam Edən Keçmiş Zaman, Nisbi Cümlələr və A2 Yekunu",
+    "summaryAz": "Keçmişdə davam edən hərəkətləri («was / were + -ing»), «who / which / that / where» ilə cümlə bağlamağı, hissləri və «-ly» zərflərini mənimsəyərək A2 səviyyəsini tamamlayaq!",
+    "sections": [
+      {
+        "headingAz": "1. Davam Edən Keçmiş Zaman («was / were + -ing») və «while / when»",
+        "explanationAz": "Keçmişdə müəyyən bir anda davam edən uzun hərəkəti bildirmək üçün «was / were + fel-ing» (Past Continuous) işlənir. Bu uzun hərəkət adətən «while» (ikən) ilə verilir; onu qəfil kəsən qısa hadisə isə Sadə Keçmiş Zamanda (Past Simple) olur:",
+        "contrastPairs": [
+          {
+            "az": "Mən gəzərkən yağış yağmağa başladı.",
+            "en": "While I was walking, it started to rain.",
+            "audioText": "While I was walking, it started to rain.",
+            "wrongEn": "While I walked, it was start to rain.",
+            "noteAz": "«while» = davam edən uzun hərəkət («was walking»); kəsən ani hadisə = Past Simple («started» / «happened»)."
+          },
+          {
+            "az": "Qapı döyüləndə biz gəzirdik. / Səfər zamanı çox şəkil çəkdik.",
+            "en": "We were walking when he called. / We took photos during the trip.",
+            "audioText": "We were walking when he called. We took photos during the trip.",
+            "wrongEn": "We were walking during he called.",
+            "noteAz": "«while»dan sonra tam cümlə («while I was walking»), «during»dən sonra isə İSİM («during the flight») gəlir!"
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Nisbi Cümlələr: «who», «which / that» və «where»",
+        "explanationAz": "Azərbaycancada təyin ismin ÖNÜNDƏ gəlir («mənim aldığım kitab», «bizə kömək edən bələdçi»). İngiliscədə isə təyin isimdən SONRA gəlir və əlaqə əvəzliyi ilə bağlanır: insanlar üçün «who» (və ya «that»), əşyalar üçün «which / that», məkanlar üçün isə «where» işlənir:",
+        "contrastPairs": [
+          {
+            "az": "Bu, mənim aldığım kitabdır.",
+            "en": "This is the book which I bought.",
+            "audioText": "This is the book which I bought.",
+            "wrongEn": "This is the book who I bought.",
+            "noteAz": "Əşyalar üçün «which» və ya «that» işlənir; Azərbaycancadakı «-dığım/-dik» söz sırası tərsinə çevrilir."
+          },
+          {
+            "az": "Bizə kömək edən bələdçi mehriban idi. / Bu, qaldığımız oteldir.",
+            "en": "The guide who helped us was nice. / This is the hotel where we stayed.",
+            "audioText": "The guide who helped us was nice. This is the hotel where we stayed.",
+            "wrongEn": "The guide which helped us was nice.",
+            "noteAz": "İnsanlar üçün «who», məkanlar («orada») üçün «where» işlənir!"
+          }
+        ]
+      },
+      {
+        "headingAz": "3. «-ed» Hisslər, «I agree» Tələsi və Bağlayıcılar («although / however / during»)",
+        "explanationAz": "İnsanın öz hissini bildirərkən «-ed» sifətləri («bored» = darıxmış, «excited» = həyəcanlı, «worried» = narahat) işlənir; əşyanı təsvir edəndə isə «-ing» («boring» = darıxdırıcı) olur. «agree» və «explain» fellərində isə məşhur tələlərə diqqət edin:",
+        "contrastPairs": [
+          {
+            "az": "Uzun uçuş zamanı darıxdım. / Səninlə tam razıyam.",
+            "en": "I was bored during the long flight. / I agree with you.",
+            "audioText": "I was bored during the long flight. I agree with you.",
+            "wrongEn": "I was boring during the flight. / I am agree with you.",
+            "noteAz": "«agree» feldir, ona görə «I am agree» HEÇ VAXT deyilmir — sadəcə «I agree»! «explain»də isə «explain it to me» deyilir."
+          },
+          {
+            "az": "Yağış yağmasına baxmayaraq, səfərdən zövq aldıq. / Baha idi. Lakin yaxşı idi.",
+            "en": "Although it rained, we enjoyed the trip. / It was expensive. However, it was good.",
+            "audioText": "Although it rained, we enjoyed the trip. It was expensive. However, it was good.",
+            "wrongEn": "Although it rained, but we enjoyed the trip.",
+            "noteAz": "«although» olan cümlədə eyni anda «but» İŞLƏNMİR!"
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz və məna tələsi: «actually» («ƏK-çu-a-li») «hal-hazırda» yox, «əslində» deməkdir! «although» («o:l-THOU») sözündə «gh» oxunmur. «quietly» («KWAY-ıt-li» — sakitcə) və «quickly» («KWİK-li» — tez) zərflərini qarışdırmayın!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "16-1",
+      "unitId": "unit-16",
+      "order": 1,
+      "titleAz": "Hekayə və Davam Edən Keçmiş Zaman",
+      "titleEn": "Past Continuous, while, during & -ly Adverbs",
+      "subtitleAz": "«while, during, happen, suddenly, quietly, quickly, slowly»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u16-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_while", "lex_during"],
+          "wordEn": "while / during",
+          "audioText": "while, during",
+          "icon": "clock",
+          "phoneticHintAz": "«wayl» (ikən — cümlə ilə: while I was walking) | «DU-rinq» (zamanı — isimlə: during the flight)",
+          "promptAz": "«while» və «during» arasındakı əsas fərq nədir?",
+          "options": [
+            "«while» tam cümlə ilə, «during» isimlə işlənir",
+            "hər ikisi yalnız sualda işlənir",
+            "«during» gələcək zaman bildirir",
+            "ikisi də insanları bağlayır"
+          ],
+          "correctAnswer": "«while» tam cümlə ilə, «during» isimlə işlənir",
+          "explanationAz": "«while» = ikən (ardınca cümlə gəlir: «while I was sleeping»); «during» = zamanı/ərzində (ardınca isim gəlir: «during the flight»)."
+        },
+        {
+          "id": "u16-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_happen", "lex_suddenly"],
+          "wordEn": "happen / suddenly",
+          "audioText": "What happened? Suddenly...",
+          "icon": "zap",
+          "phoneticHintAz": "«HƏ-pın» (baş vermək — ilk sait bizim «ə»dir) | «SA-dın-li» (birdən / qəfildən)",
+          "promptAz": "«happen» və «suddenly» sözlərinin mənası nədir?",
+          "options": [
+            "baş vermək və birdən (qəfildən)",
+            "başa düşmək və yavaş-yavaş",
+            "razılaşmaq və əslində",
+            "izah etmək və sonra"
+          ],
+          "correctAnswer": "baş vermək və birdən (qəfildən)",
+          "explanationAz": "«happen» — baş vermək («What happened?»), «suddenly» — birdən / qəfildən."
+        },
+        {
+          "id": "u16-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_quietly"],
+          "wordEn": "quietly",
+          "audioText": "quietly",
+          "icon": "moon",
+          "phoneticHintAz": "«KWAY-ıt-li» — «quiet» sifətinə «-ly» artırmaqla düzələn zərf",
+          "promptAz": "«quietly» zərfi nə deməkdir?",
+          "options": ["sakitcə / səssizcə", "tez / cəld", "birdən", "əsəbi"],
+          "correctAnswer": "sakitcə / səssizcə",
+          "explanationAz": "«quietly» — «sakitcə / səssizcə» deməkdir və hərəkətin tərzini göstərir."
+        },
+        {
+          "id": "u16-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_quickly"],
+          "wordEn": "quickly",
+          "audioText": "quickly",
+          "icon": "zap",
+          "phoneticHintAz": "«KWİK-li» — «qu» = «kw»; felin necə baş verdiyini göstərir",
+          "promptAz": "«quickly» sözünün tərcüməsi nədir?",
+          "options": ["tez / cəld (hərəkət)", "sakitcə", "yavaş-yavaş", "baxmayaraq ki"],
+          "correctAnswer": "tez / cəld (hərəkət)",
+          "explanationAz": "«quick» (cəld) + «-ly» -> «quickly» («tez / cəld şəkildə»)."
+        },
+        {
+          "id": "u16-l1-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_slowly"],
+          "wordEn": "slowly",
+          "audioText": "slowly",
+          "icon": "clock",
+          "phoneticHintAz": "«SLOU-li» — «slow» sifətinə «-ly» artırmaqla düzəlir",
+          "promptAz": "«Speak slowly, please» cümləsində «slowly» nə deməkdir?",
+          "options": ["yavaş-yavaş / astadan", "sakitcə", "tez", "birdən"],
+          "correctAnswer": "yavaş-yavaş / astadan",
+          "explanationAz": "«slow» (yavaş) + «-ly» -> «slowly» («yavaş-yavaş / astadan»)."
+        },
+        {
+          "id": "u16-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_it", "lex_rain", "lex_while", "lex_i", "lex_was", "lex_walk"],
+          "promptAz": "Boşluğu doldurun: «Mən gəzərkən yağış yağmağa başladı.»",
+          "translationAz": "Mən gəzərkən yağış yağmağa başladı.",
+          "sentenceBefore": "It started to rain",
+          "sentenceAfter": "I was walking.",
+          "audioText": "It started to rain while I was walking.",
+          "options": ["while", "during", "after"],
+          "correctAnswer": "while",
+          "explanationAz": "Ardınca tam cümlə («I was walking») gəldiyi üçün «while» seçilir!"
+        },
+        {
+          "id": "u16-l1-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_we", "lex_had", "lex_tea", "lex_during", "lex_the", "lex_flight"],
+          "promptAz": "«while / during» seçimi: «Biz uçuş zamanı çay içdik.»",
+          "translationAz": "Biz uçuş zamanı çay içdik.",
+          "sentenceBefore": "We had tea",
+          "sentenceAfter": "the flight.",
+          "audioText": "We had tea during the flight.",
+          "options": ["during", "while", "when"],
+          "correctAnswer": "during",
+          "explanationAz": "«the flight» isim olduğu üçün önündə «during» işlənir!"
+        },
+        {
+          "id": "u16-l1-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_what", "lex_happen", "lex_while", "lex_you", "lex_were", "lex_sleep"],
+          "prompt": "Sən yatarkən nə baş verdi?",
+          "audioText": "What happened while you were sleeping?",
+          "correctSentence": "What happened while you were sleeping",
+          "tiles": ["What", "happened", "while", "you", "were", "sleeping", "was", "during"],
+          "explanationAz": "«What happened» (Past Simple — ani hadisə) + «while you were sleeping» (Past Continuous — davam edən)."
+        },
+        {
+          "id": "u16-l1-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_suddenly", "lex_the", "lex_cat", "lex_walk", "lex_quietly"],
+          "prompt": "Birdən pişik sakitcə gəzdi.",
+          "audioText": "Suddenly, the cat walked quietly.",
+          "correctSentence": "Suddenly the cat walked quietly",
+          "tiles": ["Suddenly", "the", "cat", "walked", "quietly", "quickly", "slowly"],
+          "explanationAz": "«Suddenly» cümlə başında, «quietly» isə feldən sonra işlənir."
+        },
+        {
+          "id": "u16-l1-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_please", "lex_speak", "lex_slowly", "lex_not", "lex_quickly"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Please speak slowly, not quickly.",
+          "meaningAz": "Zəhmət olmasa, yavaş danış, tez yox.",
+          "correctSentence": "Please speak slowly not quickly",
+          "tiles": ["Please", "speak", "slowly", "not", "quickly", "quietly", "suddenly"],
+          "explanationAz": "«Please speak slowly, not quickly.» — «slowly» (yavaş) və «quickly» (tez) zərfləri!"
+        },
+        {
+          "id": "u16-l1-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_while", "lex_during", "lex_happen", "lex_suddenly", "lex_quietly"],
+          "promptAz": "Hekayə sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "ikən (cümlə ilə)", "en": "while", "audioText": "while", "lexemeId": "lex_while" },
+            { "id": "p2", "az": "zamanı (isimlə)", "en": "during", "audioText": "during", "lexemeId": "lex_during" },
+            { "id": "p3", "az": "baş vermək", "en": "happen", "audioText": "happen", "lexemeId": "lex_happen" },
+            { "id": "p4", "az": "birdən / qəfildən", "en": "suddenly", "audioText": "suddenly", "lexemeId": "lex_suddenly" },
+            { "id": "p5", "az": "sakitcə", "en": "quietly", "audioText": "quietly", "lexemeId": "lex_quietly" }
+          ],
+          "explanationAz": "Hekayə qurmaq üçün əsas sözləri əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u16-l1-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_work", "lex_very", "lex_quickly"],
+          "prompt": "O çox tez işləyir.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "She works very quickly.",
+          "correctAnswer": "She works very quickly",
+          "acceptedAnswers": ["She is working very quickly"],
+          "explanationAz": "«She works very quickly.» — «quickly» felin necə yerinə yetirildiyini bildirir."
+        }
+      ]
+    },
+    {
+      "id": "16-2",
+      "unitId": "unit-16",
+      "order": 2,
+      "titleAz": "Hisslər və Duyğular",
+      "titleEn": "Feelings (-ed Adjectives) & Result (so)",
+      "subtitleAz": "«excited, surprised, worried, afraid, angry, bored, proud, so»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u16-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_excited", "lex_surprised"],
+          "wordEn": "excited / surprised",
+          "audioText": "excited, surprised",
+          "icon": "sparkles",
+          "phoneticHintAz": "«ik-SAY-tid» (həyəcanlı / şad) | «sır-PRAYZD» (təəccüblənmiş)",
+          "promptAz": "«excited» və «surprised» sifətləri nə bildirir?",
+          "options": [
+            "həyəcanlı və təəccüblənmiş",
+            "əsəbi və darıxmış",
+            "narahat və qorxmuş",
+            "yorğun və ac"
+          ],
+          "correctAnswer": "həyəcanlı və təəccüblənmiş",
+          "explanationAz": "İnsanın hissini bildirərkən «-ed» forması işlənir: «excited» (həyəcanlı), «surprised» (təəccüblənmiş)."
+        },
+        {
+          "id": "u16-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_worried", "lex_afraid"],
+          "wordEn": "worried / afraid",
+          "audioText": "worried, afraid",
+          "icon": "frown",
+          "phoneticHintAz": "«WÖ:-rid» (narahat — «worried about») | «a-FREYD» (qorxmuş — «afraid of»)",
+          "promptAz": "«worried» və «afraid» sözlərinin mənası nədir?",
+          "options": [
+            "narahat və qorxmuş",
+            "qürurlu və şad",
+            "təhlükəsiz və boş",
+            "sakit və yavaş"
+          ],
+          "correctAnswer": "narahat və qorxmuş",
+          "explanationAz": "«worried about» = nədənsə narahat olmaq; «afraid of» = nədənsə qorxmaq."
+        },
+        {
+          "id": "u16-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_angry", "lex_bored"],
+          "wordEn": "angry / bored",
+          "audioText": "angry, bored",
+          "icon": "flame",
+          "phoneticHintAz": "«ƏNQ-qri» (əsəbi — ilk sait bizim «ə»dir!) | «bo:rd» (darıxmış)",
+          "promptAz": "«angry» və «bored» hansı hisslərdir?",
+          "options": [
+            "əsəbi və darıxmış",
+            "xoşbəxt və hazır",
+            "ac və yorğun",
+            "həyəcanlı və qürurlu"
+          ],
+          "correctAnswer": "əsəbi və darıxmış",
+          "explanationAz": "«angry» («hungry» = ac sözü ilə qarışdırmayın!) = əsəbi; «bored» = darıxmış (insanın hissi)."
+        },
+        {
+          "id": "u16-l2-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_proud"],
+          "wordEn": "proud",
+          "audioText": "proud of you",
+          "icon": "trophy",
+          "phoneticHintAz": "«praud» — «proud of» = kimləsə / nə iləsə fəxr etmək",
+          "promptAz": "«My parents are proud of me» nə deməkdir?",
+          "options": [
+            "Valideynlərim mənimlə fəxr edirlər",
+            "Valideynlərim mənə əsəbidirlər",
+            "Valideynlərim məndən narahatdırlar",
+            "Valideynlərim təəccübləndilər"
+          ],
+          "correctAnswer": "Valideynlərim mənimlə fəxr edirlər",
+          "explanationAz": "«proud of» — «kimləsə / nə iləsə fəxr etmək / qürur duymaq» deməkdir."
+        },
+        {
+          "id": "u16-l2-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_so"],
+          "wordEn": "so",
+          "audioText": "I was tired, so I went home.",
+          "icon": "arrow",
+          "phoneticHintAz": "«sou» — səbəb-nəticə bağlayıcısı: «ona görə də / beləliklə»",
+          "promptAz": "«I was tired, so I went home» cümləsində «so» nə bildirir?",
+          "options": [
+            "ona görə də / beləliklə (nəticə)",
+            "çünki (səbəb)",
+            "baxmayaraq ki (ziddiyyət)",
+            "əgər (şərt)"
+          ],
+          "correctAnswer": "ona görə də / beləliklə (nəticə)",
+          "explanationAz": "«because» səbəbi, «so» isə nəticəni («ona görə də») göstərir."
+        },
+        {
+          "id": "u16-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_was", "lex_bored", "lex_during", "lex_the", "lex_flight"],
+          "promptAz": "Düzgün hiss sifətini seçin: «Uzun uçuş zamanı darıxdım.»",
+          "translationAz": "Uzun uçuş zamanı darıxdım.",
+          "sentenceBefore": "I was",
+          "sentenceAfter": "during the long flight.",
+          "audioText": "I was bored during the long flight.",
+          "options": ["bored", "boring", "proud"],
+          "correctAnswer": "bored",
+          "explanationAz": "İnsan öz hissini deyəndə «-ed» («bored»), uçuşu təsvir edəndə «-ing» («boring») işlənir!"
+        },
+        {
+          "id": "u16-l2-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_we", "lex_are", "lex_excited", "lex_travel", "lex_next", "lex_week"],
+          "promptAz": "Boşluğu doldurun: «Gələn həftəki səyahətimizə görə həyəcanlıyıq.»",
+          "translationAz": "Gələn həftəki səyahətimizə görə həyəcanlıyıq.",
+          "sentenceBefore": "We are",
+          "sentenceAfter": "about our trip next week.",
+          "audioText": "We are excited about our trip next week.",
+          "options": ["excited", "exciting", "angry"],
+          "correctAnswer": "excited",
+          "explanationAz": "İnsanın hissi üçün «excited about» («həyəcanlı / şad») işlənir."
+        },
+        {
+          "id": "u16-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_was", "lex_worried", "lex_and", "lex_afraid"],
+          "prompt": "O narahat və qorxmuş idi.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "She was worried and afraid.",
+          "correctSentence": "She was worried and afraid",
+          "tiles": ["She", "was", "worried", "and", "afraid", "proud", "were"],
+          "explanationAz": "«She was worried and afraid.» — «O (qadın) narahat və qorxmuş idi.»"
+        },
+        {
+          "id": "u16-l2-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_was", "lex_tired", "lex_so", "lex_went", "lex_home"],
+          "prompt": "Mən yorğun idim, buna görə də evə getdim.",
+          "audioText": "I was tired, so I went home.",
+          "correctSentence": "I was tired so I went home",
+          "tiles": ["I", "was", "tired", "so", "I", "went", "home", "because", "angry"],
+          "explanationAz": "«I was tired, so I went home.» — «so» nəticə hissəsini bağlayır."
+        },
+        {
+          "id": "u16-l2-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_my", "lex_father", "lex_was", "lex_surprised", "lex_but", "lex_proud"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "My father was surprised, but proud.",
+          "meaningAz": "Atam təəccüblənmişdi, amma qürurlu idi.",
+          "correctSentence": "My father was surprised but proud",
+          "tiles": ["My", "father", "was", "surprised", "but", "proud", "angry", "bored"],
+          "explanationAz": "«My father was surprised, but proud.»"
+        },
+        {
+          "id": "u16-l2-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_excited", "lex_worried", "lex_angry", "lex_bored", "lex_proud"],
+          "promptAz": "Hiss sifətlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "həyəcanlı / şad", "en": "excited", "audioText": "excited", "lexemeId": "lex_excited" },
+            { "id": "p2", "az": "narahat / nigaran", "en": "worried", "audioText": "worried", "lexemeId": "lex_worried" },
+            { "id": "p3", "az": "əsəbi / qəzəbli", "en": "angry", "audioText": "angry", "lexemeId": "lex_angry" },
+            { "id": "p4", "az": "darıxmış / sıxılmış", "en": "bored", "audioText": "bored", "lexemeId": "lex_bored" },
+            { "id": "p5", "az": "qürurlu / fəxr edən", "en": "proud", "audioText": "proud", "lexemeId": "lex_proud" }
+          ],
+          "explanationAz": "Hissləri ifadə edən «-ed» sifətlərini əla öyrəndiniz!"
+        },
+        {
+          "id": "u16-l2-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_why", "lex_was", "lex_he", "lex_angry"],
+          "prompt": "O niyə əsəbi idi?",
+          "contextHintAz": "Murad haqqında (kişi)",
+          "audioText": "Why was he angry?",
+          "correctAnswer": "Why was he angry",
+          "explanationAz": "Sualda «was» əvəzliyin («he») önünə keçir: «Why was he angry?»"
+        }
+      ]
+    },
+    {
+      "id": "16-3",
+      "unitId": "unit-16",
+      "order": 3,
+      "titleAz": "Nisbi Cümlələr və İzahlar",
+      "titleEn": "Relative Clauses (who / which / where) & Explanations",
+      "subtitleAz": "«which, understand, explain, mean, example, reason, mistake, truth»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u16-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_which"],
+          "wordEn": "which",
+          "audioText": "the book which I bought",
+          "icon": "link",
+          "phoneticHintAz": "«wiç» — «h» oxunmur; əşya və hadisələri bağlayır («who» isə insanları!)",
+          "promptAz": "«The book which I read» ifadəsində «which» nə işə yarayır?",
+          "options": [
+            "Əşyanı («book») sonrakı təyinlə bağlayır",
+            "Yalnız sualda «kim» deməkdir",
+            "Məkan («harada») bildirir",
+            "Gələcək zaman düzəldir"
+          ],
+          "correctAnswer": "Əşyanı («book») sonrakı təyinlə bağlayır",
+          "explanationAz": "Nisbi cümlələrdə əşyalar üçün «which» (və ya «that»), insanlar üçün «who», məkanlar üçün «where» işlənir."
+        },
+        {
+          "id": "u16-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_understand", "lex_explain"],
+          "wordEn": "understand / explain",
+          "audioText": "understand, explain",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«an-dır-STƏND» (başa düşmək — son hecada «ə») | «ik-SPLEYN» (izah etmək)",
+          "promptAz": "«understand» və «explain» felləri nə deməkdir?",
+          "options": [
+            "başa düşmək və izah etmək",
+            "inanmaq və razılaşmaq",
+            "unutmaq və gizlətmək",
+            "gecikmək və qayıtmaq"
+          ],
+          "correctAnswer": "başa düşmək və izah etmək",
+          "explanationAz": "«understand» — başa düşmək / anlamaq; «explain» — izah etmək («explain it to me»!)."
+        },
+        {
+          "id": "u16-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_mean", "lex_example"],
+          "wordEn": "mean / example",
+          "audioText": "mean, example",
+          "icon": "book",
+          "phoneticHintAz": "«mi:n» (mənasını vermək) | «iq-ZƏM-pıl» (nümunə — vurğu ikinci hecada bizim «ə» ilə)",
+          "promptAz": "«mean» və «example» sözlərinin mənası nədir?",
+          "options": [
+            "mənasını vermək və nümunə (misal)",
+            "səhv və həqiqət",
+            "fikir və səbəb",
+            "bələdçi və xəritə"
+          ],
+          "correctAnswer": "mənasını vermək və nümunə (misal)",
+          "explanationAz": "«What does this mean?» = Bu nə deməkdir? «for example» = məsələn."
+        },
+        {
+          "id": "u16-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_reason", "lex_mistake"],
+          "wordEn": "reason / mistake",
+          "audioText": "reason, mistake",
+          "icon": "alert",
+          "phoneticHintAz": "«Rİ:-zın» (səbəb) | «mi-STEYK» (səhv / xəta — «make a mistake» deyilir!)",
+          "promptAz": "«reason» və «mistake» nə deməkdir?",
+          "options": [
+            "səbəb və səhv (xəta)",
+            "nəticə və fikir",
+            "həqiqət və rəy",
+            "vəd və gecikmə"
+          ],
+          "correctAnswer": "səbəb və səhv (xəta)",
+          "explanationAz": "«reason» — səbəb; «mistake» — səhv/xəta («səhv etmək» = «make a mistake»)."
+        },
+        {
+          "id": "u16-l3-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_truth"],
+          "wordEn": "truth",
+          "audioText": "tell the truth",
+          "icon": "check",
+          "phoneticHintAz": "«tru:th» — «tell the truth» = həqiqəti demək",
+          "promptAz": "«truth» sözünün tərcüməsi nədir?",
+          "options": ["həqiqət / doğru", "səhv", "səbəb", "nümunə"],
+          "correctAnswer": "həqiqət / doğru",
+          "explanationAz": "«truth» — «həqiqət / doğru» deməkdir («tell the truth» = həqiqəti demək)."
+        },
+        {
+          "id": "u16-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_this", "lex_is", "lex_the", "lex_book", "lex_which", "lex_i", "lex_yesterday"],
+          "promptAz": "Düzgün nisbi əvəzliyi seçin: «Bu, dünən oxuduğum kitabdır.»",
+          "translationAz": "Bu, dünən oxuduğum kitabdır.",
+          "sentenceBefore": "This is the book",
+          "sentenceAfter": "I read yesterday.",
+          "audioText": "This is the book which I read yesterday.",
+          "options": ["which", "who", "where"],
+          "correctAnswer": "which",
+          "explanationAz": "«book» əşya olduğu üçün «which» (və ya «that») seçilir!"
+        },
+        {
+          "id": "u16-l3-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_people", "lex_mistake"],
+          "promptAz": "Boşluğu doldurun: «İnsanlar bəzən səhv edirlər.»",
+          "translationAz": "İnsanlar bəzən səhv edirlər.",
+          "sentenceBefore": "Everyone makes a",
+          "sentenceAfter": "sometimes.",
+          "audioText": "Everyone makes a mistake sometimes.",
+          "options": ["mistake", "truth", "reason"],
+          "correctAnswer": "mistake",
+          "explanationAz": "«səhv etmək» — «make a mistake» sabit ifadəsidir."
+        },
+        {
+          "id": "u16-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_teacher", "lex_who", "lex_explain", "lex_example", "lex_is", "lex_nice"],
+          "prompt": "Nümunəni izah edən müəllim mehribandır.",
+          "audioText": "The teacher who explained the example is nice.",
+          "correctSentence": "The teacher who explained the example is nice",
+          "tiles": ["The", "teacher", "who", "explained", "the", "example", "is", "nice", "which", "where"],
+          "explanationAz": "«teacher» insan olduğu üçün «who» işlənir və təyin «teacher»dən sonra gəlir!"
+        },
+        {
+          "id": "u16-l3-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_understand", "lex_the", "lex_reason", "lex_now"],
+          "prompt": "Mən indi səbəbi başa düşürəm.",
+          "audioText": "I understand the reason now.",
+          "correctSentence": "I understand the reason now",
+          "tiles": ["I", "understand", "the", "reason", "now", "explain", "mistake"],
+          "explanationAz": "«I understand the reason now.» — «Mən indi səbəbi başa düşürəm.»"
+        },
+        {
+          "id": "u16-l3-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_what", "lex_does", "lex_this", "lex_mean"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "What does this word mean?",
+          "meaningAz": "Bu söz nə deməkdir?",
+          "correctSentence": "What does this word mean",
+          "tiles": ["What", "does", "this", "word", "mean", "explain", "do"],
+          "explanationAz": "«What does this word mean?» — yeni sözün mənasını soruşmaq üçün əla sual!"
+        },
+        {
+          "id": "u16-l3-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_which", "lex_understand", "lex_explain", "lex_example", "lex_mistake"],
+          "promptAz": "Sözləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "hansı ki (əşya)", "en": "which", "audioText": "which", "lexemeId": "lex_which" },
+            { "id": "p2", "az": "başa düşmək", "en": "understand", "audioText": "understand", "lexemeId": "lex_understand" },
+            { "id": "p3", "az": "izah etmək", "en": "explain", "audioText": "explain", "lexemeId": "lex_explain" },
+            { "id": "p4", "az": "nümunə / misal", "en": "example", "audioText": "example", "lexemeId": "lex_example" },
+            { "id": "p5", "az": "səhv / xəta", "en": "mistake", "audioText": "mistake", "lexemeId": "lex_mistake" }
+          ],
+          "explanationAz": "Nisbi əvəzlik və izah sözlərini tam mənimsədiniz!"
+        },
+        {
+          "id": "u16-l3-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_always", "lex_the", "lex_truth"],
+          "prompt": "Həmişə həqiqəti de.",
+          "audioText": "Always tell the truth.",
+          "correctAnswer": "Always tell the truth",
+          "acceptedAnswers": ["Tell the truth always"],
+          "explanationAz": "«Always tell the truth.» — «həqiqəti demək» üçün «tell the truth» deyilir!"
+        }
+      ]
+    },
+    {
+      "id": "16-4",
+      "unitId": "unit-16",
+      "order": 4,
+      "titleAz": "Fikir Bildirmək və Bağlayıcılar",
+      "titleEn": "Opinions, Contrast & Discourse",
+      "subtitleAz": "«agree, believe, idea, opinion, although, however, actually»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u16-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_agree", "lex_believe"],
+          "wordEn": "agree / believe",
+          "audioText": "I agree, I believe",
+          "icon": "thumbs_up",
+          "phoneticHintAz": "«a-QRİ:» (razılaşmaq — «I am agree» OLMAZ!) | «bi-Lİ:V» (inanmaq)",
+          "promptAz": "«I agree» və «I believe» nə deməkdir?",
+          "options": [
+            "Razıyam və inanıram",
+            "İzah edirəm və başa düşürəm",
+            "Narahatam və qorxuram",
+            "Gözləyirəm və qayıdıram"
+          ],
+          "correctAnswer": "Razıyam və inanıram",
+          "explanationAz": "«agree» (razılaşmaq) feldir — «I am agree» deyil, «I agree» deyilir! «believe» = inanmaq."
+        },
+        {
+          "id": "u16-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_idea", "lex_opinion"],
+          "wordEn": "idea / opinion",
+          "audioText": "a good idea, in my opinion",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«ay-Dİ:-a» (fikir / ideya) | «a-PİN-yın» (rəy — «In my opinion,...»)",
+          "promptAz": "«idea» və «opinion» sözlərinin mənası nədir?",
+          "options": [
+            "fikir (ideya) və rəy (şəxsi fikir)",
+            "səbəb və nəticə",
+            "nümunə və həqiqət",
+            "gecikmə və xəritə"
+          ],
+          "correctAnswer": "fikir (ideya) və rəy (şəxsi fikir)",
+          "explanationAz": "«Good idea!» = Əla fikirdir! «In my opinion,...» = Mənim fikrimcə,..."
+        },
+        {
+          "id": "u16-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_although"],
+          "wordEn": "although",
+          "audioText": "Although it rained, we went out.",
+          "icon": "link",
+          "phoneticHintAz": "«o:l-THOU» — «gh» oxunmur; «th» cingiltilidir",
+          "promptAz": "«although» bağlayıcısı nə bildirir?",
+          "options": [
+            "baxmayaraq ki / hərçənd",
+            "ona görə də",
+            "əgər",
+            "tezliklə"
+          ],
+          "correctAnswer": "baxmayaraq ki / hərçənd",
+          "explanationAz": "«although» — «baxmayaraq ki». Unutmayın: «although» olan cümlədə «but» işlənmir!"
+        },
+        {
+          "id": "u16-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_however"],
+          "wordEn": "however",
+          "audioText": "However, it was worth it.",
+          "icon": "link",
+          "phoneticHintAz": "«hau-E-vır» — cümlə başında işlənəndə vergüllə ayrılır",
+          "promptAz": "«however» sözünün mənası nədir?",
+          "options": ["lakin / bununla belə", "əslində", "ərzində", "birdən"],
+          "correctAnswer": "lakin / bununla belə",
+          "explanationAz": "«however» — «lakin / bununla belə» deməkdir və ziddiyyət bildirir."
+        },
+        {
+          "id": "u16-l4-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_actually"],
+          "wordEn": "actually",
+          "audioText": "Actually, I live near the park.",
+          "icon": "sparkles",
+          "phoneticHintAz": "«ƏK-çu-a-li» — DİQQƏT: «hal-hazırda» yox, «əslində» deməkdir!",
+          "promptAz": "«actually» sözü nə deməkdir?",
+          "options": ["əslində / doğrusu", "hal-hazırda / indi", "qəfildən", "yavaş-yavaş"],
+          "correctAnswer": "əslində / doğrusu",
+          "explanationAz": "«actually» məşhur «yalançı dost»dur — «hal-hazırda» deyil, «əslində / doğrusu» deməkdir!"
+        },
+        {
+          "id": "u16-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_agree", "lex_with", "lex_your", "lex_idea"],
+          "promptAz": "«agree» tələsinə düşməyin: «Mən sənin fikrinlə razıyam.»",
+          "translationAz": "Mən sənin fikrinlə razıyam.",
+          "sentenceBefore": "I",
+          "sentenceAfter": "with your idea.",
+          "audioText": "I agree with your idea.",
+          "options": ["agree", "am agree", "agreeing"],
+          "correctAnswer": "agree",
+          "explanationAz": "«I am agree» HEÇ VAXT deyilmir — sadəcə «I agree with...»!"
+        },
+        {
+          "id": "u16-l4-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_although", "lex_it", "lex_rain", "lex_we", "lex_went", "lex_park"],
+          "promptAz": "Düzgün bağlayıcını seçin: «Yağış yağmasına baxmayaraq, parkda gəzdik.»",
+          "translationAz": "Yağış yağmasına baxmayaraq, parkda gəzdik.",
+          "sentenceBefore": "",
+          "sentenceAfter": "it rained, we walked in the park.",
+          "audioText": "Although it rained, we walked in the park.",
+          "options": ["Although", "However", "During"],
+          "correctAnswer": "Although",
+          "explanationAz": "İki hissəni bir cümlədə «-masına baxmayaraq» kimi bağlamaq üçün «Although» işlənir!"
+        },
+        {
+          "id": "u16-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_in", "lex_my", "lex_opinion", "lex_this", "lex_is", "lex_a", "lex_good", "lex_idea"],
+          "prompt": "Mənim fikrimcə, bu, yaxşı fikirdir.",
+          "audioText": "In my opinion, this is a good idea.",
+          "correctSentence": "In my opinion this is a good idea",
+          "tiles": ["In", "my", "opinion", "this", "is", "a", "good", "idea", "truth", "reason"],
+          "explanationAz": "«In my opinion, this is a good idea.» — fikir bildirmək üçün ən təbii A2 qəlibi!"
+        },
+        {
+          "id": "u16-l4-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_he", "lex_believe", "lex_it", "lex_is", "lex_the", "lex_truth"],
+          "prompt": "O bunun həqiqət olduğuna inanır.",
+          "contextHintAz": "Murad haqqında (kişi)",
+          "audioText": "He believes it is the truth.",
+          "correctSentence": "He believes it is the truth",
+          "tiles": ["He", "believes", "it", "is", "the", "truth", "agrees", "she"],
+          "explanationAz": "«He believes it is the truth.» — «he» ilə fel sonuna «-s» alır («believes»)."
+        },
+        {
+          "id": "u16-l4-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_actually", "lex_i", "lex_live", "lex_near", "lex_the", "lex_museum"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Actually, I live near the museum.",
+          "meaningAz": "Əslində, mən muzeyin yaxınlığında yaşayıram.",
+          "correctSentence": "Actually I live near the museum",
+          "tiles": ["Actually", "I", "live", "near", "the", "museum", "However", "in"],
+          "explanationAz": "«Actually, I live near the museum.» — «actually» = «əslində»."
+        },
+        {
+          "id": "u16-l4-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_agree", "lex_believe", "lex_opinion", "lex_although", "lex_actually"],
+          "promptAz": "Fikir və bağlayıcı sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "razılaşmaq", "en": "agree", "audioText": "agree", "lexemeId": "lex_agree" },
+            { "id": "p2", "az": "inanmaq", "en": "believe", "audioText": "believe", "lexemeId": "lex_believe" },
+            { "id": "p3", "az": "rəy / şəxsi fikir", "en": "opinion", "audioText": "opinion", "lexemeId": "lex_opinion" },
+            { "id": "p4", "az": "baxmayaraq ki", "en": "although", "audioText": "although", "lexemeId": "lex_although" },
+            { "id": "p5", "az": "əslində", "en": "actually", "audioText": "actually", "lexemeId": "lex_actually" }
+          ],
+          "explanationAz": "Əla! Fikir bildirmə və bağlayıcı sözləri tam mənimsədiniz."
+        },
+        {
+          "id": "u16-l4-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_it", "lex_was", "lex_expensive", "lex_however", "lex_we"],
+          "prompt": "Baha idi. Lakin biz onu aldıq.",
+          "contextHintAz": "Kitab haqqında (əşya)",
+          "audioText": "It was expensive. However, we bought it.",
+          "correctAnswer": "It was expensive. However, we bought it",
+          "explanationAz": "«It was expensive. However, we bought it.» — «However» ikinci cümləni ziddiyyətlə bağlayır."
+        }
+      ]
+    },
+    {
+      "id": "16-5",
+      "unitId": "unit-16",
+      "order": 5,
+      "titleAz": "A2 Yekun Sınağı",
+      "titleEn": "Unit 16 & Complete CEFR A2 Capstone",
+      "subtitleAz": "Bütün A2 bölmələrinin (16 bölmə, 80 dərs) yekun Bülbül sınağı!",
+      "xpReward": 35,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u16-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_while", "lex_we", "lex_were", "lex_wait", "lex_at", "lex_gate", "lex_friend", "lex_call"],
+          "promptAz": "Davam edən keçmiş zaman: «Biz minik qapısında gözləyərkən dostumuz zəng etdi.»",
+          "translationAz": "Biz minik qapısında gözləyərkən dostumuz zəng etdi.",
+          "sentenceBefore": "While we",
+          "sentenceAfter": "waiting at the gate, our friend called.",
+          "audioText": "While we were waiting at the gate, our friend called.",
+          "options": ["were", "was", "are"],
+          "correctAnswer": "were",
+          "explanationAz": "«we» ilə keçmişdə davam edən hərəkət «were waiting» olur!"
+        },
+        {
+          "id": "u16-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_this", "lex_is", "lex_the", "lex_hotel", "lex_where", "lex_we", "lex_last", "lex_summer"],
+          "promptAz": "Məkan nisbi əvəzliyini seçin: «Bu, keçən yay qaldığımız oteldir.»",
+          "translationAz": "Bu, keçən yay qaldığımız oteldir.",
+          "sentenceBefore": "This is the hotel",
+          "sentenceAfter": "we stayed last summer.",
+          "audioText": "This is the hotel where we stayed last summer.",
+          "options": ["where", "which", "who"],
+          "correctAnswer": "where",
+          "explanationAz": "Məkan («orada qaldığımız otel») üçün «where» işlənir!"
+        },
+        {
+          "id": "u16-l5-e03",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_if", "lex_weather", "lex_good", "lex_we", "lex_will", "lex_visit", "lex_museum"],
+          "promptAz": "Birinci şərti tamamlayın: «Hava yaxşı olsa, muzeyə baş çəkəcəyik.»",
+          "translationAz": "Hava yaxşı olsa, muzeyə baş çəkəcəyik.",
+          "sentenceBefore": "If the weather is good, we",
+          "sentenceAfter": "visit the museum.",
+          "audioText": "If the weather is good, we will visit the museum.",
+          "options": ["will", "would", "were"],
+          "correctAnswer": "will",
+          "explanationAz": "Birinci şərtin nəticə hissəsində «will + fel» işlənir!"
+        },
+        {
+          "id": "u16-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_woman", "lex_who", "lex_help", "lex_us", "lex_is", "lex_my", "lex_teacher"],
+          "prompt": "Bizə kömək edən qadın mənim müəllimimdir.",
+          "audioText": "The woman who helped us is my teacher.",
+          "correctSentence": "The woman who helped us is my teacher",
+          "tiles": ["The", "woman", "who", "helped", "us", "is", "my", "teacher", "which", "where"],
+          "explanationAz": "İnsanlar üçün «who» işlənir: «The woman who helped us is my teacher.»"
+        },
+        {
+          "id": "u16-l5-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_although", "lex_it", "lex_rain", "lex_we", "lex_the"],
+          "prompt": "Yağış yağmasına baxmayaraq, biz səfərdən zövq aldıq.",
+          "audioText": "Although it rained, we enjoyed the trip.",
+          "correctSentence": "Although it rained we enjoyed the trip",
+          "tiles": ["Although", "it", "rained", "we", "enjoyed", "the", "trip", "but", "however"],
+          "explanationAz": "«Although» olan cümlədə «but» işlənmir: «Although it rained, we enjoyed the trip.»"
+        },
+        {
+          "id": "u16-l5-e06",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_actually", "lex_i", "lex_agree", "lex_with", "lex_your", "lex_opinion"],
+          "prompt": "Actually, I agree with your opinion.",
+          "audioText": "Actually, I agree with your opinion.",
+          "correctSentence": "Əslində mən sənin rəyinlə razıyam",
+          "tiles": ["Əslində", "mən", "sənin", "rəyinlə", "razıyam", "Hal-hazırda", "narahatam"],
+          "explanationAz": "«Actually, I agree with your opinion.» — «Əslində, mən sənin rəyinlə razıyam.»"
+        },
+        {
+          "id": "u16-l5-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_while", "lex_she", "lex_was", "lex_read", "lex_the", "lex_cat", "lex_walk", "lex_quietly"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "While she was reading, the cat walked quietly.",
+          "meaningAz": "O (qadın) oxuyarkən pişik sakitcə gəzdi.",
+          "correctSentence": "While she was reading the cat walked quietly",
+          "tiles": ["While", "she", "was", "reading", "the", "cat", "walked", "quietly", "during", "quickly"],
+          "explanationAz": "«While she was reading» (davam edən) + «the cat walked quietly» (qısa hərəkət + «-ly» zərfi)."
+        },
+        {
+          "id": "u16-l5-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_this", "lex_is", "lex_the", "lex_suitcase", "lex_which", "lex_i", "lex_yesterday"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "This is the suitcase which I bought yesterday.",
+          "meaningAz": "Bu, dünən aldığım çamadandır.",
+          "correctSentence": "This is the suitcase which I bought yesterday",
+          "tiles": ["This", "is", "the", "suitcase", "which", "I", "bought", "yesterday", "who", "where"],
+          "explanationAz": "«suitcase» əşya olduğu üçün «which» işlənir!"
+        },
+        {
+          "id": "u16-l5-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_while", "lex_which", "lex_excited", "lex_explain", "lex_however"],
+          "promptAz": "Bölmə 16-nın əsas sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "ikən (davam edən iş)", "en": "while", "audioText": "while", "lexemeId": "lex_while" },
+            { "id": "p2", "az": "hansı ki (əşyalar)", "en": "which", "audioText": "which", "lexemeId": "lex_which" },
+            { "id": "p3", "az": "həyəcanlı / şad", "en": "excited", "audioText": "excited", "lexemeId": "lex_excited" },
+            { "id": "p4", "az": "izah etmək", "en": "explain", "audioText": "explain", "lexemeId": "lex_explain" },
+            { "id": "p5", "az": "lakin / bununla belə", "en": "however", "audioText": "however", "lexemeId": "lex_however" }
+          ],
+          "explanationAz": "Bölmə 16 lüğətini əla təkrarladınız!"
+        },
+        {
+          "id": "u16-l5-e10",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_actually", "lex_she", "lex_understand", "lex_the", "lex_reason", "lex_now"],
+          "prompt": "Actually, she understands the reason now.",
+          "audioText": "Actually, she understands the reason now.",
+          "correctAnswer": "Əslində o indi səbəbi başa düşür",
+          "acceptedAnswers": [
+            "Əslində o səbəbi indi başa düşür",
+            "Əslində indi səbəbi başa düşür",
+            "Əslində səbəbi indi başa düşür"
+          ],
+          "explanationAz": "«Actually, she understands the reason now.» — «Əslində, o indi səbəbi başa düşür.»"
+        },
+        {
+          "id": "u16-l5-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_please", "lex_explain", "lex_this", "lex_to", "lex_me", "lex_slowly"],
+          "prompt": "Zəhmət olmasa, bunu mənə yavaş-yavaş izah et.",
+          "audioText": "Please explain this to me slowly.",
+          "correctAnswer": "Please explain this to me slowly",
+          "acceptedAnswers": [
+            "Explain this to me slowly please",
+            "Please explain it to me slowly"
+          ],
+          "explanationAz": "«explain» felində mütləq «to me» işlənir («explain me» deyilmir!): «Please explain this to me slowly.»"
+        },
+        {
+          "id": "u16-l5-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_understand", "lex_english", "lex_and", "lex_my", "lex_family", "lex_is", "lex_proud", "lex_me"],
+          "prompt": "Mən ingilis dilini başa düşürəm və ailəm mənimlə fəxr edir.",
+          "audioText": "I understand English and my family is proud of me.",
+          "correctAnswer": "I understand English and my family is proud of me",
+          "acceptedAnswers": [
+            "I understand English and my family are proud of me"
+          ],
+          "explanationAz": "Təbriklər! Bülbülün tam 16 bölməsini (80 dərsi, 480+ sözü — bütün CEFR A1 və A2 proqramını) uğurla başa vurdunuz!"
+        }
+      ]
+    }
+  ]
+}

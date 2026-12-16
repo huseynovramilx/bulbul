@@ -223,5 +223,45 @@ describe("Smart Answer Grader (grader.ts)", () => {
         }).isCorrect
       ).toBe(false);
     });
+
+    it("supports A2 modal/future contractions and rejects wrong strict A2 grammar tokens", () => {
+      expect(
+        gradeAnswer("You shouldn't eat too much sugar", "You should not eat too much sugar", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("He must not park here", "He mustn't park here", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("She couldn't find her keys", "She could not find her keys", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("It'll rain tomorrow", "It will rain tomorrow", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+
+      // Strict A2 grammar tokens must never pass via typo/fuzzy tolerance
+      expect(
+        gradeAnswer("My bag is bigger then yours", "My bag is bigger than yours", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("How many water do you need", "How much water do you need", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("Have you ever gone to Baku", "Have you ever been to Baku", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+    });
   });
 });

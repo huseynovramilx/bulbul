@@ -109,14 +109,23 @@ describe("Learner Store: Placement Reward Guard & Streak Expiration (store.ts)",
     });
     expect(useLearnerStore.getState().unlockedUnit).toBe(8);
 
-    // Completing final unit checkpoint clamps cleanly at MAX_UNIT_NUMBER (8)
+    // Completing Unit 8 checkpoint unlocks Unit 9 (CEFR A2)
     useLearnerStore.getState().completeLessonSession({
       lessonId: "8-5",
       baseXp: 30,
       comboBonusXp: 5,
       accuracy: 100,
     });
-    expect(useLearnerStore.getState().unlockedUnit).toBe(8);
+    expect(useLearnerStore.getState().unlockedUnit).toBe(9);
+
+    // Completing final unit checkpoint clamps cleanly at MAX_UNIT_NUMBER (16)
+    useLearnerStore.getState().completeLessonSession({
+      lessonId: "16-5",
+      baseXp: 35,
+      comboBonusXp: 5,
+      accuracy: 100,
+    });
+    expect(useLearnerStore.getState().unlockedUnit).toBe(16);
   });
 
   it("defaults levelScale to cefr, switches cleanly to ielts, and resets on guest reset", () => {
