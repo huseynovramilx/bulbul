@@ -7,7 +7,7 @@
   "theme": "saffron",
   "grammarTip": {
     "titleAz": "Bölmə 2 Qrammatika İpucu: Söz Sırası (SVO), Artikllar və «do / does»",
-    "summaryAz": "Azərbaycanca düşünərkən cümlənin sonunda dediyimiz feli İngiliscədə 2-ci yerə gətiririk!",
+    "summaryAz": "Azərbaycanca düşünərkən cümlənin sonunda dediyimiz feli ingiliscədə 2-ci yerə gətiririk!",
     "sections": [
       {
         "headingAz": "1. Söz Sırası: SOV -> SVO Dəyişikliyi",
@@ -21,7 +21,7 @@
             "noteAz": "Həmçinin hərəkət feli («eat») olduqda «am» işlənmir («I am eat» — SƏHVDİR!)."
           },
           {
-            "az": "O (qadın), qəhvə içir.",
+            "az": "O (qadın) qəhvə içir.",
             "en": "She drinks coffee.",
             "audioText": "She drinks coffee.",
             "noteAz": "İndiki zamanda «he / she / it» ilə felin sonuna «-s» artırılır: eat -> eats, drink -> drinks."
@@ -48,7 +48,7 @@
             "az": "Mən almanı yeyirəm. (məlum olan həmin almanı)",
             "en": "I eat the apple.",
             "audioText": "I eat the apple.",
-            "noteAz": "Azərbaycancadakı «-nı/-ni» müəyyənlik şəkilçisi = İngiliscə «the» (/ðə/)!"
+            "noteAz": "Azərbaycancadakı «-nı/-ni» müəyyənlik şəkilçisi = ingiliscə «the» (/ðə/)!"
           }
         ],
         "phoneticNoteAz": "Sayılmayan isimlər (water, tea, coffee, milk, bread) ümumi mənada «a / an» qəbul etmir: «I drink water» («a water» demək olmaz)."
@@ -64,7 +64,7 @@
             "noteAz": "I / you / we / they -> do / don't"
           },
           {
-            "az": "O (kişi), çay içmir.",
+            "az": "O (kişi) çay içmir.",
             "en": "He doesn't drink tea.",
             "audioText": "He doesn't drink tea.",
             "wrongEn": "He doesn't drinks tea.",
@@ -92,7 +92,7 @@
           "wordEn": "an apple",
           "audioText": "an apple",
           "icon": "apple",
-          "phoneticHintAz": "«ən Ə-pəl» — sait səslə başladığı üçün «a» deyil, «an» işlənir!",
+          "phoneticHintAz": "«ən Ə-pıl» — sait səslə başladığı üçün «a» deyil, «an» işlənir!",
           "promptAz": "«an apple» ifadəsinin tərcüməsi nədir?",
           "options": ["(bir) alma", "(bir) çörək", "qəhvə", "süd"],
           "correctAnswer": "(bir) alma",
@@ -118,7 +118,7 @@
           "wordEn": "water and tea",
           "audioText": "water and tea",
           "icon": "tea",
-          "phoneticHintAz": "«wO-tər ənd ti:» — «water» yumru dodaqla (/w/) başlanır, «and» isə «və» deməkdir",
+          "phoneticHintAz": "«WO-tır ənd ti:» — «water» yumru dodaqla başlanır, «and» isə «və» deməkdir",
           "promptAz": "«water and tea» nə deməkdir?",
           "options": ["su və çay", "çörək və süd", "alma və yumurta", "qəhvə və çörək"],
           "correctAnswer": "su və çay",
@@ -136,6 +136,32 @@
           "options": ["çörək və qəhvə", "süd və su", "alma və çay", "yumurta və süd"],
           "correctAnswer": "çörək və qəhvə",
           "explanationAz": "«bread» — çörək, «and» — və, «coffee» — qəhvə."
+        },
+        {
+          "id": "u2-l1-e04b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_milk"],
+          "wordEn": "milk",
+          "audioText": "milk",
+          "icon": "cup",
+          "phoneticHintAz": "«milk» — qısa «i» ilə; sayılmayan isimdir",
+          "promptAz": "«milk» sözünün tərcüməsi nədir?",
+          "options": ["süd", "su", "çay", "qəhvə"],
+          "correctAnswer": "süd",
+          "explanationAz": "«milk» — «süd» deməkdir və sayılmayan isim kimi «a/an» qəbul etmir."
+        },
+        {
+          "id": "u2-l1-e04c",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_a", "lex_book"],
+          "wordEn": "a book",
+          "audioText": "a book",
+          "icon": "book",
+          "phoneticHintAz": "«e buk» — samitlə başladığı üçün «a» artiklı işlənir",
+          "promptAz": "«a book» ifadəsi nə deməkdir?",
+          "options": ["(bir) kitab", "(bir) alma", "(bir) yumurta", "çörək"],
+          "correctAnswer": "(bir) kitab",
+          "explanationAz": "«book» — «kitab»; samit səslə başladığı üçün qarşısında «a» işlənir."
         },
         {
           "id": "u2-l1-e05",
@@ -207,7 +233,7 @@
           "prompt": "Coffee, please.",
           "audioText": "Coffee, please.",
           "correctAnswer": "Qəhvə zəhmət olmasa",
-          "acceptedAnswers": ["Bir qəhvə zəhmət olmasa"],
+          "acceptedAnswers": ["Bir qəhvə zəhmət olmasa", "Zəhmət olmasa qəhvə", "Zəhmət olmasa bir qəhvə"],
           "explanationAz": "«Coffee, please» — «Qəhvə, zəhmət olmasa»."
         }
       ]
@@ -218,7 +244,7 @@
       "order": 2,
       "titleAz": "Cümlə Quruluşu",
       "titleEn": "SVO Action Verbs",
-      "subtitleAz": "Azərbaycanca SOV -> İngiliscə SVO (eat, drink, want, speak)",
+      "subtitleAz": "Azərbaycanca SOV -> ingiliscə SVO (eat, drink, want, speak)",
       "xpReward": 15,
       "isReview": false,
       "exercises": [
@@ -232,7 +258,8 @@
           "promptAz": "«I eat an apple» cümləsinin tərcüməsi hansıdır?",
           "options": ["Mən alma yeyirəm", "Mən su içirəm", "Mən almayam", "Sən çörək istəyirsən"],
           "correctAnswer": "Mən alma yeyirəm",
-          "explanationAz": "Söz sırasına diqqət: Mən (I) + yeyirəm (eat) + alma (an apple)!"
+          "explanationAz": "Söz sırasına diqqət: Mən (I) + yeyirəm (eat) + alma (an apple)!",
+          "phoneticHintAz": "«ay i:t ən Ə-pıl» — mübtəda + fel + tamamlıq (SVO)"
         },
         {
           "id": "u2-l2-e02",
@@ -242,9 +269,23 @@
           "audioText": "She drinks tea.",
           "icon": "tea",
           "promptAz": "«She drinks tea» nə deməkdir?",
-          "options": ["O (qadın), çay içir", "Mən çay içirəm", "O, çörək yeyir", "Sən qəhvə içirsən"],
-          "correctAnswer": "O (qadın), çay içir",
-          "explanationAz": "3-cü şəxsin təkində («he / she / it») felin sonuna «-s» əlavə olunur: «drinks»."
+          "options": ["O (qadın) çay içir", "Mən çay içirəm", "O, çörək yeyir", "Sən qəhvə içirsən"],
+          "correctAnswer": "O (qadın) çay içir",
+          "explanationAz": "3-cü şəxsin təkində («he / she / it») felin sonuna «-s» əlavə olunur: «drinks».",
+          "phoneticHintAz": "«şi: drinqs ti:» — «he/she/it» ilə felə «-s» artırılır"
+        },
+        {
+          "id": "u2-l2-e02b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_want", "lex_water"],
+          "wordEn": "I want water.",
+          "audioText": "I want water.",
+          "icon": "star",
+          "phoneticHintAz": "«ay want WO-tır» — «want» = istəmək",
+          "promptAz": "«I want water» cümləsi nə deməkdir?",
+          "options": ["Mən su istəyirəm", "Mən su içirəm", "Mən alma yeyirəm", "Mən çay istəmirəm"],
+          "correctAnswer": "Mən su istəyirəm",
+          "explanationAz": "«want» — «istəmək» felidir. Sayılmayan «water» qarşısında «a» artiklı olmur."
         },
         {
           "id": "u2-l2-e03",
@@ -256,7 +297,8 @@
           "promptAz": "«I speak English» nə deməkdir?",
           "options": ["Mən ingiliscə danışıram", "Mən Londondanam", "Mən kitab istəyirəm", "Sən müəllimsən"],
           "correctAnswer": "Mən ingiliscə danışıram",
-          "explanationAz": "Dil adları İngiliscədə həmişə böyük hərflə yazılır: «English»."
+          "explanationAz": "Dil adları ingiliscədə həmişə böyük hərflə yazılır: «English».",
+          "phoneticHintAz": "«ay spi:k İNQ-liş» — «speak» uzun «i:» səsi ilə deyilir"
         },
         {
           "id": "u2-l2-e04",
@@ -285,7 +327,7 @@
           "type": "fill_blank",
           "lexemeIds": ["lex_he", "lex_drink", "lex_coffee"],
           "promptAz": "Murad qəhvə içir — felin düzgün formasını seçin:",
-          "translationAz": "O (kişi), qəhvə içir.",
+          "translationAz": "O (kişi) qəhvə içir.",
           "sentenceBefore": "He",
           "sentenceAfter": "coffee.",
           "audioText": "He drinks coffee.",
@@ -337,7 +379,8 @@
           "prompt": "Mən ingiliscə danışıram.",
           "audioText": "I speak English.",
           "correctAnswer": "I speak English",
-          "explanationAz": "Əla SVO quruluşu: «I speak English»!"
+          "explanationAz": "Əla SVO quruluşu: «I speak English»!",
+          "acceptedAnswers": ["I am speaking English"]
         }
       ]
     },
@@ -358,7 +401,7 @@
           "wordEn": "I eat the apple.",
           "audioText": "I eat the apple.",
           "icon": "target",
-          "phoneticHintAz": "Sait qarşısında «the» -> «ði:» (/ðiː/), samit qarşısında «ðə» (/ðə/) kimi səslənir",
+          "phoneticHintAz": "Sait qarşısında «the» -> «thi:» (/ðiː/), samit qarşısında «thı» (/ðə/) kimi cingiltili «th» ilə səslənir",
           "promptAz": "«I eat the apple» cümləsi nəyi vurğulayır?",
           "options": [
             "Mən (həmin konkret) almanı yeyirəm",
@@ -367,7 +410,7 @@
             "O, alma yeyir"
           ],
           "correctAnswer": "Mən (həmin konkret) almanı yeyirəm",
-          "explanationAz": "Azərbaycan dilindəki «-nı/-ni» müəyyən təsirlik şəkilçisi («almanı») İngiliscədə «the» artiklına uyğun gəlir!"
+          "explanationAz": "Azərbaycan dilindəki «-nı/-ni» müəyyən təsirlik şəkilçisi («almanı») ingiliscədə «the» artiklına uyğun gəlir!"
         },
         {
           "id": "u2-l3-e01b",
@@ -452,7 +495,8 @@
           "audioText": "He wants an egg.",
           "correctSentence": "O yumurta istəyir",
           "tiles": ["O", "yumurta", "istəyir", "yumurtanı", "içir", "süd"],
-          "explanationAz": "«an egg» qeyri-müəyyəndir, ona görə «yumurtanı» deyil, «yumurta istəyir» tərcümə olunur."
+          "explanationAz": "«an egg» qeyri-müəyyəndir, ona görə «yumurtanı» deyil, «yumurta istəyir» tərcümə olunur.",
+          "acceptedAnswers": ["Yumurta istəyir"]
         },
         {
           "id": "u2-l3-e08",
@@ -476,7 +520,9 @@
           "prompt": "Mən bir alma yeyirəm.",
           "audioText": "I eat an apple.",
           "correctAnswer": "I eat an apple",
-          "explanationAz": "Saitlə başlayan «apple» qarşısında «an»: «I eat an apple»."
+          "explanationAz": "Saitlə başlayan «apple» qarşısında «an»: «I eat an apple».",
+          "contextHintAz": "Bir alma (a / an)",
+          "acceptedAnswers": ["I am eating an apple"]
         },
         {
           "id": "u2-l3-e10",
@@ -487,7 +533,8 @@
           "contextHintAz": "Konkret həmin almanı (-nı)",
           "audioText": "I eat the apple.",
           "correctAnswer": "I eat the apple",
-          "explanationAz": "«almanı» (müəyyən) -> «I eat the apple»!"
+          "explanationAz": "«almanı» (müəyyən) -> «I eat the apple»!",
+          "acceptedAnswers": ["I am eating the apple"]
         }
       ]
     },
@@ -509,14 +556,10 @@
           "audioText": "I don't drink coffee.",
           "icon": "coffee",
           "promptAz": "«I don't drink coffee» nə deməkdir?",
-          "options": [
-            "Mən qəhvə içmirəm",
-            "Mən qəhvə içirəm",
-            "Sən qəhvə istəyirsən?",
-            "O, qəhvə içmir"
-          ],
+          "options": ["Mən qəhvə içmirəm", "Mən qəhvə içirəm", "Sən qəhvə istəyirsən?", "O, qəhvə içmir"],
           "correctAnswer": "Mən qəhvə içmirəm",
-          "explanationAz": "Azərbaycancadakı «-mir/-mır» inkar şəkilçisi İngiliscədə feldən ƏVVƏL gələn «don't» (do not) sözüdür."
+          "explanationAz": "Azərbaycancadakı «-mir/-mır» inkar şəkilçisi ingiliscədə feldən ƏVVƏL gələn «don't» (do not) sözüdür.",
+          "phoneticHintAz": "«ay dount drinq KO:-fi» — «don't» = «do not»"
         },
         {
           "id": "u2-l4-e02",
@@ -525,15 +568,10 @@
           "wordEn": "He doesn't eat bread.",
           "audioText": "He doesn't eat bread.",
           "icon": "bread",
-          "phoneticHintAz": "«hi: DAZ-ənt i:t bred»",
+          "phoneticHintAz": "«hi: DAZ-ınt i:t bred»",
           "promptAz": "«He doesn't eat bread» cümləsini tərcümə edin:",
-          "options": [
-            "O (kişi), çörək yemir",
-            "O, çörək yeyir",
-            "Mən çörək yemirəm",
-            "Sən çörək yeyirsən?"
-          ],
-          "correctAnswer": "O (kişi), çörək yemir",
+          "options": ["O (kişi) çörək yemir", "O, çörək yeyir", "Mən çörək yemirəm", "Sən çörək yeyirsən?"],
+          "correctAnswer": "O (kişi) çörək yemir",
           "explanationAz": "«he / she / it» ilə inkarda «doesn't» işlənir və əsas feldən «-s» düşür («eat» deyilir, «eats» yox!)."
         },
         {
@@ -551,14 +589,28 @@
             "Sən Londondansan?"
           ],
           "correctAnswer": "Sən ingiliscə danışırsan?",
-          "explanationAz": "Azərbaycancada sual sadəcə intonasiya ilə düzəlir, İngiliscədə isə cümlənin əvvəlinə «Do» çıxır!"
+          "explanationAz": "Azərbaycancada sual sadəcə intonasiya ilə düzəlir, ingiliscədə isə cümlənin əvvəlinə «Do» çıxır!",
+          "phoneticHintAz": "«du: yu: spi:k İNQ-liş» — sual «Do» ilə başlayır"
+        },
+        {
+          "id": "u2-l4-e03b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_does", "lex_drink", "lex_tea"],
+          "wordEn": "Does she drink tea?",
+          "audioText": "Does she drink tea?",
+          "icon": "question",
+          "phoneticHintAz": "«daz şi: drinq ti:» — «he/she/it» ilə sualda «Does» işlənir",
+          "promptAz": "«Does she drink tea?» sualının mənası nədir?",
+          "options": ["O (qadın) çay içir?", "Sən çay içirsən?", "O (qadın) çay içmir", "O (kişi) qəhvə içir?"],
+          "correctAnswer": "O (qadın) çay içir?",
+          "explanationAz": "«he / she / it» ilə sual qurarkən «Do» deyil, «Does» cümlənin əvvəlinə keçir və fel «-s» qəbul etmir!"
         },
         {
           "id": "u2-l4-e04",
           "type": "fill_blank",
           "lexemeIds": ["lex_does", "lex_she", "lex_drink"],
           "promptAz": "Qadın haqqında sual: «O, çay içir?»",
-          "translationAz": "O (qadın), çay içir?",
+          "translationAz": "O (qadın) çay içir?",
           "sentenceBefore": "",
           "sentenceAfter": "she drink tea?",
           "audioText": "Does she drink tea?",
@@ -571,7 +623,7 @@
           "type": "fill_blank",
           "lexemeIds": ["lex_doesnt", "lex_he", "lex_speak"],
           "promptAz": "Murad haqqında inkar: «O, ingiliscə danışmır.»",
-          "translationAz": "O (kişi), ingiliscə danışmır.",
+          "translationAz": "O (kişi) ingiliscə danışmır.",
           "sentenceBefore": "He",
           "sentenceAfter": "speak English.",
           "audioText": "He doesn't speak English.",
@@ -633,7 +685,8 @@
           "prompt": "Sən ingiliscə danışırsan?",
           "audioText": "Do you speak English?",
           "correctAnswer": "Do you speak English",
-          "explanationAz": "İngilis dilinin ən vacib sualı: «Do you speak English?»"
+          "explanationAz": "İngilis dilinin ən vacib sualı: «Do you speak English?»",
+          "acceptedAnswers": ["Are you speaking English"]
         }
       ]
     },
@@ -671,7 +724,7 @@
           "audioText": "I drink the tea.",
           "options": ["the", "a", "an"],
           "correctAnswer": "the",
-          "explanationAz": "Azərbaycancadakı «çay-ı» müəyyənlik şəkilçisi İngiliscədə «the tea» olur."
+          "explanationAz": "Azərbaycancadakı «çay-ı» müəyyənlik şəkilçisi ingiliscədə «the tea» olur."
         },
         {
           "id": "u2-l5-e03",
@@ -703,7 +756,7 @@
           "lexemeIds": ["lex_she", "lex_eat", "lex_an", "lex_apple"],
           "promptAz": "Səsi dinləyin və cümləni qurun:",
           "audioText": "She eats an apple.",
-          "meaningAz": "O (qadın), bir alma yeyir.",
+          "meaningAz": "O (qadın) bir alma yeyir.",
           "correctSentence": "She eats an apple",
           "tiles": ["She", "eats", "an", "apple", "eat", "a", "He"],
           "explanationAz": "«She eats an apple.» — həm «-s» sonluğu, həm də «an» artiklı!"

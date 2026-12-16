@@ -1,12 +1,43 @@
 import { describe, expect, it } from "vitest";
 import {
   formatHelperTokenForInput,
+  formatTileForBank,
+  formatTileForTray,
   resolveLexemeIdsForPairs,
 } from "./lessonHelpers";
 import { getLessonById } from "./curriculum";
 import type { MatchPairsExercise } from "./schema";
 
 describe("Lesson Helpers: Chip Casing & Match-Pairs SRS Mapping", () => {
+  it("normalizes word-bank tiles in the bank and capitalizes tray index 0 (en & az)", () => {
+    // English bank normalization preserves I / contractions / proper nouns and lowercases starters
+    expect(formatTileForBank("The", "en")).toBe("the");
+    expect(formatTileForBank("She", "en")).toBe("she");
+    expect(formatTileForBank("I", "en")).toBe("I");
+    expect(formatTileForBank("I'm", "en")).toBe("I'm");
+    expect(formatTileForBank("Baku", "en")).toBe("Baku");
+    expect(formatTileForBank("Monday", "en")).toBe("Monday");
+    expect(formatTileForBank("Murad", "en")).toBe("Murad");
+
+    // Tray capitalizes position 0 and keeps subsequent positions bank-formatted
+    expect(formatTileForTray("the", 0, "en")).toBe("The");
+    expect(formatTileForTray("the", 2, "en")).toBe("the");
+    expect(formatTileForTray("Baku", 3, "en")).toBe("Baku");
+
+    // Azerbaijani bank normalization handles dotted İ -> i and preserves Bakı/London/Azərbaycan country stems
+    expect(formatTileForBank("İki", "az")).toBe("iki");
+    expect(formatTileForBank("Bəli", "az")).toBe("bəli");
+    expect(formatTileForBank("O", "az")).toBe("o");
+    expect(formatTileForBank("Bakıdanam", "az")).toBe("Bakıdanam");
+    expect(formatTileForBank("Londondandır", "az")).toBe("Londondandır");
+    expect(formatTileForBank("Azerbaijan", "en")).toBe("Azerbaijan");
+    expect(formatTileForBank("Azərbaycandanam", "az")).toBe("Azərbaycandanam");
+    expect(formatTileForBank("Azərbaycanca", "az")).toBe("azərbaycanca");
+
+    expect(formatTileForTray("iki", 0, "az")).toBe("İki");
+    expect(formatTileForTray("iki", 1, "az")).toBe("iki");
+  });
+
   it("inserts I'm, don't, and doesn't with proper casing instead of I'M / DON'T (Bug #9)", () => {
     const imStart = formatHelperTokenForInput({
       rawToken: "I'm",

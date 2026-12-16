@@ -7,7 +7,7 @@
   "theme": "lapis",
   "grammarTip": {
     "titleAz": "Bölmə 4 Qrammatika İpucu: «have / has», «be» İnkarı və Sifətlər",
-    "summaryAz": "Azərbaycancadakı «Mənim ... var» qəlibini və «deyil» inkarını İngiliscənin məntiqi ilə qurmağı öyrənək!",
+    "summaryAz": "Azərbaycancadakı «Mənim ... var» qəlibini və «deyil» inkarını ingiliscənin məntiqi ilə qurmağı öyrənək!",
     "sections": [
       {
         "headingAz": "1. «deyil» və Sual: «am not / isn't / aren't»",
@@ -102,7 +102,7 @@
           "wordEn": "They are my friends.",
           "audioText": "They are my friends.",
           "icon": "users",
-          "phoneticHintAz": "«ðey a:r may frendz» — «friend» sözündəki «i» oxunmur!",
+          "phoneticHintAz": "«they a:r may frendz» — «friend» sözündəki «i» oxunmur!",
           "promptAz": "«They are my friends» nə deməkdir?",
           "options": [
             "Onlar mənim dostlarımdır",
@@ -120,7 +120,7 @@
           "wordEn": "our / their",
           "audioText": "our family, their family",
           "icon": "users",
-          "phoneticHintAz": "«AU-ər» (bizim) | «ðer» (onların)",
+          "phoneticHintAz": "«AU-ır» (bizim) | «ther» (onların — cingiltili «th» /ð/)",
           "promptAz": "«our» və «their» sözlərinin düzgün tərcüməsi hansıdır?",
           "options": ["bizim / onların", "mənim / sənin", "onun / bizim", "biz / onlar"],
           "correctAnswer": "bizim / onların",
@@ -133,14 +133,9 @@
           "wordEn": "nice people",
           "audioText": "nice people",
           "icon": "smile",
-          "phoneticHintAz": "«nays Pİ:-pəl» — «people» artıq cəm isimdir!",
+          "phoneticHintAz": "«nays Pİ:-pıl» — «people» artıq cəm isimdir!",
           "promptAz": "«The people are nice» cümləsinin mənası nədir?",
-          "options": [
-            "İnsanlar mehribandır",
-            "Dostlar evdədir",
-            "Tələbələr Bakıdandır",
-            "Ailəmiz xoşbəxtdir"
-          ],
+          "options": ["İnsanlar mehribandır", "Dostlar evdədir", "Tələbələr Bakıdandır", "Ailəmiz xoşbəxtdir"],
           "correctAnswer": "İnsanlar mehribandır",
           "explanationAz": "«people» (insanlar) artıq cəm olduğu üçün «are» ilə işlənir; «nice» — xoş / mehriban."
         },
@@ -204,7 +199,7 @@
             { "id": "p4", "az": "onların", "en": "their", "audioText": "their", "lexemeId": "lex_their" },
             { "id": "p5", "az": "insanlar", "en": "people", "audioText": "people", "lexemeId": "lex_people" }
           ],
-          "explanationAz": "Cəm əvəzlikləri və iyəlik sözlərini əla öyrəndiniz!"
+          "explanationAz": "Cəm əvəzlikləri və yiyəlik sözlərini əla öyrəndiniz!"
         },
         {
           "id": "u4-l1-e10",
@@ -235,7 +230,7 @@
           "wordEn": "I am not tired.",
           "audioText": "I am not tired.",
           "icon": "battery_low",
-          "phoneticHintAz": "«ay əm nat TAY-ərd»",
+          "phoneticHintAz": "«ay əm nat TAY-ırd»",
           "promptAz": "«I am not tired» nə deməkdir?",
           "options": ["Mən yorğun deyiləm", "Mən yorğunam", "Mən acam", "Mən hazıram"],
           "correctAnswer": "Mən yorğun deyiləm",
@@ -248,15 +243,10 @@
           "wordEn": "He isn't here.",
           "audioText": "He isn't here.",
           "icon": "pin",
-          "phoneticHintAz": "«hi: İZ-ənt hir»",
+          "phoneticHintAz": "«hi: İZ-ınt hir»",
           "promptAz": "«He isn't here» cümləsinin tərcüməsi hansıdır?",
-          "options": [
-            "O (kişi), burada deyil",
-            "O (kişi), buradadır",
-            "Onlar burada deyillər",
-            "Mən burada deyiləm"
-          ],
-          "correctAnswer": "O (kişi), burada deyil",
+          "options": ["O (kişi) burada deyil", "O (kişi) buradadır", "Onlar burada deyillər", "Mən burada deyiləm"],
+          "correctAnswer": "O (kişi) burada deyil",
           "explanationAz": "«isn't» = «is not» (deyil), «here» = burada."
         },
         {
@@ -342,7 +332,15 @@
           "prompt": "Are you ready?",
           "audioText": "Are you ready?",
           "correctAnswer": "Sən hazırsan",
-          "acceptedAnswers": ["Hazırsan", "Siz hazırsınız", "Hazırsınız"],
+          "acceptedAnswers": [
+            "Hazırsan",
+            "Siz hazırsınız",
+            "Hazırsınız",
+            "Sən hazırsanmı",
+            "Hazırsanmı",
+            "Siz hazırsınızmı",
+            "Hazırsınızmı"
+          ],
           "explanationAz": "«Are you ready?» — «Sən hazırsan?» / «Siz hazırsınız?»"
         },
         {
@@ -364,7 +362,7 @@
       "order": 3,
       "titleAz": "Mənim ... Var",
       "titleEn": "Possession: have & has",
-      "subtitleAz": "«I have» / «She has» — Azərbaycancadakı «... var» qəlibi",
+      "subtitleAz": "«I have» / «She has» — azərbaycancadakı «... var» qəlibi",
       "xpReward": 15,
       "isReview": false,
       "exercises": [
@@ -375,11 +373,11 @@
           "wordEn": "I have a car.",
           "audioText": "I have a car.",
           "icon": "car",
-          "phoneticHintAz": "«ay həv ə ka:r» — «have» sözündə bizim «ə» səsi var!",
+          "phoneticHintAz": "«ay həv e ka:r» — «have» sözündə bizim «ə» səsi var!",
           "promptAz": "«I have a car» cümləsi nə deməkdir?",
           "options": ["Mənim maşınım var", "Mən maşındayam", "Mən maşın istəyirəm", "Onun maşını var"],
           "correctAnswer": "Mənim maşınım var",
-          "explanationAz": "Azərbaycancadakı «Mənim ... var» İngiliscədə «I have ...» qəlibi ilə ifadə olunur!"
+          "explanationAz": "Azərbaycancadakı «Mənim ... var» ingiliscədə «I have ...» qəlibi ilə ifadə olunur!"
         },
         {
           "id": "u4-l3-e02",
@@ -388,7 +386,7 @@
           "wordEn": "She has a phone.",
           "audioText": "She has a phone.",
           "icon": "phone",
-          "phoneticHintAz": "«şi: həz ə foun» — «ph» həmişə «f» oxunur!",
+          "phoneticHintAz": "«şi: həz e foun» — «ph» həmişə «f» oxunur!",
           "promptAz": "«She has a phone» nə deməkdir?",
           "options": [
             "Onun (qadının) telefonu var",
@@ -406,7 +404,7 @@
           "wordEn": "a bag and a key",
           "audioText": "a bag and a key",
           "icon": "bag",
-          "phoneticHintAz": "«ə bəq ənd ə ki:»",
+          "phoneticHintAz": "«e bəq ənd e ki:»",
           "promptAz": "«bag» və «key» sözlərinin tərcüməsi nədir?",
           "options": ["çanta və açar", "maşın və telefon", "ev və it", "kitab və masa"],
           "correctAnswer": "çanta və açar",
@@ -419,14 +417,9 @@
           "wordEn": "a dog and a house",
           "audioText": "a dog and a house",
           "icon": "dog",
-          "phoneticHintAz": "«ə do:q ənd ə haus»",
+          "phoneticHintAz": "«e do:q ənd e haus»",
           "promptAz": "«They have a dog and a house» nə deməkdir?",
-          "options": [
-            "Onların iti və evi var",
-            "Onların pişiyi və maşını var",
-            "Bizim evimiz var",
-            "İt evdədir"
-          ],
+          "options": ["Onların iti və evi var", "Onların pişiyi və maşını var", "Bizim evimiz var", "İt evdədir"],
           "correctAnswer": "Onların iti və evi var",
           "explanationAz": "«dog» — it, «house» — ev (bina)."
         },
@@ -500,7 +493,8 @@
           "prompt": "Mənim çantam var.",
           "audioText": "I have a bag.",
           "correctAnswer": "I have a bag",
-          "explanationAz": "Əla! «Mənim çantam var» -> «I have a bag»."
+          "explanationAz": "Əla! «Mənim çantam var» -> «I have a bag».",
+          "acceptedAnswers": ["I have got a bag"]
         }
       ]
     },
@@ -534,14 +528,9 @@
           "wordEn": "hot tea / cold water",
           "audioText": "hot tea, cold water",
           "icon": "flame",
-          "phoneticHintAz": "«hat ti:» (isti çay) | «kould wO-tər» (soyuq su)",
+          "phoneticHintAz": "«hat ti:» (isti çay) | «kould WO-tır» (soyuq su)",
           "promptAz": "«hot tea» və «cold water» nə deməkdir?",
-          "options": [
-            "isti çay və soyuq su",
-            "soyuq çay və isti su",
-            "yeni çay və köhnə su",
-            "yaxşı çay və pis su"
-          ],
+          "options": ["isti çay və soyuq su", "soyuq çay və isti su", "yeni çay və köhnə su", "yaxşı çay və pis su"],
           "correctAnswer": "isti çay və soyuq su",
           "explanationAz": "«hot» — isti, «cold» — soyuq."
         },
@@ -639,7 +628,8 @@
           "prompt": "Mənim yeni telefonum var.",
           "audioText": "I have a new phone.",
           "correctAnswer": "I have a new phone",
-          "explanationAz": "«a + sifət + isim»: «I have a new phone»!"
+          "explanationAz": "«a + sifət + isim»: «I have a new phone»!",
+          "acceptedAnswers": ["I have got a new phone"]
         }
       ]
     },
@@ -745,7 +735,7 @@
           "prompt": "She is my friend.",
           "audioText": "She is my friend.",
           "correctAnswer": "O mənim dostumdur",
-          "acceptedAnswers": ["Mənim dostumdur", "Dostumdur"],
+          "acceptedAnswers": ["Mənim dostumdur", "Dostumdur", "O mənim rəfiqəmdir", "Mənim rəfiqəmdir", "Rəfiqəmdir"],
           "explanationAz": "«She is my friend» — «O, mənim dostumdur»."
         },
         {
@@ -757,7 +747,8 @@
           "contextHintAz": "Konkret həmin açar (the key)",
           "audioText": "Do you have the key?",
           "correctAnswer": "Do you have the key",
-          "explanationAz": "«Do you have the key?» — «have» ilə sual «Do / Does» vasitəsilə qurulur!"
+          "explanationAz": "«Do you have the key?» — «have» ilə sual «Do / Does» vasitəsilə qurulur!",
+          "acceptedAnswers": ["Have you got the key"]
         },
         {
           "id": "u4-l5-e10",

@@ -7,7 +7,7 @@
   "theme": "copper",
   "grammarTip": {
     "titleAz": "Bölmə 6 Qrammatika İpucu: İndi (-ing) vs. Vərdiş, «can» və Səyahət",
-    "summaryAz": "Azərbaycancadakı «-ır/-ir» şəkilçisinin İngiliscədə 2 fərqli zamana bölünməsini və «can» qaydalarını öyrənək!",
+    "summaryAz": "Azərbaycancadakı «-ır/-ir» şəkilçisinin ingiliscədə 2 fərqli zamana bölünməsini və «can» qaydalarını öyrənək!",
     "sections": [
       {
         "headingAz": "1. «İndi» (-ing) yoxsa «Adətən» (Sadə İndiki)?",
@@ -33,7 +33,7 @@
         "explanationAz": "«can» modal feli bütün şəxslərlə eyni qalır — nə «-s», nə də «to» qəbul etmir!",
         "contrastPairs": [
           {
-            "az": "O (qadın), üzə bilir.",
+            "az": "O (qadın) üzə bilir.",
             "en": "She can swim.",
             "audioText": "She can swim.",
             "wrongEn": "She cans swim. / She can to swim.",
@@ -64,7 +64,7 @@
             "wrongEn": "that tickets"
           }
         ],
-        "phoneticNoteAz": "Səssiz hərflərə diqqət: «listen» -> «Lİ-sən» («t» oxunmur!), «walk» -> «wO:k» («l» oxunmur!), «right» -> «rayt» («gh» oxunmur!)."
+        "phoneticNoteAz": "Səssiz hərflərə diqqət: «listen» -> «Lİ-sın» («t» oxunmur!), «walk» -> «wo:k» («l» oxunmur!), «right» -> «rayt» («gh» oxunmur!)."
       }
     ]
   },
@@ -99,7 +99,7 @@
           "wordEn": "watch, listen, cook",
           "audioText": "watch, listen, cook",
           "icon": "headphones",
-          "phoneticHintAz": "«wAç» (baxmaq) | «Lİ-sən» (dinləmək, «t» oxunmur!) | «kuk» (bişirmək)",
+          "phoneticHintAz": "«waç» (baxmaq) | «Lİ-sın» (dinləmək, «t» oxunmur!) | «kuk» (bişirmək)",
           "promptAz": "«watch, listen, cook» fellərinin düzgün ardıcıllığı hansıdır?",
           "options": [
             "baxmaq, dinləmək, bişirmək",
@@ -117,7 +117,7 @@
           "wordEn": "walk, play, wait",
           "audioText": "walk, play, wait",
           "icon": "footprints",
-          "phoneticHintAz": "«wO:k» («l» oxunmur!) | «pley» | «weyt»",
+          "phoneticHintAz": "«wo:k» («l» oxunmur!) | «pley» | «weyt»",
           "promptAz": "«walk, play, wait» felləri nə deməkdir?",
           "options": [
             "gəzmək, oynamaq, gözləmək",
@@ -184,7 +184,7 @@
           "lexemeIds": ["lex_she", "lex_is", "lex_listen", "lex_now"],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "She is listening now.",
-          "meaningAz": "O (qadın), indi qulaq asır.",
+          "meaningAz": "O (qadın) indi qulaq asır.",
           "correctSentence": "She is listening now",
           "tiles": ["She", "is", "listening", "now", "listen", "are", "He"],
           "explanationAz": "«She is listening now.» — «listen» sözündə «t» oxunmur!"
@@ -211,7 +211,9 @@
           "prompt": "Biz indi baxırıq.",
           "audioText": "We are watching now.",
           "correctAnswer": "We are watching now",
-          "explanationAz": "«We are watching now» / «We're watching now» — əla!"
+          "explanationAz": "«We are watching now» / «We're watching now» — əla!",
+          "contextHintAz": "Filmə / televizora baxırıq (watch)",
+          "acceptedAnswers": ["We are looking now", "Now we are watching"]
         }
       ]
     },
@@ -232,7 +234,7 @@
           "wordEn": "usually / but",
           "audioText": "I usually drink tea, but I am drinking coffee now.",
           "icon": "repeat",
-          "phoneticHintAz": "«YU:-ju-ə-li» (adətən) | «bat» (amma)",
+          "phoneticHintAz": "«YU:-ju-ı-li» (adətən) | «bat» (amma)",
           "promptAz": "«I usually drink tea, but I am drinking coffee now» nə deməkdir?",
           "options": [
             "Mən adətən çay içirəm, amma indi qəhvə içirəm",
@@ -261,7 +263,7 @@
           "type": "fill_blank",
           "lexemeIds": ["lex_usually", "lex_drink"],
           "promptAz": "Vərdiş («usually»)! Hansı forma doğrudur?",
-          "translationAz": "O (qadın), adətən səhər çay içir.",
+          "translationAz": "O (qadın) adətən səhər çay içir.",
           "sentenceBefore": "She usually",
           "sentenceAfter": "tea in the morning.",
           "audioText": "She usually drinks tea in the morning.",
@@ -274,7 +276,7 @@
           "type": "fill_blank",
           "lexemeIds": ["lex_now", "lex_read"],
           "promptAz": "İndi («now»)! Hansı forma doğrudur?",
-          "translationAz": "O (qadın), indi kitab oxuyur.",
+          "translationAz": "O (qadın) indi kitab oxuyur.",
           "sentenceBefore": "She",
           "sentenceAfter": "a book now.",
           "audioText": "She is reading a book now.",
@@ -323,7 +325,7 @@
           "lexemeIds": ["lex_he", "lex_usually", "lex_walk", "lex_to", "lex_work"],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "He usually walks to work.",
-          "meaningAz": "O (kişi), adətən işə piyada gedir.",
+          "meaningAz": "O (kişi) adətən işə piyada gedir.",
           "correctSentence": "He usually walks to work",
           "tiles": ["He", "usually", "walks", "to", "work", "walking", "is"],
           "explanationAz": "«He usually walks to work.» — vərdiş olduğu üçün sadə zaman («walks»)!"
@@ -350,7 +352,8 @@
           "prompt": "Mən indi ingilis dili oxuyuram.",
           "audioText": "I am studying English now.",
           "correctAnswer": "I am studying English now",
-          "explanationAz": "Əla! «I am studying English now» / «I'm studying English now»!"
+          "explanationAz": "Əla! «I am studying English now» / «I'm studying English now»!",
+          "acceptedAnswers": ["Now I am studying English", "I am learning English now", "Now I am learning English"]
         }
       ]
     },
@@ -373,8 +376,8 @@
           "icon": "waves",
           "phoneticHintAz": "«şi: kən swim» — «can» heç vaxt «-s» qəbul etmir!",
           "promptAz": "«She can swim» cümləsi nə deməkdir?",
-          "options": ["O (qadın), üzə bilir", "O (qadın), üzə bilmir", "O (qadın), maşın sürür", "O, indi üzür"],
-          "correctAnswer": "O (qadın), üzə bilir",
+          "options": ["O (qadın) üzə bilir", "O (qadın) üzə bilmir", "O (qadın) maşın sürür", "O, indi üzür"],
+          "correctAnswer": "O (qadın) üzə bilir",
           "explanationAz": "«can» — bacarmaq / -(y)ə bilmək, «swim» — üzmək."
         },
         {
@@ -387,12 +390,12 @@
           "phoneticHintAz": "«hi: kənt drayv»",
           "promptAz": "«He can't drive» nə deməkdir?",
           "options": [
-            "O (kişi), maşın sürə bilmir",
-            "O (kişi), maşın sürə bilir",
+            "O (kişi) maşın sürə bilmir",
+            "O (kişi) maşın sürə bilir",
             "Onun maşını yoxdur",
             "Mən maşın sürə bilmirəm"
           ],
-          "correctAnswer": "O (kişi), maşın sürə bilmir",
+          "correctAnswer": "O (kişi) maşın sürə bilmir",
           "explanationAz": "«can't» (= cannot) — bacarmamaq; «drive» — maşın sürmək."
         },
         {
@@ -402,7 +405,7 @@
           "wordEn": "help / open",
           "audioText": "Can you help? The shop is open.",
           "icon": "door",
-          "phoneticHintAz": "«help» (kömək etmək) | «OU-pən» (açmaq / açıq)",
+          "phoneticHintAz": "«help» (kömək etmək) | «OU-pın» (açmaq / açıq)",
           "promptAz": "«The shop is open now» cümləsi nə deməkdir?",
           "options": ["Mağaza indi açıqdır", "Mağaza bağlıdır", "Kömək edə bilərsən?", "Otel buradadır"],
           "correctAnswer": "Mağaza indi açıqdır",
@@ -510,7 +513,7 @@
           "wordEn": "this / that / these / those",
           "audioText": "this book, that hotel, these books, those tickets",
           "icon": "layers",
-          "phoneticHintAz": "«ðis» (bu) | «ðət» (o — uzaq) | «ði:z» (bunlar) | «ðouz» (onlar — uzaq)",
+          "phoneticHintAz": "«this» (bu) | «thət» (o — uzaq) | «thi:z» (bunlar) | «thouz» (onlar — uzaq) — hamısı cingiltili «th» (/ð/) ilə",
           "promptAz": "Yaxındakı cəm əşyalar üçün («bu kitablar») hansı söz seçilir?",
           "options": ["these books", "this books", "that books", "those book"],
           "correctAnswer": "these books",
@@ -553,17 +556,30 @@
           "explanationAz": "«on the left» — solda, «on the right» — sağda, «near» — yaxın / yanında."
         },
         {
-          "id": "u6-l4-e04",
+          "id": "u6-l4-e04a",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_buy", "lex_pay", "lex_when", "lex_why"],
-          "wordEn": "buy, pay, when, why",
-          "audioText": "buy a ticket, pay here, when, why",
+          "lexemeIds": ["lex_buy", "lex_pay"],
+          "wordEn": "buy / pay",
+          "audioText": "buy a ticket, pay here",
           "icon": "shopping",
-          "phoneticHintAz": "«bay» (almaq) | «pey» (ödəmək) | «wen» (nə vaxt) | «way» (niyə)",
+          "phoneticHintAz": "«bay» (almaq) | «pey» (ödəmək)",
+          "promptAz": "«buy» və «pay» fellərinin mənası nədir?",
+          "options": ["almaq və ödəmək", "açmaq və gözləmək", "gəzmək və sürmək", "oxumaq və yazmaq"],
+          "correctAnswer": "almaq və ödəmək",
+          "explanationAz": "«buy» — satın almaq, «pay» — ödəmək."
+        },
+        {
+          "id": "u6-l4-e04b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_when", "lex_why"],
+          "wordEn": "when / why",
+          "audioText": "When is the train? Why are you tired?",
+          "icon": "question",
+          "phoneticHintAz": "«wen» (nə vaxt) | «way» (niyə)",
           "promptAz": "«when» və «why» sual sözləri nə deməkdir?",
-          "options": ["nə vaxt və niyə", "harada və kim", "nə və neçəyə", "almaq və ödəmək"],
+          "options": ["nə vaxt və niyə", "harada və kim", "nə və neçəyə", "solda və sağda"],
           "correctAnswer": "nə vaxt və niyə",
-          "explanationAz": "«buy» — almaq, «pay» — ödəmək, «when» — nə vaxt, «why» — niyə."
+          "explanationAz": "«when» — nə vaxt, «why» — niyə / nə üçün."
         },
         {
           "id": "u6-l4-e05",
@@ -664,8 +680,8 @@
           "id": "u6-l5-e01",
           "type": "fill_blank",
           "lexemeIds": ["lex_now", "lex_cook"],
-          "promptAz": "Elə indi davam edir: «O (kişi), indi yemək bişirir.»",
-          "translationAz": "O (kişi), indi bişirir.",
+          "promptAz": "Elə indi davam edir: «O (kişi) indi yemək bişirir.»",
+          "translationAz": "O (kişi) indi bişirir.",
           "sentenceBefore": "He",
           "sentenceAfter": "now.",
           "audioText": "He is cooking now.",
@@ -720,6 +736,17 @@
           "explanationAz": "«The hotel is on the right.» — «Otel sağdadır.»"
         },
         {
+          "id": "u6-l5-e05b",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_cafe", "lex_is", "lex_on", "lex_left"],
+          "prompt": "Kafe soldadır.",
+          "audioText": "The cafe is on the left.",
+          "correctSentence": "The cafe is on the left",
+          "tiles": ["The", "cafe", "is", "on", "the", "left", "right", "in"],
+          "explanationAz": "«Solda» ifadəsi «on the left», «sağda» isə «on the right» olur."
+        },
+        {
           "id": "u6-l5-e06",
           "type": "match_pairs",
           "lexemeIds": ["lex_play", "lex_help", "lex_open", "lex_buy", "lex_pay"],
@@ -752,7 +779,7 @@
           "prompt": "The cafe is near the park.",
           "audioText": "The cafe is near the park.",
           "correctAnswer": "Kafe parkın yanındadır",
-          "acceptedAnswers": ["Kafe parka yaxındır", "Kafe parkın yaxınlığındadır"],
+          "acceptedAnswers": ["Kafe parka yaxındır", "Kafe parkın yaxınlığındadır", "Kafe parkın yaxınındadır"],
           "explanationAz": "«The cafe is near the park» — «Kafe parkın yanındadır / parka yaxındır»."
         },
         {
@@ -774,7 +801,8 @@
           "prompt": "Mən ingiliscə oxuya və danışa bilirəm.",
           "audioText": "I can read and speak English.",
           "correctAnswer": "I can read and speak English",
-          "explanationAz": "Təbriklər! Bülbülün bütün 6 bölməsini (30 dərsi, tam A1 səviyyəsini) möhtəşəm şəkildə başa vurdunuz!"
+          "explanationAz": "Təbriklər! 6-cı Bölməni uğurla başa vurdunuz — növbəti dayanacaq: Ünsiyyət və Keçmiş Zaman!",
+          "acceptedAnswers": ["I can read and speak in English"]
         }
       ]
     }

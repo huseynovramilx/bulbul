@@ -1,0 +1,847 @@
+{
+  "id": "unit-7",
+  "number": 7,
+  "titleAz": "Ünsiyyət və Keçmiş Zaman",
+  "titleEn": "Social English, Object Pronouns & Past Simple",
+  "descriptionAz": "Gündəlik salamlaşma, Azərbaycan, obyekt əvəzlikləri (me, him, her, us, them) və keçmiş zaman (was / were, did / didn't).",
+  "theme": "indigo",
+  "grammarTip": {
+    "titleAz": "Bölmə 7 Qrammatika İpucu: Obyekt Əvəzlikləri və Keçmiş Zaman",
+    "summaryAz": "«Mənə / onu / bizimlə» deməyi və dünən baş vermiş hadisələri (was/were, went/had/did) ingiliscə ifadə etməyi öyrənək!",
+    "sections": [
+      {
+        "headingAz": "1. Obyekt Əvəzlikləri: «me, him, her, us, them» və «with»",
+        "explanationAz": "Azərbaycancada «mən-i / mən-ə / mən-imlə» şəkilçilərlə düzəlir. İngiliscədə isə feldən və «with» (ilə) sözönündən sonra «I / he / she / we / they» əvəzinə obyekt formaları işlənir:",
+        "contrastPairs": [
+          {
+            "az": "Mənə kömək edə bilərsən? / Bizimlə gəl.",
+            "en": "Can you help me? / Come with us.",
+            "audioText": "Can you help me? Come with us.",
+            "wrongEn": "Can you help I? / Come with we.",
+            "noteAz": "«I» -> «me», «we» -> «us», «he» -> «him», «she» -> «her», «they» -> «them»."
+          },
+          {
+            "az": "Mən onu (kişini) tanıyıram. / Mən onları gördüm.",
+            "en": "I know him. / I saw them.",
+            "audioText": "I know him. I saw them.",
+            "noteAz": "«with» (ilə) isim və ya əvəzliyin ÖNÜNDƏ gəlir: «with me» («mənimlə»)."
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Keçmişdə «be»: «was» və «were»",
+        "explanationAz": "İndiki zamandakı «am / is» keçmişdə «was» olur; «are» isə «were» olur. İnkar formaları «wasn't» və «weren't»dir:",
+        "contrastPairs": [
+          {
+            "az": "Mən dünən evdə idim.",
+            "en": "I was at home yesterday.",
+            "audioText": "I was at home yesterday.",
+            "wrongEn": "I were at home yesterday.",
+            "noteAz": "I / he / she / it -> «was» («wasn't»)"
+          },
+          {
+            "az": "Biz dünən Bakıda idik.",
+            "en": "We were in Baku yesterday.",
+            "audioText": "We were in Baku yesterday.",
+            "noteAz": "you / we / they -> «were» («weren't»). Sualda önə keçir: «Were you at school?»"
+          }
+        ]
+      },
+      {
+        "headingAz": "3. Keçmiş Zaman Felləri və «did / didn't» tələsi",
+        "explanationAz": "Təsdiq cümləsində qaydalı fellər «-ed» alır («worked»), qaydasız fellər isə dəyişir («went, had, ate, saw»). AMMA sual («Did») və inkarda («didn't») fel YENİDƏN sadə formaya qayıdır!",
+        "contrastPairs": [
+          {
+            "az": "O (kişi) Londona getdi. / Biz çay içdik.",
+            "en": "He went to London. / We had tea.",
+            "audioText": "He went to London. We had tea.",
+            "noteAz": "go -> went, have/has -> had, eat -> ate, see -> saw."
+          },
+          {
+            "az": "Mən məktəbə getmədim. / Sən onu (Muradı) gördün?",
+            "en": "I didn't go to school. / Did you see him?",
+            "audioText": "I didn't go to school. Did you see him?",
+            "wrongEn": "I didn't went to school. / Did you saw him?",
+            "noteAz": "«didn't» və «Did» gəldikdə felə keçmiş şəkilçisi VERİLMİR: «didn't go», «Did you see»!"
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz tələsi: «know» -> «nou» («k» və «w» oxunmur!), «ate» -> «eyt» («eight» rəqəmi ilə eyni səslənir), «saw» -> «so:» («w» oxunmur!)."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "7-1",
+      "unitId": "unit-7",
+      "order": 1,
+      "titleAz": "Tanışlıq və Azərbaycan",
+      "titleEn": "Social Greetings & Azerbaijan",
+      "subtitleAz": "Səmimi salamlaşma, «you're welcome», «see you» və Azərbaycan",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u7-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_hi", "lex_how_are_you"],
+          "wordEn": "Hi! How are you?",
+          "audioText": "Hi! How are you?",
+          "icon": "wave",
+          "phoneticHintAz": "«hay! hau a:r yu:» — dostlar arasında ən səmimi salamlaşma",
+          "promptAz": "«Hi! How are you?» ifadəsinin tərcüməsi nədir?",
+          "options": ["Salam! Necəsən?", "Axşamın xeyir!", "Dəyməz!", "Sabah görüşənədək!"],
+          "correctAnswer": "Salam! Necəsən?",
+          "explanationAz": "«Hi!» — «Salam!» (səmimi), «How are you?» — «Necəsən? / Necəsiniz?» deməkdir."
+        },
+        {
+          "id": "u7-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_good_evening", "lex_fine"],
+          "wordEn": "Good evening! I am fine.",
+          "audioText": "Good evening! I am fine.",
+          "icon": "sunset",
+          "phoneticHintAz": "«qud İ:V-ninq! ay əm fayn»",
+          "promptAz": "«Good evening! I am fine.» nə deməkdir?",
+          "options": [
+            "Axşamın xeyir! Mən yaxşıyam.",
+            "Sabahın xeyir! Mən yorğunam.",
+            "Hələlik! Mən Bakıdanam.",
+            "Bağışlayın, mən acam."
+          ],
+          "correctAnswer": "Axşamın xeyir! Mən yaxşıyam.",
+          "explanationAz": "«Good evening» — «Axşamın xeyir», «I am fine» isə «Mən yaxşıyam / əlayam» deməkdir."
+        },
+        {
+          "id": "u7-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_youre_welcome", "lex_see_you"],
+          "wordEn": "You're welcome! See you.",
+          "audioText": "You're welcome! See you.",
+          "icon": "sparkles",
+          "phoneticHintAz": "«yo:r WEL-kım» (dəyməz) | «si: yu:» (görüşənədək)",
+          "promptAz": "Biri sizə «Thank you!» dedikdə hansı cavabı verirsiniz?",
+          "options": ["You're welcome! (Dəyməz!)", "How are you?", "Good morning!", "Excuse me!"],
+          "correctAnswer": "You're welcome! (Dəyməz!)",
+          "explanationAz": "«You're welcome» — «Dəyməz / Buyurun», «See you» — «Görüşənədək» deməkdir."
+        },
+        {
+          "id": "u7-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_azerbaijan", "lex_azerbaijani"],
+          "wordEn": "Azerbaijan / Azerbaijani",
+          "audioText": "Azerbaijan, Azerbaijani",
+          "icon": "globe",
+          "phoneticHintAz": "«ə-zır-bay-CAN» (ölkə) | «ə-zır-bay-CA-ni» (dil / millət)",
+          "promptAz": "«Azerbaijan» və «Azerbaijani» sözlərinin mənası nədir?",
+          "options": [
+            "Azərbaycan və azərbaycanca / azərbaycanlı",
+            "Bakı və londonlu",
+            "ingilis dili və ingiliscə",
+            "şəhər və ölkə"
+          ],
+          "correctAnswer": "Azərbaycan və azərbaycanca / azərbaycanlı",
+          "explanationAz": "«Azerbaijan» — ölkə adı (Azərbaycan), «Azerbaijani» isə dil (Azərbaycan dili / azərbaycanca) və şəxsiyyət (azərbaycanlı) deməkdir."
+        },
+        {
+          "id": "u7-l1-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_speak", "lex_azerbaijani"],
+          "promptAz": "Dil adını seçin: «Mən azərbaycanca danışıram.»",
+          "translationAz": "Mən azərbaycanca danışıram.",
+          "sentenceBefore": "I speak",
+          "sentenceAfter": ".",
+          "audioText": "I speak Azerbaijani.",
+          "options": ["Azerbaijani", "Azerbaijan", "Baku"],
+          "correctAnswer": "Azerbaijani",
+          "explanationAz": "Dil adı olaraq «Azerbaijani» işlənir: «I speak Azerbaijani.»"
+        },
+        {
+          "id": "u7-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_youre_welcome"],
+          "promptAz": "«Thank you!» ifadəsinə nəzakətli cavab verin:",
+          "translationAz": "Təşəkkür edirəm! — Dəyməz!",
+          "sentenceBefore": "Thank you! —",
+          "sentenceAfter": "",
+          "audioText": "You're welcome!",
+          "options": ["You're welcome!", "See you!", "Good evening!"],
+          "correctAnswer": "You're welcome!",
+          "explanationAz": "Təşəkkürə cavab olaraq «You're welcome!» («Dəyməz / Buyurun») deyilir."
+        },
+        {
+          "id": "u7-l1-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_hi", "lex_how_are_you"],
+          "prompt": "Salam! Necəsən?",
+          "audioText": "Hi! How are you?",
+          "correctSentence": "Hi how are you",
+          "tiles": ["Hi", "how", "are", "you", "fine", "is"],
+          "explanationAz": "«Hi! How are you?» — gündəlik ünsiyyətin ən təbii başlanğıcı."
+        },
+        {
+          "id": "u7-l1-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_am", "lex_from", "lex_azerbaijan"],
+          "prompt": "Mən Azərbaycandanam.",
+          "audioText": "I am from Azerbaijan.",
+          "correctSentence": "I am from Azerbaijan",
+          "tiles": ["I", "am", "from", "Azerbaijan", "Azerbaijani", "in"],
+          "explanationAz": "Ölkə adından əvvəl «from» gəlir: «I am from Azerbaijan.»"
+        },
+        {
+          "id": "u7-l1-e09",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_good_evening", "lex_i", "lex_am", "lex_fine"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Good evening, I am fine.",
+          "meaningAz": "Axşamın xeyir, mən yaxşıyam.",
+          "correctSentence": "Good evening I am fine",
+          "tiles": ["Good", "evening", "I", "am", "fine", "morning", "are"],
+          "explanationAz": "«Good evening, I am fine.» — axşam salamlaşması və cavabı."
+        },
+        {
+          "id": "u7-l1-e10",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_hi", "lex_fine", "lex_good_evening", "lex_see_you", "lex_azerbaijan"],
+          "promptAz": "Yeni ifadələri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "salam (səmimi)", "en": "hi", "audioText": "hi", "lexemeId": "lex_hi" },
+            { "id": "p2", "az": "yaxşı / əla", "en": "fine", "audioText": "fine", "lexemeId": "lex_fine" },
+            { "id": "p3", "az": "axşamın xeyir", "en": "good evening", "audioText": "good evening", "lexemeId": "lex_good_evening" },
+            { "id": "p4", "az": "görüşənədək", "en": "see you", "audioText": "see you", "lexemeId": "lex_see_you" },
+            { "id": "p5", "az": "Azərbaycan", "en": "Azerbaijan", "audioText": "Azerbaijan", "lexemeId": "lex_azerbaijan" }
+          ],
+          "explanationAz": "Əla! Gündəlik ünsiyyət ifadələrini tam öyrəndiniz."
+        },
+        {
+          "id": "u7-l1-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_speak", "lex_azerbaijani"],
+          "prompt": "Mən azərbaycanca danışıram.",
+          "audioText": "I speak Azerbaijani.",
+          "correctAnswer": "I speak Azerbaijani",
+          "acceptedAnswers": ["I speak in Azerbaijani"],
+          "explanationAz": "«I speak Azerbaijani.» — dil adları ingiliscədə böyük hərflə yazılır!"
+        }
+      ]
+    },
+    {
+      "id": "7-2",
+      "unitId": "unit-7",
+      "order": 2,
+      "titleAz": "Mənə, Ona, Bizimlə",
+      "titleEn": "Object Pronouns & with",
+      "subtitleAz": "Obyekt əvəzlikləri («me, him, her, us, them»), «with» və «know»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u7-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_me", "lex_him"],
+          "wordEn": "help me / know him",
+          "audioText": "Can you help me? I know him.",
+          "icon": "user",
+          "phoneticHintAz": "«mi:» (mənə/məni) | «him» (ona/onu — kişi)",
+          "promptAz": "«me» və «him» sözləri nə deməkdir?",
+          "options": [
+            "məni/mənə və onu/ona (kişi)",
+            "mən və o",
+            "mənim və onun",
+            "bizi və onları"
+          ],
+          "correctAnswer": "məni/mənə və onu/ona (kişi)",
+          "explanationAz": "Feldən sonra «I» -> «me», «he» -> «him» olur: «help me» («mənə kömək et»)."
+        },
+        {
+          "id": "u7-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_know", "lex_her"],
+          "wordEn": "know her",
+          "audioText": "I know her.",
+          "icon": "sparkles",
+          "phoneticHintAz": "«ay nou hö:r» — «know» sözündə «k» və «w» oxunmur!",
+          "promptAz": "«I know her» cümləsi nə deməkdir?",
+          "options": [
+            "Mən onu (qadını) tanıyıram",
+            "Mən onu (kişini) tanıyıram",
+            "O məni tanıyır",
+            "Mən bilmirəm"
+          ],
+          "correctAnswer": "Mən onu (qadını) tanıyıram",
+          "explanationAz": "«know» — bilmək / tanımaq; «her» həm «onun», həm də feldən sonra «onu / ona» (qadın) deməkdir!"
+        },
+        {
+          "id": "u7-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_us", "lex_them"],
+          "wordEn": "us / them",
+          "audioText": "with us, I know them",
+          "icon": "users",
+          "phoneticHintAz": "«as» (bizi/bizə) | «them» (onları/onlara — cingiltili «th» /ð/)",
+          "promptAz": "«us» və «them» obyekt əvəzlikləri nə deməkdir?",
+          "options": ["bizi/bizə və onları/onlara", "biz və onlar", "bizim və onların", "sənə və ona"],
+          "correctAnswer": "bizi/bizə və onları/onlara",
+          "explanationAz": "«we» -> «us», «they» -> «them»."
+        },
+        {
+          "id": "u7-l2-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_with", "lex_come"],
+          "wordEn": "Come with me!",
+          "audioText": "Come with me!",
+          "icon": "footprints",
+          "phoneticHintAz": "«kam with mi:» — «come» = gəlmək, «with» = ilə",
+          "promptAz": "«Come with me!» ifadəsi nə deməkdir?",
+          "options": ["Mənimlə gəl!", "Evə get!", "Mənə bax!", "Burada gözlə!"],
+          "correctAnswer": "Mənimlə gəl!",
+          "explanationAz": "«come» — gəlmək, «with» — ilə (-la/-lə): «Come with me»."
+        },
+        {
+          "id": "u7-l2-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_can", "lex_you", "lex_help", "lex_me"],
+          "promptAz": "Feldən sonra hansı əvəzlik gəlir? «Mənə kömək edə bilərsən?»",
+          "translationAz": "Mənə kömək edə bilərsən?",
+          "sentenceBefore": "Can you help",
+          "sentenceAfter": "?",
+          "audioText": "Can you help me?",
+          "options": ["me", "I", "my"],
+          "correctAnswer": "me",
+          "explanationAz": "«help» felindən sonra «I» deyil, «me» işlənir: «Can you help me?»"
+        },
+        {
+          "id": "u7-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_know", "lex_him"],
+          "promptAz": "Murad haqqında: «Mən onu (Muradı) tanıyıram.»",
+          "translationAz": "Mən onu (Muradı) tanıyıram.",
+          "sentenceBefore": "I know",
+          "sentenceAfter": ".",
+          "audioText": "I know him.",
+          "options": ["him", "he", "his"],
+          "correctAnswer": "him",
+          "explanationAz": "Murad kişi olduğu üçün «onu» -> «him» olur: «I know him.»"
+        },
+        {
+          "id": "u7-l2-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_come", "lex_with", "lex_us"],
+          "prompt": "Bizimlə gəl.",
+          "audioText": "Come with us.",
+          "correctSentence": "Come with us",
+          "tiles": ["Come", "with", "us", "we", "our", "me"],
+          "explanationAz": "«with» sözönündən sonra «we» yox, «us» işlənir: «Come with us.»"
+        },
+        {
+          "id": "u7-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_know", "lex_them"],
+          "prompt": "Biz onları tanıyırıq.",
+          "audioText": "We know them.",
+          "correctSentence": "We know them",
+          "tiles": ["We", "know", "them", "they", "their", "us"],
+          "explanationAz": "«We know them.» — «onları» üçün obyekt forması «them»dir."
+        },
+        {
+          "id": "u7-l2-e09",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_come", "lex_with", "lex_me", "lex_please"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Come with me, please.",
+          "meaningAz": "Zəhmət olmasa, mənimlə gəl.",
+          "correctSentence": "Come with me please",
+          "tiles": ["Come", "with", "me", "please", "I", "us"],
+          "explanationAz": "«Come with me, please.» — «Zəhmət olmasa, mənimlə gəl.»"
+        },
+        {
+          "id": "u7-l2-e10",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_me", "lex_him", "lex_us", "lex_them", "lex_with"],
+          "promptAz": "Obyekt əvəzliklərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "məni / mənə", "en": "me", "audioText": "me", "lexemeId": "lex_me" },
+            { "id": "p2", "az": "onu / ona (kişi)", "en": "him", "audioText": "him", "lexemeId": "lex_him" },
+            { "id": "p3", "az": "bizi / bizə", "en": "us", "audioText": "us", "lexemeId": "lex_us" },
+            { "id": "p4", "az": "onları / onlara", "en": "them", "audioText": "them", "lexemeId": "lex_them" },
+            { "id": "p5", "az": "ilə", "en": "with", "audioText": "with", "lexemeId": "lex_with" }
+          ],
+          "explanationAz": "Bütün obyekt əvəzliklərini əla mənimsədiniz!"
+        },
+        {
+          "id": "u7-l2-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_know", "lex_her"],
+          "prompt": "Mən onu tanıyıram.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "I know her.",
+          "correctAnswer": "I know her",
+          "explanationAz": "Qadın haqqında «onu» -> «her»: «I know her.»"
+        }
+      ]
+    },
+    {
+      "id": "7-3",
+      "unitId": "unit-7",
+      "order": 3,
+      "titleAz": "Dünən Harada İdin?",
+      "titleEn": "Past Simple of be: was / were",
+      "subtitleAz": "«was / were», inkar «wasn't / weren't» və «yesterday / last»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u7-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_was", "lex_yesterday"],
+          "wordEn": "I was at home yesterday.",
+          "audioText": "I was at home yesterday.",
+          "icon": "clock",
+          "phoneticHintAz": "«ay waz ət houm YES-tır-dey»",
+          "promptAz": "«I was at home yesterday» cümləsi nə deməkdir?",
+          "options": [
+            "Mən dünən evdə idim",
+            "Mən indi evdəyəm",
+            "Mən sabah evdəyəm",
+            "Mən dünən evdə deyildim"
+          ],
+          "correctAnswer": "Mən dünən evdə idim",
+          "explanationAz": "«was» — «am / is» sözlərinin keçmiş zamanıdır («idi / idim»); «yesterday» — dünən."
+        },
+        {
+          "id": "u7-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_were"],
+          "wordEn": "We were in Baku.",
+          "audioText": "We were in Baku.",
+          "icon": "clock",
+          "phoneticHintAz": "«wi: wö:r in ba-KU:» — «you / we / they» ilə «were» işlənir",
+          "promptAz": "«We were in Baku» nə deməkdir?",
+          "options": ["Biz Bakıda idik", "Biz Bakıdayıq", "O, Bakıda idi", "Biz Bakıya gedirik"],
+          "correctAnswer": "Biz Bakıda idik",
+          "explanationAz": "«you / we / they» əvəzlikləri keçmişdə «are» əvəzinə «were» qəbul edir."
+        },
+        {
+          "id": "u7-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_wasnt", "lex_werent"],
+          "wordEn": "wasn't / weren't",
+          "audioText": "She wasn't here. They weren't tired.",
+          "icon": "close",
+          "phoneticHintAz": "«WAZ-ınt» (was not) | «wö:rnt» (were not)",
+          "promptAz": "«She wasn't here» və «They weren't tired» nə deməkdir?",
+          "options": [
+            "O (qadın) burada deyildi / Onlar yorğun deyildilər",
+            "O buradadır / Onlar yorğundurlar",
+            "O getmədi / Onlar görmədilər",
+            "O indi buradadır"
+          ],
+          "correctAnswer": "O (qadın) burada deyildi / Onlar yorğun deyildilər",
+          "explanationAz": "Keçmişdə «deyil idi» demək üçün «wasn't» (tək) və «weren't» (cəm) işlənir."
+        },
+        {
+          "id": "u7-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_last"],
+          "wordEn": "last night",
+          "audioText": "last night",
+          "icon": "clock",
+          "phoneticHintAz": "«ləst nayt» — «last» = keçən / sonuncu",
+          "promptAz": "«last night» ifadəsinin tərcüməsi nədir?",
+          "options": ["dünən gecə", "bu gecə", "sabah axşam", "hər gecə"],
+          "correctAnswer": "dünən gecə",
+          "explanationAz": "İngiliscədə «dünən gecə» üçün «yesterday night» deyil, «last night» işlənir!"
+        },
+        {
+          "id": "u7-l3-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_we", "lex_were", "lex_in", "lex_baku", "lex_yesterday"],
+          "promptAz": "«We» ilə keçmişdə hansı forma işlənir?",
+          "translationAz": "Biz dünən Bakıda idik.",
+          "sentenceBefore": "We",
+          "sentenceAfter": "in Baku yesterday.",
+          "audioText": "We were in Baku yesterday.",
+          "options": ["were", "was", "are"],
+          "correctAnswer": "were",
+          "explanationAz": "«We / you / they» ilə keçmiş zamanda «were» seçilir."
+        },
+        {
+          "id": "u7-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_she", "lex_wasnt", "lex_here", "lex_yesterday"],
+          "promptAz": "Keçmiş inkar: «O (qadın) dünən burada deyildi.»",
+          "translationAz": "O (qadın) dünən burada deyildi.",
+          "sentenceBefore": "She",
+          "sentenceAfter": "here yesterday.",
+          "audioText": "She wasn't here yesterday.",
+          "options": ["wasn't", "weren't", "isn't"],
+          "correctAnswer": "wasn't",
+          "explanationAz": "«She» ilə keçmişdə «wasn't» (was not) işlənir."
+        },
+        {
+          "id": "u7-l3-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_they", "lex_werent", "lex_tired"],
+          "prompt": "Onlar yorğun deyildilər.",
+          "audioText": "They weren't tired.",
+          "correctSentence": "They weren't tired",
+          "tiles": ["They", "weren't", "tired", "wasn't", "aren't", "ready"],
+          "explanationAz": "«They weren't tired.» («They were not tired.»)"
+        },
+        {
+          "id": "u7-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_was", "lex_at", "lex_home", "lex_last", "lex_night"],
+          "prompt": "Mən dünən gecə evdə idim.",
+          "audioText": "I was at home last night.",
+          "correctSentence": "I was at home last night",
+          "tiles": ["I", "was", "at", "home", "last", "night", "were", "yesterday"],
+          "explanationAz": "«dünən gecə» -> «last night»!"
+        },
+        {
+          "id": "u7-l3-e09",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_yesterday", "lex_was", "lex_sunday"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Yesterday was Sunday.",
+          "meaningAz": "Dünən bazar günü idi.",
+          "correctSentence": "Yesterday was Sunday",
+          "tiles": ["Yesterday", "was", "Sunday", "were", "is", "Today"],
+          "explanationAz": "«Yesterday was Sunday.» — «Dünən bazar günü idi.»"
+        },
+        {
+          "id": "u7-l3-e10",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_was", "lex_were", "lex_wasnt", "lex_yesterday", "lex_last"],
+          "promptAz": "Keçmiş zaman sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "idi / idim (I/he/she/it)", "en": "was", "audioText": "was", "lexemeId": "lex_was" },
+            { "id": "p2", "az": "idi / idik (you/we/they)", "en": "were", "audioText": "were", "lexemeId": "lex_were" },
+            { "id": "p3", "az": "deyildi (tək)", "en": "wasn't", "audioText": "wasn't", "lexemeId": "lex_wasnt" },
+            { "id": "p4", "az": "dünən", "en": "yesterday", "audioText": "yesterday", "lexemeId": "lex_yesterday" },
+            { "id": "p5", "az": "keçən / sonuncu", "en": "last", "audioText": "last", "lexemeId": "lex_last" }
+          ],
+          "explanationAz": "Keçmişdə «be» formalarını əla mənimsədiniz!"
+        },
+        {
+          "id": "u7-l3-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_were", "lex_you", "lex_at", "lex_school", "lex_yesterday"],
+          "prompt": "Sən dünən məktəbdə idin?",
+          "audioText": "Were you at school yesterday?",
+          "correctAnswer": "Were you at school yesterday",
+          "explanationAz": "Sualda «Were» cümlənin əvvəlinə keçir: «Were you at school yesterday?»"
+        }
+      ]
+    },
+    {
+      "id": "7-4",
+      "unitId": "unit-7",
+      "order": 4,
+      "titleAz": "Dünən Nə Etdin?",
+      "titleEn": "Past Simple Verbs & did / didn't",
+      "subtitleAz": "«went, had, ate, saw» və «did / didn't» ilə sual-inkar",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u7-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_went", "lex_had"],
+          "wordEn": "went / had",
+          "audioText": "He went to London. We had tea.",
+          "icon": "arrow",
+          "phoneticHintAz": "«went» (getdi) | «həd» (var idi / içdi / yedi)",
+          "promptAz": "«He went to London» və «We had tea» nə deməkdir?",
+          "options": [
+            "O (kişi) Londona getdi / Biz çay içdik",
+            "O Londona gedir / Biz çay istəyirik",
+            "O Londondan gəldi / Biz çay almadıq",
+            "O evdə idi"
+          ],
+          "correctAnswer": "O (kişi) Londona getdi / Biz çay içdik",
+          "explanationAz": "«go» felinin keçmişi «went», «have / has» felinin keçmişi isə «had»dır!"
+        },
+        {
+          "id": "u7-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_ate"],
+          "wordEn": "She ate an apple.",
+          "audioText": "She ate an apple.",
+          "icon": "utensils",
+          "phoneticHintAz": "«şi: eyt ən Ə-pıl» — «ate» = «eight» (8) kimi oxunur!",
+          "promptAz": "«She ate an apple» cümləsi nə deməkdir?",
+          "options": [
+            "O (qadın) alma yedi",
+            "O (qadın) alma yeyir",
+            "O alma yemədi",
+            "O alma istəyir"
+          ],
+          "correctAnswer": "O (qadın) alma yedi",
+          "explanationAz": "«eat» (yemək) felinin keçmiş forması «ate»dir."
+        },
+        {
+          "id": "u7-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_see", "lex_saw"],
+          "wordEn": "see -> saw",
+          "audioText": "I see. I saw Murad yesterday.",
+          "icon": "tv",
+          "phoneticHintAz": "«si:» (görmək) -> «so:» (gördü — «w» oxunmur!)",
+          "promptAz": "«I saw Murad yesterday» nə deməkdir?",
+          "options": [
+            "Mən dünən Muradı gördüm",
+            "Mən indi Murada baxıram",
+            "Mən Muradı tanımıram",
+            "Murad məni görəcək"
+          ],
+          "correctAnswer": "Mən dünən Muradı gördüm",
+          "explanationAz": "«see» — görmək; keçmiş zamanda təsdiqdə «saw» olur!"
+        },
+        {
+          "id": "u7-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_did", "lex_didnt"],
+          "wordEn": "Did you...? / didn't",
+          "audioText": "Did you work yesterday? I didn't go.",
+          "icon": "question",
+          "phoneticHintAz": "«did» (sual) | «Dİ-dınt» (inkar — sonra sadə fel gəlir!)",
+          "promptAz": "«Did you work yesterday?» və «I didn't go» nə deməkdir?",
+          "options": [
+            "Dünən işlədin? / Mən getmədim",
+            "İndi işləyirsən? / Mən getmirəm",
+            "Dünən harada idin? / Mən getdim",
+            "Sabah işləyəcəksən?"
+          ],
+          "correctAnswer": "Dünən işlədin? / Mən getmədim",
+          "explanationAz": "Keçmişdə sual «Did», inkar isə «didn't» ilə düzəlir və əsas fel sadə formada qalır!"
+        },
+        {
+          "id": "u7-l4-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_didnt", "lex_go", "lex_to", "lex_school"],
+          "promptAz": "Keçmiş zaman inkar tələsi! «Mən məktəbə getmədim.»",
+          "translationAz": "Mən dünən məktəbə getmədim.",
+          "sentenceBefore": "I",
+          "sentenceAfter": "to school yesterday.",
+          "audioText": "I didn't go to school yesterday.",
+          "options": ["didn't go", "didn't went", "don't go"],
+          "correctAnswer": "didn't go",
+          "explanationAz": "«didn't» gəldikdə «went» işlənmir — fel sadə «go» formasında qalır: «didn't go»!"
+        },
+        {
+          "id": "u7-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_did", "lex_you", "lex_see", "lex_him"],
+          "promptAz": "Keçmiş sual: «Sən onu (Muradı) gördün?»",
+          "translationAz": "Sən onu (Muradı) gördün?",
+          "sentenceBefore": "",
+          "sentenceAfter": "you see him?",
+          "audioText": "Did you see him?",
+          "options": ["Did", "Were", "Do"],
+          "correctAnswer": "Did",
+          "explanationAz": "Hərəkət feli («see») ilə keçmiş sual «Did» vasitəsilə qurulur: «Did you see him?»"
+        },
+        {
+          "id": "u7-l4-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_he", "lex_went", "lex_to", "lex_london"],
+          "prompt": "O Londona getdi.",
+          "contextHintAz": "Murad haqqında (kişi)",
+          "audioText": "He went to London.",
+          "correctSentence": "He went to London",
+          "tiles": ["He", "went", "to", "London", "go", "did", "She"],
+          "explanationAz": "Təsdiq cümləsində «go» -> «went»: «He went to London.»"
+        },
+        {
+          "id": "u7-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_had", "lex_tea", "lex_yesterday"],
+          "prompt": "Biz dünən çay içdik.",
+          "audioText": "We had tea yesterday.",
+          "correctSentence": "We had tea yesterday",
+          "tiles": ["We", "had", "tea", "yesterday", "have", "did", "coffee"],
+          "explanationAz": "İngiliscədə «çay/qəhvə içmək» və «yemək yemək» üçün keçmişdə tez-tez «had» işlənir!"
+        },
+        {
+          "id": "u7-l4-e09",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_i", "lex_saw", "lex_them", "lex_yesterday"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "I saw them yesterday.",
+          "meaningAz": "Mən dünən onları gördüm.",
+          "correctSentence": "I saw them yesterday",
+          "tiles": ["I", "saw", "them", "yesterday", "see", "they", "him"],
+          "explanationAz": "«I saw them yesterday.» — «Mən dünən onları gördüm.»"
+        },
+        {
+          "id": "u7-l4-e10",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_went", "lex_had", "lex_ate", "lex_saw", "lex_didnt"],
+          "promptAz": "Keçmiş zaman formalarını uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "getdi (go)", "en": "went", "audioText": "went", "lexemeId": "lex_went" },
+            { "id": "p2", "az": "içdi / var idi (have)", "en": "had", "audioText": "had", "lexemeId": "lex_had" },
+            { "id": "p3", "az": "yedi (eat)", "en": "ate", "audioText": "ate", "lexemeId": "lex_ate" },
+            { "id": "p4", "az": "gördü (see)", "en": "saw", "audioText": "saw", "lexemeId": "lex_saw" },
+            { "id": "p5", "az": "-madı / -mədi (inkar)", "en": "didn't", "audioText": "didn't", "lexemeId": "lex_didnt" }
+          ],
+          "explanationAz": "Ən vacib qaydasız keçmiş felləri artıq bilirsiniz!"
+        },
+        {
+          "id": "u7-l4-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_ate", "lex_an", "lex_apple"],
+          "prompt": "O alma yedi.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "She ate an apple.",
+          "correctAnswer": "She ate an apple",
+          "acceptedAnswers": ["She had an apple"],
+          "explanationAz": "«She ate an apple.» — «ate» («eat» felinin keçmişi)!"
+        }
+      ]
+    },
+    {
+      "id": "7-5",
+      "unitId": "unit-7",
+      "order": 5,
+      "titleAz": "Bölmə İcmalı",
+      "titleEn": "Unit 7 Checkpoint",
+      "subtitleAz": "Salamlaşma, Azərbaycan, obyekt əvəzlikləri və keçmiş zaman icmalı!",
+      "xpReward": 25,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u7-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_did", "lex_work", "lex_yesterday"],
+          "promptAz": "Keçmiş sual: «Sən dünən işlədin?»",
+          "translationAz": "Sən dünən işlədin?",
+          "sentenceBefore": "Did you",
+          "sentenceAfter": "yesterday?",
+          "audioText": "Did you work yesterday?",
+          "options": ["work", "worked", "working"],
+          "correctAnswer": "work",
+          "explanationAz": "«Did» sual köməkçisindən sonra əsas fel sadə formada qalır: «Did you work?»"
+        },
+        {
+          "id": "u7-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_live", "lex_with", "lex_my", "lex_family"],
+          "promptAz": "Sözönünü seçin: «Mən ailəmlə yaşayıram.»",
+          "translationAz": "Mən ailəmlə yaşayıram.",
+          "sentenceBefore": "I live",
+          "sentenceAfter": "my family.",
+          "audioText": "I live with my family.",
+          "options": ["with", "to", "at"],
+          "correctAnswer": "with",
+          "explanationAz": "«-la / -lə» (ilə) mənasında «with» işlənir: «I live with my family.»"
+        },
+        {
+          "id": "u7-l5-e03",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_see_you", "lex_tomorrow"],
+          "prompt": "Sabah görüşənədək!",
+          "audioText": "See you tomorrow!",
+          "correctSentence": "See you tomorrow",
+          "tiles": ["See", "you", "tomorrow", "today", "me", "saw"],
+          "explanationAz": "«See you tomorrow!» — «Sabah görüşənədək!»"
+        },
+        {
+          "id": "u7-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_am", "lex_fine", "lex_thank_you"],
+          "prompt": "Mən yaxşıyam, təşəkkür edirəm.",
+          "audioText": "I am fine, thank you.",
+          "correctSentence": "I am fine thank you",
+          "tiles": ["I", "am", "fine", "thank", "you", "was", "welcome"],
+          "explanationAz": "«How are you?» sualına ən gözəl cavab: «I am fine, thank you.»"
+        },
+        {
+          "id": "u7-l5-e05",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_she", "lex_was", "lex_in", "lex_azerbaijan"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "She was in Azerbaijan.",
+          "meaningAz": "O (qadın) Azərbaycanda idi.",
+          "correctSentence": "She was in Azerbaijan",
+          "tiles": ["She", "was", "in", "Azerbaijan", "were", "Azerbaijani", "from"],
+          "explanationAz": "«She was in Azerbaijan.» — ölkə adları ilə «in» işlənir!"
+        },
+        {
+          "id": "u7-l5-e06",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_how_are_you", "lex_youre_welcome", "lex_azerbaijani", "lex_werent", "lex_did"],
+          "promptAz": "7-ci Bölmənin açar ifadələrini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "necəsən?", "en": "how are you", "audioText": "how are you", "lexemeId": "lex_how_are_you" },
+            { "id": "p2", "az": "dəyməz", "en": "you're welcome", "audioText": "you're welcome", "lexemeId": "lex_youre_welcome" },
+            { "id": "p3", "az": "azərbaycanca", "en": "Azerbaijani", "audioText": "Azerbaijani", "lexemeId": "lex_azerbaijani" },
+            { "id": "p4", "az": "deyildilər", "en": "weren't", "audioText": "weren't", "lexemeId": "lex_werent" },
+            { "id": "p5", "az": "keçmiş sual köməkçisi", "en": "did", "audioText": "did", "lexemeId": "lex_did" }
+          ],
+          "explanationAz": "Möhtəşəm! Bütün cütlükləri düzgün tapdınız."
+        },
+        {
+          "id": "u7-l5-e07",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_he", "lex_didnt", "lex_eat", "lex_bread", "lex_yesterday"],
+          "prompt": "He didn't eat bread yesterday.",
+          "audioText": "He didn't eat bread yesterday.",
+          "correctSentence": "O dünən çörək yemədi",
+          "acceptedAnswers": ["Dünən çörək yemədi"],
+          "tiles": ["O", "dünən", "çörək", "yemədi", "yedi", "bugün"],
+          "explanationAz": "«He didn't eat bread yesterday» — «O, dünən çörək yemədi»."
+        },
+        {
+          "id": "u7-l5-e08",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_come", "lex_with", "lex_us"],
+          "prompt": "Come with us.",
+          "audioText": "Come with us.",
+          "correctAnswer": "Bizimlə gəl",
+          "acceptedAnswers": ["Bizimlə gəlin"],
+          "explanationAz": "«Come with us» — «Bizimlə gəl / gəlin»."
+        },
+        {
+          "id": "u7-l5-e09",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_were", "lex_in", "lex_baku", "lex_yesterday"],
+          "prompt": "Biz dünən Bakıda idik.",
+          "audioText": "We were in Baku yesterday.",
+          "correctAnswer": "We were in Baku yesterday",
+          "acceptedAnswers": ["Yesterday we were in Baku"],
+          "explanationAz": "«We were in Baku yesterday» — keçmişdə «we» + «were»!"
+        },
+        {
+          "id": "u7-l5-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_didnt", "lex_go", "lex_to", "lex_work", "lex_yesterday"],
+          "prompt": "Mən dünən işə getmədim.",
+          "audioText": "I didn't go to work yesterday.",
+          "correctAnswer": "I didn't go to work yesterday",
+          "acceptedAnswers": ["Yesterday I didn't go to work"],
+          "explanationAz": "Əla! 7-ci Bölməni uğurla tamamladınız — indi son A1 bölməsi olan 8-ci Bölməyə keçə bilərsiniz!"
+        }
+      ]
+    }
+  ]
+}

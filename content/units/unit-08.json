@@ -1,0 +1,855 @@
+{
+  "id": "unit-8",
+  "number": 8,
+  "titleAz": "Rənglər, Hava və Gələcək Planlar",
+  "titleEn": "Colors, Weather, Café Requests & Future Plans",
+  "descriptionAz": "Rəqəmlər (0–40), rənglər, hava və fəsillər, «would like» ilə nəzakətli sifariş və «going to» ilə gələcək planlar.",
+  "theme": "walnut",
+  "grammarTip": {
+    "titleAz": "Bölmə 8 Qrammatika İpucu: «would like», «going to» və Sözönü Tələsi",
+    "summaryAz": "Nəzakətli sifariş verməyi, hava və rənglərdən danışmağı və gələcək planlarımızı («-acaq/-əcək») ifadə etməyi öyrənək!",
+    "sections": [
+      {
+        "headingAz": "1. Nəzakətli İstək: «want» yoxsa «would like»?",
+        "explanationAz": "Kafedə, restoranda və ya mağazada «I want...» (istəyirəm) bir qədər sərt səslənə bilər. Ən nəzakətli və təbii forma «I would like...» (qısası: «I'd like...» — «istərdim») qəlibidir:",
+        "contrastPairs": [
+          {
+            "az": "Mən yaşıl çay istərdim, zəhmət olmasa.",
+            "en": "I would like green tea, please.",
+            "audioText": "I would like green tea, please.",
+            "wrongEn": "I like to green tea.",
+            "noteAz": "«like» (xoşlamaq) ilə «would like» (istəmək / istərdim) fərqinə diqqət edin!"
+          },
+          {
+            "az": "Menyuya baxa bilərəm? / Hesabı, zəhmət olmasa.",
+            "en": "Can I see the menu? / The bill, please.",
+            "audioText": "Can I see the menu? The bill, please.",
+            "noteAz": "«for» = üçün: «This tea is for you.» («Bu çay sənin üçündür.»)"
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Gələcək Planlar: «am / is / are + going to + fel»",
+        "explanationAz": "Azərbaycancadakı «-acaq/-əcək» gələcək zaman şəkilçisini planlar və proqnozlar üçün ingiliscədə «am / is / are + going to + fel» ilə deyirik:",
+        "contrastPairs": [
+          {
+            "az": "Biz gələn həftə səyahət edəcəyik.",
+            "en": "We are going to travel next week.",
+            "audioText": "We are going to travel next week.",
+            "wrongEn": "We going to travel next week.",
+            "noteAz": "«am / is / are» bağlayıcısını heç vaxt unutmayın!"
+          },
+          {
+            "az": "Bu axşam yağış yağacaq.",
+            "en": "It is going to rain tonight.",
+            "audioText": "It is going to rain tonight.",
+            "noteAz": "Hava proqnozu üçün həmişə «It» mübtədası işlənir."
+          }
+        ]
+      },
+      {
+        "headingAz": "3. Sözönü Tələsi: «visit» və «call» ilə «to» işlənmir!",
+        "explanationAz": "Azərbaycancada «Bakı-ya baş çəkmək», «ona zəng etmək» yönlük halda olduğu üçün şagirdlər tez-tez «to» əlavə edirlər. İngiliscədə bu iki feldən sonra «to» İŞLƏNMİR:",
+        "contrastPairs": [
+          {
+            "az": "Mən Bakıya baş çəkəcəyəm.",
+            "en": "I am going to visit Baku.",
+            "audioText": "I am going to visit Baku.",
+            "wrongEn": "I am going to visit to Baku."
+          },
+          {
+            "az": "Bu axşam ona (kişiyə) zəng edəcəyəm.",
+            "en": "I am going to call him tonight.",
+            "audioText": "I am going to call him tonight.",
+            "wrongEn": "I am going to call to him tonight."
+          }
+        ],
+        "phoneticNoteAz": "Diqqət: «forty» (40) sözündə «four»dakı «u» yazılmır! «would» («wud») sözündə «l» oxunmur; «tonight» («tu-NAYT») sözündə «gh» oxunmur!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "8-1",
+      "unitId": "unit-8",
+      "order": 1,
+      "titleAz": "Rəqəmlər və Rənglər",
+      "titleEn": "Numbers & Colors",
+      "subtitleAz": "0, 11, 12, 15, 40 sayları və əsas rənglər (red, blue, white, black, green)",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u8-l1-e01a",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_zero", "lex_eleven"],
+          "wordEn": "zero, eleven",
+          "audioText": "zero, eleven",
+          "icon": "hash",
+          "phoneticHintAz": "«Zİ-rou» (0) | «i-LE-vın» (11)",
+          "promptAz": "«zero» və «eleven» hansı rəqəmlərdir?",
+          "options": ["0 və 11", "10 və 12", "0 və 15", "11 və 40"],
+          "correctAnswer": "0 və 11",
+          "explanationAz": "0 — zero, 11 — eleven."
+        },
+        {
+          "id": "u8-l1-e01b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_twelve", "lex_fifteen"],
+          "wordEn": "twelve, fifteen",
+          "audioText": "twelve, fifteen",
+          "icon": "hash",
+          "phoneticHintAz": "«twelv» (12) | «fif-Tİ:N» (15 — vurğu sonda!)",
+          "promptAz": "«twelve» və «fifteen» hansı rəqəmlərdir?",
+          "options": ["12 və 15", "11 və 12", "15 və 50", "20 və 40"],
+          "correctAnswer": "12 və 15",
+          "explanationAz": "12 — twelve, 15 — fifteen (50 «fifty» ilə qarışdırmayın!)."
+        },
+        {
+          "id": "u8-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_forty"],
+          "wordEn": "forty",
+          "audioText": "forty",
+          "icon": "hash",
+          "phoneticHintAz": "«FO:R-ti» — «four»dan fərqli olaraq «u» hərfi yazılmır!",
+          "promptAz": "«forty» neçədir?",
+          "options": ["40", "14", "4", "50"],
+          "correctAnswer": "40",
+          "explanationAz": "40 — «forty» (yazılışda «u» yoxdur!)."
+        },
+        {
+          "id": "u8-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_red", "lex_blue"],
+          "wordEn": "red / blue",
+          "audioText": "red, blue",
+          "icon": "apple",
+          "phoneticHintAz": "«red» (qırmızı) | «blu:» (mavi / göy)",
+          "promptAz": "«red» və «blue» hansı rənglərdir?",
+          "options": ["qırmızı və mavi", "ağ və qara", "yaşıl və qırmızı", "qara və mavi"],
+          "correctAnswer": "qırmızı və mavi",
+          "explanationAz": "«red» — qırmızı, «blue» — mavi / göy."
+        },
+        {
+          "id": "u8-l1-e04a",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_white", "lex_black"],
+          "wordEn": "white / black",
+          "audioText": "white, black",
+          "icon": "snowflake",
+          "phoneticHintAz": "«wayt» (ağ, «h» oxunmur!) | «blək» (qara — bizim «ə» ilə!)",
+          "promptAz": "«white» və «black» rəngləri nə deməkdir?",
+          "options": ["ağ və qara", "qırmızı və yaşıl", "mavi və ağ", "qara və yaşıl"],
+          "correctAnswer": "ağ və qara",
+          "explanationAz": "«white» — ağ, «black» — qara."
+        },
+        {
+          "id": "u8-l1-e04b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_green"],
+          "wordEn": "green",
+          "audioText": "green",
+          "icon": "trees",
+          "phoneticHintAz": "«qri:n» — uzun «i:» səsi ilə",
+          "promptAz": "«green» hansı rəngdir?",
+          "options": ["yaşıl", "qırmızı", "mavi", "ağ"],
+          "correctAnswer": "yaşıl",
+          "explanationAz": "«green» — «yaşıl» deməkdir («green tea» = yaşıl çay)."
+        },
+        {
+          "id": "u8-l1-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_there", "lex_are", "lex_forty", "lex_book"],
+          "promptAz": "Düzgün rəqəmi seçin: «Burada qırx (40) kitab var.»",
+          "translationAz": "Burada qırx kitab var.",
+          "sentenceBefore": "There are",
+          "sentenceAfter": "books here.",
+          "audioText": "There are forty books here.",
+          "options": ["forty", "four", "fifty"],
+          "correctAnswer": "forty",
+          "explanationAz": "40 — «forty» deməkdir."
+        },
+        {
+          "id": "u8-l1-e06",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_have", "lex_a", "lex_red", "lex_car"],
+          "prompt": "Mənim qırmızı maşınım var.",
+          "audioText": "I have a red car.",
+          "correctSentence": "I have a red car",
+          "tiles": ["I", "have", "a", "red", "car", "blue", "has"],
+          "explanationAz": "Rəng sifəti isimdən əvvəl gəlir: «a red car»."
+        },
+        {
+          "id": "u8-l1-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_her", "lex_bag", "lex_is", "lex_white"],
+          "prompt": "Onun çantası ağdır.",
+          "contextHintAz": "Leylanın çantası (sahib qadındır)",
+          "audioText": "Her bag is white.",
+          "correctSentence": "Her bag is white",
+          "tiles": ["Her", "bag", "is", "white", "His", "black", "are"],
+          "explanationAz": "«Her bag is white.» — «Onun (qadının) çantası ağdır.»"
+        },
+        {
+          "id": "u8-l1-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_i", "lex_drink", "lex_black", "lex_coffee"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "I drink black coffee.",
+          "meaningAz": "Mən qara qəhvə içirəm.",
+          "correctSentence": "I drink black coffee",
+          "tiles": ["I", "drink", "black", "coffee", "white", "tea", "a"],
+          "explanationAz": "«I drink black coffee.» — «Mən qara qəhvə içirəm.»"
+        },
+        {
+          "id": "u8-l1-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_zero", "lex_eleven", "lex_twelve", "lex_blue", "lex_green"],
+          "promptAz": "Rəqəm və rəngləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "sıfır (0)", "en": "zero", "audioText": "zero", "lexemeId": "lex_zero" },
+            { "id": "p2", "az": "on bir (11)", "en": "eleven", "audioText": "eleven", "lexemeId": "lex_eleven" },
+            { "id": "p3", "az": "on iki (12)", "en": "twelve", "audioText": "twelve", "lexemeId": "lex_twelve" },
+            { "id": "p4", "az": "mavi / göy", "en": "blue", "audioText": "blue", "lexemeId": "lex_blue" },
+            { "id": "p5", "az": "yaşıl", "en": "green", "audioText": "green", "lexemeId": "lex_green" }
+          ],
+          "explanationAz": "Rəqəm və rəngləri əla öyrəndiniz!"
+        },
+        {
+          "id": "u8-l1-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_his", "lex_car", "lex_is", "lex_blue"],
+          "prompt": "Onun maşını mavidir.",
+          "contextHintAz": "Muradın maşını (sahib kişidir)",
+          "audioText": "His car is blue.",
+          "correctAnswer": "His car is blue",
+          "explanationAz": "Sahib Murad (kişi) olduğu üçün «His car is blue.»"
+        }
+      ]
+    },
+    {
+      "id": "8-2",
+      "unitId": "unit-8",
+      "order": 2,
+      "titleAz": "Hava və Fəsillər",
+      "titleEn": "Weather, Seasons & Calendar",
+      "subtitleAz": "«weather, sunny, rain», yay-qış və «week / month / year»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u8-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_weather", "lex_sunny"],
+          "wordEn": "The weather is sunny.",
+          "audioText": "The weather is sunny.",
+          "icon": "sun",
+          "phoneticHintAz": "«thı WE-thır iz SA-ni» — «weather» cingiltili «th» (/ð/) ilə",
+          "promptAz": "«The weather is sunny» cümləsi nə deməkdir?",
+          "options": ["Hava günəşlidir", "Hava soyuqdur", "Yağış yağır", "Qışdır"],
+          "correctAnswer": "Hava günəşlidir",
+          "explanationAz": "«weather» — hava, «sunny» — günəşli."
+        },
+        {
+          "id": "u8-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_rain"],
+          "wordEn": "rain",
+          "audioText": "rain",
+          "icon": "droplet",
+          "phoneticHintAz": "«reyn» — «ai» burada «ey» kimi oxunur",
+          "promptAz": "«rain» sözünün mənası nədir?",
+          "options": ["yağış / yağış yağmaq", "günəşli", "qış", "yay"],
+          "correctAnswer": "yağış / yağış yağmaq",
+          "explanationAz": "«rain» həm isim («yağış»), həm də fel («yağış yağmaq») kimi işlənir."
+        },
+        {
+          "id": "u8-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_summer", "lex_winter"],
+          "wordEn": "summer / winter",
+          "audioText": "summer, winter",
+          "icon": "snowflake",
+          "phoneticHintAz": "«SA-mır» (yay) | «WİN-tır» (qış)",
+          "promptAz": "«summer» və «winter» hansı fəsillərdir?",
+          "options": ["yay və qış", "səhər və axşam", "həftə və ay", "bu gün və sabah"],
+          "correctAnswer": "yay və qış",
+          "explanationAz": "«summer» — yay, «winter» — qış."
+        },
+        {
+          "id": "u8-l2-e04a",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_week", "lex_month"],
+          "wordEn": "week / month",
+          "audioText": "week, month",
+          "icon": "calendar",
+          "phoneticHintAz": "«wi:k» (həftə) | «manth» (ay — «th» /θ/ dil dişlər arasında)",
+          "promptAz": "«week» və «month» sözlərinin tərcüməsi nədir?",
+          "options": ["həftə və ay", "gün və saat", "il və yay", "axşam və gecə"],
+          "correctAnswer": "həftə və ay",
+          "explanationAz": "«week» — həftə, «month» — təqvim ayı."
+        },
+        {
+          "id": "u8-l2-e04b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_year"],
+          "wordEn": "year",
+          "audioText": "a year",
+          "icon": "calendar",
+          "phoneticHintAz": "«yir» — «y» + qısa «i» + yumşaq «r»",
+          "promptAz": "«year» nə deməkdir?",
+          "options": ["il", "ay", "həftə", "gün"],
+          "correctAnswer": "il",
+          "explanationAz": "«year» — «il» deməkdir: «There are twelve months in a year.»"
+        },
+        {
+          "id": "u8-l2-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_weather", "lex_sunny", "lex_today"],
+          "promptAz": "Boşluğu doldurun: «Bu gün hava günəşlidir.»",
+          "translationAz": "Bu gün hava günəşlidir.",
+          "sentenceBefore": "The",
+          "sentenceAfter": "is sunny today.",
+          "audioText": "The weather is sunny today.",
+          "options": ["weather", "winter", "week"],
+          "correctAnswer": "weather",
+          "explanationAz": "«hava» -> «the weather»."
+        },
+        {
+          "id": "u8-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_twelve", "lex_month", "lex_year"],
+          "promptAz": "Cümləni tamamlayın: «İldə on iki ay var.»",
+          "translationAz": "İldə on iki ay var.",
+          "sentenceBefore": "There are twelve",
+          "sentenceAfter": "in a year.",
+          "audioText": "There are twelve months in a year.",
+          "options": ["months", "weeks", "days"],
+          "correctAnswer": "months",
+          "explanationAz": "12 (twelve) olduğu üçün cəm «months» işlənir!"
+        },
+        {
+          "id": "u8-l2-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_winter", "lex_is", "lex_very", "lex_cold"],
+          "prompt": "Qış çox soyuqdur.",
+          "audioText": "Winter is very cold.",
+          "correctSentence": "Winter is very cold",
+          "tiles": ["Winter", "is", "very", "cold", "Summer", "hot", "are"],
+          "explanationAz": "«Winter is very cold.» — «Qış çox soyuqdur.»"
+        },
+        {
+          "id": "u8-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_summer", "lex_is", "lex_hot", "lex_in", "lex_baku"],
+          "prompt": "Bakıda yay istidir.",
+          "audioText": "Summer is hot in Baku.",
+          "correctSentence": "Summer is hot in Baku",
+          "tiles": ["Summer", "is", "hot", "in", "Baku", "Winter", "cold"],
+          "explanationAz": "«Summer is hot in Baku.» — «Bakıda yay istidir.»"
+        },
+        {
+          "id": "u8-l2-e09",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_it", "lex_is", "lex_zero", "lex_today"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "It is zero today.",
+          "meaningAz": "Bu gün sıfır dərəcədir.",
+          "correctSentence": "It is zero today",
+          "tiles": ["It", "is", "zero", "today", "sunny", "ten", "are"],
+          "explanationAz": "«It is zero today.» — hava temperaturunu «It is ...» ilə deyirik."
+        },
+        {
+          "id": "u8-l2-e10",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_sunny", "lex_rain", "lex_summer", "lex_winter", "lex_week"],
+          "promptAz": "Hava və zaman sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "günəşli", "en": "sunny", "audioText": "sunny", "lexemeId": "lex_sunny" },
+            { "id": "p2", "az": "yağış / yağış yağmaq", "en": "rain", "audioText": "rain", "lexemeId": "lex_rain" },
+            { "id": "p3", "az": "yay", "en": "summer", "audioText": "summer", "lexemeId": "lex_summer" },
+            { "id": "p4", "az": "qış", "en": "winter", "audioText": "winter", "lexemeId": "lex_winter" },
+            { "id": "p5", "az": "həftə", "en": "week", "audioText": "week", "lexemeId": "lex_week" }
+          ],
+          "explanationAz": "Hava və fəsillər lüğətini əla öyrəndiniz!"
+        },
+        {
+          "id": "u8-l2-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_weather", "lex_is", "lex_good", "lex_today"],
+          "prompt": "Bu gün hava yaxşıdır.",
+          "audioText": "The weather is good today.",
+          "correctAnswer": "The weather is good today",
+          "acceptedAnswers": ["Today the weather is good"],
+          "explanationAz": "«The weather is good today.» — «Bu gün hava yaxşıdır.»"
+        }
+      ]
+    },
+    {
+      "id": "8-3",
+      "unitId": "unit-8",
+      "order": 3,
+      "titleAz": "Kafedə Sifariş",
+      "titleEn": "Polite Requests: would like & Café",
+      "subtitleAz": "«would like» (istərdim), «menu», «bill», «manat» və «for»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u8-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_would_like"],
+          "wordEn": "I would like tea, please.",
+          "audioText": "I would like tea, please.",
+          "icon": "coffee",
+          "phoneticHintAz": "«ay wud layk ti: pli:z» — «would» sözündə «l» oxunmur! Qısası: «I'd like»",
+          "promptAz": "«I would like tea, please» cümləsi nə deməkdir?",
+          "options": [
+            "Mən çay istərdim, zəhmət olmasa",
+            "Mən çay içmirəm",
+            "Çay neçəyədir?",
+            "Mən çayı xoşlayıram"
+          ],
+          "correctAnswer": "Mən çay istərdim, zəhmət olmasa",
+          "explanationAz": "Kafedə və restoranda ən nəzakətli sifariş qəlibi «I would like...» («I'd like...»)dur."
+        },
+        {
+          "id": "u8-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_menu", "lex_bill"],
+          "wordEn": "menu / bill",
+          "audioText": "the menu, the bill",
+          "icon": "book",
+          "phoneticHintAz": "«MEN-yu:» (menyu) | «bil» (hesab)",
+          "promptAz": "«menu» və «bill» sözlərinin mənası nədir?",
+          "options": ["menyu və hesab", "bilet və açar", "masa və otaq", "kafe və mağaza"],
+          "correctAnswer": "menyu və hesab",
+          "explanationAz": "«menu» — menyu, «bill» — hesab."
+        },
+        {
+          "id": "u8-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_manat"],
+          "wordEn": "fifteen manats",
+          "audioText": "fifteen manats",
+          "icon": "coin",
+          "phoneticHintAz": "«fif-Tİ:N mı-NATS» — 1-dən çox olduqda cəmdə «manats» deyilir",
+          "promptAz": "«It is fifteen manats» cümləsi nə deməkdir?",
+          "options": ["Bu, on beş manatdır", "Bu, əlli manatdır", "Bu, beş manatdır", "Bu, on bir manatdır"],
+          "correctAnswer": "Bu, on beş manatdır",
+          "explanationAz": "«fifteen» — 15, «manat» — manat (cəmdə «manats»)."
+        },
+        {
+          "id": "u8-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_for"],
+          "wordEn": "for you",
+          "audioText": "This tea is for you.",
+          "icon": "heart",
+          "phoneticHintAz": "«fo:r yu:» — «for» = üçün",
+          "promptAz": "«This tea is for you» nə deməkdir?",
+          "options": [
+            "Bu çay sənin üçündür",
+            "Bu çay mənimdir",
+            "Bu çay çox istidir",
+            "Sən çay istəyirsən?"
+          ],
+          "correctAnswer": "Bu çay sənin üçündür",
+          "explanationAz": "«for» — «üçün» sözönüdür və isim/əvəzlikdən əvvəl gəlir: «for you», «for me»."
+        },
+        {
+          "id": "u8-l3-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_would_like", "lex_green", "lex_tea", "lex_please"],
+          "promptAz": "Nəzakətli sifariş verin: «Mən yaşıl çay istərdim.»",
+          "translationAz": "Mən yaşıl çay istərdim, zəhmət olmasa.",
+          "sentenceBefore": "I",
+          "sentenceAfter": "green tea, please.",
+          "audioText": "I would like green tea, please.",
+          "options": ["would like", "like to", "am want"],
+          "correctAnswer": "would like",
+          "explanationAz": "Nəzakətli sifariş üçün «I would like...» («I'd like...») işlənir!"
+        },
+        {
+          "id": "u8-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_bill", "lex_please"],
+          "promptAz": "Kafedə ödəmək üçün hesabı istəyin:",
+          "translationAz": "Hesabı, zəhmət olmasa.",
+          "sentenceBefore": "The",
+          "sentenceAfter": ", please.",
+          "audioText": "The bill, please.",
+          "options": ["bill", "menu", "manat"],
+          "correctAnswer": "bill",
+          "explanationAz": "«The bill, please.» — «Hesabı, zəhmət olmasa.»"
+        },
+        {
+          "id": "u8-l3-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_can", "lex_i", "lex_see", "lex_the", "lex_menu"],
+          "prompt": "Menyuya baxa bilərəm?",
+          "audioText": "Can I see the menu?",
+          "correctSentence": "Can I see the menu",
+          "tiles": ["Can", "I", "see", "the", "menu", "bill", "Do"],
+          "explanationAz": "«Can I see the menu?» — «Menyuya baxa bilərəm?»"
+        },
+        {
+          "id": "u8-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_ticket", "lex_is", "lex_fifteen", "lex_manat"],
+          "prompt": "Bilet on beş manatdır.",
+          "audioText": "The ticket is fifteen manats.",
+          "correctSentence": "The ticket is fifteen manats",
+          "tiles": ["The", "ticket", "is", "fifteen", "manats", "fifty", "manat"],
+          "explanationAz": "15 manat cəm olduğu üçün «fifteen manats» işlənir!"
+        },
+        {
+          "id": "u8-l3-e09",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_this", "lex_coffee", "lex_is", "lex_for", "lex_you"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "This coffee is for you.",
+          "meaningAz": "Bu qəhvə sənin üçündür.",
+          "correctSentence": "This coffee is for you",
+          "tiles": ["This", "coffee", "is", "for", "you", "with", "me"],
+          "explanationAz": "«This coffee is for you.» — «Bu qəhvə sənin üçündür.»"
+        },
+        {
+          "id": "u8-l3-e10",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_would_like", "lex_menu", "lex_bill", "lex_manat", "lex_for"],
+          "promptAz": "Kafe sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "istərdim", "en": "would like", "audioText": "would like", "lexemeId": "lex_would_like" },
+            { "id": "p2", "az": "menyu", "en": "menu", "audioText": "menu", "lexemeId": "lex_menu" },
+            { "id": "p3", "az": "hesab", "en": "bill", "audioText": "bill", "lexemeId": "lex_bill" },
+            { "id": "p4", "az": "manat", "en": "manat", "audioText": "manat", "lexemeId": "lex_manat" },
+            { "id": "p5", "az": "üçün", "en": "for", "audioText": "for", "lexemeId": "lex_for" }
+          ],
+          "explanationAz": "Kafe və restoran ifadələrini əla öyrəndiniz!"
+        },
+        {
+          "id": "u8-l3-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_would_like", "lex_green", "lex_tea", "lex_please"],
+          "prompt": "Mən yaşıl çay istərdim, zəhmət olmasa.",
+          "audioText": "I would like green tea, please.",
+          "correctAnswer": "I would like green tea please",
+          "acceptedAnswers": ["I would like a green tea please"],
+          "explanationAz": "Həm «I would like green tea, please», həm də qısa «I'd like green tea, please» tam doğrudur!"
+        }
+      ]
+    },
+    {
+      "id": "8-4",
+      "unitId": "unit-8",
+      "order": 4,
+      "titleAz": "Gələcək Planlar",
+      "titleEn": "Future Plans: going to",
+      "subtitleAz": "«going to» (-acaq/-əcək), «next, travel, visit, call, tonight»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u8-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_going_to", "lex_travel"],
+          "wordEn": "I am going to travel.",
+          "audioText": "I am going to travel.",
+          "icon": "plane",
+          "phoneticHintAz": "«ay əm QOU-inq tu: TRƏ-vıl» — planlaşdırılan gələcək",
+          "promptAz": "«I am going to travel» cümləsi nə deməkdir?",
+          "options": [
+            "Mən səyahət edəcəyəm",
+            "Mən dünən səyahət etdim",
+            "Mən səyahət etmirəm",
+            "O indi işləyir"
+          ],
+          "correctAnswer": "Mən səyahət edəcəyəm",
+          "explanationAz": "«am / is / are + going to + fel» planlaşdırılmış gələcəyi («-acaq/-əcək») bildirir; «travel» — səyahət etmək."
+        },
+        {
+          "id": "u8-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_next"],
+          "wordEn": "next week / next month",
+          "audioText": "next week, next month",
+          "icon": "calendar",
+          "phoneticHintAz": "«nekst wi:k, nekst manth»",
+          "promptAz": "«next week» və «next month» nə deməkdir?",
+          "options": [
+            "gələn həftə və gələn ay",
+            "keçən həftə və keçən ay",
+            "bu gün və sabah",
+            "hər gün və hər il"
+          ],
+          "correctAnswer": "gələn həftə və gələn ay",
+          "explanationAz": "«next» — gələn / növbəti («last» = keçən)."
+        },
+        {
+          "id": "u8-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_visit"],
+          "wordEn": "visit Baku",
+          "audioText": "visit Baku, visit my mother",
+          "icon": "home",
+          "phoneticHintAz": "«Vİ-zit ba-KU:» — «visit»dən sonra «to» İŞLƏNMİR!",
+          "promptAz": "«I am going to visit my mother» nə deməkdir?",
+          "options": [
+            "Mən anama baş çəkəcəyəm",
+            "Mən anamla yaşayıram",
+            "Mən anamı gördüm",
+            "Mən evə gedirəm"
+          ],
+          "correctAnswer": "Mən anama baş çəkəcəyəm",
+          "explanationAz": "«visit» — ziyarət etmək / baş çəkmək. Yadda saxlayın: «visit to» deyilmir!"
+        },
+        {
+          "id": "u8-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_call", "lex_tonight"],
+          "wordEn": "call you tonight",
+          "audioText": "I am going to call you tonight.",
+          "icon": "phone",
+          "phoneticHintAz": "«ko:l» (zəng etmək) | «tu-NAYT» (bu axşam — «gh» oxunmur!)",
+          "promptAz": "«I am going to call you tonight» nə deməkdir?",
+          "options": [
+            "Mən bu axşam sənə zəng edəcəyəm",
+            "Mən dünən sənə zəng etdim",
+            "Mən sabah gələcəyəm",
+            "Bu axşam yağış yağacaq"
+          ],
+          "correctAnswer": "Mən bu axşam sənə zəng edəcəyəm",
+          "explanationAz": "«call» — zəng etmək («call to» deyilmir!), «tonight» — bu axşam / bu gecə."
+        },
+        {
+          "id": "u8-l4-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_she", "lex_is", "lex_going_to", "lex_visit", "lex_her", "lex_mother", "lex_tomorrow"],
+          "promptAz": "Gələcək plan: «O (qadın) sabah anasına baş çəkəcək.»",
+          "translationAz": "O (qadın) sabah anasına baş çəkəcək.",
+          "sentenceBefore": "She",
+          "sentenceAfter": "visit her mother tomorrow.",
+          "audioText": "She is going to visit her mother tomorrow.",
+          "options": ["is going to", "going to", "was going"],
+          "correctAnswer": "is going to",
+          "explanationAz": "«She» ilə «is going to + fel» işlənir!"
+        },
+        {
+          "id": "u8-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_am", "lex_going_to", "lex_call", "lex_him", "lex_tonight"],
+          "promptAz": "«call» tələsinə düşməyin! «Bu axşam ona (Murada) zəng edəcəyəm.»",
+          "translationAz": "Mən bu axşam ona (Murada) zəng edəcəyəm.",
+          "sentenceBefore": "I am going to",
+          "sentenceAfter": "him tonight.",
+          "audioText": "I am going to call him tonight.",
+          "options": ["call", "call to", "calling"],
+          "correctAnswer": "call",
+          "explanationAz": "«call» felindən sonra «to» işlənmir: «call him tonight»!"
+        },
+        {
+          "id": "u8-l4-e07",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_are", "lex_going_to", "lex_travel", "lex_next", "lex_week"],
+          "prompt": "Biz gələn həftə səyahət edəcəyik.",
+          "audioText": "We are going to travel next week.",
+          "correctSentence": "We are going to travel next week",
+          "tiles": ["We", "are", "going", "to", "travel", "next", "week", "last", "month"],
+          "explanationAz": "«We are going to travel next week.» — gələcək plan!"
+        },
+        {
+          "id": "u8-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_it", "lex_is", "lex_going_to", "lex_rain", "lex_tonight"],
+          "prompt": "Bu axşam yağış yağacaq.",
+          "audioText": "It is going to rain tonight.",
+          "correctSentence": "It is going to rain tonight",
+          "tiles": ["It", "is", "going", "to", "rain", "tonight", "sunny", "are"],
+          "explanationAz": "Hava proqnozunda «It is going to rain tonight.» deyilir."
+        },
+        {
+          "id": "u8-l4-e09",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_i", "lex_am", "lex_going_to", "lex_visit", "lex_baku", "lex_next", "lex_month"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "I am going to visit Baku next month.",
+          "meaningAz": "Gələn ay Bakıya baş çəkəcəyəm.",
+          "correctSentence": "I am going to visit Baku next month",
+          "tiles": ["I", "am", "going", "to", "visit", "Baku", "next", "month", "is", "in"],
+          "explanationAz": "«I am going to visit Baku next month.» — «visit»dən sonra «to» yoxdur!"
+        },
+        {
+          "id": "u8-l4-e10",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_going_to", "lex_next", "lex_travel", "lex_visit", "lex_call"],
+          "promptAz": "Gələcək zaman sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "-acaq / -əcək (plan)", "en": "going to", "audioText": "going to", "lexemeId": "lex_going_to" },
+            { "id": "p2", "az": "gələn / növbəti", "en": "next", "audioText": "next", "lexemeId": "lex_next" },
+            { "id": "p3", "az": "səyahət etmək", "en": "travel", "audioText": "travel", "lexemeId": "lex_travel" },
+            { "id": "p4", "az": "baş çəkmək", "en": "visit", "audioText": "visit", "lexemeId": "lex_visit" },
+            { "id": "p5", "az": "zəng etmək", "en": "call", "audioText": "call", "lexemeId": "lex_call" }
+          ],
+          "explanationAz": "Gələcək plan ifadələrini tam mənimsədiniz!"
+        },
+        {
+          "id": "u8-l4-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_am", "lex_going_to", "lex_call", "lex_you", "lex_tonight"],
+          "prompt": "Mən bu axşam sənə zəng edəcəyəm.",
+          "audioText": "I am going to call you tonight.",
+          "correctAnswer": "I am going to call you tonight",
+          "acceptedAnswers": ["Tonight I am going to call you", "I am going to call you this evening"],
+          "explanationAz": "Əla! «I am going to call you tonight» / «I'm going to call you tonight»!"
+        }
+      ]
+    },
+    {
+      "id": "8-5",
+      "unitId": "unit-8",
+      "order": 5,
+      "titleAz": "A1 Yekun Sınağı",
+      "titleEn": "Unit 8 & Complete CEFR A1 Capstone",
+      "subtitleAz": "Bütün 8 bölmənin (40 dərsin) yekun CEFR A1 Bülbül sınağı!",
+      "xpReward": 35,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u8-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_it", "lex_is", "lex_eleven", "lex_oclock"],
+          "promptAz": "Saatı seçin: «Saat on birdir (11:00).»",
+          "translationAz": "Saat on birdir.",
+          "sentenceBefore": "It is",
+          "sentenceAfter": "o'clock.",
+          "audioText": "It is eleven o'clock.",
+          "options": ["eleven", "twelve", "seven"],
+          "correctAnswer": "eleven",
+          "explanationAz": "11 — «eleven», 12 — «twelve», 7 — «seven»."
+        },
+        {
+          "id": "u8-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_she", "lex_is", "lex_going_to", "lex_travel", "lex_next", "lex_year"],
+          "promptAz": "Gələcək zaman: «O (qadın) gələn il səyahət edəcək.»",
+          "translationAz": "O (qadın) gələn il səyahət edəcək.",
+          "sentenceBefore": "She is",
+          "sentenceAfter": "travel next year.",
+          "audioText": "She is going to travel next year.",
+          "options": ["going to", "go to", "went to"],
+          "correctAnswer": "going to",
+          "explanationAz": "«is + going to + fel» gələcək plan bildirir!"
+        },
+        {
+          "id": "u8-l5-e03",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_red", "lex_apple", "lex_is", "lex_for", "lex_you"],
+          "prompt": "Bu qırmızı alma sənin üçündür.",
+          "audioText": "This red apple is for you.",
+          "correctSentence": "This red apple is for you",
+          "tiles": ["This", "red", "apple", "is", "for", "you", "green", "to"],
+          "explanationAz": "«This red apple is for you.» — rəng sifəti ismin önündə, «for» isə «üçün»!"
+        },
+        {
+          "id": "u8-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_would_like", "lex_the", "lex_menu", "lex_please"],
+          "prompt": "Mən menyunu istərdim, zəhmət olmasa.",
+          "audioText": "I would like the menu, please.",
+          "correctSentence": "I would like the menu please",
+          "tiles": ["I", "would", "like", "the", "menu", "please", "bill", "want"],
+          "explanationAz": "«I would like the menu, please.» — nəzakətli kafe ifadəsi!"
+        },
+        {
+          "id": "u8-l5-e05",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_we", "lex_are", "lex_going_to", "lex_visit", "lex_azerbaijan", "lex_next", "lex_summer"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "We are going to visit Azerbaijan next summer.",
+          "meaningAz": "Gələn yay Azərbaycana baş çəkəcəyik.",
+          "correctSentence": "We are going to visit Azerbaijan next summer",
+          "tiles": ["We", "are", "going", "to", "visit", "Azerbaijan", "next", "summer", "is", "winter"],
+          "explanationAz": "«We are going to visit Azerbaijan next summer.» — «visit»dən sonra «to» işlənmir!"
+        },
+        {
+          "id": "u8-l5-e06",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_forty", "lex_red", "lex_white", "lex_weather", "lex_month"],
+          "promptAz": "8-ci Bölmənin əsas sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "qırx (40)", "en": "forty", "audioText": "forty", "lexemeId": "lex_forty" },
+            { "id": "p2", "az": "qırmızı", "en": "red", "audioText": "red", "lexemeId": "lex_red" },
+            { "id": "p3", "az": "ağ", "en": "white", "audioText": "white", "lexemeId": "lex_white" },
+            { "id": "p4", "az": "hava", "en": "weather", "audioText": "weather", "lexemeId": "lex_weather" },
+            { "id": "p5", "az": "ay (təqvim)", "en": "month", "audioText": "month", "lexemeId": "lex_month" }
+          ],
+          "explanationAz": "Əla! Bütün əsas sözləri dəqiq uyğunlaşdırdınız."
+        },
+        {
+          "id": "u8-l5-e07",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_it", "lex_is", "lex_sunny", "lex_and", "lex_hot", "lex_today"],
+          "prompt": "It is sunny and hot today.",
+          "audioText": "It is sunny and hot today.",
+          "correctSentence": "Bu gün günəşli və istidir",
+          "tiles": ["Bu", "gün", "günəşli", "və", "istidir", "soyuqdur", "qışdır"],
+          "explanationAz": "«It is sunny and hot today» — «Bu gün günəşli və istidir»."
+        },
+        {
+          "id": "u8-l5-e08",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_they", "lex_are", "lex_going_to", "lex_call", "lex_us", "lex_tonight"],
+          "prompt": "They are going to call us tonight.",
+          "audioText": "They are going to call us tonight.",
+          "correctAnswer": "Onlar bu axşam bizə zəng edəcəklər",
+          "acceptedAnswers": [
+            "Bu axşam bizə zəng edəcəklər",
+            "Onlar bu gecə bizə zəng edəcəklər",
+            "Bu gecə bizə zəng edəcəklər"
+          ],
+          "explanationAz": "«They are going to call us tonight» — «Onlar bu axşam bizə zəng edəcəklər»."
+        },
+        {
+          "id": "u8-l5-e09",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_would_like", "lex_the", "lex_bill", "lex_please"],
+          "prompt": "Hesabı istərdim, zəhmət olmasa.",
+          "audioText": "I would like the bill, please.",
+          "correctAnswer": "I would like the bill please",
+          "acceptedAnswers": ["The bill please"],
+          "explanationAz": "Həm «I would like the bill, please», həm də «I'd like the bill, please» tam doğrudur!"
+        },
+        {
+          "id": "u8-l5-e10",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_can", "lex_speak", "lex_azerbaijani", "lex_and", "lex_english"],
+          "prompt": "Mən azərbaycanca və ingiliscə danışa bilirəm.",
+          "audioText": "I can speak Azerbaijani and English.",
+          "correctAnswer": "I can speak Azerbaijani and English",
+          "acceptedAnswers": ["I can speak English and Azerbaijani"],
+          "explanationAz": "Təbriklər! Bülbülün tam 8 bölməsini (40 dərsi, 240 sözü — bütün CEFR A1 proqramını) möhtəşəm şəkildə başa vurdunuz!"
+        }
+      ]
+    }
+  ]
+}

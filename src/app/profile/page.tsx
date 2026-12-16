@@ -17,7 +17,7 @@ import {
   Trash2,
   Zap,
 } from "lucide-react";
-import { ALL_LESSONS } from "@/lib/curriculum";
+import { ALL_LESSONS, UNITS } from "@/lib/curriculum";
 import {
   computeLiveStreak,
   type DailyGoalMinutes,
@@ -477,8 +477,9 @@ export default function ProfilePage() {
                 color: "var(--ink-secondary)",
               }}
             >
-              ✓ Qonaq rejimi aktivdir — qeydiyyatsız və internetsiz bütün 6
-              bölməni (30 dərs) rahatlıqla öyrənə bilərsən.
+              ✓ Qonaq rejimi aktivdir — qeydiyyatsız və internetsiz bütün{" "}
+              {UNITS.length} bölməni ({ALL_LESSONS.length} dərs) rahatlıqla öyrənə
+              bilərsən.
             </div>
           ) : userEmail ? (
             <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>

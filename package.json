@@ -14,7 +14,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "validate:curriculum": "tsx scripts/validate-curriculum.ts",
-    "generate:tts": "tsx scripts/generate-tts.ts"
+    "generate:tts": "tsx --env-file-if-exists=.env.local scripts/generate-tts.ts"
   },
   "dependencies": {
     "@capacitor-community/text-to-speech": "^8.0.2",

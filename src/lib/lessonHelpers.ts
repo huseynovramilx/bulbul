@@ -1,5 +1,83 @@
 import type { MatchPairsExercise } from "./schema";
-import { LEXEME_MAP } from "./curriculum";
+import { LEXEMES, LEXEME_MAP } from "./curriculum";
+
+const PERSONA_NAMES = ["Murad", "Leyla", "Kamran", "Nigar"] as const;
+
+const EN_PROPER_NOUNS = new Map<string, string>();
+for (const lex of LEXEMES) {
+  for (const rawTok of lex.en.split(/\s+/)) {
+    const clean = rawTok.replace(/[.,!?;:"]/g, "");
+    if (/^[A-Z]/.test(clean) && clean !== "I") {
+      EN_PROPER_NOUNS.set(clean.toLowerCase(), clean);
+    }
+  }
+}
+for (const name of PERSONA_NAMES) {
+  EN_PROPER_NOUNS.set(name.toLowerCase(), name);
+}
+
+const AZ_PROPER_STEMS = [
+  "bakı",
+  "london",
+  "murad",
+  "leyla",
+  "kamran",
+  "nigar",
+] as const;
+
+/**
+ * Normalizes a word-bank tile for display in the bank so sentence-initial
+ * capitalization never leaks the first word of the answer.
+ */
+export function formatTileForBank(tile: string, lang: "en" | "az"): string {
+  const trimmed = tile.trim();
+  if (!trimmed) return trimmed;
+
+  if (lang === "en") {
+    if (trimmed === "I" || /^I'[a-z]+$/i.test(trimmed)) {
+      return `I${trimmed.slice(1).toLowerCase()}`;
+    }
+    const lower = trimmed.toLowerCase();
+    const proper = EN_PROPER_NOUNS.get(lower);
+    if (proper) {
+      return proper;
+    }
+    return lower;
+  }
+
+  const lowerAz = trimmed.toLocaleLowerCase("az");
+  const isAzCountryProper =
+    lowerAz.startsWith("azərbaycan") &&
+    !lowerAz.startsWith("azərbaycanca") &&
+    !lowerAz.startsWith("azərbaycanlı");
+  if (
+    isAzCountryProper ||
+    AZ_PROPER_STEMS.some((stem) => lowerAz.startsWith(stem))
+  ) {
+    return lowerAz[0].toLocaleUpperCase("az") + lowerAz.slice(1);
+  }
+  return lowerAz;
+}
+
+/**
+ * Formats a normalized tile inside the learner's answer tray, capitalizing
+ * whichever tile is placed at position 0.
+ */
+export function formatTileForTray(
+  tile: string,
+  positionIndex: number,
+  lang: "en" | "az"
+): string {
+  const base = formatTileForBank(tile, lang);
+  if (!base || positionIndex !== 0) {
+    return base;
+  }
+  const firstUpper =
+    lang === "az"
+      ? base[0].toLocaleUpperCase("az")
+      : base[0].toUpperCase();
+  return firstUpper + base.slice(1);
+}
 
 /**
  * Formats an on-screen helper chip (Azerbaijani letter or English contraction)

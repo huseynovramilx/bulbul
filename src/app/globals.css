@@ -46,6 +46,14 @@
   --copper-600: #7c3818;
   --copper-50: #fbf2ec;
 
+  --indigo-500: #3f3d85;
+  --indigo-600: #2a285c;
+  --indigo-50: #f1f1fb;
+
+  --walnut-500: #634836;
+  --walnut-600: #473326;
+  --walnut-50: #f6f1ed;
+
   /* Exercise Validation Only (Strictly inside answer feedback, never brand chrome) */
   --valid-500: #1f8a5b;
   --valid-600: #15623f;
@@ -461,6 +469,16 @@ input {
   border: 1.5px solid var(--copper-600);
 }
 
+.unit-banner.indigo {
+  background-color: var(--indigo-500);
+  border: 1.5px solid var(--indigo-600);
+}
+
+.unit-banner.walnut {
+  background-color: var(--walnut-500);
+  border: 1.5px solid var(--walnut-600);
+}
+
 /* Vertical Connected Journey Timeline (/learn) */
 .journey-timeline {
   position: relative;
@@ -545,6 +563,18 @@ input {
   background-color: var(--copper-50);
   border-color: var(--copper-500);
   color: var(--copper-600);
+}
+
+.journey-marker.unlocked.indigo {
+  background-color: var(--indigo-50);
+  border-color: var(--indigo-500);
+  color: var(--indigo-600);
+}
+
+.journey-marker.unlocked.walnut {
+  background-color: var(--walnut-50);
+  border-color: var(--walnut-500);
+  color: var(--walnut-600);
 }
 
 .journey-marker.current {

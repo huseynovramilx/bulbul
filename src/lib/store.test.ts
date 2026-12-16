@@ -76,7 +76,7 @@ describe("Learner Store: Placement Reward Guard & Streak Expiration (store.ts)",
     expect(useLearnerStore.getState().longestStreak).toBe(7);
   });
 
-  it("dynamically unlocks the next unit upon completing any unit checkpoint (*-5) up to Unit 6", () => {
+  it("dynamically unlocks the next unit upon completing any unit checkpoint (*-5) up to Unit 8", () => {
     useLearnerStore.getState().completeLessonSession({
       lessonId: "3-5",
       baseXp: 25,
@@ -93,13 +93,29 @@ describe("Learner Store: Placement Reward Guard & Streak Expiration (store.ts)",
     });
     expect(useLearnerStore.getState().unlockedUnit).toBe(6);
 
-    // Completing final unit checkpoint clamps cleanly at MAX_UNIT_NUMBER (6)
     useLearnerStore.getState().completeLessonSession({
       lessonId: "6-5",
       baseXp: 30,
       comboBonusXp: 5,
       accuracy: 100,
     });
-    expect(useLearnerStore.getState().unlockedUnit).toBe(6);
+    expect(useLearnerStore.getState().unlockedUnit).toBe(7);
+
+    useLearnerStore.getState().completeLessonSession({
+      lessonId: "7-5",
+      baseXp: 30,
+      comboBonusXp: 5,
+      accuracy: 100,
+    });
+    expect(useLearnerStore.getState().unlockedUnit).toBe(8);
+
+    // Completing final unit checkpoint clamps cleanly at MAX_UNIT_NUMBER (8)
+    useLearnerStore.getState().completeLessonSession({
+      lessonId: "8-5",
+      baseXp: 30,
+      comboBonusXp: 5,
+      accuracy: 100,
+    });
+    expect(useLearnerStore.getState().unlockedUnit).toBe(8);
   });
 });

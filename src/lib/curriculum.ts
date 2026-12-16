@@ -6,6 +6,8 @@ import unit3Raw from "@content/units/unit-03.json";
 import unit4Raw from "@content/units/unit-04.json";
 import unit5Raw from "@content/units/unit-05.json";
 import unit6Raw from "@content/units/unit-06.json";
+import unit7Raw from "@content/units/unit-07.json";
+import unit8Raw from "@content/units/unit-08.json";
 import {
   type Exercise,
   type Lesson,
@@ -30,6 +32,8 @@ export const UNITS: Unit[] = [
   UnitSchema.parse(unit4Raw),
   UnitSchema.parse(unit5Raw),
   UnitSchema.parse(unit6Raw),
+  UnitSchema.parse(unit7Raw),
+  UnitSchema.parse(unit8Raw),
 ];
 
 export const MAX_UNIT_NUMBER: number = UNITS.length;

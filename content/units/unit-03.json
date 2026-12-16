@@ -7,7 +7,7 @@
   "theme": "pomegranate",
   "grammarTip": {
     "titleAz": "Bölmə 3 Qrammatika İpucu: «his / her», Məkan Sözönləri və Sual Sözləri",
-    "summaryAz": "Azərbaycancadakı «onun» və hal şəkilçilərinin (-da/-də, -a/-ə) İngiliscə qarşılıqlarını öyrənək!",
+    "summaryAz": "Azərbaycancadakı «onun» və hal şəkilçilərinin (-da/-də, -a/-ə) ingiliscə qarşılıqlarını öyrənək!",
     "sections": [
       {
         "headingAz": "1. «Onun» tələsi: «his» yoxsa «her»?",
@@ -30,7 +30,7 @@
       },
       {
         "headingAz": "2. «-da / -də» və «-a / -ə»: «in, on, at, to»",
-        "explanationAz": "Biz bütün məkanlara «-da/-də» şəkilçisi artırırıq, İngiliscədə isə məkanın növünə görə sözönü seçilir:",
+        "explanationAz": "Biz bütün məkanlara «-da/-də» şəkilçisi artırırıq, ingiliscədə isə məkanın növünə görə sözönü seçilir:",
         "contrastPairs": [
           {
             "az": "Bakıda / şəhərdə",
@@ -86,7 +86,7 @@
       "order": 1,
       "titleAz": "Ailəm",
       "titleEn": "Family & Possessives",
-      "subtitleAz": "Ailə üzvləri və «my, your, his, her» iyəlik əvəzlikləri",
+      "subtitleAz": "Ailə üzvləri və «my, your, his, her» yiyəlik əvəzlikləri",
       "xpReward": 15,
       "isReview": false,
       "exercises": [
@@ -97,11 +97,11 @@
           "wordEn": "my mother",
           "audioText": "my mother",
           "icon": "woman",
-          "phoneticHintAz": "«may MA-ðər» — ortadakı «th» (/ð/) dil dişlər arasında yumşaq cingiltilidir",
+          "phoneticHintAz": "«may MA-thır» — ortadakı «th» (/ð/) dil dişlər arasında olmaqla yumşaq cingiltilidir",
           "promptAz": "«my mother» ifadəsinin tərcüməsi nədir?",
           "options": ["mənim anam", "sənin atan", "onun bacısı", "mənim qardaşım"],
           "correctAnswer": "mənim anam",
-          "explanationAz": "Azərbaycancada həm «mənim», həm də «ana-m» şəkilçisi var; İngiliscədə təkcə «my mother» kifayətdir!"
+          "explanationAz": "Azərbaycancada həm «mənim», həm də «ana-m» şəkilçisi var; ingiliscədə təkcə «my mother» kifayətdir!"
         },
         {
           "id": "u3-l1-e02",
@@ -111,14 +111,10 @@
           "audioText": "father, brother, sister",
           "icon": "users",
           "promptAz": "Bu üç ailə üzvünün düzgün ardıcıllığını seçin:",
-          "options": [
-            "ata, qardaş, bacı",
-            "ana, bacı, qardaş",
-            "qardaş, ata, ana",
-            "bacı, müəllim, həkim"
-          ],
+          "options": ["ata, qardaş, bacı", "ana, bacı, qardaş", "qardaş, ata, ana", "bacı, müəllim, həkim"],
           "correctAnswer": "ata, qardaş, bacı",
-          "explanationAz": "«father» — ata, «brother» — qardaş, «sister» — bacı."
+          "explanationAz": "«father» — ata, «brother» — qardaş, «sister» — bacı.",
+          "phoneticHintAz": "«FA:-thır» (ata) | «BRA-thır» (qardaş) | «SİS-tır» (bacı)"
         },
         {
           "id": "u3-l1-e03",
@@ -127,7 +123,7 @@
           "wordEn": "his sister",
           "audioText": "his sister",
           "icon": "woman",
-          "phoneticHintAz": "«hiz SİS-tər» — sahib kişidir (məsələn, Muradın bacısı)",
+          "phoneticHintAz": "«hiz SİS-tır» — sahib kişidir (məsələn, Muradın bacısı)",
           "promptAz": "Murad haqqında danışırıq: «His sister is a doctor.» Bu nə deməkdir?",
           "options": [
             "Onun (Muradın) bacısı həkimdir",
@@ -137,6 +133,32 @@
           ],
           "correctAnswer": "Onun (Muradın) bacısı həkimdir",
           "explanationAz": "«his» sahib olan şəxsin kişi olduğunu göstərir!"
+        },
+        {
+          "id": "u3-l1-e03b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_her", "lex_brother"],
+          "wordEn": "her brother",
+          "audioText": "her brother",
+          "icon": "man",
+          "phoneticHintAz": "«hö:r BRA-thır» — sahib qadındır (məsələn, Leylanın qardaşı)",
+          "promptAz": "Leyla haqqında danışırıq: «her brother» nə deməkdir?",
+          "options": ["onun (Leylanın) qardaşı", "onun (Muradın) qardaşı", "mənim qardaşım", "sənin bacın"],
+          "correctAnswer": "onun (Leylanın) qardaşı",
+          "explanationAz": "Sahib olan şəxs qadın olduqda («Leyla») «onun» sözü «her» olur — qohum kişi olsa belə!"
+        },
+        {
+          "id": "u3-l1-e03c",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_your", "lex_family"],
+          "wordEn": "your family",
+          "audioText": "your family",
+          "icon": "users",
+          "phoneticHintAz": "«yo:r FƏ-mi-li» — sənin / sizin ailəniz",
+          "promptAz": "«your family» ifadəsinin tərcüməsi nədir?",
+          "options": ["sənin ailən", "mənim ailəm", "onun bacısı", "mənim anam"],
+          "correctAnswer": "sənin ailən",
+          "explanationAz": "«your» — «sənin / sizin», «family» isə «ailə» deməkdir."
         },
         {
           "id": "u3-l1-e04",
@@ -208,7 +230,7 @@
           "prompt": "My sister is a doctor.",
           "audioText": "My sister is a doctor.",
           "correctAnswer": "Mənim bacım həkimdir",
-          "acceptedAnswers": ["Bacım həkimdir"],
+          "acceptedAnswers": ["Bacım həkimdir", "Mənim bacım bir həkimdir"],
           "explanationAz": "«My sister is a doctor» — «Mənim bacım həkimdir»."
         },
         {
@@ -241,7 +263,7 @@
           "wordEn": "one, two, three",
           "audioText": "one, two, three",
           "icon": "hash",
-          "phoneticHintAz": "«wAn, tu:, thri:» — «one» /w/ ilə, «three» isə /θ/ ilə başlanır!",
+          "phoneticHintAz": "«wan, tu:, thri:» — «one» yumru dodaqla (/w/), «three» isə dişarası /θ/ ilə başlanır!",
           "promptAz": "«one, two, three» hansı rəqəmlərdir?",
           "options": ["bir, iki, üç", "iki, üç, beş", "bir, beş, altı", "üç, iki, bir"],
           "correctAnswer": "bir, iki, üç",
@@ -267,7 +289,7 @@
           "wordEn": "two apples",
           "audioText": "two apples",
           "icon": "apple",
-          "promptAz": "Azərbaycancada «iki alma» deyirik (təkdə qalır). Bəs İngiliscədə?",
+          "promptAz": "Azərbaycancada «iki alma» deyirik (təkdə qalır). Bəs ingiliscədə?",
           "options": [
             "Saydan sonra isim cəmlənir: «two apples»",
             "İsim təkdə qalır: «two apple»",
@@ -275,7 +297,8 @@
             "Fel əlavə olunur"
           ],
           "correctAnswer": "Saydan sonra isim cəmlənir: «two apples»",
-          "explanationAz": "Çox vacib fərq: Azərbaycancada «iki kitab» deyirik, İngiliscədə isə 1-dən böyük rəqəmlərlə isim MÜTLƏQ «-s» cəm şəkilçisi alır: «two books, three apples»!"
+          "explanationAz": "Çox vacib fərq: Azərbaycancada «iki kitab» deyirik, ingiliscədə isə 1-dən böyük rəqəmlərlə isim MÜTLƏQ «-s» cəm şəkilçisi alır: «two books, three apples»!",
+          "phoneticHintAz": "«tu: Ə-pılz» — saydan sonra cəm «-s» («z» kimi səslənir)"
         },
         {
           "id": "u3-l2-e04",
@@ -390,7 +413,7 @@
           "wordEn": "in the city",
           "audioText": "in the city",
           "icon": "city",
-          "phoneticHintAz": "«in ðə Sİ-ti» — «city» sözündə «c» -> «s» kimi oxunur!",
+          "phoneticHintAz": "«in thı Sİ-ti» — «city» sözündə «c» -> «s» kimi oxunur!",
           "promptAz": "«in the city» nə deməkdir?",
           "options": ["şəhərdə", "evə", "küçədən", "məktəb"],
           "correctAnswer": "şəhərdə",
@@ -416,16 +439,11 @@
           "wordEn": "The hotel is on this street.",
           "audioText": "The hotel is on this street.",
           "icon": "building",
-          "phoneticHintAz": "«this» («ðis») = bu",
+          "phoneticHintAz": "«this» (cingiltili «th» /ð/ ilə) = bu",
           "promptAz": "Bu cümlənin tərcüməsi hansıdır?",
-          "options": [
-            "Otel bu küçədədir",
-            "Otel Bakıdadır",
-            "Mən oteldəyəm",
-            "Məktəb haradadır?"
-          ],
+          "options": ["Otel bu küçədədir", "Otel Bakıdadır", "Mən oteldəyəm", "Məktəb haradadır?"],
           "correctAnswer": "Otel bu küçədədir",
-          "explanationAz": "Küçə üzərində yerləşən məkanlar üçün İngiliscədə «on» işlənir: «on this street» («bu küçədə»)."
+          "explanationAz": "Küçə üzərində yerləşən məkanlar üçün ingiliscədə «on» işlənir: «on this street» («bu küçədə»)."
         },
         {
           "id": "u3-l3-e03b",
@@ -434,7 +452,7 @@
           "wordEn": "go to / on the table",
           "audioText": "go to school, on the table",
           "icon": "arrow",
-          "phoneticHintAz": "«qou tu:» (getmək + -a/-ə) | «TEY-bəl» (masa)",
+          "phoneticHintAz": "«qou tu:» (getmək + -a/-ə) | «TEY-bıl» (masa)",
           "promptAz": "«go» və «table» sözlərinin mənası nədir?",
           "options": ["getmək və masa", "ev və küçə", "otel və şəhər", "kitab və məktəb"],
           "correctAnswer": "getmək və masa",
@@ -457,8 +475,8 @@
           "id": "u3-l3-e05",
           "type": "fill_blank",
           "lexemeIds": ["lex_at", "lex_home"],
-          "promptAz": "Sabit ifadəni tamamlayın: «O (kişi), evdədir.»",
-          "translationAz": "O (kişi), evdədir.",
+          "promptAz": "Sabit ifadəni tamamlayın: «O (kişi) evdədir.»",
+          "translationAz": "O (kişi) evdədir.",
           "sentenceBefore": "He is",
           "sentenceAfter": "home.",
           "audioText": "He is at home.",
@@ -470,14 +488,14 @@
           "id": "u3-l3-e06",
           "type": "fill_blank",
           "lexemeIds": ["lex_go", "lex_to", "lex_school"],
-          "promptAz": "İstiqamət (-a/-ə): «O (qadın), məktəbə gedir.»",
-          "translationAz": "O (qadın), məktəbə gedir.",
+          "promptAz": "İstiqamət (-a/-ə): «O (qadın) məktəbə gedir.»",
+          "translationAz": "O (qadın) məktəbə gedir.",
           "sentenceBefore": "She goes",
           "sentenceAfter": "school.",
           "audioText": "She goes to school.",
           "options": ["to", "in", "on"],
           "correctAnswer": "to",
-          "explanationAz": "Azərbaycancadakı yönlük hal («məktəb-ə») İngiliscədə «to» sözönü ilə deyilir: «goes to school»."
+          "explanationAz": "Azərbaycancadakı yönlük hal («məktəb-ə») ingiliscədə «to» sözönü ilə deyilir: «goes to school»."
         },
         {
           "id": "u3-l3-e07",
@@ -489,6 +507,17 @@
           "correctSentence": "The book is on the table",
           "tiles": ["The", "book", "is", "on", "the", "table", "in", "to"],
           "explanationAz": "Səth üzərində olmağı bildirmək üçün «on» işlənir: «on the table»."
+        },
+        {
+          "id": "u3-l3-e07b",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_my", "lex_sister", "lex_is", "lex_in", "lex_the", "lex_city"],
+          "prompt": "Mənim bacım şəhərdədir.",
+          "audioText": "My sister is in the city.",
+          "correctSentence": "My sister is in the city",
+          "tiles": ["My", "sister", "is", "in", "the", "city", "on", "to"],
+          "explanationAz": "Şəhər daxilində («şəhərdə») dedikdə «in the city» işlənir."
         },
         {
           "id": "u3-l3-e08",
@@ -523,7 +552,8 @@
           "prompt": "Mən evdəyəm.",
           "audioText": "I am at home.",
           "correctAnswer": "I am at home",
-          "explanationAz": "Əla! «I am at home» / «I'm at home»."
+          "explanationAz": "Əla! «I am at home» / «I'm at home».",
+          "acceptedAnswers": ["I am home"]
         }
       ]
     },
@@ -544,14 +574,9 @@
           "wordEn": "Where is the hotel?",
           "audioText": "Where is the hotel?",
           "icon": "map",
-          "phoneticHintAz": "«wer iz ðə hou-TEL» — «where» sözündə «h» səsi oxunmur!",
+          "phoneticHintAz": "«wer iz thı hou-TEL» — «where» sözündə «h» səsi oxunmur!",
           "promptAz": "Səyahətdə ən lazımlı sual: «Where is the hotel?» nə deməkdir?",
-          "options": [
-            "Otel haradadır?",
-            "Otel neçəyədir?",
-            "O kimdir?",
-            "Sənin adın nədir?"
-          ],
+          "options": ["Otel haradadır?", "Otel neçəyədir?", "O kimdir?", "Sənin adın nədir?"],
           "correctAnswer": "Otel haradadır?",
           "explanationAz": "«Where» — harada; sualda «is» mübtədadan («the hotel») əvvəl gəlir."
         },
@@ -562,14 +587,9 @@
           "wordEn": "What is your name?",
           "audioText": "What is your name?",
           "icon": "question",
-          "phoneticHintAz": "«wAt iz yo:r neym» — «name» = ad",
+          "phoneticHintAz": "«wat iz yo:r neym» — «name» = ad",
           "promptAz": "«What is your name?» sualının tərcüməsi nədir?",
-          "options": [
-            "Sənin adın nədir?",
-            "Sən haralısan?",
-            "O kimdir?",
-            "Məktəb haradadır?"
-          ],
+          "options": ["Sənin adın nədir?", "Sən haralısan?", "O kimdir?", "Məktəb haradadır?"],
           "correctAnswer": "Sənin adın nədir?",
           "explanationAz": "«What» — nə, «name» — ad; «What is your name?» — «Sənin adın nədir?»"
         },
@@ -580,16 +600,24 @@
           "wordEn": "How much is the tea?",
           "audioText": "How much is the tea?",
           "icon": "coin",
-          "phoneticHintAz": "«hau maç iz ðə ti:»",
+          "phoneticHintAz": "«hau maç iz thı ti:»",
           "promptAz": "Mağazada və ya kafedə «How much is the tea?» nə deməkdir?",
-          "options": [
-            "Çay neçəyədir?",
-            "Çay haradadır?",
-            "Sən çay istəyirsən?",
-            "Çay kimindir?"
-          ],
+          "options": ["Çay neçəyədir?", "Çay haradadır?", "Sən çay istəyirsən?", "Çay kimindir?"],
           "correctAnswer": "Çay neçəyədir?",
           "explanationAz": "Qiymət soruşarkən «How much is...?» ifadəsi işlənir."
+        },
+        {
+          "id": "u3-l4-e03b",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_who", "lex_she"],
+          "wordEn": "Who is she?",
+          "audioText": "Who is she?",
+          "icon": "question",
+          "phoneticHintAz": "«hu: iz şi:» — «who» sözündə «w» oxunmur!",
+          "promptAz": "«Who is she?» sualı nə deməkdir?",
+          "options": ["O (qadın) kimdir?", "O (qadın) haradadır?", "Onun adı nədir?", "Bu neçəyədir?"],
+          "correctAnswer": "O (qadın) kimdir?",
+          "explanationAz": "İnsan haqqında «kim?» soruşduqda «Who» işlənir: «Who is she?»"
         },
         {
           "id": "u3-l4-e04",
@@ -673,7 +701,7 @@
           "prompt": "Where is the hotel?",
           "audioText": "Where is the hotel?",
           "correctAnswer": "Otel haradadır",
-          "acceptedAnswers": ["Mehmanxana haradadır", "Otel hardadır"],
+          "acceptedAnswers": ["Mehmanxana haradadır", "Otel hardadır", "Mehmanxana hardadır"],
           "explanationAz": "«Where is the hotel?» — «Otel haradadır?»"
         },
         {
@@ -781,7 +809,7 @@
             { "id": "p4", "az": "evdə", "en": "at home", "audioText": "at home", "lexemeId": "lex_at" },
             { "id": "p5", "az": "masa", "en": "table", "audioText": "table", "lexemeId": "lex_table" }
           ],
-          "explanationAz": "Əla! Məkan və iyəlik fərqlərini tam mənimsədiniz."
+          "explanationAz": "Əla! Məkan və yiyəlik fərqlərini tam mənimsədiniz."
         },
         {
           "id": "u3-l5-e07",
@@ -792,7 +820,8 @@
           "audioText": "Three coffees, please.",
           "correctSentence": "Üç qəhvə zəhmət olmasa",
           "tiles": ["Üç", "qəhvə", "zəhmət", "olmasa", "İki", "çay"],
-          "explanationAz": "«Three coffees, please» — «Üç qəhvə, zəhmət olmasa»."
+          "explanationAz": "«Three coffees, please» — «Üç qəhvə, zəhmət olmasa».",
+          "acceptedAnswers": ["Zəhmət olmasa üç qəhvə"]
         },
         {
           "id": "u3-l5-e08",

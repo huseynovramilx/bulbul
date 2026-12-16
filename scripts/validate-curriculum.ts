@@ -97,6 +97,40 @@ function assertNoStrayEnglishNot(text: string | undefined, label: string): void 
   }
 }
 
+const RAW_IPA_IN_RESPELLING_RE = /[ðθʃʒŋæʌɔʊɪɜɑ]/;
+
+function extractGuillemetQuotes(text: string): string[] {
+  return Array.from(text.matchAll(/«([^»]+)»/g), (m) => m[1]);
+}
+
+function assertNoRawIpaInRespelling(text: string | undefined, label: string): void {
+  if (!text) return;
+  for (const quote of extractGuillemetQuotes(text)) {
+    if (RAW_IPA_IN_RESPELLING_RE.test(quote)) {
+      throw new Error(
+        `[${label}] Raw IPA symbol found inside «${quote}» phonetic respelling: "${text}"`
+      );
+    }
+  }
+}
+
+function assertNoSchwaToAzAeConflation(
+  ipa: string,
+  phoneticHintAz: string,
+  label: string
+): void {
+  if (ipa.includes("æ")) return;
+  const quotes = extractGuillemetQuotes(phoneticHintAz);
+  quotes.forEach((quote, idx) => {
+    const isRespellingQuote = idx === 0 || /[-:]/.test(quote);
+    if (isRespellingQuote && /[əƏ]/.test(quote)) {
+      throw new Error(
+        `[${label}] Schwa/non-TRAP IPA ${ipa} conflated with Azerbaijani «ə» in «${quote}»: "${phoneticHintAz}"`
+      );
+    }
+  });
+}
+
 function main() {
   console.log("🔍 Validating Bülbül curriculum...");
 
@@ -119,6 +153,8 @@ function main() {
       throw new Error(`Lexeme "${lex.id}" is missing phoneticHintAz!`);
     }
     assertNoStrayEnglishNot(lex.phoneticHintAz, `lexeme:${lex.id}`);
+    assertNoRawIpaInRespelling(lex.phoneticHintAz, `lexeme:${lex.id}`);
+    assertNoSchwaToAzAeConflation(lex.ipa, lex.phoneticHintAz, `lexeme:${lex.id}`);
     lexemeMap.set(lex.id, lex);
   }
   console.log(`  ✓ Validated ${lexemes.length} unique lexemes (all with IPA, hints, & icons)`);
@@ -160,7 +196,12 @@ function main() {
     type_answer: 0,
   };
   const lexemeUsageCounts = new Map<string, number>();
+  const lexemeActiveRecallCounts = new Map<string, number>();
   const lexemeFirstUnit = new Map<string, number>();
+  const lexemeFirstAppearance = new Map<
+    string,
+    { lessonId: string; exerciseId: string; type: Exercise["type"] }
+  >();
 
   let totalLessons = 0;
   let totalExercises = 0;
@@ -176,6 +217,7 @@ function main() {
     for (const sec of unit.grammarTip.sections) {
       assertNoStrayEnglishNot(sec.explanationAz, `unit-${unit.number}:grammarTip`);
       assertNoStrayEnglishNot(sec.phoneticNoteAz, `unit-${unit.number}:grammarTip`);
+      assertNoRawIpaInRespelling(sec.phoneticNoteAz, `unit-${unit.number}:grammarTip`);
       for (const pair of sec.contrastPairs) {
         assertNoStrayEnglishNot(pair.noteAz, `unit-${unit.number}:grammarTip`);
       }
@@ -200,6 +242,12 @@ function main() {
 
         assertNoStrayEnglishNot(ex.explanationAz, `${lesson.id}/${ex.id}`);
 
+        const isActiveRecall =
+          ex.type === "word_bank" ||
+          ex.type === "listen_and_build" ||
+          ex.type === "fill_blank" ||
+          ex.type === "type_answer";
+
         for (const lid of ex.lexemeIds) {
           if (!lexemeMap.has(lid)) {
             throw new Error(
@@ -207,8 +255,21 @@ function main() {
             );
           }
           lexemeUsageCounts.set(lid, (lexemeUsageCounts.get(lid) ?? 0) + 1);
+          if (isActiveRecall) {
+            lexemeActiveRecallCounts.set(
+              lid,
+              (lexemeActiveRecallCounts.get(lid) ?? 0) + 1
+            );
+          }
           if (!lexemeFirstUnit.has(lid)) {
             lexemeFirstUnit.set(lid, unit.number);
+          }
+          if (!lexemeFirstAppearance.has(lid)) {
+            lexemeFirstAppearance.set(lid, {
+              lessonId: lesson.id,
+              exerciseId: ex.id,
+              type: ex.type,
+            });
           }
         }
 
@@ -218,6 +279,15 @@ function main() {
               `[${lesson.id} / ${ex.id}] Unsupported icon "${ex.icon}"`
             );
           }
+          if (!ex.phoneticHintAz || !ex.phoneticHintAz.trim()) {
+            throw new Error(
+              `[${lesson.id} / ${ex.id}] multiple_choice_intro is missing phoneticHintAz!`
+            );
+          }
+          assertNoRawIpaInRespelling(
+            ex.phoneticHintAz,
+            `${lesson.id}/${ex.id}`
+          );
           if (!ex.options.includes(ex.correctAnswer)) {
             throw new Error(
               `[${lesson.id} / ${ex.id}] correctAnswer not found in options`
@@ -349,12 +419,24 @@ function main() {
     }
   });
 
-  // 4. Verify lexeme coverage & unit ordering
+  // 4. Verify lexeme coverage, intro-before-test ordering, active recall & unit ordering
   for (const lex of lexemes) {
     const count = lexemeUsageCounts.get(lex.id) ?? 0;
     if (count < 2) {
       throw new Error(
         `Lexeme "${lex.id}" (${lex.en}) appears in only ${count} exercise(s) — minimum 2 required for SRS!`
+      );
+    }
+    const activeCount = lexemeActiveRecallCounts.get(lex.id) ?? 0;
+    if (activeCount < 1) {
+      throw new Error(
+        `Lexeme "${lex.id}" (${lex.en}) has 0 active-recall exercises (word_bank / listen_and_build / fill_blank / type_answer)!`
+      );
+    }
+    const firstApp = lexemeFirstAppearance.get(lex.id);
+    if (!firstApp || firstApp.type !== "multiple_choice_intro") {
+      throw new Error(
+        `Lexeme "${lex.id}" (${lex.en}) is tested in ${firstApp?.lessonId}/${firstApp?.exerciseId} (${firstApp?.type}) before being introduced via multiple_choice_intro!`
       );
     }
     const firstUnit = lexemeFirstUnit.get(lex.id)!;

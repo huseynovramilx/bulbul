@@ -171,7 +171,16 @@ export const UnitSchema = z.object({
   titleAz: z.string().min(1),
   titleEn: z.string().min(1),
   descriptionAz: z.string().min(1),
-  theme: z.enum(["caspian", "saffron", "pomegranate", "lapis", "plum", "copper"]),
+  theme: z.enum([
+    "caspian",
+    "saffron",
+    "pomegranate",
+    "lapis",
+    "plum",
+    "copper",
+    "indigo",
+    "walnut",
+  ]),
   grammarTip: GrammarTipSchema,
   lessons: z.array(LessonSchema).length(5),
 });

@@ -1,6 +1,6 @@
 {
   "titleAz": "Səviyyəni Yoxla",
-  "subtitleAz": "12 qısa sualla hansı bölmədən başlayacağını müəyyən edək!",
+  "subtitleAz": "16 qısa sualla hansı bölmədən başlayacağını müəyyən edək!",
   "questions": [
     {
       "id": "pl-1",
@@ -37,7 +37,7 @@
       "audioText": "I eat the apple.",
       "options": ["the", "a", "an", "to"],
       "correctAnswer": "the",
-      "explanationAz": "Azərbaycancadakı müəyyən təsirlik şəkilçisi («alma-nı») İngiliscədə «the» müəyyənlik artiklı ilə ifadə olunur."
+      "explanationAz": "Azərbaycancadakı müəyyən təsirlik şəkilçisi («alma-nı») ingiliscədə «the» müəyyənlik artiklı ilə ifadə olunur."
     },
     {
       "id": "pl-4",
@@ -80,7 +80,7 @@
       "audioText": "She has a new car.",
       "options": ["has", "have", "is", "are"],
       "correctAnswer": "has",
-      "explanationAz": "Azərbaycancadakı «... var» (sahiblik) İngiliscədə «have / has» ilə ifadə olunur; «he / she / it» ilə «has» seçilir."
+      "explanationAz": "Azərbaycancadakı «... var» (sahiblik) ingiliscədə «have / has» ilə ifadə olunur; «he / she / it» ilə «has» seçilir."
     },
     {
       "id": "pl-8",
@@ -120,7 +120,7 @@
     {
       "id": "pl-11",
       "difficultyUnit": 6,
-      "promptAz": "Elə İNDİ baş verən hərəkəti seçin: «O (qadın), indi kitab oxuyur.»",
+      "promptAz": "Elə İNDİ baş verən hərəkəti seçin: «O (qadın) indi kitab oxuyur.»",
       "sentenceContext": "She ___ a book now.",
       "contextHintAz": "Elə indi davam edir (now)",
       "audioText": "She is reading a book now.",
@@ -131,7 +131,7 @@
     {
       "id": "pl-12",
       "difficultyUnit": 6,
-      "promptAz": "«O (kişi), maşın sürə bilir» cümləsinin düzgün variantı hansıdır?",
+      "promptAz": "«O (kişi) maşın sürə bilir» cümləsinin düzgün variantı hansıdır?",
       "sentenceContext": "Murad -> ___",
       "contextHintAz": "Murad (kişi)",
       "audioText": "He can drive.",
@@ -143,6 +143,47 @@
       ],
       "correctAnswer": "He can drive.",
       "explanationAz": "«can» modal feli bütün şəxslərlə dəyişmir («-s» və «to» qəbul etmir): «He can drive.»"
+    },
+    {
+      "id": "pl-13",
+      "difficultyUnit": 7,
+      "promptAz": "Keçmiş zamanı seçin: «Biz dünən Bakıda idik.»",
+      "sentenceContext": "We ___ in Baku yesterday.",
+      "audioText": "We were in Baku yesterday.",
+      "options": ["were", "was", "are", "did"],
+      "correctAnswer": "were",
+      "explanationAz": "«We / you / they» ilə keçmişdə «are» əvəzinə «were» işlənir: «We were in Baku yesterday.»"
+    },
+    {
+      "id": "pl-14",
+      "difficultyUnit": 7,
+      "promptAz": "Keçmiş inkarı tamamlayın: «Mən dünən işə getmədim.»",
+      "sentenceContext": "I ___ to work yesterday.",
+      "audioText": "I didn't go to work yesterday.",
+      "options": ["didn't go", "didn't went", "wasn't go", "don't went"],
+      "correctAnswer": "didn't go",
+      "explanationAz": "Keçmiş zaman inkarında «didn't» sözündən sonra fel sadə formada qalır: «didn't go»!"
+    },
+    {
+      "id": "pl-15",
+      "difficultyUnit": 8,
+      "promptAz": "Kafedə nəzakətli sifariş: «Mən yaşıl çay istərdim, zəhmət olmasa.»",
+      "sentenceContext": "I ___ green tea, please.",
+      "audioText": "I would like green tea, please.",
+      "options": ["would like", "like to", "am want", "going to"],
+      "correctAnswer": "would like",
+      "explanationAz": "Nəzakətli sifariş vermək üçün «I would like...» («I'd like...») ifadəsi işlənir."
+    },
+    {
+      "id": "pl-16",
+      "difficultyUnit": 8,
+      "promptAz": "Gələcək plan: «O (qadın) sabah anasına baş çəkəcək.»",
+      "sentenceContext": "She ___ visit her mother tomorrow.",
+      "contextHintAz": "Leyla haqqında (qadın)",
+      "audioText": "She is going to visit her mother tomorrow.",
+      "options": ["is going to", "going to", "will to", "is go to"],
+      "correctAnswer": "is going to",
+      "explanationAz": "Planlaşdırılmış gələcək zaman «am / is / are + going to + fel» ilə düzəlir və «visit»dən sonra «to» işlənmir."
     }
   ]
 }

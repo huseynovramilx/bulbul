@@ -24,6 +24,8 @@ import type { Exercise } from "@/lib/schema";
 import { isLessonUnlocked, PLACEMENT_TEST } from "@/lib/curriculum";
 import {
   formatHelperTokenForInput,
+  formatTileForBank,
+  formatTileForTray,
   resolveLexemeIdsForPairs,
 } from "@/lib/lessonHelpers";
 import { gradeAnswer, type GradeResult } from "@/lib/grader";
@@ -164,7 +166,13 @@ export function LessonPlayer({
       currentEx.type === "word_bank" ||
       currentEx.type === "listen_and_build"
     ) {
-      return deterministicShuffle(currentEx.tiles, currentItem.itemKey);
+      const tileLang: "en" | "az" =
+        currentEx.type === "word_bank" && currentEx.direction === "en_to_az"
+          ? "az"
+          : "en";
+      return deterministicShuffle(currentEx.tiles, currentItem.itemKey).map(
+        (tile) => formatTileForBank(tile, tileLang)
+      );
     }
     return [];
   }, [currentEx, currentItem]);
@@ -353,9 +361,13 @@ export function LessonPlayer({
         playEnglishAudio(currentEx.audioText);
       }
     } else if (currentEx.type === "word_bank") {
-      userAnswer = selectedTileIndices.map((idx) => shuffledTiles[idx]).join(" ");
-      canonicalAnswer = currentEx.correctSentence;
       const targetLanguage = currentEx.direction === "az_to_en" ? "en" : "az";
+      userAnswer = selectedTileIndices
+        .map((idx, pos) =>
+          formatTileForTray(shuffledTiles[idx], pos, targetLanguage)
+        )
+        .join(" ");
+      canonicalAnswer = currentEx.correctSentence;
       gradeRes = gradeAnswer(userAnswer, currentEx.correctSentence, {
         targetLanguage,
         acceptedAnswers: currentEx.acceptedAnswers,
@@ -365,7 +377,9 @@ export function LessonPlayer({
         playEnglishAudio(currentEx.audioText);
       }
     } else if (currentEx.type === "listen_and_build") {
-      userAnswer = selectedTileIndices.map((idx) => shuffledTiles[idx]).join(" ");
+      userAnswer = selectedTileIndices
+        .map((idx, pos) => formatTileForTray(shuffledTiles[idx], pos, "en"))
+        .join(" ");
       canonicalAnswer = `${currentEx.correctSentence} (${currentEx.meaningAz})`;
       gradeRes = gradeAnswer(userAnswer, currentEx.correctSentence, {
         targetLanguage: "en",
@@ -1213,7 +1227,11 @@ export function LessonPlayer({
                         );
                       }}
                     >
-                      {shuffledTiles[tileIdx]}
+                      {formatTileForTray(
+                        shuffledTiles[tileIdx],
+                        pos,
+                        currentEx.direction === "az_to_en" ? "en" : "az"
+                      )}
                     </button>
                   ))}
                 </div>
@@ -1342,7 +1360,7 @@ export function LessonPlayer({
                         );
                       }}
                     >
-                      {shuffledTiles[tileIdx]}
+                      {formatTileForTray(shuffledTiles[tileIdx], pos, "en")}
                     </button>
                   ))}
                 </div>
@@ -1697,6 +1715,7 @@ export function LessonPlayer({
                         "aren't",
                         "don't",
                         "doesn't",
+                        "didn't",
                         "can't",
                       ].map((token) => (
                         <button
