@@ -8,6 +8,7 @@ import {
   MAX_UNIT_NUMBER,
   PLACEMENT_TEST,
 } from "@/lib/curriculum";
+import { compareLevelTransition, computeLearnerLevel } from "@/lib/levels";
 import {
   playCorrectSfx,
   playEnglishAudio,
@@ -18,6 +19,7 @@ import {
 import { useLearnerStore } from "@/lib/store";
 import { trackEvent } from "@/lib/analytics";
 import { BulbulMascot } from "@/components/BulbulMascot";
+import { LevelProgressCard } from "@/components/LevelProgressCard";
 
 function computePlacementOutcome(
   correctCount: number,
@@ -44,6 +46,10 @@ function computePlacementOutcome(
 export default function PlacementPage() {
   const router = useRouter();
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
+  const completedLessons = useLearnerStore((s) => s.completedLessons);
+  const unlockedUnitInStore = useLearnerStore((s) => s.unlockedUnit);
+  const levelScale = useLearnerStore((s) => s.levelScale);
+  const setLevelScale = useLearnerStore((s) => s.setLevelScale);
   const completePlacementCheck = useLearnerStore(
     (s) => s.completePlacementCheck
   );
@@ -57,6 +63,8 @@ export default function PlacementPage() {
     unit: number;
     rewarded: boolean;
     earnedXp: number;
+    preCompletedIds: string[];
+    preUnlockedUnit: number;
   } | null>(null);
 
   const q = questions[index];
@@ -82,6 +90,10 @@ export default function PlacementPage() {
       return;
     }
 
+    const preState = useLearnerStore.getState();
+    const preCompletedIds = Object.keys(preState.completedLessons);
+    const preUnlockedUnit = preState.unlockedUnit;
+
     const { unlockedUnit: unlocked, bonusXp } = computePlacementOutcome(
       correctCount,
       questions.length
@@ -102,6 +114,8 @@ export default function PlacementPage() {
       unit: unlocked,
       rewarded: rewardRes.rewarded,
       earnedXp: rewardRes.earnedXp,
+      preCompletedIds,
+      preUnlockedUnit,
     });
   };
 
@@ -110,6 +124,18 @@ export default function PlacementPage() {
     const unitName = targetUnit
       ? `Bölmə ${targetUnit.number} — ${targetUnit.titleAz}`
       : `Bölmə ${finishedResult.unit}`;
+
+    const levelBefore = computeLearnerLevel({
+      completedLessons: finishedResult.preCompletedIds,
+      unlockedUnit: finishedResult.preUnlockedUnit,
+      scale: levelScale,
+    });
+    const levelAfter = computeLearnerLevel({
+      completedLessons,
+      unlockedUnit: unlockedUnitInStore,
+      scale: levelScale,
+    });
+    const levelTransition = compareLevelTransition(levelBefore, levelAfter);
 
     return (
       <main
@@ -130,7 +156,7 @@ export default function PlacementPage() {
             gap: 14,
           }}
         >
-          <BulbulMascot pose="celebrating" size={150} />
+          <BulbulMascot pose="celebrating" size={142} />
           <span
             style={{
               padding: "5px 14px",
@@ -144,7 +170,7 @@ export default function PlacementPage() {
             Nəticə: {correctCount} / {questions.length} doğru
           </span>
 
-          <h1 style={{ fontSize: "1.65rem", fontWeight: 900, lineHeight: 1.2 }}>
+          <h1 style={{ fontSize: "1.6rem", fontWeight: 900, lineHeight: 1.2 }}>
             Sənin üçün açıldı: {unitName}!
           </h1>
 
@@ -154,10 +180,20 @@ export default function PlacementPage() {
               : `Əvvəlki bölmələr də açıqdır! İstəsən birbaşa Bölmə ${finishedResult.unit}-dən başlaya bilərsən.`}
           </p>
 
+          <LevelProgressCard
+            levelInfo={levelAfter}
+            transition={levelTransition}
+            onToggleScale={() => {
+              playTapSfx(soundEnabled);
+              setLevelScale(levelScale === "cefr" ? "ielts" : "cefr");
+            }}
+          />
+
           <div
             className="card"
             style={{
               padding: "10px 16px",
+              width: "100%",
               backgroundColor: finishedResult.rewarded
                 ? "var(--saffron-50)"
                 : "var(--bg-subtle)",

@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import {
+  CEFR_LEVEL_VALUES,
   LexemeSchema,
   PlacementTestSchema,
   UnitSchema,
@@ -205,6 +206,7 @@ function main() {
 
   let totalLessons = 0;
   let totalExercises = 0;
+  let prevCefrIndex = -1;
 
   unitFiles.forEach((file, idx) => {
     const unit = UnitSchema.parse(readJson(file));
@@ -213,6 +215,14 @@ function main() {
         `${file}: expected unit.number=${idx + 1}, got ${unit.number}`
       );
     }
+
+    const cefrIdx = CEFR_LEVEL_VALUES.indexOf(unit.cefrLevel);
+    if (cefrIdx < prevCefrIndex) {
+      throw new Error(
+        `${file}: unit.cefrLevel="${unit.cefrLevel}" regresses below previous unit CEFR level "${CEFR_LEVEL_VALUES[prevCefrIndex]}"!`
+      );
+    }
+    prevCefrIndex = cefrIdx;
 
     for (const sec of unit.grammarTip.sections) {
       assertNoStrayEnglishNot(sec.explanationAz, `unit-${unit.number}:grammarTip`);

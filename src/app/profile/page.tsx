@@ -18,6 +18,8 @@ import {
   Zap,
 } from "lucide-react";
 import { ALL_LESSONS, UNITS } from "@/lib/curriculum";
+import { computeLearnerLevel } from "@/lib/levels";
+import { playTapSfx } from "@/lib/audio";
 import {
   computeLiveStreak,
   type DailyGoalMinutes,
@@ -40,6 +42,10 @@ import {
 import { syncGuestToAccount } from "@/lib/sync";
 import { BottomNav } from "@/components/BottomNav";
 import { BulbulMascot } from "@/components/BulbulMascot";
+import {
+  LevelProgressCard,
+  LevelScaleSettingCard,
+} from "@/components/LevelProgressCard";
 import { StreakShareModal } from "@/components/StreakShareModal";
 
 const subscribeNoop = () => () => {};
@@ -52,10 +58,14 @@ export default function ProfilePage() {
   const gems = useLearnerStore((s) => s.gems);
   const streakFreezes = useLearnerStore((s) => s.streakFreezes);
   const dailyGoalMinutes = useLearnerStore((s) => s.dailyGoalMinutes);
+  const levelScale = useLearnerStore((s) => s.levelScale);
+  const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
+  const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const dailyReminderEnabled = useLearnerStore((s) => s.dailyReminderEnabled);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
   const reports = useLearnerStore((s) => s.reports);
   const setDailyGoalMinutes = useLearnerStore((s) => s.setDailyGoalMinutes);
+  const setLevelScale = useLearnerStore((s) => s.setLevelScale);
   const setDailyReminderEnabled = useLearnerStore(
     (s) => s.setDailyReminderEnabled
   );
@@ -83,6 +93,11 @@ export default function ProfilePage() {
   );
 
   const completedCount = Object.keys(completedLessons).length;
+  const levelInfo = computeLearnerLevel({
+    completedLessons,
+    unlockedUnit,
+    scale: levelScale,
+  });
   const liveStreak = computeLiveStreak({
     currentStreak,
     lastActiveDate,
@@ -249,6 +264,14 @@ export default function ProfilePage() {
           </button>
         </section>
 
+        <LevelProgressCard
+          levelInfo={levelInfo}
+          onToggleScale={() => {
+            playTapSfx(soundEnabled);
+            setLevelScale(levelScale === "cefr" ? "ielts" : "cefr");
+          }}
+        />
+
         <section
           style={{
             display: "grid",
@@ -346,6 +369,14 @@ export default function ProfilePage() {
             </div>
           </div>
         </section>
+
+        <LevelScaleSettingCard
+          scale={levelScale}
+          onChangeScale={(nextScale) => {
+            playTapSfx(soundEnabled);
+            setLevelScale(nextScale);
+          }}
+        />
 
         <section
           className="card"
@@ -762,6 +793,7 @@ export default function ProfilePage() {
           streakDays: liveStreak,
           totalXp,
           completedLessonsCount: completedCount,
+          levelBadge: levelInfo.shortBadge,
         }}
       />
     </>

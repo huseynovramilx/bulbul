@@ -11,6 +11,7 @@ import {
   updateSm2,
 } from "./srs";
 import { MAX_UNIT_NUMBER } from "./curriculum";
+import type { LevelScale } from "./levels";
 
 export interface CompletedLessonRecord {
   lessonId: string;
@@ -44,6 +45,7 @@ export interface LearnerSnapshot {
   placementRewardClaimed: boolean;
   dailyGoalMinutes: DailyGoalMinutes;
   dailyGoalXp: number;
+  levelScale: LevelScale;
   unlockedUnit: number;
   totalXp: number;
   dailyXpHistory: Record<string, number>;
@@ -68,6 +70,7 @@ export interface LearnerStore extends LearnerSnapshot {
     unlockedUnit?: number;
   }) => void;
   setDailyGoalMinutes: (minutes: DailyGoalMinutes) => void;
+  setLevelScale: (scale: LevelScale) => void;
   setUnlockedUnit: (unit: number) => void;
   completePlacementCheck: (params: {
     unlockedUnit: number;
@@ -181,6 +184,7 @@ export const INITIAL_SNAPSHOT: LearnerSnapshot = {
   placementRewardClaimed: false,
   dailyGoalMinutes: 5,
   dailyGoalXp: 15,
+  levelScale: "cefr",
   unlockedUnit: 1,
   totalXp: 0,
   dailyXpHistory: {},
@@ -232,6 +236,8 @@ export const useLearnerStore = create<LearnerStore>()(
           dailyGoalMinutes: minutes,
           dailyGoalXp: GOAL_MINUTES_TO_XP[minutes],
         }),
+
+      setLevelScale: (scale) => setState({ levelScale: scale }),
 
       setUnlockedUnit: (unit) =>
         setState((state) => {
@@ -433,6 +439,7 @@ export const useLearnerStore = create<LearnerStore>()(
         placementRewardClaimed: state.placementRewardClaimed,
         dailyGoalMinutes: state.dailyGoalMinutes,
         dailyGoalXp: state.dailyGoalXp,
+        levelScale: state.levelScale,
         unlockedUnit: state.unlockedUnit,
         totalXp: state.totalXp,
         dailyXpHistory: state.dailyXpHistory,

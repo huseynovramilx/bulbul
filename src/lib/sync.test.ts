@@ -101,9 +101,16 @@ describe("Guest-to-Account Sync Merge (sync.ts)", () => {
     expect(merged.srs.lex_hello.repetitions).toBe(2);
 
     const higherMerged = mergeLearnerData(
-      { ...local, unlockedUnit: 5 },
-      { ...remote, unlockedUnit: 6 }
+      { ...local, unlockedUnit: 5, levelScale: "ielts" },
+      { ...remote, unlockedUnit: 6, levelScale: "cefr" }
     );
     expect(higherMerged.unlockedUnit).toBe(6);
+    expect(higherMerged.levelScale).toBe("ielts");
+
+    const fallbackRemoteScale = mergeLearnerData(
+      { ...local },
+      { ...remote, levelScale: "ielts" }
+    );
+    expect(fallbackRemoteScale.levelScale).toBe("ielts");
   });
 });

@@ -1,5 +1,9 @@
 import { z } from "zod";
 
+export const CEFR_LEVEL_VALUES = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
+export const CefrLevelSchema = z.enum(CEFR_LEVEL_VALUES);
+export type CefrLevel = z.infer<typeof CefrLevelSchema>;
+
 export const LexemeSchema = z.object({
   id: z.string().min(1),
   en: z.string().min(1),
@@ -20,7 +24,7 @@ export const LexemeSchema = z.object({
     "question",
     "auxiliary",
   ]),
-  unit: z.number().int().min(1).max(20),
+  unit: z.number().int().min(1).max(60),
   icon: z.string().min(1),
   exampleEn: z.string().min(1),
   exampleAz: z.string().min(1),
@@ -167,7 +171,8 @@ export type GrammarTip = z.infer<typeof GrammarTipSchema>;
 
 export const UnitSchema = z.object({
   id: z.string().min(1),
-  number: z.number().int().min(1).max(20),
+  number: z.number().int().min(1).max(60),
+  cefrLevel: CefrLevelSchema.default("A1"),
   titleAz: z.string().min(1),
   titleEn: z.string().min(1),
   descriptionAz: z.string().min(1),
@@ -189,7 +194,7 @@ export type Unit = z.infer<typeof UnitSchema>;
 
 export const PlacementQuestionSchema = z.object({
   id: z.string().min(1),
-  difficultyUnit: z.number().int().min(1).max(20),
+  difficultyUnit: z.number().int().min(1).max(60),
   promptAz: z.string().min(1),
   sentenceContext: z.string().min(1),
   contextHintAz: z.string().optional(),

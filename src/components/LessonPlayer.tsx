@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import type { Exercise } from "@/lib/schema";
 import { isLessonUnlocked, PLACEMENT_TEST } from "@/lib/curriculum";
+import { compareLevelTransition, computeLearnerLevel } from "@/lib/levels";
 import {
   formatHelperTokenForInput,
   formatTileForBank,
@@ -40,6 +41,7 @@ import { useLearnerStore } from "@/lib/store";
 import { pushContentReportToSupabase, syncGuestToAccount } from "@/lib/sync";
 import { trackEvent } from "@/lib/analytics";
 import { BulbulMascot } from "./BulbulMascot";
+import { LevelProgressCard } from "./LevelProgressCard";
 import { VocabIllustration } from "./VocabIllustration";
 import { StreakShareModal } from "./StreakShareModal";
 
@@ -88,6 +90,8 @@ export function LessonPlayer({
   const hasHydrated = useLearnerStore((s) => s.hasHydrated);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
   const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
+  const levelScale = useLearnerStore((s) => s.levelScale);
+  const setLevelScale = useLearnerStore((s) => s.setLevelScale);
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const toggleSound = useLearnerStore((s) => s.toggleSound);
   const recordExerciseReview = useLearnerStore((s) => s.recordExerciseReview);
@@ -154,6 +158,8 @@ export function LessonPlayer({
     accuracy: number;
     gemsEarned: number;
     newStreak: number;
+    preCompletedIds: string[];
+    preUnlockedUnit: number;
   } | null>(null);
   const [shareModalOpen, setShareModalOpen] = useState(false);
 
@@ -464,6 +470,10 @@ export function LessonPlayer({
     const comboBonusXp =
       accuracy === 100 ? 5 : maxCombo >= 5 ? 3 : maxCombo >= 3 ? 2 : 0;
 
+    const preState = useLearnerStore.getState();
+    const preCompletedIds = Object.keys(preState.completedLessons);
+    const preUnlockedUnit = preState.unlockedUnit;
+
     playFanfareSfx(soundEnabled);
     const result = completeLessonSession({
       lessonId,
@@ -492,6 +502,8 @@ export function LessonPlayer({
       accuracy,
       gemsEarned: result.gemsEarned,
       newStreak: result.newStreak,
+      preCompletedIds,
+      preUnlockedUnit,
     });
   };
 
@@ -636,6 +648,18 @@ export function LessonPlayer({
 
   // Celebration Screen
   if (completionSummary) {
+    const levelBefore = computeLearnerLevel({
+      completedLessons: completionSummary.preCompletedIds,
+      unlockedUnit: completionSummary.preUnlockedUnit,
+      scale: levelScale,
+    });
+    const levelAfter = computeLearnerLevel({
+      completedLessons: completedIds,
+      unlockedUnit,
+      scale: levelScale,
+    });
+    const levelTransition = compareLevelTransition(levelBefore, levelAfter);
+
     return (
       <div
         style={{
@@ -656,7 +680,7 @@ export function LessonPlayer({
             marginTop: 12,
           }}
         >
-          <BulbulMascot pose="celebrating" size={156} />
+          <BulbulMascot pose="celebrating" size={146} />
           <span
             style={{
               padding: "5px 14px",
@@ -669,12 +693,21 @@ export function LessonPlayer({
           >
             🎉 Dərs Tamamlandı!
           </span>
-          <h1 style={{ fontSize: "1.78rem", fontWeight: 900, lineHeight: 1.2 }}>
+          <h1 style={{ fontSize: "1.72rem", fontWeight: 900, lineHeight: 1.2 }}>
             Afərin! Bülbül kimi öyrənirsən!
           </h1>
           <p style={{ color: "var(--ink-secondary)", fontWeight: 600 }}>
             «{titleAz}» dərsinin bütün tapşırıqlarını 100% düzgün tamamladın.
           </p>
+
+          <LevelProgressCard
+            levelInfo={levelAfter}
+            transition={levelTransition}
+            onToggleScale={() => {
+              playTapSfx(soundEnabled);
+              setLevelScale(levelScale === "cefr" ? "ielts" : "cefr");
+            }}
+          />
 
           <div
             style={{
@@ -682,7 +715,7 @@ export function LessonPlayer({
               gridTemplateColumns: "repeat(3, 1fr)",
               gap: 10,
               width: "100%",
-              marginTop: 14,
+              marginTop: 4,
             }}
           >
             <div
@@ -826,6 +859,7 @@ export function LessonPlayer({
             streakDays: completionSummary.newStreak,
             totalXp: totalXpInStore,
             completedLessonsCount: Math.max(1, completedLessonsCount),
+            levelBadge: levelAfter.shortBadge,
           }}
         />
       </div>

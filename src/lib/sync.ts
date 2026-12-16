@@ -1,5 +1,6 @@
 import { getSupabaseClient } from "./supabase";
 import { MAX_UNIT_NUMBER } from "./curriculum";
+import type { LevelScale } from "./levels";
 import type {
   CompletedLessonRecord,
   ContentReportRecord,
@@ -10,6 +11,7 @@ import type { LexemeSrsState } from "./srs";
 export interface SyncableData {
   totalXp: number;
   dailyGoalXp: number;
+  levelScale?: LevelScale;
   currentStreak: number;
   longestStreak: number;
   lastActiveDate: string | null;
@@ -82,9 +84,17 @@ export function mergeLearnerData(
     Math.max(1, local.unlockedUnit, remote.unlockedUnit)
   );
 
+  const resolvedScale: LevelScale =
+    local.levelScale === "ielts" || local.levelScale === "cefr"
+      ? local.levelScale
+      : remote.levelScale === "ielts"
+      ? "ielts"
+      : "cefr";
+
   return {
     totalXp: Math.max(local.totalXp, remote.totalXp),
     dailyGoalXp: local.dailyGoalXp || remote.dailyGoalXp || 30,
+    levelScale: resolvedScale,
     currentStreak: Math.max(local.currentStreak, remote.currentStreak),
     longestStreak: Math.max(local.longestStreak, remote.longestStreak),
     lastActiveDate: latestActiveDate,
@@ -161,6 +171,8 @@ export async function syncGuestToAccount(
     ? {
         totalXp: Number(profileRes.data.total_xp ?? 0),
         dailyGoalXp: Number(profileRes.data.daily_goal_xp ?? 30),
+        levelScale:
+          profileRes.data.level_scale === "ielts" ? "ielts" : "cefr",
         currentStreak: Number(profileRes.data.current_streak ?? 0),
         longestStreak: Number(profileRes.data.longest_streak ?? 0),
         lastActiveDate: profileRes.data.last_active_date ?? null,
@@ -178,6 +190,7 @@ export async function syncGuestToAccount(
     : {
         totalXp: 0,
         dailyGoalXp: localSnapshot.dailyGoalXp,
+        levelScale: localSnapshot.levelScale,
         currentStreak: 0,
         longestStreak: 0,
         lastActiveDate: null,
@@ -193,6 +206,12 @@ export async function syncGuestToAccount(
     {
       totalXp: localSnapshot.totalXp,
       dailyGoalXp: localSnapshot.dailyGoalXp,
+      levelScale:
+        localSnapshot.levelScale === "cefr" &&
+        profileRes.data?.level_scale === "ielts" &&
+        !localSnapshot.hasCompletedOnboarding
+          ? "ielts"
+          : localSnapshot.levelScale,
       currentStreak: localSnapshot.currentStreak,
       longestStreak: localSnapshot.longestStreak,
       lastActiveDate: localSnapshot.lastActiveDate,
@@ -206,8 +225,9 @@ export async function syncGuestToAccount(
     remoteData
   );
 
-  // Upsert merged profile, completed lessons, and SRS rows idempotently
-  await supabase.from("learner_profiles").upsert({
+  // Upsert merged profile, completed lessons, and SRS rows idempotently.
+  // Gracefully fall back if migration 004 (level_scale) has not yet been applied on remote DB.
+  const baseProfilePayload = {
     user_id: user.id,
     total_xp: merged.totalXp,
     daily_goal_xp: merged.dailyGoalXp,
@@ -219,7 +239,15 @@ export async function syncGuestToAccount(
     unlocked_unit: merged.unlockedUnit,
     daily_xp_history: merged.dailyXpHistory,
     updated_at: new Date().toISOString(),
+  };
+
+  const upsertWithScale = await supabase.from("learner_profiles").upsert({
+    ...baseProfilePayload,
+    level_scale: merged.levelScale ?? "cefr",
   });
+  if (upsertWithScale.error) {
+    await supabase.from("learner_profiles").upsert(baseProfilePayload);
+  }
 
   const lessonRows = Object.values(merged.completedLessons).map((rec) => ({
     user_id: user.id,

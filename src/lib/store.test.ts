@@ -118,4 +118,13 @@ describe("Learner Store: Placement Reward Guard & Streak Expiration (store.ts)",
     });
     expect(useLearnerStore.getState().unlockedUnit).toBe(8);
   });
+
+  it("defaults levelScale to cefr, switches cleanly to ielts, and resets on guest reset", () => {
+    expect(useLearnerStore.getState().levelScale).toBe("cefr");
+    useLearnerStore.getState().setLevelScale("ielts");
+    expect(useLearnerStore.getState().levelScale).toBe("ielts");
+
+    useLearnerStore.getState().resetGuestProgress();
+    expect(useLearnerStore.getState().levelScale).toBe("cefr");
+  });
 });

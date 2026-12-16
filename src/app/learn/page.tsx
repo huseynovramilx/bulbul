@@ -12,12 +12,14 @@ import {
   Dumbbell,
   Flame,
   Gem,
+  GraduationCap,
   Lock,
   Share2,
   Shield,
   Zap,
 } from "lucide-react";
 import { UNITS, isLessonUnlocked } from "@/lib/curriculum";
+import { computeLearnerLevel } from "@/lib/levels";
 import type { GrammarTip } from "@/lib/schema";
 import {
   computeLiveStreak,
@@ -30,6 +32,7 @@ import { playCorrectSfx, playTapSfx } from "@/lib/audio";
 import { BulbulMascot } from "@/components/BulbulMascot";
 import { BottomNav } from "@/components/BottomNav";
 import { GrammarTipDrawer } from "@/components/GrammarTipDrawer";
+import { LevelProgressCard } from "@/components/LevelProgressCard";
 import { StreakShareModal } from "@/components/StreakShareModal";
 
 export default function LearnPage() {
@@ -42,10 +45,12 @@ export default function LearnPage() {
   const lastActiveDate = useLearnerStore((s) => s.lastActiveDate);
   const gems = useLearnerStore((s) => s.gems);
   const streakFreezes = useLearnerStore((s) => s.streakFreezes);
+  const levelScale = useLearnerStore((s) => s.levelScale);
   const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
   const srs = useLearnerStore((s) => s.srs);
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
+  const setLevelScale = useLearnerStore((s) => s.setLevelScale);
   const purchaseStreakFreeze = useLearnerStore((s) => s.purchaseStreakFreeze);
 
   const liveStreak = computeLiveStreak({
@@ -65,6 +70,21 @@ export default function LearnPage() {
     () => Object.keys(completedLessons),
     [completedLessons]
   );
+
+  const levelInfo = useMemo(
+    () =>
+      computeLearnerLevel({
+        completedLessons: completedIds,
+        unlockedUnit,
+        scale: levelScale,
+      }),
+    [completedIds, unlockedUnit, levelScale]
+  );
+
+  const handleToggleScale = () => {
+    playTapSfx(soundEnabled);
+    setLevelScale(levelScale === "cefr" ? "ielts" : "cefr");
+  };
 
   const todayKey = getLocalDateKey();
   const todayXp = dailyXpHistory[todayKey] ?? 0;
@@ -115,30 +135,68 @@ export default function LearnPage() {
   return (
     <>
       {/* Sticky Top Header */}
-      <header className="top-stats-bar">
+      <header className="top-stats-bar" style={{ gap: 6, flexWrap: "wrap" }}>
         <button
           type="button"
           id="header-streak-btn"
           className="stat-pill"
-          style={{ cursor: "pointer", color: "var(--saffron-600)" }}
+          style={{
+            cursor: "pointer",
+            color: "var(--saffron-600)",
+            padding: "5px 9px",
+            fontSize: "0.82rem",
+          }}
           onClick={() => {
             playTapSfx(soundEnabled);
             setShareOpen(true);
           }}
           title="Seriyanı paylaş"
         >
-          <Flame size={16} color="var(--saffron-500)" fill="var(--saffron-500)" />
+          <Flame size={15} color="var(--saffron-500)" fill="var(--saffron-500)" />
           <span>{liveStreak}</span>
-          <Share2 size={13} style={{ marginLeft: 2, opacity: 0.7 }} />
+          <Share2 size={12} style={{ marginLeft: 1, opacity: 0.7 }} />
         </button>
 
-        <div className="stat-pill" style={{ color: "var(--pomegranate-600)" }}>
-          <Gem size={15} color="var(--pomegranate-500)" />
+        <button
+          type="button"
+          id="header-level-btn"
+          className="stat-pill"
+          style={{
+            cursor: "pointer",
+            color: "var(--brand-600)",
+            backgroundColor: "var(--brand-50)",
+            borderColor: "var(--brand-500)",
+            padding: "5px 9px",
+            fontSize: "0.81rem",
+          }}
+          onClick={handleToggleScale}
+          title="Səviyyə şkalasını dəyiş (A1–C2 / IELTS)"
+        >
+          <GraduationCap size={15} color="var(--brand-500)" />
+          <span>{levelInfo.shortBadge}</span>
+        </button>
+
+        <div
+          className="stat-pill"
+          style={{
+            color: "var(--pomegranate-600)",
+            padding: "5px 9px",
+            fontSize: "0.82rem",
+          }}
+        >
+          <Gem size={14} color="var(--pomegranate-500)" />
           <span>{gems}</span>
         </div>
 
-        <div className="stat-pill" style={{ color: "var(--brand-600)" }}>
-          <Zap size={15} color="var(--brand-500)" fill="var(--brand-500)" />
+        <div
+          className="stat-pill"
+          style={{
+            color: "var(--brand-600)",
+            padding: "5px 9px",
+            fontSize: "0.82rem",
+          }}
+        >
+          <Zap size={14} color="var(--brand-500)" fill="var(--brand-500)" />
           <span>{totalXp} XP</span>
         </div>
       </header>
@@ -227,6 +285,13 @@ export default function LearnPage() {
               </div>
             </div>
           </div>
+
+          {/* Smooth English Level (A1-C2 / IELTS) Progress Bar */}
+          <LevelProgressCard
+            levelInfo={levelInfo}
+            onToggleScale={handleToggleScale}
+            embedded
+          />
 
           {/* Streak Freeze (Seriya Qoruyucusu) Bar */}
           <div
@@ -388,7 +453,7 @@ export default function LearnPage() {
                       opacity: 0.9,
                     }}
                   >
-                    Bölmə {unit.number} • {unit.titleEn}
+                    Bölmə {unit.number} • CEFR {unit.cefrLevel} • {unit.titleEn}
                   </div>
                   <h2
                     style={{
@@ -634,6 +699,7 @@ export default function LearnPage() {
           streakDays: liveStreak,
           totalXp,
           completedLessonsCount: completedIds.length,
+          levelBadge: levelInfo.shortBadge,
         }}
       />
     </>

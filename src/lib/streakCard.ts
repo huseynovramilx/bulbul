@@ -4,6 +4,7 @@ export interface StreakCardStats {
   streakDays: number;
   totalXp: number;
   completedLessonsCount: number;
+  levelBadge?: string;
 }
 
 /**
@@ -144,29 +145,56 @@ export async function renderStreakShareCard(
   // Subtitle
   ctx.fillStyle = "#192A32";
   ctx.font = "800 46px Nunito, system-ui, sans-serif";
-  ctx.fillText("Ardıcıl Öyrənmə Seriyası!", 540, 748);
+  ctx.fillText("Ardıcıl Öyrənmə Seriyası!", 540, 738);
 
-  // Stats pills row
+  // Stats pills row (3 pills when levelBadge is provided, 2 otherwise)
   ctx.fillStyle = "#FFFFFF";
   ctx.strokeStyle = "#DFD7C8";
   ctx.lineWidth = 4;
 
-  ctx.beginPath();
-  ctx.roundRect(140, 800, 370, 114, 24);
-  ctx.fill();
-  ctx.stroke();
+  if (stats.levelBadge) {
+    ctx.beginPath();
+    ctx.roundRect(100, 792, 272, 114, 24);
+    ctx.fill();
+    ctx.stroke();
 
-  ctx.beginPath();
-  ctx.roundRect(570, 800, 370, 114, 24);
-  ctx.fill();
-  ctx.stroke();
+    ctx.beginPath();
+    ctx.roundRect(394, 792, 292, 114, 24);
+    ctx.fill();
+    ctx.stroke();
 
-  ctx.fillStyle = "#0B6E8C";
-  ctx.font = "800 42px Nunito, system-ui, sans-serif";
-  ctx.fillText(`⚡ ${stats.totalXp} XP`, 325, 872);
+    ctx.beginPath();
+    ctx.roundRect(708, 792, 272, 114, 24);
+    ctx.fill();
+    ctx.stroke();
 
-  ctx.fillStyle = "#B8332A";
-  ctx.fillText(`📚 ${stats.completedLessonsCount} Dərs`, 755, 872);
+    ctx.font = "800 35px Nunito, system-ui, sans-serif";
+    ctx.fillStyle = "#0B6E8C";
+    ctx.fillText(`⚡ ${stats.totalXp} XP`, 236, 862);
+
+    ctx.fillStyle = "#074D63";
+    ctx.fillText(`🎓 ${stats.levelBadge}`, 540, 862);
+
+    ctx.fillStyle = "#B8332A";
+    ctx.fillText(`📚 ${stats.completedLessonsCount} Dərs`, 844, 862);
+  } else {
+    ctx.beginPath();
+    ctx.roundRect(140, 800, 370, 114, 24);
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.roundRect(570, 800, 370, 114, 24);
+    ctx.fill();
+    ctx.stroke();
+
+    ctx.fillStyle = "#0B6E8C";
+    ctx.font = "800 42px Nunito, system-ui, sans-serif";
+    ctx.fillText(`⚡ ${stats.totalXp} XP`, 325, 872);
+
+    ctx.fillStyle = "#B8332A";
+    ctx.fillText(`📚 ${stats.completedLessonsCount} Dərs`, 755, 872);
+  }
 
   // Tagline footer
   ctx.fillStyle = "#536770";
@@ -187,7 +215,8 @@ export async function shareOrDownloadStreakCard(
   const { dataUrl, blob } = await renderStreakShareCard(stats);
   const fileName = `bulbul-seriya-${stats.streakDays}-gun.png`;
   const title = "Bülbül — İngilis Dili";
-  const text = `Bülbül ilə ardıcıl ${stats.streakDays} gündür İngilis dili öyrənirəm! (${stats.totalXp} XP)`;
+  const levelSuffix = stats.levelBadge ? `, Səviyyə: ${stats.levelBadge}` : "";
+  const text = `Bülbül ilə ardıcıl ${stats.streakDays} gündür İngilis dili öyrənirəm! (${stats.totalXp} XP${levelSuffix})`;
 
   if (isNativeApp() && dataUrl) {
     const sharedNatively = await sharePngDataUrlNative({

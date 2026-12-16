@@ -21,6 +21,7 @@ import {
 import { playTapSfx } from "@/lib/audio";
 import { initAnalytics, trackEvent } from "@/lib/analytics";
 import { PLACEMENT_TEST } from "@/lib/curriculum";
+import { computeLearnerLevel } from "@/lib/levels";
 
 const DAILY_GOALS: Array<{
   minutes: DailyGoalMinutes;
@@ -43,6 +44,9 @@ export default function HomePage() {
   const currentStreak = useLearnerStore((s) => s.currentStreak);
   const lastActiveDate = useLearnerStore((s) => s.lastActiveDate);
   const streakFreezes = useLearnerStore((s) => s.streakFreezes);
+  const completedLessons = useLearnerStore((s) => s.completedLessons);
+  const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
+  const levelScale = useLearnerStore((s) => s.levelScale);
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const completeOnboarding = useLearnerStore((s) => s.completeOnboarding);
 
@@ -54,6 +58,12 @@ export default function HomePage() {
     currentStreak,
     lastActiveDate,
     streakFreezes,
+  });
+
+  const levelInfo = computeLearnerLevel({
+    completedLessons,
+    unlockedUnit,
+    scale: levelScale,
   });
 
   const handleStartFromScratch = () => {
@@ -164,7 +174,8 @@ export default function HomePage() {
                 color: "var(--brand-600)",
               }}
             >
-              Xoş qayıtdın! 🔥 {liveStreak} gün • ⚡ {totalXp} XP
+              Xoş qayıtdın! 🔥 {liveStreak} gün • 🎓 {levelInfo.shortBadge} • ⚡{" "}
+              {totalXp} XP
             </div>
             <div style={{ fontSize: "1rem", fontWeight: 900 }}>
               Qaldığın yerdən davam et
