@@ -101,6 +101,47 @@ export const STRICT_GRAMMAR_TOKENS = new Set([
   "if",
   "while",
   "which",
+  "might",
+  "may",
+  "ought",
+  "unless",
+  "whether",
+  "whose",
+  "whom",
+  "used",
+  "being",
+  "myself",
+  "yourself",
+  "himself",
+  "herself",
+  "itself",
+  "ourselves",
+  "themselves",
+  "despite",
+  "although",
+  "until",
+  "before",
+  "after",
+  "by",
+  "off",
+  "out",
+  "up",
+  "down",
+  "such",
+  "both",
+  "either",
+  "neither",
+  "each",
+  "whereby",
+  "whereas",
+  "provided",
+  "providing",
+  "otherwise",
+  "rarely",
+  "seldom",
+  "hardly",
+  "having",
+  "nor",
 ]);
 
 const ENGLISH_CONTRACTION_MAP: Array<[RegExp, string]> = [
@@ -124,6 +165,12 @@ const ENGLISH_CONTRACTION_MAP: Array<[RegExp, string]> = [
   [/\byou've\b/g, "you have"],
   [/\bwe've\b/g, "we have"],
   [/\bthey've\b/g, "they have"],
+  [/\bshould've\b/g, "should have"],
+  [/\bcould've\b/g, "could have"],
+  [/\bwould've\b/g, "would have"],
+  [/\bmust've\b/g, "must have"],
+  [/\bmight've\b/g, "might have"],
+  [/\bmay've\b/g, "may have"],
   [/\bi'll\b/g, "i will"],
   [/\byou'll\b/g, "you will"],
   [/\bhe'll\b/g, "he will"],
@@ -137,8 +184,12 @@ const ENGLISH_CONTRACTION_MAP: Array<[RegExp, string]> = [
   [/\byou'd\b/g, "you would"],
   [/\bhe'd\b/g, "he would"],
   [/\bshe'd\b/g, "she would"],
+  [/\bit'd\b/g, "it would"],
   [/\bwe'd\b/g, "we would"],
   [/\bthey'd\b/g, "they would"],
+  [/\bthat'd\b/g, "that would"],
+  [/\bthere'd\b/g, "there would"],
+  [/\bwho'd\b/g, "who would"],
   [/\bdon't\b/g, "do not"],
   [/\bdoesn't\b/g, "does not"],
   [/\bdidn't\b/g, "did not"],
@@ -153,6 +204,7 @@ const ENGLISH_CONTRACTION_MAP: Array<[RegExp, string]> = [
   [/\bmustn't\b/g, "must not"],
   [/\bcouldn't\b/g, "could not"],
   [/\bwouldn't\b/g, "would not"],
+  [/\bneedn't\b/g, "need not"],
   [/\bcan't\b/g, "cannot"],
   [/\bcannot\b/g, "can not"],
   [/\bwon't\b/g, "will not"],
@@ -314,13 +366,79 @@ function canAcceptTypo(userToken: string, expectedToken: string, lang: TargetLan
   return levenshteinDistance(userToken, expectedToken) <= 1;
 }
 
-function evaluateCandidate(
+const AMBIGUOUS_EN_CONTRACTION_RE =
+  /\b(?:(he|she|it|that|there|what|who)'s|(i|you|he|she|it|we|they|who|that|there)'d)\b/g;
+
+/**
+ * Expands ambiguous English contractions into all valid normalized interpretations (capped at 8):
+ * - 's -> "is" (primary) OR "has"
+ * - 'd -> "would" (primary) OR "had"
+ */
+export function expandEnglishContractionVariants(rawInput: string): string[] {
+  const primary = normalizeText(rawInput, "en");
+  const unified = rawInput
+    .replace(/[\u2018\u2019\u02BC`´]/g, "'")
+    .replace(/[\u201C\u201D«»"]/g, " ")
+    .toLowerCase();
+
+  const matches = Array.from(unified.matchAll(AMBIGUOUS_EN_CONTRACTION_RE));
+  if (matches.length === 0) {
+    return [primary];
+  }
+
+  const segments: Array<{ text: string; alt?: string }> = [];
+  let cursor = 0;
+  for (const m of matches) {
+    const idx = m.index ?? 0;
+    if (idx > cursor) {
+      segments.push({ text: unified.slice(cursor, idx) });
+    }
+    const sPron = m[1];
+    const dPron = m[2];
+    segments.push({
+      text: sPron ? `${sPron} is` : `${dPron} would`,
+      alt: sPron ? `${sPron} has` : `${dPron} had`,
+    });
+    cursor = idx + m[0].length;
+  }
+  if (cursor < unified.length) {
+    segments.push({ text: unified.slice(cursor) });
+  }
+
+  let forms = [""];
+  for (const seg of segments) {
+    if (!seg.alt) {
+      forms = forms.map((f) => f + seg.text);
+    } else {
+      const expanded: string[] = [];
+      for (const f of forms) {
+        expanded.push(f + seg.text);
+        if (expanded.length < 8) {
+          expanded.push(f + seg.alt);
+        }
+        if (expanded.length >= 8) break;
+      }
+      forms = expanded;
+    }
+  }
+
+  const uniqueNorms: string[] = [primary];
+  for (const form of forms) {
+    const norm = normalizeText(form, "en");
+    if (!uniqueNorms.includes(norm)) {
+      uniqueNorms.push(norm);
+    }
+    if (uniqueNorms.length >= 8) break;
+  }
+  return uniqueNorms;
+}
+
+function evaluateNormalizedCandidate(
   normUser: string,
+  normExpected: string,
   rawExpected: string,
   lang: TargetLanguage
 ): GradeResult | null {
-  const normExpected = normalizeText(rawExpected, lang);
-
   if (!normUser) {
     return null;
   }
@@ -401,7 +519,7 @@ function evaluateCandidate(
 /**
  * Smart Answer Grader for Bülbül (az <-> en).
  * - Strips punctuation & extra whitespace, normalizes case
- * - Treats English contractions as equivalent (she's <-> she is, i'm <-> i am, don't <-> do not, doesn't <-> does not)
+ * - Treats English contractions as equivalent (she's <-> she is/has, i'd <-> i would/had, don't <-> do not, etc.)
  * - Accepts Azerbaijani ASCII keyboard transliterations (e->ə, sh->ş, ch->ç, gh/g->ğ, i->ı, o->ö, u->ü) with diacriticReminder
  * - Allows Levenshtein <= 1 typo tolerance on non-grammar words (>4 chars) while enforcing strict matching on core grammar tokens
  */
@@ -412,23 +530,41 @@ export function gradeAnswer(
 ): GradeResult {
   const { targetLanguage, acceptedAnswers = [] } = options;
   const normUser = normalizeText(userInput, targetLanguage);
+  const userVariants =
+    targetLanguage === "en"
+      ? expandEnglishContractionVariants(userInput)
+      : [normUser];
   const candidates = [primaryExpected, ...acceptedAnswers];
 
   let bestFallback: GradeResult | null = null;
 
   for (const candidate of candidates) {
-    const res = evaluateCandidate(normUser, candidate, targetLanguage);
-    if (res) {
-      // Immediately return if completely exact without diacritic reminder or typo
-      if (res.isExact) {
-        return res;
-      }
-      if (
-        !bestFallback ||
-        (!res.hasTypo && bestFallback.hasTypo) ||
-        res.missedDiacritics.length < bestFallback.missedDiacritics.length
-      ) {
-        bestFallback = res;
+    const candidateVariants =
+      targetLanguage === "en"
+        ? expandEnglishContractionVariants(candidate)
+        : [normalizeText(candidate, targetLanguage)];
+
+    for (const uVar of userVariants) {
+      for (const eVar of candidateVariants) {
+        const res = evaluateNormalizedCandidate(
+          uVar,
+          eVar,
+          candidate,
+          targetLanguage
+        );
+        if (res) {
+          // Immediately return if completely exact without diacritic reminder or typo
+          if (res.isExact) {
+            return res;
+          }
+          if (
+            !bestFallback ||
+            (!res.hasTypo && bestFallback.hasTypo) ||
+            res.missedDiacritics.length < bestFallback.missedDiacritics.length
+          ) {
+            bestFallback = res;
+          }
+        }
       }
     }
   }

@@ -1,0 +1,991 @@
+{
+  "id": "unit-32",
+  "number": 32,
+  "cefrLevel": "B2",
+  "titleAz": "Sabit Birləşmələr, İncə Məna Fərqləri və B2 Zirvəsi",
+  "titleEn": "Academic Collocations, Nuance & B2 Capstone",
+  "descriptionAz": "Yüksək tezlikli B2 sabit birləşmələri («take into account», «make sense», «play a role», «draw a conclusion», «raise awareness», «bear in mind», «on average», «to some extent», «in the long run», «pros and cons»), innovasiya, etika, əməkdaşlıq və tam CEFR A1–B2 yekun Bülbül sınağı.",
+  "theme": "walnut",
+  "grammarTip": {
+    "titleAz": "Bölmə 32 Qrammatika İpucu: Akademik Sabit Birləşmələr və B2 Zirvəsi",
+    "summaryAz": "Təbii B2 nitqi tək-tək sözləri yox, hazır söz birləşmələrini (collocations) dəqiq işlətməkdən başlayır. Bu bölmə ilə bütün 32 bölmə, 160 dərs və tam CEFR A1–B2 yolunu tamamlayırıq!",
+    "sections": [
+      {
+        "headingAz": "1. Fel + İsim Birləşmələri: «make sense», «play a role», «draw a conclusion», «raise awareness»",
+        "explanationAz": "İngiliscədə bir çox məfhum yalnız konkret fel ilə bağlanır. Sözləri Azərbaycan dilindən hərfi tərcümə edəndə səhv yaranır — məsələn «do sense» yox, «make sense», «take a conclusion» yox, «draw a conclusion» deyilir:",
+        "contrastPairs": [
+          {
+            "az": "Sənin izahın məntiqlidir. / Sübut olmadan nəticə çıxarma.",
+            "en": "Your explanation makes sense. / Do not draw a conclusion without evidence.",
+            "audioText": "Your explanation makes sense. Do not draw a conclusion without evidence.",
+            "wrongEn": "Your explanation does sense. Do not take a conclusion without evidence.",
+            "noteAz": "«make sense», «draw a conclusion», «raise awareness» və «play a role in...» vahid blok kimi yadda saxlanmalıdır."
+          },
+          {
+            "az": "Biz hər bir riski nəzərə almalıyıq. / Yadda saxla ki, vaxt məhduddur.",
+            "en": "We must take every risk into account. / Bear in mind that time is limited.",
+            "audioText": "We must take every risk into account. Bear in mind that time is limited.",
+            "wrongEn": "We must take every risk in account.",
+            "noteAz": "«take ... into account» birləşməsində tamamlıq «take» və «into» arasında da, sonunda da gələ bilər."
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Dərəcə və Balans İfadələri: «on average», «to some extent», «in the long run», «pros and cons»",
+        "explanationAz": "B2 səviyyəsində qəti və kəskin iddialar əvəzinə ölçülü, akademik ifadələrdən (hedging / nuance) istifadə edilir. Sözönülərə xüsusi diqqət yetirin:",
+        "contrastPairs": [
+          {
+            "az": "Orta hesabla tələbələr gündə iki saat oxuyurlar. / Mən müəyyən dərəcədə razıyam.",
+            "en": "On average, students study two hours daily. / I agree to some extent.",
+            "audioText": "On average, students study two hours daily. I agree to some extent.",
+            "wrongEn": "In average, students study two hours daily.",
+            "noteAz": "Həmişə «on average» («in average» yox!) və «to some extent» işlədilir."
+          },
+          {
+            "az": "Uzunmüddətli perspektivdə müsbət və mənfi cəhətləri müqayisə etməliyik.",
+            "en": "In the long run, we must compare the pros and cons.",
+            "audioText": "In the long run, we must compare the pros and cons.",
+            "wrongEn": "In a long run, we must compare pros and cons.",
+            "noteAz": "«the» artiklı sabitdir: «in the long run» və «the pros and cons»."
+          }
+        ]
+      },
+      {
+        "headingAz": "3. Əməkdaşlıq, İdarəetmə və Sabit Sözönülər",
+        "explanationAz": "B2 fellərinin çoxu sabit sözönü tələb edir: «adapt to» (uyğunlaşmaq), «contribute to» (töhfə vermək), «collaborate with» (əməkdaşlıq etmək), «relevant to» (mövzuya dair), «negotiate» isə birbaşa tamamlıq alır («negotiate a price»).",
+        "contrastPairs": [
+          {
+            "az": "Şirkətlər yeni texnologiyaya uyğunlaşmalıdırlar və təhsilə töhfə verməlidirlər.",
+            "en": "Companies must adapt to new technology and contribute to education.",
+            "audioText": "Companies must adapt to new technology and contribute to education.",
+            "noteAz": "«adapt to» və «contribute to» həmişə «to» sözönü ilə işlənir."
+          },
+          {
+            "az": "Komandalar əməkdaşlıq edir və ədalətli qiymət barədə danışıqlar aparırlar.",
+            "en": "Teams collaborate and negotiate a fair price.",
+            "audioText": "Teams collaborate and negotiate a fair price.",
+            "wrongEn": "Teams collaborate and negotiate about a fair price.",
+            "noteAz": "«negotiate a fair price / contract» — «negotiate» çox vaxt sözönüsüz işlənir."
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz diqqəti: «breakthrough» («BREYK-thru:») sözündə «gh» oxunmur; «ethics» («E-thiks») kar «th» ilə səslənir; «efficiency» («i-Fİ-şın-si») sözündə «ci», «negotiate» («ni-QOU-şi-eyt») sözündə «ti», «innovation» («i-nı-VEY-şın») və «regulation» («req-yu-LEY-şın») sözlərində «-tion» hamısı «ş» səsi verir!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "32-1",
+      "unitId": "unit-32",
+      "order": 1,
+      "titleAz": "Əsas Akademik Sabit Birləşmələr",
+      "titleEn": "High-Frequency B2 Collocations",
+      "subtitleAz": "«take into account, bear in mind, make sense, play a role, raise awareness, draw a conclusion, on average»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u32-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_take_into_account", "lex_bear_in_mind"],
+          "wordEn": "take into account / bear in mind",
+          "audioText": "take into account, bear in mind",
+          "icon": "scale",
+          "phoneticHintAz": "«teyk İN-tu ı-KAUNT» (nəzərə almaq) | «ber in maynd» (yadda saxlamaq)",
+          "promptAz": "«take into account» və «bear in mind» birləşmələri nə deməkdir?",
+          "options": [
+            "nəzərə almaq və yadda saxlamaq (nəzərdə tutmaq)",
+            "imza atmaq və ləğv etmək",
+            "təxirə salmaq və unutmaq",
+            "mübahisə etmək və pozmaq"
+          ],
+          "correctAnswer": "nəzərə almaq və yadda saxlamaq (nəzərdə tutmaq)",
+          "explanationAz": "Hər iki birləşmə qərar verərkən mühüm faktları diqqətdə saxlamağı ifadə edir."
+        },
+        {
+          "id": "u32-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_make_sense"],
+          "wordEn": "make sense",
+          "audioText": "make sense",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«meyk sens» — «do sense» deyilmir, həmişə «make sense» işlənir",
+          "promptAz": "«That explanation makes sense» nə deməkdir?",
+          "options": [
+            "o izah məntiqlidir / məna kəsb edir",
+            "o izah çox uzundur",
+            "o izah təhlükəlidir",
+            "o izah yenicə göndərildi"
+          ],
+          "correctAnswer": "o izah məntiqlidir / məna kəsb edir",
+          "explanationAz": "«make sense» — başadüşülən və məntiqli olmaq deməkdir."
+        },
+        {
+          "id": "u32-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_play_a_role", "lex_raise_awareness"],
+          "wordEn": "play a role / raise awareness",
+          "audioText": "play a role, raise awareness",
+          "icon": "users",
+          "phoneticHintAz": "«pley e roul» (rol oynamaq) | «reyz ı-WER-nıs» (məlumatlılığı artırmaq)",
+          "promptAz": "«play a role» və «raise awareness» ifadələri nə bildirir?",
+          "options": [
+            "rol oynamaq və maarifləndirmə aparmaq (məlumatlılığı artırmaq)",
+            "qayda yazmaq və səhv etmək",
+            "pul yığmaq və səfər etmək",
+            "işi dayandırmaq və gözləmək"
+          ],
+          "correctAnswer": "rol oynamaq və maarifləndirmə aparmaq (məlumatlılığı artırmaq)",
+          "explanationAz": "«play a role in...» və «raise awareness about...» IELTS və B2 esse yazısında çox işlənir."
+        },
+        {
+          "id": "u32-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_draw_a_conclusion"],
+          "wordEn": "draw a conclusion",
+          "audioText": "draw a conclusion",
+          "icon": "check",
+          "phoneticHintAz": "«dro: e kın-KLU:-jın» — «draw» burada «rəsm çəkmək» yox, «nəticə çıxarmaq»dır",
+          "promptAz": "«draw a conclusion» sabit birləşməsinin mənası nədir?",
+          "options": [
+            "nəticə çıxarmaq",
+            "şəkil çəkmək",
+            "sual vermək",
+            "razılaşmaq"
+          ],
+          "correctAnswer": "nəticə çıxarmaq",
+          "explanationAz": "Akademik ingiliscədə «nəticə çıxarmaq» ifadəsi «draw a conclusion» (və ya «reach a conclusion») kimi qurulur."
+        },
+        {
+          "id": "u32-l1-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_on_average"],
+          "wordEn": "on average",
+          "audioText": "on average",
+          "icon": "hash",
+          "phoneticHintAz": "«an ƏV-ric» — «in average» səhvdir; «a» bizim «ə» səsimizdir",
+          "promptAz": "«on average» ifadəsi nə deməkdir?",
+          "options": [
+            "orta hesabla",
+            "ən azı",
+            "nəticə olaraq",
+            "təcili olaraq"
+          ],
+          "correctAnswer": "orta hesabla",
+          "explanationAz": "Statistika və gündəlik məlumat verərkən həmişə «on average» işlənir."
+        },
+        {
+          "id": "u32-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_does", "lex_this", "lex_new", "lex_plan", "lex_make_sense", "lex_to", "lex_on", "lex_the"],
+          "promptAz": "Doğru sabit birləşməni seçin: «Bu yeni plan komandadakı hər kəs üçün məntiqli görünür?»",
+          "translationAz": "Bu yeni plan komandadakı hər kəs üçün məntiqli görünür?",
+          "sentenceBefore": "Does this new plan",
+          "sentenceAfter": "to everyone on the team?",
+          "audioText": "Does this new plan make sense to everyone on the team?",
+          "options": ["make sense", "do sense", "take sense"],
+          "correctAnswer": "make sense",
+          "explanationAz": "Həmişə «make sense» işlənir — «do sense» deyilmir!"
+        },
+        {
+          "id": "u32-l1-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_on_average", "lex_citizen", "lex_two", "lex_read", "lex_week"],
+          "promptAz": "Düzgün sözönünü seçin: «Orta hesabla vətəndaşlar hər həftə iki saat kitab oxuyurlar.»",
+          "translationAz": "Orta hesabla vətəndaşlar hər həftə iki saat kitab oxuyurlar.",
+          "sentenceBefore": "",
+          "sentenceAfter": ", citizens spend two hours reading every week.",
+          "audioText": "On average, citizens spend two hours reading every week.",
+          "options": ["On average", "In average", "At average"],
+          "correctAnswer": "On average",
+          "explanationAz": "İngiliscədə düzgün sabit birləşmə «On average»dir."
+        },
+        {
+          "id": "u32-l1-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_must", "lex_take_into_account", "lex_important", "lex_risk"],
+          "prompt": "Biz hər bir vacib riski nəzərə almalıyıq.",
+          "audioText": "We must take every important risk into account.",
+          "correctSentence": "We must take every important risk into account",
+          "tiles": ["We", "must", "take", "every", "important", "risk", "into", "account", "in", "mind"],
+          "explanationAz": "«take every important risk into account» — tamamlıq «take» və «into account» arasında işlənib."
+        },
+        {
+          "id": "u32-l1-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_do", "lex_not", "lex_draw_a_conclusion", "lex_evidence"],
+          "prompt": "Aydın sübut olmadan nəticə çıxarma.",
+          "audioText": "Do not draw a conclusion without clear evidence.",
+          "correctSentence": "Do not draw a conclusion without clear evidence",
+          "tiles": ["Do", "not", "draw", "a", "conclusion", "without", "clear", "evidence", "make", "role"],
+          "explanationAz": "«draw a conclusion» — sübutlara əsasən nəticəyə gəlmək."
+        },
+        {
+          "id": "u32-l1-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_education", "lex_play_a_role", "lex_and", "lex_help", "lex_raise_awareness", "lex_today"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Education plays a role and helps raise awareness today.",
+          "meaningAz": "Təhsil rol oynayır və bu gün maarifləndirmə aparmağa kömək edir.",
+          "correctSentence": "Education plays a role and helps raise awareness today",
+          "tiles": ["Education", "plays", "a", "role", "and", "helps", "raise", "awareness", "today", "takes", "sense"],
+          "explanationAz": "«plays a role» və «raise awareness» bir cümlədə təbii şəkildə birləşir."
+        },
+        {
+          "id": "u32-l1-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_take_into_account", "lex_make_sense", "lex_play_a_role", "lex_draw_a_conclusion", "lex_bear_in_mind"],
+          "promptAz": "Sabit birləşmələri mənaları ilə uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "nəzərə almaq", "en": "take into account", "audioText": "take into account", "lexemeId": "lex_take_into_account" },
+            { "id": "p2", "az": "məntiqli olmaq", "en": "make sense", "audioText": "make sense", "lexemeId": "lex_make_sense" },
+            { "id": "p3", "az": "rol oynamaq", "en": "play a role", "audioText": "play a role", "lexemeId": "lex_play_a_role" },
+            { "id": "p4", "az": "nəticə çıxarmaq", "en": "draw a conclusion", "audioText": "draw a conclusion", "lexemeId": "lex_draw_a_conclusion" },
+            { "id": "p5", "az": "yadda saxlamaq", "en": "bear in mind", "audioText": "bear in mind", "lexemeId": "lex_bear_in_mind" }
+          ],
+          "explanationAz": "Əla! Yüksək tezlikli B2 birləşmələrini dəqiq tanıdınız."
+        },
+        {
+          "id": "u32-l1-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_bear_in_mind", "lex_that", "lex_time", "lex_is", "lex_very"],
+          "prompt": "Yadda saxla ki, vaxt çox məhduddur.",
+          "audioText": "Bear in mind that time is very limited.",
+          "correctAnswer": "Bear in mind that time is very limited",
+          "acceptedAnswers": [
+            "Keep in mind that time is very limited"
+          ],
+          "explanationAz": "«Bear in mind that...» və «Keep in mind that...» hər ikisi düzgündür."
+        }
+      ]
+    },
+    {
+      "id": "32-2",
+      "unitId": "unit-32",
+      "order": 2,
+      "titleAz": "İncə Məna Fərqləri, Kompromis və Konsensus",
+      "titleEn": "Nuance, Balance & Problem-Solving",
+      "subtitleAz": "«to some extent, in the long run, pros and cons, breakthrough, obstacle, dilemma, compromise, consensus»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u32-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_to_some_extent", "lex_in_the_long_run"],
+          "wordEn": "to some extent / in the long run",
+          "audioText": "to some extent, in the long run",
+          "icon": "footprints",
+          "phoneticHintAz": "«tu sam ik-STENT» (müəyyən dərəcədə) | «in thı lo:nq ran» (uzunmüddətli perspektivdə)",
+          "promptAz": "«to some extent» və «in the long run» ifadələri nə bildirir?",
+          "options": [
+            "müəyyən dərəcədə (qismən) və uzunmüddətli perspektivdə",
+            "dərhal və tamamilə",
+            "orta hesabla və nadirən",
+            "buna baxmayaraq və məsələn"
+          ],
+          "correctAnswer": "müəyyən dərəcədə (qismən) və uzunmüddətli perspektivdə",
+          "explanationAz": "Bu ifadələr B2 səviyyəsində fikri daha ölçülü və inandırıcı şəkildə qurur."
+        },
+        {
+          "id": "u32-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_pros_and_cons"],
+          "wordEn": "pros and cons",
+          "audioText": "pros and cons",
+          "icon": "scale",
+          "phoneticHintAz": "«prouz ınd kanz» — müsbət («pros») və mənfi («cons») tərəflər",
+          "promptAz": "«the pros and cons» ifadəsi nə deməkdir?",
+          "options": [
+            "müsbət və mənfi cəhətlər",
+            "səbəblər və tarixlər",
+            "qaydalar və cərimələr",
+            "hədlər və risklər"
+          ],
+          "correctAnswer": "müsbət və mənfi cəhətlər",
+          "explanationAz": "«weigh the pros and cons» = müsbət və mənfi cəhətləri tərəziyə qoyub ölçmək."
+        },
+        {
+          "id": "u32-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_breakthrough", "lex_obstacle"],
+          "wordEn": "breakthrough / obstacle",
+          "audioText": "breakthrough, obstacle",
+          "icon": "sparkles",
+          "phoneticHintAz": "«BREYK-thru:» («gh» oxunmur — böyük nailiyyət) | «AB-stı-kıl» (maneə / əngəl)",
+          "promptAz": "«breakthrough» və «obstacle» sözlərinin mənası nədir?",
+          "options": [
+            "böyük nailiyyət (elmi dönüş) və maneə (əngəl)",
+            "qərar və müzakirə",
+            "səhv və gecikmə",
+            "mövzu və nəticə"
+          ],
+          "correctAnswer": "böyük nailiyyət (elmi dönüş) və maneə (əngəl)",
+          "explanationAz": "«breakthrough» irəliyə böyük sıçrayışı, «obstacle» isə qarşıya çıxan maneəni bildirir."
+        },
+        {
+          "id": "u32-l2-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_dilemma"],
+          "wordEn": "dilemma",
+          "audioText": "dilemma",
+          "icon": "question",
+          "phoneticHintAz": "«di-LE-ma» — iki çətin seçim arasında qalmaq",
+          "promptAz": "«face a dilemma» ifadəsi nə deməkdir?",
+          "options": [
+            "çətin seçim (dilemma) ilə üzləşmək",
+            "qalib gəlmək",
+            "qaydanı pozmaq",
+            "səfəri bitirmək"
+          ],
+          "correctAnswer": "çətin seçim (dilemma) ilə üzləşmək",
+          "explanationAz": "«dilemma» — hər iki variantın öz çətinliyi və ya riski olan qərar vəziyyətidir."
+        },
+        {
+          "id": "u32-l2-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_compromise", "lex_consensus"],
+          "wordEn": "compromise / consensus",
+          "audioText": "compromise, consensus",
+          "icon": "link",
+          "phoneticHintAz": "«KAM-prı-mayz» (qarşılıqlı güzəşt) | «kın-SEN-sıs» (ümumi razılıq)",
+          "promptAz": "«compromise» və «consensus» nə bildirir?",
+          "options": [
+            "qarşılıqlı güzəşt (kompromis) və ümumi razılıq (konsensus)",
+            "qadağa və narazılıq",
+            "sübut və təxmin",
+            "maneə və risk"
+          ],
+          "correctAnswer": "qarşılıqlı güzəşt (kompromis) və ümumi razılıq (konsensus)",
+          "explanationAz": "«reach a compromise» (güzəştə gəlmək); «reach a consensus» (ümumi razılığa gəlmək)."
+        },
+        {
+          "id": "u32-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_agree", "lex_with", "lex_your", "lex_opinion", "lex_to_some_extent", "lex_although", "lex_we"],
+          "promptAz": "Ölçülü ifadəni seçin: «Xərc məsələsində fərqlənsək də, fikrinlə müəyyən dərəcədə razıyam.»",
+          "translationAz": "Xərc məsələsində fərqlənsək də, fikrinlə müəyyən dərəcədə razıyam.",
+          "sentenceBefore": "I agree with your opinion",
+          "sentenceAfter": ", although we differ on cost.",
+          "audioText": "I agree with your opinion to some extent, although we differ on cost.",
+          "options": ["to some extent", "in the long run", "on average"],
+          "correctAnswer": "to some extent",
+          "explanationAz": "Tam yox, qismən razılığı göstərmək üçün «to some extent» işlənir."
+        },
+        {
+          "id": "u32-l2-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_dilemma", "lex_and", "lex_quality"],
+          "promptAz": "Uyğun ismi seçin: «Menecer sürət və keyfiyyət arasında çətin bir dilemma ilə üzləşdi.»",
+          "translationAz": "Menecer sürət və keyfiyyət arasında çətin bir dilemma ilə üzləşdi.",
+          "sentenceBefore": "The manager faced a difficult",
+          "sentenceAfter": "between speed and quality.",
+          "audioText": "The manager faced a difficult dilemma between speed and quality.",
+          "options": ["dilemma", "consensus", "breakthrough"],
+          "correctAnswer": "dilemma",
+          "explanationAz": "İki vacib, amma rəqib seçim arasında qalmaq «dilemma»dır."
+        },
+        {
+          "id": "u32-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_in_the_long_run", "lex_we", "lex_must", "lex_compare", "lex_the", "lex_pros_and_cons"],
+          "prompt": "Uzunmüddətli perspektivdə müsbət və mənfi cəhətləri müqayisə etməliyik.",
+          "audioText": "In the long run, we must compare the pros and cons.",
+          "correctSentence": "In the long run we must compare the pros and cons",
+          "tiles": ["In", "the", "long", "run", "we", "must", "compare", "the", "pros", "and", "cons", "extent", "average"],
+          "explanationAz": "«In the long run» və «the pros and cons» sabit ifadələrdir — «the» artiklı qalır."
+        },
+        {
+          "id": "u32-l2-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_new", "lex_medicine", "lex_was", "lex_a", "lex_breakthrough", "lex_despite", "lex_the", "lex_obstacle"],
+          "prompt": "Bu yeni dərman maneəyə baxmayaraq böyük nailiyyət idi.",
+          "audioText": "This new medicine was a major breakthrough despite the obstacle.",
+          "correctSentence": "This new medicine was a major breakthrough despite the obstacle",
+          "tiles": ["This", "new", "medicine", "was", "a", "major", "breakthrough", "despite", "the", "obstacle", "dilemma", "of"],
+          "explanationAz": "«despite the obstacle» («of»suz!) + «major breakthrough» (böyük nailiyyət)."
+        },
+        {
+          "id": "u32-l2-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_compromise", "lex_and", "lex_consensus", "lex_a"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Both sides found a compromise and reached a consensus.",
+          "meaningAz": "Hər iki tərəf kompromis tapdı və ümumi razılığa gəldi.",
+          "correctSentence": "Both sides found a compromise and reached a consensus",
+          "tiles": ["Both", "sides", "found", "a", "compromise", "and", "reached", "a", "consensus", "dilemma", "obstacle"],
+          "explanationAz": "«found a compromise» və «reached a consensus» güclü B2 ifadələridir."
+        },
+        {
+          "id": "u32-l2-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_to_some_extent", "lex_in_the_long_run", "lex_pros_and_cons", "lex_obstacle", "lex_consensus"],
+          "promptAz": "İncə məna və həll sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "müəyyən dərəcədə", "en": "to some extent", "audioText": "to some extent", "lexemeId": "lex_to_some_extent" },
+            { "id": "p2", "az": "uzunmüddətli perspektivdə", "en": "in the long run", "audioText": "in the long run", "lexemeId": "lex_in_the_long_run" },
+            { "id": "p3", "az": "müsbət və mənfi cəhətlər", "en": "pros and cons", "audioText": "pros and cons", "lexemeId": "lex_pros_and_cons" },
+            { "id": "p4", "az": "maneə / əngəl", "en": "obstacle", "audioText": "obstacle", "lexemeId": "lex_obstacle" },
+            { "id": "p5", "az": "ümumi razılıq", "en": "consensus", "audioText": "consensus", "lexemeId": "lex_consensus" }
+          ],
+          "explanationAz": "Əla! Balanslı arqument və problem-həll lüğətini tam mənimsədiniz."
+        },
+        {
+          "id": "u32-l2-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_need", "lex_a", "lex_compromise", "lex_to", "lex_solve", "lex_this", "lex_dilemma"],
+          "prompt": "Bu çətin dilemmanı həll etmək üçün ədalətli kompromis lazımdır.",
+          "audioText": "We need a fair compromise to solve this difficult dilemma.",
+          "correctAnswer": "We need a fair compromise to solve this difficult dilemma",
+          "acceptedAnswers": [
+            "A fair compromise is needed to solve this difficult dilemma"
+          ],
+          "explanationAz": "«solve a dilemma» və «fair compromise» təbii akademik birləşmələrdir."
+        }
+      ]
+    },
+    {
+      "id": "32-3",
+      "unitId": "unit-32",
+      "order": 3,
+      "titleAz": "İnnovasiya, Etika və İdarəetmə",
+      "titleEn": "Innovation, Ethics & Governance",
+      "subtitleAz": "«innovation, efficiency, diversity, ethics, regulation, implement, adapt, contribute»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u32-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_innovation", "lex_efficiency"],
+          "wordEn": "innovation / efficiency",
+          "audioText": "innovation, efficiency",
+          "icon": "zap",
+          "phoneticHintAz": "«i-nı-VEY-şın» (yenilik) | «i-Fİ-şın-si» (səmərəlilik — «ci» = «ş»)",
+          "promptAz": "«innovation» və «efficiency» sözləri nə bildirir?",
+          "options": [
+            "innovasiya (yenilik) və səmərəlilik",
+            "ənənə və mədəniyyət",
+            "səhv və gecikmə",
+            "maneə və risk"
+          ],
+          "correctAnswer": "innovasiya (yenilik) və səmərəlilik",
+          "explanationAz": "«innovation» yeni ideya və texnologiyanı, «efficiency» isə daha az resursla yaxşı nəticəni bildirir."
+        },
+        {
+          "id": "u32-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_diversity"],
+          "wordEn": "diversity",
+          "audioText": "diversity",
+          "icon": "globe",
+          "phoneticHintAz": "«di-VÖ:R-sı-ti» — vurğu ikinci hecadadır",
+          "promptAz": "«cultural diversity» ifadəsi nə deməkdir?",
+          "options": [
+            "mədəni müxtəliflik (rəngarənglik)",
+            "mədəni qadağa",
+            "sadəlik",
+            "təklik"
+          ],
+          "correctAnswer": "mədəni müxtəliflik (rəngarənglik)",
+          "explanationAz": "«diversity» — müxtəlif fikirlərin, mədəniyyətlərin və təcrübələrin bir arada olması."
+        },
+        {
+          "id": "u32-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_ethics", "lex_regulation"],
+          "wordEn": "ethics / regulation",
+          "audioText": "ethics, regulation",
+          "icon": "shield",
+          "phoneticHintAz": "«E-thiks» (etika — tək fel alır) | «req-yu-LEY-şın» (tənzimləmə / rəsmi qayda)",
+          "promptAz": "«ethics» və «regulation» sözlərinin mənası nədir?",
+          "options": [
+            "etika (əxlaqi prinsiplər) və tənzimləmə (rəsmi qayda)",
+            "fayda və dəyər",
+            "kompromis və razılıq",
+            "debat və xəbər"
+          ],
+          "correctAnswer": "etika (əxlaqi prinsiplər) və tənzimləmə (rəsmi qayda)",
+          "explanationAz": "«Ethics» sahə kimi tək fel alır («Ethics is vital»); «regulation» rəsmi dövlət/sahə qaydasıdır."
+        },
+        {
+          "id": "u32-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_implement", "lex_adapt"],
+          "wordEn": "implement / adapt",
+          "audioText": "implement, adapt",
+          "icon": "wrench",
+          "phoneticHintAz": "«İM-plı-ment» (tətbiq etmək) | «ı-DƏPT» (uyğunlaşmaq — «a» = «ə»)",
+          "promptAz": "«implement» və «adapt» felləri nə deməkdir?",
+          "options": [
+            "tətbiq (icra) etmək və uyğunlaşmaq",
+            "rədd etmək və unutmaq",
+            "dayandırmaq və gözləmək",
+            "yazmaq və çap etmək"
+          ],
+          "correctAnswer": "tətbiq (icra) etmək və uyğunlaşmaq",
+          "explanationAz": "«implement a rule» (qaydanı tətbiq etmək); «adapt to change» (dəyişikliyə uyğunlaşmaq)."
+        },
+        {
+          "id": "u32-l3-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_contribute"],
+          "wordEn": "contribute",
+          "audioText": "contribute",
+          "icon": "heart",
+          "phoneticHintAz": "«kın-TRİB-yu:t» — ardınca adətən «to» gəlir: «contribute to...»",
+          "promptAz": "«contribute to the project» nə deməkdir?",
+          "options": [
+            "layihəyə töhfə vermək / pay qoymaq",
+            "layihəni ləğv etmək",
+            "layihədən çıxmaq",
+            "layihəni satmaq"
+          ],
+          "correctAnswer": "layihəyə töhfə vermək / pay qoymaq",
+          "explanationAz": "«contribute to» — bir nəticəyə və ya işə müsbət pay qoymaq."
+        },
+        {
+          "id": "u32-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_ethics", "lex_is", "lex_when", "lex_customer", "lex_data"],
+          "promptAz": "Uyğun sözü seçin: «Şirkətlər müştəri məlumatlarını toplayarkən etika vacibdir.»",
+          "translationAz": "Şirkətlər müştəri məlumatlarını toplayarkən etika vacibdir.",
+          "sentenceBefore": "",
+          "sentenceAfter": "is vital when companies collect customer data.",
+          "audioText": "Ethics is vital when companies collect customer data.",
+          "options": ["Ethics", "Diversity", "Efficiency"],
+          "correctAnswer": "Ethics",
+          "explanationAz": "Müştəri məlumatlarının düzgün qorunması «Ethics» (etika) ilə bağlıdır və tək fel («is») alır!"
+        },
+        {
+          "id": "u32-l3-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_new", "lex_government", "lex_regulation", "lex_protect", "lex_public", "lex_and", "lex_data"],
+          "promptAz": "Uyğun ismi seçin: «Yeni dövlət qaydası ictimai təhlükəsizliyi və məlumatları qoruyur.»",
+          "translationAz": "Yeni dövlət qaydası ictimai təhlükəsizliyi və məlumatları qoruyur.",
+          "sentenceBefore": "The new government",
+          "sentenceAfter": "protects public safety and data.",
+          "audioText": "The new government regulation protects public safety and data.",
+          "options": ["regulation", "innovation", "obstacle"],
+          "correctAnswer": "regulation",
+          "explanationAz": "Dövlətin qəbul etdiyi rəsmi tənzimləmə qaydası «regulation» adlanır."
+        },
+        {
+          "id": "u32-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_innovation", "lex_improve", "lex_efficiency", "lex_in", "lex_our", "lex_work"],
+          "prompt": "Yenilik gündəlik işimizdə səmərəliliyi artırır.",
+          "audioText": "Innovation improves efficiency in our daily work.",
+          "correctSentence": "Innovation improves efficiency in our daily work",
+          "tiles": ["Innovation", "improves", "efficiency", "in", "our", "daily", "work", "regulation", "diversity"],
+          "explanationAz": "«Innovation» tək olduğu üçün «improves» forması işlənir."
+        },
+        {
+          "id": "u32-l3-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_must", "lex_implement", "lex_the", "lex_new", "lex_rule", "lex_and", "lex_adapt", "lex_quickly"],
+          "prompt": "Biz yeni qaydanı tətbiq etməli və tez uyğunlaşmalıyıq.",
+          "audioText": "We must implement the new rule and adapt quickly.",
+          "correctSentence": "We must implement the new rule and adapt quickly",
+          "tiles": ["We", "must", "implement", "the", "new", "rule", "and", "adapt", "quickly", "contribute", "ethics"],
+          "explanationAz": "«implement the new rule» (tətbiq etmək) + «adapt quickly» (tez uyğunlaşmaq)."
+        },
+        {
+          "id": "u32-l3-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_diversity", "lex_help", "lex_student", "lex_contribute", "lex_new", "lex_idea", "lex_to", "lex_society"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Diversity helps every student contribute new ideas to society.",
+          "meaningAz": "Müxtəliflik hər tələbəyə cəmiyyətə yeni fikirlər qatmağa kömək edir.",
+          "correctSentence": "Diversity helps every student contribute new ideas to society",
+          "tiles": ["Diversity", "helps", "every", "student", "contribute", "new", "ideas", "to", "society", "adapt", "innovation"],
+          "explanationAz": "«contribute new ideas to society» — «contribute + obyekt + to» quruluşu."
+        },
+        {
+          "id": "u32-l3-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_innovation", "lex_efficiency", "lex_diversity", "lex_ethics", "lex_regulation"],
+          "promptAz": "İnnovasiya və idarəetmə sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "innovasiya / yenilik", "en": "innovation", "audioText": "innovation", "lexemeId": "lex_innovation" },
+            { "id": "p2", "az": "səmərəlilik", "en": "efficiency", "audioText": "efficiency", "lexemeId": "lex_efficiency" },
+            { "id": "p3", "az": "müxtəliflik", "en": "diversity", "audioText": "diversity", "lexemeId": "lex_diversity" },
+            { "id": "p4", "az": "etika", "en": "ethics", "audioText": "ethics", "lexemeId": "lex_ethics" },
+            { "id": "p5", "az": "rəsmi qayda / tənzimləmə", "en": "regulation", "audioText": "regulation", "lexemeId": "lex_regulation" }
+          ],
+          "explanationAz": "Əla! Müasir cəmiyyət və idarəetmə lüğətini tam öyrəndiniz."
+        },
+        {
+          "id": "u32-l3-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_school", "lex_adapt", "lex_to", "lex_new", "lex_technology", "lex_and", "lex_contribute", "lex_education"],
+          "prompt": "Məktəblər yeni texnologiyaya uyğunlaşır və təhsilə töhfə verir.",
+          "audioText": "Schools adapt to new technology and contribute to education.",
+          "correctAnswer": "Schools adapt to new technology and contribute to education",
+          "acceptedAnswers": [
+            "The schools adapt to new technology and contribute to education"
+          ],
+          "explanationAz": "Hər iki fel «to» sözönü ilə işlənir: «adapt to» və «contribute to»!"
+        }
+      ]
+    },
+    {
+      "id": "32-4",
+      "unitId": "unit-32",
+      "order": 4,
+      "titleAz": "Əməkdaşlıq, Dəqiq Sifətlər və B2 Səlisliyi",
+      "titleEn": "Collaboration, Precision & B2 Fluency",
+      "subtitleAz": "«collaborate, negotiate, widespread, complex, relevant, practical, fluent»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u32-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_collaborate", "lex_negotiate"],
+          "wordEn": "collaborate / negotiate",
+          "audioText": "collaborate, negotiate",
+          "icon": "users",
+          "phoneticHintAz": "«kı-LƏ-bı-reyt» (əməkdaşlıq etmək) | «ni-QOU-şi-eyt» (danışıqlar aparmaq)",
+          "promptAz": "«collaborate» və «negotiate» felləri nə bildirir?",
+          "options": [
+            "əməkdaşlıq etmək və danışıqlar aparmaq",
+            "təklikdə qalmaq və imtina etmək",
+            "qaydanı pozmaq və gizlətmək",
+            "müqayisə etmək və bitirmək"
+          ],
+          "correctAnswer": "əməkdaşlıq etmək və danışıqlar aparmaq",
+          "explanationAz": "«collaborate with partners» (tərəfdaşlarla əməkdaşlıq); «negotiate a fair price» (qiymət razılaşdırmaq)."
+        },
+        {
+          "id": "u32-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_widespread"],
+          "wordEn": "widespread",
+          "audioText": "widespread",
+          "icon": "waves",
+          "phoneticHintAz": "«WAYD-spred» — çox yerə yayılmış",
+          "promptAz": "«widespread» sifəti nə deməkdir?",
+          "options": [
+            "geniş yayılmış",
+            "çox nadir",
+            "qadağan edilmiş",
+            "səssiz"
+          ],
+          "correctAnswer": "geniş yayılmış",
+          "explanationAz": "«widespread use» = geniş yayılmış istifadə."
+        },
+        {
+          "id": "u32-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_complex"],
+          "wordEn": "complex",
+          "audioText": "complex",
+          "icon": "layers",
+          "phoneticHintAz": "«kım-PLEKS» — «x» bizim «x» deyil, «ks» səsidir",
+          "promptAz": "«a complex global issue» ifadəsi nə deməkdir?",
+          "options": [
+            "mürəkkəb (çoxşaxəli) qlobal məsələ",
+            "sadə yerli problem",
+            "qısa söhbət",
+            "köhnə xəbər"
+          ],
+          "correctAnswer": "mürəkkəb (çoxşaxəli) qlobal məsələ",
+          "explanationAz": "«complex» — bir neçə bağlı hissəsi olan mürəkkəb məsələ və ya sistem."
+        },
+        {
+          "id": "u32-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_relevant", "lex_practical"],
+          "wordEn": "relevant / practical",
+          "audioText": "relevant, practical",
+          "icon": "target",
+          "phoneticHintAz": "«RE-lı-vınt» (mövzuya dair / aktual) | «PRƏK-ti-kıl» (praktiki — ilk «a» = «ə»)",
+          "promptAz": "«relevant» və «practical» sifətləri nə bildirir?",
+          "options": [
+            "mövzuya dair (aktual) və praktiki (əlverişli)",
+            "uzaq və mənasız",
+            "bahalı və riskli",
+            "qorxulu və yavaş"
+          ],
+          "correctAnswer": "mövzuya dair (aktual) və praktiki (əlverişli)",
+          "explanationAz": "«relevant information» (mövzuya aid məlumat); «a practical solution» (real həyatda işləyən həll)."
+        },
+        {
+          "id": "u32-l4-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_fluent_b2"],
+          "wordEn": "fluent",
+          "audioText": "fluent",
+          "icon": "trophy",
+          "phoneticHintAz": "«FLU:-ınt» — B2 səviyyəsində mürəkkəb mövzularda sərbəst ünsiyyət",
+          "promptAz": "B2 səviyyəsində «fluent in English» nə deməkdir?",
+          "options": [
+            "ingilis dilində sərbəst, dəqiq və axıcı danışan",
+            "yalnız salamlaşmağı bilən",
+            "yalnız yazı oxuya bilən",
+            "həmişə tərcüməçiyə ehtiyac duyan"
+          ],
+          "correctAnswer": "ingilis dilində sərbəst, dəqiq və axıcı danışan",
+          "explanationAz": "Təbriklər! «fluent» artıq sizin müstəqil B2 ünsiyyət bacarığınızı ifadə edir."
+        },
+        {
+          "id": "u32-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_education", "lex_has", "lex_widespread", "lex_the", "lex_whole", "lex_country"],
+          "promptAz": "Uyğun sifəti seçin: «Onlayn təhsil bütün ölkədə geniş yayılmışdır.»",
+          "translationAz": "Onlayn təhsil bütün ölkədə geniş yayılmışdır.",
+          "sentenceBefore": "Online education has become",
+          "sentenceAfter": "across the whole country.",
+          "audioText": "Online education has become widespread across the whole country.",
+          "options": ["widespread", "practical", "complex"],
+          "correctAnswer": "widespread",
+          "explanationAz": "Hər yerə yayılmış bir halı «widespread» sifəti təsvir edir."
+        },
+        {
+          "id": "u32-l4-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_please", "lex_share", "lex_relevant", "lex_evidence", "lex_during", "lex_the"],
+          "promptAz": "Uyğun sifəti seçin: «Zəhmət olmasa görüş ərzində yalnız mövzuya dair sübut paylaşın.»",
+          "translationAz": "Zəhmət olmasa görüş ərzində yalnız mövzuya dair sübut paylaşın.",
+          "sentenceBefore": "Please share only",
+          "sentenceAfter": "evidence during the meeting.",
+          "audioText": "Please share only relevant evidence during the meeting.",
+          "options": ["relevant", "widespread", "fluent"],
+          "correctAnswer": "relevant",
+          "explanationAz": "Müzakirə mövzusuna birbaşa aid olan sübut «relevant evidence» adlanır."
+        },
+        {
+          "id": "u32-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_they", "lex_collaborate", "lex_and", "lex_negotiate", "lex_a"],
+          "prompt": "Onlar əməkdaşlıq edirlər və ədalətli qiymət barədə danışıqlar aparırlar.",
+          "audioText": "They collaborate and negotiate a fair price.",
+          "correctSentence": "They collaborate and negotiate a fair price",
+          "tiles": ["They", "collaborate", "and", "negotiate", "a", "fair", "price", "adapt", "contribute"],
+          "explanationAz": "«negotiate a fair price» — sözönüsüz («about» olmadan!) işlənir."
+        },
+        {
+          "id": "u32-l4-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_complex", "lex_problem", "lex_need", "lex_a", "lex_practical", "lex_solution"],
+          "prompt": "Bu mürəkkəb problemə praktiki həll lazımdır.",
+          "audioText": "This complex problem needs a practical solution.",
+          "correctSentence": "This complex problem needs a practical solution",
+          "tiles": ["This", "complex", "problem", "needs", "a", "practical", "solution", "relevant", "widespread"],
+          "explanationAz": "«complex problem» (mürəkkəb problem) və «practical solution» (praktiki həll)."
+        },
+        {
+          "id": "u32-l4-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_i", "lex_am", "lex_now", "lex_fluent_b2", "lex_enough", "lex_to", "lex_complex"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "I am now fluent enough to discuss complex topics.",
+          "meaningAz": "Mən artıq mürəkkəb mövzuları müzakirə etmək üçün kifayət qədər səlisəm.",
+          "correctSentence": "I am now fluent enough to discuss complex topics",
+          "tiles": ["I", "am", "now", "fluent", "enough", "to", "discuss", "complex", "topics", "relevant", "practical"],
+          "explanationAz": "«fluent enough to + fel» — sifət + «enough» söz sırası B2-də də eyni qalır!"
+        },
+        {
+          "id": "u32-l4-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_collaborate", "lex_negotiate", "lex_widespread", "lex_complex", "lex_relevant"],
+          "promptAz": "Əməkdaşlıq və dəqiq sifətləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "əməkdaşlıq etmək", "en": "collaborate", "audioText": "collaborate", "lexemeId": "lex_collaborate" },
+            { "id": "p2", "az": "danışıqlar aparmaq", "en": "negotiate", "audioText": "negotiate", "lexemeId": "lex_negotiate" },
+            { "id": "p3", "az": "geniş yayılmış", "en": "widespread", "audioText": "widespread", "lexemeId": "lex_widespread" },
+            { "id": "p4", "az": "mürəkkəb", "en": "complex", "audioText": "complex", "lexemeId": "lex_complex" },
+            { "id": "p5", "az": "mövzuya dair / aktual", "en": "relevant", "audioText": "relevant", "lexemeId": "lex_relevant" }
+          ],
+          "explanationAz": "Əla! Son B2 dərsinin lüğətini tam mənimsədiniz — indi Zirvə Sınağına hazırsınız!"
+        },
+        {
+          "id": "u32-l4-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_practical", "lex_advice", "lex_help", "lex_me", "lex_fluent_b2"],
+          "prompt": "Bu praktiki məsləhət mənə səlis olmağa kömək edir.",
+          "audioText": "This practical advice helps me become fluent.",
+          "correctAnswer": "This practical advice helps me become fluent",
+          "acceptedAnswers": [
+            "This practical advice helps me to become fluent"
+          ],
+          "explanationAz": "«advice» sayılmayan isim olduğu üçün tək fel alır: «This practical advice helps me...»"
+        }
+      ]
+    },
+    {
+      "id": "32-5",
+      "unitId": "unit-32",
+      "order": 5,
+      "titleAz": "B2 Zirvəsi: A1–B2 Yekun Sınağı",
+      "titleEn": "Unit 32 & Complete CEFR A1–B2 Capstone",
+      "subtitleAz": "Bütün 32 bölmə, 160 dərs və tam CEFR A1–B2 proqramının yekun Bülbül sınağı!",
+      "xpReward": 35,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u32-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_must", "lex_take_into_account", "lex_risk", "lex_before"],
+          "promptAz": "Sabit birləşməni tamamlayın: «Rəhbərlər hərəkət etməzdən əvvəl hər bir riski nəzərə almalıdırlar.»",
+          "translationAz": "Rəhbərlər hərəkət etməzdən əvvəl hər bir riski nəzərə almalıdırlar.",
+          "sentenceBefore": "Leaders must",
+          "sentenceAfter": "every risk into account before acting.",
+          "audioText": "Leaders must take every risk into account before acting.",
+          "options": ["take", "make", "play"],
+          "correctAnswer": "take",
+          "explanationAz": "«take ... into account» birləşməsi həmişə «take» feli ilə qurulur."
+        },
+        {
+          "id": "u32-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_do", "lex_not", "lex_draw_a_conclusion", "lex_before", "lex_read", "lex_the", "lex_evidence"],
+          "promptAz": "Doğru feli seçin: «Bütün sübutları oxumazdan əvvəl nəticə çıxarma.»",
+          "translationAz": "Bütün sübutları oxumazdan əvvəl nəticə çıxarma.",
+          "sentenceBefore": "Do not",
+          "sentenceAfter": "a conclusion before reading all the evidence.",
+          "audioText": "Do not draw a conclusion before reading all the evidence.",
+          "options": ["draw", "raise", "bear"],
+          "correctAnswer": "draw",
+          "explanationAz": "«draw a conclusion» — sübutlar əsasında nəticə çıxarmaq."
+        },
+        {
+          "id": "u32-l5-e03",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_work", "lex_to", "lex_raise_awareness", "lex_climate", "lex_change"],
+          "promptAz": "Doğru feli seçin: «Yerli könüllülər iqlim dəyişikliyi haqqında maarifləndirmə aparmaq üçün çalışırlar.»",
+          "translationAz": "Yerli könüllülər iqlim dəyişikliyi haqqında maarifləndirmə aparmaq üçün çalışırlar.",
+          "sentenceBefore": "Local volunteers work hard to",
+          "sentenceAfter": "awareness about climate change.",
+          "audioText": "Local volunteers work hard to raise awareness about climate change.",
+          "options": ["raise", "play", "make"],
+          "correctAnswer": "raise",
+          "explanationAz": "«raise awareness» — məlumatlılığı artırmaq / maarifləndirmək."
+        },
+        {
+          "id": "u32-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_in_the_long_run", "lex_this", "lex_innovation", "lex_improve", "lex_efficiency"],
+          "prompt": "Uzunmüddətli perspektivdə bu yenilik səmərəliliyi artırır.",
+          "audioText": "In the long run, this innovation improves efficiency.",
+          "correctSentence": "In the long run this innovation improves efficiency",
+          "tiles": ["In", "the", "long", "run", "this", "innovation", "improves", "efficiency", "regulation", "average"],
+          "explanationAz": "«In the long run» + «this innovation improves efficiency»."
+        },
+        {
+          "id": "u32-l5-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_bear_in_mind", "lex_that", "lex_this", "lex_make_sense"],
+          "prompt": "Yadda saxla ki, bu izah tam məntiqlidir.",
+          "audioText": "Bear in mind that this explanation makes sense.",
+          "correctSentence": "Bear in mind that this explanation makes sense",
+          "tiles": ["Bear", "in", "mind", "that", "this", "explanation", "makes", "sense", "does", "account"],
+          "explanationAz": "«Bear in mind that...» və «makes sense» iki əsas B2 birləşməsidir."
+        },
+        {
+          "id": "u32-l5-e06",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_diversity", "lex_play_a_role", "lex_because", "lex_different", "lex_contribute", "lex_strong", "lex_idea"],
+          "prompt": "Diversity plays a role because different views contribute strong ideas.",
+          "audioText": "Diversity plays a role because different views contribute strong ideas.",
+          "correctSentence": "Müxtəliflik rol oynayır çünki fərqli baxışlar güclü fikirlər qatır",
+          "tiles": ["Müxtəliflik", "rol", "oynayır", "çünki", "fərqli", "baxışlar", "güclü", "fikirlər", "qatır", "maneə", "etika"],
+          "explanationAz": "«Diversity plays a role» — müxtəliflik güclü fikirlərin yaranmasına töhfə verir."
+        },
+        {
+          "id": "u32-l5-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_that", "lex_collaborate", "lex_breakthrough", "lex_faster", "lex_on_average"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Teams that collaborate reach a breakthrough faster on average.",
+          "meaningAz": "Əməkdaşlıq edən komandalar orta hesabla daha tez böyük nailiyyətə çatırlar.",
+          "correctSentence": "Teams that collaborate reach a breakthrough faster on average",
+          "tiles": ["Teams", "that", "collaborate", "reach", "a", "breakthrough", "faster", "on", "average", "obstacle", "in"],
+          "explanationAz": "«collaborate», «reach a breakthrough» və «on average» bir cümlədə birləşdi!"
+        },
+        {
+          "id": "u32-l5-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_we", "lex_must", "lex_implement", "lex_regulation", "lex_to", "lex_protect", "lex_ethics"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "We must implement clear regulation to protect ethics online.",
+          "meaningAz": "Onlayn etikanı qorumaq üçün aydın rəsmi qayda tətbiq etməliyik.",
+          "correctSentence": "We must implement clear regulation to protect ethics online",
+          "tiles": ["We", "must", "implement", "clear", "regulation", "to", "protect", "ethics", "online", "adapt", "innovation"],
+          "explanationAz": "«implement clear regulation» (aydın qayda tətbiq etmək) + «protect ethics» (etikanı qorumaq)."
+        },
+        {
+          "id": "u32-l5-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_to_some_extent", "lex_pros_and_cons", "lex_dilemma", "lex_compromise", "lex_negotiate"],
+          "promptAz": "Bölmə 32-nin əsas ifadələrini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "müəyyən dərəcədə", "en": "to some extent", "audioText": "to some extent", "lexemeId": "lex_to_some_extent" },
+            { "id": "p2", "az": "müsbət və mənfi cəhətlər", "en": "pros and cons", "audioText": "pros and cons", "lexemeId": "lex_pros_and_cons" },
+            { "id": "p3", "az": "çətin seçim / dilemma", "en": "dilemma", "audioText": "dilemma", "lexemeId": "lex_dilemma" },
+            { "id": "p4", "az": "kompromis", "en": "compromise", "audioText": "compromise", "lexemeId": "lex_compromise" },
+            { "id": "p5", "az": "danışıqlar aparmaq", "en": "negotiate", "audioText": "negotiate", "lexemeId": "lex_negotiate" }
+          ],
+          "explanationAz": "B2 sabit birləşmələrini və müzakirə lüğətini əla təkrarladınız!"
+        },
+        {
+          "id": "u32-l5-e10",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_to_some_extent", "lex_the", "lex_obstacle", "lex_help", "lex_them", "lex_a", "lex_consensus"],
+          "prompt": "To some extent, the obstacle helped them reach a consensus.",
+          "audioText": "To some extent, the obstacle helped them reach a consensus.",
+          "correctAnswer": "Müəyyən dərəcədə maneə onlara ümumi razılığa gəlməyə kömək etdi",
+          "acceptedAnswers": [
+            "Qismən maneə onlara konsensusa gəlməyə kömək etdi",
+            "Müəyyən dərəcədə əngəl onlara ümumi razılığa gəlməyə kömək etdi"
+          ],
+          "explanationAz": "«To some extent» — müəyyən dərəcədə; «obstacle» — maneə; «consensus» — ümumi razılıq."
+        },
+        {
+          "id": "u32-l5-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_need", "lex_relevant", "lex_skill", "lex_to", "lex_adapt", "lex_widespread", "lex_change"],
+          "prompt": "Geniş yayılmış dəyişikliklərə uyğunlaşmaq üçün bizə uyğun bacarıqlar lazımdır.",
+          "audioText": "We need relevant skills to adapt to widespread changes.",
+          "correctAnswer": "We need relevant skills to adapt to widespread changes",
+          "acceptedAnswers": [
+            "Relevant skills are needed to adapt to widespread changes"
+          ],
+          "explanationAz": "«relevant skills» (aktual/uyğun bacarıqlar) + «adapt to widespread changes» (geniş yayılmış dəyişikliklərə uyğunlaşmaq)."
+        },
+        {
+          "id": "u32-l5-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_am", "lex_now", "lex_fluent_b2", "lex_in", "lex_english", "lex_and", "lex_can", "lex_share", "lex_practical", "lex_solution", "lex_for", "lex_complex", "lex_issue"],
+          "prompt": "Mən artıq ingilis dilində səlisəm və mürəkkəb məsələlər üçün praktiki həllər paylaşa bilirəm.",
+          "audioText": "I am now fluent in English and can share practical solutions for complex issues.",
+          "correctAnswer": "I am now fluent in English and can share practical solutions for complex issues",
+          "acceptedAnswers": [
+            "I am now fluent in English and I can share practical solutions for complex issues",
+            "Now I am fluent in English and can share practical solutions for complex issues",
+            "I am fluent in English now and can share practical solutions for complex issues"
+          ],
+          "explanationAz": "Təbriklər! Bülbülün tam 32 bölməsini (160 dərsi — bütün CEFR A1, A2, B1 və B2 proqramını) uğurla tamamladınız!"
+        }
+      ]
+    }
+  ]
+}

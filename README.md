@@ -13,7 +13,7 @@
   3. **Cins Əvəzlikləri (`he / she / it` & `his / her` vs. `o` / `onun`):** Murad, Leyla, Kamran kontekst ipucları ilə tam dəqiq fərqləndirmə.
   4. **Artikllar (`a / an / the`):** Qeyri-müəyyən *alma* (*an apple*) ilə müəyyən təsirlik şəkilçili *almanı* (*the apple*) fərqi.
   5. **Fonetik Körpülər:** Azərbaycan `ə` (`/æ/`) səsinin *cat / man / happy* sözləri ilə uyğunluğu və `c`, `x`, `th`, `w/v` tələffüz qeydləri.
-- **6 Tapşırıq Növü & 80 Dərs (16 Tam CEFR A1 & A2 Bölməsi, 481 söz, 913 tapşırıq, 20 suallıq səviyyə yoxlaması):** `multiple_choice_intro`, `word_bank`, `listen_and_build` (`1.0x` + `0.72x` tısbağa rejimi), `match_pairs`, `fill_blank`, `type_answer` (ekranüstü `[ə] [ı] [ö] [ü] [ğ] [ş] [ç]` düymələri ilə).
+- **6 Tapşırıq Növü & 160 Dərs (32 Tam CEFR A1, A2, B1 & B2 Bölməsi, 961 söz, 1 873 tapşırıq, 32 suallıq səviyyə yoxlaması):** `multiple_choice_intro`, `word_bank`, `listen_and_build` (`1.0x` + `0.72x` tısbağa rejimi), `match_pairs`, `fill_blank`, `type_answer` (ekranüstü `[ə] [ı] [ö] [ü] [ğ] [ş] [ç]` düymələri ilə).
 - **Ağıllı Cavab Yoxlayıcısı (`src/lib/grader.ts`):** İngiliscə qısaldılmış formaları (`she's <-> she is`, `don't <-> do not`), Azərbaycanca ASCII klaviatura yazılışlarını (`e->ə`, `sh->ş`, `ch->ç`, `gh/g->ğ`, `i->ı`, `o->ö`, `u->ü` + xatırlatma bildirişi) və >4 hərfli qeyri-qrammatik sözlərdə Levenshtein `<= 1` hərf xətasını dəstəkləyir.
 - **Ürəksiz Motivasiya + SM-2 Təkrar Sistemi (`src/lib/srs.ts`):** Səhv cavablar cəzalandırılmır, dərsin sonuna yenidən əlavə edilir. Zəif sözlər SM-2 alqoritmi ilə seçilir.
 - **100% Statik Eksport & GitHub Pages:** Heç bir server asılılığı olmadan `next build` vasitəsilə `./out` qovluğuna eksport edilir.

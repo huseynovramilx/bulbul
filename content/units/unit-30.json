@@ -1,0 +1,998 @@
+{
+  "id": "unit-30",
+  "number": 30,
+  "cefrLevel": "B2",
+  "titleAz": "Mürəkkəb Fel Qəlibləri və İş Psixologiyası",
+  "titleEn": "Verb Patterns, Meaning Shifts & Work Psychology",
+  "descriptionAz": "Mənanı dəyişən «-ing» və «to V» qəlibləri («remember / stop / try / regret / mean»), tamamlıq + «to V» felləri («encourage / persuade / allow / forbid / force / enable sb to V») və stres, tükənmişlik, dözümlülük və məhsuldarlıq lüğəti.",
+  "theme": "copper",
+  "grammarTip": {
+    "titleAz": "Bölmə 30 Qrammatika İpucu: Fel Qəlibləri və Məna Dəyişikliyi",
+    "summaryAz": "«remember / stop / try / regret / mean» fellərindən sonra «-ing» və ya «to V» seçiminin mənanı necə dəyişdiyini, həmçinin «encourage / allow / forbid / force / enable + sb + to V» qəlibini və iş psixologiyası lüğətini mənimsəyək!",
+    "sections": [
+      {
+        "headingAz": "1. Mənanı Dəyişən «V-ing» və «to V» Qəlibləri",
+        "explanationAz": "Bəzi fellərdən sonra «V-ing» (gerund) adətən artıq baş vermiş təcrübəni və ya nəticəni, «to V» (infinitive) isə gələcəyə yönəlmiş məqsədi və ya vəzifəni bildirir: «remember doing» (keçmişi xatırlamaq) vs «remember to do» (unutmamaq); «stop doing» (tərgitmək) vs «stop to do» (başqa iş üçün dayanmaq); «try doing» (üsulu sınamaq) vs «try to do» (çətinliklə cəhd etmək); «regret doing» (etdiyinə peşman olmaq) vs «regret to tell» (təəssüflə xəbər vermək); «mean doing» (nəticədə tələb etmək) vs «mean to do» (niyyətində olmaq):",
+        "contrastPairs": [
+          {
+            "az": "Mən gec işləməyi dayandırdım. / O (kişi) çay içmək üçün dayandı.",
+            "en": "I stopped working late. / He stopped to drink tea.",
+            "audioText": "I stopped working late. He stopped to drink tea.",
+            "wrongEn": "I stopped to work late. (məna: işləmək üçün dayandım!)",
+            "noteAz": "«stop + -ing» = işi tərgitmək; «stop + to V» = başqa iş üçün ayaq saxlamaq!"
+          },
+          {
+            "az": "Dünən prioriteti müəyyən etdiyimi xatırlayıram. / Bu işi qəbul etmək ağır təzyiq altında işləmək deməkdir.",
+            "en": "I remember setting the priority yesterday. / Accepting this job means working under heavy pressure.",
+            "audioText": "I remember setting the priority yesterday. Accepting this job means working under heavy pressure.",
+            "wrongEn": "Accepting this job means to work under heavy pressure.",
+            "noteAz": "«remember doing» keçmiş xatirə, «mean doing» isə bir qərarın təbii nəticəsidir!"
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Tamamlıq + «to V» (Object + Infinitive) və Səy Qəlibləri",
+        "explanationAz": "«encourage», «persuade», «force», «allow», «forbid», «enable» felləri birbaşa tamamlıq alır və ardınca mütləq «to + fel» tələb edir («allow us to work», «to»suz işlənmir!). Eyni zamanda «tend to V», «struggle to V», «manage to V», «afford to V» və «pretend to V» də «to V» alır; «concentrate on» və «cope with» isə sözönü ilə işlənir:",
+        "contrastPairs": [
+          {
+            "az": "Çevik saatlar bizə məhsuldarlığımızı artırmağa imkan verir. / Rəhbərin səni gec işləməyə məcbur etməməlidir.",
+            "en": "Flexible hours allow us to improve our productivity. / Your boss shouldn't force you to work late.",
+            "audioText": "Flexible hours allow us to improve our productivity. Your boss shouldn't force you to work late.",
+            "wrongEn": "Your boss shouldn't force you work late.",
+            "noteAz": "«encourage / persuade / allow / forbid / force / enable + sb + TO + V»!"
+          },
+          {
+            "az": "Dözümlü insanlar təzyiqin öhdəsindən gəlməyi bacarırlar. / Layihəyə diqqətini cəmlə.",
+            "en": "Resilient people know how to cope with pressure. / Concentrate on the project.",
+            "audioText": "Resilient people know how to cope with pressure. Concentrate on the project.",
+            "wrongEn": "Concentrate to the project.",
+            "noteAz": "Sabit sözönüləri unutmayın: «cope WITH» və «concentrate ON»!"
+          }
+        ]
+      },
+      {
+        "headingAz": "3. İş Psixologiyası: Stres, Balans və Dözümlülük",
+        "explanationAz": "Peşəkar mühitdə rifah və səmərəlilikdən danışarkən təbii B2 birləşmələrindən istifadə edin: «cope with anxiety» (həyəcanla bacarmaq), «avoid/reduce burnout» (tükənmişliyi azaltmaq), «work under pressure» (təzyiq altında işləmək), «keep a healthy balance» (sağlam balansı qorumaq), «boost/improve productivity» (məhsuldarlığı artırmaq), «feel overwhelmed» (özünü yüklənmiş hiss etmək) və «stay resilient» (dözümlü qalmaq):",
+        "contrastPairs": [
+          {
+            "az": "Yüksək təzyiq altında işləmək tükənmişliyə səbəb ola bilər.",
+            "en": "Working under high pressure can cause burnout.",
+            "audioText": "Working under high pressure can cause burnout.",
+            "noteAz": "«under pressure» = təzyiq altında; «cause burnout» = tükənmişliyə səbəb olmaq."
+          },
+          {
+            "az": "Çevik düşüncə tərzi bizə həyəcanın öhdəsindən gəlməyə kömək edir.",
+            "en": "A flexible mindset helps us overcome anxiety.",
+            "audioText": "A flexible mindset helps us overcome anxiety.",
+            "noteAz": "«overcome» birbaşa tamamlıq alır («with»siz!), «cope» isə «with» ilə işlənir."
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz diqqəti: «overwhelmed» («o-vır-WELMD») sözündə «h» səssizdir! «anxiety» («ənq-ZAY-ı-ti»), «persuade» («pır-SWEYD»), «forbid» («fır-BİD»), «encourage» («in-KA-ric»), «concentrate» («KAN-sın-treyt»), «priority» («pray-O-rı-ti»), «productivity» («pro-dık-Tİ-vı-ti»), «resilient» («ri-ZİL-yınt») və «flexible» («FLEK-sı-bıl») vurğularını yadda saxlayın!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "30-1",
+      "unitId": "unit-30",
+      "order": 1,
+      "titleAz": "Məna Dəyişikliyi: «-ing» vs. «to V»",
+      "titleEn": "remember/stop/try/regret/mean + -ing & Balance",
+      "subtitleAz": "«remember doing, stop doing, try doing, regret doing, mean doing, balance, priority, flexible»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u30-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_remember_doing", "lex_stop_doing"],
+          "wordEn": "remember doing / stop doing",
+          "audioText": "remember doing, stop doing",
+          "icon": "repeat",
+          "phoneticHintAz": "«ri-MEM-bır DU:-inq» (keçmiş xatirə) | «stap DU:-inq» (işi tərgitmək)",
+          "promptAz": "«remember doing» və «stop doing» qəlibləri nə bildirir?",
+          "options": [
+            "keçmişdə etdiyini xatırlamaq və bir işi dayandırmaq (tərgitmək)",
+            "bir işi etməyi unutmamaq və başqa iş üçün dayanmaq",
+            "ikisi də gələcək plan bildirir",
+            "yalnız sual cümlələrində işlənir"
+          ],
+          "correctAnswer": "keçmişdə etdiyini xatırlamaq və bir işi dayandırmaq (tərgitmək)",
+          "explanationAz": "«remember doing» = keçmiş xatirə; «stop doing» = davam edən hərəkəti dayandırmaq («I stopped working late»)."
+        },
+        {
+          "id": "u30-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_try_doing"],
+          "wordEn": "try doing",
+          "audioText": "try doing",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«tray DU:-inq» — həll yolu kimi yeni üsulu sınamaq",
+          "promptAz": "«try doing» ifadəsi «try to do»dan nə ilə fərqlənir?",
+          "options": [
+            "«try doing» bir üsulu təcrübə kimi sınamaq deməkdir",
+            "«try doing» yalnız keçmiş zamanda işlənir",
+            "«try doing» «dayandırmaq» deməkdir",
+            "Heç bir məna fərqi yoxdur"
+          ],
+          "correctAnswer": "«try doing» bir üsulu təcrübə kimi sınamaq deməkdir",
+          "explanationAz": "Məsələn, yatmaq çətindirsə: «Try drinking warm tea» (isti çay içməyi sına — təklif/təcrübə kimi!)."
+        },
+        {
+          "id": "u30-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_regret_doing", "lex_mean_doing"],
+          "wordEn": "regret doing / mean doing",
+          "audioText": "regret doing, mean doing",
+          "icon": "alert",
+          "phoneticHintAz": "«ri-QRET DU:-inq» (etdiyinə peşman olmaq) | «mi:n DU:-inq» (nəticədə tələb etmək)",
+          "promptAz": "«regret doing» və «mean doing» nə deməkdir?",
+          "options": [
+            "etdiyinə peşman olmaq və nəticədə (buna görə) tələb etmək",
+            "niyyətində olmaq və təəssüflə xəbər vermək",
+            "yeni işə başlamaq və plan qurmaq",
+            "gələcəyi təxmin etmək"
+          ],
+          "correctAnswer": "etdiyinə peşman olmaq və nəticədə (buna görə) tələb etmək",
+          "explanationAz": "«regret doing» = keçmiş hərəkətə peşmanlıq; «mean doing» = bir qərarın təbii nəticəsi."
+        },
+        {
+          "id": "u30-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_balance", "lex_priority"],
+          "wordEn": "balance / priority",
+          "audioText": "balance, priority",
+          "icon": "scale",
+          "phoneticHintAz": "«BƏ-lıns» (balans / tarazlıq) | «pray-O-rı-ti» (prioritet / əsas iş)",
+          "promptAz": "«balance» və «priority» sözlərinin mənası nədir?",
+          "options": [
+            "balans (tarazlıq) və prioritet (ən vacib iş)",
+            "təzyiq və tükənmişlik",
+            "həyəcan və düşüncə tərzi",
+            "icazə və qadağa"
+          ],
+          "correctAnswer": "balans (tarazlıq) və prioritet (ən vacib iş)",
+          "explanationAz": "«work-life balance» — iş-həyat balansı; «priority» — birinci növbədə görülməli vacib iş."
+        },
+        {
+          "id": "u30-l1-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_flexible"],
+          "wordEn": "flexible",
+          "audioText": "flexible",
+          "icon": "compass",
+          "phoneticHintAz": "«FLEK-sı-bıl» — vurğu birinci hecadadır",
+          "promptAz": "«flexible» sifəti nə deməkdir?",
+          "options": [
+            "çevik / dəyişkən (şəraitə uyğunlaşan)",
+            "bərk / sabit",
+            "yüklənmiş / yorğun",
+            "sərt / ciddi"
+          ],
+          "correctAnswer": "çevik / dəyişkən (şəraitə uyğunlaşan)",
+          "explanationAz": "«flexible hours» = çevik iş saatları; «flexible plan» = dəyişikliyə açıq plan."
+        },
+        {
+          "id": "u30-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_stop_doing", "lex_work", "lex_late", "lex_night", "lex_protect", "lex_my", "lex_balance"],
+          "promptAz": "«dayandırmaq / tərgitmək» mənasında düzgün formanı seçin:",
+          "translationAz": "Mən balansımı qorumaq üçün gecə gec işləməyi dayandırdım.",
+          "sentenceBefore": "I stopped",
+          "sentenceAfter": "late at night to protect my balance.",
+          "audioText": "I stopped working late at night to protect my balance.",
+          "options": ["working", "to work", "work"],
+          "correctAnswer": "working",
+          "explanationAz": "Bir işi tərgitmək üçün «stop + -ing» («stopped working») işlənir!"
+        },
+        {
+          "id": "u30-l1-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_remember_doing", "lex_this", "lex_priority", "lex_yesterday"],
+          "promptAz": "Keçmiş xatirə bildirmək üçün düzgün formanı seçin:",
+          "translationAz": "Dünən bu prioriteti müəyyən etdiyimi aydın xatırlayıram.",
+          "sentenceBefore": "I clearly remember",
+          "sentenceAfter": "this priority yesterday.",
+          "audioText": "I clearly remember setting this priority yesterday.",
+          "options": ["setting", "to set", "set"],
+          "correctAnswer": "setting",
+          "explanationAz": "Keçmişdə («yesterday») edilmiş hərəkəti xatırlayanda «remember + -ing» («remember setting») işlənir!"
+        },
+        {
+          "id": "u30-l1-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_try_doing", "lex_make", "lex_a", "lex_flexible", "lex_plan", "lex_for", "lex_your", "lex_priority"],
+          "prompt": "Prioritetin üçün çevik plan qurmağı sına.",
+          "audioText": "Try making a flexible plan for your priority.",
+          "correctSentence": "Try making a flexible plan for your priority",
+          "tiles": ["Try", "making", "a", "flexible", "plan", "for", "your", "priority", "make", "balance"],
+          "explanationAz": "Həll yolu təklif edərkən «Try + -ing» («Try making») işlənir!"
+        },
+        {
+          "id": "u30-l1-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_regret_doing", "lex_work", "lex_late", "lex_yesterday"],
+          "prompt": "Mən dünən gec işlədiyimə peşmanam.",
+          "audioText": "I regret working late yesterday.",
+          "correctSentence": "I regret working late yesterday",
+          "tiles": ["I", "regret", "working", "late", "yesterday", "to", "work", "remember"],
+          "explanationAz": "Keçmişdə etdiyinə peşman olmaq: «regret + -ing» («regret working»)."
+        },
+        {
+          "id": "u30-l1-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_take", "lex_a", "lex_flexible", "lex_job", "lex_mean_doing", "lex_work", "lex_from", "lex_home"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Taking a flexible job sometimes means working from home.",
+          "meaningAz": "Çevik işə girmək bəzən evdən işləmək deməkdir.",
+          "correctSentence": "Taking a flexible job sometimes means working from home",
+          "tiles": ["Taking", "a", "flexible", "job", "sometimes", "means", "working", "from", "home", "work", "regrets"],
+          "explanationAz": "«means working» — nəticə bildirir («buna gətirib çıxarır»)."
+        },
+        {
+          "id": "u30-l1-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_remember_doing", "lex_stop_doing", "lex_regret_doing", "lex_mean_doing", "lex_balance"],
+          "promptAz": "Məna dəyişdirən qəlibləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "etdiyini xatırlamaq", "en": "remember doing", "audioText": "remember doing", "lexemeId": "lex_remember_doing" },
+            { "id": "p2", "az": "etməyi dayandırmaq", "en": "stop doing", "audioText": "stop doing", "lexemeId": "lex_stop_doing" },
+            { "id": "p3", "az": "etdiyinə peşman olmaq", "en": "regret doing", "audioText": "regret doing", "lexemeId": "lex_regret_doing" },
+            { "id": "p4", "az": "nəticədə demək olmaq", "en": "mean doing", "audioText": "mean doing", "lexemeId": "lex_mean_doing" },
+            { "id": "p5", "az": "balans / tarazlıq", "en": "balance", "audioText": "balance", "lexemeId": "lex_balance" }
+          ],
+          "explanationAz": "Əla! «-ing» qəliblərinin məna incəliklərini tam mənimsədiniz."
+        },
+        {
+          "id": "u30-l1-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_must", "lex_stop_doing", "lex_work", "lex_at", "lex_night", "lex_our", "lex_balance"],
+          "prompt": "Balansımızı qorumaq üçün gecə işləməyi dayandırmalıyıq.",
+          "audioText": "We must stop working at night to keep our balance.",
+          "correctAnswer": "We must stop working at night to keep our balance",
+          "acceptedAnswers": [
+            "We should stop working at night to keep our balance",
+            "We must stop working at night to protect our balance",
+            "We should stop working at night to protect our balance"
+          ],
+          "explanationAz": "«stop working» = işləməyi tərgitmək / dayandırmaq."
+        }
+      ]
+    },
+    {
+      "id": "30-2",
+      "unitId": "unit-30",
+      "order": 2,
+      "titleAz": "Tamamlıq + «to V» Fel Qəlibləri",
+      "titleEn": "encourage, persuade, force, allow, forbid, enable",
+      "subtitleAz": "«encourage, persuade, force, allow, forbid, enable, motivate, productivity»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u30-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_encourage", "lex_motivate"],
+          "wordEn": "encourage / motivate",
+          "audioText": "encourage, motivate",
+          "icon": "sparkles",
+          "phoneticHintAz": "«in-KA-ric» (təşviq etmək) | «MO-ti-veyt» (həvəsləndirmək)",
+          "promptAz": "«encourage» və «motivate» fellərinin mənası nədir?",
+          "options": [
+            "təşviq etmək və həvəsləndirmək (motivasiya etmək)",
+            "qadağan etmək və məcbur etmək",
+            "dayandırmaq və unutmaq",
+            "təsvir etmək və müqayisə etmək"
+          ],
+          "correctAnswer": "təşviq etmək və həvəsləndirmək (motivasiya etmək)",
+          "explanationAz": "Hər iki fel «sb + to V» qəlibi ilə işlənə bilir: «encourage/motivate us to grow»."
+        },
+        {
+          "id": "u30-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_persuade"],
+          "wordEn": "persuade",
+          "audioText": "persuade",
+          "icon": "message",
+          "phoneticHintAz": "«pır-SWEYD» — vurğu ikinci hecadadır",
+          "promptAz": "«persuade» feli nə deməkdir?",
+          "options": [
+            "inandırmaq / razı salmaq",
+            "məcbur etmək",
+            "qadağan etmək",
+            "icazə vermək"
+          ],
+          "correctAnswer": "inandırmaq / razı salmaq",
+          "explanationAz": "«persuade someone to do» = kimisə arqumentlə razı salmaq («She persuaded him to accept»)."
+        },
+        {
+          "id": "u30-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_force", "lex_forbid"],
+          "wordEn": "force / forbid",
+          "audioText": "force, forbid",
+          "icon": "shield",
+          "phoneticHintAz": "«fo:rs» (məcbur etmək) | «fır-BİD» (qadağan etmək)",
+          "promptAz": "«force» və «forbid» fellərinin mənası nədir?",
+          "options": [
+            "məcbur etmək və qadağan etmək",
+            "təşviq etmək və icazə vermək",
+            "sınamaq və xatırlamaq",
+            "bərpa etmək və qorumaq"
+          ],
+          "correctAnswer": "məcbur etmək və qadağan etmək",
+          "explanationAz": "«force sb to V» = məcbur etmək; «forbid sb to V» (keçmişi «forbade») = qadağan etmək."
+        },
+        {
+          "id": "u30-l2-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_allow", "lex_enable"],
+          "wordEn": "allow / enable",
+          "audioText": "allow, enable",
+          "icon": "key",
+          "phoneticHintAz": "«ı-LAU» (icazə vermək) | «i-NEY-bıl» (imkan vermək)",
+          "promptAz": "«allow» və «enable» felləri nə bildirir?",
+          "options": [
+            "icazə vermək və imkan vermək (mümkün etmək)",
+            "qadağan etmək və dayandırmaq",
+            "məcbur etmək və tənqid etmək",
+            "narahat olmaq və yorulmaq"
+          ],
+          "correctAnswer": "icazə vermək və imkan vermək (mümkün etmək)",
+          "explanationAz": "Hər ikisi ardınca «tamamlıq + to V» tələb edir: «allow us to rest», «enable us to succeed»."
+        },
+        {
+          "id": "u30-l2-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_productivity"],
+          "wordEn": "productivity",
+          "audioText": "productivity",
+          "icon": "activity",
+          "phoneticHintAz": "«pro-dık-Tİ-vı-ti» — vurğu «ti» hecasındadır",
+          "promptAz": "«productivity» ismi nə deməkdir?",
+          "options": [
+            "məhsuldarlıq",
+            "tükənmişlik",
+            "təzyiq",
+            "həyəcan"
+          ],
+          "correctAnswer": "məhsuldarlıq",
+          "explanationAz": "«productivity» — işin nəticəlilik və səmərəlilik dərəcəsi («improve productivity»)."
+        },
+        {
+          "id": "u30-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_flexible", "lex_allow", "lex_employee", "lex_improve", "lex_their", "lex_productivity"],
+          "promptAz": "«allow + tamamlıq + ...» qəlibini tamamlayın:",
+          "translationAz": "Çevik saatlar işçilərə məhsuldarlıqlarını artırmağa imkan verir.",
+          "sentenceBefore": "Flexible hours allow employees",
+          "sentenceAfter": "their productivity.",
+          "audioText": "Flexible hours allow employees to improve their productivity.",
+          "options": ["to improve", "improve", "improving"],
+          "correctAnswer": "to improve",
+          "explanationAz": "«allow someone TO do» — «to» hissəciyi mütləq lazımdır!"
+        },
+        {
+          "id": "u30-l2-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_manager", "lex_forbid", "lex_us", "lex_call", "lex_during", "lex_meeting"],
+          "promptAz": "«forbid + tamamlıq + ...» qəlibini tamamlayın:",
+          "translationAz": "Menecer iclas zamanı şəxsi zənglərə cavab verməyimizi qadağan etdi.",
+          "sentenceBefore": "The manager forbade us",
+          "sentenceAfter": "personal calls during the meeting.",
+          "audioText": "The manager forbade us to answer personal calls during the meeting.",
+          "options": ["to answer", "answer", "answering"],
+          "correctAnswer": "to answer",
+          "explanationAz": "«forbade» («forbid»in keçmiş zamanı) ardınca «tamamlıq + to V» alır: «forbade us to answer»."
+        },
+        {
+          "id": "u30-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_my", "lex_manager", "lex_encourage", "lex_me", "lex_to", "lex_learn", "lex_new", "lex_skill"],
+          "prompt": "Menecerim məni yeni bacarıqlar öyrənməyə təşviq edir.",
+          "audioText": "My manager encourages me to learn new skills.",
+          "correctSentence": "My manager encourages me to learn new skills",
+          "tiles": ["My", "manager", "encourages", "me", "to", "learn", "new", "skills", "forces", "forbids"],
+          "explanationAz": "«encourages me to learn» — «encourage + tamamlıq + to V» qəlibi!"
+        },
+        {
+          "id": "u30-l2-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_your", "lex_boss", "lex_shouldnt", "lex_force", "lex_you", "lex_to", "lex_work", "lex_late"],
+          "prompt": "Rəhbərin səni gec işləməyə məcbur etməməlidir.",
+          "audioText": "Your boss shouldn't force you to work late.",
+          "correctSentence": "Your boss shouldn't force you to work late",
+          "tiles": ["Your", "boss", "shouldn't", "force", "you", "to", "work", "late", "allow", "working"],
+          "explanationAz": "«force you to work» — «to» olmadan «force you work» səhvdir!"
+        },
+        {
+          "id": "u30-l2-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_goal", "lex_motivate", "lex_us", "lex_and", "lex_enable", "lex_employee", "lex_to", "lex_improve", "lex_productivity"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Clear goals motivate us and enable employees to improve productivity.",
+          "meaningAz": "Aydın hədəflər bizi həvəsləndirir və işçilərə məhsuldarlığı artırmağa imkan verir.",
+          "correctSentence": "Clear goals motivate us and enable employees to improve productivity",
+          "tiles": ["Clear", "goals", "motivate", "us", "and", "enable", "employees", "to", "improve", "productivity", "forbid", "force"],
+          "explanationAz": "«enable employees to improve productivity» — tam B2 iş üslubu!"
+        },
+        {
+          "id": "u30-l2-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_encourage", "lex_persuade", "lex_force", "lex_forbid", "lex_enable"],
+          "promptAz": "«Tamamlıq + to V» fellərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "təşviq etmək", "en": "encourage", "audioText": "encourage", "lexemeId": "lex_encourage" },
+            { "id": "p2", "az": "inandırmaq / razı salmaq", "en": "persuade", "audioText": "persuade", "lexemeId": "lex_persuade" },
+            { "id": "p3", "az": "məcbur etmək", "en": "force", "audioText": "force", "lexemeId": "lex_force" },
+            { "id": "p4", "az": "qadağan etmək", "en": "forbid", "audioText": "forbid", "lexemeId": "lex_forbid" },
+            { "id": "p5", "az": "imkan vermək", "en": "enable", "audioText": "enable", "lexemeId": "lex_enable" }
+          ],
+          "explanationAz": "Super! Bütün «sb + to V» fellərini əla öyrəndiniz."
+        },
+        {
+          "id": "u30-l2-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_persuade", "lex_her", "lex_colleague", "lex_to", "lex_accept", "lex_the", "lex_offer"],
+          "prompt": "Leyla həmkarını təklifi qəbul etməyə razı saldı.",
+          "contextHintAz": "«persuade + tamamlıq + to V» qəlibini işlədin",
+          "audioText": "Leyla persuaded her colleague to accept the offer.",
+          "correctAnswer": "Leyla persuaded her colleague to accept the offer",
+          "acceptedAnswers": [
+            "Leyla persuaded the colleague to accept the offer"
+          ],
+          "explanationAz": "«persuaded her colleague to accept» — «to» hissəciyini unutmayın!"
+        }
+      ]
+    },
+    {
+      "id": "30-3",
+      "unitId": "unit-30",
+      "order": 3,
+      "titleAz": "Səy, Diqqət və Vərdiş Qəlibləri",
+      "titleEn": "tend, struggle, manage to, afford to, pretend, concentrate, mindset",
+      "subtitleAz": "«tend, struggle, manage to, afford to, pretend, concentrate, mindset»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u30-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_tend", "lex_struggle"],
+          "wordEn": "tend / struggle",
+          "audioText": "tend, struggle",
+          "icon": "target",
+          "phoneticHintAz": "«tend» (meyilli olmaq) | «STRA-qıl» (çətinlik çəkmək)",
+          "promptAz": "«tend» və «struggle» fellərinin mənası nədir?",
+          "options": [
+            "meyilli olmaq və çətinlik çəkmək (mübarizə aparmaq)",
+            "qadağan etmək və icazə vermək",
+            "peşman olmaq və xatırlamaq",
+            "təşviq etmək və həvəsləndirmək"
+          ],
+          "correctAnswer": "meyilli olmaq və çətinlik çəkmək (mübarizə aparmaq)",
+          "explanationAz": "«tend to V» = adətən belə etməyə meyilli olmaq; «struggle to V / with» = çətinlik çəkmək."
+        },
+        {
+          "id": "u30-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_manage_to"],
+          "wordEn": "manage to",
+          "audioText": "manage to",
+          "icon": "trophy",
+          "phoneticHintAz": "«MƏ-nic tı» — çətin bir işi uğurla bacarmaq",
+          "promptAz": "«manage to» ifadəsi nə bildirir?",
+          "options": [
+            "çətinliklə də olsa bacarmaq (öhdəsindən gəlmək)",
+            "özünü kimi göstərmək",
+            "təslim olmaq",
+            "qadağan etmək"
+          ],
+          "correctAnswer": "çətinliklə də olsa bacarmaq (öhdəsindən gəlmək)",
+          "explanationAz": "«She managed to finish on time» = O, çətin olsa da vaxtında bitirməyi bacardı."
+        },
+        {
+          "id": "u30-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_afford_to"],
+          "wordEn": "afford to",
+          "audioText": "afford to",
+          "icon": "wallet",
+          "phoneticHintAz": "«ı-FO:RD tı» — pul və ya vaxt baxımından imkan tapmaq",
+          "promptAz": "«We cannot afford to lose more time» cümləsində «afford to» nə deməkdir?",
+          "options": [
+            "imkan tapmaq / gözə almaq",
+            "məcbur etmək",
+            "yalandan davranmaq",
+            "diqqəti cəmləmək"
+          ],
+          "correctAnswer": "imkan tapmaq / gözə almaq",
+          "explanationAz": "«afford to + fel» yalnız pul yox, vaxt və enerji baxımından da imkanlı olmağı bildirir."
+        },
+        {
+          "id": "u30-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_pretend", "lex_concentrate"],
+          "wordEn": "pretend / concentrate",
+          "audioText": "pretend, concentrate",
+          "icon": "search",
+          "phoneticHintAz": "«pri-TEND» (özünü kimi göstərmək) | «KAN-sın-treyt» (diqqət cəmləmək — «on» ilə!)",
+          "promptAz": "«pretend» və «concentrate» fellərinin mənası nədir?",
+          "options": [
+            "özünü kimi göstərmək və diqqətini cəmləmək",
+            "meyilli olmaq və bacarmaq",
+            "məcbur etmək və icazə vermək",
+            "xatırlamaq və dayandırmaq"
+          ],
+          "correctAnswer": "özünü kimi göstərmək və diqqətini cəmləmək",
+          "explanationAz": "«pretend to be calm» = özünü sakit kimi göstərmək; «concentrate on» = ...-a diqqətini cəmləmək."
+        },
+        {
+          "id": "u30-l3-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_mindset"],
+          "wordEn": "mindset",
+          "audioText": "mindset",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«MAYND-set» — vurğu birinci hecadadır",
+          "promptAz": "«mindset» ismi nə deməkdir?",
+          "options": [
+            "düşüncə tərzi / yanaşma",
+            "balans",
+            "məhsuldarlıq",
+            "prioritet"
+          ],
+          "correctAnswer": "düşüncə tərzi / yanaşma",
+          "explanationAz": "«mindset» — insanın çətinliklərə və işə baxış tərzi («a healthy mindset»)."
+        },
+        {
+          "id": "u30-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_turn_off", "lex_your", "lex_phone", "lex_can", "lex_concentrate", "lex_on", "lex_project"],
+          "promptAz": "«concentrate» felindən sonra gələn düzgün sözönünü seçin:",
+          "translationAz": "Telefonunu söndür ki, layihəyə diqqətini cəmləyə biləsən.",
+          "sentenceBefore": "Turn off your phone so you can concentrate",
+          "sentenceAfter": "the project.",
+          "audioText": "Turn off your phone so you can concentrate on the project.",
+          "options": ["on", "to", "at"],
+          "correctAnswer": "on",
+          "explanationAz": "İngilis dilində həmişə «concentrate ON something» deyilir!"
+        },
+        {
+          "id": "u30-l3-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_we", "lex_afford_to", "lex_more", "lex_time", "lex_on", "lex_small", "lex_issue"],
+          "promptAz": "«cannot afford» ifadəsindən sonra düzgün formanı seçin:",
+          "translationAz": "Biz xırda məsələlərə daha çox vaxt itirməyi gözə ala bilmərik.",
+          "sentenceBefore": "We cannot afford",
+          "sentenceAfter": "more time on small issues.",
+          "audioText": "We cannot afford to waste more time on small issues.",
+          "options": ["to waste", "wasting", "waste"],
+          "correctAnswer": "to waste",
+          "explanationAz": "«afford» felindən sonra hər zaman «to + fel» gəlir: «cannot afford to waste»!"
+        },
+        {
+          "id": "u30-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_struggle", "lex_at", "lex_work", "lex_but", "lex_manage_to", "lex_finish", "lex_on", "lex_time"],
+          "prompt": "O (qadın) işdə çətinlik çəkdi, amma vaxtında bitirməyi bacardı.",
+          "contextHintAz": "Qadın haqqında («she»)",
+          "audioText": "She struggled at work, but managed to finish on time.",
+          "correctSentence": "She struggled at work but managed to finish on time",
+          "tiles": ["She", "struggled", "at", "work", "but", "managed", "to", "finish", "on", "time", "pretended", "tended"],
+          "explanationAz": "«managed to finish» — çətinliklə də olsa konkret nəticəyə nail olmaq!"
+        },
+        {
+          "id": "u30-l3-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_people", "lex_tend", "lex_to", "lex_pretend", "lex_when", "lex_they", "lex_are", "lex_tired"],
+          "prompt": "İnsanlar yorğun olanda özlərini sakit kimi göstərməyə meyillidirlər.",
+          "audioText": "People tend to pretend to be calm when they are tired.",
+          "correctSentence": "People tend to pretend to be calm when they are tired",
+          "tiles": ["People", "tend", "to", "pretend", "to", "be", "calm", "when", "they", "are", "tired", "manage", "afford"],
+          "explanationAz": "Həm «tend TO», həm də «pretend TO» ardınca infinitiv («to + fel») tələb edir!"
+        },
+        {
+          "id": "u30-l3-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_with", "lex_a", "lex_healthy", "lex_mindset", "lex_i", "lex_can", "lex_concentrate", "lex_on", "lex_my", "lex_priority"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "With a healthy mindset, I can concentrate on my main priority.",
+          "meaningAz": "Sağlam düşüncə tərzi ilə əsas prioritetimə diqqət cəmləyə bilirəm.",
+          "correctSentence": "With a healthy mindset I can concentrate on my main priority",
+          "tiles": ["With", "a", "healthy", "mindset", "I", "can", "concentrate", "on", "my", "main", "priority", "balance", "to"],
+          "explanationAz": "«concentrate on my main priority» — «on» sözönünü heç vaxt unutmayın!"
+        },
+        {
+          "id": "u30-l3-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_tend", "lex_struggle", "lex_manage_to", "lex_pretend", "lex_mindset"],
+          "promptAz": "Səy və vərdiş sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "meyilli olmaq", "en": "tend", "audioText": "tend", "lexemeId": "lex_tend" },
+            { "id": "p2", "az": "çətinlik çəkmək", "en": "struggle", "audioText": "struggle", "lexemeId": "lex_struggle" },
+            { "id": "p3", "az": "bacarmaq (çətinliklə)", "en": "manage to", "audioText": "manage to", "lexemeId": "lex_manage_to" },
+            { "id": "p4", "az": "özünü kimi göstərmək", "en": "pretend", "audioText": "pretend", "lexemeId": "lex_pretend" },
+            { "id": "p5", "az": "düşüncə tərzi", "en": "mindset", "audioText": "mindset", "lexemeId": "lex_mindset" }
+          ],
+          "explanationAz": "Əla! «to V» səy qəliblərini və «mindset» sözünü mənimsədiniz."
+        },
+        {
+          "id": "u30-l3-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_afford_to", "lex_lose", "lex_more", "lex_time", "lex_must", "lex_concentrate", "lex_on", "lex_work"],
+          "prompt": "Biz daha çox vaxt itirməyi gözə ala bilmərik; işə diqqət cəmləməliyik.",
+          "audioText": "We cannot afford to lose more time; we must concentrate on work.",
+          "correctAnswer": "We cannot afford to lose more time; we must concentrate on work",
+          "acceptedAnswers": [
+            "We cannot afford to waste more time; we must concentrate on work",
+            "We cannot afford to lose more time; we must concentrate on our work",
+            "We cannot afford to waste more time; we must concentrate on our work"
+          ],
+          "explanationAz": "«cannot afford to lose/waste» və «concentrate on» — hər iki qəlibi mükəmməl işlətdiniz!"
+        }
+      ]
+    },
+    {
+      "id": "30-4",
+      "unitId": "unit-30",
+      "order": 4,
+      "titleAz": "Stres, Tükənmişlik və Dözümlülük",
+      "titleEn": "overcome, cope, anxiety, burnout, pressure, resilient, overwhelmed",
+      "subtitleAz": "«overcome, cope, anxiety, burnout, pressure, resilient, overwhelmed»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u30-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_overcome", "lex_cope"],
+          "wordEn": "overcome / cope",
+          "audioText": "overcome, cope",
+          "icon": "shield",
+          "phoneticHintAz": "«o-vır-KAM» (qalib gəlmək) | «koup» (öhdəsindən gəlmək — «with» ilə!)",
+          "promptAz": "«overcome» və «cope» felləri arasındakı qrammatik fərq nədir?",
+          "options": [
+            "İkisi də öhdəsindən gəlməkdir: «overcome» birbaşa, «cope» isə «with» ilə işlənir",
+            "«cope» həmişə keçmişdə işlənir",
+            "«overcome» «təslim olmaq» deməkdir",
+            "İkisi də «icazə vermək» deməkdir"
+          ],
+          "correctAnswer": "İkisi də öhdəsindən gəlməkdir: «overcome» birbaşa, «cope» isə «with» ilə işlənir",
+          "explanationAz": "«overcome anxiety» («with»siz!), amma «cope WITH pressure» (mütləq «with» ilə!)."
+        },
+        {
+          "id": "u30-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_anxiety", "lex_burnout"],
+          "wordEn": "anxiety / burnout",
+          "audioText": "anxiety, burnout",
+          "icon": "battery_low",
+          "phoneticHintAz": "«ənq-ZAY-ı-ti» (narahatlıq / həyəcan) | «BÖ:RN-aut» (tükənmişlik)",
+          "promptAz": "«anxiety» və «burnout» isimlərinin mənası nədir?",
+          "options": [
+            "həyəcan (narahatlıq) və tükənmişlik",
+            "balans və məhsuldarlıq",
+            "prioritet və düşüncə tərzi",
+            "icazə və motivasiya"
+          ],
+          "correctAnswer": "həyəcan (narahatlıq) və tükənmişlik",
+          "explanationAz": "«anxiety» — uzunmüddətli narahatlıq/təşviş; «burnout» — həddindən artıq iş stresindən tükənmə."
+        },
+        {
+          "id": "u30-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_pressure"],
+          "wordEn": "pressure",
+          "audioText": "pressure",
+          "icon": "flame",
+          "phoneticHintAz": "«PRE-şır» — vurğu birinci hecadadır",
+          "promptAz": "«pressure» ismi nə deməkdir?",
+          "options": [
+            "təzyiq / gərginlik",
+            "dözümlülük",
+            "səmərəlilik",
+            "sakitlik"
+          ],
+          "correctAnswer": "təzyiq / gərginlik",
+          "explanationAz": "«under pressure» = «təzyiq altında»; «heavy pressure» = «ağır təzyiq»."
+        },
+        {
+          "id": "u30-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_resilient"],
+          "wordEn": "resilient",
+          "audioText": "resilient",
+          "icon": "award",
+          "phoneticHintAz": "«ri-ZİL-yınt» — vurğu ikinci hecadadır",
+          "promptAz": "«resilient» sifəti nə bildirir?",
+          "options": [
+            "dözümlü / çətinlikdən tez toparlanan",
+            "yüklənmiş / ümidsiz",
+            "tələsik / əsəbi",
+            "diqqətsiz"
+          ],
+          "correctAnswer": "dözümlü / çətinlikdən tez toparlanan",
+          "explanationAz": "«resilient» — stres və uğursuzluqdan sonra əyilməyib tez bərpa olan insan və ya yanaşma."
+        },
+        {
+          "id": "u30-l4-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_overwhelmed"],
+          "wordEn": "overwhelmed",
+          "audioText": "overwhelmed",
+          "icon": "frown",
+          "phoneticHintAz": "«o-vır-WELMD» — «h» səssizdir, oxunmur!",
+          "promptAz": "«overwhelmed» sifəti nə deməkdir?",
+          "options": [
+            "həddindən artıq yüklənmiş / əzilmiş",
+            "çevik / rahat",
+            "dözümlü / güclü",
+            "həvəsli / sakit"
+          ],
+          "correctAnswer": "həddindən artıq yüklənmiş / əzilmiş",
+          "explanationAz": "İş və ya duyğu yükü həddindən artıq olanda «I feel overwhelmed» deyilir."
+        },
+        {
+          "id": "u30-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_resilient", "lex_people", "lex_know", "lex_cope", "lex_heavy", "lex_pressure"],
+          "promptAz": "«cope» felindən sonra gələn düzgün sözönünü seçin:",
+          "translationAz": "Dözümlü insanlar ağır təzyiqin öhdəsindən necə gəlməyi bilirlər.",
+          "sentenceBefore": "Resilient people know how to cope",
+          "sentenceAfter": "heavy pressure.",
+          "audioText": "Resilient people know how to cope with heavy pressure.",
+          "options": ["with", "on", "to"],
+          "correctAnswer": "with",
+          "explanationAz": "«cope WITH something» — sabit birləşmədir!"
+        },
+        {
+          "id": "u30-l4-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_when", "lex_deadline", "lex_are", "lex_too", "lex_employee", "lex_feel", "lex_overwhelmed"],
+          "promptAz": "Məntiqi sifəti seçin:",
+          "translationAz": "Son tarixlər çox yaxın olanda işçilər çox vaxt özlərini yüklənmiş hiss edirlər.",
+          "sentenceBefore": "When deadlines are too close, employees often feel",
+          "sentenceAfter": ".",
+          "audioText": "When deadlines are too close, employees often feel overwhelmed.",
+          "options": ["overwhelmed", "resilient", "flexible"],
+          "correctAnswer": "overwhelmed",
+          "explanationAz": "Çoxlu tapşırıq və yaxın son tarixlər insanı «overwhelmed» (yüklənmiş) hiss etdirir."
+        },
+        {
+          "id": "u30-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_a", "lex_resilient", "lex_mindset", "lex_help", "lex_us", "lex_overcome", "lex_anxiety"],
+          "prompt": "Dözümlü düşüncə tərzi bizə həyəcanın öhdəsindən gəlməyə kömək edir.",
+          "audioText": "A resilient mindset helps us overcome anxiety.",
+          "correctSentence": "A resilient mindset helps us overcome anxiety",
+          "tiles": ["A", "resilient", "mindset", "helps", "us", "overcome", "anxiety", "cope", "burnout"],
+          "explanationAz": "«overcome» «with»siz işlənir: «overcome anxiety»."
+        },
+        {
+          "id": "u30-l4-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_too", "lex_much", "lex_pressure", "lex_cause", "lex_burnout", "lex_at", "lex_work"],
+          "prompt": "Həddindən artıq təzyiq çox vaxt işdə tükənmişliyə səbəb olur.",
+          "audioText": "Too much pressure often causes burnout at work.",
+          "correctSentence": "Too much pressure often causes burnout at work",
+          "tiles": ["Too", "much", "pressure", "often", "causes", "burnout", "at", "work", "anxiety", "balance"],
+          "explanationAz": "«pressure» sayılmayan isim olduğu üçün «too much pressure» işlənir."
+        },
+        {
+          "id": "u30-l4-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_take", "lex_rest", "lex_help", "lex_us", "lex_cope", "lex_with", "lex_pressure", "lex_and", "lex_reduce", "lex_burnout"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Taking short breaks helps us cope with pressure and reduce burnout.",
+          "meaningAz": "Qısa fasilələr etmək bizə təzyiqin öhdəsindən gəlməyə və tükənmişliyi azaltmağa kömək edir.",
+          "correctSentence": "Taking short breaks helps us cope with pressure and reduce burnout",
+          "tiles": ["Taking", "short", "breaks", "helps", "us", "cope", "with", "pressure", "and", "reduce", "burnout", "overcome", "anxiety"],
+          "explanationAz": "«cope with pressure and reduce burnout» — iş psixologiyasının əsas düsturu!"
+        },
+        {
+          "id": "u30-l4-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_overcome", "lex_cope", "lex_anxiety", "lex_burnout", "lex_resilient"],
+          "promptAz": "Stres və dözümlülük sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "qalib gəlmək (birbaşa)", "en": "overcome", "audioText": "overcome", "lexemeId": "lex_overcome" },
+            { "id": "p2", "az": "öhdəsindən gəlmək (+ with)", "en": "cope", "audioText": "cope", "lexemeId": "lex_cope" },
+            { "id": "p3", "az": "həyəcan / narahatlıq", "en": "anxiety", "audioText": "anxiety", "lexemeId": "lex_anxiety" },
+            { "id": "p4", "az": "tükənmişlik", "en": "burnout", "audioText": "burnout", "lexemeId": "lex_burnout" },
+            { "id": "p5", "az": "dözümlü", "en": "resilient", "audioText": "resilient", "lexemeId": "lex_resilient" }
+          ],
+          "explanationAz": "Super! İş psixologiyasının əsas lüğətini tam mənimsədiniz."
+        },
+        {
+          "id": "u30-l4-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_feel", "lex_overwhelmed", "lex_overcome", "lex_his", "lex_anxiety"],
+          "prompt": "Özünü yüklənmiş hiss edən Murad həyəcanına qalib gəldi.",
+          "contextHintAz": "Murad haqqında («overcame his anxiety»)",
+          "audioText": "Feeling overwhelmed, Murad overcame his anxiety.",
+          "correctAnswer": "Feeling overwhelmed, Murad overcame his anxiety",
+          "acceptedAnswers": [
+            "Murad felt overwhelmed, but he overcame his anxiety",
+            "Murad felt overwhelmed but overcame his anxiety"
+          ],
+          "explanationAz": "«overcome» felinin keçmiş zamanı «overcame»dir!"
+        }
+      ]
+    },
+    {
+      "id": "30-5",
+      "unitId": "unit-30",
+      "order": 5,
+      "titleAz": "Bölmə 30 Təkrarı: Fel Qəlibləri və İş Psixologiyası",
+      "titleEn": "Unit 30 Review: Verb Patterns & Work Psychology",
+      "subtitleAz": "Məna dəyişdirən «-ing/to V» qəlibləri, tamamlıq + «to V» felləri və bütün 30 yeni iş psixologiyası sözü!",
+      "xpReward": 30,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u30-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_if", "lex_you", "lex_feel", "lex_burnout", "lex_try_doing", "lex_sleep", "lex_early", "lex_evening"],
+          "promptAz": "Təklif / üsul kimi sınamaq mənasında düzgün formanı seçin:",
+          "translationAz": "Tükənmişlik hiss edirsənsə, hər axşam daha tez yatmağı sına.",
+          "sentenceBefore": "If you feel burnout, try",
+          "sentenceAfter": "earlier every evening.",
+          "audioText": "If you feel burnout, try sleeping earlier every evening.",
+          "options": ["sleeping", "to sleep", "sleep"],
+          "correctAnswer": "sleeping",
+          "explanationAz": "Problemin həlli üçün yeni üsul sınayarkən «try + -ing» («try sleeping») işlənir!"
+        },
+        {
+          "id": "u30-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_my", "lex_colleague", "lex_persuade", "lex_me", "lex_take", "lex_a", "lex_rest"],
+          "promptAz": "«persuade + tamamlıq + ...» qəlibini tamamlayın:",
+          "translationAz": "Həmkarım məni qısa fasilə götürməyə razı saldı.",
+          "sentenceBefore": "My colleague persuaded me",
+          "sentenceAfter": "a short rest.",
+          "audioText": "My colleague persuaded me to take a short rest.",
+          "options": ["to take", "taking", "take"],
+          "correctAnswer": "to take",
+          "explanationAz": "«persuade sb TO do» — infinitiv «to» mütləq işlənməlidir!"
+        },
+        {
+          "id": "u30-l5-e03",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_accept", "lex_this", "lex_job", "lex_mean_doing", "lex_work", "lex_heavy", "lex_pressure"],
+          "promptAz": "Qərarın təbii nəticəsini bildirmək üçün düzgün formanı seçin:",
+          "translationAz": "Bu işi qəbul etmək ağır təzyiq altında işləmək deməkdir.",
+          "sentenceBefore": "Accepting this job means",
+          "sentenceAfter": "under heavy pressure.",
+          "audioText": "Accepting this job means working under heavy pressure.",
+          "options": ["working", "to work", "work"],
+          "correctAnswer": "working",
+          "explanationAz": "«mean + -ing» = «nəticədə ... demək olmaq»."
+        },
+        {
+          "id": "u30-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_flexible", "lex_enable", "lex_us", "lex_to", "lex_healthy", "lex_balance"],
+          "prompt": "Çevik saatlar bizə sağlam balansı qorumağa imkan verir.",
+          "audioText": "Flexible hours enable us to keep a healthy balance.",
+          "correctSentence": "Flexible hours enable us to keep a healthy balance",
+          "tiles": ["Flexible", "hours", "enable", "us", "to", "keep", "a", "healthy", "balance", "forbid", "force"],
+          "explanationAz": "«enable us to keep» — «enable + tamamlıq + to V» qəlibinin klassik nümunəsi!"
+        },
+        {
+          "id": "u30-l5-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_rule", "lex_forbid", "lex_manager", "lex_to", "lex_force", "lex_employee", "lex_work", "lex_late"],
+          "prompt": "Qayda menecerlərə işçiləri gec işləməyə məcbur etməyi qadağan edir.",
+          "audioText": "The rule forbids managers to force employees to work late.",
+          "correctSentence": "The rule forbids managers to force employees to work late",
+          "tiles": ["The", "rule", "forbids", "managers", "to", "force", "employees", "to", "work", "late", "allows", "encourages"],
+          "explanationAz": "Həm «forbid sb to V», həm də «force sb to V» ardınca «to» tələb edir!"
+        },
+        {
+          "id": "u30-l5-e06",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_she", "lex_remember_doing", "lex_laptop", "lex_before", "lex_leave", "lex_office"],
+          "prompt": "She remembered closing the laptop before she left the office.",
+          "audioText": "She remembered closing the laptop before she left the office.",
+          "correctSentence": "O ofisdən çıxmazdan əvvəl noutbuku bağladığını xatırladı",
+          "tiles": ["O", "ofisdən", "çıxmazdan", "əvvəl", "noutbuku", "bağladığını", "xatırladı", "bağlamağı", "unutdu"],
+          "explanationAz": "«remembered closing» = «bağladığını xatırladı» (artıq baş vermiş keçmiş xatirə!)."
+        },
+        {
+          "id": "u30-l5-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_my", "lex_manager", "lex_encourage", "lex_me", "lex_to", "lex_concentrate", "lex_on", "lex_one", "lex_priority", "lex_at", "lex_time"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "My manager encourages me to concentrate on one clear priority at a time.",
+          "meaningAz": "Menecerim məni eyni vaxtda bir aydın prioritetə diqqət cəmləməyə təşviq edir.",
+          "correctSentence": "My manager encourages me to concentrate on one clear priority at a time",
+          "tiles": ["My", "manager", "encourages", "me", "to", "concentrate", "on", "one", "clear", "priority", "at", "a", "time", "forces", "to"],
+          "explanationAz": "«encourages me to concentrate on» — iki vacib qəlib birlikdə!"
+        },
+        {
+          "id": "u30-l5-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_although", "lex_we", "lex_struggle", "lex_with", "lex_anxiety", "lex_manage_to", "lex_overcome", "lex_burnout", "lex_together"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Although we struggled with anxiety, we managed to overcome burnout together.",
+          "meaningAz": "Həyəcanla mübarizə aparsaq da, birlikdə tükənmişliyə qalib gəlməyi bacardıq.",
+          "correctSentence": "Although we struggled with anxiety we managed to overcome burnout together",
+          "tiles": ["Although", "we", "struggled", "with", "anxiety", "we", "managed", "to", "overcome", "burnout", "together", "cope", "pretended"],
+          "explanationAz": "«struggled with anxiety» və «managed to overcome burnout»!"
+        },
+        {
+          "id": "u30-l5-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_regret_doing", "lex_afford_to", "lex_pretend", "lex_overwhelmed", "lex_productivity"],
+          "promptAz": "Bölmə 30-un əsas sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "etdiyinə peşman olmaq", "en": "regret doing", "audioText": "regret doing", "lexemeId": "lex_regret_doing" },
+            { "id": "p2", "az": "imkan tapmaq", "en": "afford to", "audioText": "afford to", "lexemeId": "lex_afford_to" },
+            { "id": "p3", "az": "özünü kimi göstərmək", "en": "pretend", "audioText": "pretend", "lexemeId": "lex_pretend" },
+            { "id": "p4", "az": "yüklənmiş / əzilmiş", "en": "overwhelmed", "audioText": "overwhelmed", "lexemeId": "lex_overwhelmed" },
+            { "id": "p5", "az": "məhsuldarlıq", "en": "productivity", "audioText": "productivity", "lexemeId": "lex_productivity" }
+          ],
+          "explanationAz": "Əla! Bölmə 30 lüğətini tam təkrarladınız."
+        },
+        {
+          "id": "u30-l5-e10",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_work", "lex_pressure", "lex_can", "lex_cause", "lex_burnout", "lex_so", "lex_we", "lex_must", "lex_stay", "lex_resilient"],
+          "prompt": "Working under high pressure can cause burnout, so we must stay resilient.",
+          "audioText": "Working under high pressure can cause burnout, so we must stay resilient.",
+          "correctAnswer": "Yüksək təzyiq altında işləmək tükənmişliyə səbəb ola bilər ona görə də dözümlü qalmalıyıq",
+          "acceptedAnswers": [
+            "Yüksək təzyiq altında işləmək tükənmişliyə səbəb ola bilər buna görə də dözümlü qalmalıyıq",
+            "Gərgin təzyiq altında işləmək tükənmişliyə səbəb ola bilər ona görə də dözümlü qalmalıyıq"
+          ],
+          "explanationAz": "«under high pressure» = «yüksək təzyiq altında»; «stay resilient» = «dözümlü qalmaq»."
+        },
+        {
+          "id": "u30-l5-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_stop_doing", "lex_work", "lex_late", "lex_and", "lex_it", "lex_improve", "lex_my", "lex_productivity"],
+          "prompt": "Mən gec işləməyi dayandırdım və bu, məhsuldarlığımı artırdı.",
+          "audioText": "I stopped working late, and it improved my productivity.",
+          "correctAnswer": "I stopped working late, and it improved my productivity",
+          "acceptedAnswers": [
+            "I stopped working late and this improved my productivity"
+          ],
+          "explanationAz": "«stopped working» («-ing») + «improved my productivity»!"
+        },
+        {
+          "id": "u30-l5-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_a", "lex_flexible", "lex_mindset", "lex_enable", "lex_us", "lex_to", "lex_cope", "lex_with", "lex_pressure", "lex_and", "lex_balance"],
+          "prompt": "Çevik düşüncə tərzi bizə təzyiqin öhdəsindən gəlməyə və balansı qorumağa imkan verir.",
+          "audioText": "A flexible mindset enables us to cope with pressure and keep balance.",
+          "correctAnswer": "A flexible mindset enables us to cope with pressure and keep balance",
+          "acceptedAnswers": [
+            "A flexible mindset enables us to cope with pressure and keep our balance",
+            "A flexible mindset allows us to cope with pressure and keep balance",
+            "A flexible mindset allows us to cope with pressure and keep our balance"
+          ],
+          "explanationAz": "Təbriklər! Bölmə 30-un mürəkkəb fel qəliblərini və iş psixologiyası lüğətini uğurla tamamladınız!"
+        }
+      ]
+    }
+  ]
+}

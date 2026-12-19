@@ -179,6 +179,23 @@ const idbStorage: StateStorage = {
   },
 };
 
+export function computePromotedUnlockedUnit(
+  unlockedUnit: number,
+  completedLessons: Record<string, unknown>
+): number {
+  let best = Math.min(MAX_UNIT_NUMBER, Math.max(1, unlockedUnit));
+  for (const lessonId of Object.keys(completedLessons)) {
+    const match = /^(\d+)-5$/.exec(lessonId);
+    if (match) {
+      const candidateNext = Math.min(MAX_UNIT_NUMBER, Number(match[1]) + 1);
+      if (candidateNext > best) {
+        best = candidateNext;
+      }
+    }
+  }
+  return best;
+}
+
 export const INITIAL_SNAPSHOT: LearnerSnapshot = {
   hasCompletedOnboarding: false,
   placementRewardClaimed: false,
@@ -211,10 +228,18 @@ export const useLearnerStore = create<LearnerStore>()(
       reconcileStreakForDate: (todayKey = getLocalDateKey()) =>
         setState((state) => {
           const live = computeLiveStreak(state, todayKey);
+          const promotedUnit = computePromotedUnlockedUnit(
+            state.unlockedUnit,
+            state.completedLessons
+          );
+          const updates: Partial<LearnerSnapshot> = {};
           if (live !== state.currentStreak) {
-            return { currentStreak: live };
+            updates.currentStreak = live;
           }
-          return {};
+          if (promotedUnit !== state.unlockedUnit) {
+            updates.unlockedUnit = promotedUnit;
+          }
+          return Object.keys(updates).length > 0 ? updates : {};
         }),
 
       completeOnboarding: ({ dailyGoalMinutes, unlockedUnit }) =>
@@ -420,10 +445,18 @@ export const useLearnerStore = create<LearnerStore>()(
       },
 
       applyMergedSnapshot: (merged) =>
-        setState((state) => ({
-          ...state,
-          ...merged,
-        })),
+        setState((state) => {
+          const nextCompleted = merged.completedLessons ?? state.completedLessons;
+          const nextUnlocked = merged.unlockedUnit ?? state.unlockedUnit;
+          return {
+            ...state,
+            ...merged,
+            unlockedUnit: computePromotedUnlockedUnit(
+              nextUnlocked,
+              nextCompleted
+            ),
+          };
+        }),
 
       resetGuestProgress: () =>
         setState({

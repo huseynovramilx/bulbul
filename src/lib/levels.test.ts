@@ -33,11 +33,14 @@ describe("English Level & Smooth Rollover Engine (levels.ts)", () => {
     expect(ielts.titleAz).toBe("IELTS 1.0 / 9.0");
   });
 
-  it("reaches A1 · 90% at 36/40 A1 lessons, rolls into A2 · 0% (IELTS 3.0), advances through A2 · 50% (IELTS 3.5), and rolls into B1 · 0% (IELTS 4.0)", () => {
+  it("reaches A1 · 90% at 36/40, rolls into A2 · 0% (IELTS 3.0), advances through B1 · 50% (IELTS 4.5), and rolls into B2 · 0% (IELTS 5.5)", () => {
     const a1Lessons = UNITS.filter((u) => u.cefrLevel === "A1").flatMap(
       (u) => u.lessons
     );
     const a2Lessons = UNITS.filter((u) => u.cefrLevel === "A2").flatMap(
+      (u) => u.lessons
+    );
+    const b1Lessons = UNITS.filter((u) => u.cefrLevel === "B1").flatMap(
       (u) => u.lessons
     );
     const ninetyPctCount = Math.round(a1Lessons.length * 0.9);
@@ -113,27 +116,120 @@ describe("English Level & Smooth Rollover Engine (levels.ts)", () => {
     expect(a2MidIelts.percentToNext).toBe(0);
     expect(a2MidIelts.shortBadge).toBe("IELTS 3.5 · 0%");
 
-    // Complete all 80 A1 + A2 lessons -> rolls cleanly into B1 · 0% and IELTS 4.0 · 0%
-    const allA1AndA2 = ALL_LESSONS.map((l) => l.id);
+    // Complete all 80 A1 + A2 lessons -> rolls cleanly into B1 · 0% and IELTS 4.0 · 0% (with B1 content available!)
+    const allA1AndA2 = [...allA1, ...a2Lessons.map((l) => l.id)];
     const rolledB1Cefr = computeLearnerLevel({
       completedLessons: allA1AndA2,
-      unlockedUnit: 16,
+      unlockedUnit: 17,
       scale: "cefr",
     });
     expect(rolledB1Cefr.cefrLevel).toBe("B1");
     expect(rolledB1Cefr.percentToNext).toBe(0);
     expect(rolledB1Cefr.shortBadge).toBe("B1 · 0%");
-    expect(rolledB1Cefr.awaitingNextTierContent).toBe(true);
+    expect(rolledB1Cefr.awaitingNextTierContent).toBe(false);
 
     const rolledB1Ielts = computeLearnerLevel({
       completedLessons: allA1AndA2,
-      unlockedUnit: 16,
+      unlockedUnit: 17,
       scale: "ielts",
     });
     expect(rolledB1Ielts.currentIeltsBand).toBe(4.0);
     expect(rolledB1Ielts.percentToNext).toBe(0);
     expect(rolledB1Ielts.shortBadge).toBe("IELTS 4.0 · 0%");
-    expect(rolledB1Ielts.awaitingNextTierContent).toBe(true);
+    expect(rolledB1Ielts.awaitingNextTierContent).toBe(false);
+
+    // Complete 20/40 B1 lessons (Units 17–20) -> B1 · 50% and IELTS 4.5 · 50% (4.0 + 0.5*1.5 = 4.75)
+    const b1MidIds = [
+      ...allA1AndA2,
+      ...b1Lessons.slice(0, 20).map((l) => l.id),
+    ];
+    const b1MidCefr = computeLearnerLevel({
+      completedLessons: b1MidIds,
+      unlockedUnit: 21,
+      scale: "cefr",
+    });
+    expect(b1MidCefr.cefrLevel).toBe("B1");
+    expect(b1MidCefr.percentToNext).toBe(50);
+    expect(b1MidCefr.shortBadge).toBe("B1 · 50%");
+
+    const b1MidIelts = computeLearnerLevel({
+      completedLessons: b1MidIds,
+      unlockedUnit: 21,
+      scale: "ielts",
+    });
+    expect(b1MidIelts.currentIeltsBand).toBe(4.5);
+    expect(b1MidIelts.percentToNext).toBe(50);
+    expect(b1MidIelts.shortBadge).toBe("IELTS 4.5 · 50%");
+
+    // Complete all 120 A1 + A2 + B1 lessons -> rolls cleanly into B2 · 0% and IELTS 5.5 · 0% (with B2 content available!)
+    const b2Lessons = UNITS.filter((u) => u.cefrLevel === "B2").flatMap(
+      (u) => u.lessons
+    );
+    const allA1A2B1 = [...allA1AndA2, ...b1Lessons.map((l) => l.id)];
+    const rolledB2Cefr = computeLearnerLevel({
+      completedLessons: allA1A2B1,
+      unlockedUnit: 25,
+      scale: "cefr",
+    });
+    expect(rolledB2Cefr.cefrLevel).toBe("B2");
+    expect(rolledB2Cefr.percentToNext).toBe(0);
+    expect(rolledB2Cefr.shortBadge).toBe("B2 · 0%");
+    expect(rolledB2Cefr.awaitingNextTierContent).toBe(false);
+
+    const rolledB2Ielts = computeLearnerLevel({
+      completedLessons: allA1A2B1,
+      unlockedUnit: 25,
+      scale: "ielts",
+    });
+    expect(rolledB2Ielts.currentIeltsBand).toBe(5.5);
+    expect(rolledB2Ielts.percentToNext).toBe(0);
+    expect(rolledB2Ielts.shortBadge).toBe("IELTS 5.5 · 0%");
+    expect(rolledB2Ielts.awaitingNextTierContent).toBe(false);
+
+    // Complete 20/40 B2 lessons (Units 25–28) -> B2 · 50% and IELTS 6.0 · 50% (5.5 + 0.5*1.5 = 6.25)
+    const b2MidIds = [
+      ...allA1A2B1,
+      ...b2Lessons.slice(0, 20).map((l) => l.id),
+    ];
+    const b2MidCefr = computeLearnerLevel({
+      completedLessons: b2MidIds,
+      unlockedUnit: 29,
+      scale: "cefr",
+    });
+    expect(b2MidCefr.cefrLevel).toBe("B2");
+    expect(b2MidCefr.percentToNext).toBe(50);
+    expect(b2MidCefr.shortBadge).toBe("B2 · 50%");
+
+    const b2MidIelts = computeLearnerLevel({
+      completedLessons: b2MidIds,
+      unlockedUnit: 29,
+      scale: "ielts",
+    });
+    expect(b2MidIelts.currentIeltsBand).toBe(6.0);
+    expect(b2MidIelts.percentToNext).toBe(50);
+    expect(b2MidIelts.shortBadge).toBe("IELTS 6.0 · 50%");
+
+    // Complete all 160 A1 + A2 + B1 + B2 lessons -> rolls cleanly into C1 · 0% and IELTS 7.0 · 0%
+    const allA1ToB2 = ALL_LESSONS.map((l) => l.id);
+    const rolledC1Cefr = computeLearnerLevel({
+      completedLessons: allA1ToB2,
+      unlockedUnit: 32,
+      scale: "cefr",
+    });
+    expect(rolledC1Cefr.cefrLevel).toBe("C1");
+    expect(rolledC1Cefr.percentToNext).toBe(0);
+    expect(rolledC1Cefr.shortBadge).toBe("C1 · 0%");
+    expect(rolledC1Cefr.awaitingNextTierContent).toBe(true);
+
+    const rolledC1Ielts = computeLearnerLevel({
+      completedLessons: allA1ToB2,
+      unlockedUnit: 32,
+      scale: "ielts",
+    });
+    expect(rolledC1Ielts.currentIeltsBand).toBe(7.0);
+    expect(rolledC1Ielts.percentToNext).toBe(0);
+    expect(rolledC1Ielts.shortBadge).toBe("IELTS 7.0 · 0%");
+    expect(rolledC1Ielts.awaitingNextTierContent).toBe(true);
   });
 
   it("never displays 100% on an incomplete tier even when raw rounding would hit 100%", () => {

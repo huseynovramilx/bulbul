@@ -35,6 +35,48 @@ import { GrammarTipDrawer } from "@/components/GrammarTipDrawer";
 import { LevelProgressCard } from "@/components/LevelProgressCard";
 import { StreakShareModal } from "@/components/StreakShareModal";
 
+const CEFR_STAGE_STYLE: Record<
+  CefrLevel,
+  { className: string; color: string; pillBg: string; pillBorder: string }
+> = {
+  A1: {
+    className: "",
+    color: "var(--brand-600)",
+    pillBg: "var(--brand-50)",
+    pillBorder: "var(--brand-100)",
+  },
+  A2: {
+    className: "a2",
+    color: "var(--saffron-600)",
+    pillBg: "var(--saffron-50)",
+    pillBorder: "var(--saffron-100)",
+  },
+  B1: {
+    className: "b1",
+    color: "var(--pomegranate-600)",
+    pillBg: "var(--pomegranate-50)",
+    pillBorder: "var(--pomegranate-100)",
+  },
+  B2: {
+    className: "b2",
+    color: "var(--lapis-600)",
+    pillBg: "var(--lapis-50)",
+    pillBorder: "var(--border-card)",
+  },
+  C1: {
+    className: "c1",
+    color: "var(--plum-600)",
+    pillBg: "var(--plum-50)",
+    pillBorder: "var(--border-card)",
+  },
+  C2: {
+    className: "c2",
+    color: "var(--copper-600)",
+    pillBg: "var(--copper-50)",
+    pillBorder: "var(--border-card)",
+  },
+};
+
 export default function LearnPage() {
   const router = useRouter();
 
@@ -502,15 +544,15 @@ export default function LearnPage() {
             );
           }, 0);
 
+          const stageStyle = CEFR_STAGE_STYLE[group.cefrLevel];
+
           return (
             <div
               key={group.cefrLevel}
               style={{ display: "flex", flexDirection: "column", gap: 14 }}
             >
               <div
-                className={`cefr-stage-card ${
-                  group.cefrLevel === "A2" ? "a2" : ""
-                }`}
+                className={`cefr-stage-card ${stageStyle.className}`.trim()}
               >
                 <div>
                   <div
@@ -519,10 +561,7 @@ export default function LearnPage() {
                       fontWeight: 900,
                       textTransform: "uppercase",
                       letterSpacing: "0.04em",
-                      color:
-                        group.cefrLevel === "A2"
-                          ? "var(--saffron-600)"
-                          : "var(--brand-600)",
+                      color: stageStyle.color,
                     }}
                   >
                     CEFR {group.cefrLevel} — {group.nameAz}
@@ -546,19 +585,9 @@ export default function LearnPage() {
                     fontWeight: 900,
                     padding: "4px 10px",
                     borderRadius: 999,
-                    backgroundColor:
-                      group.cefrLevel === "A2"
-                        ? "var(--saffron-50)"
-                        : "var(--brand-50)",
-                    color:
-                      group.cefrLevel === "A2"
-                        ? "var(--saffron-600)"
-                        : "var(--brand-600)",
-                    border: `1px solid ${
-                      group.cefrLevel === "A2"
-                        ? "var(--saffron-100)"
-                        : "var(--brand-100)"
-                    }`,
+                    backgroundColor: stageStyle.pillBg,
+                    color: stageStyle.color,
+                    border: `1px solid ${stageStyle.pillBorder}`,
                     flexShrink: 0,
                   }}
                 >

@@ -126,8 +126,8 @@ Internal testing lets you upload your signed `.aab` and install Bülbül via Goo
      ```text
      <az-AZ>
      Bülbül 1.0.0 — İlk buraxılış!
-     • 16 tam CEFR A1–A2 bölməsi, 80 dərs və 481 söz (Azərbaycanca → İngiliscə izahlarla)
-     • 20 suallıq səviyyə yoxlaması (A1 və A2)
+     • 32 tam CEFR A1–B2 bölməsi, 160 dərs və 961 söz (Azərbaycanca → İngiliscə izahlarla)
+     • 32 suallıq səviyyə yoxlaması (A1, A2, B1 və B2)
      • 6 tapşırıq növü: söz bankı, dinlə və qur (1.0x və 0.72x yavaş), uyğunlaşdırma, boşluq və yazma (ə, ı, ö, ü, ğ, ş, ç)
      • SM-2 aralıqlı təkrar məşqi, cəzasız və fasiləsiz öyrənmə
      • 100% oflayn işləmə, gündəlik xatırlatma və seriya paylaşım kartı
@@ -198,7 +198,7 @@ Open **Dashboard → Finish setting up your app → View tasks** and complete ev
     – Cins əvəzlikləri («o / onun» vs. he / she / it, his / her)
     – Artikllar («alma» — an apple vs. «almanı» — the apple)
     – Fonetik körpülər (bizim «ə» səsimizlə /æ/ tələffüzü və th, w/v qeydləri)
-  • 16 Tam CEFR A1 & A2 Bölməsi (80 Dərs, 481 Söz, 913 Tapşırıq): Başlanğıc və təməl səviyyə yoxlaması, söz bankı, dinlə və qur (normal 1.0x və yavaş 0.72x sürət), cütləri uyğunlaşdır, boşluğu doldur və klaviatura ilə yazma (ekranüstü ə, ı, ö, ü, ğ, ş, ç düymələri ilə).
+  • 32 Tam CEFR A1, A2, B1 & B2 Bölməsi (160 Dərs, 961 Söz, 1 873 Tapşırıq): Başlanğıc, təməl, orta və yuxarı orta səviyyə yoxlaması, söz bankı, dinlə və qur (normal 1.0x və yavaş 0.72x sürət), cütləri uyğunlaşdır, boşluğu doldur və klaviatura ilə yazma (ekranüstü ə, ı, ö, ü, ğ, ş, ç düymələri ilə).
   • Ağıllı SM-2 Təkrar Sistemi: Çətinlik çəkdiyin sözlər elmi aralıqlı təkrar alqoritmi ilə vaxtında qarşına çıxır.
   • Cəzasız, Fasiləsiz Öyrənmə: Səhv cavablar səni bloklamır (can/limit yoxdur) — dərsin sonunda yenidən qarşına çıxır ki, 100% mənimsəyəsən.
   • 100% Oflayn və Qeydiyyatsız: İnternet olmadan metroda, yolda və istənilən yerdə gündə cəmi 5 dəqiqə məşq et.
@@ -273,15 +273,15 @@ Once **12+ testers have been continuously opted-in for 14 full days**, the **App
 - **How did you recruit testers / how easy was it?**
   > *Select the honest difficulty option, then explain:* We recruited `[e.g., 18]` native Azerbaijani-speaking Android users from friends, university classmates, and Azerbaijani language-learning community groups on Telegram/WhatsApp who actively want to learn beginner English.
 - **Describe tester engagement (did they use all features / match production usage?):**
-  > Testers used all core flows across the 14-day period on Android `[e.g., 10–16]` devices: onboarding and daily goal selection, the 20-question stratified placement check, Units 1–16 (CEFR A1 & A2) interactive lessons (word bank, listening at 1.0x and 0.72x slow speed, match pairs, fill-in-the-blank, and typed input with Azerbaijani diacritics), Grammar Tip drawers, SM-2 spaced-repetition practice, vocabulary browser, offline airplane-mode usage, and native streak-card sharing. Usage closely matched expected daily 5–10 minute production sessions, though testers explored the placement check and settings screens slightly more heavily to verify edge cases.
+  > Testers used all core flows across the 14-day period on Android `[e.g., 10–16]` devices: onboarding and daily goal selection, the 32-question stratified placement check, Units 1–32 (CEFR A1–B2) interactive lessons (word bank, listening at 1.0x and 0.72x slow speed, match pairs, fill-in-the-blank, and typed input with Azerbaijani diacritics), Grammar Tip drawers, SM-2 spaced-repetition practice, vocabulary browser, offline airplane-mode usage, and native streak-card sharing. Usage closely matched expected daily 5–10 minute production sessions, though testers explored the placement check and settings screens slightly more heavily to verify edge cases.
 - **Summary of feedback received and how you collected it:**
   > Feedback was collected via `[e.g., a dedicated Telegram tester group, Google Play private feedback, and the in-app answer report feature]`. Key findings included: `[list 2–4 real items you actually heard, e.g., (1) requests to clarify a specific Azerbaijani grammar tip in Unit 2, (2) TTS voice speed feedback on Samsung/Xiaomi devices, (3) minor keyboard scroll behavior on small screens]`.
 
 #### Part 2: About your app / game
 - **Who is the intended target audience?**
-  > Native Azerbaijani speakers aged 13+ (students, young professionals, and adult self-learners in Azerbaijan and the global Azerbaijani diaspora) learning beginner and elementary English (CEFR A1 & A2) from scratch in short daily 5–15 minute sessions.
+  > Native Azerbaijani speakers aged 13+ (students, young professionals, and adult self-learners in Azerbaijan and the global Azerbaijani diaspora) learning beginner through upper-intermediate English (CEFR A1–B2) from scratch in short daily 5–15 minute sessions.
 - **How does your app provide value to users?**
-  > Unlike generic English apps that lack native Azerbaijani instruction, Bülbül teaches CEFR A1 & A2 English (16 units, 80 lessons, 481 lexemes, 913 exercises) entirely through Azerbaijani linguistic bridges—explicitly addressing SOV-to-SVO word order, mandatory `am/is/are`, gendered pronouns (`he/she/it` vs. `o`), articles (`a/an/the`), tenses, modals, conditionals, and Azerbaijani phonetic equivalents. It works 100% offline with heart-free progression, an Azerbaijani diacritic tap bar, and SM-2 spaced repetition at zero cost and without ads.
+  > Unlike generic English apps that lack native Azerbaijani instruction, Bülbül teaches CEFR A1–B2 English (32 units, 160 lessons, 961 lexemes, 1,873 exercises) entirely through Azerbaijani linguistic bridges—explicitly addressing SOV-to-SVO word order, mandatory `am/is/are`, gendered pronouns (`he/she/it` vs. `o`), articles (`a/an/the`), tenses, passive/causative voice, reported speech, phrasal verbs, modals, conditionals, inversion, and Azerbaijani phonetic equivalents. It works 100% offline with heart-free progression, an Azerbaijani diacritic tap bar, and SM-2 spaced repetition at zero cost and without ads.
 - **How many installs do you expect in the first year?**
   > Choose a realistic range (e.g., `1,000 – 10,000` or `500 – 1,000` depending on your promotion plan).
 

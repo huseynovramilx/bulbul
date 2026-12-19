@@ -118,14 +118,64 @@ describe("Learner Store: Placement Reward Guard & Streak Expiration (store.ts)",
     });
     expect(useLearnerStore.getState().unlockedUnit).toBe(9);
 
-    // Completing final unit checkpoint clamps cleanly at MAX_UNIT_NUMBER (16)
+    // Completing Unit 16 checkpoint unlocks Unit 17 (CEFR B1)
     useLearnerStore.getState().completeLessonSession({
       lessonId: "16-5",
       baseXp: 35,
       comboBonusXp: 5,
       accuracy: 100,
     });
-    expect(useLearnerStore.getState().unlockedUnit).toBe(16);
+    expect(useLearnerStore.getState().unlockedUnit).toBe(17);
+
+    // Completing Unit 24 checkpoint unlocks Unit 25 (CEFR B2)
+    useLearnerStore.getState().completeLessonSession({
+      lessonId: "24-5",
+      baseXp: 35,
+      comboBonusXp: 5,
+      accuracy: 100,
+    });
+    expect(useLearnerStore.getState().unlockedUnit).toBe(25);
+
+    // Completing final unit checkpoint clamps cleanly at MAX_UNIT_NUMBER (32)
+    useLearnerStore.getState().completeLessonSession({
+      lessonId: "32-5",
+      baseXp: 35,
+      comboBonusXp: 5,
+      accuracy: 100,
+    });
+    expect(useLearnerStore.getState().unlockedUnit).toBe(32);
+  });
+
+  it("promotes returning learners with completed 16-5 or 24-5 on reconciliation", () => {
+    useLearnerStore.setState({
+      unlockedUnit: 16,
+      completedLessons: {
+        "16-5": {
+          lessonId: "16-5",
+          bestAccuracy: 100,
+          xpEarned: 35,
+          completedCount: 1,
+          completedAt: "2026-12-16T12:00:00.000Z",
+        },
+      },
+    });
+    useLearnerStore.getState().reconcileStreakForDate();
+    expect(useLearnerStore.getState().unlockedUnit).toBe(17);
+
+    useLearnerStore.setState({
+      unlockedUnit: 24,
+      completedLessons: {
+        "24-5": {
+          lessonId: "24-5",
+          bestAccuracy: 100,
+          xpEarned: 35,
+          completedCount: 1,
+          completedAt: "2026-12-17T12:00:00.000Z",
+        },
+      },
+    });
+    useLearnerStore.getState().reconcileStreakForDate();
+    expect(useLearnerStore.getState().unlockedUnit).toBe(25);
   });
 
   it("defaults levelScale to cefr, switches cleanly to ielts, and resets on guest reset", () => {

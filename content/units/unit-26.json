@@ -1,0 +1,1725 @@
+{
+  "id": "unit-26",
+  "number": 26,
+  "cefrLevel": "B2",
+  "titleAz": "Keçmiş Ehtimal, Tənqid və Araşdırma",
+  "titleEn": "Past Modals & Deduction",
+  "descriptionAz": "Keçmiş modal felləri («must have + V3», «can't have + V3», «might/may/could have + V3», «should(n't) have + V3»), Azərbaycan dilindəki «-mış olmalı / etməli idin» ifadələri ilə müqayisə, dəlil, şahid, iddia və araşdırma lüğəti.",
+  "theme": "saffron",
+  "grammarTip": {
+    "titleAz": "Bölmə 26 Qrammatika İpucu: Keçmiş Modallar və Məntiqi Nəticə",
+    "summaryAz": "Keçmişdə baş vermiş hadisəyə dəlilə əsaslanıb qiymət vermək üçün «must have + V3», «can't have + V3», «might/could have + V3» və keçmişdə tənqid/peşmanlıq üçün «should(n't) have + V3» quruluşlarını mənimsəyək!",
+    "sections": [
+      {
+        "headingAz": "1. Güclü Keçmiş Ehtimal: «must have + V3» vs. «can't have + V3»",
+        "explanationAz": "Dəlilə baxaraq bir şeyin mütləq baş verdiyini düşünəndə «must have + V3» («-mış olmalı»), tam mümkünsüz olduğunu düşünəndə isə «can't have + V3» («-mış ola bilməz») işlənir. Ən böyük B2 səhvi keçmiş inkar ehtimalı üçün «mustn't have» yazmaqdır — «mustn't have» yanlışdır, əvəzinə həmişə «can't have» (və ya «couldn't have») işlədin!",
+        "contrastPairs": [
+          {
+            "az": "O (kişi) telefonunu evdə unutmuş olmalıdır.",
+            "en": "He must have forgotten his phone at home.",
+            "audioText": "He must have forgotten his phone at home.",
+            "wrongEn": "He must forget his phone yesterday.",
+            "noteAz": "Keçmişdə güclü ehtimal («-mış olmalı») = «must have + V3»!"
+          },
+          {
+            "az": "O (qadın) qatarla getmiş ola bilməz; bileti yoxdur.",
+            "en": "She can't have taken the train; she has no ticket.",
+            "audioText": "She can't have taken the train; she has no ticket.",
+            "wrongEn": "She mustn't have taken the train; she has no ticket.",
+            "noteAz": "Keçmişdə mümkünsüzlük («-mış ola bilməz») üçün «mustn't have» YOX, «can't have» işlənir!"
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Zəif Ehtimal və Keçmiş İmkan: «might have / may have / could have + V3»",
+        "explanationAz": "Əmin olmadığımız keçmiş ehtimallar üçün «might have / may have / could have + V3» («ola bilsin ki -mış») işlənir. «could have + V3» həm də keçmişdə mümkün olub, amma edilməmiş şansı bildirir («edə bilərdik»).",
+        "contrastPairs": [
+          {
+            "az": "Onlar yağışa görə tez çıxmış ola bilərlər.",
+            "en": "They might have left early because of the rain.",
+            "audioText": "They might have left early because of the rain.",
+            "wrongEn": "They might leave early yesterday.",
+            "noteAz": "Keçmiş ehtimal üçün «might»dan sonra «have + V3» mütləqdir!"
+          },
+          {
+            "az": "Biz bu problemi birlikdə həll edə bilərdik.",
+            "en": "We could have solved this problem together.",
+            "audioText": "We could have solved this problem together.",
+            "noteAz": "İstifadə edilməmiş keçmiş imkan: «could have + V3» = «edə bilərdik»."
+          }
+        ]
+      },
+      {
+        "headingAz": "3. Keçmiş Tənqid və Peşmanlıq: «should have + V3» vs. «shouldn't have + V3»",
+        "explanationAz": "Azərbaycan dilindəki «etməli idin» / «etməməli idin» ifadələri ingilis dilində birbaşa «should have + V3» və «shouldn't have + V3» ilə verilir. Tənqid, gecikmiş məsləhət və ya peşmanlıq bildirir.",
+        "contrastPairs": [
+          {
+            "az": "Problem haqqında mənə daha tez deməli idin.",
+            "en": "You should have told me about the problem earlier.",
+            "audioText": "You should have told me about the problem earlier.",
+            "wrongEn": "You must have told me about the problem earlier.",
+            "noteAz": "«must have told» = «demiş olmalısan» (ehtimal); «should have told» = «deməli idin» (tənqid)!"
+          },
+          {
+            "az": "O (kişi) dəlil olmadan günahı fərz etməməli idi.",
+            "en": "He should not have assumed guilt without proof.",
+            "audioText": "He should not have assumed guilt without proof.",
+            "noteAz": "Keçmişdə səhv qərarın tənqidi: «shouldn't have + V3»."
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz diqqəti: sürətli nitqdə «must have», «might have», «should have» və «could have» qısalıb «must've» («MAST-ıv»), «might've» («MAYT-ıv»), «should've» («ŞUD-ıv») və «could've» («KUD-ıv») kimi oxunur — amma heç vaxt «of» ilə yazmayın! Həmçinin «prove» («pru:v» — fel) və «proof» («pru:f» — isim), «guilty» («GİL-ti» — «u» oxunmur!), «definitely» («DE-fi-nıt-li») və «suspicious» («sı-SPİ-şıs») sözlərinə diqqət edin."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "26-1",
+      "unitId": "unit-26",
+      "order": 1,
+      "titleAz": "Keçmiş Ehtimal: «must have» və «can't have»",
+      "titleEn": "Past Deduction: must have & can't have",
+      "subtitleAz": "«must have, can't have, obvious, unlikely, definitely, apparently, logical, reasonable»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u26-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_must_have",
+            "lex_cant_have"
+          ],
+          "wordEn": "must have / can't have",
+          "audioText": "must have, can't have",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«MAST hıv» (-mış olmalı) | «KƏNT hıv» (-mış ola bilməz — «mustn't have» deyil!)",
+          "promptAz": "Keçmişdə məntiqi nəticə çıxararkən «must have» və «can't have» nə bildirir?",
+          "options": [
+            "-mış olmalı (güclü ehtimal) və -mış ola bilməz (mümkünsüzlük)",
+            "etməli idin və etməməli idin",
+            "edə bilərdin və istəyərdin",
+            "baxmayaraq və ona görə də"
+          ],
+          "correctAnswer": "-mış olmalı (güclü ehtimal) və -mış ola bilməz (mümkünsüzlük)",
+          "explanationAz": "Dəlilə əsaslanıb əmin olanda «must have + V3», tam əksini — mümkünsüzlüyü bildirəndə «can't have + V3» işlənir."
+        },
+        {
+          "id": "u26-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_obvious",
+            "lex_unlikely"
+          ],
+          "wordEn": "obvious / unlikely",
+          "audioText": "obvious, unlikely",
+          "icon": "question",
+          "phoneticHintAz": "«AB-vi-ıs» (aşkar / açıq-aydın) | «an-LAYK-li» (az ehtimal olunan)",
+          "promptAz": "«obvious» və «unlikely» sifətləri nə deməkdir?",
+          "options": [
+            "aşkar (açıq-aydın) və az ehtimal olunan",
+            "günahkar və günahsız",
+            "dəqiq və yalan",
+            "şübhəli və məntiqli"
+          ],
+          "correctAnswer": "aşkar (açıq-aydın) və az ehtimal olunan",
+          "explanationAz": "«The mistake is obvious» (səhv açıq-aydındır); «It is unlikely that...» (çətin ki / az ehtimal olunur)."
+        },
+        {
+          "id": "u26-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_definitely",
+            "lex_apparently"
+          ],
+          "wordEn": "definitely / apparently",
+          "audioText": "definitely, apparently",
+          "icon": "check",
+          "phoneticHintAz": "«DE-fi-nıt-li» (mütləq / şübhəsiz — «i» ilə!) | «ı-PE-rınt-li» (görünür / deyilənə görə)",
+          "promptAz": "«definitely» və «apparently» zərflərinin mənası nədir?",
+          "options": [
+            "mütləq (şübhəsiz) və görünür (deyilənə görə)",
+            "səhvən və qəsdən",
+            "heç olmasa və vaxtında",
+            "əks halda və nəhayət"
+          ],
+          "correctAnswer": "mütləq (şübhəsiz) və görünür (deyilənə görə)",
+          "explanationAz": "«definitely» yüksək əminlik bildirir; «apparently» eşitdiyimiz və ya görünən faktı ifadə edir."
+        },
+        {
+          "id": "u26-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_logical"
+          ],
+          "wordEn": "logical",
+          "audioText": "logical",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«LA-ci-kıl» — «g» burada «c» kimi səslənir; vurğu birinci hecadadır",
+          "promptAz": "«logical» sifəti nə deməkdir?",
+          "options": [
+            "məntiqli",
+            "şübhəli",
+            "yalan / saxta",
+            "günahsız"
+          ],
+          "correctAnswer": "məntiqli",
+          "explanationAz": "«a logical explanation» = «məntiqli izah»."
+        },
+        {
+          "id": "u26-l1-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_reasonable"
+          ],
+          "wordEn": "reasonable",
+          "audioText": "reasonable",
+          "icon": "scale",
+          "phoneticHintAz": "«Rİ:-zı-nı-bıl» — «reason» (səbəb) kökündən yaranır",
+          "promptAz": "«reasonable» sifəti nə bildirir?",
+          "options": [
+            "ağlabatan / əsaslı",
+            "mümkünsüz / yalan",
+            "təcili / qəfil",
+            "qorxulu / şübhəli"
+          ],
+          "correctAnswer": "ağlabatan / əsaslı",
+          "explanationAz": "«Your question sounds very reasonable» = «Sualın çox ağlabatan (əsaslı) gəlir»."
+        },
+        {
+          "id": "u26-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_he",
+            "lex_must_have",
+            "lex_forgotten",
+            "lex_his",
+            "lex_key",
+            "lex_at",
+            "lex_office"
+          ],
+          "promptAz": "Güclü keçmiş ehtimal üçün düzgün modalı seçin:",
+          "translationAz": "Kamran açarlarını ofisdə unutmuş olmalıdır.",
+          "sentenceBefore": "Kamran",
+          "sentenceAfter": "forgotten his keys at the office.",
+          "audioText": "Kamran must have forgotten his keys at the office.",
+          "options": [
+            "must have",
+            "can't have",
+            "must"
+          ],
+          "correctAnswer": "must have",
+          "explanationAz": "«forgotten» V3 formasıdır; keçmişdə güclü ehtimal («unutmuş olmalıdır») üçün «must have» seçilir!"
+        },
+        {
+          "id": "u26-l1-e07",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_she",
+            "lex_cant_have",
+            "lex_gone",
+            "lex_train",
+            "lex_no",
+            "lex_ticket"
+          ],
+          "promptAz": "Keçmişdə mümkünsüzlük («getmiş ola bilməz») üçün düzgün ifadəni seçin:",
+          "translationAz": "Leyla qatarla getmiş ola bilməz; bileti yoxdur.",
+          "sentenceBefore": "Leyla",
+          "sentenceAfter": "gone by train; she has no ticket.",
+          "audioText": "Leyla can't have gone by train; she has no ticket.",
+          "options": [
+            "can't have",
+            "mustn't have",
+            "must have"
+          ],
+          "correctAnswer": "can't have",
+          "explanationAz": "DİQQƏT: keçmiş inkar ehtimalda «mustn't have» YOX, həmişə «can't have» işlənir!"
+        },
+        {
+          "id": "u26-l1-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_it",
+            "lex_is",
+            "lex_obvious",
+            "lex_that",
+            "lex_she",
+            "lex_definitely",
+            "lex_saw",
+            "lex_the",
+            "lex_message"
+          ],
+          "prompt": "Aşkardır ki, o (qadın) mesajı şübhəsiz görüb.",
+          "contextHintAz": "o = qadın (she)",
+          "audioText": "It is obvious that she definitely saw the message.",
+          "correctSentence": "It is obvious that she definitely saw the message",
+          "tiles": [
+            "It",
+            "is",
+            "obvious",
+            "that",
+            "she",
+            "definitely",
+            "saw",
+            "the",
+            "message",
+            "unlikely",
+            "apparently"
+          ],
+          "explanationAz": "«obvious» (aşkar) və «definitely» (şübhəsiz / mütləq) yüksək əminlik ifadə edir."
+        },
+        {
+          "id": "u26-l1-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_that",
+            "lex_is",
+            "lex_a",
+            "lex_logical",
+            "lex_and",
+            "lex_reasonable",
+            "lex_reason"
+          ],
+          "prompt": "Bu, məntiqli və ağlabatan bir səbəbdir.",
+          "audioText": "That is a logical and reasonable reason.",
+          "correctSentence": "That is a logical and reasonable reason",
+          "tiles": [
+            "That",
+            "is",
+            "a",
+            "logical",
+            "and",
+            "reasonable",
+            "reason",
+            "unlikely",
+            "obvious"
+          ],
+          "explanationAz": "«logical» (məntiqli) və «reasonable» (ağlabatan / əsaslı) güclü arqument sifətləridir."
+        },
+        {
+          "id": "u26-l1-e10",
+          "type": "listen_and_build",
+          "lexemeIds": [
+            "lex_apparently",
+            "lex_it",
+            "lex_is",
+            "lex_unlikely",
+            "lex_that",
+            "lex_he",
+            "lex_was",
+            "lex_late"
+          ],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Apparently, it is unlikely that he was late.",
+          "meaningAz": "Görünür, onun (kişi) gecikməsi az ehtimal olunur.",
+          "correctSentence": "Apparently it is unlikely that he was late",
+          "tiles": [
+            "Apparently",
+            "it",
+            "is",
+            "unlikely",
+            "that",
+            "he",
+            "was",
+            "late",
+            "definitely",
+            "logical"
+          ],
+          "explanationAz": "«Apparently» — deyilənə görə / görünür; «unlikely» — az ehtimal olunan."
+        },
+        {
+          "id": "u26-l1-e11",
+          "type": "match_pairs",
+          "lexemeIds": [
+            "lex_must_have",
+            "lex_cant_have",
+            "lex_obvious",
+            "lex_unlikely",
+            "lex_definitely"
+          ],
+          "promptAz": "Ehtimal sözlərini uyğunlaşdırın:",
+          "pairs": [
+            {
+              "id": "p1",
+              "az": "-mış olmalı",
+              "en": "must have",
+              "audioText": "must have",
+              "lexemeId": "lex_must_have"
+            },
+            {
+              "id": "p2",
+              "az": "-mış ola bilməz",
+              "en": "can't have",
+              "audioText": "can't have",
+              "lexemeId": "lex_cant_have"
+            },
+            {
+              "id": "p3",
+              "az": "aşkar / açıq-aydın",
+              "en": "obvious",
+              "audioText": "obvious",
+              "lexemeId": "lex_obvious"
+            },
+            {
+              "id": "p4",
+              "az": "az ehtimal olunan",
+              "en": "unlikely",
+              "audioText": "unlikely",
+              "lexemeId": "lex_unlikely"
+            },
+            {
+              "id": "p5",
+              "az": "mütləq / şübhəsiz",
+              "en": "definitely",
+              "audioText": "definitely",
+              "lexemeId": "lex_definitely"
+            }
+          ],
+          "explanationAz": "Əla! «must have» və «can't have» ehtimal əsaslarını tam mənimsədiniz."
+        },
+        {
+          "id": "u26-l1-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_he",
+            "lex_must_have",
+            "lex_left_past",
+            "lex_his",
+            "lex_phone",
+            "lex_at",
+            "lex_home"
+          ],
+          "prompt": "O (kişi) telefonunu evdə qoymuş olmalıdır.",
+          "contextHintAz": "Güclü keçmiş ehtimal: must have + V3",
+          "audioText": "He must have left his phone at home.",
+          "correctAnswer": "He must have left his phone at home",
+          "acceptedAnswers": [
+            "He must have forgotten his phone at home"
+          ],
+          "explanationAz": "«must have left» = «qoymuş olmalıdır» («must've» də avtomatik qəbul olunur!)."
+        }
+      ]
+    },
+    {
+      "id": "26-2",
+      "unitId": "unit-26",
+      "order": 2,
+      "titleAz": "Ehtimal, İmkan və Tənqid: «might / could / should have»",
+      "titleEn": "might have, could have & should have",
+      "subtitleAz": "«might have, could have, should have, assume, suspect, misunderstand, overlook»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u26-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_might_have"
+          ],
+          "wordEn": "might have",
+          "audioText": "might have",
+          "icon": "question",
+          "phoneticHintAz": "«MAYT hıv» — «gh» oxunmur; zəif keçmiş ehtimal bildirir",
+          "promptAz": "«They might have left early» nə deməkdir?",
+          "options": [
+            "Ola bilsin ki, onlar tez çıxmışlar",
+            "Onlar mütləq tez çıxmış olmalıdırlar",
+            "Onlar tez çıxmamalı idilər",
+            "Onlar tez çıxmış ola bilməzlər"
+          ],
+          "correctAnswer": "Ola bilsin ki, onlar tez çıxmışlar",
+          "explanationAz": "«might have + V3» = təxminən 50/50 və ya aşağı əminliklə keçmiş ehtimal («ola bilsin ki»)."
+        },
+        {
+          "id": "u26-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_could_have"
+          ],
+          "wordEn": "could have",
+          "audioText": "could have",
+          "icon": "sparkles",
+          "phoneticHintAz": "«KUD hıv» — «l» oxunmur; sürətli nitqdə «could've» («KUD-ıv»)",
+          "promptAz": "«We could have solved it together» cümləsində «could have» nə bildirir?",
+          "options": [
+            "edə bilərdik (istifadə edilməmiş imkan)",
+            "etməli idik (məcburi tənqid)",
+            "etmiş ola bilmərik",
+            "mütləq etmiş olmalıyıq"
+          ],
+          "correctAnswer": "edə bilərdik (istifadə edilməmiş imkan)",
+          "explanationAz": "«could have + V3» keçmişdə mümkün olan, amma reallaşmayan şansı (və ya ehtimalı) bildirir."
+        },
+        {
+          "id": "u26-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_should_have"
+          ],
+          "wordEn": "should have",
+          "audioText": "should have",
+          "icon": "alert",
+          "phoneticHintAz": "«ŞUD hıv» — «l» oxunmur; sürətli nitqdə «should've» («ŞUD-ıv»)",
+          "promptAz": "Azərbaycan dilində «Sən mənə deməli idin» ifadəsi necə deyilir?",
+          "options": [
+            "You should have told me.",
+            "You must have told me.",
+            "You might have told me.",
+            "You can't have told me."
+          ],
+          "correctAnswer": "You should have told me.",
+          "explanationAz": "«etməli idin» (keçmişdə tənqid və ya peşmanlıq) birbaşa «should have + V3» ilə qurulur!"
+        },
+        {
+          "id": "u26-l2-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_assume",
+            "lex_suspect"
+          ],
+          "wordEn": "assume / suspect",
+          "audioText": "assume, suspect",
+          "icon": "search",
+          "phoneticHintAz": "«ı-SU:M» (fərz etmək) | «sı-SPEKT» (şübhələnmək — fel vurğusu ikinci hecadadır)",
+          "promptAz": "«assume» və «suspect» felləri nə deməkdir?",
+          "options": [
+            "fərz etmək və şübhələnmək",
+            "sübut etmək və təsdiqləmək",
+            "inkar etmək və etiraf etmək",
+            "inandırmaq və araşdırmaq"
+          ],
+          "correctAnswer": "fərz etmək və şübhələnmək",
+          "explanationAz": "«assume» — sübutsuz doğru hesab etmək; «suspect» — kiminsə/nəyinsə arxasında problem olduğundan şübhələnmək."
+        },
+        {
+          "id": "u26-l2-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_misunderstand",
+            "lex_overlook"
+          ],
+          "wordEn": "misunderstand / overlook",
+          "audioText": "misunderstand, overlook",
+          "icon": "question",
+          "phoneticHintAz": "«mis-an-dır-STƏND» (səhv başa düşmək) | «o-vır-LUK» (gözündən qaçırmaq)",
+          "promptAz": "«misunderstand» və «overlook» fellərinin mənası nədir?",
+          "options": [
+            "səhv başa düşmək və gözündən qaçırmaq",
+            "araşdırmaq və sübut etmək",
+            "etiraf etmək və inandırmaq",
+            "fərz etmək və güman etmək"
+          ],
+          "correctAnswer": "səhv başa düşmək və gözündən qaçırmaq",
+          "explanationAz": "«mis-» = səhv (V3: «misunderstood»); «overlook» = vacib detalı diqqətdən kənarda qoymaq."
+        },
+        {
+          "id": "u26-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_you",
+            "lex_should_have",
+            "lex_told",
+            "lex_me",
+            "lex_the",
+            "lex_delay",
+            "lex_early"
+          ],
+          "promptAz": "Keçmiş tənqid («deməli idin») üçün düzgün modalı seçin:",
+          "translationAz": "Gecikmə haqqında mənə daha tez deməli idin.",
+          "sentenceBefore": "You",
+          "sentenceAfter": "told me about the delay earlier.",
+          "audioText": "You should have told me about the delay earlier.",
+          "options": [
+            "should have",
+            "must have",
+            "can't have"
+          ],
+          "correctAnswer": "should have",
+          "explanationAz": "Keçmişdə edilməli olub edilməyən işi tənqid edəndə «should have + V3» işlənir."
+        },
+        {
+          "id": "u26-l2-e07",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_you",
+            "lex_might_have",
+            "lex_misunderstand",
+            "lex_my",
+            "lex_message"
+          ],
+          "promptAz": "Zəif keçmiş ehtimal («səhv başa düşmüş ola bilərsən») üçün seçin:",
+          "translationAz": "Ola bilsin ki, mesajımı səhv başa düşmüsən.",
+          "sentenceBefore": "You",
+          "sentenceAfter": "misunderstood my message.",
+          "audioText": "You might have misunderstood my message.",
+          "options": [
+            "might have",
+            "should have",
+            "can't have"
+          ],
+          "correctAnswer": "might have",
+          "explanationAz": "Burada tənqid yox, ehtimal bildirilir: «might have misunderstood»."
+        },
+        {
+          "id": "u26-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_we",
+            "lex_could_have",
+            "lex_overlook",
+            "lex_that",
+            "lex_important",
+            "lex_clue"
+          ],
+          "prompt": "Biz həmin vacib ipucunu gözümüzdən qaçıra bilərdik.",
+          "audioText": "We could have overlooked that important clue.",
+          "correctSentence": "We could have overlooked that important clue",
+          "tiles": [
+            "We",
+            "could",
+            "have",
+            "overlooked",
+            "that",
+            "important",
+            "clue",
+            "should",
+            "assumed"
+          ],
+          "explanationAz": "«could have overlooked» — keçmişdə baş verməsi mümkün olan hal / fürsət."
+        },
+        {
+          "id": "u26-l2-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_i",
+            "lex_suspect",
+            "lex_that",
+            "lex_she",
+            "lex_misunderstand",
+            "lex_the",
+            "lex_rule"
+          ],
+          "prompt": "Mən şübhələnirəm ki, o (qadın) qaydanı səhv başa düşüb.",
+          "contextHintAz": "o = qadın (she)",
+          "audioText": "I suspect that she misunderstood the rule.",
+          "correctSentence": "I suspect that she misunderstood the rule",
+          "tiles": [
+            "I",
+            "suspect",
+            "that",
+            "she",
+            "misunderstood",
+            "the",
+            "rule",
+            "assumed",
+            "overlooked"
+          ],
+          "explanationAz": "«misunderstand» felinin keçmiş və V3 forması «misunderstood»dur."
+        },
+        {
+          "id": "u26-l2-e10",
+          "type": "listen_and_build",
+          "lexemeIds": [
+            "lex_do",
+            "lex_not",
+            "lex_assume",
+            "lex_he",
+            "lex_overlook",
+            "lex_the",
+            "lex_evidence"
+          ],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Do not assume he overlooked the evidence.",
+          "meaningAz": "Onun (kişi) sübutu gözündən qaçırdığını fərz etmə.",
+          "correctSentence": "Do not assume he overlooked the evidence",
+          "tiles": [
+            "Do",
+            "not",
+            "assume",
+            "he",
+            "overlooked",
+            "the",
+            "evidence",
+            "suspect",
+            "might"
+          ],
+          "explanationAz": "«assume» (sübutsuz güman etmək) + «overlooked» (gözündən qaçırdı)."
+        },
+        {
+          "id": "u26-l2-e11",
+          "type": "match_pairs",
+          "lexemeIds": [
+            "lex_might_have",
+            "lex_could_have",
+            "lex_should_have",
+            "lex_assume",
+            "lex_overlook"
+          ],
+          "promptAz": "Keçmiş modalları və felləri uyğunlaşdırın:",
+          "pairs": [
+            {
+              "id": "p1",
+              "az": "ola bilsin ki -mış",
+              "en": "might have",
+              "audioText": "might have",
+              "lexemeId": "lex_might_have"
+            },
+            {
+              "id": "p2",
+              "az": "edə bilərdi (imkan)",
+              "en": "could have",
+              "audioText": "could have",
+              "lexemeId": "lex_could_have"
+            },
+            {
+              "id": "p3",
+              "az": "etməli idi (tənqid)",
+              "en": "should have",
+              "audioText": "should have",
+              "lexemeId": "lex_should_have"
+            },
+            {
+              "id": "p4",
+              "az": "fərz etmək",
+              "en": "assume",
+              "audioText": "assume",
+              "lexemeId": "lex_assume"
+            },
+            {
+              "id": "p5",
+              "az": "gözündən qaçırmaq",
+              "en": "overlook",
+              "audioText": "overlook",
+              "lexemeId": "lex_overlook"
+            }
+          ],
+          "explanationAz": "Əla! «might have», «could have» və «should have» fərqini aydın mənimsədiniz."
+        },
+        {
+          "id": "u26-l2-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_you",
+            "lex_should_have",
+            "lex_check",
+            "lex_the",
+            "lex_report",
+            "lex_early"
+          ],
+          "prompt": "Hesabatı daha tez yoxlamalı idin.",
+          "contextHintAz": "Keçmiş tənqid: should have + V3",
+          "audioText": "You should have checked the report earlier.",
+          "correctAnswer": "You should have checked the report earlier",
+          "acceptedAnswers": [
+            "You should have checked the report sooner"
+          ],
+          "explanationAz": "«should have checked» = «yoxlamalı idin» («should've» də qəbul olunur!)."
+        }
+      ]
+    },
+    {
+      "id": "26-3",
+      "unitId": "unit-26",
+      "order": 3,
+      "titleAz": "Dəlil, Şahid və Araşdırma",
+      "titleEn": "Evidence, Witnesses & Investigation",
+      "subtitleAz": "«investigate, confirm a fact, prove, proof, witness, guilty, innocent, suspicious»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u26-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_investigate",
+            "lex_confirm_fact"
+          ],
+          "wordEn": "investigate / confirm a fact",
+          "audioText": "investigate, confirm a fact",
+          "icon": "search",
+          "phoneticHintAz": "«in-VES-ti-geyt» (about-suz!) | «kın-FÖRM ı FƏKT» (faktı təsdiqləmək)",
+          "promptAz": "«investigate» və «confirm a fact» nə deməkdir?",
+          "options": [
+            "araşdırmaq və faktı təsdiqləmək",
+            "inkar etmək və gizlətmək",
+            "fərz etmək və səhv başa düşmək",
+            "tənqid etmək və danışmaq"
+          ],
+          "correctAnswer": "araşdırmaq və faktı təsdiqləmək",
+          "explanationAz": "«investigate a problem» (birbaşa tamamlıq alır, «about»suz!). «confirm a fact» = faktı sübutla təsdiqləmək."
+        },
+        {
+          "id": "u26-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_prove",
+            "lex_proof"
+          ],
+          "wordEn": "prove / proof",
+          "audioText": "prove, proof",
+          "icon": "scale",
+          "phoneticHintAz": "«pru:v» (fel — sübut etmək) | «pru:f» (isim — sübut / dəlil)",
+          "promptAz": "«prove» və «proof» cütlüyü nə ilə fərqlənir?",
+          "options": [
+            "«prove» feldir (sübut etmək), «proof» isimdir (sübut / dəlil)",
+            "hər ikisi sifətdir",
+            "«proof» feldir, «prove» isimdir",
+            "ikisi də «şahid» deməkdir"
+          ],
+          "correctAnswer": "«prove» feldir (sübut etmək), «proof» isimdir (sübut / dəlil)",
+          "explanationAz": "Son səsə diqqət edin: «v» = fel («prove it»), «f» = isim («clear proof»)."
+        },
+        {
+          "id": "u26-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_witness"
+          ],
+          "wordEn": "witness",
+          "audioText": "witness",
+          "icon": "users",
+          "phoneticHintAz": "«VİT-nıs» — vurğu birinci hecadadır; hadisəni görən şəxs",
+          "promptAz": "«witness» sözünün mənası nədir?",
+          "options": [
+            "şahid",
+            "dəlil",
+            "şübhə",
+            "qayda"
+          ],
+          "correctAnswer": "şahid",
+          "explanationAz": "«A witness saw the car near the bridge» — «Bir şahid maşını körpünün yanında görüb»."
+        },
+        {
+          "id": "u26-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_guilty",
+            "lex_innocent"
+          ],
+          "wordEn": "guilty / innocent",
+          "audioText": "guilty, innocent",
+          "icon": "shield",
+          "phoneticHintAz": "«GİL-ti» («u» oxunmur!) | «İ-nı-sınt» (günahsız)",
+          "promptAz": "«guilty» və «innocent» sifətləri nə bildirir?",
+          "options": [
+            "günahkar və günahsız",
+            "dəqiq və yanlış",
+            "aşkar və məntiqli",
+            "təcili və təhlükəli"
+          ],
+          "correctAnswer": "günahkar və günahsız",
+          "explanationAz": "Bu iki sifət tam əks mənalıdır: «guilty» (təqsirkar) ↔ «innocent» (məsum / günahsız)."
+        },
+        {
+          "id": "u26-l3-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_suspicious"
+          ],
+          "wordEn": "suspicious",
+          "audioText": "suspicious",
+          "icon": "alert",
+          "phoneticHintAz": "«sı-SPİ-şıs» — «ci» = «ş»; vurğu ikinci hecadadır",
+          "promptAz": "«His story sounded suspicious» nə deməkdir?",
+          "options": [
+            "Onun (kişi) hekayəsi şübhəli səslənirdi",
+            "Onun (kişi) hekayəsi məntiqli səslənirdi",
+            "Onun (kişi) hekayəsi dəqiq səslənirdi",
+            "Onun (kişi) hekayəsi gülməli səslənirdi"
+          ],
+          "correctAnswer": "Onun (kişi) hekayəsi şübhəli səslənirdi",
+          "explanationAz": "«suspicious» — şübhə doğuran və ya şübhəli davranan («suspect» = fel / şübhələnmək)."
+        },
+        {
+          "id": "u26-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_we",
+            "lex_need",
+            "lex_proof",
+            "lex_before",
+            "lex_believe",
+            "lex_the",
+            "lex_story"
+          ],
+          "promptAz": "İsim yerində düzgün sözü seçin («v» yox, «f»!):",
+          "translationAz": "Hekayəyə inanmazdan əvvəl bizə aydın sübut lazımdır.",
+          "sentenceBefore": "We need clear",
+          "sentenceAfter": "before we believe the story.",
+          "audioText": "We need clear proof before we believe the story.",
+          "options": [
+            "proof",
+            "prove",
+            "witness"
+          ],
+          "correctAnswer": "proof",
+          "explanationAz": "«clear» sifətindən sonra İSİM lazımdır: «proof» («prove» feldir!)."
+        },
+        {
+          "id": "u26-l3-e07",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_the",
+            "lex_police",
+            "lex_prove",
+            "lex_that",
+            "lex_he",
+            "lex_was",
+            "lex_innocent"
+          ],
+          "promptAz": "Məna baxımından düzgün əks sözü seçin:",
+          "translationAz": "Polis onun (kişi) günahsız olduğunu sübut etdi.",
+          "sentenceBefore": "The police proved that he was",
+          "sentenceAfter": ".",
+          "audioText": "The police proved that he was innocent.",
+          "options": [
+            "innocent",
+            "suspicious",
+            "false"
+          ],
+          "correctAnswer": "innocent",
+          "explanationAz": "«innocent» = günahsız / təqsirsiz («guilty»nin əksi)."
+        },
+        {
+          "id": "u26-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_the",
+            "lex_police",
+            "lex_will",
+            "lex_investigate",
+            "lex_this",
+            "lex_suspicious",
+            "lex_story"
+          ],
+          "prompt": "Polis bu şübhəli hekayəni araşdıracaq.",
+          "audioText": "The police will investigate this suspicious story.",
+          "correctSentence": "The police will investigate this suspicious story",
+          "tiles": [
+            "The",
+            "police",
+            "will",
+            "investigate",
+            "this",
+            "suspicious",
+            "story",
+            "witness",
+            "proof"
+          ],
+          "explanationAz": "«investigate» birbaşa tamamlıq alır — «about» işlətməyin!"
+        },
+        {
+          "id": "u26-l3-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_we",
+            "lex_need",
+            "lex_evidence",
+            "lex_to",
+            "lex_confirm_fact"
+          ],
+          "prompt": "Faktı təsdiqləmək üçün bizə sübut lazımdır.",
+          "audioText": "We need evidence to confirm a fact.",
+          "correctSentence": "We need evidence to confirm a fact",
+          "tiles": [
+            "We",
+            "need",
+            "evidence",
+            "to",
+            "confirm",
+            "a",
+            "fact",
+            "prove",
+            "guilty"
+          ],
+          "explanationAz": "«evidence» sayılmayan isimdir; «confirm a fact» = «faktı təsdiqləmək»."
+        },
+        {
+          "id": "u26-l3-e10",
+          "type": "listen_and_build",
+          "lexemeIds": [
+            "lex_can",
+            "lex_the",
+            "lex_witness",
+            "lex_prove",
+            "lex_who",
+            "lex_was",
+            "lex_guilty"
+          ],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Can the witness prove who was guilty?",
+          "meaningAz": "Şahid kimin günahkar olduğunu sübut edə bilərmi?",
+          "correctSentence": "Can the witness prove who was guilty",
+          "tiles": [
+            "Can",
+            "the",
+            "witness",
+            "prove",
+            "who",
+            "was",
+            "guilty",
+            "proof",
+            "innocent"
+          ],
+          "explanationAz": "«witness» (şahid) + «prove» (fel: sübut etmək) + «guilty» (günahkar)."
+        },
+        {
+          "id": "u26-l3-e11",
+          "type": "match_pairs",
+          "lexemeIds": [
+            "lex_investigate",
+            "lex_prove",
+            "lex_proof",
+            "lex_witness",
+            "lex_guilty"
+          ],
+          "promptAz": "Araşdırma sözlərini uyğunlaşdırın:",
+          "pairs": [
+            {
+              "id": "p1",
+              "az": "araşdırmaq",
+              "en": "investigate",
+              "audioText": "investigate",
+              "lexemeId": "lex_investigate"
+            },
+            {
+              "id": "p2",
+              "az": "sübut etmək (fel)",
+              "en": "prove",
+              "audioText": "prove",
+              "lexemeId": "lex_prove"
+            },
+            {
+              "id": "p3",
+              "az": "sübut / dəlil (isim)",
+              "en": "proof",
+              "audioText": "proof",
+              "lexemeId": "lex_proof"
+            },
+            {
+              "id": "p4",
+              "az": "şahid",
+              "en": "witness",
+              "audioText": "witness",
+              "lexemeId": "lex_witness"
+            },
+            {
+              "id": "p5",
+              "az": "günahkar",
+              "en": "guilty",
+              "audioText": "guilty",
+              "lexemeId": "lex_guilty"
+            }
+          ],
+          "explanationAz": "Super! Araşdırma və məhkəmə lüğətini tam mənimsədiniz."
+        },
+        {
+          "id": "u26-l3-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_a",
+            "lex_witness",
+            "lex_saw",
+            "lex_the",
+            "lex_car",
+            "lex_near",
+            "lex_the",
+            "lex_museum"
+          ],
+          "prompt": "Bir şahid maşını muzeyin yaxınlığında gördü.",
+          "audioText": "A witness saw the car near the museum.",
+          "correctAnswer": "A witness saw the car near the museum",
+          "acceptedAnswers": [
+            "One witness saw the car near the museum"
+          ],
+          "explanationAz": "«A witness saw the car near the museum.» — aydın hadisə cümləsi."
+        }
+      ]
+    },
+    {
+      "id": "26-4",
+      "unitId": "unit-26",
+      "order": 4,
+      "titleAz": "İddia, İnkar və Etiraf",
+      "titleEn": "Claims, Denials & Confessions",
+      "subtitleAz": "«convince, accurate, false, claim, deny, admit, confess»",
+      "xpReward": 20,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u26-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_convince"
+          ],
+          "wordEn": "convince",
+          "audioText": "convince",
+          "icon": "message",
+          "phoneticHintAz": "«kın-VİNS» — vurğu ikinci hecadadır; «convince someone that...»",
+          "promptAz": "«convince» feli nə deməkdir?",
+          "options": [
+            "inandırmaq",
+            "şübhələnmək",
+            "inkar etmək",
+            "gözündən qaçırmaq"
+          ],
+          "correctAnswer": "inandırmaq",
+          "explanationAz": "«The witness convinced everyone» = «Şahid hamını inandırdı»."
+        },
+        {
+          "id": "u26-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_accurate",
+            "lex_false"
+          ],
+          "wordEn": "accurate / false",
+          "audioText": "accurate, false",
+          "icon": "target",
+          "phoneticHintAz": "«ƏK-yu-rıt» (dəqiq) | «fo:ls» (yalan / saxta / yanlış)",
+          "promptAz": "«accurate» və «false» cütlüyü nə bildirir?",
+          "options": [
+            "dəqiq (düzgün) və yalan (saxta)",
+            "günahkar və günahsız",
+            "aşkar və az ehtimal olunan",
+            "şübhəli və məntiqli"
+          ],
+          "correctAnswer": "dəqiq (düzgün) və yalan (saxta)",
+          "explanationAz": "«an accurate report» (dəqiq hesabat); «a false claim» (yalan iddia)."
+        },
+        {
+          "id": "u26-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_claim",
+            "lex_deny"
+          ],
+          "wordEn": "claim / deny",
+          "audioText": "claim, deny",
+          "icon": "mic",
+          "phoneticHintAz": "«kleym» (iddia etmək) | «di-NAY» (inkar etmək — ardınca «-ing» gəlir)",
+          "promptAz": "«claim» və «deny» felləri nə deməkdir?",
+          "options": [
+            "iddia etmək və inkar etmək",
+            "etiraf etmək və təsdiqləmək",
+            "araşdırmaq və sübut etmək",
+            "fərz etmək və şübhələnmək"
+          ],
+          "correctAnswer": "iddia etmək və inkar etmək",
+          "explanationAz": "«claim» — sübutsuz israr etmək; «deny» — inkar etmək («denied sending the message»)."
+        },
+        {
+          "id": "u26-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_admit"
+          ],
+          "wordEn": "admit",
+          "audioText": "admit",
+          "icon": "thumbs_up",
+          "phoneticHintAz": "«ıd-MİT» — keçmişdə «t» qoşalaşır: «admitted»",
+          "promptAz": "«admit» feli nə deməkdir?",
+          "options": [
+            "etiraf etmək / qəbul etmək",
+            "inkar etmək / danmaq",
+            "iddia etmək",
+            "araşdırmaq"
+          ],
+          "correctAnswer": "etiraf etmək / qəbul etmək",
+          "explanationAz": "«Kamran admitted making a mistake» — «Kamran səhv etdiyini etiraf etdi» («-ing» ilə!)."
+        },
+        {
+          "id": "u26-l4-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": [
+            "lex_confess"
+          ],
+          "wordEn": "confess",
+          "audioText": "confess",
+          "icon": "message",
+          "phoneticHintAz": "«kın-FES» — «admit»dən daha güclüdür; ciddi günahı boynuna almaq",
+          "promptAz": "«confess» feli «admit»dən nə ilə fərqlənir?",
+          "options": [
+            "Daha güclüdür — adətən ciddi səhv və ya günahı etiraf etməkdir",
+            "«inkar etmək» deməkdir",
+            "Yalnız gələcək zamanda işlənir",
+            "İsimdir, fel deyil"
+          ],
+          "correctAnswer": "Daha güclüdür — adətən ciddi səhv və ya günahı etiraf etməkdir",
+          "explanationAz": "«confess to stealing the key» = açarı oğurladığını boynuna almaq (etiraf etmək)."
+        },
+        {
+          "id": "u26-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_she",
+            "lex_deny",
+            "lex_send",
+            "lex_that",
+            "lex_message"
+          ],
+          "promptAz": "«inkar etdi» mənasında düzgün feli seçin:",
+          "translationAz": "Nigar həmin mesajı göndərdiyini inkar etdi.",
+          "sentenceBefore": "Nigar",
+          "sentenceAfter": "sending that message.",
+          "audioText": "Nigar denied sending that message.",
+          "options": [
+            "denied",
+            "admitted",
+            "claimed"
+          ],
+          "correctAnswer": "denied",
+          "explanationAz": "«deny + -ing» («denied sending») = bir işi etdiyini inkar etmək!"
+        },
+        {
+          "id": "u26-l4-e07",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_the",
+            "lex_report",
+            "lex_must",
+            "lex_accurate",
+            "lex_before",
+            "lex_we",
+            "lex_send",
+            "lex_it"
+          ],
+          "promptAz": "«dəqiq» mənasında düzgün sifəti seçin:",
+          "translationAz": "Göndərməzdən əvvəl hesabat dəqiq olmalıdır.",
+          "sentenceBefore": "The report must be",
+          "sentenceAfter": "before we send it.",
+          "audioText": "The report must be accurate before we send it.",
+          "options": [
+            "accurate",
+            "false",
+            "guilty"
+          ],
+          "correctAnswer": "accurate",
+          "explanationAz": "«accurate» = faktlara və rəqəmlərə uyğun, dəqiq."
+        },
+        {
+          "id": "u26-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_his",
+            "lex_claim",
+            "lex_was",
+            "lex_false",
+            "lex_so",
+            "lex_he",
+            "lex_didnt",
+            "lex_convince",
+            "lex_us"
+          ],
+          "prompt": "Onun (kişi) iddiası yalan idi, ona görə bizi inandıra bilmədi.",
+          "contextHintAz": "onun = kişi (his / he)",
+          "audioText": "His claim was false, so he did not convince us.",
+          "correctSentence": "His claim was false so he did not convince us",
+          "tiles": [
+            "His",
+            "claim",
+            "was",
+            "false",
+            "so",
+            "he",
+            "did",
+            "not",
+            "convince",
+            "us",
+            "accurate",
+            "admit"
+          ],
+          "explanationAz": "«claim» (iddia), «false» (yalan), «convince» (inandırmaq)."
+        },
+        {
+          "id": "u26-l4-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_admit",
+            "lex_make",
+            "lex_a",
+            "lex_mistake",
+            "lex_in",
+            "lex_the",
+            "lex_report"
+          ],
+          "prompt": "Kamran hesabatda səhv etdiyini etiraf etdi.",
+          "audioText": "Kamran admitted making a mistake in the report.",
+          "correctSentence": "Kamran admitted making a mistake in the report",
+          "tiles": [
+            "Kamran",
+            "admitted",
+            "making",
+            "a",
+            "mistake",
+            "in",
+            "the",
+            "report",
+            "denied",
+            "claimed"
+          ],
+          "explanationAz": "«admit» felindən sonra da «-ing» işlənir: «admitted making a mistake»."
+        },
+        {
+          "id": "u26-l4-e10",
+          "type": "listen_and_build",
+          "lexemeIds": [
+            "lex_he",
+            "lex_finally",
+            "lex_confess",
+            "lex_to",
+            "lex_steal",
+            "lex_the",
+            "lex_key"
+          ],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "He finally confessed to stealing the key.",
+          "meaningAz": "O (kişi) nəhayət açarı oğurladığını etiraf etdi.",
+          "correctSentence": "He finally confessed to stealing the key",
+          "tiles": [
+            "He",
+            "finally",
+            "confessed",
+            "to",
+            "stealing",
+            "the",
+            "key",
+            "denied",
+            "convinced"
+          ],
+          "explanationAz": "«confess to + -ing» — ciddi günahını etiraf etmək!"
+        },
+        {
+          "id": "u26-l4-e11",
+          "type": "match_pairs",
+          "lexemeIds": [
+            "lex_convince",
+            "lex_accurate",
+            "lex_false",
+            "lex_deny",
+            "lex_confess"
+          ],
+          "promptAz": "İddia və etiraf sözlərini uyğunlaşdırın:",
+          "pairs": [
+            {
+              "id": "p1",
+              "az": "inandırmaq",
+              "en": "convince",
+              "audioText": "convince",
+              "lexemeId": "lex_convince"
+            },
+            {
+              "id": "p2",
+              "az": "dəqiq / düzgün",
+              "en": "accurate",
+              "audioText": "accurate",
+              "lexemeId": "lex_accurate"
+            },
+            {
+              "id": "p3",
+              "az": "yalan / saxta",
+              "en": "false",
+              "audioText": "false",
+              "lexemeId": "lex_false"
+            },
+            {
+              "id": "p4",
+              "az": "inkar etmək",
+              "en": "deny",
+              "audioText": "deny",
+              "lexemeId": "lex_deny"
+            },
+            {
+              "id": "p5",
+              "az": "günahını etiraf etmək",
+              "en": "confess",
+              "audioText": "confess",
+              "lexemeId": "lex_confess"
+            }
+          ],
+          "explanationAz": "Əla! İddia, inkar və etiraf lüğətini tam öyrəndiniz."
+        },
+        {
+          "id": "u26-l4-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_he",
+            "lex_claim",
+            "lex_that",
+            "lex_he",
+            "lex_was",
+            "lex_at",
+            "lex_home",
+            "lex_night"
+          ],
+          "prompt": "O (kişi) gecə evdə olduğunu iddia etdi.",
+          "contextHintAz": "o = kişi (he); claim = iddia etmək",
+          "audioText": "He claimed that he was at home last night.",
+          "correctAnswer": "He claimed that he was at home last night",
+          "acceptedAnswers": [
+            "He claimed he was at home last night"
+          ],
+          "explanationAz": "«claimed that he was...» — «that» istəyə bağlıdır (hər iki forma düzgündür)."
+        }
+      ]
+    },
+    {
+      "id": "26-5",
+      "unitId": "unit-26",
+      "order": 5,
+      "titleAz": "Bölmə 26 Yekun Sınağı: Keçmiş Modallar və Araşdırma",
+      "titleEn": "Unit 26 Review: Past Modals & Deduction",
+      "subtitleAz": "«must have, can't have, might have, could have, should have» və bütün istintaq lüğəti",
+      "xpReward": 30,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u26-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_he",
+            "lex_cant_have",
+            "lex_stolen",
+            "lex_the",
+            "lex_car",
+            "lex_he",
+            "lex_was",
+            "lex_with",
+            "lex_us"
+          ],
+          "promptAz": "Dəlilə görə mümkünsüzlüyü («oğurlamış ola bilməz») seçin:",
+          "translationAz": "Murad maşını oğurlamış ola bilməz; dünən bizimlə idi.",
+          "sentenceBefore": "Murad",
+          "sentenceAfter": "stolen the car; he was with us yesterday.",
+          "audioText": "Murad can't have stolen the car; he was with us yesterday.",
+          "options": [
+            "can't have",
+            "mustn't have",
+            "should have"
+          ],
+          "correctAnswer": "can't have",
+          "explanationAz": "Keçmişdə mümkünsüzlük («ola bilməz») üçün «can't have + V3» işlənir!"
+        },
+        {
+          "id": "u26-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_you",
+            "lex_should_have",
+            "lex_confirm_fact"
+          ],
+          "promptAz": "Tənqid («yoxlamalı idin») üçün düzgün modalı seçin:",
+          "translationAz": "Əvvəlcə faktı təsdiqləməli idin.",
+          "sentenceBefore": "You",
+          "sentenceAfter": "confirmed the fact first.",
+          "audioText": "You should have confirmed the fact first.",
+          "options": [
+            "should have",
+            "must have",
+            "might have"
+          ],
+          "correctAnswer": "should have",
+          "explanationAz": "«təsdiqləməli idin» (tənqid / peşmanlıq) = «should have confirmed»."
+        },
+        {
+          "id": "u26-l5-e03",
+          "type": "fill_blank",
+          "lexemeIds": [
+            "lex_the",
+            "lex_witness",
+            "lex_convince",
+            "lex_with",
+            "lex_accurate",
+            "lex_proof"
+          ],
+          "promptAz": "Məna baxımından düzgün sifəti seçin:",
+          "translationAz": "Şahid dəqiq sübutla hamını inandırdı.",
+          "sentenceBefore": "The witness convinced everyone with",
+          "sentenceAfter": "proof.",
+          "audioText": "The witness convinced everyone with accurate proof.",
+          "options": [
+            "accurate",
+            "false",
+            "guilty"
+          ],
+          "correctAnswer": "accurate",
+          "explanationAz": "Hamını inandıran sübut dəqiq («accurate») olmalıdır."
+        },
+        {
+          "id": "u26-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_they",
+            "lex_might_have",
+            "lex_left_past",
+            "lex_early",
+            "lex_because",
+            "lex_the",
+            "lex_rain"
+          ],
+          "prompt": "Ola bilsin ki, onlar yağışa görə tez çıxmışlar.",
+          "audioText": "They might have left early because of the rain.",
+          "correctSentence": "They might have left early because of the rain",
+          "tiles": [
+            "They",
+            "might",
+            "have",
+            "left",
+            "early",
+            "because",
+            "of",
+            "the",
+            "rain",
+            "must",
+            "should"
+          ],
+          "explanationAz": "«might have left» — zəif keçmiş ehtimal."
+        },
+        {
+          "id": "u26-l5-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_we",
+            "lex_could_have",
+            "lex_solve",
+            "lex_this",
+            "lex_issue",
+            "lex_together"
+          ],
+          "prompt": "Biz bu məsələni birlikdə həll edə bilərdik.",
+          "audioText": "We could have solved this issue together.",
+          "correctSentence": "We could have solved this issue together",
+          "tiles": [
+            "We",
+            "could",
+            "have",
+            "solved",
+            "this",
+            "issue",
+            "together",
+            "should",
+            "must"
+          ],
+          "explanationAz": "«could have solved» — istifadə edilməmiş keçmiş imkan."
+        },
+        {
+          "id": "u26-l5-e06",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": [
+            "lex_apparently",
+            "lex_the",
+            "lex_story",
+            "lex_was",
+            "lex_suspicious",
+            "lex_and",
+            "lex_false"
+          ],
+          "prompt": "Apparently, the story was suspicious and false.",
+          "audioText": "Apparently, the story was suspicious and false.",
+          "correctSentence": "Görünür hekayə şübhəli və yalan idi",
+          "tiles": [
+            "Görünür",
+            "hekayə",
+            "şübhəli",
+            "və",
+            "yalan",
+            "idi",
+            "məntiqli",
+            "dəqiq"
+          ],
+          "explanationAz": "«Apparently» = «Görünür / deyilənə görə»; «suspicious and false» = «şübhəli və yalan»."
+        },
+        {
+          "id": "u26-l5-e07",
+          "type": "listen_and_build",
+          "lexemeIds": [
+            "lex_it",
+            "lex_is",
+            "lex_obvious",
+            "lex_that",
+            "lex_she",
+            "lex_is",
+            "lex_innocent"
+          ],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "It is obvious that she is completely innocent.",
+          "meaningAz": "Onun (qadın) tamamilə günahsız olduğu açıq-aydındır.",
+          "correctSentence": "It is obvious that she is completely innocent",
+          "tiles": [
+            "It",
+            "is",
+            "obvious",
+            "that",
+            "she",
+            "is",
+            "completely",
+            "innocent",
+            "guilty",
+            "unlikely"
+          ],
+          "explanationAz": "«obvious» (açıq-aydın) + «innocent» (günahsız)."
+        },
+        {
+          "id": "u26-l5-e08",
+          "type": "listen_and_build",
+          "lexemeIds": [
+            "lex_do",
+            "lex_not",
+            "lex_assume",
+            "lex_a",
+            "lex_claim",
+            "lex_before",
+            "lex_you",
+            "lex_investigate",
+            "lex_it"
+          ],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Do not assume a claim before you investigate it.",
+          "meaningAz": "Araşdırmazdan əvvəl bir iddianı doğru fərz etmə.",
+          "correctSentence": "Do not assume a claim before you investigate it",
+          "tiles": [
+            "Do",
+            "not",
+            "assume",
+            "a",
+            "claim",
+            "before",
+            "you",
+            "investigate",
+            "it",
+            "deny",
+            "confess"
+          ],
+          "explanationAz": "«assume» (fərz etmək), «claim» (iddia), «investigate» (araşdırmaq)."
+        },
+        {
+          "id": "u26-l5-e09",
+          "type": "match_pairs",
+          "lexemeIds": [
+            "lex_suspect",
+            "lex_logical",
+            "lex_reasonable",
+            "lex_admit",
+            "lex_confirm_fact"
+          ],
+          "promptAz": "Bölmə 26-nın açar sözlərini uyğunlaşdırın:",
+          "pairs": [
+            {
+              "id": "p1",
+              "az": "şübhələnmək",
+              "en": "suspect",
+              "audioText": "suspect",
+              "lexemeId": "lex_suspect"
+            },
+            {
+              "id": "p2",
+              "az": "məntiqli",
+              "en": "logical",
+              "audioText": "logical",
+              "lexemeId": "lex_logical"
+            },
+            {
+              "id": "p3",
+              "az": "ağlabatan / əsaslı",
+              "en": "reasonable",
+              "audioText": "reasonable",
+              "lexemeId": "lex_reasonable"
+            },
+            {
+              "id": "p4",
+              "az": "etiraf etmək",
+              "en": "admit",
+              "audioText": "admit",
+              "lexemeId": "lex_admit"
+            },
+            {
+              "id": "p5",
+              "az": "faktı təsdiqləmək",
+              "en": "confirm a fact",
+              "audioText": "confirm a fact",
+              "lexemeId": "lex_confirm_fact"
+            }
+          ],
+          "explanationAz": "Əla! Bölmə 26-nın əsas lüğətini tam təkrarladınız."
+        },
+        {
+          "id": "u26-l5-e10",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": [
+            "lex_she",
+            "lex_definitely",
+            "lex_overlook",
+            "lex_an",
+            "lex_important",
+            "lex_clue"
+          ],
+          "prompt": "Leyla definitely overlooked an important clue.",
+          "audioText": "Leyla definitely overlooked an important clue.",
+          "correctAnswer": "Leyla mütləq vacib bir ipucunu gözündən qaçırdı",
+          "acceptedAnswers": [
+            "Leyla şübhəsiz vacib bir ipucunu gözündən qaçırdı",
+            "Leyla qətiyyən vacib bir ipucunu gözündən qaçırdı"
+          ],
+          "explanationAz": "«definitely» = «mütləq / şübhəsiz»; «overlooked» = «gözündən qaçırdı»."
+        },
+        {
+          "id": "u26-l5-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_deny",
+            "lex_send",
+            "lex_the",
+            "lex_false",
+            "lex_message"
+          ],
+          "prompt": "Kamran yalan mesajı göndərdiyini inkar etdi.",
+          "audioText": "Kamran denied sending the false message.",
+          "correctAnswer": "Kamran denied sending the false message",
+          "acceptedAnswers": [
+            "Kamran denied that he sent the false message"
+          ],
+          "explanationAz": "«denied sending» = «göndərdiyini inkar etdi»."
+        },
+        {
+          "id": "u26-l5-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": [
+            "lex_he",
+            "lex_must_have",
+            "lex_been",
+            "lex_guilty",
+            "lex_because",
+            "lex_he",
+            "lex_finally",
+            "lex_confess"
+          ],
+          "prompt": "O (kişi) günahkar olmuş olmalıdır, çünki nəhayət etiraf etdi.",
+          "contextHintAz": "o = kişi (he); must have been guilty",
+          "audioText": "He must have been guilty because he finally confessed.",
+          "correctAnswer": "He must have been guilty because he finally confessed",
+          "acceptedAnswers": [
+            "He must have been guilty, since he finally confessed"
+          ],
+          "explanationAz": "Təbriklər! Keçmiş modallar, məntiqi nəticə və araşdırma lüğətini tam mənimsədiniz!"
+        }
+      ]
+    }
+  ]
+}

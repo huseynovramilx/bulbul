@@ -209,7 +209,7 @@ export type PlacementQuestion = z.infer<typeof PlacementQuestionSchema>;
 export const PlacementTestSchema = z.object({
   titleAz: z.string().min(1),
   subtitleAz: z.string().min(1),
-  questions: z.array(PlacementQuestionSchema).min(8).max(24),
+  questions: z.array(PlacementQuestionSchema).min(8).max(40),
 });
 
 export type PlacementTest = z.infer<typeof PlacementTestSchema>;

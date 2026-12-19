@@ -1,0 +1,957 @@
+{
+  "id": "unit-23",
+  "number": 23,
+  "cefrLevel": "B1",
+  "titleAz": "Cəmiyyət, Ekologiya və Dolayı Suallar",
+  "titleEn": "Society, Environment & Indirect Questions",
+  "descriptionAz": "Ekologiya və təbiət sözləri, cəmiyyət və bank xidmətləri, sual quyruqları («isn't it? / don't you? / haven't you?»), nəzakətli dolayı suallar («Could you tell me where the bank is?» — düz söz sırası!) və sabit sözönülər («depend on», «responsible for», «interested in», «apologize for»).",
+  "theme": "indigo",
+  "grammarTip": {
+    "titleAz": "Bölmə 23 Qrammatika İpucu: Dolayı Suallar, Sual Quyruqları və Sabit Sözönülər",
+    "summaryAz": "Nəzakətli dolayı suallarda düz söz sırasını («where the bank is»), sual quyruqlarını («isn't it? / don't you?») və sabit sözönüləri («depend on», «responsible for») mənimsəyərək B1 səviyyəsində təbii danışaq!",
+    "sections": [
+      {
+        "headingAz": "1. Nəzakətli Dolayı Suallar (Indirect Questions): Düz Söz Sırası!",
+        "explanationAz": "Birbaşa «Where is the bank?» sualı normaldır, amma tanımadığınız insandan və ya bankda daha nəzakətli soruşmaq üçün «Could you tell me...» və ya «Do you know...» işlədirik. Ən vacib B1 qaydası: bu başlanğıcdan SONRA sual forması yox, düz cümlə sırası (Mübtəda + Fel) gəlir və «do / does / did» köməkçiləri düşür! «Hə/yox» suallarında isə araya «if» artırılır:",
+        "contrastPairs": [
+          {
+            "az": "Bankın harada olduğunu mənə deyə bilərsinizmi?",
+            "en": "Could you tell me where the bank is?",
+            "audioText": "Could you tell me where the bank is?",
+            "wrongEn": "Could you tell me where is the bank?",
+            "noteAz": "«where»dən sonra mübtəda («the bank») feldən («is») ÖNƏ keçir!"
+          },
+          {
+            "az": "Saat neçədə açıldığını bilirsinizmi? / Kartla ödəyə biləcəyimi deyə bilərsinizmi?",
+            "en": "Do you know what time it opens? / Could you tell me if I can pay by card?",
+            "audioText": "Do you know what time it opens? Could you tell me if I can pay by card?",
+            "wrongEn": "Do you know what time does it open?",
+            "noteAz": "«does» düşür və fel «-s» alır («it opens»); «hə/yox» dolayı sualında «if» işlənir."
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Sual Quyruqları (Question Tags): «isn't it?», «don't you?», «haven't you?»",
+        "explanationAz": "Azərbaycancada təsdiqlətmək üçün hər cümlənin sonuna universal olaraq «elə deyilmi?» əlavə edirik. İngiliscədə isə sual quyruğu əsas cümlənin köməkçi felini və mübtədasını təkrar edir, amma işarəsi ƏKS olur: təsdiq cümlə -> inkar quyruq; inkar cümlə -> təsdiq quyruq!",
+        "contrastPairs": [
+          {
+            "az": "İqlim dəyişir, elə deyilmi? / Sən plastiki təkrar emal edirsən, elə deyilmi?",
+            "en": "The climate is changing, isn't it? / You recycle plastic, don't you?",
+            "audioText": "The climate is changing, isn't it? You recycle plastic, don't you?",
+            "wrongEn": "You recycle plastic, isn't it?",
+            "noteAz": "«is» varsa «isn't it?», sadə indiki zaman feli varsa «don't you? / doesn't it?» işlənir — hər yerə «isn't it?» qoymayın!"
+          },
+          {
+            "az": "Yeni qaydanı oxumusan, elə deyilmi? / Kartını itirməmisən, eləmi?",
+            "en": "You have read the new rule, haven't you? / You haven't lost your card, have you?",
+            "audioText": "You have read the new rule, haven't you? You haven't lost your card, have you?",
+            "wrongEn": "You haven't lost your card, haven't you?",
+            "noteAz": "Cümlə inkardırsa («haven't»), quyruq təsdiq olur («have you?»)."
+          }
+        ]
+      },
+      {
+        "headingAz": "3. Sabit Sözönülər (Dependent Prepositions): «depend on», «responsible for» və s.",
+        "explanationAz": "Azərbaycandakı «-dan/-dən», «-a/-ə» şəkilçiləri tez-tez tələyə salır — məsələn, «-dan asılı olmaq» ingiliscədə «depend from» DEYİL, həmişə «depend on»dur! B1 səviyyəsində bu 8 sabit cütlüyü birlikdə əzbərləyin:",
+        "contrastPairs": [
+          {
+            "az": "Gələcəyimiz təmiz enerjidən asılıdır. / Biz təbiətə görə məsuliyyət daşıyırıq.",
+            "en": "Our future depends on clean energy. / We are responsible for nature.",
+            "audioText": "Our future depends on clean energy. We are responsible for nature.",
+            "wrongEn": "Our future depends from clean energy. / We are responsible of nature.",
+            "noteAz": "«depend on» («from» YOX!), «responsible for», «apologize for» (üzr istəmək)!"
+          },
+          {
+            "az": "O (qadın) enerji ilə maraqlanır. / Bu kart sənə məxsusdur. / Qaydalara bələdəm.",
+            "en": "She is interested in energy. / This card belongs to you. / I am familiar with the rules.",
+            "audioText": "She is interested in energy. This card belongs to you. I am familiar with the rules.",
+            "wrongEn": "She is interested on energy. / This card belongs you.",
+            "noteAz": "«interested in», «succeed in» (uğur qazanmaq), «belong to», «similar to» (oxşar), «familiar with» (tanış)!"
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz diqqəti: «environment» («in-VAY-rın-mınt») sözündə ortadakı «n» yumşaqdır; «recycle» («ri:-SAY-kıl») sözündə ilk «c» «s», ikinci «c» «k» oxunur; «government» («QA-vırn-mınt») sözündə «o» qısa «a»dır; «apologize» («ı-PA-lı-cayz») sözündə isə «g» yumşaq «c» səslənir!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "23-1",
+      "unitId": "unit-23",
+      "order": 1,
+      "titleAz": "Ekologiya, Təbiət və Sual Quyruqları",
+      "titleEn": "Environment, Nature & Question Tags",
+      "subtitleAz": "«environment, nature, climate, pollution, energy, waste, plastic, recycle» və «isn't it? / don't you?»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u23-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_environment", "lex_nature"],
+          "wordEn": "environment / nature",
+          "audioText": "environment, nature",
+          "icon": "globe",
+          "phoneticHintAz": "«in-VAY-rın-mınt» (ətraf mühit) | «NEY-çır» (təbiət — «-ture» = «çır»)",
+          "promptAz": "«environment» və «nature» sözlərinin mənası nədir?",
+          "options": [
+            "ətraf mühit və təbiət",
+            "hökumət və cəmiyyət",
+            "iqlim və enerji",
+            "qanun və qayda"
+          ],
+          "correctAnswer": "ətraf mühit və təbiət",
+          "explanationAz": "«environment» — ətraf mühit («the environment»), «nature» — təbiət (ümumi mənada «in nature» artiklsız işlənir)."
+        },
+        {
+          "id": "u23-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_climate", "lex_pollution"],
+          "wordEn": "climate / pollution",
+          "audioText": "climate, pollution",
+          "icon": "sun",
+          "phoneticHintAz": "«KLAY-mıt» (iqlim) | «pı-LU:-şın» (çirklənmə — «-tion» = «şın»)",
+          "promptAz": "«climate» və «pollution» nə deməkdir?",
+          "options": [
+            "iqlim və çirklənmə",
+            "tullantı və plastik",
+            "enerji və təbiət",
+            "vətəndaş və icma"
+          ],
+          "correctAnswer": "iqlim və çirklənmə",
+          "explanationAz": "«climate» — iqlim («climate change» = iqlim dəyişikliyi); «pollution» — çirklənmə («air pollution» = hava çirklənməsi)."
+        },
+        {
+          "id": "u23-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_energy", "lex_waste"],
+          "wordEn": "energy / waste",
+          "audioText": "energy, waste",
+          "icon": "zap",
+          "phoneticHintAz": "«E-nır-ci» (enerji — vurğu ilk hecada) | «weyst» (tullantı / israf)",
+          "promptAz": "«energy» və «waste» sözləri nə bildirir?",
+          "options": [
+            "enerji və tullantı (israf)",
+            "nağd pul və bank kartı",
+            "qanun və hökumət",
+            "ətraf mühit və iqlim"
+          ],
+          "correctAnswer": "enerji və tullantı (israf)",
+          "explanationAz": "«energy» — enerji («clean energy»); «waste» — tullantı və ya israf («reduce waste» = tullantını azaltmaq)."
+        },
+        {
+          "id": "u23-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_plastic"],
+          "wordEn": "plastic",
+          "audioText": "plastic",
+          "icon": "bag",
+          "phoneticHintAz": "«PLƏS-tik» — ilk sait bizim «ə» səsidir",
+          "promptAz": "«plastic» sözünün tərcüməsi nədir?",
+          "options": ["plastik", "kağız", "şüşə", "metal"],
+          "correctAnswer": "plastik",
+          "explanationAz": "«plastic» — plastik («plastic bags» = plastik torbalar, «plastic waste» = plastik tullantı)."
+        },
+        {
+          "id": "u23-l1-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_recycle"],
+          "wordEn": "recycle",
+          "audioText": "recycle",
+          "icon": "recycle",
+          "phoneticHintAz": "«ri:-SAY-kıl» — ilk «c» hərfi «s», ikinci «c» isə «k» kimi oxunur",
+          "promptAz": "«recycle» feli nə deməkdir?",
+          "options": [
+            "təkrar emal etmək",
+            "israf etmək",
+            "çirkləndirmək",
+            "üzr istəmək"
+          ],
+          "correctAnswer": "təkrar emal etmək",
+          "explanationAz": "«recycle» — plastik, şüşə və kağız kimi materialları təkrar emal etmək deməkdir."
+        },
+        {
+          "id": "u23-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_climate", "lex_is", "lex_change", "lex_fast", "lex_isnt", "lex_it"],
+          "promptAz": "Sual quyruğunu tamamlayın: «İqlim sürətlə dəyişir, elə deyilmi?»",
+          "translationAz": "İqlim sürətlə dəyişir, elə deyilmi?",
+          "sentenceBefore": "The climate is changing fast,",
+          "sentenceAfter": "?",
+          "audioText": "The climate is changing fast, isn't it?",
+          "options": ["isn't it", "doesn't it", "aren't they"],
+          "correctAnswer": "isn't it",
+          "explanationAz": "Əsas cümlədə «is» («is changing») işləndiyi və «the climate» tək olduğu üçün sual quyruğu «isn't it?» olur!"
+        },
+        {
+          "id": "u23-l1-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_you", "lex_recycle", "lex_plastic", "lex_at", "lex_home", "lex_dont"],
+          "promptAz": "Düzgün sual quyruğunu seçin: «Siz evdə plastiki təkrar emal edirsiniz, elə deyilmi?»",
+          "translationAz": "Siz evdə plastiki təkrar emal edirsiniz, elə deyilmi?",
+          "sentenceBefore": "You recycle plastic at home,",
+          "sentenceAfter": "?",
+          "audioText": "You recycle plastic at home, don't you?",
+          "options": ["don't you", "isn't it", "aren't you"],
+          "correctAnswer": "don't you",
+          "explanationAz": "Sadə indiki zaman feli («recycle») ilə köməkçi fel «do» olur: «You recycle..., don't you?»"
+        },
+        {
+          "id": "u23-l1-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_environment", "lex_and", "lex_nature", "lex_are", "lex_important"],
+          "prompt": "Ətraf mühit və təbiət vacibdir.",
+          "audioText": "The environment and nature are important.",
+          "correctSentence": "The environment and nature are important",
+          "tiles": ["The", "environment", "and", "nature", "are", "important", "is", "pollution"],
+          "explanationAz": "«The environment and nature» iki anlayış olduğuna görə cəm xəbər («are») alır."
+        },
+        {
+          "id": "u23-l1-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_pollution", "lex_is", "lex_a", "lex_big", "lex_problem", "lex_isnt", "lex_it"],
+          "prompt": "Hava çirklənməsi böyük problemdir, elə deyilmi?",
+          "audioText": "Air pollution is a big problem, isn't it?",
+          "correctSentence": "Air pollution is a big problem isn't it",
+          "tiles": ["Air", "pollution", "is", "a", "big", "problem", "isn't", "it", "doesn't", "energy"],
+          "explanationAz": "«Air pollution is..., isn't it?» — «is» köməkçisi quyruqda «isn't it?» şəklinə düşür."
+        },
+        {
+          "id": "u23-l1-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_we", "lex_need", "lex_clean", "lex_energy", "lex_and", "lex_waste"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "We need clean energy and less waste.",
+          "meaningAz": "Bizə təmiz enerji və daha az tullantı lazımdır.",
+          "correctSentence": "We need clean energy and less waste",
+          "tiles": ["We", "need", "clean", "energy", "and", "less", "waste", "plastic", "more"],
+          "explanationAz": "«We need clean energy and less waste.» — «less waste» = «daha az tullantı»."
+        },
+        {
+          "id": "u23-l1-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_environment", "lex_nature", "lex_climate", "lex_pollution", "lex_recycle"],
+          "promptAz": "Ekologiya sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "ətraf mühit", "en": "environment", "audioText": "environment", "lexemeId": "lex_environment" },
+            { "id": "p2", "az": "təbiət", "en": "nature", "audioText": "nature", "lexemeId": "lex_nature" },
+            { "id": "p3", "az": "iqlim", "en": "climate", "audioText": "climate", "lexemeId": "lex_climate" },
+            { "id": "p4", "az": "çirklənmə", "en": "pollution", "audioText": "pollution", "lexemeId": "lex_pollution" },
+            { "id": "p5", "az": "təkrar emal etmək", "en": "recycle", "audioText": "recycle", "lexemeId": "lex_recycle" }
+          ],
+          "explanationAz": "Əla! Ətraf mühit və iqlim lüğətini tam mənimsədiniz."
+        },
+        {
+          "id": "u23-l1-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_you", "lex_recycle", "lex_plastic", "lex_waste", "lex_dont"],
+          "prompt": "Siz plastik tullantını təkrar emal edirsiniz, elə deyilmi?",
+          "audioText": "You recycle plastic waste, don't you?",
+          "correctAnswer": "You recycle plastic waste, don't you",
+          "acceptedAnswers": [
+            "You recycle the plastic waste, don't you"
+          ],
+          "explanationAz": "«You recycle plastic waste, don't you?» — təsdiq cümlədən sonra «don't you?» sual quyruğu işlənir."
+        }
+      ]
+    },
+    {
+      "id": "23-2",
+      "unitId": "unit-23",
+      "order": 2,
+      "titleAz": "Cəmiyyət, Qanun və Yaşıl Həllər",
+      "titleEn": "Society, Laws & Eco Action",
+      "subtitleAz": "«save, reduce, society, community, citizen, law, rule» və «haven't you?»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u23-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_save", "lex_reduce"],
+          "wordEn": "save / reduce",
+          "audioText": "save, reduce",
+          "icon": "shield",
+          "phoneticHintAz": "«seyv» (qənaət etmək / xilas etmək) | «ri-DU:S» (azaltmaq — «c» = «s»)",
+          "promptAz": "«save» və «reduce» fellərinin mənası nədir?",
+          "options": [
+            "qənaət etmək (xilas etmək) və azaltmaq",
+            "çirkləndirmək və ödəmək",
+            "üzr istəmək və gözləmək",
+            "dəyişmək və itirmək"
+          ],
+          "correctAnswer": "qənaət etmək (xilas etmək) və azaltmaq",
+          "explanationAz": "«save energy / water» = enerjiyə / suya qənaət etmək; «reduce waste / pollution» = tullantını / çirklənməni azaltmaq."
+        },
+        {
+          "id": "u23-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_society", "lex_community"],
+          "wordEn": "society / community",
+          "audioText": "society, community",
+          "icon": "users",
+          "phoneticHintAz": "«sı-SAY-ı-ti» (cəmiyyət) | «kı-MYU:-nı-ti» (icma / birlik)",
+          "promptAz": "«society» və «community» sözləri nə deməkdir?",
+          "options": [
+            "cəmiyyət və icma (birlik)",
+            "hökumət və bank",
+            "təbiət və iqlim",
+            "qanun və hesab"
+          ],
+          "correctAnswer": "cəmiyyət və icma (birlik)",
+          "explanationAz": "«society» — geniş cəmiyyət; «community» — məhəllə, şəhər və ya ortaq maraq ətrafındakı icma."
+        },
+        {
+          "id": "u23-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_citizen"],
+          "wordEn": "citizen",
+          "audioText": "citizen",
+          "icon": "user",
+          "phoneticHintAz": "«Sİ-ti-zın» — «c» hərfi «s» kimi, vurğu birinci hecada oxunur",
+          "promptAz": "«citizen» sözünün mənası nədir?",
+          "options": ["vətəndaş", "menecer", "müəllim", "bələdçi"],
+          "correctAnswer": "vətəndaş",
+          "explanationAz": "«citizen» — «vətəndaş» deməkdir (məsələn: «Every citizen» = Hər bir vətəndaş)."
+        },
+        {
+          "id": "u23-l2-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_law"],
+          "wordEn": "law",
+          "audioText": "law",
+          "icon": "scale",
+          "phoneticHintAz": "«lo:» — uzun «o:» ilə («follow the law» = qanuna əməl etmək)",
+          "promptAz": "«law» sözü nə deməkdir?",
+          "options": ["qanun", "hesab", "problem", "enerji"],
+          "correctAnswer": "qanun",
+          "explanationAz": "«law» — rəsmi «qanun» deməkdir («break the law» = qanunu pozmaq, «follow the law» = qanuna əməl etmək)."
+        },
+        {
+          "id": "u23-l2-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_rule"],
+          "wordEn": "rule",
+          "audioText": "rule",
+          "icon": "check",
+          "phoneticHintAz": "«ru:l» — uzun «u:» ilə; cəm forması: «rules»",
+          "promptAz": "«rule» sözünün tərcüməsi nədir?",
+          "options": ["qayda", "tullantı", "məzuniyyət", "kart"],
+          "correctAnswer": "qayda",
+          "explanationAz": "«rule» — məktəbdə, bankda və ya cəmiyyətdə tətbiq olunan «qayda»dır."
+        },
+        {
+          "id": "u23-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_you", "lex_have", "lex_read", "lex_the", "lex_new", "lex_rule", "lex_havent"],
+          "promptAz": "Sual quyruğunu tamamlayın: «Yeni qaydanı oxumusan, elə deyilmi?»",
+          "translationAz": "Yeni qaydanı oxumusan, elə deyilmi?",
+          "sentenceBefore": "You have read the new rule,",
+          "sentenceAfter": "?",
+          "audioText": "You have read the new rule, haven't you?",
+          "options": ["haven't you", "don't you", "isn't it"],
+          "correctAnswer": "haven't you",
+          "explanationAz": "Cümlədə «have read» (Present Perfect) işləndiyi üçün sual quyruğu «haven't you?» olur!"
+        },
+        {
+          "id": "u23-l2-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_citizen", "lex_should", "lex_help", "lex_save", "lex_energy", "lex_and", "lex_water"],
+          "promptAz": "Boşluğu doldurun: «Hər vətəndaş enerjiyə və suya qənaət etməyə kömək etməlidir.»",
+          "translationAz": "Hər vətəndaş enerjiyə və suya qənaət etməyə kömək etməlidir.",
+          "sentenceBefore": "Every citizen should help",
+          "sentenceAfter": "energy and water.",
+          "audioText": "Every citizen should help save energy and water.",
+          "options": ["save", "lose", "miss"],
+          "correctAnswer": "save",
+          "explanationAz": "«save energy and water» — «enerjiyə və suya qənaət etmək» sabit ifadəsidir."
+        },
+        {
+          "id": "u23-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_our", "lex_community", "lex_must", "lex_reduce", "lex_plastic", "lex_waste"],
+          "prompt": "Bizim icma plastik tullantını azaltmalıdır.",
+          "audioText": "Our community must reduce plastic waste.",
+          "correctSentence": "Our community must reduce plastic waste",
+          "tiles": ["Our", "community", "must", "reduce", "plastic", "waste", "save", "society"],
+          "explanationAz": "«Our community must reduce plastic waste.» — «must»dan sonra fel «to»suz gəlir."
+        },
+        {
+          "id": "u23-l2-e09",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_citizen", "lex_have_to", "lex_the", "lex_law"],
+          "prompt": "Every citizen has to follow the law.",
+          "audioText": "Every citizen has to follow the law.",
+          "correctSentence": "Hər vətəndaş qanuna əməl etməlidir",
+          "tiles": ["Hər", "vətəndaş", "qanuna", "əməl", "etməlidir", "qaydaya", "icma"],
+          "explanationAz": "«Every citizen has to follow the law.» — «Hər vətəndaş qanuna əməl etməlidir.»"
+        },
+        {
+          "id": "u23-l2-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_a", "lex_strong", "lex_society", "lex_need", "lex_law", "lex_and", "lex_rule"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "A strong society needs clear laws and rules.",
+          "meaningAz": "Güclü cəmiyyətə aydın qanunlar və qaydalar lazımdır.",
+          "correctSentence": "A strong society needs clear laws and rules",
+          "tiles": ["A", "strong", "society", "needs", "clear", "laws", "and", "rules", "community", "bad"],
+          "explanationAz": "«A strong society needs clear laws and rules.» — «society» tək olduğu üçün «needs» işlənir."
+        },
+        {
+          "id": "u23-l2-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_save", "lex_reduce", "lex_society", "lex_community", "lex_citizen"],
+          "promptAz": "Cəmiyyət və ekologiya sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "qənaət etmək / xilas etmək", "en": "save", "audioText": "save", "lexemeId": "lex_save" },
+            { "id": "p2", "az": "azaltmaq", "en": "reduce", "audioText": "reduce", "lexemeId": "lex_reduce" },
+            { "id": "p3", "az": "cəmiyyət", "en": "society", "audioText": "society", "lexemeId": "lex_society" },
+            { "id": "p4", "az": "icma / birlik", "en": "community", "audioText": "community", "lexemeId": "lex_community" },
+            { "id": "p5", "az": "vətəndaş", "en": "citizen", "audioText": "citizen", "lexemeId": "lex_citizen" }
+          ],
+          "explanationAz": "Əla! Cəmiyyət və yaşıl həllər lüğətini möhkəmləndirdiniz."
+        },
+        {
+          "id": "u23-l2-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_should", "lex_save", "lex_nature", "lex_and", "lex_reduce", "lex_pollution"],
+          "prompt": "Biz təbiəti xilas etməliyik və çirklənməni azaltmalıyıq.",
+          "audioText": "We should save nature and reduce pollution.",
+          "correctAnswer": "We should save nature and reduce pollution",
+          "acceptedAnswers": [
+            "We must save nature and reduce pollution",
+            "We have to save nature and reduce pollution"
+          ],
+          "explanationAz": "«We should save nature and reduce pollution.» — «save nature» (təbiəti xilas etmək) və «reduce pollution» (çirklənməni azaltmaq)."
+        }
+      ]
+    },
+    {
+      "id": "23-3",
+      "unitId": "unit-23",
+      "order": 3,
+      "titleAz": "Bank, Dövlət Xidmətləri və Dolayı Suallar",
+      "titleEn": "Banking, Public Services & Indirect Questions",
+      "subtitleAz": "«government, public, bank, account, cash, card, polite» və «Could you tell me...?»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u23-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_government", "lex_public"],
+          "wordEn": "government / public",
+          "audioText": "government, public",
+          "icon": "landmark",
+          "phoneticHintAz": "«QA-vırn-mınt» (hökumət — «o» qısa «a» kimi) | «PAB-lik» (ictimai / dövlət)",
+          "promptAz": "«government» və «public» sözlərinin mənası nədir?",
+          "options": [
+            "hökumət və ictimai (xalqa aid)",
+            "bank və hesab",
+            "nağd pul və kart",
+            "vətəndaş və qayda"
+          ],
+          "correctAnswer": "hökumət və ictimai (xalqa aid)",
+          "explanationAz": "«government» — hökumət; «public» — ictimai («public transport» = ictimai nəqliyyat, «public office» = dövlət idarəsi)."
+        },
+        {
+          "id": "u23-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_bank", "lex_account"],
+          "wordEn": "bank / account",
+          "audioText": "bank, account",
+          "icon": "briefcase",
+          "phoneticHintAz": "«bənk» (bank — bizim «ə» səsi ilə) | «ı-KAUNT» (hesab)",
+          "promptAz": "«bank» və «account» nə deməkdir?",
+          "options": [
+            "bank və hesab (bank hesabı)",
+            "qayda və qanun",
+            "icma və cəmiyyət",
+            "təbiət və enerji"
+          ],
+          "correctAnswer": "bank və hesab (bank hesabı)",
+          "explanationAz": "«bank» — bank; «account» — bank və ya onlayn hesab («open a bank account» = bank hesabı açmaq)."
+        },
+        {
+          "id": "u23-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_cash"],
+          "wordEn": "cash",
+          "audioText": "cash",
+          "icon": "coin",
+          "phoneticHintAz": "«kəş» — bizim «ə» səsi və sonda «ş»; sayılmayan isimdir",
+          "promptAz": "«cash» sözü nə deməkdir?",
+          "options": ["nağd pul", "bank kartı", "hesab", "nəzakətli"],
+          "correctAnswer": "nağd pul",
+          "explanationAz": "«cash» — nağd pul («pay in cash» / «pay by cash» = nağd ödəmək)."
+        },
+        {
+          "id": "u23-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_card"],
+          "wordEn": "card",
+          "audioText": "card",
+          "icon": "wallet",
+          "phoneticHintAz": "«ka:rd» — «pay by card» (kartla ödəmək)",
+          "promptAz": "«Can I pay by card?» cümləsində «card» nədir?",
+          "options": ["kart (bank kartı)", "nağd pul", "pasport", "bilet"],
+          "correctAnswer": "kart (bank kartı)",
+          "explanationAz": "«card» — ödəniş kartı («pay by card» = kartla ödəmək)."
+        },
+        {
+          "id": "u23-l3-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_polite"],
+          "wordEn": "polite",
+          "audioText": "polite",
+          "icon": "smile",
+          "phoneticHintAz": "«pı-LAYT» — vurğu ikinci hecadadır",
+          "promptAz": "«polite» sifəti nə deməkdir?",
+          "options": ["nəzakətli / ədəbli", "əsəbi", "bahalı", "məsuliyyətli"],
+          "correctAnswer": "nəzakətli / ədəbli",
+          "explanationAz": "«polite» — nəzakətli / ədəbli. Dolayı suallar («Could you tell me...?») nitqi daha nəzakətli edir."
+        },
+        {
+          "id": "u23-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_could", "lex_you", "lex_me", "lex_where", "lex_the", "lex_bank", "lex_is"],
+          "promptAz": "Nəzakətli dolayı sualda düzgün söz sırasını seçin: «Bankın harada olduğunu mənə deyə bilərsinizmi?»",
+          "translationAz": "Bankın harada olduğunu mənə deyə bilərsinizmi?",
+          "sentenceBefore": "Could you tell me where",
+          "sentenceAfter": "?",
+          "audioText": "Could you tell me where the bank is?",
+          "options": ["the bank is", "is the bank", "was the bank"],
+          "correctAnswer": "the bank is",
+          "explanationAz": "«Could you tell me...» ifadəsindən sonra normal SVO sırası işlənir: «where the bank is» («where is the bank» YOX!)."
+        },
+        {
+          "id": "u23-l3-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_do", "lex_you", "lex_know", "lex_what", "lex_time", "lex_the", "lex_government", "lex_office", "lex_open"],
+          "promptAz": "Dolayı sualı tamamlayın: «Hökumət idarəsinin saat neçədə açıldığını bilirsinizmi?»",
+          "translationAz": "Hökumət idarəsinin saat neçədə açıldığını bilirsinizmi?",
+          "sentenceBefore": "Do you know what time the government office",
+          "sentenceAfter": "?",
+          "audioText": "Do you know what time the government office opens?",
+          "options": ["opens", "does open", "is open to"],
+          "correctAnswer": "opens",
+          "explanationAz": "Dolayı sualda «does» düşür və tək mübtəda («the government office») fel sonuna «-s» alır: «opens»!"
+        },
+        {
+          "id": "u23-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_could", "lex_you", "lex_me", "lex_if", "lex_i", "lex_can", "lex_pay", "lex_card"],
+          "prompt": "Kartla ödəyə biləcəyimi mənə deyə bilərsinizmi?",
+          "audioText": "Could you tell me if I can pay by card?",
+          "correctSentence": "Could you tell me if I can pay by card",
+          "tiles": ["Could", "you", "tell", "me", "if", "I", "can", "pay", "by", "card", "do", "does"],
+          "explanationAz": "«Hə/yox» sualını dolayı suala çevirəndə «if» əlavə edirik və sonra düz sıra («I can pay») işlədirik!"
+        },
+        {
+          "id": "u23-l3-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_want", "lex_to", "lex_open", "lex_a", "lex_new", "lex_bank", "lex_account"],
+          "prompt": "Yeni bank hesabı açmaq istəyirəm.",
+          "audioText": "I want to open a new bank account.",
+          "correctSentence": "I want to open a new bank account",
+          "tiles": ["I", "want", "to", "open", "a", "new", "bank", "account", "card", "cash"],
+          "explanationAz": "«I want to open a new bank account.» — «bank account» = bank hesabı."
+        },
+        {
+          "id": "u23-l3-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_please", "lex_polite", "lex_at", "lex_the", "lex_public", "lex_office"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Please be polite at the public office.",
+          "meaningAz": "Zəhmət olmasa, ictimai idarədə nəzakətli olun.",
+          "correctSentence": "Please be polite at the public office",
+          "tiles": ["Please", "be", "polite", "at", "the", "public", "office", "bank", "government"],
+          "explanationAz": "«Please be polite at the public office.» — «be polite» = nəzakətli olmaq."
+        },
+        {
+          "id": "u23-l3-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_government", "lex_public", "lex_bank", "lex_account", "lex_cash"],
+          "promptAz": "Bank və dövlət xidmətləri sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "hökumət", "en": "government", "audioText": "government", "lexemeId": "lex_government" },
+            { "id": "p2", "az": "ictimai / dövlət", "en": "public", "audioText": "public", "lexemeId": "lex_public" },
+            { "id": "p3", "az": "bank", "en": "bank", "audioText": "bank", "lexemeId": "lex_bank" },
+            { "id": "p4", "az": "hesab", "en": "account", "audioText": "account", "lexemeId": "lex_account" },
+            { "id": "p5", "az": "nağd pul", "en": "cash", "audioText": "cash", "lexemeId": "lex_cash" }
+          ],
+          "explanationAz": "Super! Bank və ictimai xidmət lüğətini tam öyrəndiniz."
+        },
+        {
+          "id": "u23-l3-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_do", "lex_you", "lex_have", "lex_enough", "lex_cash", "lex_with"],
+          "prompt": "Üstündə kifayət qədər nağd pul varmı?",
+          "audioText": "Do you have enough cash with you?",
+          "correctAnswer": "Do you have enough cash with you",
+          "acceptedAnswers": [
+            "Do you have enough cash",
+            "Have you got enough cash with you"
+          ],
+          "explanationAz": "«Do you have enough cash with you?» — «cash» sayılmayan isimdir və «enough» isimdən əvvəl gəlir!"
+        }
+      ]
+    },
+    {
+      "id": "23-4",
+      "unitId": "unit-23",
+      "order": 4,
+      "titleAz": "Sabit Sözönülər (Dependent Prepositions)",
+      "titleEn": "Fixed Prepositions: depend on, responsible for & more",
+      "subtitleAz": "«depend on, responsible for, apologize for, interested in, succeed in, belong to, similar to, familiar with»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u23-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_depend_on"],
+          "wordEn": "depend on",
+          "audioText": "depend on",
+          "icon": "link",
+          "phoneticHintAz": "«di-PEND on» — DİQQƏT: «depend from» OLMAZ, həmişə «on» işlənir!",
+          "promptAz": "«asılı olmaq» ifadəsi hansı sözönü ilə işlənir?",
+          "options": [
+            "depend on",
+            "depend from",
+            "depend of",
+            "depend at"
+          ],
+          "correctAnswer": "depend on",
+          "explanationAz": "Azərbaycanca «-dan asılı olmaq» desək də, ingiliscədə HEÇ VAXT «depend from» deyilmir — həmişə «depend on»!"
+        },
+        {
+          "id": "u23-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_responsible", "lex_apologize"],
+          "wordEn": "responsible / apologize",
+          "audioText": "responsible for, apologize for",
+          "icon": "shield",
+          "phoneticHintAz": "«ri-SPAN-sı-bıl» (məsuliyyətli) | «ı-PA-lı-cayz» (üzr istəmək) — hər ikisi «for» alır!",
+          "promptAz": "«responsible» və «apologize» sözlərinin mənası və ortaq sözönüsü nədir?",
+          "options": [
+            "məsuliyyətli və üzr istəmək (hər ikisi «for» ilə)",
+            "maraqlanan və uğur qazanmaq («in» ilə)",
+            "məxsus olmaq və oxşar («to» ilə)",
+            "tanış və nəzakətli («with» ilə)"
+          ],
+          "correctAnswer": "məsuliyyətli və üzr istəmək (hər ikisi «for» ilə)",
+          "explanationAz": "«responsible for» = nəyəsə görə məsuliyyətli; «apologize for» = nəyəsə görə üzr istəmək."
+        },
+        {
+          "id": "u23-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_interested", "lex_succeed"],
+          "wordEn": "interested / succeed",
+          "audioText": "interested in, succeed in",
+          "icon": "star",
+          "phoneticHintAz": "«İN-trıs-tid» (maraqlanan) | «sık-Sİ:D» (uğur qazanmaq) — hər ikisi «in» alır!",
+          "promptAz": "«interested in» və «succeed in» nə deməkdir?",
+          "options": [
+            "maraqlanmaq və uğur qazanmaq",
+            "üzr istəmək və məxsus olmaq",
+            "asılı olmaq və bələd olmaq",
+            "qənaət etmək və azaltmaq"
+          ],
+          "correctAnswer": "maraqlanmaq və uğur qazanmaq",
+          "explanationAz": "Hər iki söz həmişə «in» sözönüsü ilə işlənir: «interested in...» (maraqlanmaq), «succeed in...» (uğur qazanmaq)."
+        },
+        {
+          "id": "u23-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_belong", "lex_similar"],
+          "wordEn": "belong / similar",
+          "audioText": "belong to, similar to",
+          "icon": "key",
+          "phoneticHintAz": "«bi-LONQ» (məxsus olmaq) | «Sİ-mı-lır» (oxşar) — hər ikisi «to» alır!",
+          "promptAz": "«belong to» və «similar to» ifadələri nə bildirir?",
+          "options": [
+            "məxsus olmaq və oxşar olmaq",
+            "məsuliyyətli olmaq və üzr istəmək",
+            "maraqlanmaq və tanış olmaq",
+            "qorumaq və təkrar emal etmək"
+          ],
+          "correctAnswer": "məxsus olmaq və oxşar olmaq",
+          "explanationAz": "«belong to» = kiməsə/nəyəsə məxsus olmaq; «similar to» = nəyəsə oxşar olmaq."
+        },
+        {
+          "id": "u23-l4-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_familiar"],
+          "wordEn": "familiar",
+          "audioText": "familiar with",
+          "icon": "search",
+          "phoneticHintAz": "«fı-MİL-yır» — «with» ilə işlənir: «familiar with»",
+          "promptAz": "«familiar with» nə deməkdir?",
+          "options": [
+            "tanış / bələd olmaq",
+            "oxşar olmaq",
+            "asılı olmaq",
+            "məsuliyyət daşımaq"
+          ],
+          "correctAnswer": "tanış / bələd olmaq",
+          "explanationAz": "«be familiar with something» — «bir şeylə tanış / bələd olmaq» deməkdir."
+        },
+        {
+          "id": "u23-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_water", "lex_depend_on", "lex_on", "lex_healthy", "lex_nature"],
+          "promptAz": "«depend» tələsinə düşməyin: «Təmiz su sağlam təbiətdən asılıdır.»",
+          "translationAz": "Təmiz su sağlam təbiətdən asılıdır.",
+          "sentenceBefore": "Clean water depends",
+          "sentenceAfter": "healthy nature.",
+          "audioText": "Clean water depends on healthy nature.",
+          "options": ["on", "from", "with"],
+          "correctAnswer": "on",
+          "explanationAz": "«depend» həmişə «on» sözönüsü ilə işlənir — «depend from» səhvdir!"
+        },
+        {
+          "id": "u23-l4-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_citizen", "lex_is", "lex_responsible", "lex_for", "lex_our", "lex_city", "lex_clean"],
+          "promptAz": "Boşluğu doldurun: «Hər vətəndaş şəhərimizə görə məsuliyyət daşıyır.»",
+          "translationAz": "Hər vətəndaş şəhərimizə görə məsuliyyət daşıyır.",
+          "sentenceBefore": "Every citizen is responsible",
+          "sentenceAfter": "a clean city.",
+          "audioText": "Every citizen is responsible for a clean city.",
+          "options": ["for", "of", "from"],
+          "correctAnswer": "for",
+          "explanationAz": "«responsible» həmişə «for» sözönüsü alır: «responsible for»."
+        },
+        {
+          "id": "u23-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_is", "lex_interested", "lex_in", "lex_green", "lex_energy"],
+          "prompt": "O yaşıl enerji ilə maraqlanır.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "She is interested in green energy.",
+          "correctSentence": "She is interested in green energy",
+          "tiles": ["She", "is", "interested", "in", "green", "energy", "on", "for", "he"],
+          "explanationAz": "«interested» + «in»: «She is interested in green energy.»"
+        },
+        {
+          "id": "u23-l4-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_bank", "lex_card", "lex_belong", "lex_to", "lex_me"],
+          "prompt": "Bu bank kartı mənə məxsusdur.",
+          "audioText": "This bank card belongs to me.",
+          "correctSentence": "This bank card belongs to me",
+          "tiles": ["This", "bank", "card", "belongs", "to", "me", "for", "with"],
+          "explanationAz": "«belong» + «to»: «This bank card belongs to me.»"
+        },
+        {
+          "id": "u23-l4-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_we", "lex_are", "lex_familiar", "lex_with", "lex_these", "lex_rule"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "We are familiar with these rules.",
+          "meaningAz": "Biz bu qaydalarla tanışıq.",
+          "correctSentence": "We are familiar with these rules",
+          "tiles": ["We", "are", "familiar", "with", "these", "rules", "to", "similar", "for"],
+          "explanationAz": "«We are familiar with these rules.» — «familiar» sözü «with» ilə işlənir."
+        },
+        {
+          "id": "u23-l4-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_depend_on", "lex_responsible", "lex_succeed", "lex_apologize", "lex_similar"],
+          "promptAz": "Sözləri mənaları ilə uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "asılı olmaq (+ on)", "en": "depend on", "audioText": "depend on", "lexemeId": "lex_depend_on" },
+            { "id": "p2", "az": "məsuliyyətli (+ for)", "en": "responsible", "audioText": "responsible", "lexemeId": "lex_responsible" },
+            { "id": "p3", "az": "uğur qazanmaq (+ in)", "en": "succeed", "audioText": "succeed", "lexemeId": "lex_succeed" },
+            { "id": "p4", "az": "üzr istəmək (+ for)", "en": "apologize", "audioText": "apologize", "lexemeId": "lex_apologize" },
+            { "id": "p5", "az": "oxşar (+ to)", "en": "similar", "audioText": "similar", "lexemeId": "lex_similar" }
+          ],
+          "explanationAz": "Sabit sözönülü sözləri əla mənimsədiniz!"
+        },
+        {
+          "id": "u23-l4-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_apologize", "lex_for", "lex_the", "lex_delay"],
+          "prompt": "Gecikməyə görə üzr istəyirəm.",
+          "audioText": "I apologize for the delay.",
+          "correctAnswer": "I apologize for the delay",
+          "explanationAz": "«apologize for» — «nəyəsə görə üzr istəmək»: «I apologize for the delay.»"
+        }
+      ]
+    },
+    {
+      "id": "23-5",
+      "unitId": "unit-23",
+      "order": 5,
+      "titleAz": "Bölmə 23 Yekun Sınağı",
+      "titleEn": "Unit 23 Review & B1 Check",
+      "subtitleAz": "Dolayı suallar, sual quyruqları, sabit sözönülər və ekologiya-cəmiyyət lüğəti",
+      "xpReward": 30,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u23-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_do", "lex_you", "lex_know", "lex_what", "lex_time", "lex_the", "lex_bank", "lex_open"],
+          "promptAz": "Dolayı sualı tamamlayın: «Bankın saat neçədə açıldığını bilirsinizmi?»",
+          "translationAz": "Bankın saat neçədə açıldığını bilirsinizmi?",
+          "sentenceBefore": "Do you know what time the bank",
+          "sentenceAfter": "?",
+          "audioText": "Do you know what time the bank opens?",
+          "options": ["opens", "does open", "is open to"],
+          "correctAnswer": "opens",
+          "explanationAz": "«Do you know...»dan sonra «does» düşür və düz söz sırası işlənir: «the bank opens»."
+        },
+        {
+          "id": "u23-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_you", "lex_havent", "lex_lost", "lex_your", "lex_card"],
+          "promptAz": "Sual quyruğunu seçin: «Kartını itirməmisən, eləmi?»",
+          "translationAz": "Kartını itirməmisən, eləmi?",
+          "sentenceBefore": "You haven't lost your card,",
+          "sentenceAfter": "?",
+          "audioText": "You haven't lost your card, have you?",
+          "options": ["have you", "haven't you", "did you"],
+          "correctAnswer": "have you",
+          "explanationAz": "İnkar cümlədən («haven't lost») sonra təsdiq sual quyruğu gəlir: «have you?»"
+        },
+        {
+          "id": "u23-l5-e03",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_she", "lex_work", "lex_and", "lex_succeed", "lex_in", "lex_her", "lex_career"],
+          "promptAz": "Sabit sözönünü seçin: «O, çox çalışdı və karyerasında uğur qazandı.»",
+          "translationAz": "O, çox çalışdı və karyerasında uğur qazandı.",
+          "sentenceBefore": "She worked hard and succeeded",
+          "sentenceAfter": "her career.",
+          "audioText": "She worked hard and succeeded in her career.",
+          "options": ["in", "on", "to"],
+          "correctAnswer": "in",
+          "explanationAz": "«succeed» feli həmişə «in» sözönüsü ilə işlənir: «succeed in»!"
+        },
+        {
+          "id": "u23-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_our", "lex_city", "lex_depend_on", "lex_clean", "lex_energy"],
+          "prompt": "Şəhərimiz təmiz enerjidən asılıdır.",
+          "audioText": "Our city depends on clean energy.",
+          "correctSentence": "Our city depends on clean energy",
+          "tiles": ["Our", "city", "depends", "on", "clean", "energy", "from", "to"],
+          "explanationAz": "«Our city depends on clean energy.» — «depend on» («from» yox!)."
+        },
+        {
+          "id": "u23-l5-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_law", "lex_is", "lex_similar", "lex_to", "lex_the", "lex_old", "lex_rule"],
+          "prompt": "Bu qanun köhnə qaydaya oxşardır.",
+          "audioText": "This law is similar to the old rule.",
+          "correctSentence": "This law is similar to the old rule",
+          "tiles": ["This", "law", "is", "similar", "to", "the", "old", "rule", "with", "from"],
+          "explanationAz": "«similar» sifəti həmişə «to» sözönüsü alır: «similar to»."
+        },
+        {
+          "id": "u23-l5-e06",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_could", "lex_you", "lex_me", "lex_where", "lex_the", "lex_bank", "lex_is"],
+          "prompt": "Could you tell me where the bank is?",
+          "audioText": "Could you tell me where the bank is?",
+          "correctSentence": "Bankın harada olduğunu mənə deyə bilərsinizmi",
+          "tiles": ["Bankın", "harada", "olduğunu", "mənə", "deyə", "bilərsinizmi", "nəzakətli", "necə"],
+          "explanationAz": "«Could you tell me where the bank is?» — «Bankın harada olduğunu mənə deyə bilərsinizmi?»"
+        },
+        {
+          "id": "u23-l5-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_do", "lex_you", "lex_know", "lex_how_much", "lex_cash", "lex_we", "lex_need"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Do you know how much cash we need?",
+          "meaningAz": "Nə qədər nağd pula ehtiyacımız olduğunu bilirsinizmi?",
+          "correctSentence": "Do you know how much cash we need",
+          "tiles": ["Do", "you", "know", "how", "much", "cash", "we", "need", "many", "card"],
+          "explanationAz": "«Do you know how much cash we need?» — «cash» sayılmadığı üçün «how much» və dolayı sualda düz sıra («we need») işlənir."
+        },
+        {
+          "id": "u23-l5-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_is", "lex_responsible", "lex_for", "lex_nature", "lex_and", "lex_society"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Everyone is responsible for nature and society.",
+          "meaningAz": "Hər kəs təbiətə və cəmiyyətə görə məsuliyyət daşıyır.",
+          "correctSentence": "Everyone is responsible for nature and society",
+          "tiles": ["Everyone", "is", "responsible", "for", "nature", "and", "society", "of", "from"],
+          "explanationAz": "«Everyone is responsible for nature and society.» — «responsible for» sabit ifadəsi!"
+        },
+        {
+          "id": "u23-l5-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_belong", "lex_familiar", "lex_interested", "lex_apologize", "lex_polite"],
+          "promptAz": "Bölmə 23-ün əsas sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "məxsus olmaq (+ to)", "en": "belong", "audioText": "belong", "lexemeId": "lex_belong" },
+            { "id": "p2", "az": "tanış / bələd (+ with)", "en": "familiar", "audioText": "familiar", "lexemeId": "lex_familiar" },
+            { "id": "p3", "az": "maraqlanan (+ in)", "en": "interested", "audioText": "interested", "lexemeId": "lex_interested" },
+            { "id": "p4", "az": "üzr istəmək (+ for)", "en": "apologize", "audioText": "apologize", "lexemeId": "lex_apologize" },
+            { "id": "p5", "az": "nəzakətli", "en": "polite", "audioText": "polite", "lexemeId": "lex_polite" }
+          ],
+          "explanationAz": "Bölmə 23 lüğətini əla təkrarladınız!"
+        },
+        {
+          "id": "u23-l5-e10",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_the", "lex_climate", "lex_is", "lex_change", "lex_isnt", "lex_it"],
+          "prompt": "The climate is changing, isn't it?",
+          "audioText": "The climate is changing, isn't it?",
+          "correctAnswer": "İqlim dəyişir, elə deyilmi",
+          "acceptedAnswers": [
+            "İqlim dəyişir eləmi",
+            "İqlim dəyişir düzdür"
+          ],
+          "explanationAz": "«The climate is changing, isn't it?» — «İqlim dəyişir, elə deyilmi?»"
+        },
+        {
+          "id": "u23-l5-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_apologize", "lex_for", "lex_the", "lex_delay", "lex_and", "lex_will", "lex_pay", "lex_card"],
+          "prompt": "Mən gecikməyə görə üzr istəyirəm və kartla ödəyəcəyəm.",
+          "audioText": "I apologize for the delay and I will pay by card.",
+          "correctAnswer": "I apologize for the delay and I will pay by card",
+          "acceptedAnswers": [
+            "I apologize for the delay and will pay by card"
+          ],
+          "explanationAz": "«apologize for» və «pay by card» birləşmələrini əla işlətdiniz!"
+        },
+        {
+          "id": "u23-l5-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_are", "lex_responsible", "lex_for", "lex_the", "lex_environment", "lex_and", "lex_should", "lex_reduce", "lex_waste"],
+          "prompt": "Biz ətraf mühitə görə məsuliyyət daşıyırıq və tullantını azaltmalıyıq.",
+          "audioText": "We are responsible for the environment and should reduce waste.",
+          "correctAnswer": "We are responsible for the environment and should reduce waste",
+          "acceptedAnswers": [
+            "We are responsible for the environment and we should reduce waste",
+            "We are responsible for the environment and must reduce waste",
+            "We are responsible for the environment and we must reduce waste"
+          ],
+          "explanationAz": "Təbriklər! Bölmə 23-ü tamamladınız — indi son B1 zirvəsinə (Bölmə 24) keçə bilərsiniz!"
+        }
+      ]
+    }
+  ]
+}

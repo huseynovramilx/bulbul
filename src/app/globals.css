@@ -807,3 +807,19 @@ input {
   border-left-color: var(--saffron-500);
 }
 
+.cefr-stage-card.b1 {
+  border-left-color: var(--pomegranate-500);
+}
+
+.cefr-stage-card.b2 {
+  border-left-color: var(--lapis-500);
+}
+
+.cefr-stage-card.c1 {
+  border-left-color: var(--plum-500);
+}
+
+.cefr-stage-card.c2 {
+  border-left-color: var(--copper-500);
+}
+

@@ -16,6 +16,22 @@ import unit13Raw from "@content/units/unit-13.json";
 import unit14Raw from "@content/units/unit-14.json";
 import unit15Raw from "@content/units/unit-15.json";
 import unit16Raw from "@content/units/unit-16.json";
+import unit17Raw from "@content/units/unit-17.json";
+import unit18Raw from "@content/units/unit-18.json";
+import unit19Raw from "@content/units/unit-19.json";
+import unit20Raw from "@content/units/unit-20.json";
+import unit21Raw from "@content/units/unit-21.json";
+import unit22Raw from "@content/units/unit-22.json";
+import unit23Raw from "@content/units/unit-23.json";
+import unit24Raw from "@content/units/unit-24.json";
+import unit25Raw from "@content/units/unit-25.json";
+import unit26Raw from "@content/units/unit-26.json";
+import unit27Raw from "@content/units/unit-27.json";
+import unit28Raw from "@content/units/unit-28.json";
+import unit29Raw from "@content/units/unit-29.json";
+import unit30Raw from "@content/units/unit-30.json";
+import unit31Raw from "@content/units/unit-31.json";
+import unit32Raw from "@content/units/unit-32.json";
 import {
   CEFR_LEVEL_VALUES,
   type CefrLevel,
@@ -52,6 +68,22 @@ export const UNITS: Unit[] = [
   UnitSchema.parse(unit14Raw),
   UnitSchema.parse(unit15Raw),
   UnitSchema.parse(unit16Raw),
+  UnitSchema.parse(unit17Raw),
+  UnitSchema.parse(unit18Raw),
+  UnitSchema.parse(unit19Raw),
+  UnitSchema.parse(unit20Raw),
+  UnitSchema.parse(unit21Raw),
+  UnitSchema.parse(unit22Raw),
+  UnitSchema.parse(unit23Raw),
+  UnitSchema.parse(unit24Raw),
+  UnitSchema.parse(unit25Raw),
+  UnitSchema.parse(unit26Raw),
+  UnitSchema.parse(unit27Raw),
+  UnitSchema.parse(unit28Raw),
+  UnitSchema.parse(unit29Raw),
+  UnitSchema.parse(unit30Raw),
+  UnitSchema.parse(unit31Raw),
+  UnitSchema.parse(unit32Raw),
 ];
 
 export const MAX_UNIT_NUMBER: number = UNITS.length;

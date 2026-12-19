@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { gradeAnswer, levenshteinDistance, matchAzerbaijaniToken } from "./grader";
+import {
+  expandEnglishContractionVariants,
+  gradeAnswer,
+  levenshteinDistance,
+  matchAzerbaijaniToken,
+} from "./grader";
 
 describe("Smart Answer Grader (grader.ts)", () => {
   describe("Punctuation, casing, and whitespace normalization", () => {
@@ -259,6 +264,147 @@ describe("Smart Answer Grader (grader.ts)", () => {
       ).toBe(false);
       expect(
         gradeAnswer("Have you ever gone to Baku", "Have you ever been to Baku", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+    });
+
+    it("supports dual B1 contractions ('d = would/had, 's = is/has) and rejects mismatched expansions & B1 typos", () => {
+      const dVariants = expandEnglishContractionVariants("I'd already left");
+      expect(dVariants).toContain("i would already left");
+      expect(dVariants).toContain("i had already left");
+
+      expect(
+        gradeAnswer("I'd already left", "I had already left", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("I had already left", "I'd already left", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("I would already left", "I had already left", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+
+      expect(
+        gradeAnswer("I'd accept the offer", "I would accept the offer", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("I had accept the offer", "I would accept the offer", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+
+      expect(
+        gradeAnswer("She's been living here", "She has been living here", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("She is been living here", "She has been living here", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+
+      // Strict B1 grammar tokens (>4 chars) must reject typos
+      expect(
+        gradeAnswer("Unles it rains", "Unless it rains", { targetLanguage: "en" })
+          .isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("She asked wether I came", "She asked whether I came", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("Despit the rain", "Despite the rain", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("He blamed himslf", "He blamed himself", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("It migh rain", "It might rain", { targetLanguage: "en" })
+          .isCorrect
+      ).toBe(false);
+    });
+
+    it("supports B2 past-modal & pronoun-'d contractions and rejects strict B2 grammar typos", () => {
+      expect(
+        gradeAnswer("We should've left earlier", "We should have left earlier", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("She would have caught it", "She would've caught it", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("He could've helped us", "He could have helped us", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("They must've forgotten", "They must have forgotten", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("She might have missed it", "She might've missed it", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("You needn't wait", "You need not wait", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+
+      // Dual 'd on who/that/there
+      expect(
+        gradeAnswer("The woman who'd arrived early", "The woman who had arrived early", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("Someone who'd agree", "Someone who would agree", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(true);
+      expect(
+        gradeAnswer("The woman who would arrived early", "The woman who had arrived early", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+
+      // Strict B2 grammar tokens (>4 chars) must reject typos
+      expect(
+        gradeAnswer("Wheras he agreed", "Whereas he agreed", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("Otherwize we wait", "Otherwise we wait", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("Rarly do we see it", "Rarely do we see it", {
+          targetLanguage: "en",
+        }).isCorrect
+      ).toBe(false);
+      expect(
+        gradeAnswer("Providid that you agree", "Provided that you agree", {
           targetLanguage: "en",
         }).isCorrect
       ).toBe(false);

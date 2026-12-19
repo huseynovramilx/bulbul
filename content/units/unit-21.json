@@ -1,0 +1,998 @@
+{
+  "id": "unit-21",
+  "number": 21,
+  "cefrLevel": "B1",
+  "titleAz": "Vasitəli Nitq və Müsahibə",
+  "titleEn": "Reported Speech & Workplace",
+  "descriptionAz": "Vasitəli nitqdə zaman sürüşməsi («said / told»), «say (to sb)» vs «tell sb», vasitəli sual və əmrlər («asked if / whether», «warned / reminded sb to»), iş müsahibəsi və müştəri xidməti.",
+  "theme": "plum",
+  "grammarTip": {
+    "titleAz": "Bölmə 21 Qrammatika İpucu: Vasitəli Nitq (Reported Speech) və İş Ünsiyyəti",
+    "summaryAz": "Başqasının sözlərini, suallarını və tapşırıqlarını ötürərkən «say / tell» fərqini, zaman sürüşməsini, «if / whether» sual sırasını və iş həyatı ifadələrini öyrənək!",
+    "sections": [
+      {
+        "headingAz": "1. «say» vs «tell» və Zaman Sürüşməsi (Tense Backshift)",
+        "explanationAz": "İngiliscədə «say» felindən sonra birbaşa şəxs gəlmir («She said me» səhvdir — ya «She said (that)...», ya da «She said to me...» deyilir). «tell» felindən sonra isə mütləq şəxs gəlir («She told me (that)...»; «She told that...» səhvdir!). Keçmişdə deyilən sözü ötürərkən («said / told») indiki zaman bir addım keçmişə sürüşür («am/is -> was», «are -> were», «have/has -> had», «can -> could», «will -> would»):",
+        "contrastPairs": [
+          {
+            "az": "O (qadın) mənə dedi ki, çox məşğuldur.",
+            "en": "She told me she was very busy. / She said she was very busy.",
+            "audioText": "She told me she was very busy. She said she was very busy.",
+            "wrongEn": "She said me she is very busy. / She told that she was busy.",
+            "noteAz": "«say»dən sonra birbaşa şəxs gəlmir; «tell»dən sonra isə mütləq şəxs («me / him / us») gəlir və «is» keçmişə («was») çevrilir!"
+          },
+          {
+            "az": "Murad dedi ki, iclasa vaxtında gələ bilər. / Onlar bildirdilər ki, layihəni bitiriblər.",
+            "en": "Murad said he could come to the meeting on time. / They told us they had finished the project.",
+            "audioText": "Murad said he could come to the meeting on time. They told us they had finished the project.",
+            "wrongEn": "Murad told to me he can come on time.",
+            "noteAz": "«told to me» işlənmir! Zaman sürüşməsi: «can -> could», «will -> would», «have/has -> had»."
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Vasitəli Suallar: «asked if / whether» və Təsdiq Söz Sırası",
+        "explanationAz": "Başqasının sualını ötürərkən («asked») sual söz sırası pozulur və adi təsdiq cümləsi sırası (Mübtəda + Fel) işlənir — «do / does / did» köməkçiləri düşür! «Bəli / Xeyr» suallarında isə «if» və ya «whether» bağlayıcısı əlavə olunur:",
+        "contrastPairs": [
+          {
+            "az": "Müdir məndən Bakıda yaşayıb-yaşamadığımı soruşdu.",
+            "en": "The boss asked whether I lived in Baku. / The boss asked if I lived in Baku.",
+            "audioText": "The boss asked whether I lived in Baku. The boss asked if I lived in Baku.",
+            "wrongEn": "The boss asked did I live in Baku.",
+            "noteAz": "«Bəli/Xeyr» suallarını ötürərkən «if» və ya «whether» işlənir, «did» isə düşür!"
+          },
+          {
+            "az": "O (kişi) məndən harada işlədiyimi soruşdu.",
+            "en": "He asked me where I worked.",
+            "audioText": "He asked me where I worked.",
+            "wrongEn": "He asked me where did I work.",
+            "noteAz": "Sual sözündən («where / what / why») sonra köməkçi fel yox, mübtəda + fel («where I worked») gəlir və sonunda sual işarəsi qoyulmur!"
+          }
+        ]
+      },
+      {
+        "headingAz": "3. Vasitəli Əmr, Xəbərdarlıq və «suggest» Tələsi",
+        "explanationAz": "Əmr, xahiş, xəbərdarlıq və xatırlatmanı ötürərkən «told / asked / warned / reminded + şəxs + (not) to + fel» qəlibi işlənir. Amma «suggest» feli ilə HEÇ VAXT «şəxs + to + fel» («suggested me to...») deyilmir — «suggest + fel-ing» və ya «suggest (that) + mübtəda + fel» işlənir:",
+        "contrastPairs": [
+          {
+            "az": "Menecer işçilərə son tarixi unutmamağı xəbərdar etdi.",
+            "en": "The manager warned the employees not to forget the deadline.",
+            "audioText": "The manager warned the employees not to forget the deadline.",
+            "wrongEn": "The manager warned the employees to not forget the deadline.",
+            "noteAz": "İnkar əmr və xəbərdarlıqlarda «not» həmişə «to»dan ƏVVƏL gəlir: «not to + fel»!"
+          },
+          {
+            "az": "Leyla iclası təxirə salmağı təklif etdi. / O (kişi) mənə ərizəni göndərməyi xatırlatdı.",
+            "en": "Leyla suggested postponing the meeting. / He reminded me to send the application.",
+            "audioText": "Leyla suggested postponing the meeting. He reminded me to send the application.",
+            "wrongEn": "Leyla suggested me to postpone the meeting.",
+            "noteAz": "«suggest»dən sonra «me to...» YOX, «-ing» («suggested postponing») və ya «that» gəlir! «remind»də isə «remind sb to V» işlənir."
+          }
+        ]
+      },
+      {
+        "headingAz": "4. İş Müsahibəsi, Müştəri Xidməti və Şikayətlər",
+        "explanationAz": "İş həyatında «apply for a job» (işə müraciət etmək), «client» (biznes və xidmət müştərisi) vs «customer» (mağaza/kafe alıcısı), «complaint» (isim) vs «complain» (fel) və «cancel» (tam ləğv etmək) vs «postpone» (sonraya təxirə salmaq) ayrımlarına diqqət edin:",
+        "contrastPairs": [
+          {
+            "az": "Mən yeni işə müraciət etdim və təklifi qəbul etdim.",
+            "en": "I applied for the new job and accepted the offer.",
+            "audioText": "I applied for the new job and accepted the offer.",
+            "wrongEn": "I applied to the new job.",
+            "noteAz": "İşə və ya vəzifəyə müraciət edəndə «apply for a job» işlənir."
+          },
+          {
+            "az": "Müştəri yavaş xidmətdən şikayət etdi. / Görüşü ləğv etmədik, təxirə saldıq.",
+            "en": "The customer complained about the slow service. / We did not cancel the meeting; we postponed it.",
+            "audioText": "The customer complained about the slow service. We did not cancel the meeting; we postponed it.",
+            "wrongEn": "The customer made a complain about the service.",
+            "noteAz": "İsim = «complaint» («make a complaint»); fel = «complain» («complain about»)."
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz tələləri: «said» sözü «seyd» YOX, qısa «e» ilə «sed» oxunur! «whether» («WE-thır») və «weather» (hava) eyni səslənir. «employee» («im-ploi-İ:») sözündə vurğu sondakı uzun «i:»dədir. «suggest» («sı-CEST») sözündə ilk «g» «c» kimi oxunur; «complaint»də son «t» eşidilir, «complain»də yox!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "21-1",
+      "unitId": "unit-21",
+      "order": 1,
+      "titleAz": "Vasitəli Nitq: say vs tell",
+      "titleEn": "Reported Statements: say, tell & Backshift",
+      "subtitleAz": "«say, said, tell, told, reply, mention, suggest»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u21-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_say", "lex_said"],
+          "wordEn": "say / said",
+          "audioText": "say, said",
+          "icon": "message",
+          "phoneticHintAz": "«sey» (demək) | «sed» (dedi — «seyd» deyil, qısa «e» ilə oxunur!)",
+          "promptAz": "«say» və «said» felləri hansı xüsusiyyətə malikdir?",
+          "options": [
+            "demək / dedi — birbaşa şəxssiz («said that») və ya «to» ilə işlənir",
+            "kiməsə bildirmək — mütləq şəxslə («said me»)",
+            "soruşmaq / soruşdu",
+            "ləğv etmək / ləğv etdi"
+          ],
+          "correctAnswer": "demək / dedi — birbaşa şəxssiz («said that») və ya «to» ilə işlənir",
+          "explanationAz": "«say» (keçmişi: «said») birbaşa şəxs qəbul etmir: «She said she was busy» və ya «She said to me...» deyilir («She said me» səhvdir!)."
+        },
+        {
+          "id": "u21-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_tell", "lex_told"],
+          "wordEn": "tell / told",
+          "audioText": "tell, told",
+          "icon": "message",
+          "phoneticHintAz": "«tel» (kiməsə demək) | «tould» (dedi — mütləq şəxslə: «told me», «told to me» OLMAZ!)",
+          "promptAz": "«tell» və «told» felləri «say»dan nə ilə fərqlənir?",
+          "options": [
+            "Ardınca mütləq şəxs gəlir («told me / told him»)",
+            "Heç vaxt şəxslə işlənmir",
+            "Yalnız sual cümləsində işlənir",
+            "Keçmiş zamanı «telld» olur"
+          ],
+          "correctAnswer": "Ardınca mütləq şəxs gəlir («told me / told him»)",
+          "explanationAz": "«tell» (keçmişi: «told») mütləq dinləyici şəxslə işlənir («told me», «tell us»), arada «to» olmur!"
+        },
+        {
+          "id": "u21-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_reply"],
+          "wordEn": "reply",
+          "audioText": "reply to an email",
+          "icon": "mail",
+          "phoneticHintAz": "«ri-PLAY» — vurğu ikinci hecadadır; e-poçta və ya suala «reply to...» kimi işlənir",
+          "promptAz": "«She replied to my message» cümləsində «reply» nə deməkdir?",
+          "options": [
+            "cavab vermək",
+            "şikayət etmək",
+            "qeyd etmək",
+            "imtina etmək"
+          ],
+          "correctAnswer": "cavab vermək",
+          "explanationAz": "«reply» — cavab vermək (həm də isim: cavab). Nəyəsə cavab verəndə «reply to...» işlənir."
+        },
+        {
+          "id": "u21-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_mention"],
+          "wordEn": "mention",
+          "audioText": "mention",
+          "icon": "message",
+          "phoneticHintAz": "«MEN-şın» — sondakı hissə «şın» oxunur; söhbətdə qısa qeyd etmək",
+          "promptAz": "«mention» feli nə deməkdir?",
+          "options": [
+            "qeyd etmək / adını çəkmək",
+            "xəbərdar etmək",
+            "təxirə salmaq",
+            "işə götürmək"
+          ],
+          "correctAnswer": "qeyd etmək / adını çəkmək",
+          "explanationAz": "«mention» — söhbət zamanı bir faktı qeyd etmək və ya adını çəkmək deməkdir."
+        },
+        {
+          "id": "u21-l1-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_suggest"],
+          "wordEn": "suggest",
+          "audioText": "suggest starting early",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«sı-CEST» — ilk «g» «c» kimi oxunur; ardınca «fel-ing» və ya «that» gəlir («suggest me to» OLMAZ!)",
+          "promptAz": "«suggest» felindən sonra hansı quruluş düzgündür?",
+          "options": [
+            "«suggest + fel-ing» və ya «suggest that...»",
+            "«suggest me to + fel»",
+            "«suggest to me + fel»",
+            "yalnız isimdən əvvəl"
+          ],
+          "correctAnswer": "«suggest + fel-ing» və ya «suggest that...»",
+          "explanationAz": "«suggest» felindən sonra heç vaxt «me to» gəlmir — «suggested starting early» və ya «suggested that we start» deyilir!"
+        },
+        {
+          "id": "u21-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_she", "lex_told", "lex_me", "lex_was", "lex_tired"],
+          "promptAz": "«say / tell» fərqinə diqqət edin: «O (qadın) mənə dedi ki, yorğundur.»",
+          "translationAz": "O (qadın) mənə dedi ki, yorğundur.",
+          "sentenceBefore": "She",
+          "sentenceAfter": "me she was tired.",
+          "audioText": "She told me she was tired.",
+          "options": ["told", "said", "replied"],
+          "correctAnswer": "told",
+          "explanationAz": "Boşluqdan dərhal sonra «me» şəxsi gəldiyi üçün «told» seçilir («said me» deyilmir!)."
+        },
+        {
+          "id": "u21-l1-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_said", "lex_he", "lex_could", "lex_help", "lex_us"],
+          "promptAz": "Zaman sürüşməsini tamamlayın: «Murad dedi ki, bizə kömək edə bilər.»",
+          "translationAz": "Murad dedi ki, bizə kömək edə bilər.",
+          "sentenceBefore": "Murad said he",
+          "sentenceAfter": "help us.",
+          "audioText": "Murad said he could help us.",
+          "options": ["could", "can", "tell"],
+          "correctAnswer": "could",
+          "explanationAz": "«Murad said» keçmişdə olduğu üçün vasitəli nitqdə «can» feli «could» formasına sürüşür!"
+        },
+        {
+          "id": "u21-l1-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_what", "lex_did", "lex_she", "lex_say", "lex_to", "lex_you"],
+          "prompt": "O sənə nə dedi?",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "What did she say to you?",
+          "correctSentence": "What did she say to you",
+          "tiles": ["What", "did", "she", "say", "to", "you", "tell", "said"],
+          "explanationAz": "«say» felindən sonra «to you» işlənir: «What did she say to you?» («tell» olsaydı, «to» olmazdı)."
+        },
+        {
+          "id": "u21-l1-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_suggest", "lex_start", "lex_early"],
+          "prompt": "Leyla erkən başlamağı təklif etdi.",
+          "audioText": "Leyla suggested starting early.",
+          "correctSentence": "Leyla suggested starting early",
+          "tiles": ["Leyla", "suggested", "starting", "early", "to", "me", "start"],
+          "explanationAz": "«suggest» felindən sonra «-ing» gəlir: «Leyla suggested starting early.»"
+        },
+        {
+          "id": "u21-l1-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_he", "lex_mention", "lex_that", "lex_the", "lex_meeting", "lex_was", "lex_important"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "He mentioned that the meeting was important.",
+          "meaningAz": "O (kişi) iclasın vacib olduğunu qeyd etdi.",
+          "correctSentence": "He mentioned that the meeting was important",
+          "tiles": ["He", "mentioned", "that", "the", "meeting", "was", "important", "is", "told"],
+          "explanationAz": "«He mentioned that the meeting was important.» — vasitəli nitqdə «is -> was» sürüşməsi!"
+        },
+        {
+          "id": "u21-l1-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_said", "lex_told", "lex_reply", "lex_mention", "lex_suggest"],
+          "promptAz": "Vasitəli nitq fellərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "dedi (şəxssiz / to ilə)", "en": "said", "audioText": "said", "lexemeId": "lex_said" },
+            { "id": "p2", "az": "dedi (kiməsə: me/him)", "en": "told", "audioText": "told", "lexemeId": "lex_told" },
+            { "id": "p3", "az": "cavab vermək", "en": "reply", "audioText": "reply", "lexemeId": "lex_reply" },
+            { "id": "p4", "az": "qeyd etmək", "en": "mention", "audioText": "mention", "lexemeId": "lex_mention" },
+            { "id": "p5", "az": "təklif etmək (+ -ing)", "en": "suggest", "audioText": "suggest", "lexemeId": "lex_suggest" }
+          ],
+          "explanationAz": "Əla! «say / tell» fərqini və vasitəli nitq fellərini mənimsədiniz."
+        },
+        {
+          "id": "u21-l1-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_reply", "lex_to", "lex_my", "lex_email", "lex_yesterday"],
+          "prompt": "O dünən mənim e-poçtuma cavab verdi.",
+          "contextHintAz": "Nigar haqqında (qadın)",
+          "audioText": "She replied to my email yesterday.",
+          "correctAnswer": "She replied to my email yesterday",
+          "acceptedAnswers": ["Yesterday she replied to my email"],
+          "explanationAz": "«She replied to my email yesterday.» — «reply» felindən sonra «to» işlənir!"
+        }
+      ]
+    },
+    {
+      "id": "21-2",
+      "unitId": "unit-21",
+      "order": 2,
+      "titleAz": "Vasitəli Suallar və Əmrlər",
+      "titleEn": "Reported Questions & Commands",
+      "subtitleAz": "«ask, whether, warn, remind, offer, accept, refuse, boss»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u21-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_ask", "lex_whether"],
+          "wordEn": "ask / whether",
+          "audioText": "asked whether I was ready",
+          "icon": "question",
+          "phoneticHintAz": "«əsk» (soruşmaq / xahiş etmək) | «WE-thır» (-ıb/-ib-madığını — «weather» kimi oxunur!)",
+          "promptAz": "«She asked whether I was ready» cümləsində «ask» və «whether» nə bildirir?",
+          "options": [
+            "soruşmaq və -ıb/-ib-madığını",
+            "təklif etmək və imtina etmək",
+            "xəbərdar etmək və xatırlatmaq",
+            "cavab vermək və qeyd etmək"
+          ],
+          "correctAnswer": "soruşmaq və -ıb/-ib-madığını",
+          "explanationAz": "«ask» (soruşmaq / xahiş etmək) + «whether» (və ya «if») «Bəli/Xeyr» suallarını vasitəli nitqə çevirir."
+        },
+        {
+          "id": "u21-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_warn", "lex_remind"],
+          "wordEn": "warn / remind",
+          "audioText": "warn, remind",
+          "icon": "alert",
+          "phoneticHintAz": "«wo:rn» (xəbərdar etmək) | «ri-MAYND» (kiməsə xatırlatmaq — «remember»dən fərqlidir!)",
+          "promptAz": "«warn» və «remind» fellərinin mənası nədir?",
+          "options": [
+            "xəbərdar etmək və xatırlatmaq",
+            "təklif etmək və qəbul etmək",
+            "soruşmaq və cavab vermək",
+            "ləğv etmək və təxirə salmaq"
+          ],
+          "correctAnswer": "xəbərdar etmək və xatırlatmaq",
+          "explanationAz": "«warn someone (not) to...» = xəbərdar etmək; «remind someone to...» = kiməsə xatırlatmaq."
+        },
+        {
+          "id": "u21-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_offer", "lex_accept"],
+          "wordEn": "offer / accept",
+          "audioText": "offer, accept",
+          "icon": "award",
+          "phoneticHintAz": "«O-fır» (təklif etmək) | «ık-SEPT» (qəbul etmək — ilk «c»=k, ikinci «c»=s)",
+          "promptAz": "«offer» və «accept» felləri nə deməkdir?",
+          "options": [
+            "təklif etmək və qəbul etmək",
+            "imtina etmək və şikayət etmək",
+            "soruşmaq və xatırlatmaq",
+            "işə götürmək və ödəmək"
+          ],
+          "correctAnswer": "təklif etmək və qəbul etmək",
+          "explanationAz": "«offer» — təklif etmək («offer to help»); «accept» — qəbul etmək («accept an offer»)."
+        },
+        {
+          "id": "u21-l2-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_refuse"],
+          "wordEn": "refuse",
+          "audioText": "refuse to accept",
+          "icon": "close",
+          "phoneticHintAz": "«ri-FYU:Z» — vurğu ikinci hecada; ardınca «to + fel» gəlir",
+          "promptAz": "«He refused to sign the paper» cümləsində «refuse» nə deməkdir?",
+          "options": [
+            "imtina etmək / rədd etmək",
+            "qəbul etmək",
+            "təşkil etmək",
+            "təklif etmək"
+          ],
+          "correctAnswer": "imtina etmək / rədd etmək",
+          "explanationAz": "«refuse» — «imtina etmək / rədd etmək» deməkdir və «refuse to + fel» kimi işlənir."
+        },
+        {
+          "id": "u21-l2-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_boss"],
+          "wordEn": "boss",
+          "audioText": "my boss",
+          "icon": "briefcase",
+          "phoneticHintAz": "«bo:s» — iş yerində rəhbər / müdir",
+          "promptAz": "«boss» sözünün tərcüməsi nədir?",
+          "options": ["müdir / rəis", "işçi", "müştəri", "ərizə"],
+          "correctAnswer": "müdir / rəis",
+          "explanationAz": "«boss» — iş yerindəki rəhbər / müdir («my boss» = müdirim)."
+        },
+        {
+          "id": "u21-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_he", "lex_ask", "lex_whether", "lex_i", "lex_was", "lex_free"],
+          "promptAz": "Vasitəli sualda təsdiq söz sırasını seçin: «O (kişi) mənim boş olub-olmadığımı soruşdu.»",
+          "translationAz": "O (kişi) mənim boş olub-olmadığımı soruşdu.",
+          "sentenceBefore": "He asked whether",
+          "sentenceAfter": "free.",
+          "audioText": "He asked whether I was free.",
+          "options": ["I was", "was I", "am I"],
+          "correctAnswer": "I was",
+          "explanationAz": "Vasitəli sualda söz sırası adi təsdiq cümləsi kimi olur: «whether I was» («was I» yox!)."
+        },
+        {
+          "id": "u21-l2-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_boss", "lex_warn", "lex_us", "lex_not", "lex_to", "lex_late"],
+          "promptAz": "Vasitəli inkar əmri tamamlayın: «Müdir bizi gecikməməyimiz barədə xəbərdar etdi.»",
+          "translationAz": "Müdir bizi gecikməməyimiz barədə xəbərdar etdi.",
+          "sentenceBefore": "The boss warned us",
+          "sentenceAfter": "be late.",
+          "audioText": "The boss warned us not to be late.",
+          "options": ["not to", "to not", "don't"],
+          "correctAnswer": "not to",
+          "explanationAz": "İnkar əmr və xəbərdarlıqlarda «not» həmişə «to»dan əvvəl gəlir: «warned us not to be late»!"
+        },
+        {
+          "id": "u21-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_ask", "lex_me", "lex_where", "lex_i", "lex_work"],
+          "prompt": "O məndən harada işlədiyimi soruşdu.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "She asked me where I worked.",
+          "correctSentence": "She asked me where I worked",
+          "tiles": ["She", "asked", "me", "where", "I", "worked", "did", "work"],
+          "explanationAz": "Vasitəli sualda «did» köməkçisi düşür və adi cümlə sırası işlənir: «where I worked»!"
+        },
+        {
+          "id": "u21-l2-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_please", "lex_remind", "lex_him", "lex_to", "lex_tell", "lex_me", "lex_the", "lex_truth"],
+          "prompt": "Zəhmət olmasa, ona mənə həqiqəti deməyini xatırlat.",
+          "contextHintAz": "Kamran haqqında (kişi)",
+          "audioText": "Please remind him to tell me the truth.",
+          "correctSentence": "Please remind him to tell me the truth",
+          "tiles": ["Please", "remind", "him", "to", "tell", "me", "the", "truth", "say", "remember"],
+          "explanationAz": "«Please remind him to tell me the truth.» — «remind + şəxs + to + fel» və «tell me»!"
+        },
+        {
+          "id": "u21-l2-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_they", "lex_offer", "lex_to", "lex_help", "lex_but", "lex_he", "lex_refuse"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "They offered to help, but he refused.",
+          "meaningAz": "Onlar kömək etməyi təklif etdilər, amma o (kişi) imtina etdi.",
+          "correctSentence": "They offered to help but he refused",
+          "tiles": ["They", "offered", "to", "help", "but", "he", "refused", "accepted", "warned"],
+          "explanationAz": "«They offered to help, but he refused.» — «offer to V» (təklif etmək) və «refuse» (imtina etmək)."
+        },
+        {
+          "id": "u21-l2-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_whether", "lex_warn", "lex_remind", "lex_accept", "lex_refuse"],
+          "promptAz": "Sözləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "-ıb/-ib-madığını", "en": "whether", "audioText": "whether", "lexemeId": "lex_whether" },
+            { "id": "p2", "az": "xəbərdar etmək", "en": "warn", "audioText": "warn", "lexemeId": "lex_warn" },
+            { "id": "p3", "az": "xatırlatmaq", "en": "remind", "audioText": "remind", "lexemeId": "lex_remind" },
+            { "id": "p4", "az": "qəbul etmək", "en": "accept", "audioText": "accept", "lexemeId": "lex_accept" },
+            { "id": "p5", "az": "imtina etmək", "en": "refuse", "audioText": "refuse", "lexemeId": "lex_refuse" }
+          ],
+          "explanationAz": "Vasitəli sual və əmr sözlərini əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u21-l2-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_accept", "lex_their", "lex_offer", "lex_yesterday"],
+          "prompt": "Mən dünən onların təklifini qəbul etdim.",
+          "audioText": "I accepted their offer yesterday.",
+          "correctAnswer": "I accepted their offer yesterday",
+          "acceptedAnswers": ["Yesterday I accepted their offer"],
+          "explanationAz": "«I accepted their offer yesterday.» — «accept an offer» = təklifi qəbul etmək."
+        }
+      ]
+    },
+    {
+      "id": "21-3",
+      "unitId": "unit-21",
+      "order": 3,
+      "titleAz": "İş Müsahibəsi və İşə Qəbul",
+      "titleEn": "Job Interviews & Hiring",
+      "subtitleAz": "«interview, application, apply, hire, employ, employee, arrange, deadline»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u21-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_interview", "lex_application"],
+          "wordEn": "interview / application",
+          "audioText": "job interview, application",
+          "icon": "mic",
+          "phoneticHintAz": "«İN-tır-vyu:» (müsahibə) | «əp-li-KEY-şın» (ərizə / müraciət — ilk sait bizim «ə»dir)",
+          "promptAz": "«interview» və «application» sözləri işə qəbulda nə deməkdir?",
+          "options": [
+            "müsahibə və ərizə (müraciət)",
+            "müdir və işçi",
+            "maaş və tətil",
+            "şikayət və cavab"
+          ],
+          "correctAnswer": "müsahibə və ərizə (müraciət)",
+          "explanationAz": "«job interview» — iş müsahibəsi; «application» — iş müraciəti / ərizə."
+        },
+        {
+          "id": "u21-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_apply"],
+          "wordEn": "apply",
+          "audioText": "apply for a job",
+          "icon": "mail",
+          "phoneticHintAz": "«a-PLAY» — vurğu ikinci hecadadır; işə müraciət edəndə «apply for» deyilir",
+          "promptAz": "«apply for a job» ifadəsi nə deməkdir?",
+          "options": [
+            "işə müraciət etmək",
+            "işdən çıxmaq",
+            "iclası təxirə salmaq",
+            "müştəri ilə görüşmək"
+          ],
+          "correctAnswer": "işə müraciət etmək",
+          "explanationAz": "«apply for a job» — «işə müraciət etmək» deməkdir («apply» sözündən sonra «for» gəlir!)."
+        },
+        {
+          "id": "u21-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_hire", "lex_employ"],
+          "wordEn": "hire / employ",
+          "audioText": "hire, employ",
+          "icon": "briefcase",
+          "phoneticHintAz": "«HAY-ır» (işə götürmək) | «im-PLOY» (işlə təmin etmək — «employee» sözünün kökü)",
+          "promptAz": "«hire» və «employ» fellərinin ortaq mənası nədir?",
+          "options": [
+            "işə götürmək / işlə təmin etmək",
+            "ərizəni rədd etmək",
+            "xəbərdar etmək",
+            "təxirə salmaq"
+          ],
+          "correctAnswer": "işə götürmək / işlə təmin etmək",
+          "explanationAz": "«hire» — yeni birini işə götürmək; «employ» — işçi saxlamaq / işlə təmin etmək."
+        },
+        {
+          "id": "u21-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_employee"],
+          "wordEn": "employee",
+          "audioText": "employee",
+          "icon": "user",
+          "phoneticHintAz": "«im-ploi-İ:» — vurğu sondakı uzun «i:»dədir",
+          "promptAz": "«employee» sözü kimə deyilir?",
+          "options": ["işçiyə / əməkdaşa", "müştəriyə", "müdirə", "müsahibəyə"],
+          "correctAnswer": "işçiyə / əməkdaşa",
+          "explanationAz": "«employee» — işçi / əməkdaş deməkdir. Sonda vurğu ilə «-ee» uzun «i:» oxunur!"
+        },
+        {
+          "id": "u21-l3-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_arrange", "lex_deadline"],
+          "wordEn": "arrange / deadline",
+          "audioText": "arrange a meeting before the deadline",
+          "icon": "calendar",
+          "phoneticHintAz": "«a-REYNC» (təşkil etmək) | «DED-layn» (son tarix — «ea» qısa «e»dir!)",
+          "promptAz": "«arrange» və «deadline» sözlərinin mənası nədir?",
+          "options": [
+            "təşkil etmək və son tarix",
+            "ləğv etmək və iclas",
+            "soruşmaq və təklif",
+            "qəbul etmək və maaş"
+          ],
+          "correctAnswer": "təşkil etmək və son tarix",
+          "explanationAz": "«arrange» — görüş və ya planı təşkil etmək; «deadline» — son tarix / son müddət."
+        },
+        {
+          "id": "u21-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_she", "lex_decide", "lex_to", "lex_apply", "lex_for", "lex_the", "lex_job"],
+          "promptAz": "Düzgün sözönünü seçin: «O (qadın) yeni işə müraciət etməyə qərar verdi.»",
+          "translationAz": "O (qadın) yeni işə müraciət etməyə qərar verdi.",
+          "sentenceBefore": "She decided to apply",
+          "sentenceAfter": "the new job.",
+          "audioText": "She decided to apply for the new job.",
+          "options": ["for", "to", "at"],
+          "correctAnswer": "for",
+          "explanationAz": "İşə müraciət etmək üçün mütləq «apply for a job» deyilir!"
+        },
+        {
+          "id": "u21-l3-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_this", "lex_company", "lex_employ", "lex_fifty", "lex_employee"],
+          "promptAz": "Boşluğu doldurun: «Bu şirkət əlli işçini işlə təmin edir.»",
+          "translationAz": "Bu şirkət əlli işçini işlə təmin edir.",
+          "sentenceBefore": "This company",
+          "sentenceAfter": "fifty employees.",
+          "audioText": "This company employs fifty employees.",
+          "options": ["employs", "applies", "arranges"],
+          "correctAnswer": "employs",
+          "explanationAz": "«This company employs fifty employees.» — şirkətin əlli işçisi olduğunu bildirir."
+        },
+        {
+          "id": "u21-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_manager", "lex_told", "lex_me", "lex_to", "lex_send", "lex_my", "lex_application", "lex_before", "lex_deadline"],
+          "prompt": "Menecer mənə ərizəmi son tarixdən əvvəl göndərməyimi dedi.",
+          "audioText": "The manager told me to send my application before the deadline.",
+          "correctSentence": "The manager told me to send my application before the deadline",
+          "tiles": ["The", "manager", "told", "me", "to", "send", "my", "application", "before", "the", "deadline", "said", "interview"],
+          "explanationAz": "«The manager told me to send my application before the deadline.» — «told me to + fel» qəlibi!"
+        },
+        {
+          "id": "u21-l3-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_they", "lex_plan", "lex_to", "lex_hire", "lex_a", "lex_new", "lex_employee"],
+          "prompt": "Onlar yeni bir işçi işə götürməyi planlaşdırırlar.",
+          "audioText": "They plan to hire a new employee.",
+          "correctSentence": "They plan to hire a new employee",
+          "tiles": ["They", "plan", "to", "hire", "a", "new", "employee", "boss", "apply"],
+          "explanationAz": "«They plan to hire a new employee.» — «plan to V» və «hire» feli."
+        },
+        {
+          "id": "u21-l3-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_we", "lex_arrange", "lex_an", "lex_interview", "lex_for", "lex_monday"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "We arranged an interview for Monday.",
+          "meaningAz": "Biz bazar ertəsinə müsahibə təşkil etdik.",
+          "correctSentence": "We arranged an interview for Monday",
+          "tiles": ["We", "arranged", "an", "interview", "for", "Monday", "application", "a"],
+          "explanationAz": "«We arranged an interview for Monday.» — «interview» saitlə başladığı üçün «an» işlənir."
+        },
+        {
+          "id": "u21-l3-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_interview", "lex_application", "lex_hire", "lex_employee", "lex_deadline"],
+          "promptAz": "İş müsahibəsi sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "müsahibə", "en": "interview", "audioText": "interview", "lexemeId": "lex_interview" },
+            { "id": "p2", "az": "ərizə / müraciət", "en": "application", "audioText": "application", "lexemeId": "lex_application" },
+            { "id": "p3", "az": "işə götürmək", "en": "hire", "audioText": "hire", "lexemeId": "lex_hire" },
+            { "id": "p4", "az": "işçi / əməkdaş", "en": "employee", "audioText": "employee", "lexemeId": "lex_employee" },
+            { "id": "p5", "az": "son tarix", "en": "deadline", "audioText": "deadline", "lexemeId": "lex_deadline" }
+          ],
+          "explanationAz": "İşə qəbul və müsahibə lüğətini tam mənimsədiniz!"
+        },
+        {
+          "id": "u21-l3-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_ask", "lex_if", "lex_i", "lex_had", "lex_experience"],
+          "prompt": "O məndən təcrübəmin olub-olmadığını soruşdu.",
+          "contextHintAz": "Nigar haqqında (qadın)",
+          "audioText": "She asked if I had experience.",
+          "correctAnswer": "She asked if I had experience",
+          "acceptedAnswers": [
+            "She asked whether I had experience",
+            "She asked me if I had experience",
+            "She asked me whether I had experience"
+          ],
+          "explanationAz": "«She asked if I had experience.» — müsahibədə verilən klassik vasitəli sual!"
+        }
+      ]
+    },
+    {
+      "id": "21-4",
+      "unitId": "unit-21",
+      "order": 4,
+      "titleAz": "Müştəri Xidməti və Plan Dəyişikliyi",
+      "titleEn": "Customer Service, Complaints & Schedule Changes",
+      "subtitleAz": "«client, customer, service, complaint, complain, cancel, postpone»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u21-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_client", "lex_customer"],
+          "wordEn": "client / customer",
+          "audioText": "client, customer",
+          "icon": "users",
+          "phoneticHintAz": "«KLAY-ınt» (biznes/xidmət müştərisi) | «KAS-tı-mır» (mağaza/kafe alıcısı)",
+          "promptAz": "«client» və «customer» sözlərinin ortaq mənası və fərqi nədir?",
+          "options": [
+            "Hər ikisi «müştəri»dir: «client» xidmət/biznes, «customer» mağaza/alıcı üçün",
+            "Biri müdir, digəri işçidir",
+            "Biri ərizə, digəri müsahibədir",
+            "Biri təklif, digəri şikayətdir"
+          ],
+          "correctAnswer": "Hər ikisi «müştəri»dir: «client» xidmət/biznes, «customer» mağaza/alıcı üçün",
+          "explanationAz": "«customer» mağaza, restoran və gündəlik xidmətlərdə alıcıya; «client» isə hüquq, dizayn, konsaltinq kimi sahələrdə daimi sifarişçiyə deyilir."
+        },
+        {
+          "id": "u21-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_service"],
+          "wordEn": "service",
+          "audioText": "customer service",
+          "icon": "shield",
+          "phoneticHintAz": "«SÖ:R-vis» — ilk sait bizim «ö»yə yaxındır",
+          "promptAz": "«The hotel has good service» cümləsində «service» nə deməkdir?",
+          "options": ["xidmət", "şikayət", "son tarix", "təcrübə"],
+          "correctAnswer": "xidmət",
+          "explanationAz": "«service» — xidmət / servis («customer service» = müştəri xidməti)."
+        },
+        {
+          "id": "u21-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_complaint", "lex_complain"],
+          "wordEn": "complaint / complain",
+          "audioText": "make a complaint, complain",
+          "icon": "alert",
+          "phoneticHintAz": "«kım-PLEYNT» (isim: şikayət — sonda «t» var) | «kım-PLEYN» (fel: şikayət etmək)",
+          "promptAz": "«complaint» və «complain» sözləri nə ilə fərqlənir?",
+          "options": [
+            "«complaint» isim («şikayət»), «complain» feldir («şikayət etmək»)",
+            "Hər ikisi təşəkkür bildirməkdir",
+            "«complaint» fel, «complain» isimdir",
+            "Biri qəbul, digəri imtinadır"
+          ],
+          "correctAnswer": "«complaint» isim («şikayət»), «complain» feldir («şikayət etmək»)",
+          "explanationAz": "«make a complaint» (şikayət etmək — isimlə) və «complain about...» (şikayət etmək — fellə)."
+        },
+        {
+          "id": "u21-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_cancel"],
+          "wordEn": "cancel",
+          "audioText": "cancel the flight",
+          "icon": "close",
+          "phoneticHintAz": "«KƏN-sıl» — ilk sait bizim «ə»dir; birinci «c»=k, ikinci «c»=s",
+          "promptAz": "«cancel» feli nə deməkdir?",
+          "options": ["ləğv etmək", "təxirə salmaq", "təşkil etmək", "qeyd etmək"],
+          "correctAnswer": "ləğv etmək",
+          "explanationAz": "«cancel» — planı, uçuşu və ya sifarişi tamamilə ləğv etmək deməkdir."
+        },
+        {
+          "id": "u21-l4-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_postpone"],
+          "wordEn": "postpone",
+          "audioText": "postpone the meeting",
+          "icon": "calendar",
+          "phoneticHintAz": "«poust-POUN» — ləğv etmədən daha sonraya keçirmək",
+          "promptAz": "«postpone» və «cancel» arasında fərq nədir?",
+          "options": [
+            "«postpone» başqa vaxta təxirə salmaqdır, «cancel» tam ləğv etməkdir",
+            "Hər ikisi işə götürməkdir",
+            "«postpone» şikayət etməkdir",
+            "«cancel» xatırlatmaqdır"
+          ],
+          "correctAnswer": "«postpone» başqa vaxta təxirə salmaqdır, «cancel» tam ləğv etməkdir",
+          "explanationAz": "«postpone» — tədbiri ləğv etmədən başqa tarixə keçirmək (təxirə salmaq) deməkdir."
+        },
+        {
+          "id": "u21-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_client", "lex_made", "lex_a", "lex_complaint", "lex_delay"],
+          "promptAz": "İsim yoxsa fel? Boşluğu doldurun: «Müştəri gecikmə barədə şikayət etdi.»",
+          "translationAz": "Müştəri gecikmə barədə şikayət etdi.",
+          "sentenceBefore": "The client made a",
+          "sentenceAfter": "about the delay.",
+          "audioText": "The client made a complaint about the delay.",
+          "options": ["complaint", "complain", "service"],
+          "correctAnswer": "complaint",
+          "explanationAz": "«made a» ifadəsindən sonra isim gəlməlidir: «complaint» («complain» feldir!)."
+        },
+        {
+          "id": "u21-l4-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_they", "lex_decide", "lex_to", "lex_postpone", "lex_the", "lex_meeting", "lex_next", "lex_week"],
+          "promptAz": "Boşluğu doldurun: «Onlar iclası gələn həftəyə təxirə salmağa qərar verdilər.»",
+          "translationAz": "Onlar iclası gələn həftəyə təxirə salmağa qərar verdilər.",
+          "sentenceBefore": "They decided to",
+          "sentenceAfter": "the meeting until next week.",
+          "audioText": "They decided to postpone the meeting until next week.",
+          "options": ["postpone", "complain", "employ"],
+          "correctAnswer": "postpone",
+          "explanationAz": "«postpone the meeting» — iclası başqa vaxta təxirə salmaq."
+        },
+        {
+          "id": "u21-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_customer", "lex_complain", "lex_that", "lex_service", "lex_was", "lex_slow"],
+          "prompt": "Müştəri xidmətin yavaş olduğundan şikayət etdi.",
+          "audioText": "The customer complained that the service was slow.",
+          "correctSentence": "The customer complained that the service was slow",
+          "tiles": ["The", "customer", "complained", "that", "the", "service", "was", "slow", "complaint", "is"],
+          "explanationAz": "«The customer complained that the service was slow.» — fel forması «complained» və zaman sürüşməsi («was»)."
+        },
+        {
+          "id": "u21-l4-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_he", "lex_said", "lex_they", "lex_had", "lex_cancel", "lex_the", "lex_flight"],
+          "prompt": "O dedi ki, onlar uçuşu ləğv ediblər.",
+          "contextHintAz": "Murad haqqında (kişi)",
+          "audioText": "He said they had canceled the flight.",
+          "correctSentence": "He said they had canceled the flight",
+          "tiles": ["He", "said", "they", "had", "canceled", "the", "flight", "told", "postponed"],
+          "explanationAz": "«He said they had canceled the flight.» — «said»dən sonra «have» keçmiş bitmişə («had canceled») sürüşür."
+        },
+        {
+          "id": "u21-l4-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_our", "lex_client", "lex_ask", "lex_whether", "lex_we", "lex_could", "lex_arrange", "lex_a", "lex_meeting"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Our client asked whether we could arrange a meeting.",
+          "meaningAz": "Müştərimiz görüş təşkil edə bilib-bilməyəcəyimizi soruşdu.",
+          "correctSentence": "Our client asked whether we could arrange a meeting",
+          "tiles": ["Our", "client", "asked", "whether", "we", "could", "arrange", "a", "meeting", "can", "cancel"],
+          "explanationAz": "«Our client asked whether we could arrange a meeting.» — «whether» + SVO sırası + «could»!"
+        },
+        {
+          "id": "u21-l4-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_client", "lex_customer", "lex_service", "lex_complaint", "lex_cancel"],
+          "promptAz": "Müştəri xidməti sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "müştəri (biznes/xidmət)", "en": "client", "audioText": "client", "lexemeId": "lex_client" },
+            { "id": "p2", "az": "müştəri / alıcı (mağaza)", "en": "customer", "audioText": "customer", "lexemeId": "lex_customer" },
+            { "id": "p3", "az": "xidmət", "en": "service", "audioText": "service", "lexemeId": "lex_service" },
+            { "id": "p4", "az": "şikayət (isim)", "en": "complaint", "audioText": "complaint", "lexemeId": "lex_complaint" },
+            { "id": "p5", "az": "ləğv etmək", "en": "cancel", "audioText": "cancel", "lexemeId": "lex_cancel" }
+          ],
+          "explanationAz": "Müştəri xidməti və plan dəyişikliyi sözlərini əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u21-l4-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_they", "lex_cancel", "lex_the", "lex_flight", "lex_because", "lex_bad", "lex_weather"],
+          "prompt": "Pis havaya görə uçuşu ləğv etdilər.",
+          "audioText": "They canceled the flight because of bad weather.",
+          "correctAnswer": "They canceled the flight because of bad weather",
+          "acceptedAnswers": [
+            "They cancelled the flight because of bad weather",
+            "They canceled the flight because of the bad weather",
+            "They cancelled the flight because of the bad weather"
+          ],
+          "explanationAz": "«They canceled the flight because of bad weather.» — «cancel» ləğv etmək deməkdir."
+        }
+      ]
+    },
+    {
+      "id": "21-5",
+      "unitId": "unit-21",
+      "order": 5,
+      "titleAz": "Bölmə 21 Yekun Təkrarı",
+      "titleEn": "Unit 21 Review: Reported Speech & Workplace",
+      "subtitleAz": "Vasitəli nitq, «say/tell», iş müsahibəsi və müştəri xidməti sınağı",
+      "xpReward": 30,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u21-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_she", "lex_said", "lex_to", "lex_me", "lex_that", "lex_was", "lex_ready"],
+          "promptAz": "«say» vs «tell»: «O (qadın) mənə hazır olduğunu dedi.»",
+          "translationAz": "O (qadın) mənə hazır olduğunu dedi.",
+          "sentenceBefore": "She",
+          "sentenceAfter": "to me that she was ready.",
+          "audioText": "She said to me that she was ready.",
+          "options": ["said", "told", "asked"],
+          "correctAnswer": "said",
+          "explanationAz": "Arxasınca «to me» gəldiyi üçün «said» seçilir («told to me» heç vaxt işlənmir!)."
+        },
+        {
+          "id": "u21-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_boss", "lex_remind", "lex_us", "lex_to", "lex_check", "lex_deadline"],
+          "promptAz": "Boşluğu doldurun: «Müdir bizə son tarixi yoxlamağı xatırlatdı.»",
+          "translationAz": "Müdir bizə son tarixi yoxlamağı xatırlatdı.",
+          "sentenceBefore": "The boss",
+          "sentenceAfter": "us to check the deadline.",
+          "audioText": "The boss reminded us to check the deadline.",
+          "options": ["reminded", "suggested", "explained"],
+          "correctAnswer": "reminded",
+          "explanationAz": "«remind + şəxs + to + fel» doğrudur; «suggest» və «explain» isə bu quruluşda işlənmir!"
+        },
+        {
+          "id": "u21-l5-e03",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_he", "lex_suggest", "lex_postpone", "lex_the", "lex_interview"],
+          "promptAz": "«suggest» qaydası: «O (kişi) müsahibəni təxirə salmağı təklif etdi.»",
+          "translationAz": "O (kişi) müsahibəni təxirə salmağı təklif etdi.",
+          "sentenceBefore": "He suggested",
+          "sentenceAfter": "the interview.",
+          "audioText": "He suggested postponing the interview.",
+          "options": ["postponing", "us to postpone", "to postpone"],
+          "correctAnswer": "postponing",
+          "explanationAz": "«suggest» felindən sonra «fel-ing» gəlir: «He suggested postponing the interview.»"
+        },
+        {
+          "id": "u21-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_manager", "lex_told", "lex_me", "lex_they", "lex_hire"],
+          "prompt": "Menecer mənə dedi ki, onlar məni işə götürəcəklər.",
+          "audioText": "The manager told me they would hire me.",
+          "correctSentence": "The manager told me they would hire me",
+          "tiles": ["The", "manager", "told", "me", "they", "would", "hire", "me", "said", "will"],
+          "explanationAz": "«The manager told me they would hire me.» — zaman sürüşməsində «will -> would» olur!"
+        },
+        {
+          "id": "u21-l5-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_ask", "lex_whether", "lex_i", "lex_accept", "lex_the", "lex_offer"],
+          "prompt": "O məndən təklifi qəbul edib-etmədiyimi soruşdu.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "She asked whether I accepted the offer.",
+          "correctSentence": "She asked whether I accepted the offer",
+          "tiles": ["She", "asked", "whether", "I", "accepted", "the", "offer", "did", "refused"],
+          "explanationAz": "«She asked whether I accepted the offer.» — vasitəli sualda «did» işlənmir!"
+        },
+        {
+          "id": "u21-l5-e06",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_she", "lex_ask", "lex_why", "lex_the", "lex_client", "lex_complain", "lex_service"],
+          "prompt": "She asked why the client complained about the service.",
+          "audioText": "She asked why the client complained about the service.",
+          "correctSentence": "O müştərinin niyə xidmətdən şikayət etdiyini soruşdu",
+          "tiles": ["O", "müştərinin", "niyə", "xidmətdən", "şikayət", "etdiyini", "soruşdu", "müdirin", "təklif"],
+          "explanationAz": "«She asked why the client complained about the service.» — «O, müştərinin niyə xidmətdən şikayət etdiyini soruşdu.»"
+        },
+        {
+          "id": "u21-l5-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_the", "lex_company", "lex_employ", "lex_many", "lex_employee", "lex_and", "lex_offer", "lex_good", "lex_salary"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "The company employs many employees and offers good salaries.",
+          "meaningAz": "Şirkət bir çox işçini işlə təmin edir və yaxşı maaşlar təklif edir.",
+          "correctSentence": "The company employs many employees and offers good salaries",
+          "tiles": ["The", "company", "employs", "many", "employees", "and", "offers", "good", "salaries", "applies", "clients"],
+          "explanationAz": "«The company employs many employees and offers good salaries.»"
+        },
+        {
+          "id": "u21-l5-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_they", "lex_arrange", "lex_the", "lex_interview", "lex_and", "lex_sent", "lex_an", "lex_email"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "They arranged the interview and sent an email.",
+          "meaningAz": "Onlar müsahibəni təşkil etdilər və e-poçt göndərdilər.",
+          "correctSentence": "They arranged the interview and sent an email",
+          "tiles": ["They", "arranged", "the", "interview", "and", "sent", "an", "email", "canceled", "application"],
+          "explanationAz": "«They arranged the interview and sent an email.»"
+        },
+        {
+          "id": "u21-l5-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_apply", "lex_employ", "lex_mention", "lex_postpone", "lex_boss"],
+          "promptAz": "Bölmə 21 lüğətini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "müraciət etmək", "en": "apply", "audioText": "apply", "lexemeId": "lex_apply" },
+            { "id": "p2", "az": "işlə təmin etmək", "en": "employ", "audioText": "employ", "lexemeId": "lex_employ" },
+            { "id": "p3", "az": "qeyd etmək", "en": "mention", "audioText": "mention", "lexemeId": "lex_mention" },
+            { "id": "p4", "az": "təxirə salmaq", "en": "postpone", "audioText": "postpone", "lexemeId": "lex_postpone" },
+            { "id": "p5", "az": "müdir / rəis", "en": "boss", "audioText": "boss", "lexemeId": "lex_boss" }
+          ],
+          "explanationAz": "Əla! Bölmə 21-in bütün əsas sözlərini təkrarladınız."
+        },
+        {
+          "id": "u21-l5-e10",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_she", "lex_mention", "lex_that", "lex_had", "lex_a", "lex_complaint", "lex_service"],
+          "prompt": "She mentioned that she had a complaint about the service.",
+          "audioText": "She mentioned that she had a complaint about the service.",
+          "correctAnswer": "O xidmət barədə şikayəti olduğunu qeyd etdi",
+          "acceptedAnswers": [
+            "O xidmətdən şikayəti olduğunu qeyd etdi",
+            "O qeyd etdi ki xidmətdən şikayəti var",
+            "O xidmət haqqında şikayəti olduğunu qeyd etdi"
+          ],
+          "explanationAz": "«She mentioned that she had a complaint about the service.» — «O, xidmət barədə şikayəti olduğunu qeyd etdi.»"
+        },
+        {
+          "id": "u21-l5-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_he", "lex_warn", "lex_me", "lex_not", "lex_to", "lex_cancel", "lex_my", "lex_application"],
+          "prompt": "O mənə ərizəmi ləğv etməməyim barədə xəbərdarlıq etdi.",
+          "contextHintAz": "Murad haqqında (kişi)",
+          "audioText": "He warned me not to cancel my application.",
+          "correctAnswer": "He warned me not to cancel my application",
+          "acceptedAnswers": ["He warned me not to cancel the application"],
+          "explanationAz": "«He warned me not to cancel my application.» — inkar əmrdə «not to» işlənir!"
+        },
+        {
+          "id": "u21-l5-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_he", "lex_said", "lex_tell", "lex_the", "lex_customer", "lex_truth", "lex_and", "lex_reply", "lex_soon"],
+          "prompt": "O dedi ki, müştəriyə həqiqəti deyəcək və tezliklə cavab verəcək.",
+          "contextHintAz": "Kamran haqqında (kişi)",
+          "audioText": "He said he would tell the customer the truth and reply soon.",
+          "correctAnswer": "He said he would tell the customer the truth and reply soon",
+          "acceptedAnswers": [
+            "He said that he would tell the customer the truth and reply soon"
+          ],
+          "explanationAz": "Bölmə 21 tamamlandı! Vasitəli nitqdə zaman sürüşməsi («will -> would»), «tell + şəxs» və iş həyatı lüğətini əla mənimsədiniz!"
+        }
+      ]
+    }
+  ]
+}

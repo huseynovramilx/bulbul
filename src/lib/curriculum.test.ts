@@ -15,14 +15,21 @@ import { gradeAnswer } from "./grader";
 import type { TypeAnswerExercise } from "./schema";
 
 describe("Curriculum & SRS Practice Session Builder (curriculum.ts)", () => {
-  it("loads all 16 CEFR A1–A2 units (80 lessons), tier groups, and 20 placement questions", () => {
-    expect(UNITS.length).toBe(16);
-    expect(MAX_UNIT_NUMBER).toBe(16);
-    expect(ALL_LESSONS.length).toBe(80);
-    expect(PLACEMENT_TEST.questions.length).toBe(20);
-    expect(CEFR_TIER_GROUPS.map((g) => g.cefrLevel)).toEqual(["A1", "A2"]);
+  it("loads all 32 CEFR A1–B2 units (160 lessons), tier groups, and 32 placement questions", () => {
+    expect(UNITS.length).toBe(32);
+    expect(MAX_UNIT_NUMBER).toBe(32);
+    expect(ALL_LESSONS.length).toBe(160);
+    expect(PLACEMENT_TEST.questions.length).toBe(32);
+    expect(CEFR_TIER_GROUPS.map((g) => g.cefrLevel)).toEqual([
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+    ]);
     expect(CEFR_TIER_GROUPS[0].totalLessons).toBe(40);
     expect(CEFR_TIER_GROUPS[1].totalLessons).toBe(40);
+    expect(CEFR_TIER_GROUPS[2].totalLessons).toBe(40);
+    expect(CEFR_TIER_GROUPS[3].totalLessons).toBe(40);
   });
 
   it("uses accurate Azerbaijani phonetic respelling for hello («he-LOU», not «hə-LOU»)", () => {
@@ -93,7 +100,7 @@ describe("Curriculum & SRS Practice Session Builder (curriculum.ts)", () => {
     expect(session.some((ex) => ex.lexemeIds.includes("lex_she"))).toBe(true);
   });
 
-  it("enforces sequential lesson unlocking across Units 1–16 unless unlockedUnit is higher (Bug #5)", () => {
+  it("enforces sequential lesson unlocking across Units 1–32 unless unlockedUnit is higher (Bug #5)", () => {
     expect(isLessonUnlocked("1-1", [], 1)).toBe(true);
     expect(isLessonUnlocked("1-2", [], 1)).toBe(false);
     expect(isLessonUnlocked("1-2", ["1-1"], 1)).toBe(true);
@@ -110,9 +117,21 @@ describe("Curriculum & SRS Practice Session Builder (curriculum.ts)", () => {
     expect(isLessonUnlocked("12-1", [], 12)).toBe(true);
     expect(isLessonUnlocked("16-1", ["15-5"], 15)).toBe(true);
     expect(isLessonUnlocked("16-1", [], 16)).toBe(true);
+    expect(isLessonUnlocked("17-1", ["16-5"], 16)).toBe(true);
+    expect(isLessonUnlocked("17-1", ["16-4"], 16)).toBe(false);
+    expect(isLessonUnlocked("20-1", [], 20)).toBe(true);
+    expect(isLessonUnlocked("24-1", ["23-5"], 23)).toBe(true);
+    expect(isLessonUnlocked("24-1", ["23-4"], 23)).toBe(false);
+    expect(isLessonUnlocked("24-1", [], 24)).toBe(true);
+    expect(isLessonUnlocked("25-1", ["24-5"], 24)).toBe(true);
+    expect(isLessonUnlocked("25-1", ["24-4"], 24)).toBe(false);
+    expect(isLessonUnlocked("28-1", [], 28)).toBe(true);
+    expect(isLessonUnlocked("32-1", ["31-5"], 31)).toBe(true);
+    expect(isLessonUnlocked("32-1", ["31-4"], 31)).toBe(false);
+    expect(isLessonUnlocked("32-1", [], 32)).toBe(true);
   });
 
-  it("grades Unit 7–16 A1 & A2 communication, past, perfect, conditional, and capstone exercises", () => {
+  it("grades Unit 7–32 A1, A2, B1 & B2 communication, tenses, conditionals, modals, causative, inversion, and capstone exercises", () => {
     const checkTypeAnswer = (lessonId: string, exId: string, input: string) => {
       const lesson = getLessonById(lessonId)!;
       const ex = lesson.exercises.find((e) => e.id === exId) as TypeAnswerExercise;
@@ -153,6 +172,70 @@ describe("Curriculum & SRS Practice Session Builder (curriculum.ts)", () => {
     ).toBe(true);
     expect(
       checkTypeAnswer("16-5", "u16-l5-e10", "Əslində, o indi səbəbi başa düşür.").isCorrect
+    ).toBe(true);
+
+    // CEFR B1 Units 17–24 checks
+    expect(
+      checkTypeAnswer("17-1", "u17-l1-e12", "I've been living here since 2022").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("18-1", "u18-l1-e12", "If I were you I'd take this chance").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("19-2", "u19-l2-e12", "Her book was published last year.").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("20-3", "u20-l3-e12", "By the time the police arrived he'd escaped").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("21-3", "u21-l3-e12", "She asked whether I had experience").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("22-5", "u22-l5-e11", "Please turn it off and look for the keys").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("23-4", "u23-l4-e12", "I apologize for the delay.").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer(
+        "24-5",
+        "u24-l5-e12",
+        "In spite of mistakes, I already understand English and can explain my point with evidence."
+      ).isCorrect
+    ).toBe(true);
+
+    // CEFR B2 Units 25–32 checks (including past-modal contractions)
+    expect(
+      checkTypeAnswer("25-1", "u25-l1-e12", "If he'd warned me, I would've arrived in time").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("26-1", "u26-l1-e12", "He must've left his phone at home").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("27-1", "u27-l1-e12", "By next year, she'll have finished the new book").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("28-1", "u28-l1-e12", "Leyla got her phone upgraded last week").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer(
+        "29-1",
+        "u29-l1-e12",
+        "The woman whom we spoke with yesterday created a unique masterpiece"
+      ).isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer(
+        "30-1",
+        "u30-l1-e12",
+        "We should stop working at night to protect our balance"
+      ).isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("31-1", "u31-l1-e12", "This article highlights the main cause of the issue").isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer("32-1", "u32-l1-e12", "Keep in mind that time is very limited").isCorrect
     ).toBe(true);
   });
 

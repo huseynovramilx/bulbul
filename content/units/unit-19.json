@@ -1,0 +1,964 @@
+{
+  "id": "unit-19",
+  "number": 19,
+  "cefrLevel": "B1",
+  "titleAz": "Məchul Növ: Xəbərlər və Proseslər",
+  "titleEn": "Passive Voice & Media",
+  "descriptionAz": "İndiki, keçmiş, bitmiş və modal məchul növ («am / is / are + V3», «was / were + V3», «has / have been + V3», «must / can be + V3»), «by» (icraçı) və «with / made of» (vasitə və material), media, ixtiralar və istehsalat.",
+  "theme": "pomegranate",
+  "grammarTip": {
+    "titleAz": "Bölmə 19 Qrammatika İpucu: Məchul Növ (Passive Voice) və Media",
+    "summaryAz": "Hərəkəti kimin etdiyindən daha çox nəyin baş verdiyi önəmli olanda məchul növ («be + V3») işlənir — Azərbaycan dilindəki «-ıl/-il/-ul/-ül» şəkilçisinin ingiliscə qarşılığı!",
+    "sections": [
+      {
+        "headingAz": "1. İndiki və Keçmiş Məchul Növ («am / is / are + V3» və «was / were + V3»)",
+        "explanationAz": "Azərbaycancada felə «-ıl/-il/-ul/-ül» artırılır («yazılır», «çap olundu»). İngiliscədə zaman dəyişdikcə yalnız «be» feli dəyişir, əsas fel isə HƏMİŞƏ 3-cü formada (V3) qalır: indikidə «am / is / are + V3», keçmişdə «was / were + V3».",
+        "contrastPairs": [
+          {
+            "az": "Qəzet hər səhər çap olunur. / Bu məqalə jurnalist tərəfindən yazılıb.",
+            "en": "The newspaper is printed every morning. / This article was written by a journalist.",
+            "audioText": "The newspaper is printed every morning. This article was written by a journalist.",
+            "wrongEn": "The newspaper prints every morning. / This article was wrote by a journalist.",
+            "noteAz": "Qəzet öz-özünə çap etmir, çap OLUNUR («is printed»). Keçmişdə isə V2 («wrote») yox, mütləq V3 («written») işlənir!"
+          },
+          {
+            "az": "Telefon nə vaxt ixtira edildi? / Maşınlar bu fabrikdə istehsal olunur.",
+            "en": "When was the telephone invented? / Cars are produced in this factory.",
+            "audioText": "When was the telephone invented? Cars are produced in this factory.",
+            "wrongEn": "When did the telephone invented? / Cars are produce in this factory.",
+            "noteAz": "Məchul sualda «did» yox, «was / were» və ya «is / are» önə keçir! Cəm isimlərlə («cars») «are» və ya «were» işlədin."
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Bitmiş və Modal Məchul Növ («has / have been + V3» və «must / can be + V3»)",
+        "explanationAz": "Nəticəsi indi də görünən məchul hərəkətlər üçün «has / have been + V3» (Present Perfect Passive), vaciblik və imkan üçün isə «must / can / should be + V3» (Modal Passive) işlədilir.",
+        "contrastPairs": [
+          {
+            "az": "Noutbukum oğurlanıb! / Biletlər artıq çatdırılıb.",
+            "en": "My laptop has been stolen! / The tickets have already been delivered.",
+            "audioText": "My laptop has been stolen! The tickets have already been delivered.",
+            "wrongEn": "My laptop has stolen! / The tickets have delivered already.",
+            "noteAz": "«been» düşərsə, cümlə məlum növə çevrilər («noutbukum oğurlayıb»)! Mütləq «has / have + been + V3» deyin."
+          },
+          {
+            "az": "Verilənlər qorunmalıdır. / Bu cihaz təmir oluna bilər.",
+            "en": "The data must be protected. / This machine can be repaired.",
+            "audioText": "The data must be protected. This machine can be repaired.",
+            "wrongEn": "The data must protect. / This machine can repaired.",
+            "noteAz": "Modal feldən («can, must, should») sonra məchulda HƏMİŞƏ «be + V3» gəlir — «to» işlənmir."
+          }
+        ]
+      },
+      {
+        "headingAz": "3. İcraçı («by») vs Alət / Material («with» və «made of»)",
+        "explanationAz": "Hərəkəti kimin etdiyini göstərmək üçün «by» («tərəfindən»), hansı alətlə edildiyini demək üçün «with» («ilə»), əşyanın materialı üçün isə «made of» işlənir.",
+        "contrastPairs": [
+          {
+            "az": "Hesabat jurnalist tərəfindən yazılıb. / Məktub qələmlə yazılıb.",
+            "en": "The report was written by a journalist. / The letter was written with a pen.",
+            "audioText": "The report was written by a journalist. The letter was written with a pen.",
+            "wrongEn": "The report was written from a journalist. / The letter was written by a pen.",
+            "noteAz": "İcraçı (şəxs) = «by»; əldə tutulan alət = «with»! «from» burada işlənmir."
+          },
+          {
+            "az": "Bu masa taxtadan hazırlanıb. / Bu köynək pambıqdan hazırlanıb.",
+            "en": "This table is made of wood. / This shirt is made of cotton.",
+            "audioText": "This table is made of wood. This shirt is made of cotton.",
+            "wrongEn": "This table is made by wood. / This shirt is made with cotton.",
+            "noteAz": "Əşyanın hazırlandığı material görünürsə (taxta, pambıq), «made of» işlənir!"
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz və isim qeydləri: «machine» («mı-Şİ:N») sözündə «ch» = «ş» oxunur! «magazine» («mə-qı-Zİ:N») «mağaza» deyil, «jurnal»dır! «design» («di-ZAYN») və «build» («bild») sözlərində «g» və «u» oxunmur. «information» və «research» sayılmır — həmişə «is / was» alır!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "19-1",
+      "unitId": "unit-19",
+      "order": 1,
+      "titleAz": "Xəbərlər və İndiki Məchul Növ",
+      "titleEn": "Media & Present Simple Passive",
+      "subtitleAz": "«article, newspaper, magazine, journalist, report, channel, broadcast, print»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u19-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_article", "lex_newspaper"],
+          "wordEn": "article / newspaper",
+          "audioText": "article, newspaper",
+          "icon": "newspaper",
+          "phoneticHintAz": "«AR-ti-kıl» (məqalə — vurğu ilk hecada) | «NYU:Z-pey-pır» (qəzet)",
+          "promptAz": "«article» və «newspaper» sözlərinin mənası nədir?",
+          "options": [
+            "məqalə və qəzet",
+            "jurnal və kitab",
+            "kanal və xəbər",
+            "hesabat və fabrik"
+          ],
+          "correctAnswer": "məqalə və qəzet",
+          "explanationAz": "«article» — qəzet və ya veb-saytdakı məqalə; «newspaper» — «news + paper» = qəzet."
+        },
+        {
+          "id": "u19-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_magazine", "lex_journalist"],
+          "wordEn": "magazine / journalist",
+          "audioText": "magazine, journalist",
+          "icon": "book",
+          "phoneticHintAz": "«mə-qı-Zİ:N» (jurnal — «mağaza» deyil!) | «CÖR-nı-list» (jurnalist)",
+          "promptAz": "«magazine» və «journalist» hansı mənanı verir?",
+          "options": [
+            "jurnal və jurnalist",
+            "mağaza və müəllim",
+            "qəzet və bələdçi",
+            "məqalə və həmkar"
+          ],
+          "correctAnswer": "jurnal və jurnalist",
+          "explanationAz": "«magazine» «mağaza» ilə yalançı dostdur — «jurnal» deməkdir! «journalist» isə «jurnalist»dir."
+        },
+        {
+          "id": "u19-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_report", "lex_channel"],
+          "wordEn": "report / channel",
+          "audioText": "report, channel",
+          "icon": "tv",
+          "phoneticHintAz": "«ri-PO:RT» (hesabat / reportaj) | «ÇƏ-nıl» (kanal — «ch» = «ç»)",
+          "promptAz": "«report» və «channel» sözlərinin tərcüməsi nədir?",
+          "options": [
+            "hesabat (reportaj) və kanal",
+            "məqalə və ekran",
+            "məlumat və xəritə",
+            "layihə və şirkət"
+          ],
+          "correctAnswer": "hesabat (reportaj) və kanal",
+          "explanationAz": "«report» — hesabat və ya xəbər reportajı; «channel» — televiziya və ya media kanalı."
+        },
+        {
+          "id": "u19-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_broadcast"],
+          "wordEn": "broadcast",
+          "audioText": "The news is broadcast every evening.",
+          "icon": "mic",
+          "phoneticHintAz": "«BRO:D-kəst» — V2 və V3 forması da dəyişməz qalır: «broadcast»!",
+          "promptAz": "«broadcast» feli nə deməkdir?",
+          "options": [
+            "yayımlamaq / efirə vermək",
+            "çap etmək",
+            "təmir etmək",
+            "ixtira etmək"
+          ],
+          "correctAnswer": "yayımlamaq / efirə vermək",
+          "explanationAz": "«broadcast» — TV və ya radio ilə yayımlamaq. Qaydasızdır və hər üç forması eynidir: «broadcast»."
+        },
+        {
+          "id": "u19-l1-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_print"],
+          "wordEn": "print",
+          "audioText": "The newspaper is printed daily.",
+          "icon": "newspaper",
+          "phoneticHintAz": "«print» — qaydalı feldir: V3 forması «printed» = çap olunmuş",
+          "promptAz": "«The newspaper is printed every morning» nə deməkdir?",
+          "options": [
+            "Qəzet hər səhər çap olunur",
+            "Qəzet hər səhər yazılır",
+            "Qəzet hər səhər satılır",
+            "Qəzet hər səhər yayımlanır"
+          ],
+          "correctAnswer": "Qəzet hər səhər çap olunur",
+          "explanationAz": "«print» — çap etmək; «is printed» — çap olunur (indiki məchul növ)."
+        },
+        {
+          "id": "u19-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_newspaper", "lex_is", "lex_print", "lex_morning"],
+          "promptAz": "İndiki məchul növü tamamlayın: «Qəzet hər səhər çap olunur.»",
+          "translationAz": "Qəzet hər səhər çap olunur.",
+          "sentenceBefore": "The newspaper",
+          "sentenceAfter": "printed every morning.",
+          "audioText": "The newspaper is printed every morning.",
+          "options": ["is", "are", "does"],
+          "correctAnswer": "is",
+          "explanationAz": "«newspaper» təkdə olduğu üçün indiki məchulda «is + V3» («is printed») işlənir."
+        },
+        {
+          "id": "u19-l1-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_news", "lex_is", "lex_broadcast", "lex_on", "lex_this", "lex_channel"],
+          "promptAz": "Boşluğu doldurun: «Xəbərlər hər axşam bu kanalda yayımlanır.»",
+          "translationAz": "Xəbərlər hər axşam bu kanalda yayımlanır.",
+          "sentenceBefore": "The news is",
+          "sentenceAfter": "on this channel every evening.",
+          "audioText": "The news is broadcast on this channel every evening.",
+          "options": ["broadcast", "print", "report"],
+          "correctAnswer": "broadcast",
+          "explanationAz": "«broadcast» felinin V3 forması elə «broadcast» qalır; həm də «news» tək fel («is») alır!"
+        },
+        {
+          "id": "u19-l1-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_newspaper", "lex_is", "lex_print", "lex_in", "lex_baku"],
+          "prompt": "Bu qəzet Bakıda çap olunur.",
+          "audioText": "This newspaper is printed in Baku.",
+          "correctSentence": "This newspaper is printed in Baku",
+          "tiles": ["This", "newspaper", "is", "printed", "in", "Baku", "are", "prints"],
+          "explanationAz": "«This newspaper is printed in Baku.» — «is + printed» = çap olunur."
+        },
+        {
+          "id": "u19-l1-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_these", "lex_report", "lex_are", "lex_written", "lex_a", "lex_journalist"],
+          "prompt": "Bu hesabatlar jurnalist tərəfindən yazılır.",
+          "audioText": "These reports are written by a journalist.",
+          "correctSentence": "These reports are written by a journalist",
+          "tiles": ["These", "reports", "are", "written", "by", "a", "journalist", "is", "from"],
+          "explanationAz": "«These reports» cəm olduğu üçün «are written», icraçı («jurnalist tərəfindən») üçün isə «by» işlənir!"
+        },
+        {
+          "id": "u19-l1-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_this", "lex_magazine", "lex_is", "lex_read", "lex_in", "lex_many", "lex_country"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "This magazine is read in many countries.",
+          "meaningAz": "Bu jurnal bir çox ölkədə oxunur.",
+          "correctSentence": "This magazine is read in many countries",
+          "tiles": ["This", "magazine", "is", "read", "in", "many", "countries", "are", "newspaper"],
+          "explanationAz": "«read» felinin V3 forması eyni yazılsa da «red» kimi oxunur: «This magazine is read in many countries.»"
+        },
+        {
+          "id": "u19-l1-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_article", "lex_newspaper", "lex_magazine", "lex_journalist", "lex_channel"],
+          "promptAz": "Media sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "məqalə", "en": "article", "audioText": "article", "lexemeId": "lex_article" },
+            { "id": "p2", "az": "qəzet", "en": "newspaper", "audioText": "newspaper", "lexemeId": "lex_newspaper" },
+            { "id": "p3", "az": "jurnal", "en": "magazine", "audioText": "magazine", "lexemeId": "lex_magazine" },
+            { "id": "p4", "az": "jurnalist", "en": "journalist", "audioText": "journalist", "lexemeId": "lex_journalist" },
+            { "id": "p5", "az": "kanal", "en": "channel", "audioText": "channel", "lexemeId": "lex_channel" }
+          ],
+          "explanationAz": "Media lüğətini əla mənimsədiniz!"
+        },
+        {
+          "id": "u19-l1-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_article", "lex_is", "lex_print", "lex_in", "lex_newspaper"],
+          "prompt": "Bu məqalə bu qəzetdə çap olunur.",
+          "audioText": "This article is printed in this newspaper.",
+          "correctAnswer": "This article is printed in this newspaper",
+          "acceptedAnswers": ["The article is printed in this newspaper"],
+          "explanationAz": "«This article is printed in this newspaper.» — indiki məchul növ: «is + V3»."
+        }
+      ]
+    },
+    {
+      "id": "19-2",
+      "unitId": "unit-19",
+      "order": 2,
+      "titleAz": "İxtiralar və Keçmiş Məchul Növ",
+      "titleEn": "Past Passive (was/were + V3) & Creations",
+      "subtitleAz": "«publish, create, build, design, invent, discover, fact, information»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u19-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_publish", "lex_create"],
+          "wordEn": "publish / create",
+          "audioText": "publish, create",
+          "icon": "sparkles",
+          "phoneticHintAz": "«PAB-liş» (nəşr etmək) | «kri-EYT» (yaratmaq)",
+          "promptAz": "«publish» və «create» felləri nə deməkdir?",
+          "options": [
+            "nəşr etmək və yaratmaq",
+            "çap etmək və təmir etmək",
+            "ixtira etmək və oğurlamaq",
+            "tikmək və dağıtmaq"
+          ],
+          "correctAnswer": "nəşr etmək və yaratmaq",
+          "explanationAz": "«publish» — kitab, jurnal və ya məqalə nəşr etmək; «create» — yeni bir şey yaratmaq."
+        },
+        {
+          "id": "u19-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_build", "lex_design"],
+          "wordEn": "build / design",
+          "audioText": "build, design",
+          "icon": "building",
+          "phoneticHintAz": "«bild» («u» oxunmur! V3: «built») | «di-ZAYN» («g» oxunmur!)",
+          "promptAz": "«build» və «design» fellərinin mənası nədir?",
+          "options": [
+            "tikmək (inşa etmək) və dizayn etmək",
+            "kəşf etmək və qorumaq",
+            "çatdırmaq və istehsal etmək",
+            "yayımlamaq və yoxlamaq"
+          ],
+          "correctAnswer": "tikmək (inşa etmək) və dizayn etmək",
+          "explanationAz": "«build» (V3: «built») — tikmək; «design» (V3: «designed») — dizayn etmək / layihələndirmək."
+        },
+        {
+          "id": "u19-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_invent", "lex_discover"],
+          "wordEn": "invent / discover",
+          "audioText": "invent, discover",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«in-VENT» (ixtira etmək — yeni cihaz) | «dis-KA-vır» (kəşf etmək — mövcud olanı)",
+          "promptAz": "«invent» və «discover» arasındakı fərq nədir?",
+          "options": [
+            "«invent» ixtira etmək, «discover» kəşf etməkdir",
+            "hər ikisi «təmir etmək» deməkdir",
+            "«invent» kəşf etmək, «discover» nəşr etməkdir",
+            "«discover» yalnız sualda işlənir"
+          ],
+          "correctAnswer": "«invent» ixtira etmək, «discover» kəşf etməkdir",
+          "explanationAz": "Əvvəl olmayan texnologiyanı yaratmaq = «invent» (ixtira etmək); təbiətdə və ya elmdə artıq olanı tapmaq = «discover» (kəşf etmək)."
+        },
+        {
+          "id": "u19-l2-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_fact"],
+          "wordEn": "fact",
+          "audioText": "Every fact was checked.",
+          "icon": "check",
+          "phoneticHintAz": "«fəkt» — qısa «ə» səsi ilə; «in fact» = əslində",
+          "promptAz": "«fact» sözü nə deməkdir?",
+          "options": ["fakt / həqiqi məlumat", "hesabat", "material", "cihaz"],
+          "correctAnswer": "fakt / həqiqi məlumat",
+          "explanationAz": "«fact» — təsdiqlənmiş fakt / gerçək məlumat."
+        },
+        {
+          "id": "u19-l2-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_information"],
+          "wordEn": "information",
+          "audioText": "This information was found online.",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«in-fır-MEY-şın» — sayılmayan isimdir: «informations» OLMAZ!",
+          "promptAz": "«information» sözü haqqında hansı qayda doğrudur?",
+          "options": [
+            "«məlumat» deməkdir və sayılmır (həmişə təkdir)",
+            "«informations» kimi cəmdə işlənir",
+            "«an information» deyilir",
+            "yalnız insanlara aid işlənir"
+          ],
+          "correctAnswer": "«məlumat» deməkdir və sayılmır (həmişə təkdir)",
+          "explanationAz": "«information» sayılmayan isimdir — «informations» və ya «an information» deyilmir; fel də təkdə («was / is») olur!"
+        },
+        {
+          "id": "u19-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_that", "lex_bridge", "lex_was", "lex_build", "lex_in"],
+          "promptAz": "Keçmiş məchul növü seçin: «O körpü 2010-cu ildə tikilib.»",
+          "translationAz": "O körpü 2010-cu ildə tikilib.",
+          "sentenceBefore": "That bridge",
+          "sentenceAfter": "built in 2010.",
+          "audioText": "That bridge was built in 2010.",
+          "options": ["was", "were", "did"],
+          "correctAnswer": "was",
+          "explanationAz": "«That bridge» təkdir və zaman keçmişdir — «was built» («build — built — built»)."
+        },
+        {
+          "id": "u19-l2-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_this", "lex_information", "lex_was", "lex_discover", "lex_last", "lex_week"],
+          "promptAz": "Boşluğu doldurun: «Bu məlumat keçən həftə kəşf edildi.»",
+          "translationAz": "Bu məlumat keçən həftə kəşf edildi.",
+          "sentenceBefore": "This information was",
+          "sentenceAfter": "last week.",
+          "audioText": "This information was discovered last week.",
+          "options": ["discovered", "invented", "built"],
+          "correctAnswer": "discovered",
+          "explanationAz": "Yeni fakt və ya məlumat tapılanda «discover» («was discovered») işlənir!"
+        },
+        {
+          "id": "u19-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_website", "lex_was", "lex_create", "lex_and", "lex_design", "lex_in", "lex_baku"],
+          "prompt": "Bu veb-sayt Bakıda yaradıldı və dizayn edildi.",
+          "audioText": "This website was created and designed in Baku.",
+          "correctSentence": "This website was created and designed in Baku",
+          "tiles": ["This", "website", "was", "created", "and", "designed", "in", "Baku", "were", "built"],
+          "explanationAz": "«was created and designed» — eyni «was» hər iki V3 felinə aid olur!"
+        },
+        {
+          "id": "u19-l2-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_when", "lex_was", "lex_the", "lex_phone", "lex_invent"],
+          "prompt": "Telefon nə vaxt ixtira edildi?",
+          "audioText": "When was the telephone invented?",
+          "correctSentence": "When was the telephone invented",
+          "tiles": ["When", "was", "the", "telephone", "invented", "did", "discovered"],
+          "explanationAz": "Keçmiş məchul sualda «did» yox, «was / were» işlənir: «When was the telephone invented?»"
+        },
+        {
+          "id": "u19-l2-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_fact", "lex_in", "lex_this", "lex_report", "lex_was", "lex_check"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Every fact in this report was checked.",
+          "meaningAz": "Bu hesabatdakı hər bir fakt yoxlanılmışdı.",
+          "correctSentence": "Every fact in this report was checked",
+          "tiles": ["Every", "fact", "in", "this", "report", "was", "checked", "were", "information"],
+          "explanationAz": "«Every fact...» ifadəsi tək fel alır: «Every fact in this report was checked.»"
+        },
+        {
+          "id": "u19-l2-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_publish", "lex_create", "lex_build", "lex_invent", "lex_discover"],
+          "promptAz": "Felləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "nəşr etmək", "en": "publish", "audioText": "publish", "lexemeId": "lex_publish" },
+            { "id": "p2", "az": "yaratmaq", "en": "create", "audioText": "create", "lexemeId": "lex_create" },
+            { "id": "p3", "az": "tikmək / inşa etmək", "en": "build", "audioText": "build", "lexemeId": "lex_build" },
+            { "id": "p4", "az": "ixtira etmək", "en": "invent", "audioText": "invent", "lexemeId": "lex_invent" },
+            { "id": "p5", "az": "kəşf etmək", "en": "discover", "audioText": "discover", "lexemeId": "lex_discover" }
+          ],
+          "explanationAz": "Yaradıcılıq və ixtira fellərini əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u19-l2-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_her", "lex_book", "lex_was", "lex_publish", "lex_last", "lex_year"],
+          "prompt": "Onun kitabı keçən il nəşr olundu.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "Her book was published last year.",
+          "correctAnswer": "Her book was published last year",
+          "explanationAz": "«Her book was published last year.» — keçmiş məchul: «was + V3»."
+        }
+      ]
+    },
+    {
+      "id": "19-3",
+      "unitId": "unit-19",
+      "order": 3,
+      "titleAz": "Bitmiş və Modal Məchul Növ",
+      "titleEn": "Present Perfect & Modal Passive",
+      "subtitleAz": "«deliver, repair, protect, destroy, steal, stolen, research, data»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u19-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_deliver", "lex_repair"],
+          "wordEn": "deliver / repair",
+          "audioText": "deliver, repair",
+          "icon": "wrench",
+          "phoneticHintAz": "«di-Lİ-vır» (çatdırmaq) | «ri-PER» (təmir etmək)",
+          "promptAz": "«deliver» və «repair» felləri nə deməkdir?",
+          "options": [
+            "çatdırmaq və təmir etmək",
+            "dağıtmaq və oğurlamaq",
+            "qorumaq və tikmək",
+            "nəşr etmək və çap etmək"
+          ],
+          "correctAnswer": "çatdırmaq və təmir etmək",
+          "explanationAz": "«deliver» — poçt və ya sifarişi çatdırmaq; «repair» — sınmış əşyanı təmir etmək."
+        },
+        {
+          "id": "u19-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_protect", "lex_destroy"],
+          "wordEn": "protect / destroy",
+          "audioText": "protect, destroy",
+          "icon": "shield",
+          "phoneticHintAz": "«prı-TEKT» (qorumaq) | «dis-TROY» (dağıtmaq / məhv etmək)",
+          "promptAz": "«protect» və «destroy» fellərinin mənası nədir?",
+          "options": [
+            "qorumaq və dağıtmaq (məhv etmək)",
+            "çatdırmaq və gizlətmək",
+            "yaratmaq və dizayn etmək",
+            "oğurlamaq və tapmaq"
+          ],
+          "correctAnswer": "qorumaq və dağıtmaq (məhv etmək)",
+          "explanationAz": "«protect» — qorumaq; onun əksi olan «destroy» isə «dağıtmaq / məhv etmək»dir."
+        },
+        {
+          "id": "u19-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_steal", "lex_stolen"],
+          "wordEn": "steal / stolen",
+          "audioText": "steal, stolen",
+          "icon": "alert",
+          "phoneticHintAz": "«sti:l» (oğurlamaq) | «STOU-lın» (oğurlanmış — «steal» V3)",
+          "promptAz": "«My laptop has been stolen» cümləsi nə deməkdir?",
+          "options": [
+            "Noutbukum oğurlanıb",
+            "Noutbukum təmir olunub",
+            "Noutbukum çatdırılıb",
+            "Noutbukum qorunur"
+          ],
+          "correctAnswer": "Noutbukum oğurlanıb",
+          "explanationAz": "«steal — stole — stolen» qaydasız felidir: «has been stolen» = oğurlanıb!"
+        },
+        {
+          "id": "u19-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_research"],
+          "wordEn": "research",
+          "audioText": "The research has been finished.",
+          "icon": "search",
+          "phoneticHintAz": "«ri-SÖRÇ» — sayılmayan isimdir: «do research», cəm şəkilçisi almır",
+          "promptAz": "«research» sözü nə deməkdir?",
+          "options": ["araşdırma / tədqiqat", "məqalə", "fabrik", "material"],
+          "correctAnswer": "araşdırma / tədqiqat",
+          "explanationAz": "«research» — elmi və ya peşəkar araşdırma / tədqiqat (sayılmayan isimdir!)."
+        },
+        {
+          "id": "u19-l3-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_data"],
+          "wordEn": "data",
+          "audioText": "All user data must be protected.",
+          "icon": "laptop",
+          "phoneticHintAz": "«DEY-tı» — rəqəmsal və statistik məlumatlar (adətən tək fel alır: «data is»)",
+          "promptAz": "«data» sözünün mənası nədir?",
+          "options": [
+            "məlumatlar / verilənlər",
+            "cihazlar",
+            "jurnallar",
+            "xəbərlər"
+          ],
+          "correctAnswer": "məlumatlar / verilənlər",
+          "explanationAz": "«data» — rəqəmsal sistemdə və ya araşdırmada toplanan verilənlər / məlumatlar."
+        },
+        {
+          "id": "u19-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_my", "lex_laptop", "lex_has", "lex_been", "lex_stolen"],
+          "promptAz": "Bitmiş məchul növü tamamlayın: «Noutbukum oğurlanıb!»",
+          "translationAz": "Noutbukum oğurlanıb!",
+          "sentenceBefore": "My laptop has",
+          "sentenceAfter": "stolen!",
+          "audioText": "My laptop has been stolen!",
+          "options": ["been", "be", "was"],
+          "correctAnswer": "been",
+          "explanationAz": "Present Perfect Passive qəlibi «has / have + been + V3»dir — «been» mütləqdir!"
+        },
+        {
+          "id": "u19-l3-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_data", "lex_must", "lex_protect"],
+          "promptAz": "Modal məchul növü tamamlayın: «Bütün verilənlər qorunmalıdır.»",
+          "translationAz": "Bütün verilənlər qorunmalıdır.",
+          "sentenceBefore": "All data must",
+          "sentenceAfter": "protected.",
+          "audioText": "All data must be protected.",
+          "options": ["be", "been", "is"],
+          "correctAnswer": "be",
+          "explanationAz": "Modal fellərdən («must, can, should») sonra məchulda HƏMİŞƏ «be + V3» gəlir!"
+        },
+        {
+          "id": "u19-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_ticket", "lex_have", "lex_been", "lex_deliver", "lex_today"],
+          "prompt": "Biletlər bu gün çatdırılıb.",
+          "audioText": "The tickets have been delivered today.",
+          "correctSentence": "The tickets have been delivered today",
+          "tiles": ["The", "tickets", "have", "been", "delivered", "today", "has", "be"],
+          "explanationAz": "«The tickets» cəmdir: «have been delivered» = çatdırılıb."
+        },
+        {
+          "id": "u19-l3-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_car", "lex_must", "lex_repair", "lex_today"],
+          "prompt": "Bu maşın bu gün təmir olunmalıdır.",
+          "audioText": "This car must be repaired today.",
+          "correctSentence": "This car must be repaired today",
+          "tiles": ["This", "car", "must", "be", "repaired", "today", "been", "repair"],
+          "explanationAz": "«This car must be repaired today.» — «must be + V3» = təmir olunmalıdır."
+        },
+        {
+          "id": "u19-l3-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_the", "lex_old", "lex_bridge", "lex_has", "lex_been", "lex_destroy"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "The old bridge has been destroyed.",
+          "meaningAz": "Köhnə körpü dağıdılıb.",
+          "correctSentence": "The old bridge has been destroyed",
+          "tiles": ["The", "old", "bridge", "has", "been", "destroyed", "was", "repaired"],
+          "explanationAz": "«The old bridge has been destroyed.» — nəticəsi indi görünən məchul hərəkət."
+        },
+        {
+          "id": "u19-l3-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_deliver", "lex_repair", "lex_protect", "lex_destroy", "lex_steal"],
+          "promptAz": "Felləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "çatdırmaq", "en": "deliver", "audioText": "deliver", "lexemeId": "lex_deliver" },
+            { "id": "p2", "az": "təmir etmək", "en": "repair", "audioText": "repair", "lexemeId": "lex_repair" },
+            { "id": "p3", "az": "qorumaq", "en": "protect", "audioText": "protect", "lexemeId": "lex_protect" },
+            { "id": "p4", "az": "dağıtmaq / məhv etmək", "en": "destroy", "audioText": "destroy", "lexemeId": "lex_destroy" },
+            { "id": "p5", "az": "oğurlamaq", "en": "steal", "audioText": "steal", "lexemeId": "lex_steal" }
+          ],
+          "explanationAz": "Əla! Bu fellərin V3 formalarını da yadda saxlayın."
+        },
+        {
+          "id": "u19-l3-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_the", "lex_new", "lex_research", "lex_has", "lex_already", "lex_been", "lex_publish"],
+          "prompt": "Yeni araşdırma artıq nəşr olunub.",
+          "audioText": "The new research has already been published.",
+          "correctAnswer": "The new research has already been published",
+          "acceptedAnswers": ["New research has already been published"],
+          "explanationAz": "«research» sayılmır, ona görə «has already been published» («has» ilə!) işlənir."
+        }
+      ]
+    },
+    {
+      "id": "19-4",
+      "unitId": "unit-19",
+      "order": 4,
+      "titleAz": "İstehsalat, Materiallar və «by» vs «with»",
+      "titleEn": "Production, Materials, by vs. with & made of",
+      "subtitleAz": "«produce, factory, machine, material, wood, cotton»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u19-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_produce", "lex_factory"],
+          "wordEn": "produce / factory",
+          "audioText": "produce, factory",
+          "icon": "building",
+          "phoneticHintAz": "«prı-DU:S» (istehsal etmək) | «FƏK-tı-ri» (fabrik / zavod)",
+          "promptAz": "«produce» və «factory» sözlərinin mənası nədir?",
+          "options": [
+            "istehsal etmək və fabrik (zavod)",
+            "tikmək və ofis",
+            "çatdırmaq və mağaza",
+            "təmir etmək və cihaz"
+          ],
+          "correctAnswer": "istehsal etmək və fabrik (zavod)",
+          "explanationAz": "«produce» — istehsal etmək; «factory» — fabrik / zavod (cəmi: «factories»)."
+        },
+        {
+          "id": "u19-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_machine"],
+          "wordEn": "machine",
+          "audioText": "This machine is used daily.",
+          "icon": "wrench",
+          "phoneticHintAz": "«mı-Şİ:N» — DİQQƏT: «ch» burada «ş» oxunur, vurğu SON hecadadır!",
+          "promptAz": "«machine» sözü nə deməkdir?",
+          "options": [
+            "maşın / cihaz / dəzgah",
+            "avtomobil yolu",
+            "məlumat",
+            "kağız"
+          ],
+          "correctAnswer": "maşın / cihaz / dəzgah",
+          "explanationAz": "«machine» — fabrikdə və ya evdə işləyən mexaniki cihaz / dəzgah / maşın."
+        },
+        {
+          "id": "u19-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_material"],
+          "wordEn": "material",
+          "audioText": "strong material",
+          "icon": "layers",
+          "phoneticHintAz": "«mı-Tİ-ri-ıl» — vurğu ikinci hecadadır",
+          "promptAz": "«material» sözünün tərcüməsi nədir?",
+          "options": ["material / parça / xammal", "nəticə", "araşdırma", "məqalə"],
+          "correctAnswer": "material / parça / xammal",
+          "explanationAz": "«material» — bir əşyanın hazırlandığı material, parça və ya xammal."
+        },
+        {
+          "id": "u19-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_wood", "lex_cotton"],
+          "wordEn": "wood / cotton",
+          "audioText": "made of wood, made of cotton",
+          "icon": "trees",
+          "phoneticHintAz": "«wud» (taxta / ağac) | «KO-tın» (pambıq — «made of cotton»)",
+          "promptAz": "«wood» və «cotton» hansı materiallardır?",
+          "options": [
+            "taxta və pambıq",
+            "şüşə və kağız",
+            "dəmir və su",
+            "daş və qızıl"
+          ],
+          "correctAnswer": "taxta və pambıq",
+          "explanationAz": "«wood» — taxta; «cotton» — pambıq. Materialdan hazırlandığını demək üçün «made of wood / cotton» işlənir."
+        },
+        {
+          "id": "u19-l4-e05",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_report", "lex_was", "lex_written", "lex_a", "lex_journalist"],
+          "promptAz": "İcraçını seçin: «Hesabat jurnalist tərəfindən yazılıb.»",
+          "translationAz": "Hesabat jurnalist tərəfindən yazılıb.",
+          "sentenceBefore": "The report was written",
+          "sentenceAfter": "a journalist.",
+          "audioText": "The report was written by a journalist.",
+          "options": ["by", "with", "from"],
+          "correctAnswer": "by",
+          "explanationAz": "Hərəkəti icra edən şəxsi göstərmək üçün «by» («tərəfindən») işlənir!"
+        },
+        {
+          "id": "u19-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_was", "lex_written", "lex_with", "lex_blue", "lex_a"],
+          "promptAz": "Aləti göstərin: «Məktub mavi qələmlə yazılıb.»",
+          "translationAz": "Məktub mavi qələmlə yazılıb.",
+          "sentenceBefore": "The letter was written",
+          "sentenceAfter": "a blue pen.",
+          "audioText": "The letter was written with a blue pen.",
+          "options": ["with", "by", "of"],
+          "correctAnswer": "with",
+          "explanationAz": "İşin hansı alətlə görüldüyünü demək üçün «by» yox, «with» işlənir!"
+        },
+        {
+          "id": "u19-l4-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_this", "lex_table", "lex_is", "lex_made", "lex_wood"],
+          "promptAz": "Material sözönünü seçin: «Bu masa taxtadan hazırlanıb.»",
+          "translationAz": "Bu masa taxtadan hazırlanıb.",
+          "sentenceBefore": "This table is made",
+          "sentenceAfter": "wood.",
+          "audioText": "This table is made of wood.",
+          "options": ["of", "by", "with"],
+          "correctAnswer": "of",
+          "explanationAz": "Əşyanın materialını bildirəndə «made of» («made of wood / cotton») işlənir."
+        },
+        {
+          "id": "u19-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_many", "lex_machine", "lex_are", "lex_produce", "lex_in", "lex_this", "lex_factory"],
+          "prompt": "Bu fabrikdə çoxlu cihazlar istehsal olunur.",
+          "audioText": "Many machines are produced in this factory.",
+          "correctSentence": "Many machines are produced in this factory",
+          "tiles": ["Many", "machines", "are", "produced", "in", "this", "factory", "is", "produce"],
+          "explanationAz": "«Many machines» cəmdir, ona görə indiki məchulda «are produced» işlənir."
+        },
+        {
+          "id": "u19-l4-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_dress", "lex_is", "lex_made", "lex_cotton"],
+          "prompt": "Bu don pambıqdan hazırlanıb.",
+          "audioText": "This dress is made of cotton.",
+          "correctSentence": "This dress is made of cotton",
+          "tiles": ["This", "dress", "is", "made", "of", "cotton", "wood", "by"],
+          "explanationAz": "«This dress is made of cotton.» — «made of» + material."
+        },
+        {
+          "id": "u19-l4-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_strong", "lex_material", "lex_is", "lex_in", "lex_this", "lex_factory"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Strong material is used in this factory.",
+          "meaningAz": "Bu fabrikdə möhkəm material istifadə olunur.",
+          "correctSentence": "Strong material is used in this factory",
+          "tiles": ["Strong", "material", "is", "used", "in", "this", "factory", "are", "wood"],
+          "explanationAz": "«Strong material is used in this factory.» — indiki məchul növ: «is used»."
+        },
+        {
+          "id": "u19-l4-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_produce", "lex_factory", "lex_machine", "lex_wood", "lex_cotton"],
+          "promptAz": "İstehsalat və material sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "istehsal etmək", "en": "produce", "audioText": "produce", "lexemeId": "lex_produce" },
+            { "id": "p2", "az": "fabrik / zavod", "en": "factory", "audioText": "factory", "lexemeId": "lex_factory" },
+            { "id": "p3", "az": "maşın / cihaz", "en": "machine", "audioText": "machine", "lexemeId": "lex_machine" },
+            { "id": "p4", "az": "taxta / ağac", "en": "wood", "audioText": "wood", "lexemeId": "lex_wood" },
+            { "id": "p5", "az": "pambıq", "en": "cotton", "audioText": "cotton", "lexemeId": "lex_cotton" }
+          ],
+          "explanationAz": "Əla! İstehsalat və material sözlərini tamamladınız."
+        },
+        {
+          "id": "u19-l4-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_table", "lex_is", "lex_made", "lex_wood"],
+          "prompt": "Bu masa taxtadan hazırlanıb.",
+          "audioText": "This table is made of wood.",
+          "correctAnswer": "This table is made of wood",
+          "acceptedAnswers": ["The table is made of wood"],
+          "explanationAz": "«This table is made of wood.» — material bildirərkən «made of» işlədilir."
+        }
+      ]
+    },
+    {
+      "id": "19-5",
+      "unitId": "unit-19",
+      "order": 5,
+      "titleAz": "Bölmə 19 Sınağı: Məchul Növ və Media",
+      "titleEn": "Unit 19 Review: Passive Voice & Media",
+      "subtitleAz": "Bütün məchul zaman formaları, «by / with / made of» və media lüğəti",
+      "xpReward": 30,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u19-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_fact", "lex_in", "lex_this", "lex_article", "lex_was", "lex_check", "lex_yesterday"],
+          "promptAz": "Boşluğu doldurun: «Bu məqalədəki hər bir fakt dünən yoxlanıldı.»",
+          "translationAz": "Bu məqalədəki hər bir fakt dünən yoxlanıldı.",
+          "sentenceBefore": "Every fact in this article",
+          "sentenceAfter": "checked yesterday.",
+          "audioText": "Every fact in this article was checked yesterday.",
+          "options": ["was", "were", "did"],
+          "correctAnswer": "was",
+          "explanationAz": "«Every fact» təkdir və zaman dünəndir — «was checked»!"
+        },
+        {
+          "id": "u19-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_important", "lex_information", "lex_must", "lex_protect"],
+          "promptAz": "Modal məchul növü tamamlayın: «Vacib məlumat qorunmalıdır.»",
+          "translationAz": "Vacib məlumat qorunmalıdır.",
+          "sentenceBefore": "Important information must",
+          "sentenceAfter": "protected.",
+          "audioText": "Important information must be protected.",
+          "options": ["be", "been", "is"],
+          "correctAnswer": "be",
+          "explanationAz": "Modal feldən («must») sonra məchulda HƏMİŞƏ «be + V3» işlənir!"
+        },
+        {
+          "id": "u19-l5-e03",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_the", "lex_report", "lex_was", "lex_written", "lex_a", "lex_journalist", "lex_not", "lex_with", "lex_machine"],
+          "promptAz": "İcraçı sözönünü seçin: «Hesabat cihazla deyil, jurnalist tərəfindən yazılıb.»",
+          "translationAz": "Hesabat cihazla deyil, jurnalist tərəfindən yazılıb.",
+          "sentenceBefore": "The report was written",
+          "sentenceAfter": "a journalist, not with a machine.",
+          "audioText": "The report was written by a journalist, not with a machine.",
+          "options": ["by", "with", "of"],
+          "correctAnswer": "by",
+          "explanationAz": "İcraçı şəxs («a journalist») üçün «by», alət («a machine») üçün «with» işlənir!"
+        },
+        {
+          "id": "u19-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_they", "lex_tried", "lex_to", "lex_steal", "lex_this", "lex_old", "lex_machine"],
+          "prompt": "Onlar bu köhnə cihazı oğurlamağa çalışdılar.",
+          "audioText": "They tried to steal this old machine.",
+          "correctSentence": "They tried to steal this old machine",
+          "tiles": ["They", "tried", "to", "steal", "this", "old", "machine", "stolen", "repaired"],
+          "explanationAz": "«to»dan sonra məsdər forması («steal») gəlir, V3 («stolen») deyil!"
+        },
+        {
+          "id": "u19-l5-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_news", "lex_is", "lex_broadcast", "lex_on", "lex_channel", "lex_evening"],
+          "prompt": "Bu xəbər hər axşam bu kanalda yayımlanır.",
+          "audioText": "This news is broadcast on this channel every evening.",
+          "correctSentence": "This news is broadcast on this channel every evening",
+          "tiles": ["This", "news", "is", "broadcast", "on", "this", "channel", "every", "evening", "are", "printed"],
+          "explanationAz": "«news» həmişə tək sayılır («is broadcast»), «broadcast» V3-də dəyişmir!"
+        },
+        {
+          "id": "u19-l5-e06",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_these", "lex_cotton", "lex_shirt", "lex_are", "lex_produce", "lex_in", "lex_modern", "lex_factory"],
+          "prompt": "These cotton shirts are produced in a modern factory.",
+          "audioText": "These cotton shirts are produced in a modern factory.",
+          "correctSentence": "Bu pambıq köynəklər müasir fabrikdə istehsal olunur",
+          "tiles": ["Bu", "pambıq", "köynəklər", "müasir", "fabrikdə", "istehsal", "olunur", "taxta", "təmir"],
+          "explanationAz": "«These cotton shirts are produced in a modern factory.» — «Bu pambıq köynəklər müasir fabrikdə istehsal olunur.»"
+        },
+        {
+          "id": "u19-l5-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_the", "lex_ticket", "lex_have", "lex_already", "lex_been", "lex_deliver", "lex_to", "lex_our", "lex_office"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "The tickets have already been delivered to our office.",
+          "meaningAz": "Biletlər artıq ofisimizə çatdırılıb.",
+          "correctSentence": "The tickets have already been delivered to our office",
+          "tiles": ["The", "tickets", "have", "already", "been", "delivered", "to", "our", "office", "has", "be"],
+          "explanationAz": "«already» sözü «have» ilə «been» arasında yerləşir: «have already been delivered»."
+        },
+        {
+          "id": "u19-l5-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_this", "lex_dress", "lex_was", "lex_design", "lex_here", "lex_and", "lex_made", "lex_cotton"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "This dress was designed here and made of cotton.",
+          "meaningAz": "Bu don burada dizayn edilib və pambıqdan hazırlanıb.",
+          "correctSentence": "This dress was designed here and made of cotton",
+          "tiles": ["This", "dress", "was", "designed", "here", "and", "made", "of", "cotton", "wood", "were"],
+          "explanationAz": "«This dress was designed here and made of cotton.»"
+        },
+        {
+          "id": "u19-l5-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_invent", "lex_discover", "lex_destroy", "lex_repair", "lex_research"],
+          "promptAz": "Bölmə 19 sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "ixtira etmək", "en": "invent", "audioText": "invent", "lexemeId": "lex_invent" },
+            { "id": "p2", "az": "kəşf etmək", "en": "discover", "audioText": "discover", "lexemeId": "lex_discover" },
+            { "id": "p3", "az": "dağıtmaq / məhv etmək", "en": "destroy", "audioText": "destroy", "lexemeId": "lex_destroy" },
+            { "id": "p4", "az": "təmir etmək", "en": "repair", "audioText": "repair", "lexemeId": "lex_repair" },
+            { "id": "p5", "az": "araşdırma", "en": "research", "audioText": "research", "lexemeId": "lex_research" }
+          ],
+          "explanationAz": "Əla! Bütün əsas fellər və isimlər möhkəmləndirildi."
+        },
+        {
+          "id": "u19-l5-e10",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_this", "lex_machine", "lex_must", "lex_repair", "lex_today"],
+          "prompt": "This machine must be repaired today.",
+          "audioText": "This machine must be repaired today.",
+          "correctAnswer": "Bu cihaz bu gün təmir olunmalıdır",
+          "acceptedAnswers": [
+            "Bu maşın bu gün təmir olunmalıdır",
+            "Bu dəzgah bu gün təmir olunmalıdır",
+            "Bu cihaz bu gün təmir edilməlidir",
+            "Bu maşın bu gün təmir edilməlidir"
+          ],
+          "explanationAz": "«This machine must be repaired today.» — «Bu cihaz (maşın) bu gün təmir olunmalıdır.»"
+        },
+        {
+          "id": "u19-l5-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_newspaper", "lex_and", "lex_magazine", "lex_are", "lex_print", "lex_week"],
+          "prompt": "Bu qəzet və jurnal hər həftə çap olunur.",
+          "audioText": "This newspaper and magazine are printed every week.",
+          "correctAnswer": "This newspaper and magazine are printed every week",
+          "acceptedAnswers": [
+            "This newspaper and this magazine are printed every week"
+          ],
+          "explanationAz": "İki əşya («newspaper and magazine») birlikdə cəm sayılır: «are printed»!"
+        },
+        {
+          "id": "u19-l5-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_this", "lex_article", "lex_was", "lex_publish", "lex_last", "lex_week"],
+          "prompt": "Bu məqalə keçən həftə nəşr olundu.",
+          "audioText": "This article was published last week.",
+          "correctAnswer": "This article was published last week",
+          "acceptedAnswers": [
+            "The article was published last week"
+          ],
+          "explanationAz": "Təbriklər! B1 Bölmə 19 — Məchul Növ (Passive Voice) və Media mövzusunu uğurla bitirdiniz!"
+        }
+      ]
+    }
+  ]
+}

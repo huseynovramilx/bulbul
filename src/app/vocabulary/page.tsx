@@ -276,17 +276,37 @@ export default function VocabularyPage() {
                             padding: "2px 7px",
                             borderRadius: 999,
                             backgroundColor:
-                              lexCefr === "A2"
+                              lexCefr === "C2"
+                                ? "var(--copper-50)"
+                                : lexCefr === "C1"
+                                ? "var(--plum-50)"
+                                : lexCefr === "B2"
+                                ? "var(--lapis-50)"
+                                : lexCefr === "B1"
+                                ? "var(--pomegranate-50)"
+                                : lexCefr === "A2"
                                 ? "var(--saffron-50)"
                                 : "var(--brand-50)",
                             color:
-                              lexCefr === "A2"
+                              lexCefr === "C2"
+                                ? "var(--copper-600)"
+                                : lexCefr === "C1"
+                                ? "var(--plum-600)"
+                                : lexCefr === "B2"
+                                ? "var(--lapis-600)"
+                                : lexCefr === "B1"
+                                ? "var(--pomegranate-600)"
+                                : lexCefr === "A2"
                                 ? "var(--saffron-600)"
                                 : "var(--brand-600)",
                             border: `1px solid ${
-                              lexCefr === "A2"
+                              lexCefr === "B1"
+                                ? "var(--pomegranate-100)"
+                                : lexCefr === "A2"
                                 ? "var(--saffron-100)"
-                                : "var(--brand-100)"
+                                : lexCefr === "A1"
+                                ? "var(--brand-100)"
+                                : "var(--border-card)"
                             }`,
                           }}
                         >

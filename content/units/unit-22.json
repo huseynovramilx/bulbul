@@ -1,0 +1,1006 @@
+{
+  "id": "unit-22",
+  "number": 22,
+  "cefrLevel": "B1",
+  "titleAz": "İfadəli Fellər və Münasibətlər",
+  "titleEn": "Phrasal Verbs & Relationships",
+  "descriptionAz": "Gündəlik və iş həyatında ayrıla bilən və ayrılmaz ifadəli fellər («turn it off» qaydası!), insan münasibətləri («trust, respect, argue, forgive») və qayıdış əvəzlikləri («myself...themselves») ilə «each other» fərqi.",
+  "theme": "copper",
+  "grammarTip": {
+    "titleAz": "Bölmə 22 Qrammatika İpucu: İfadəli Fellər (Phrasal Verbs), Münasibətlər və Qayıdış Əvəzlikləri",
+    "summaryAz": "İfadəli fellərdə əvəzliyin («it / him / them») düzgün yerini, münasibət fellərinin sözönülərini və «-self / -selves» ilə «each other» arasındakı fərqi mənimsəyək!",
+    "sections": [
+      {
+        "headingAz": "1. Ayrıla Bilən İfadəli Fellər və Əvəzliyin Yeri («turn it off» Qaydası)",
+        "explanationAz": "Ayrıla bilən ifadəli fellərdə («turn on / off, pick up, put off, give up, set up, take off») isim həm ortada, həm də sonda işlənə bilər («turn off the light» və ya «turn the light off»). AMMA tamamlıq «it / them / me / him / her / us» əvəzliyidirsə, O MÜTLƏQ fel ilə hissəciyin ORTASINA girməlidir — heç vaxt sonda qalmır!",
+        "contrastPairs": [
+          {
+            "az": "İşığı söndür. / Onu (işığı) söndür.",
+            "en": "Turn off the light. (or Turn the light off.) / Turn it off.",
+            "audioText": "Turn off the light. Turn the light off. Turn it off.",
+            "wrongEn": "Turn off it.",
+            "noteAz": "İsim hər iki yerdə ola bilər, amma «it / them / me / him / her» əvəzliyi MÜTLƏQ ortaya girməlidir!"
+          },
+          {
+            "az": "Məni hava limanından götür. / Görüşü təxirə salma (onu təxirə salma).",
+            "en": "Pick me up at the airport. / Don't put it off.",
+            "audioText": "Pick me up at the airport. Don't put it off.",
+            "wrongEn": "Pick up me at the airport. / Don't put off it.",
+            "noteAz": "«pick me up», «put it off», «give it up», «set it up», «take it off» — əvəzlik həmişə ortada!"
+          }
+        ]
+      },
+      {
+        "headingAz": "2. Ayrılmaz İfadəli Fellər: «look after / look for / run out of / get along»",
+        "explanationAz": "Ayrılmaz ifadəli fellər («look after, look for, run out of, get along with») heç vaxt parçalanmır — həm isim, həm də əvəzlik bütöv ifadədən SONRA gəlir. «look for» (axtarmaq) ilə «look after» (qayğısına qalmaq) fellərini qarışdırmayın!",
+        "contrastPairs": [
+          {
+            "az": "Mən açarlarımı axtarıram. / Nənəm pişiyimizin qayğısına qalır.",
+            "en": "I am looking for my keys. / My grandmother looks after our cat.",
+            "audioText": "I am looking for my keys. My grandmother looks after our cat.",
+            "wrongEn": "I am looking my keys for. / She looks him after.",
+            "noteAz": "«look for» və «look after» ayrılmır: həmişə «look for them», «look after him»!"
+          },
+          {
+            "az": "Qəhvəmiz qurtardı. / Həmkarlarımla yaxşı yola gedirəm.",
+            "en": "We ran out of coffee. / I get along well with my colleagues.",
+            "audioText": "We ran out of coffee. I get along well with my colleagues.",
+            "wrongEn": "We ran out coffee.",
+            "noteAz": "«run out of + isim»də «of» sözönünü unutmayın; «get along with someone» = kimləsə yola getmək!"
+          }
+        ]
+      },
+      {
+        "headingAz": "3. Münasibət Felləri və Sözönülər («trust / respect / argue / care»)",
+        "explanationAz": "«trust, respect, support, forgive, invite» felləri birbaşa şəxs qəbul edir və araya «to» almır («trust me», «respect our parents»). Əksinə, «argue with someone (about sth)» və «care about someone» fellərində isə sözönü mütləqdir:",
+        "contrastPairs": [
+          {
+            "az": "Mən sənə tam güvənirəm. / Biz valideynlərimizə hörmət edirik.",
+            "en": "I trust you completely. / We respect our parents.",
+            "audioText": "I trust you completely. We respect our parents.",
+            "wrongEn": "I trust to you. / We respect to our parents.",
+            "noteAz": "Azərbaycancada «sənə / valideynlərə» yönlük halda olsa da, «trust, respect, support, forgive» fellərindən sonra «to» İŞLƏNMİR!"
+          },
+          {
+            "az": "Dostumla mübahisə etmək istəmirəm. / O (qadın) ailəsinə qayğı göstərir.",
+            "en": "I don't want to argue with my friend. / She cares about her family.",
+            "audioText": "I don't want to argue with my friend. She cares about her family.",
+            "wrongEn": "I don't want to argue my friend.",
+            "noteAz": "«argue with someone (about sth)» və «care about someone» ifadələrində sözönü mütləqdir!"
+          }
+        ]
+      },
+      {
+        "headingAz": "4. Qayıdış Əvəzlikləri («myself ... themselves») vs «each other»",
+        "explanationAz": "Hərəkəti edən və üzərində icra olunan eyni şəxsdirsə («özüm / özün / özü / özləri»), «myself, yourself, himself, herself, themselves» işlənir («by myself» = təkbaşına). Qarşılıqlı hərəkət («bir-birinə / bir-birini») üçün isə MÜTLƏQ «each other» deyilir!",
+        "contrastPairs": [
+          {
+            "az": "Kamran şam yeməyini özü bişirdi. / Onlar layihəni özləri qurdular.",
+            "en": "Kamran cooked dinner himself. / They set up the project themselves.",
+            "audioText": "Kamran cooked dinner himself. They set up the project themselves.",
+            "wrongEn": "Kamran cooked dinner hisself. / They set it up theirselves.",
+            "noteAz": "Həmişə «himself» və «themselves» deyilir; tək halda «-self», cəmdə «-selves»!"
+          },
+          {
+            "az": "Yaxşı dostlar bir-birinə güvənirlər. / Onlar güzgüdə özlərinə baxdılar.",
+            "en": "Good friends trust each other. / They looked at themselves in the mirror.",
+            "audioText": "Good friends trust each other. They looked at themselves in the mirror.",
+            "wrongEn": "Good friends trust themselves.",
+            "noteAz": "A və B qarşılıqlı olaraq bir-birinə dəstək olursa = «each other»; hər kəs öz-özünə edirsə = «themselves»!"
+          }
+        ],
+        "phoneticNoteAz": "Tələffüz qeydləri: İfadəli fellərdə vurğu adətən ikinci hissədə («turn OFF», «give UP», «find OUT») olur. «forgive» («fır-QİV») sözündə «g» sərt «q» kimi oxunur; «argue» («AR-qyu:») sonu «yu:» səsi ilə bitir. «themselves» («thım-SELVZ») cingiltili «th» ilə başlayır!"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "22-1",
+      "unitId": "unit-22",
+      "order": 1,
+      "titleAz": "Gündəlik İfadəli Fellər (1)",
+      "titleEn": "Separable Phrasal Verbs & Object Position",
+      "subtitleAz": "«turn on, turn off, pick up, put off, give up, find out, set up»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u22-l1-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_turn_on", "lex_turn_off"],
+          "wordEn": "turn on / turn off",
+          "audioText": "turn on, turn off",
+          "icon": "zap",
+          "phoneticHintAz": "«tö:rn AN» (yandırmaq) | «tö:rn O:F» (söndürmək — əvəzliklə: «turn it off»!)",
+          "promptAz": "«turn on» və «turn off» ifadəli felləri nə bildirir?",
+          "options": [
+            "yandırmaq (işə salmaq) və söndürmək",
+            "axtarmaq və qayğısına qalmaq",
+            "oyanmaq və böyümək",
+            "qurmaq və təxirə salmaq"
+          ],
+          "correctAnswer": "yandırmaq (işə salmaq) və söndürmək",
+          "explanationAz": "«turn on» — işığı və ya cihazı yandırmaq; «turn off» — söndürmək. Əvəzliklə mütləq «turn it off» deyilir!"
+        },
+        {
+          "id": "u22-l1-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_pick_up", "lex_put_off"],
+          "wordEn": "pick up / put off",
+          "audioText": "pick up, put off",
+          "icon": "car",
+          "phoneticHintAz": "«pik AP» (götürmək / maşınla aparmaq) | «put O:F» (təxirə salmaq)",
+          "promptAz": "«pick up» və «put off» fellərinin mənası nədir?",
+          "options": [
+            "götürmək (gəlib aparmaq) və təxirə salmaq",
+            "söndürmək və yandırmaq",
+            "tərgitmək və öyrənmək",
+            "dəvət etmək və paylaşmaq"
+          ],
+          "correctAnswer": "götürmək (gəlib aparmaq) və təxirə salmaq",
+          "explanationAz": "«pick up» — yerdən götürmək və ya birini maşınla aparmaq («pick me up»); «put off» — təxirə salmaq («put it off»)."
+        },
+        {
+          "id": "u22-l1-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_give_up"],
+          "wordEn": "give up",
+          "audioText": "never give up",
+          "icon": "thumbs_down",
+          "phoneticHintAz": "«qiv AP» — vurğu «up»dadır; əl çəkmək və ya vərdişi tərgitmək",
+          "promptAz": "«Don't give up!» nə deməkdir?",
+          "options": [
+            "Təslim olma / əl çəkmə!",
+            "İşığı söndürmə!",
+            "Gecikmə!",
+            "Təxirə salma!"
+          ],
+          "correctAnswer": "Təslim olma / əl çəkmə!",
+          "explanationAz": "«give up» — məqsəddən əl çəkmək, təslim olmaq və ya pis vərdişi tərgitmək deməkdir."
+        },
+        {
+          "id": "u22-l1-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_find_out"],
+          "wordEn": "find out",
+          "audioText": "find out the truth",
+          "icon": "lightbulb",
+          "phoneticHintAz": "«faynd AUT» — araşdırıb öyrənmək / xəbər tutmaq",
+          "promptAz": "«We need to find out what happened» cümləsində «find out» nə deməkdir?",
+          "options": [
+            "öyrənmək / aşkar etmək",
+            "qurmaq / yaratmaq",
+            "tərgitmək",
+            "yola getmək"
+          ],
+          "correctAnswer": "öyrənmək / aşkar etmək",
+          "explanationAz": "«find out» — gizli qalan məlumatı və ya faktı araşdırıb öyrənmək deməkdir."
+        },
+        {
+          "id": "u22-l1-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_set_up"],
+          "wordEn": "set up",
+          "audioText": "set up a company",
+          "icon": "wrench",
+          "phoneticHintAz": "«set AP» — biznes, sistem və ya görüş qurmaq / təşkil etmək",
+          "promptAz": "«set up» ifadəli feli hansı mənada işlənir?",
+          "options": [
+            "qurmaq / yaratmaq / təşkil etmək",
+            "söndürmək / dayandırmaq",
+            "tükənmək / bitmək",
+            "oyanmaq / qalxmaq"
+          ],
+          "correctAnswer": "qurmaq / yaratmaq / təşkil etmək",
+          "explanationAz": "«set up» — şirkət, iş, sistem və ya görüş qurmaq / təşkil etmək deməkdir."
+        },
+        {
+          "id": "u22-l1-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_please", "lex_turn_off", "lex_it", "lex_before", "lex_you", "lex_go", "lex_to", "lex_sleep"],
+          "promptAz": "Əvəzliyin düzgün yerini seçin: «Zəhmət olmasa, yatmazdan əvvəl onu (kompüteri) söndür.»",
+          "translationAz": "Zəhmət olmasa, yatmazdan əvvəl onu (kompüteri) söndür.",
+          "sentenceBefore": "Please",
+          "sentenceAfter": "before you go to sleep.",
+          "audioText": "Please turn it off before you go to sleep.",
+          "options": ["turn it off", "turn off it", "it turn off"],
+          "correctAnswer": "turn it off",
+          "explanationAz": "Ayrıla bilən fellərdə «it» əvəzliyi MÜTLƏQ ortaya girir: «turn it off» («turn off it» səhvdir!)."
+        },
+        {
+          "id": "u22-l1-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_i", "lex_want", "lex_to", "lex_find_out", "lex_the", "lex_truth", "lex_today"],
+          "promptAz": "Boşluğu doldurun: «Mən bu gün həqiqəti öyrənmək istəyirəm.»",
+          "translationAz": "Mən bu gün həqiqəti öyrənmək istəyirəm.",
+          "sentenceBefore": "I want to",
+          "sentenceAfter": "the truth today.",
+          "audioText": "I want to find out the truth today.",
+          "options": ["find out", "give up", "put off"],
+          "correctAnswer": "find out",
+          "explanationAz": "«find out the truth» — həqiqəti öyrənmək / aşkar etmək."
+        },
+        {
+          "id": "u22-l1-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_will", "lex_pick_up", "lex_us", "lex_at", "lex_the", "lex_airport"],
+          "prompt": "Murad bizi hava limanından götürəcək.",
+          "audioText": "Murad will pick us up at the airport.",
+          "correctSentence": "Murad will pick us up at the airport",
+          "tiles": ["Murad", "will", "pick", "us", "up", "at", "the", "airport", "put", "off"],
+          "explanationAz": "«Murad will pick us up at the airport.» — «us» əvəzliyi «pick» və «up» arasında gəlir!"
+        },
+        {
+          "id": "u22-l1-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_dont", "lex_put_off", "lex_it", "lex_tomorrow"],
+          "prompt": "Onu sabaha təxirə salma.",
+          "contextHintAz": "Layihə və ya iş haqqında (əşya)",
+          "audioText": "Don't put it off until tomorrow.",
+          "correctSentence": "Don't put it off until tomorrow",
+          "tiles": ["Don't", "put", "it", "off", "until", "tomorrow", "up", "give"],
+          "explanationAz": "«Don't put it off until tomorrow.» — «it» əvəzliyi «put» ilə «off»un ortasındadır!"
+        },
+        {
+          "id": "u22-l1-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_could", "lex_you", "lex_turn_on", "lex_the", "lex_laptop", "lex_please"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "Could you turn on the laptop, please?",
+          "meaningAz": "Zəhmət olmasa, noutbuku yandıra bilərsinizmi?",
+          "correctSentence": "Could you turn on the laptop please",
+          "tiles": ["Could", "you", "turn", "on", "the", "laptop", "please", "off", "set"],
+          "explanationAz": "«Could you turn on the laptop, please?» — «turn on» cihazı yandırmaq deməkdir."
+        },
+        {
+          "id": "u22-l1-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_turn_on", "lex_turn_off", "lex_pick_up", "lex_put_off", "lex_give_up"],
+          "promptAz": "İfadəli felləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "yandırmaq (cihaz)", "en": "turn on", "audioText": "turn on", "lexemeId": "lex_turn_on" },
+            { "id": "p2", "az": "söndürmək (cihaz)", "en": "turn off", "audioText": "turn off", "lexemeId": "lex_turn_off" },
+            { "id": "p3", "az": "götürmək (maşınla)", "en": "pick up", "audioText": "pick up", "lexemeId": "lex_pick_up" },
+            { "id": "p4", "az": "təxirə salmaq", "en": "put off", "audioText": "put off", "lexemeId": "lex_put_off" },
+            { "id": "p5", "az": "əl çəkmək / tərgitmək", "en": "give up", "audioText": "give up", "lexemeId": "lex_give_up" }
+          ],
+          "explanationAz": "Ayrıla bilən ifadəli felləri əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u22-l1-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_they", "lex_set_up", "lex_a", "lex_new", "lex_company", "lex_last", "lex_year"],
+          "prompt": "Onlar keçən il yeni bir şirkət qurdular.",
+          "audioText": "They set up a new company last year.",
+          "correctAnswer": "They set up a new company last year",
+          "acceptedAnswers": ["Last year they set up a new company"],
+          "explanationAz": "«They set up a new company last year.» — «set» feli keçmiş zamanda da «set» qalır!"
+        }
+      ]
+    },
+    {
+      "id": "22-2",
+      "unitId": "unit-22",
+      "order": 2,
+      "titleAz": "Ayrılmaz və Hərəkət İfadəli Fellər",
+      "titleEn": "Inseparable & Daily Phrasal Verbs",
+      "subtitleAz": "«look for, look after, run out of, get along, wake up, grow up, carry on, take off»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u22-l2-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_look_for", "lex_look_after"],
+          "wordEn": "look for / look after",
+          "audioText": "look for, look after",
+          "icon": "search",
+          "phoneticHintAz": "«luk for» (axtarmaq) | «luk ƏF-tır» (qayğısına qalmaq — ayrılmazdırlar!)",
+          "promptAz": "«look for» və «look after» arasındakı fərq nədir?",
+          "options": [
+            "«look for» axtarmaqdır, «look after» qayğısına qalmaqdır",
+            "Hər ikisi yandırmaq və söndürməkdir",
+            "«look for» böyüməkdir, «look after» oyanmaqdır",
+            "Əvəzlik ortaya girir («look it for»)"
+          ],
+          "correctAnswer": "«look for» axtarmaqdır, «look after» qayğısına qalmaqdır",
+          "explanationAz": "Hər ikisi ayrılmazdır: «look for my keys» (axtarmaq), «look after the cat» (qayğısına qalmaq)."
+        },
+        {
+          "id": "u22-l2-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_run_out_of", "lex_get_along"],
+          "wordEn": "run out of / get along",
+          "audioText": "run out of coffee, get along with",
+          "icon": "users",
+          "phoneticHintAz": "«ran aut ıv» (tükənmək / bitmək) | «qet ı-LO:NQ» (yaxşı yola getmək)",
+          "promptAz": "«run out of» və «get along» ifadəli felləri nə bildirir?",
+          "options": [
+            "tükənmək (qurtarmaq) və yola getmək",
+            "təxirə salmaq və imtina etmək",
+            "qurmaq və öyrənmək",
+            "çıxarmaq və davam etmək"
+          ],
+          "correctAnswer": "tükənmək (qurtarmaq) və yola getmək",
+          "explanationAz": "«run out of + isim» = nəyinsə qurtarması; «get along with someone» = kimləsə yaxşı yola getmək."
+        },
+        {
+          "id": "u22-l2-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_wake_up", "lex_grow_up"],
+          "wordEn": "wake up / grow up",
+          "audioText": "wake up, grow up",
+          "icon": "sunrise",
+          "phoneticHintAz": "«weyk AP» (oyanmaq — keçmişi: «woke up») | «qrou AP» (böyümək — keçmişi: «grew up»)",
+          "promptAz": "«wake up» və «grow up» fellərinin mənası nədir?",
+          "options": [
+            "oyanmaq və böyümək (boya-başa çatmaq)",
+            "axtarmaq və tapmaq",
+            "götürmək və təxirə salmaq",
+            "söndürmək və bitirmək"
+          ],
+          "correctAnswer": "oyanmaq və böyümək (boya-başa çatmaq)",
+          "explanationAz": "«wake up» — yuxudan oyanmaq («woke up»); «grow up» — uşaqlıqdan böyümək («grew up in Baku»)."
+        },
+        {
+          "id": "u22-l2-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_carry_on"],
+          "wordEn": "carry on",
+          "audioText": "carry on working",
+          "icon": "play",
+          "phoneticHintAz": "«KƏ-ri an» — ilk sait bizim «ə»dir; ardınca «fel-ing» gəlir: «carry on reading»",
+          "promptAz": "«Please carry on working» cümləsində «carry on» nə deməkdir?",
+          "options": [
+            "davam etmək / davam etdirmək",
+            "əl çəkmək / tərgitmək",
+            "təxirə salmaq",
+            "bitmək / tükənmək"
+          ],
+          "correctAnswer": "davam etmək / davam etdirmək",
+          "explanationAz": "«carry on» — işə və ya hərəkətə davam etmək deməkdir və ardınca «-ing» forması gəlir."
+        },
+        {
+          "id": "u22-l2-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_take_off"],
+          "wordEn": "take off",
+          "audioText": "take off your coat, the plane took off",
+          "icon": "plane",
+          "phoneticHintAz": "«teyk O:F» — geyimi çıxarmaq («take it off») və ya təyyarənin havaya qalxması",
+          "promptAz": "«take off» ifadəli felinin iki əsas mənası hansılardır?",
+          "options": [
+            "geyim çıxarmaq və təyyarənin havaya qalxması",
+            "geyinmək və təyyarəyə minmək",
+            "yandırmaq və söndürmək",
+            "oyatmaq və böyütmək"
+          ],
+          "correctAnswer": "geyim çıxarmaq və təyyarənin havaya qalxması",
+          "explanationAz": "«take off your coat / take it off» = paltonu çıxarmaq; «The plane took off» = Təyyarə havaya qalxdı."
+        },
+        {
+          "id": "u22-l2-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_look_after", "lex_her", "lex_cat", "lex_while", "lex_we", "lex_travel"],
+          "promptAz": "«look for» vs «look after»: «Biz səyahətdə olarkən Leyla pişiyinin qayğısına qalır.»",
+          "translationAz": "Biz səyahətdə olarkən Leyla pişiyinin qayğısına qalır.",
+          "sentenceBefore": "Leyla",
+          "sentenceAfter": "her cat while we travel.",
+          "audioText": "Leyla looks after her cat while we travel.",
+          "options": ["looks after", "looks for", "takes off"],
+          "correctAnswer": "looks after",
+          "explanationAz": "Kiminsə və ya heyvanın qayğısına qalmaq üçün «look after» seçilir!"
+        },
+        {
+          "id": "u22-l2-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_we", "lex_run_out_of", "lex_milk", "lex_this", "lex_morning"],
+          "promptAz": "Boşluğu doldurun: «Bu səhər südümüz qurtardı.»",
+          "translationAz": "Bu səhər südümüz qurtardı.",
+          "sentenceBefore": "We ran",
+          "sentenceAfter": "milk this morning.",
+          "audioText": "We ran out of milk this morning.",
+          "options": ["out of", "after", "up to"],
+          "correctAnswer": "out of",
+          "explanationAz": "«run out of» 3 hissəli ayrılmaz ifadəli feldir — isimdən əvvəl «of» mütləqdir!"
+        },
+        {
+          "id": "u22-l2-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_look_for", "lex_my", "lex_key", "lex_now"],
+          "prompt": "Mən indi açarlarımı axtarıram.",
+          "audioText": "I am looking for my keys now.",
+          "correctSentence": "I am looking for my keys now",
+          "tiles": ["I", "am", "looking", "for", "my", "keys", "now", "after", "up"],
+          "explanationAz": "«I am looking for my keys now.» — axtarmaq üçün «look for» işlənir."
+        },
+        {
+          "id": "u22-l2-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_get_along", "lex_with", "lex_her", "lex_colleague"],
+          "prompt": "O həmkarları ilə yaxşı yola gedir.",
+          "contextHintAz": "Nigar haqqında (qadın)",
+          "audioText": "She gets along well with her colleagues.",
+          "correctSentence": "She gets along well with her colleagues",
+          "tiles": ["She", "gets", "along", "well", "with", "her", "colleagues", "out", "for"],
+          "explanationAz": "«She gets along well with her colleagues.» — «get along with» = yaxşı yola getmək."
+        },
+        {
+          "id": "u22-l2-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_i", "lex_wake_up", "lex_early", "lex_and", "lex_our", "lex_take_off", "lex_on", "lex_time"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "I woke up early, and our plane took off on time.",
+          "meaningAz": "Mən erkən oyandım və təyyarəmiz vaxtında havaya qalxdı.",
+          "correctSentence": "I woke up early and our plane took off on time",
+          "tiles": ["I", "woke", "up", "early", "and", "our", "plane", "took", "off", "on", "time", "grew", "down"],
+          "explanationAz": "«I woke up early, and our plane took off on time.» — «woke up» və «took off» keçmiş zaman formaları!"
+        },
+        {
+          "id": "u22-l2-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_look_after", "lex_run_out_of", "lex_get_along", "lex_grow_up", "lex_carry_on"],
+          "promptAz": "İfadəli felləri uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "qayğısına qalmaq", "en": "look after", "audioText": "look after", "lexemeId": "lex_look_after" },
+            { "id": "p2", "az": "tükənmək / qurtarmaq", "en": "run out of", "audioText": "run out of", "lexemeId": "lex_run_out_of" },
+            { "id": "p3", "az": "yola getmək", "en": "get along", "audioText": "get along", "lexemeId": "lex_get_along" },
+            { "id": "p4", "az": "böyümək", "en": "grow up", "audioText": "grow up", "lexemeId": "lex_grow_up" },
+            { "id": "p5", "az": "davam etmək", "en": "carry on", "audioText": "carry on", "lexemeId": "lex_carry_on" }
+          ],
+          "explanationAz": "Ayrılmaz və gündəlik ifadəli felləri əla uyğunlaşdırdınız!"
+        },
+        {
+          "id": "u22-l2-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_my", "lex_brother", "lex_and", "lex_i", "lex_grow_up", "lex_in", "lex_baku"],
+          "prompt": "Qardaşımla mən Bakıda böyüdük.",
+          "audioText": "My brother and I grew up in Baku.",
+          "correctAnswer": "My brother and I grew up in Baku",
+          "acceptedAnswers": ["I and my brother grew up in Baku"],
+          "explanationAz": "«My brother and I grew up in Baku.» — «grow up» felinin keçmişi «grew up»dır."
+        }
+      ]
+    },
+    {
+      "id": "22-3",
+      "unitId": "unit-22",
+      "order": 3,
+      "titleAz": "Münasibətlər və Dəstək",
+      "titleEn": "Relationships, Trust & Support",
+      "subtitleAz": "«relationship, trust, respect, support, care, share, argue, forgive, invite»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u22-l3-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_relationship", "lex_trust"],
+          "wordEn": "relationship / trust",
+          "audioText": "relationship, trust",
+          "icon": "heart",
+          "phoneticHintAz": "«ri-LEY-şın-şip» (münasibət) | «trast» (etibar etmək / güvənmək — «to» İŞLƏNMİR!)",
+          "promptAz": "«relationship» və «trust» sözləri nə deməkdir?",
+          "options": [
+            "münasibət və etibar etmək (güvənmək)",
+            "mübahisə etmək və bağışlamaq",
+            "dəvət etmək və paylaşmaq",
+            "axtarmaq və tapmaq"
+          ],
+          "correctAnswer": "münasibət və etibar etmək (güvənmək)",
+          "explanationAz": "«relationship» — insanlar arasındakı münasibət; «trust» — inanmaq / etibar etmək («trust me»)."
+        },
+        {
+          "id": "u22-l3-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_respect", "lex_support"],
+          "wordEn": "respect / support",
+          "audioText": "respect, support",
+          "icon": "award",
+          "phoneticHintAz": "«ri-SPEKT» (hörmət etmək) | «sı-PORT» (dəstəkləmək — hər ikisi «to»suz işlənir!)",
+          "promptAz": "«respect» və «support» fellərinin mənası nədir?",
+          "options": [
+            "hörmət etmək və dəstəkləmək",
+            "şikayət etmək və imtina etmək",
+            "qurmaq və təxirə salmaq",
+            "oyanmaq və böyümək"
+          ],
+          "correctAnswer": "hörmət etmək və dəstəkləmək",
+          "explanationAz": "«respect» — hörmət etmək; «support» — dəstəkləmək. Hər ikisi birbaşa şəxslə («respect them») işlənir."
+        },
+        {
+          "id": "u22-l3-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_care", "lex_share"],
+          "wordEn": "care / share",
+          "audioText": "care about, share",
+          "icon": "users",
+          "phoneticHintAz": "«ker» (qayğı göstərmək / önəm vermək — «care about») | «şer» (paylaşmaq / bölüşmək)",
+          "promptAz": "«care (about)» və «share» felləri nə deməkdir?",
+          "options": [
+            "qayğı göstərmək (önəm vermək) və paylaşmaq",
+            "mübahisə etmək və güvənmək",
+            "dəvət etmək və bağışlamaq",
+            "təklif etmək və qəbul etmək"
+          ],
+          "correctAnswer": "qayğı göstərmək (önəm vermək) və paylaşmaq",
+          "explanationAz": "«care about someone» — kiməsə qayğı göstərmək / dəyər vermək; «share» — paylaşmaq / bölüşmək."
+        },
+        {
+          "id": "u22-l3-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_argue", "lex_forgive"],
+          "wordEn": "argue / forgive",
+          "audioText": "argue, forgive",
+          "icon": "alert",
+          "phoneticHintAz": "«AR-qyu:» (mübahisə etmək — «argue with») | «fır-QİV» (bağışlamaq — «g» sərt «q»dır!)",
+          "promptAz": "«argue» və «forgive» fellərinin mənası nədir?",
+          "options": [
+            "mübahisə etmək və bağışlamaq",
+            "hörmət etmək və dəstəkləmək",
+            "etibar etmək və paylaşmaq",
+            "dəvət etmək və qalmaq"
+          ],
+          "correctAnswer": "mübahisə etmək və bağışlamaq",
+          "explanationAz": "«argue with» — kimləsə mübahisə etmək; «forgive» (keçmişi: «forgave») — bağışlamaq."
+        },
+        {
+          "id": "u22-l3-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_invite"],
+          "wordEn": "invite",
+          "audioText": "invite to dinner",
+          "icon": "mail",
+          "phoneticHintAz": "«in-VAYT» — vurğu ikinci hecadadır; «invite someone to...»",
+          "promptAz": "«They invited us to dinner» cümləsində «invite» nə deməkdir?",
+          "options": [
+            "dəvət etmək",
+            "bağışlamaq",
+            "mübahisə etmək",
+            "dəstəkləmək"
+          ],
+          "correctAnswer": "dəvət etmək",
+          "explanationAz": "«invite» — dəvət etmək («invite friends to dinner» = dostları şam yeməyinə dəvət etmək)."
+        },
+        {
+          "id": "u22-l3-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_please", "lex_dont", "lex_argue", "lex_with", "lex_your", "lex_brother"],
+          "promptAz": "Düzgün sözönünü seçin: «Zəhmət olmasa, qardaşınla mübahisə etmə.»",
+          "translationAz": "Zəhmət olmasa, qardaşınla mübahisə etmə.",
+          "sentenceBefore": "Please don't argue",
+          "sentenceAfter": "your brother.",
+          "audioText": "Please don't argue with your brother.",
+          "options": ["with", "to", "for"],
+          "correctAnswer": "with",
+          "explanationAz": "Kimləsə mübahisə etmək üçün «argue with someone» deyilir!"
+        },
+        {
+          "id": "u22-l3-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_she", "lex_always", "lex_care", "lex_her", "lex_family"],
+          "promptAz": "Düzgün sözönünü seçin: «O (qadın) həmişə ailəsinə qayğı göstərir.»",
+          "translationAz": "O (qadın) həmişə ailəsinə qayğı göstərir.",
+          "sentenceBefore": "She always cares",
+          "sentenceAfter": "her family.",
+          "audioText": "She always cares about her family.",
+          "options": ["about", "with", "to"],
+          "correctAnswer": "about",
+          "explanationAz": "«kiməsə önəm vermək / qayğı göstərmək» ifadəsi «care about someone»dır."
+        },
+        {
+          "id": "u22-l3-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_trust", "lex_and", "lex_respect", "lex_our", "lex_friend"],
+          "prompt": "Biz dostlarımıza güvənirik və hörmət edirik.",
+          "audioText": "We trust and respect our friends.",
+          "correctSentence": "We trust and respect our friends",
+          "tiles": ["We", "trust", "and", "respect", "our", "friends", "to", "argue"],
+          "explanationAz": "«We trust and respect our friends.» — «trust» və «respect» fellərindən sonra «to» işlənmir!"
+        },
+        {
+          "id": "u22-l3-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_forgive", "lex_him", "lex_and", "lex_share", "lex_her", "lex_lunch"],
+          "prompt": "O onu bağışladı və naharını paylaşdı.",
+          "contextHintAz": "Leyla (qadın) Muradı (kişi) bağışladı",
+          "audioText": "She forgave him and shared her lunch.",
+          "correctSentence": "She forgave him and shared her lunch",
+          "tiles": ["She", "forgave", "him", "and", "shared", "her", "lunch", "argued", "his"],
+          "explanationAz": "«She forgave him and shared her lunch.» — «forgive» felinin keçmişi «forgave»dir."
+        },
+        {
+          "id": "u22-l3-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_my", "lex_family", "lex_support", "lex_me", "lex_and", "lex_invite", "lex_friend"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "My family supported me and invited my friends.",
+          "meaningAz": "Ailəm məni dəstəklədi və dostlarımı dəvət etdi.",
+          "correctSentence": "My family supported me and invited my friends",
+          "tiles": ["My", "family", "supported", "me", "and", "invited", "my", "friends", "forgave", "them"],
+          "explanationAz": "«My family supported me and invited my friends.»"
+        },
+        {
+          "id": "u22-l3-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_relationship", "lex_trust", "lex_respect", "lex_support", "lex_forgive"],
+          "promptAz": "Münasibət sözlərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "münasibət / əlaqə", "en": "relationship", "audioText": "relationship", "lexemeId": "lex_relationship" },
+            { "id": "p2", "az": "etibar etmək / güvənmək", "en": "trust", "audioText": "trust", "lexemeId": "lex_trust" },
+            { "id": "p3", "az": "hörmət etmək", "en": "respect", "audioText": "respect", "lexemeId": "lex_respect" },
+            { "id": "p4", "az": "dəstəkləmək", "en": "support", "audioText": "support", "lexemeId": "lex_support" },
+            { "id": "p5", "az": "bağışlamaq", "en": "forgive", "audioText": "forgive", "lexemeId": "lex_forgive" }
+          ],
+          "explanationAz": "Münasibət və dəstək lüğətini tam mənimsədiniz!"
+        },
+        {
+          "id": "u22-l3-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_have", "lex_a", "lex_good", "lex_relationship"],
+          "prompt": "Bizim yaxşı münasibətimiz var.",
+          "audioText": "We have a good relationship.",
+          "correctAnswer": "We have a good relationship",
+          "acceptedAnswers": ["We have a great relationship"],
+          "explanationAz": "«We have a good relationship.» — «relationship» sayılan isimdir («a good relationship»)."
+        }
+      ]
+    },
+    {
+      "id": "22-4",
+      "unitId": "unit-22",
+      "order": 4,
+      "titleAz": "Qayıdış Əvəzlikləri və «each other»",
+      "titleEn": "Reflexive Pronouns vs. each other",
+      "subtitleAz": "«myself, yourself, himself, herself, themselves, each other»",
+      "xpReward": 15,
+      "isReview": false,
+      "exercises": [
+        {
+          "id": "u22-l4-e01",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_myself"],
+          "wordEn": "myself",
+          "audioText": "I did it myself.",
+          "icon": "user",
+          "phoneticHintAz": "«may-SELF» — vurğu «self»dədir; «by myself» = özüm təkbaşına",
+          "promptAz": "«I fixed it myself» cümləsində «myself» nə deməkdir?",
+          "options": [
+            "özüm (şəxsən mən)",
+            "özün",
+            "özü (kişi)",
+            "bir-birimizə"
+          ],
+          "correctAnswer": "özüm (şəxsən mən)",
+          "explanationAz": "«myself» — «I» əvəzliyinin qayıdış formasıdır («özüm / özümü / özümə»)."
+        },
+        {
+          "id": "u22-l4-e02",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_yourself"],
+          "wordEn": "yourself",
+          "audioText": "Look after yourself!",
+          "icon": "user",
+          "phoneticHintAz": "«yur-SELF» — tək «sən/siz» üçün «özün / özünü / özünə»",
+          "promptAz": "«Look after yourself» ifadəsi nə deməkdir?",
+          "options": [
+            "Özünə yaxşı bax (öz qayğına qal)",
+            "Mənə qulaq as",
+            "Bir-birinizə kömək edin",
+            "Onların qayğısına qal"
+          ],
+          "correctAnswer": "Özünə yaxşı bax (öz qayğına qal)",
+          "explanationAz": "«yourself» — tək «sən / siz» üçün «özün / özünü / özünə» deməkdir."
+        },
+        {
+          "id": "u22-l4-e03",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_himself", "lex_herself"],
+          "wordEn": "himself / herself",
+          "audioText": "himself, herself",
+          "icon": "users",
+          "phoneticHintAz": "«him-SELF» (özü — kişi; «hisself» OLMAZ!) | «hö:r-SELF» (özü — qadın)",
+          "promptAz": "«himself» və «herself» hansı şəxslər üçün işlənir?",
+          "options": [
+            "«himself» kişi üçün, «herself» qadın üçün («özü»)",
+            "Hər ikisi cəm üçün",
+            "«himself» qadın, «herself» kişi üçün",
+            "Yalnız əşyalar üçün"
+          ],
+          "correctAnswer": "«himself» kişi üçün, «herself» qadın üçün («özü»)",
+          "explanationAz": "«he -> himself», «she -> herself». Unutmayın: heç vaxt «hisself» deyilmir!"
+        },
+        {
+          "id": "u22-l4-e04",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_themselves"],
+          "wordEn": "themselves",
+          "audioText": "They did it themselves.",
+          "icon": "users",
+          "phoneticHintAz": "«thım-SELVZ» — cingiltili «th» və cəm «-selves» («theirselves» OLMAZ!)",
+          "promptAz": "«They cooked dinner themselves» nə deməkdir?",
+          "options": [
+            "Onlar şam yeməyini özləri bişirdilər",
+            "Onlar bir-birinə yemək bişirdilər",
+            "Mən özüm bişirdim",
+            "O (kişi) özü bişirdi"
+          ],
+          "correctAnswer": "Onlar şam yeməyini özləri bişirdilər",
+          "explanationAz": "«themselves» — «they» əvəzliyinin qayıdış formasıdır («özləri / özlərini / özlərinə»)."
+        },
+        {
+          "id": "u22-l4-e05",
+          "type": "multiple_choice_intro",
+          "lexemeIds": ["lex_each_other"],
+          "wordEn": "each other",
+          "audioText": "We help each other.",
+          "icon": "heart",
+          "phoneticHintAz": "«i:ç A-thır» — qarşılıqlı hərəkət bildirir: bir-birini / bir-birinə",
+          "promptAz": "«each other» və «themselves» arasında fərq nədir?",
+          "options": [
+            "«each other» qarşılıqlıdır («bir-birinə»), «themselves» isə özlərinə/özləri deməkdir",
+            "Heç bir fərqi yoxdur",
+            "«each other» yalnız tək şəxs üçündür",
+            "«themselves» qarşılıqlı hərəkət bildirir"
+          ],
+          "correctAnswer": "«each other» qarşılıqlıdır («bir-birinə»), «themselves» isə özlərinə/özləri deməkdir",
+          "explanationAz": "İki və ya daha çox şəxsin qarşılıqlı hərəkəti («bir-birinə kömək etmək») üçün «each other» işlənir!"
+        },
+        {
+          "id": "u22-l4-e06",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_cook", "lex_dinner", "lex_himself"],
+          "promptAz": "Düzgün qayıdış əvəzliyini seçin: «Kamran şam yeməyini özü bişirdi.»",
+          "translationAz": "Kamran şam yeməyini özü bişirdi.",
+          "sentenceBefore": "Kamran cooked dinner",
+          "sentenceAfter": ".",
+          "audioText": "Kamran cooked dinner himself.",
+          "options": ["himself", "herself", "hisself"],
+          "correctAnswer": "himself",
+          "explanationAz": "Kamran kişi olduğu üçün «himself» seçilir («hisself» səhv formadır!)."
+        },
+        {
+          "id": "u22-l4-e07",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_good", "lex_friend", "lex_always", "lex_support", "lex_each_other"],
+          "promptAz": "«each other» vs «themselves»: «Yaxşı dostlar həmişə bir-birini dəstəkləyirlər.»",
+          "translationAz": "Yaxşı dostlar həmişə bir-birini dəstəkləyirlər.",
+          "sentenceBefore": "Good friends always support",
+          "sentenceAfter": ".",
+          "audioText": "Good friends always support each other.",
+          "options": ["each other", "themselves", "ourselves"],
+          "correctAnswer": "each other",
+          "explanationAz": "Dostlar qarşılıqlı olaraq bir-birinə dəstək olduqları üçün «each other» işlənir!"
+        },
+        {
+          "id": "u22-l4-e08",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_i", "lex_clean", "lex_the", "lex_room", "lex_myself"],
+          "prompt": "Mən otağı özüm təmizlədim.",
+          "audioText": "I cleaned the room myself.",
+          "correctSentence": "I cleaned the room myself",
+          "tiles": ["I", "cleaned", "the", "room", "myself", "yourself", "me"],
+          "explanationAz": "«I cleaned the room myself.» — «özüm» vurğusu cümlənin sonunda «myself» ilə verilir."
+        },
+        {
+          "id": "u22-l4-e09",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_she", "lex_learn", "lex_english", "lex_herself"],
+          "prompt": "O ingilis dilini özü təkbaşına öyrəndi.",
+          "contextHintAz": "Leyla haqqında (qadın)",
+          "audioText": "She learned English by herself.",
+          "correctSentence": "She learned English by herself",
+          "tiles": ["She", "learned", "English", "by", "herself", "himself", "myself"],
+          "explanationAz": "«by herself» = «özü təkbaşına (köməksiz)» deməkdir!"
+        },
+        {
+          "id": "u22-l4-e10",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_they", "lex_set_up", "lex_the", "lex_project", "lex_themselves"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "They set up the project themselves.",
+          "meaningAz": "Onlar layihəni özləri qurdular.",
+          "correctSentence": "They set up the project themselves",
+          "tiles": ["They", "set", "up", "the", "project", "themselves", "each", "other"],
+          "explanationAz": "«They set up the project themselves.» — «onlar özləri» = «themselves»."
+        },
+        {
+          "id": "u22-l4-e11",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_myself", "lex_yourself", "lex_himself", "lex_herself", "lex_each_other"],
+          "promptAz": "Qayıdış və qarşılıq əvəzliklərini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "özüm", "en": "myself", "audioText": "myself", "lexemeId": "lex_myself" },
+            { "id": "p2", "az": "özün", "en": "yourself", "audioText": "yourself", "lexemeId": "lex_yourself" },
+            { "id": "p3", "az": "özü (kişi)", "en": "himself", "audioText": "himself", "lexemeId": "lex_himself" },
+            { "id": "p4", "az": "özü (qadın)", "en": "herself", "audioText": "herself", "lexemeId": "lex_herself" },
+            { "id": "p5", "az": "bir-birini / bir-birinə", "en": "each other", "audioText": "each other", "lexemeId": "lex_each_other" }
+          ],
+          "explanationAz": "Qayıdış əvəzlikləri ilə «each other» fərqini əla mənimsədiniz!"
+        },
+        {
+          "id": "u22-l4-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_look_after", "lex_yourself", "lex_and", "lex_dont", "lex_give_up"],
+          "prompt": "Öz qayğına qal və əl çəkmə!",
+          "audioText": "Look after yourself and don't give up.",
+          "correctAnswer": "Look after yourself and don't give up",
+          "acceptedAnswers": ["Take care of yourself and don't give up"],
+          "explanationAz": "«Look after yourself and don't give up!» — iki faydalı B1 ifadəsinin birləşməsi."
+        }
+      ]
+    },
+    {
+      "id": "22-5",
+      "unitId": "unit-22",
+      "order": 5,
+      "titleAz": "Bölmə 22 Yekun Təkrarı",
+      "titleEn": "Unit 22 Review: Phrasal Verbs & Relationships",
+      "subtitleAz": "Ayrıla bilən / ayrılmaz ifadəli fellər, münasibətlər və qayıdış əvəzlikləri sınağı",
+      "xpReward": 30,
+      "isReview": true,
+      "exercises": [
+        {
+          "id": "u22-l5-e01",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_my", "lex_coat", "lex_was", "lex_so", "lex_i", "lex_take_off", "lex_it"],
+          "promptAz": "Əvəzliyin düzgün yerini seçin: «Paltom yaş idi, ona görə də onu çıxardım.»",
+          "translationAz": "Paltom yaş idi, ona görə də onu çıxardım.",
+          "sentenceBefore": "My coat was wet, so I",
+          "sentenceAfter": ".",
+          "audioText": "My coat was wet, so I took it off.",
+          "options": ["took it off", "took off it", "it took off"],
+          "correctAnswer": "took it off",
+          "explanationAz": "Ayrıla bilən «take off» felində «it» əvəzliyi ortaya girir: «took it off»!"
+        },
+        {
+          "id": "u22-l5-e02",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_please", "lex_carry_on", "lex_read", "lex_the", "lex_story"],
+          "promptAz": "Boşluğu doldurun: «Zəhmət olmasa, hekayəni oxumağa davam et.»",
+          "translationAz": "Zəhmət olmasa, hekayəni oxumağa davam et.",
+          "sentenceBefore": "Please",
+          "sentenceAfter": "reading the story.",
+          "audioText": "Please carry on reading the story.",
+          "options": ["carry on", "give up", "run out of"],
+          "correctAnswer": "carry on",
+          "explanationAz": "«carry on reading» — oxumağa davam etmək."
+        },
+        {
+          "id": "u22-l5-e03",
+          "type": "fill_blank",
+          "lexemeIds": ["lex_after", "lex_argue", "lex_they", "lex_forgive", "lex_each_other"],
+          "promptAz": "«each other» vs «themselves»: «Mübahisə etdikdən sonra onlar bir-birini bağışladılar.»",
+          "translationAz": "Mübahisə etdikdən sonra onlar bir-birini bağışladılar.",
+          "sentenceBefore": "After arguing, they forgave",
+          "sentenceAfter": ".",
+          "audioText": "After arguing, they forgave each other.",
+          "options": ["each other", "themselves", "ourselves"],
+          "correctAnswer": "each other",
+          "explanationAz": "Qarşılıqlı bağışlama («bir-birini») üçün «each other» işlənir!"
+        },
+        {
+          "id": "u22-l5-e04",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_could", "lex_you", "lex_pick_up", "lex_me", "lex_at", "lex_work"],
+          "prompt": "Məni işdən maşınla götürə bilərsənmi?",
+          "audioText": "Could you pick me up at work?",
+          "correctSentence": "Could you pick me up at work",
+          "tiles": ["Could", "you", "pick", "me", "up", "at", "work", "off", "us"],
+          "explanationAz": "«Could you pick me up at work?» — «me» əvəzliyi «pick» ilə «up» arasına girir."
+        },
+        {
+          "id": "u22-l5-e05",
+          "type": "word_bank",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_we", "lex_run_out_of", "lex_coffee", "lex_and", "lex_sugar"],
+          "prompt": "Qəhvəmiz və şəkərimiz qurtardı.",
+          "audioText": "We ran out of coffee and sugar.",
+          "correctSentence": "We ran out of coffee and sugar",
+          "tiles": ["We", "ran", "out", "of", "coffee", "and", "sugar", "on", "for"],
+          "explanationAz": "«We ran out of coffee and sugar.» — «run out of» keçmişdə «ran out of» olur."
+        },
+        {
+          "id": "u22-l5-e06",
+          "type": "word_bank",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_he", "lex_look_for", "lex_his", "lex_phone", "lex_and", "lex_find_out", "lex_it", "lex_was", "lex_at", "lex_home"],
+          "prompt": "He looked for his phone and found out it was at home.",
+          "audioText": "He looked for his phone and found out it was at home.",
+          "correctSentence": "O telefonunu axtardı və onun evdə olduğunu öyrəndi",
+          "tiles": ["O", "telefonunu", "axtardı", "və", "onun", "evdə", "olduğunu", "öyrəndi", "qayğısına", "qaldı"],
+          "explanationAz": "«He looked for his phone and found out it was at home.» — «look for» (axtarmaq) və «find out» (öyrənmək)."
+        },
+        {
+          "id": "u22-l5-e07",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_i", "lex_wake_up", "lex_early", "lex_and", "lex_turn_on", "lex_the", "lex_computer"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "I woke up early and turned on the computer.",
+          "meaningAz": "Mən erkən oyandım və kompüteri yandırdım.",
+          "correctSentence": "I woke up early and turned on the computer",
+          "tiles": ["I", "woke", "up", "early", "and", "turned", "on", "the", "computer", "off", "grew"],
+          "explanationAz": "«I woke up early and turned on the computer.»"
+        },
+        {
+          "id": "u22-l5-e08",
+          "type": "listen_and_build",
+          "lexemeIds": ["lex_they", "lex_get_along", "lex_and", "lex_respect", "lex_each_other", "lex_at", "lex_work"],
+          "promptAz": "Dinləyin və cümləni qurun:",
+          "audioText": "They get along well and respect each other at work.",
+          "meaningAz": "Onlar işdə yaxşı yola gedirlər və bir-birinə hörmət edirlər.",
+          "correctSentence": "They get along well and respect each other at work",
+          "tiles": ["They", "get", "along", "well", "and", "respect", "each", "other", "at", "work", "themselves", "forgive"],
+          "explanationAz": "«They get along well and respect each other at work.»"
+        },
+        {
+          "id": "u22-l5-e09",
+          "type": "match_pairs",
+          "lexemeIds": ["lex_put_off", "lex_turn_off", "lex_look_after", "lex_invite", "lex_themselves"],
+          "promptAz": "Bölmə 22 lüğətini uyğunlaşdırın:",
+          "pairs": [
+            { "id": "p1", "az": "təxirə salmaq", "en": "put off", "audioText": "put off", "lexemeId": "lex_put_off" },
+            { "id": "p2", "az": "söndürmək", "en": "turn off", "audioText": "turn off", "lexemeId": "lex_turn_off" },
+            { "id": "p3", "az": "qayğısına qalmaq", "en": "look after", "audioText": "look after", "lexemeId": "lex_look_after" },
+            { "id": "p4", "az": "dəvət etmək", "en": "invite", "audioText": "invite", "lexemeId": "lex_invite" },
+            { "id": "p5", "az": "özləri / özlərini", "en": "themselves", "audioText": "themselves", "lexemeId": "lex_themselves" }
+          ],
+          "explanationAz": "Əla! Bölmə 22-nin əsas sözlərini təkrarladınız."
+        },
+        {
+          "id": "u22-l5-e10",
+          "type": "type_answer",
+          "direction": "en_to_az",
+          "lexemeIds": ["lex_she", "lex_never", "lex_give_up", "lex_and", "lex_trust", "lex_herself"],
+          "prompt": "She never gives up and trusts herself.",
+          "audioText": "She never gives up and trusts herself.",
+          "correctAnswer": "O heç vaxt təslim olmur və özünə güvənir",
+          "acceptedAnswers": [
+            "O heç vaxt əl çəkmir və özünə güvənir",
+            "O heç vaxt təslim olmur və özünə inanır",
+            "O heç vaxt əl çəkmir və özünə inanır"
+          ],
+          "explanationAz": "«She never gives up and trusts herself.» — «O, heç vaxt təslim olmur və özünə güvənir.»"
+        },
+        {
+          "id": "u22-l5-e11",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_please", "lex_turn_off", "lex_it", "lex_and", "lex_look_for", "lex_the", "lex_key"],
+          "prompt": "Zəhmət olmasa, onu söndür və açarları axtar.",
+          "contextHintAz": "Kompüter haqqında (əşya)",
+          "audioText": "Please turn it off and look for the keys.",
+          "correctAnswer": "Please turn it off and look for the keys",
+          "acceptedAnswers": ["Turn it off and look for the keys please"],
+          "explanationAz": "«Please turn it off and look for the keys.» — «turn it off» (ayrılır) və «look for» (ayrılmaz)!"
+        },
+        {
+          "id": "u22-l5-e12",
+          "type": "type_answer",
+          "direction": "az_to_en",
+          "lexemeIds": ["lex_my", "lex_family", "lex_care", "lex_each_other", "lex_and", "lex_share", "lex_everything"],
+          "prompt": "Ailəm bir-birinə qayğı göstərir və hər şeyi paylaşır.",
+          "audioText": "My family cares about each other and shares everything.",
+          "correctAnswer": "My family cares about each other and shares everything",
+          "acceptedAnswers": [
+            "My family care about each other and share everything"
+          ],
+          "explanationAz": "Təbriklər! Bölmə 22-ni — ifadəli fellər, münasibətlər və qayıdış əvəzliklərini uğurla başa vurdunuz!"
+        }
+      ]
+    }
+  ]
+}

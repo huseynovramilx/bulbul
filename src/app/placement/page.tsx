@@ -46,18 +46,20 @@ export default function PlacementPage() {
     unit: number;
     rewarded: boolean;
     earnedXp: number;
+    totalCorrect: number;
     a1Correct: number;
     a1Total: number;
     a2Correct: number;
     a2Total: number;
+    b1Correct: number;
+    b1Total: number;
+    b2Correct: number;
+    b2Total: number;
     preCompletedIds: string[];
     preUnlockedUnit: number;
   } | null>(null);
 
   const q = questions[index];
-  const correctCount = Object.values(answersByIndex).filter(
-    (a) => a.isCorrect
-  ).length;
 
   const handleVerify = () => {
     if (!selected || checked) return;
@@ -100,29 +102,35 @@ export default function PlacementPage() {
     });
 
     const outcome = computePlacementOutcome(finalRecords);
-    const totalCorrect = outcome.a1Correct + outcome.a2Correct;
     const rewardRes = completePlacementCheck({
       unlockedUnit: outcome.unlockedUnit,
       bonusXp: outcome.bonusXp,
-      accuracy: Math.round((totalCorrect / questions.length) * 100),
+      accuracy: Math.round((outcome.totalCorrect / questions.length) * 100),
     });
 
     playFanfareSfx(soundEnabled);
     trackEvent("placement_completed", {
-      correctCount: totalCorrect,
+      correctCount: outcome.totalCorrect,
       unlockedUnit: outcome.unlockedUnit,
       a1Correct: outcome.a1Correct,
       a2Correct: outcome.a2Correct,
+      b1Correct: outcome.b1Correct,
+      b2Correct: outcome.b2Correct,
       rewarded: rewardRes.rewarded,
     });
     setFinishedResult({
       unit: outcome.unlockedUnit,
       rewarded: rewardRes.rewarded,
       earnedXp: rewardRes.earnedXp,
+      totalCorrect: outcome.totalCorrect,
       a1Correct: outcome.a1Correct,
       a1Total: outcome.a1Total,
       a2Correct: outcome.a2Correct,
       a2Total: outcome.a2Total,
+      b1Correct: outcome.b1Correct,
+      b1Total: outcome.b1Total,
+      b2Correct: outcome.b2Correct,
+      b2Total: outcome.b2Total,
       preCompletedIds,
       preUnlockedUnit,
     });
@@ -130,10 +138,39 @@ export default function PlacementPage() {
 
   if (finishedResult) {
     const targetUnit = getUnitByNumber(finishedResult.unit);
-    const unitCefr = targetUnit?.cefrLevel ?? (finishedResult.unit <= 8 ? "A1" : "A2");
+    const unitCefr =
+      targetUnit?.cefrLevel ??
+      (finishedResult.unit <= 8
+        ? "A1"
+        : finishedResult.unit <= 16
+        ? "A2"
+        : finishedResult.unit <= 24
+        ? "B1"
+        : "B2");
     const unitName = targetUnit
       ? `Bölmə ${targetUnit.number} — ${targetUnit.titleAz}`
       : `Bölmə ${finishedResult.unit}`;
+
+    const badgeStyle =
+      unitCefr === "B2"
+        ? {
+            backgroundColor: "var(--lapis-50)",
+            color: "var(--lapis-600)",
+          }
+        : unitCefr === "B1"
+        ? {
+            backgroundColor: "var(--pomegranate-100)",
+            color: "var(--pomegranate-600)",
+          }
+        : unitCefr === "A2"
+        ? {
+            backgroundColor: "var(--saffron-100)",
+            color: "var(--saffron-600)",
+          }
+        : {
+            backgroundColor: "var(--bg-subtle)",
+            color: "var(--ink-secondary)",
+          };
 
     const levelBefore = computeLearnerLevel({
       completedLessons: finishedResult.preCompletedIds,
@@ -178,16 +215,13 @@ export default function PlacementPage() {
                 fontSize: "0.85rem",
               }}
             >
-              Nəticə: {correctCount} / {questions.length} doğru
+              Nəticə: {finishedResult.totalCorrect} / {questions.length} doğru
             </span>
             <span
               style={{
                 padding: "5px 14px",
                 borderRadius: 999,
-                backgroundColor:
-                  unitCefr === "A2" ? "var(--saffron-100)" : "var(--bg-subtle)",
-                color:
-                  unitCefr === "A2" ? "var(--saffron-600)" : "var(--ink-secondary)",
+                ...badgeStyle,
                 fontWeight: 900,
                 fontSize: "0.85rem",
               }}
@@ -203,7 +237,7 @@ export default function PlacementPage() {
           <p style={{ color: "var(--ink-secondary)", fontWeight: 600 }}>
             {finishedResult.unit === 1
               ? "Ən möhkəm təməldən — Dərs 1.1-dən başlayaraq addım-addım irəliləyək!"
-              : `A1: ${finishedResult.a1Correct}/${finishedResult.a1Total} • A2: ${finishedResult.a2Correct}/${finishedResult.a2Total}. Əvvəlki bölmələr də açıqdır — istəsən birbaşa Bölmə ${finishedResult.unit}-dən başla!`}
+              : `A1: ${finishedResult.a1Correct}/${finishedResult.a1Total} • A2: ${finishedResult.a2Correct}/${finishedResult.a2Total} • B1: ${finishedResult.b1Correct}/${finishedResult.b1Total} • B2: ${finishedResult.b2Correct}/${finishedResult.b2Total}. Əvvəlki bölmələr də açıqdır — istəsən birbaşa Bölmə ${finishedResult.unit}-dən başla!`}
           </p>
 
           <LevelProgressCard
@@ -334,12 +368,26 @@ export default function PlacementPage() {
               style={{
                 fontSize: "0.75rem",
                 fontWeight: 900,
-                color: q.difficultyUnit <= 8 ? "var(--brand-500)" : "var(--saffron-600)",
+                color:
+                  q.difficultyUnit <= 8
+                    ? "var(--brand-500)"
+                    : q.difficultyUnit <= 16
+                    ? "var(--saffron-600)"
+                    : q.difficultyUnit <= 24
+                    ? "var(--pomegranate-600)"
+                    : "var(--lapis-600)",
                 textTransform: "uppercase",
               }}
             >
-              Səviyyə Yoxlaması • CEFR {q.difficultyUnit <= 8 ? "A1" : "A2"} • Bölmə{" "}
-              {q.difficultyUnit}
+              Səviyyə Yoxlaması • CEFR{" "}
+              {q.difficultyUnit <= 8
+                ? "A1"
+                : q.difficultyUnit <= 16
+                ? "A2"
+                : q.difficultyUnit <= 24
+                ? "B1"
+                : "B2"}{" "}
+              • Bölmə {q.difficultyUnit}
             </div>
             <h1
               style={{ fontSize: "1.18rem", fontWeight: 900, lineHeight: 1.3 }}
