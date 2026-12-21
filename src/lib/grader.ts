@@ -225,6 +225,8 @@ export function normalizeText(input: string, lang: TargetLanguage): string {
       : unifiedQuotes.toLowerCase();
 
   if (lang === "en") {
+    lowered = lowered.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    lowered = lowered.replace(/\be-mail(s?)\b/g, "email$1");
     for (const [pattern, replacement] of ENGLISH_CONTRACTION_MAP) {
       lowered = lowered.replace(pattern, replacement);
     }

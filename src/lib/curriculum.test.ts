@@ -7,12 +7,13 @@ import {
   getLessonById,
   isLessonUnlocked,
   LEXEME_MAP,
+  LEXEMES,
   MAX_UNIT_NUMBER,
   PLACEMENT_TEST,
   UNITS,
 } from "./curriculum";
 import { gradeAnswer } from "./grader";
-import type { TypeAnswerExercise } from "./schema";
+import type { TypeAnswerExercise, WordBankExercise } from "./schema";
 
 describe("Curriculum & SRS Practice Session Builder (curriculum.ts)", () => {
   it("loads all 32 CEFR A1–B2 units (160 lessons), tier groups, and 32 placement questions", () => {
@@ -246,5 +247,68 @@ describe("Curriculum & SRS Practice Session Builder (curriculum.ts)", () => {
       seed: "session-1",
     });
     expect(general.length).toBe(8);
+  });
+
+  it("accepts reviewed A2 type_answer and word_bank variants cleanly", () => {
+    const checkTypeAnswer = (lessonId: string, exId: string, input: string) => {
+      const lesson = getLessonById(lessonId)!;
+      const ex = lesson.exercises.find((e) => e.id === exId) as TypeAnswerExercise;
+      return gradeAnswer(input, ex.correctAnswer, {
+        targetLanguage: ex.direction === "az_to_en" ? "en" : "az",
+        acceptedAnswers: ex.acceptedAnswers,
+      });
+    };
+    const checkWordBank = (lessonId: string, exId: string, input: string) => {
+      const lesson = getLessonById(lessonId)!;
+      const ex = lesson.exercises.find((e) => e.id === exId) as WordBankExercise;
+      return gradeAnswer(input, ex.correctSentence, {
+        targetLanguage: ex.direction === "az_to_en" ? "en" : "az",
+        acceptedAnswers: ex.acceptedAnswers,
+      });
+    };
+
+    expect(checkTypeAnswer("9-5", "u9-l5-e10", "I didn't buy anything yesterday").isCorrect).toBe(true);
+    expect(checkTypeAnswer("10-5", "u10-l5-e12", "This is the worst café in the city").isCorrect).toBe(true);
+    expect(checkTypeAnswer("12-5", "u12-l5-e10", "This fish and salad are delicious").isCorrect).toBe(true);
+    expect(checkTypeAnswer("14-2", "u14-l2-e12", "She wrote two e-mails today").isCorrect).toBe(true);
+    expect(checkTypeAnswer("14-5", "u14-l5-e12", "I have to work on my laptop").isCorrect).toBe(true);
+    expect(checkTypeAnswer("16-4", "u16-l4-e12", "It was expensive, but we bought it").isCorrect).toBe(true);
+    expect(checkTypeAnswer("16-5", "u16-l5-e10", "Doğrusu, indi səbəbi anlayır").isCorrect).toBe(true);
+
+    expect(checkWordBank("10-4", "u10-l4-e08", "Can I try this jacket on").isCorrect).toBe(true);
+    expect(checkWordBank("15-3", "u15-l3-e08", "We will catch the bus if we go now").isCorrect).toBe(true);
+    expect(checkWordBank("16-5", "u16-l5-e05", "We enjoyed the trip although it rained").isCorrect).toBe(true);
+  });
+
+  it("keeps A2 intro hints free of whole-word translation spoilers and raw IPA symbols", () => {
+    const rawIpaRe = /[ðθʃʒŋæʌɔʊɪɜɑ]/;
+    const a2Units = UNITS.filter((u) => u.cefrLevel === "A2");
+    const a2Lexemes = LEXEMES.filter((l) => l.unit >= 9 && l.unit <= 16);
+
+    for (const lex of a2Lexemes) {
+      expect(rawIpaRe.test(lex.phoneticHintAz ?? ""), `raw IPA in ${lex.id}`).toBe(false);
+    }
+
+    for (const unit of a2Units) {
+      for (const lesson of unit.lessons) {
+        for (const ex of lesson.exercises) {
+          if (ex.type !== "multiple_choice_intro") continue;
+          const hint = ex.phoneticHintAz ?? "";
+          expect(rawIpaRe.test(hint), `raw IPA in ${ex.id}`).toBe(false);
+
+          const prose = hint.replace(/«[^»]*»/g, " ").toLocaleLowerCase("az");
+          const ansParts = ex.correctAnswer
+            .split(/\s+və\s+|[/,;—–-]/)
+            .map((part) => part.replace(/\(.*?\)/g, "").trim().toLocaleLowerCase("az"))
+            .filter((part) => part.length >= 3);
+
+          for (const part of ansParts) {
+            const escaped = part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            const re = new RegExp(`(?<![a-zəğıöüşç])${escaped}(?![a-zəğıöüşç])`, "i");
+            expect(re.test(prose), `${ex.id} leaks "${part}" in "${hint}"`).toBe(false);
+          }
+        }
+      }
+    }
   });
 });

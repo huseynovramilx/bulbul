@@ -86,11 +86,14 @@
         {
           "id": "u9-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_start", "lex_finish"],
+          "lexemeIds": [
+            "lex_start",
+            "lex_finish"
+          ],
           "wordEn": "started / finished",
           "audioText": "started, finished",
           "icon": "play",
-          "phoneticHintAz": "«STA:R-tid» (başladı) | «Fİ-nişt» (bitirdi — sonu «t» kimi oxunur!)",
+          "phoneticHintAz": "«STAR-tid» — sonda əlavə «-id» hecası | «Fİ-nişt» — «-ed» burada «t» kimi oxunur!",
           "promptAz": "«start» və «finish» fellərinin mənası nədir?",
           "options": [
             "başlamaq və bitirmək",
@@ -104,11 +107,14 @@
         {
           "id": "u9-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_arrive", "lex_stay"],
+          "lexemeIds": [
+            "lex_arrive",
+            "lex_stay"
+          ],
           "wordEn": "arrived / stayed",
           "audioText": "arrived, stayed",
           "icon": "pin",
-          "phoneticHintAz": "«a-RAYVD» (gəlib çatdı — yalnız «-d» artırılır!) | «steyd» (qaldı)",
+          "phoneticHintAz": "«a-RAYVD» — yalnız «-d» artırılır | «steyd» — «ay» burada «ey» kimi oxunur",
           "promptAz": "«arrive» və «stay» felləri nə deməkdir?",
           "options": [
             "çatmaq və qalmaq (oteldə, evdə)",
@@ -122,65 +128,107 @@
         {
           "id": "u9-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_clean"],
+          "lexemeIds": [
+            "lex_clean"
+          ],
           "wordEn": "clean → cleaned",
           "audioText": "clean, cleaned",
           "icon": "sparkles",
-          "phoneticHintAz": "«kli:n» -> «kli:nd» — uzun «i:» və sonda «d» səsi",
+          "phoneticHintAz": "«kli:n» → «kli:nd» — uzun «i:» və sonda «d» səsi",
           "promptAz": "«She cleaned her room» cümləsində «clean» nə deməkdir?",
-          "options": ["təmizləmək / təmiz", "bişirmək", "yazmaq", "gözləmək"],
+          "options": [
+            "təmizləmək / təmiz",
+            "bişirmək",
+            "yazmaq",
+            "gözləmək"
+          ],
           "correctAnswer": "təmizləmək / təmiz",
           "explanationAz": "«clean» — «təmizləmək / təmiz»; keçmiş forması: «cleaned»."
         },
         {
           "id": "u9-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_ago"],
+          "lexemeIds": [
+            "lex_ago"
+          ],
           "wordEn": "two days ago",
           "audioText": "two days ago",
           "icon": "clock",
-          "phoneticHintAz": "«a-QOU» — Azərbaycancadakı kimi say və vaxtdan SONRA gəlir!",
+          "phoneticHintAz": "«a-QOU» — say və vaxt ifadəsindən SONRA gəlir!",
           "promptAz": "«two days ago» ifadəsi nə deməkdir?",
-          "options": ["iki gün əvvəl", "iki gün sonra", "bu gün və sabah", "hər iki gün"],
+          "options": [
+            "iki gün əvvəl",
+            "iki gün sonra",
+            "bu gün və sabah",
+            "hər iki gün"
+          ],
           "correctAnswer": "iki gün əvvəl",
           "explanationAz": "«ago» — «əvvəl» deməkdir və vaxt ifadəsinin sonunda işlənir: «two days ago»."
         },
         {
           "id": "u9-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_early", "lex_late"],
+          "lexemeIds": [
+            "lex_early",
+            "lex_late"
+          ],
           "wordEn": "early / late",
           "audioText": "early, late",
           "icon": "sunrise",
-          "phoneticHintAz": "«Ö:R-li» (erkən / tez) | «leyt» (gec — sondakı «e» oxunmur!)",
+          "phoneticHintAz": "«Ö:R-li» — «ear» = uzun «ö:» | «leyt» — sondakı «e» oxunmur!",
           "promptAz": "«early» və «late» sözlərinin mənası nədir?",
-          "options": ["erkən (tez) və gec", "isti və soyuq", "böyük və kiçik", "yaxın və uzaq"],
+          "options": [
+            "erkən (tez) və gec",
+            "isti və soyuq",
+            "böyük və kiçik",
+            "yaxın və uzaq"
+          ],
           "correctAnswer": "erkən (tez) və gec",
           "explanationAz": "«early» — erkən / tez, «late» — gec."
         },
         {
           "id": "u9-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_arrive", "lex_in", "lex_baku", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_arrive",
+            "lex_in",
+            "lex_baku",
+            "lex_yesterday"
+          ],
           "promptAz": "Yazılış tələsinə düşməyin! «Biz dünən Bakıya gəlib çatdıq.»",
           "translationAz": "Biz dünən Bakıya gəlib çatdıq.",
           "sentenceBefore": "We",
           "sentenceAfter": "in Baku yesterday.",
           "audioText": "We arrived in Baku yesterday.",
-          "options": ["arrived", "arriveed", "arrive"],
+          "options": [
+            "arrived",
+            "arriveed",
+            "arrive"
+          ],
           "correctAnswer": "arrived",
           "explanationAz": "«arrive» səssiz «-e» ilə bitdiyi üçün yalnız «-d» artırılır: «arrived» («arriveed» OLMAZ!)."
         },
         {
           "id": "u9-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_he", "lex_arrive", "lex_two", "lex_day", "lex_ago"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_arrive",
+            "lex_two",
+            "lex_day",
+            "lex_ago"
+          ],
           "promptAz": "«ago» söz sırasını seçin: «O (kişi) iki gün əvvəl gəlib çatdı.»",
           "translationAz": "O (kişi) iki gün əvvəl gəlib çatdı.",
           "sentenceBefore": "He arrived",
           "sentenceAfter": ".",
           "audioText": "He arrived two days ago.",
-          "options": ["two days ago", "ago two days", "before two days"],
+          "options": [
+            "two days ago",
+            "ago two days",
+            "before two days"
+          ],
           "correctAnswer": "two days ago",
           "explanationAz": "«ago» həmişə vaxt ifadəsinin sonunda gəlir: «two days ago»!"
         },
@@ -188,47 +236,135 @@
           "id": "u9-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_clean", "lex_her", "lex_room", "lex_in", "lex_the", "lex_morning"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_clean",
+            "lex_her",
+            "lex_room",
+            "lex_in",
+            "lex_the",
+            "lex_morning"
+          ],
           "prompt": "O, səhər otağını təmizlədi.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She cleaned her room in the morning.",
           "correctSentence": "She cleaned her room in the morning",
-          "tiles": ["She", "cleaned", "her", "room", "in", "the", "morning", "clean", "his"],
-          "explanationAz": "«She cleaned her room in the morning.» — «cleaned» /d/ səsi ilə bitir!"
+          "tiles": [
+            "She",
+            "cleaned",
+            "her",
+            "room",
+            "in",
+            "the",
+            "morning",
+            "clean",
+            "his"
+          ],
+          "explanationAz": "«She cleaned her room in the morning.» — «cleaned» /d/ səsi ilə bitir!",
+          "acceptedAnswers": [
+            "In the morning she cleaned her room"
+          ]
         },
         {
           "id": "u9-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_they", "lex_stay", "lex_at", "lex_a", "lex_nice", "lex_hotel"],
+          "lexemeIds": [
+            "lex_they",
+            "lex_stay",
+            "lex_at",
+            "lex_a",
+            "lex_nice",
+            "lex_hotel"
+          ],
           "prompt": "Onlar gözəl bir oteldə qaldılar.",
           "audioText": "They stayed at a nice hotel.",
           "correctSentence": "They stayed at a nice hotel",
-          "tiles": ["They", "stayed", "at", "a", "nice", "hotel", "stay", "in"],
-          "explanationAz": "Oteldə qalmaq: «stay at a hotel» -> keçmişdə «stayed at a nice hotel»."
+          "tiles": [
+            "They",
+            "stayed",
+            "at",
+            "a",
+            "nice",
+            "hotel",
+            "stay",
+            "in"
+          ],
+          "explanationAz": "Oteldə qalmaq: «stay at a hotel» -> keçmişdə «stayed at a nice hotel».",
+          "acceptedAnswers": [
+            "They stayed in a nice hotel"
+          ]
         },
         {
           "id": "u9-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_the", "lex_train", "lex_start", "lex_late", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_school",
+            "lex_start",
+            "lex_late",
+            "lex_yesterday"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
-          "audioText": "The train started late yesterday.",
-          "meaningAz": "Qatar dünən gec yola düşdü (başladı).",
-          "correctSentence": "The train started late yesterday",
-          "tiles": ["The", "train", "started", "late", "yesterday", "early", "finished"],
-          "explanationAz": "«started» /ɪd/ hecası ilə oxunur: «STAR-tid»."
+          "audioText": "School started late yesterday.",
+          "meaningAz": "Dünən məktəb gec başladı.",
+          "correctSentence": "School started late yesterday",
+          "tiles": [
+            "School",
+            "started",
+            "late",
+            "yesterday",
+            "early",
+            "finished"
+          ],
+          "explanationAz": "«School started late yesterday.» — «started» /ɪd/ hecası ilə oxunur: «STAR-tid»."
         },
         {
           "id": "u9-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_start", "lex_finish", "lex_arrive", "lex_stay", "lex_ago"],
+          "lexemeIds": [
+            "lex_start",
+            "lex_finish",
+            "lex_arrive",
+            "lex_stay",
+            "lex_ago"
+          ],
           "promptAz": "Qaydalı felləri və zaman sözünü uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "başlamaq", "en": "start", "audioText": "start", "lexemeId": "lex_start" },
-            { "id": "p2", "az": "bitirmək", "en": "finish", "audioText": "finish", "lexemeId": "lex_finish" },
-            { "id": "p3", "az": "gəlib çatmaq", "en": "arrive", "audioText": "arrive", "lexemeId": "lex_arrive" },
-            { "id": "p4", "az": "qalmaq (oteldə)", "en": "stay", "audioText": "stay", "lexemeId": "lex_stay" },
-            { "id": "p5", "az": "əvvəl (vaxt sonunda)", "en": "ago", "audioText": "ago", "lexemeId": "lex_ago" }
+            {
+              "id": "p1",
+              "az": "başlamaq",
+              "en": "start",
+              "audioText": "start",
+              "lexemeId": "lex_start"
+            },
+            {
+              "id": "p2",
+              "az": "bitirmək",
+              "en": "finish",
+              "audioText": "finish",
+              "lexemeId": "lex_finish"
+            },
+            {
+              "id": "p3",
+              "az": "gəlib çatmaq",
+              "en": "arrive",
+              "audioText": "arrive",
+              "lexemeId": "lex_arrive"
+            },
+            {
+              "id": "p4",
+              "az": "qalmaq (oteldə)",
+              "en": "stay",
+              "audioText": "stay",
+              "lexemeId": "lex_stay"
+            },
+            {
+              "id": "p5",
+              "az": "əvvəl (vaxt sonunda)",
+              "en": "ago",
+              "audioText": "ago",
+              "lexemeId": "lex_ago"
+            }
           ],
           "explanationAz": "Qaydalı fellərin yazılışını və mənasını əla öyrəndiniz!"
         },
@@ -236,11 +372,19 @@
           "id": "u9-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_finish", "lex_my", "lex_work", "lex_early"],
-          "prompt": "Mən işimi tez bitirdim.",
+          "lexemeIds": [
+            "lex_i",
+            "lex_finish",
+            "lex_my",
+            "lex_work",
+            "lex_early"
+          ],
+          "prompt": "Mən işimi erkən bitirdim.",
           "audioText": "I finished my work early.",
           "correctAnswer": "I finished my work early",
-          "acceptedAnswers": ["I finished work early"],
+          "acceptedAnswers": [
+            "I finished work early"
+          ],
           "explanationAz": "«I finished my work early.» — «finished» sonu «t» kimi səslənir!"
         }
       ]
@@ -258,11 +402,14 @@
         {
           "id": "u9-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_make", "lex_made"],
+          "lexemeIds": [
+            "lex_make",
+            "lex_made"
+          ],
           "wordEn": "make → made",
           "audioText": "make, made",
           "icon": "utensils",
-          "phoneticHintAz": "«meyk» (hazırlamaq / etmək) → «meyd» (hazırladı / etdi)",
+          "phoneticHintAz": "«meyk» → «meyd» — qaydasız keçmiş forma («-ed» artırılmır)",
           "promptAz": "«make» və onun keçmişi «made» nə deməkdir?",
           "options": [
             "hazırlamaq / etmək — hazırladı / etdi",
@@ -276,11 +423,14 @@
         {
           "id": "u9-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_take", "lex_took"],
+          "lexemeIds": [
+            "lex_take",
+            "lex_took"
+          ],
           "wordEn": "take → took",
           "audioText": "take, took",
           "icon": "bus",
-          "phoneticHintAz": "«teyk» (götürmək / minmək) → «tuk» (qısa «u» ilə!)",
+          "phoneticHintAz": "«teyk» → «tuk» — keçmiş formada qısa «u» səsi!",
           "promptAz": "«take» və «took» nə deməkdir?",
           "options": [
             "götürmək / minmək — götürdü / mindi",
@@ -294,11 +444,14 @@
         {
           "id": "u9-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_give", "lex_gave"],
+          "lexemeIds": [
+            "lex_give",
+            "lex_gave"
+          ],
           "wordEn": "give → gave",
           "audioText": "give, gave",
           "icon": "wave",
-          "phoneticHintAz": "«qiv» (vermək) → «qeyv» (verdi)",
+          "phoneticHintAz": "«qiv» (sondakı «e» oxunmur) → «qeyv»",
           "promptAz": "«give» və «gave» hansı feldir?",
           "options": [
             "vermək — verdi",
@@ -312,7 +465,9 @@
         {
           "id": "u9-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_bought"],
+          "lexemeIds": [
+            "lex_bought"
+          ],
           "wordEn": "buy → bought",
           "audioText": "I bought two tickets.",
           "icon": "shopping",
@@ -330,26 +485,49 @@
         {
           "id": "u9-l2-e05",
           "type": "fill_blank",
-          "lexemeIds": ["lex_my", "lex_mother", "lex_made", "lex_tea", "lex_in", "lex_the", "lex_morning"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_mother",
+            "lex_made",
+            "lex_tea",
+            "lex_in",
+            "lex_the",
+            "lex_morning"
+          ],
           "promptAz": "Qaydasız keçmiş formanı seçin: «Anam səhər çay dəmlədi.»",
           "translationAz": "Anam səhər çay dəmlədi.",
           "sentenceBefore": "My mother",
           "sentenceAfter": "tea in the morning.",
           "audioText": "My mother made tea in the morning.",
-          "options": ["made", "maked", "make"],
+          "options": [
+            "made",
+            "maked",
+            "make"
+          ],
           "correctAnswer": "made",
           "explanationAz": "«make» felinin keçmişi «made»dir («maked» işlənmir!)."
         },
         {
           "id": "u9-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_did", "lex_you", "lex_take", "lex_the", "lex_bus", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_did",
+            "lex_you",
+            "lex_take",
+            "lex_the",
+            "lex_bus",
+            "lex_yesterday"
+          ],
           "promptAz": "Keçmiş sual tələsi! «Dünən avtobusa mindin?»",
           "translationAz": "Dünən avtobusa mindin?",
           "sentenceBefore": "Did you",
           "sentenceAfter": "the bus yesterday?",
           "audioText": "Did you take the bus yesterday?",
-          "options": ["take", "took", "taked"],
+          "options": [
+            "take",
+            "took",
+            "taked"
+          ],
           "correctAnswer": "take",
           "explanationAz": "Sualda «Did» gəldiyi üçün «took» yox, sadə «take» işlənir!"
         },
@@ -357,58 +535,162 @@
           "id": "u9-l2-e07",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_gave", "lex_me", "lex_a", "lex_nice", "lex_book"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_gave",
+            "lex_me",
+            "lex_a",
+            "lex_nice",
+            "lex_book"
+          ],
           "prompt": "O, mənə gözəl bir kitab verdi.",
           "contextHintAz": "Kamran haqqında (kişi)",
           "audioText": "He gave me a nice book.",
           "correctSentence": "He gave me a nice book",
-          "tiles": ["He", "gave", "me", "a", "nice", "book", "give", "him"],
+          "tiles": [
+            "He",
+            "gave",
+            "me",
+            "a",
+            "nice",
+            "book",
+            "give",
+            "him"
+          ],
           "explanationAz": "«give» -> «gave»: «He gave me a nice book.»"
         },
         {
           "id": "u9-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_took", "lex_a", "lex_train", "lex_to", "lex_baku"],
-          "prompt": "Biz Bakıya qatarla getdik (qatara mindik).",
+          "lexemeIds": [
+            "lex_we",
+            "lex_took",
+            "lex_a",
+            "lex_train",
+            "lex_to",
+            "lex_baku"
+          ],
+          "prompt": "Biz Bakıya qatarla getdik.",
           "audioText": "We took a train to Baku.",
           "correctSentence": "We took a train to Baku",
-          "tiles": ["We", "took", "a", "train", "to", "Baku", "take", "bus"],
-          "explanationAz": "«We took a train to Baku.» — «take» felinin keçmişi «took»dur!"
+          "tiles": [
+            "We",
+            "took",
+            "a",
+            "train",
+            "to",
+            "Baku",
+            "take",
+            "bus"
+          ],
+          "explanationAz": "«We took a train to Baku.» — «take» felinin keçmişi «took»dur!",
+          "contextHintAz": "«take» feli ilə (qatara minmək)"
         },
         {
           "id": "u9-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_please", "lex_give", "lex_me", "lex_the", "lex_key"],
+          "lexemeIds": [
+            "lex_please",
+            "lex_give",
+            "lex_me",
+            "lex_the",
+            "lex_key"
+          ],
           "prompt": "Zəhmət olmasa, açarı mənə ver.",
           "audioText": "Please give me the key.",
           "correctSentence": "Please give me the key",
-          "tiles": ["Please", "give", "me", "the", "key", "gave", "my"],
-          "explanationAz": "«Please give me the key.» — «give» indiki və xahiş cümləsində sadə formada qalır."
+          "tiles": [
+            "Please",
+            "give",
+            "me",
+            "the",
+            "key",
+            "gave",
+            "my"
+          ],
+          "explanationAz": "«Please give me the key.» — «give» indiki və xahiş cümləsində sadə formada qalır.",
+          "acceptedAnswers": [
+            "Give me the key please"
+          ]
         },
         {
           "id": "u9-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_i", "lex_bought", "lex_two", "lex_ticket", "lex_three", "lex_day", "lex_ago"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_bought",
+            "lex_two",
+            "lex_ticket",
+            "lex_three",
+            "lex_day",
+            "lex_ago"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "I bought two tickets three days ago.",
           "meaningAz": "Üç gün əvvəl iki bilet aldım.",
           "correctSentence": "I bought two tickets three days ago",
-          "tiles": ["I", "bought", "two", "tickets", "three", "days", "ago", "buy", "before"],
+          "tiles": [
+            "I",
+            "bought",
+            "two",
+            "tickets",
+            "three",
+            "days",
+            "ago",
+            "buy",
+            "before"
+          ],
           "explanationAz": "«I bought two tickets three days ago.» — «bought» («bo:t») və sonda «ago»!"
         },
         {
           "id": "u9-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_made", "lex_took", "lex_gave", "lex_bought", "lex_take"],
+          "lexemeIds": [
+            "lex_made",
+            "lex_took",
+            "lex_gave",
+            "lex_bought",
+            "lex_take"
+          ],
           "promptAz": "Felləri mənaları ilə uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "hazırladı / etdi (make)", "en": "made", "audioText": "made", "lexemeId": "lex_made" },
-            { "id": "p2", "az": "götürdü / mindi (take)", "en": "took", "audioText": "took", "lexemeId": "lex_took" },
-            { "id": "p3", "az": "verdi (give)", "en": "gave", "audioText": "gave", "lexemeId": "lex_gave" },
-            { "id": "p4", "az": "aldı (buy)", "en": "bought", "audioText": "bought", "lexemeId": "lex_bought" },
-            { "id": "p5", "az": "götürmək / minmək", "en": "take", "audioText": "take", "lexemeId": "lex_take" }
+            {
+              "id": "p1",
+              "az": "hazırladı / etdi (make)",
+              "en": "made",
+              "audioText": "made",
+              "lexemeId": "lex_made"
+            },
+            {
+              "id": "p2",
+              "az": "götürdü / mindi (take)",
+              "en": "took",
+              "audioText": "took",
+              "lexemeId": "lex_took"
+            },
+            {
+              "id": "p3",
+              "az": "verdi (give)",
+              "en": "gave",
+              "audioText": "gave",
+              "lexemeId": "lex_gave"
+            },
+            {
+              "id": "p4",
+              "az": "aldı (buy)",
+              "en": "bought",
+              "audioText": "bought",
+              "lexemeId": "lex_bought"
+            },
+            {
+              "id": "p5",
+              "az": "götürmək / minmək",
+              "en": "take",
+              "audioText": "take",
+              "lexemeId": "lex_take"
+            }
           ],
           "explanationAz": "İlk 4 qaydasız keçmiş cütlüyü əla mənimsədiniz!"
         },
@@ -416,11 +698,23 @@
           "id": "u9-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_always", "lex_make", "lex_tea", "lex_in", "lex_the", "lex_morning"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_always",
+            "lex_make",
+            "lex_tea",
+            "lex_in",
+            "lex_the",
+            "lex_morning"
+          ],
           "prompt": "Mən həmişə səhər çay dəmləyirəm.",
           "audioText": "I always make tea in the morning.",
           "correctAnswer": "I always make tea in the morning",
-          "acceptedAnswers": ["In the morning I always make tea"],
+          "acceptedAnswers": [
+            "In the morning I always make tea",
+            "I always make tea in the mornings",
+            "In the mornings I always make tea"
+          ],
           "explanationAz": "«I always make tea in the morning.» — adətən olan hərəkət üçün «make»!"
         }
       ]
@@ -438,11 +732,14 @@
         {
           "id": "u9-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_meet", "lex_met"],
+          "lexemeIds": [
+            "lex_meet",
+            "lex_met"
+          ],
           "wordEn": "meet → met",
           "audioText": "meet, met",
           "icon": "users",
-          "phoneticHintAz": "«mi:t» (uzun «i:» — görüşmək) → «met» (qısa «e» — görüşdü)",
+          "phoneticHintAz": "«mi:t» (uzun «i:») → «met» (qısa «e»)",
           "promptAz": "«meet» və «met» sözləri nə deməkdir?",
           "options": [
             "görüşmək — görüşdü",
@@ -456,11 +753,14 @@
         {
           "id": "u9-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_leave", "lex_left_past"],
+          "lexemeIds": [
+            "lex_leave",
+            "lex_left_past"
+          ],
           "wordEn": "leave → left",
           "audioText": "leave, left",
           "icon": "door",
-          "phoneticHintAz": "«li:v» (uzun «i:» — çıxmaq) → «left» (çıxdı / yola düşdü)",
+          "phoneticHintAz": "«li:v» (uzun «i:») → «left» (qısa «e»)",
           "promptAz": "«leave» və «left» felləri nə deməkdir?",
           "options": [
             "çıxmaq / tərk etmək — çıxdı / yola düşdü",
@@ -474,11 +774,14 @@
         {
           "id": "u9-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_find", "lex_found"],
+          "lexemeIds": [
+            "lex_find",
+            "lex_found"
+          ],
           "wordEn": "find → found",
           "audioText": "find, found",
           "icon": "compass",
-          "phoneticHintAz": "«faynd» (tapmaq) → «faund» (tapdı)",
+          "phoneticHintAz": "«faynd» («i» = «ay») → «faund»",
           "promptAz": "«find» və «found» hansı mənaları verir?",
           "options": [
             "tapmaq — tapdı",
@@ -492,11 +795,14 @@
         {
           "id": "u9-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_lose", "lex_lost"],
+          "lexemeIds": [
+            "lex_lose",
+            "lex_lost"
+          ],
           "wordEn": "lose → lost",
           "audioText": "lose, lost",
           "icon": "alert",
-          "phoneticHintAz": "«lu:z» (itirmək) → «lost» (itirdi)",
+          "phoneticHintAz": "«lu:z» (uzun «u:» və «z») → «lost»",
           "promptAz": "«lose» və «lost» nə deməkdir?",
           "options": [
             "itirmək — itirdi",
@@ -510,26 +816,46 @@
         {
           "id": "u9-l3-e05",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_train", "lex_left_past", "lex_early", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_train",
+            "lex_left_past",
+            "lex_early",
+            "lex_yesterday"
+          ],
           "promptAz": "Düzgün keçmiş formanı seçin: «Qatar dünən tez yola düşdü.»",
           "translationAz": "Qatar dünən tez yola düşdü.",
           "sentenceBefore": "The train",
           "sentenceAfter": "early yesterday.",
           "audioText": "The train left early yesterday.",
-          "options": ["left", "leaved", "leave"],
+          "options": [
+            "left",
+            "leaved",
+            "leave"
+          ],
           "correctAnswer": "left",
           "explanationAz": "«leave» felinin keçmişi «left»dir («leaved» OLMAZ!)."
         },
         {
           "id": "u9-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_didnt", "lex_lose", "lex_my", "lex_key"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_didnt",
+            "lex_lose",
+            "lex_my",
+            "lex_key"
+          ],
           "promptAz": "İnkar tələsi! «Mən açarımı itirmədim.»",
           "translationAz": "Mən açarımı itirmədim.",
           "sentenceBefore": "I didn't",
           "sentenceAfter": "my key.",
           "audioText": "I didn't lose my key.",
-          "options": ["lose", "lost", "losed"],
+          "options": [
+            "lose",
+            "lost",
+            "losed"
+          ],
           "correctAnswer": "lose",
           "explanationAz": "«didn't» gəldiyi üçün fel sadə formada qalır: «didn't lose»!"
         },
@@ -537,58 +863,169 @@
           "id": "u9-l3-e07",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_met", "lex_my", "lex_friend", "lex_last", "lex_week"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_met",
+            "lex_my",
+            "lex_friend",
+            "lex_last",
+            "lex_week"
+          ],
           "prompt": "Mən keçən həftə dostumla görüşdüm.",
           "audioText": "I met my friend last week.",
           "correctSentence": "I met my friend last week",
-          "tiles": ["I", "met", "my", "friend", "last", "week", "meet", "next"],
-          "explanationAz": "«meet» + şəxs («with» olmadan!): «I met my friend last week.»"
+          "tiles": [
+            "I",
+            "met",
+            "my",
+            "friend",
+            "last",
+            "week",
+            "meet",
+            "next"
+          ],
+          "explanationAz": "«meet» + şəxs («with» olmadan!): «I met my friend last week.»",
+          "acceptedAnswers": [
+            "Last week I met my friend"
+          ]
         },
         {
           "id": "u9-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_found", "lex_her", "lex_key", "lex_on", "lex_the", "lex_table"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_found",
+            "lex_her",
+            "lex_key",
+            "lex_on",
+            "lex_the",
+            "lex_table"
+          ],
           "prompt": "O, açarını masanın üstündə tapdı.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She found her key on the table.",
           "correctSentence": "She found her key on the table",
-          "tiles": ["She", "found", "her", "key", "on", "the", "table", "find", "lost"],
+          "tiles": [
+            "She",
+            "found",
+            "her",
+            "key",
+            "on",
+            "the",
+            "table",
+            "find",
+            "lost"
+          ],
           "explanationAz": "«find» -> «found»: «She found her key on the table.»"
         },
         {
           "id": "u9-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_leave", "lex_home", "lex_at", "lex_eight", "lex_oclock"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_leave",
+            "lex_home",
+            "lex_at",
+            "lex_eight",
+            "lex_oclock"
+          ],
           "prompt": "Biz saat səkkizdə evdən çıxırıq.",
           "audioText": "We leave home at eight o'clock.",
           "correctSentence": "We leave home at eight o'clock",
-          "tiles": ["We", "leave", "home", "at", "eight", "o'clock", "left", "live"],
-          "explanationAz": "«leave» («li:v» — çıxmaq) ilə «live» («liv» — yaşamaq) fərqinə diqqət edin!"
+          "tiles": [
+            "We",
+            "leave",
+            "home",
+            "at",
+            "eight",
+            "o'clock",
+            "left",
+            "live"
+          ],
+          "explanationAz": "«leave» («li:v» — çıxmaq) ilə «live» («liv» — yaşamaq) fərqinə diqqət edin!",
+          "acceptedAnswers": [
+            "We leave home at eight",
+            "At eight o'clock we leave home",
+            "At eight we leave home"
+          ]
         },
         {
           "id": "u9-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_lost", "lex_his", "lex_bag", "lex_two", "lex_day", "lex_ago"],
+          "lexemeIds": [
+            "lex_lost",
+            "lex_his",
+            "lex_bag",
+            "lex_two",
+            "lex_day",
+            "lex_ago"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Kamran lost his bag two days ago.",
           "meaningAz": "Kamran iki gün əvvəl çantasını itirdi.",
           "correctSentence": "Kamran lost his bag two days ago",
-          "tiles": ["Kamran", "lost", "his", "bag", "two", "days", "ago", "lose", "found"],
+          "tiles": [
+            "Kamran",
+            "lost",
+            "his",
+            "bag",
+            "two",
+            "days",
+            "ago",
+            "lose",
+            "found"
+          ],
           "explanationAz": "«Kamran lost his bag two days ago.» — «lose» -> «lost»!"
         },
         {
           "id": "u9-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_met", "lex_left_past", "lex_found", "lex_lost", "lex_meet"],
+          "lexemeIds": [
+            "lex_met",
+            "lex_left_past",
+            "lex_found",
+            "lex_lost",
+            "lex_meet"
+          ],
           "promptAz": "Qaydasız felləri uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "görüşdü (meet)", "en": "met", "audioText": "met", "lexemeId": "lex_met" },
-            { "id": "p2", "az": "çıxdı / tərk etdi (leave)", "en": "left", "audioText": "left", "lexemeId": "lex_left_past" },
-            { "id": "p3", "az": "tapdı (find)", "en": "found", "audioText": "found", "lexemeId": "lex_found" },
-            { "id": "p4", "az": "itirdi (lose)", "en": "lost", "audioText": "lost", "lexemeId": "lex_lost" },
-            { "id": "p5", "az": "görüşmək", "en": "meet", "audioText": "meet", "lexemeId": "lex_meet" }
+            {
+              "id": "p1",
+              "az": "görüşdü (meet)",
+              "en": "met",
+              "audioText": "met",
+              "lexemeId": "lex_met"
+            },
+            {
+              "id": "p2",
+              "az": "çıxdı / tərk etdi (leave)",
+              "en": "left",
+              "audioText": "left",
+              "lexemeId": "lex_left_past"
+            },
+            {
+              "id": "p3",
+              "az": "tapdı (find)",
+              "en": "found",
+              "audioText": "found",
+              "lexemeId": "lex_found"
+            },
+            {
+              "id": "p4",
+              "az": "itirdi (lose)",
+              "en": "lost",
+              "audioText": "lost",
+              "lexemeId": "lex_lost"
+            },
+            {
+              "id": "p5",
+              "az": "görüşmək",
+              "en": "meet",
+              "audioText": "meet",
+              "lexemeId": "lex_meet"
+            }
           ],
           "explanationAz": "Bu 4 qaydasız cütlüyü də əla öyrəndiniz!"
         },
@@ -596,7 +1033,13 @@
           "id": "u9-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_cant", "lex_find", "lex_my", "lex_phone"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_cant",
+            "lex_find",
+            "lex_my",
+            "lex_phone"
+          ],
           "prompt": "Mən telefonumu tapa bilmirəm.",
           "audioText": "I can't find my phone.",
           "correctAnswer": "I can't find my phone",
@@ -617,11 +1060,14 @@
         {
           "id": "u9-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_story", "lex_trip"],
+          "lexemeIds": [
+            "lex_story",
+            "lex_trip"
+          ],
           "wordEn": "story / trip",
           "audioText": "a good story, a trip to London",
           "icon": "book",
-          "phoneticHintAz": "«STO-ri» (hekayə) | «trip» (səfər — qısa «i» ilə)",
+          "phoneticHintAz": "«STO-ri» (cəmi: «stories») | «trip» (qısa «i» ilə)",
           "promptAz": "«story» və «trip» sözlərinin mənası nədir?",
           "options": [
             "hekayə və səfər",
@@ -635,24 +1081,34 @@
         {
           "id": "u9-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_weekend"],
+          "lexemeIds": [
+            "lex_weekend"
+          ],
           "wordEn": "last weekend",
           "audioText": "last weekend",
           "icon": "calendar",
-          "phoneticHintAz": "«Wİ:K-end» — həftəsonu («at the weekend» / «on the weekend»)",
+          "phoneticHintAz": "«Wİ:K-end» — «w» dodaqları irəli yumrulayaraq deyilir («v» deyil)",
           "promptAz": "«What did you do last weekend?» sualında «weekend» nə deməkdir?",
-          "options": ["həftəsonu", "iş günü", "səhər", "gələn ay"],
+          "options": [
+            "həftəsonu",
+            "iş günü",
+            "səhər",
+            "gələn ay"
+          ],
           "correctAnswer": "həftəsonu",
           "explanationAz": "«weekend» (week + end) — «həftəsonu» deməkdir."
         },
         {
           "id": "u9-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_together", "lex_alone"],
+          "lexemeIds": [
+            "lex_together",
+            "lex_alone"
+          ],
           "wordEn": "together / alone",
           "audioText": "together, alone",
           "icon": "users",
-          "phoneticHintAz": "«tu-QE-thır» (birlikdə — «th» cingiltili) | «a-LOUN» (təkbaşına)",
+          "phoneticHintAz": "«tı-QE-thır» — «th» dilin ucu dişlərin arasında cingiltili | «a-LOUN»",
           "promptAz": "«together» və «alone» zərfləri nə deməkdir?",
           "options": [
             "birlikdə və tək (təkbaşına)",
@@ -666,11 +1122,13 @@
         {
           "id": "u9-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_everything"],
+          "lexemeIds": [
+            "lex_everything"
+          ],
           "wordEn": "everything",
           "audioText": "Everything was very good.",
           "icon": "sparkles",
-          "phoneticHintAz": "«EV-ri-thinq» — həmişə tək xəbərlə («Everything is / was...») işlənir",
+          "phoneticHintAz": "«EV-ri-thinq» — ortadakı «e» oxunmur, «th» dişlər arasında kar; həmişə tək xəbərlə işlənir",
           "promptAz": "«Everything was very good» cümləsi nə deməkdir?",
           "options": [
             "Hər şey çox yaxşı idi",
@@ -684,11 +1142,13 @@
         {
           "id": "u9-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_nothing"],
+          "lexemeIds": [
+            "lex_nothing"
+          ],
           "wordEn": "nothing",
           "audioText": "I bought nothing yesterday.",
           "icon": "close",
-          "phoneticHintAz": "«NA-thinq» — DİQQƏT: «not / didn't» ilə birlikdə İŞLƏNMİR!",
+          "phoneticHintAz": "«NA-thinq» — «o» qısa «a» kimi, «th» dişlər arasında kar; «not / didn't» ilə İŞLƏNMİR!",
           "promptAz": "«I bought nothing yesterday» cümləsi nə deməkdir?",
           "options": [
             "Mən dünən heç nə almadım",
@@ -702,26 +1162,46 @@
         {
           "id": "u9-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_what", "lex_did", "lex_you", "lex_do", "lex_last", "lex_weekend"],
+          "lexemeIds": [
+            "lex_what",
+            "lex_did",
+            "lex_you",
+            "lex_do",
+            "lex_last",
+            "lex_weekend"
+          ],
           "promptAz": "Keçmiş sual tələsi! «Keçən həftəsonu nə etdin?»",
           "translationAz": "Keçən həftəsonu nə etdin?",
           "sentenceBefore": "What did you",
           "sentenceAfter": "last weekend?",
           "audioText": "What did you do last weekend?",
-          "options": ["do", "did", "done"],
+          "options": [
+            "do",
+            "did",
+            "done"
+          ],
           "correctAnswer": "do",
           "explanationAz": "«What did you + sadə fel?» -> «What did you do last weekend?»"
         },
         {
           "id": "u9-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_bought", "lex_nothing", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_bought",
+            "lex_nothing",
+            "lex_yesterday"
+          ],
           "promptAz": "«nothing» qaydasını yoxlayaq! «Mən dünən heç nə almadım.»",
           "translationAz": "Mən dünən heç nə almadım.",
           "sentenceBefore": "I",
           "sentenceAfter": "nothing yesterday.",
           "audioText": "I bought nothing yesterday.",
-          "options": ["bought", "didn't buy", "didn't bought"],
+          "options": [
+            "bought",
+            "didn't buy",
+            "didn't bought"
+          ],
           "correctAnswer": "bought",
           "explanationAz": "İngiliscədə iki inkar yan-yana gəlməz! «nothing» varsa, təsdiq «bought» işlənir: «I bought nothing yesterday.»"
         },
@@ -729,47 +1209,127 @@
           "id": "u9-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_where", "lex_did", "lex_you", "lex_meet"],
+          "lexemeIds": [
+            "lex_where",
+            "lex_did",
+            "lex_you",
+            "lex_meet"
+          ],
           "prompt": "Siz harada görüşdünüz?",
           "audioText": "Where did you meet?",
           "correctSentence": "Where did you meet",
-          "tiles": ["Where", "did", "you", "meet", "met", "were"],
+          "tiles": [
+            "Where",
+            "did",
+            "you",
+            "meet",
+            "met",
+            "were"
+          ],
           "explanationAz": "«Where + did + mübtəda + sadə fel» -> «Where did you meet?»"
         },
         {
           "id": "u9-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_went", "lex_to", "lex_the", "lex_shop", "lex_alone"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_went",
+            "lex_to",
+            "lex_the",
+            "lex_shop",
+            "lex_alone"
+          ],
           "prompt": "O, mağazaya tək getdi.",
           "contextHintAz": "Nigar haqqında (qadın)",
           "audioText": "She went to the shop alone.",
           "correctSentence": "She went to the shop alone",
-          "tiles": ["She", "went", "to", "the", "shop", "alone", "together", "go"],
+          "tiles": [
+            "She",
+            "went",
+            "to",
+            "the",
+            "shop",
+            "alone",
+            "together",
+            "go"
+          ],
           "explanationAz": "«alone» (təkbaşına) zərfi adətən cümlənin sonunda gəlir: «She went to the shop alone.»"
         },
         {
           "id": "u9-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_everything", "lex_was", "lex_good", "lex_on", "lex_our", "lex_trip"],
+          "lexemeIds": [
+            "lex_everything",
+            "lex_was",
+            "lex_good",
+            "lex_on",
+            "lex_our",
+            "lex_trip"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Everything was good on our trip.",
           "meaningAz": "Səfərimizdə hər şey yaxşı idi.",
           "correctSentence": "Everything was good on our trip",
-          "tiles": ["Everything", "was", "good", "on", "our", "trip", "Nothing", "were"],
+          "tiles": [
+            "Everything",
+            "was",
+            "good",
+            "on",
+            "our",
+            "trip",
+            "Nothing",
+            "were"
+          ],
           "explanationAz": "«Everything was good on our trip.» — «everything» təkdə «was» ilə işlənir!"
         },
         {
           "id": "u9-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_story", "lex_trip", "lex_weekend", "lex_together", "lex_nothing"],
+          "lexemeIds": [
+            "lex_story",
+            "lex_trip",
+            "lex_weekend",
+            "lex_together",
+            "lex_nothing"
+          ],
           "promptAz": "Hekayə və səfər sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "hekayə / əhvalat", "en": "story", "audioText": "story", "lexemeId": "lex_story" },
-            { "id": "p2", "az": "səfər / gəzinti", "en": "trip", "audioText": "trip", "lexemeId": "lex_trip" },
-            { "id": "p3", "az": "həftəsonu", "en": "weekend", "audioText": "weekend", "lexemeId": "lex_weekend" },
-            { "id": "p4", "az": "birlikdə", "en": "together", "audioText": "together", "lexemeId": "lex_together" },
-            { "id": "p5", "az": "heç nə", "en": "nothing", "audioText": "nothing", "lexemeId": "lex_nothing" }
+            {
+              "id": "p1",
+              "az": "hekayə / əhvalat",
+              "en": "story",
+              "audioText": "story",
+              "lexemeId": "lex_story"
+            },
+            {
+              "id": "p2",
+              "az": "səfər / gəzinti",
+              "en": "trip",
+              "audioText": "trip",
+              "lexemeId": "lex_trip"
+            },
+            {
+              "id": "p3",
+              "az": "həftəsonu",
+              "en": "weekend",
+              "audioText": "weekend",
+              "lexemeId": "lex_weekend"
+            },
+            {
+              "id": "p4",
+              "az": "birlikdə",
+              "en": "together",
+              "audioText": "together",
+              "lexemeId": "lex_together"
+            },
+            {
+              "id": "p5",
+              "az": "heç nə",
+              "en": "nothing",
+              "audioText": "nothing",
+              "lexemeId": "lex_nothing"
+            }
           ],
           "explanationAz": "Hekayə danışmaq üçün bütün açar sözləri öyrəndiniz!"
         },
@@ -777,7 +1337,13 @@
           "id": "u9-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_your", "lex_story", "lex_was", "lex_very", "lex_good"],
+          "lexemeIds": [
+            "lex_your",
+            "lex_story",
+            "lex_was",
+            "lex_very",
+            "lex_good"
+          ],
           "prompt": "Sənin hekayən çox yaxşı idi.",
           "audioText": "Your story was very good.",
           "correctAnswer": "Your story was very good",
@@ -798,26 +1364,48 @@
         {
           "id": "u9-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_when", "lex_did", "lex_they", "lex_arrive", "lex_in", "lex_baku"],
+          "lexemeIds": [
+            "lex_when",
+            "lex_did",
+            "lex_they",
+            "lex_arrive",
+            "lex_in",
+            "lex_baku"
+          ],
           "promptAz": "Keçmiş sual: «Onlar Bakıya nə vaxt çatdılar?»",
           "translationAz": "Onlar Bakıya nə vaxt çatdılar?",
           "sentenceBefore": "When did they",
           "sentenceAfter": "in Baku?",
           "audioText": "When did they arrive in Baku?",
-          "options": ["arrive", "arrived", "arriveed"],
+          "options": [
+            "arrive",
+            "arrived",
+            "arriveed"
+          ],
           "correctAnswer": "arrive",
           "explanationAz": "«When did they + sadə fel?» -> «When did they arrive in Baku?»"
         },
         {
           "id": "u9-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_stay", "lex_here", "lex_one", "lex_week", "lex_ago"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_stay",
+            "lex_here",
+            "lex_one",
+            "lex_week",
+            "lex_ago"
+          ],
           "promptAz": "Zaman ifadəsini tamamlayın: «Biz bir həftə əvvəl burada qaldıq.»",
           "translationAz": "Biz bir həftə əvvəl burada qaldıq.",
           "sentenceBefore": "We stayed here one week",
           "sentenceAfter": ".",
           "audioText": "We stayed here one week ago.",
-          "options": ["ago", "before", "last"],
+          "options": [
+            "ago",
+            "before",
+            "last"
+          ],
           "correctAnswer": "ago",
           "explanationAz": "Say + vaxt vahidindən sonra «ago» gəlir: «one week ago»!"
         },
@@ -825,47 +1413,141 @@
           "id": "u9-l5-e03",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_work", "lex_together", "lex_last", "lex_weekend"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_work",
+            "lex_together",
+            "lex_last",
+            "lex_weekend"
+          ],
           "prompt": "Biz keçən həftəsonu birlikdə işlədik.",
           "audioText": "We worked together last weekend.",
           "correctSentence": "We worked together last weekend",
-          "tiles": ["We", "worked", "together", "last", "weekend", "alone", "next"],
-          "explanationAz": "«We worked together last weekend.» — «worked» /t/ kimi tələffüz olunur!"
+          "tiles": [
+            "We",
+            "worked",
+            "together",
+            "last",
+            "weekend",
+            "alone",
+            "next"
+          ],
+          "explanationAz": "«We worked together last weekend.» — «worked» /t/ kimi tələffüz olunur!",
+          "acceptedAnswers": [
+            "Last weekend we worked together"
+          ]
         },
         {
           "id": "u9-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_made", "lex_tea", "lex_and", "lex_bread", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_made",
+            "lex_tea",
+            "lex_and",
+            "lex_bread",
+            "lex_yesterday"
+          ],
           "prompt": "O, dünən çay və çörək hazırladı.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She made tea and bread yesterday.",
           "correctSentence": "She made tea and bread yesterday",
-          "tiles": ["She", "made", "tea", "and", "bread", "yesterday", "make", "coffee"],
-          "explanationAz": "«make» -> «made»: «She made tea and bread yesterday.»"
+          "tiles": [
+            "She",
+            "made",
+            "tea",
+            "and",
+            "bread",
+            "yesterday",
+            "make",
+            "coffee"
+          ],
+          "explanationAz": "«make» -> «made»: «She made tea and bread yesterday.»",
+          "acceptedAnswers": [
+            "Yesterday she made tea and bread",
+            "She made bread and tea yesterday",
+            "Yesterday she made bread and tea"
+          ]
         },
         {
           "id": "u9-l5-e05",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_she", "lex_clean", "lex_her", "lex_room", "lex_and", "lex_went", "lex_to", "lex_school"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_clean",
+            "lex_her",
+            "lex_room",
+            "lex_and",
+            "lex_went",
+            "lex_to",
+            "lex_school"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "She cleaned her room and went to school.",
           "meaningAz": "O (qadın) otağını təmizlədi və məktəbə getdi.",
           "correctSentence": "She cleaned her room and went to school",
-          "tiles": ["She", "cleaned", "her", "room", "and", "went", "to", "school", "clean", "go"],
+          "tiles": [
+            "She",
+            "cleaned",
+            "her",
+            "room",
+            "and",
+            "went",
+            "to",
+            "school",
+            "clean",
+            "go"
+          ],
           "explanationAz": "«She cleaned her room and went to school.» — qaydalı «cleaned» və qaydasız «went» birlikdə!"
         },
         {
           "id": "u9-l5-e06",
           "type": "match_pairs",
-          "lexemeIds": ["lex_early", "lex_late", "lex_alone", "lex_everything", "lex_found"],
+          "lexemeIds": [
+            "lex_early",
+            "lex_late",
+            "lex_alone",
+            "lex_everything",
+            "lex_found"
+          ],
           "promptAz": "9-cu Bölmənin açar sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "erkən / tez", "en": "early", "audioText": "early", "lexemeId": "lex_early" },
-            { "id": "p2", "az": "gec", "en": "late", "audioText": "late", "lexemeId": "lex_late" },
-            { "id": "p3", "az": "təkbaşına", "en": "alone", "audioText": "alone", "lexemeId": "lex_alone" },
-            { "id": "p4", "az": "hər şey", "en": "everything", "audioText": "everything", "lexemeId": "lex_everything" },
-            { "id": "p5", "az": "tapdı (find)", "en": "found", "audioText": "found", "lexemeId": "lex_found" }
+            {
+              "id": "p1",
+              "az": "erkən / tez",
+              "en": "early",
+              "audioText": "early",
+              "lexemeId": "lex_early"
+            },
+            {
+              "id": "p2",
+              "az": "gec",
+              "en": "late",
+              "audioText": "late",
+              "lexemeId": "lex_late"
+            },
+            {
+              "id": "p3",
+              "az": "təkbaşına",
+              "en": "alone",
+              "audioText": "alone",
+              "lexemeId": "lex_alone"
+            },
+            {
+              "id": "p4",
+              "az": "hər şey",
+              "en": "everything",
+              "audioText": "everything",
+              "lexemeId": "lex_everything"
+            },
+            {
+              "id": "p5",
+              "az": "tapdı (find)",
+              "en": "found",
+              "audioText": "found",
+              "lexemeId": "lex_found"
+            }
           ],
           "explanationAz": "Möhtəşəm! Bütün sözləri dəqiq uyğunlaşdırdınız."
         },
@@ -873,23 +1555,55 @@
           "id": "u9-l5-e07",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_they", "lex_met", "lex_at", "lex_the", "lex_cafe", "lex_and", "lex_bought", "lex_tea"],
+          "lexemeIds": [
+            "lex_they",
+            "lex_met",
+            "lex_at",
+            "lex_the",
+            "lex_cafe",
+            "lex_and",
+            "lex_bought",
+            "lex_tea"
+          ],
           "prompt": "They met at the cafe and bought tea.",
           "audioText": "They met at the cafe and bought tea.",
           "correctSentence": "Onlar kafedə görüşdülər və çay aldılar",
-          "tiles": ["Onlar", "kafedə", "görüşdülər", "və", "çay", "aldılar", "evdə", "verdilər"],
-          "explanationAz": "«They met at the cafe and bought tea» — «Onlar kafedə görüşdülər və çay aldılar»."
+          "tiles": [
+            "Onlar",
+            "kafedə",
+            "görüşdülər",
+            "və",
+            "çay",
+            "aldılar",
+            "evdə",
+            "verdilər"
+          ],
+          "explanationAz": "«They met at the cafe and bought tea» — «Onlar kafedə görüşdülər və çay aldılar».",
+          "acceptedAnswers": [
+            "Kafedə görüşdülər və çay aldılar",
+            "Kafedə onlar görüşdülər və çay aldılar"
+          ]
         },
         {
           "id": "u9-l5-e08",
           "type": "fill_blank",
-          "lexemeIds": ["lex_what", "lex_did", "lex_you", "lex_lose", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_what",
+            "lex_did",
+            "lex_you",
+            "lex_lose",
+            "lex_yesterday"
+          ],
           "promptAz": "Keçmiş sual: «Dünən nə itirdin?»",
           "translationAz": "Dünən nə itirdin?",
           "sentenceBefore": "What did you",
           "sentenceAfter": "yesterday?",
           "audioText": "What did you lose yesterday?",
-          "options": ["lose", "lost", "losed"],
+          "options": [
+            "lose",
+            "lost",
+            "losed"
+          ],
           "correctAnswer": "lose",
           "explanationAz": "«What did you + sadə fel?» -> «What did you lose yesterday?»"
         },
@@ -897,14 +1611,38 @@
           "id": "u9-l5-e09",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_our", "lex_trip", "lex_start", "lex_early", "lex_and", "lex_finish", "lex_late"],
+          "lexemeIds": [
+            "lex_our",
+            "lex_trip",
+            "lex_start",
+            "lex_early",
+            "lex_and",
+            "lex_finish",
+            "lex_late"
+          ],
           "prompt": "Our trip started early and finished late.",
           "audioText": "Our trip started early and finished late.",
           "correctAnswer": "Səfərimiz tez başladı və gec bitdi",
           "acceptedAnswers": [
             "Bizim səfərimiz tez başladı və gec bitdi",
             "Səfərimiz erkən başladı və gec bitdi",
-            "Bizim səfərimiz erkən başladı və gec bitdi"
+            "Bizim səfərimiz erkən başladı və gec bitdi",
+            "Gəzintimiz tez başladı və gec bitdi",
+            "Bizim gəzintimiz tez başladı və gec bitdi",
+            "Gəzintimiz erkən başladı və gec bitdi",
+            "Bizim gəzintimiz erkən başladı və gec bitdi",
+            "Səfərimiz tez başladı və gec qurtardı",
+            "Bizim səfərimiz tez başladı və gec qurtardı",
+            "Səfərimiz erkən başladı və gec qurtardı",
+            "Bizim səfərimiz erkən başladı və gec qurtardı",
+            "Gəzintimiz tez başladı və gec qurtardı",
+            "Bizim gəzintimiz tez başladı və gec qurtardı",
+            "Gəzintimiz erkən başladı və gec qurtardı",
+            "Bizim gəzintimiz erkən başladı və gec qurtardı",
+            "Səfərimiz tez başladı və gec başa çatdı",
+            "Bizim səfərimiz tez başladı və gec başa çatdı",
+            "Səfərimiz erkən başladı və gec başa çatdı",
+            "Bizim səfərimiz erkən başladı və gec başa çatdı"
           ],
           "explanationAz": "«Our trip started early and finished late» — «Səfərimiz tez/erkən başladı və gec bitdi»."
         },
@@ -912,34 +1650,68 @@
           "id": "u9-l5-e10",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_bought", "lex_nothing", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_bought",
+            "lex_nothing",
+            "lex_yesterday"
+          ],
           "prompt": "Mən dünən heç nə almadım.",
           "audioText": "I bought nothing yesterday.",
           "correctAnswer": "I bought nothing yesterday",
-          "acceptedAnswers": ["Yesterday I bought nothing"],
+          "acceptedAnswers": [
+            "Yesterday I bought nothing",
+            "I didn't buy anything yesterday",
+            "Yesterday I didn't buy anything"
+          ],
           "explanationAz": "«nothing» olan cümlədə «didn't» işlənmir: «I bought nothing yesterday.»"
         },
         {
           "id": "u9-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_left_past", "lex_home", "lex_two", "lex_day", "lex_ago"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_left_past",
+            "lex_home",
+            "lex_two",
+            "lex_day",
+            "lex_ago"
+          ],
           "prompt": "O, iki gün əvvəl evdən çıxdı.",
           "contextHintAz": "Murad haqqında (kişi)",
           "audioText": "He left home two days ago.",
           "correctAnswer": "He left home two days ago",
-          "acceptedAnswers": ["Two days ago he left home"],
+          "acceptedAnswers": [
+            "Two days ago he left home",
+            "He left the house two days ago",
+            "Two days ago he left the house",
+            "He left his house two days ago",
+            "Two days ago he left his house"
+          ],
           "explanationAz": "«He left home two days ago.» — «ago» vaxt ifadəsinin sonunda!"
         },
         {
           "id": "u9-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_when", "lex_did", "lex_you", "lex_leave", "lex_work", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_when",
+            "lex_did",
+            "lex_you",
+            "lex_leave",
+            "lex_work",
+            "lex_yesterday"
+          ],
           "prompt": "Dünən işdən nə vaxt çıxdın?",
           "audioText": "When did you leave work yesterday?",
           "correctAnswer": "When did you leave work yesterday",
-          "explanationAz": "Əla! 9-cu Bölməni uğurla başa vurdunuz — indi 10-cu Bölmədə müqayisə və alış-verişə keçək!"
+          "explanationAz": "Əla! 9-cu Bölməni uğurla başa vurdunuz — indi 10-cu Bölmədə müqayisə və alış-verişə keçək!",
+          "acceptedAnswers": [
+            "What time did you leave work yesterday",
+            "Yesterday when did you leave work",
+            "Yesterday what time did you leave work"
+          ]
         }
       ]
     }

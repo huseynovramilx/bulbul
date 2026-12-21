@@ -12,7 +12,7 @@
     "sections": [
       {
         "headingAz": "1. Müqayisə Dərəcəsi: «-er / more ... than» («from» YOX!)",
-        "explanationAz": "Azərbaycancada «qatardan daha sürətli» deyəndə «-dan/-dən» işlənir, amma müqayisədə ingiliscə «from» DEYİL, həmişə «than» işlənir! Qısa (1 hecalı və «-y» ilə bitən) sifətlər «-er» («faster, heavier»), uzun sifətlər isə önündə «more» («more expensive, more comfortable») alır:",
+        "explanationAz": "Azərbaycancada «qatardan daha sürətli» deyəndə «-dan/-dən» işlənir, amma müqayisədə ingiliscə «from» DEYİL, həmişə «than» işlənir! Qısa (1 hecalı və «-y» ilə bitən) sifətlər «-er» («faster, heavier»), uzun sifətlər isə önündə «more» («more expensive, more comfortable») alır: Tək sait + tək samitlə bitən qısa sifətlərdə son samit qoşalaşır: «big → bigger», «hot → hotter».",
         "contrastPairs": [
           {
             "az": "Qatar avtobusdan daha sürətlidir.",
@@ -22,7 +22,7 @@
             "noteAz": "Müqayisədə «-dan/-dən» = «than»! («fast» -> «faster», «slow» -> «slower», «heavy» -> «heavier»)"
           },
           {
-            "az": "Bu palto o köynəkdən daha bahalıdır. / Bu stul daha rahatdır.",
+            "az": "Bu palto o köynəkdən daha bahalıdır. / O daha rahatdır.",
             "en": "This coat is more expensive than that shirt. / It is more comfortable.",
             "audioText": "This coat is more expensive than that shirt. It is more comfortable.",
             "wrongEn": "This coat is expensiver than that shirt.",
@@ -87,11 +87,14 @@
         {
           "id": "u10-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_shirt", "lex_coat"],
+          "lexemeIds": [
+            "lex_shirt",
+            "lex_coat"
+          ],
           "wordEn": "shirt / coat",
           "audioText": "a white shirt, a black coat",
           "icon": "shirt",
-          "phoneticHintAz": "«şö:rt» (köynək) | «kout» (palto — «oa» = «ou»)",
+          "phoneticHintAz": "«şö:rt» («sh» = «ş») | «kout» («oa» = «ou»)",
           "promptAz": "«shirt» və «coat» hansı geyimlərdir?",
           "options": [
             "köynək və palto",
@@ -105,24 +108,34 @@
         {
           "id": "u10-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_jacket"],
+          "lexemeIds": [
+            "lex_jacket"
+          ],
           "wordEn": "jacket",
           "audioText": "a blue jacket",
           "icon": "shirt",
-          "phoneticHintAz": "«CƏ-kit» — «j» səsi «c», ilk sait bizim «ə» səsimizdir!",
+          "phoneticHintAz": "«CƏ-kit» — «j» = «c», ilk sait bizim «ə» səsimizdir!",
           "promptAz": "«jacket» nə deməkdir?",
-          "options": ["gödəkçə / pencək", "palto", "ayaqqabı", "köynək"],
+          "options": [
+            "gödəkçə / pencək",
+            "palto",
+            "ayaqqabı",
+            "köynək"
+          ],
           "correctAnswer": "gödəkçə / pencək",
           "explanationAz": "«jacket» — «gödəkçə / pencək» deməkdir."
         },
         {
           "id": "u10-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_dress", "lex_shoes"],
+          "lexemeIds": [
+            "lex_dress",
+            "lex_shoes"
+          ],
           "wordEn": "dress / shoes",
           "audioText": "a red dress, black shoes",
           "icon": "footprints",
-          "phoneticHintAz": "«dres» (don) | «şu:z» (ayaqqabı — həmişə cəmdə «are» ilə işlənir!)",
+          "phoneticHintAz": "«dres» (qısa «e») | «şu:z» (həmişə cəmdə «are» ilə işlənir!)",
           "promptAz": "«dress» və «shoes» sözlərinin mənası nədir?",
           "options": [
             "don (paltar) və ayaqqabı",
@@ -136,11 +149,14 @@
         {
           "id": "u10-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_pair", "lex_wear"],
+          "lexemeIds": [
+            "lex_pair",
+            "lex_wear"
+          ],
           "wordEn": "a pair of / wear",
           "audioText": "a pair of shoes, wear a coat",
           "icon": "layers",
-          "phoneticHintAz": "«per» (cüt) | «wer» (geyinmək — «where» ilə eyni oxunur!)",
+          "phoneticHintAz": "«per» | «wer» — «w» dodaqları irəli yumrulayaraq («where» ilə eyni!)",
           "promptAz": "«pair» və «wear» nə deməkdir?",
           "options": [
             "cüt və geyinmək",
@@ -154,39 +170,67 @@
         {
           "id": "u10-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_color"],
+          "lexemeIds": [
+            "lex_color"
+          ],
           "wordEn": "color",
           "audioText": "What color is it?",
           "icon": "sparkles",
           "phoneticHintAz": "«KA-lır» — Britaniya yazılışında «colour» kimi də yazılır",
           "promptAz": "«color» sözünün tərcüməsi nədir?",
-          "options": ["rəng", "ölçü", "qiymət", "cüt"],
+          "options": [
+            "rəng",
+            "ölçü",
+            "qiymət",
+            "cüt"
+          ],
           "correctAnswer": "rəng",
           "explanationAz": "«color» — «rəng» deməkdir («What color is this jacket?»)."
         },
         {
           "id": "u10-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_these", "lex_black", "lex_shoes", "lex_are", "lex_new"],
+          "lexemeIds": [
+            "lex_these",
+            "lex_black",
+            "lex_shoes",
+            "lex_are",
+            "lex_new"
+          ],
           "promptAz": "«shoes» tələsinə düşməyin! «Bu qara ayaqqabılar yenidir.»",
           "translationAz": "Bu qara ayaqqabılar yenidir.",
           "sentenceBefore": "These black shoes",
           "sentenceAfter": "new.",
           "audioText": "These black shoes are new.",
-          "options": ["are", "is", "has"],
+          "options": [
+            "are",
+            "is",
+            "has"
+          ],
           "correctAnswer": "are",
           "explanationAz": "«shoes» (ayaqqabı) ingiliscədə cəm isimdir, ona görə «are» işlənir: «These black shoes are new.»"
         },
         {
           "id": "u10-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_wear", "lex_a", "lex_coat", "lex_in", "lex_winter"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_wear",
+            "lex_a",
+            "lex_coat",
+            "lex_in",
+            "lex_winter"
+          ],
           "promptAz": "Düzgün feli seçin: «Mən qışda palto geyinirəm.»",
           "translationAz": "Mən qışda palto geyinirəm.",
           "sentenceBefore": "I",
           "sentenceAfter": "a coat in winter.",
           "audioText": "I wear a coat in winter.",
-          "options": ["wear", "were", "where"],
+          "options": [
+            "wear",
+            "were",
+            "where"
+          ],
           "correctAnswer": "wear",
           "explanationAz": "«geyinmək» = «wear» («were» = idik, «where» = harada)."
         },
@@ -194,47 +238,129 @@
           "id": "u10-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_is", "lex_wear", "lex_a", "lex_white", "lex_shirt"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_is",
+            "lex_wear",
+            "lex_a",
+            "lex_white",
+            "lex_shirt"
+          ],
           "prompt": "O, ağ köynək geyinib.",
           "contextHintAz": "Kamran haqqında (kişi)",
           "audioText": "He is wearing a white shirt.",
           "correctSentence": "He is wearing a white shirt",
-          "tiles": ["He", "is", "wearing", "a", "white", "shirt", "coat", "are"],
+          "tiles": [
+            "He",
+            "is",
+            "wearing",
+            "a",
+            "white",
+            "shirt",
+            "coat",
+            "are"
+          ],
           "explanationAz": "Əynində geyinili olduğunu göstərmək üçün «is wearing» işlənir: «He is wearing a white shirt.»"
         },
         {
           "id": "u10-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_bought", "lex_a", "lex_red", "lex_dress"],
+          "lexemeIds": [
+            "lex_bought",
+            "lex_a",
+            "lex_red",
+            "lex_dress"
+          ],
           "prompt": "Leyla qırmızı don aldı.",
           "audioText": "Leyla bought a red dress.",
           "correctSentence": "Leyla bought a red dress",
-          "tiles": ["Leyla", "bought", "a", "red", "dress", "coat", "buy"],
+          "tiles": [
+            "Leyla",
+            "bought",
+            "a",
+            "red",
+            "dress",
+            "coat",
+            "buy"
+          ],
           "explanationAz": "«Leyla bought a red dress.» — «qırmızı don» = «a red dress»."
         },
         {
           "id": "u10-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_i", "lex_bought", "lex_a", "lex_new", "lex_pair", "lex_shoes"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_bought",
+            "lex_a",
+            "lex_new",
+            "lex_pair",
+            "lex_shoes"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "I bought a new pair of shoes.",
           "meaningAz": "Mən yeni bir cüt ayaqqabı aldım.",
           "correctSentence": "I bought a new pair of shoes",
-          "tiles": ["I", "bought", "a", "new", "pair", "of", "shoes", "old", "shirt"],
+          "tiles": [
+            "I",
+            "bought",
+            "a",
+            "new",
+            "pair",
+            "of",
+            "shoes",
+            "old",
+            "shirt"
+          ],
           "explanationAz": "«a new pair of shoes» — «yeni bir cüt ayaqqabı»!"
         },
         {
           "id": "u10-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_shirt", "lex_jacket", "lex_dress", "lex_coat", "lex_color"],
+          "lexemeIds": [
+            "lex_shirt",
+            "lex_jacket",
+            "lex_dress",
+            "lex_coat",
+            "lex_color"
+          ],
           "promptAz": "Geyimləri və rəng sözünü uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "köynək", "en": "shirt", "audioText": "shirt", "lexemeId": "lex_shirt" },
-            { "id": "p2", "az": "gödəkçə", "en": "jacket", "audioText": "jacket", "lexemeId": "lex_jacket" },
-            { "id": "p3", "az": "don / paltar", "en": "dress", "audioText": "dress", "lexemeId": "lex_dress" },
-            { "id": "p4", "az": "palto", "en": "coat", "audioText": "coat", "lexemeId": "lex_coat" },
-            { "id": "p5", "az": "rəng", "en": "color", "audioText": "color", "lexemeId": "lex_color" }
+            {
+              "id": "p1",
+              "az": "köynək",
+              "en": "shirt",
+              "audioText": "shirt",
+              "lexemeId": "lex_shirt"
+            },
+            {
+              "id": "p2",
+              "az": "gödəkçə",
+              "en": "jacket",
+              "audioText": "jacket",
+              "lexemeId": "lex_jacket"
+            },
+            {
+              "id": "p3",
+              "az": "don / paltar",
+              "en": "dress",
+              "audioText": "dress",
+              "lexemeId": "lex_dress"
+            },
+            {
+              "id": "p4",
+              "az": "palto",
+              "en": "coat",
+              "audioText": "coat",
+              "lexemeId": "lex_coat"
+            },
+            {
+              "id": "p5",
+              "az": "rəng",
+              "en": "color",
+              "audioText": "color",
+              "lexemeId": "lex_color"
+            }
           ],
           "explanationAz": "Geyim lüğətini əla öyrəndiniz!"
         },
@@ -242,11 +368,21 @@
           "id": "u10-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_what", "lex_color", "lex_is", "lex_this", "lex_jacket"],
+          "lexemeIds": [
+            "lex_what",
+            "lex_color",
+            "lex_is",
+            "lex_this",
+            "lex_jacket"
+          ],
           "prompt": "Bu gödəkçə hansı rəngdədir?",
           "audioText": "What color is this jacket?",
           "correctAnswer": "What color is this jacket",
-          "acceptedAnswers": ["What colour is this jacket"],
+          "acceptedAnswers": [
+            "What colour is this jacket",
+            "What is the color of this jacket",
+            "What is the colour of this jacket"
+          ],
           "explanationAz": "«What color is this jacket?» — rəng soruşmağın ən təbii yolu!"
         }
       ]
@@ -264,11 +400,13 @@
         {
           "id": "u10-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_than"],
+          "lexemeIds": [
+            "lex_than"
+          ],
           "wordEn": "than",
           "audioText": "faster than a bus",
           "icon": "scale",
-          "phoneticHintAz": "«thən» — müqayisədə «-dan / -dən» üçün «from» yox, həmişə «than»!",
+          "phoneticHintAz": "«thən» — «th» dilin ucu dişlərin arasında cingiltili; sürətli nitqdə «thın»",
           "promptAz": "Müqayisə cümlələrində «than» nə deməkdir?",
           "options": [
             "-dan / -dən (müqayisədə)",
@@ -282,11 +420,14 @@
         {
           "id": "u10-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_fast", "lex_faster"],
+          "lexemeIds": [
+            "lex_fast",
+            "lex_faster"
+          ],
           "wordEn": "fast → faster",
           "audioText": "fast, faster",
           "icon": "zap",
-          "phoneticHintAz": "«fəst» (sürətli) → «FƏS-tır» (daha sürətli)",
+          "phoneticHintAz": "«fəst» → «FƏS-tır» — ilk sait bizim «ə» səsidir",
           "promptAz": "«fast» və «faster» nə deməkdir?",
           "options": [
             "sürətli və daha sürətli",
@@ -300,24 +441,34 @@
         {
           "id": "u10-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_slow"],
+          "lexemeIds": [
+            "lex_slow"
+          ],
           "wordEn": "slow",
           "audioText": "slow, slower",
           "icon": "clock",
-          "phoneticHintAz": "«slou» — müqayisə forması: «slower» («daha yavaş»)",
+          "phoneticHintAz": "«slou» — sonu «ou» diftonqu; müqayisəsi: «slower»",
           "promptAz": "«The old bus was very slow» cümləsində «slow» nə deməkdir?",
-          "options": ["yavaş / ləng", "sürətli", "rahat", "müasir"],
+          "options": [
+            "yavaş / ləng",
+            "sürətli",
+            "rahat",
+            "müasir"
+          ],
           "correctAnswer": "yavaş / ləng",
           "explanationAz": "«slow» — yavaş / ləng («fast» sözünün əksi)."
         },
         {
           "id": "u10-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_heavy", "lex_light"],
+          "lexemeIds": [
+            "lex_heavy",
+            "lex_light"
+          ],
           "wordEn": "heavy / light",
           "audioText": "heavy, light",
           "icon": "luggage",
-          "phoneticHintAz": "«HE-vi» (ağır -> «heavier») | «layt» (yüngül — «gh» oxunmur!)",
+          "phoneticHintAz": "«HE-vi» («ea» = qısa «e»; «heavier») | «layt» («gh» oxunmur!)",
           "promptAz": "«heavy» və «light» sifətləri nə deməkdir?",
           "options": [
             "ağır və yüngül",
@@ -331,11 +482,14 @@
         {
           "id": "u10-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_more", "lex_comfortable"],
+          "lexemeIds": [
+            "lex_more",
+            "lex_comfortable"
+          ],
           "wordEn": "more comfortable",
           "audioText": "more comfortable",
           "icon": "bed",
-          "phoneticHintAz": "«mo:r KAMF-tır-bıl» — «comfortable» 3 heca kimi oxunur!",
+          "phoneticHintAz": "«mo:r KAMF-tır-bıl» — ikinci söz 4 yox, 3 heca kimi oxunur!",
           "promptAz": "«more comfortable» ifadəsi nə deməkdir?",
           "options": [
             "daha rahat",
@@ -349,26 +503,50 @@
         {
           "id": "u10-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_a", "lex_train", "lex_is", "lex_faster", "lex_than", "lex_bus"],
+          "lexemeIds": [
+            "lex_a",
+            "lex_train",
+            "lex_is",
+            "lex_faster",
+            "lex_than",
+            "lex_bus"
+          ],
           "promptAz": "«from» tələsinə düşməyin! «Qatar avtobusdan daha sürətlidir.»",
           "translationAz": "Qatar avtobusdan daha sürətlidir.",
           "sentenceBefore": "A train is faster",
           "sentenceAfter": "a bus.",
           "audioText": "A train is faster than a bus.",
-          "options": ["than", "from", "to"],
+          "options": [
+            "than",
+            "from",
+            "to"
+          ],
           "correctAnswer": "than",
           "explanationAz": "Müqayisədə «-dan/-dən» üçün «from» yox, həmişə «than» işlənir!"
         },
         {
           "id": "u10-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_this", "lex_coat", "lex_is", "lex_more", "lex_expensive", "lex_than", "lex_that", "lex_jacket"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_coat",
+            "lex_is",
+            "lex_more",
+            "lex_expensive",
+            "lex_than",
+            "lex_that",
+            "lex_jacket"
+          ],
           "promptAz": "Uzun sifətin müqayisəsini seçin: «Bu palto o gödəkçədən daha bahalıdır.»",
           "translationAz": "Bu palto o gödəkçədən daha bahalıdır.",
           "sentenceBefore": "This coat is",
           "sentenceAfter": "than that jacket.",
           "audioText": "This coat is more expensive than that jacket.",
-          "options": ["more expensive", "expensiver", "more faster"],
+          "options": [
+            "more expensive",
+            "expensiver",
+            "more faster"
+          ],
           "correctAnswer": "more expensive",
           "explanationAz": "«expensive» uzun sifətdir — «-er» almır, qarşısına «more» gəlir: «more expensive»!"
         },
@@ -376,46 +554,134 @@
           "id": "u10-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_my", "lex_coat", "lex_is", "lex_heavy", "lex_than", "lex_your", "lex_jacket"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_coat",
+            "lex_is",
+            "lex_heavy",
+            "lex_than",
+            "lex_your",
+            "lex_jacket"
+          ],
           "prompt": "Mənim paltom sənin gödəkçəndən daha ağırdır.",
           "audioText": "My coat is heavier than your jacket.",
           "correctSentence": "My coat is heavier than your jacket",
-          "tiles": ["My", "coat", "is", "heavier", "than", "your", "jacket", "lighter", "from"],
+          "tiles": [
+            "My",
+            "coat",
+            "is",
+            "heavier",
+            "than",
+            "your",
+            "jacket",
+            "lighter",
+            "from"
+          ],
           "explanationAz": "«heavy» sonu «-y» ilə bitdiyi üçün «-y» -> «-ier» olur: «heavier than»!"
         },
         {
           "id": "u10-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_old", "lex_bus", "lex_was", "lex_very", "lex_slow"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_old",
+            "lex_bus",
+            "lex_was",
+            "lex_very",
+            "lex_slow"
+          ],
           "prompt": "Bu köhnə avtobus çox yavaş idi.",
           "audioText": "This old bus was very slow.",
           "correctSentence": "This old bus was very slow",
-          "tiles": ["This", "old", "bus", "was", "very", "slow", "fast", "were"],
+          "tiles": [
+            "This",
+            "old",
+            "bus",
+            "was",
+            "very",
+            "slow",
+            "fast",
+            "were"
+          ],
           "explanationAz": "«This old bus was very slow.» — «slow» = yavaş."
         },
         {
           "id": "u10-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_these", "lex_shoes", "lex_are", "lex_light", "lex_and", "lex_more", "lex_comfortable"],
+          "lexemeIds": [
+            "lex_these",
+            "lex_shoes",
+            "lex_are",
+            "lex_light",
+            "lex_and",
+            "lex_more",
+            "lex_comfortable"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "These shoes are lighter and more comfortable.",
           "meaningAz": "Bu ayaqqabılar daha yüngül və daha rahatdır.",
           "correctSentence": "These shoes are lighter and more comfortable",
-          "tiles": ["These", "shoes", "are", "lighter", "and", "more", "comfortable", "heavier", "is"],
+          "tiles": [
+            "These",
+            "shoes",
+            "are",
+            "lighter",
+            "and",
+            "more",
+            "comfortable",
+            "heavier",
+            "is"
+          ],
           "explanationAz": "Qısa sifət «light -> lighter», uzun sifət «comfortable -> more comfortable»!"
         },
         {
           "id": "u10-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_than", "lex_fast", "lex_faster", "lex_heavy", "lex_comfortable"],
+          "lexemeIds": [
+            "lex_than",
+            "lex_fast",
+            "lex_faster",
+            "lex_heavy",
+            "lex_comfortable"
+          ],
           "promptAz": "Müqayisə sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "-dan / -dən (müqayisədə)", "en": "than", "audioText": "than", "lexemeId": "lex_than" },
-            { "id": "p2", "az": "sürətli", "en": "fast", "audioText": "fast", "lexemeId": "lex_fast" },
-            { "id": "p3", "az": "daha sürətli", "en": "faster", "audioText": "faster", "lexemeId": "lex_faster" },
-            { "id": "p4", "az": "ağır", "en": "heavy", "audioText": "heavy", "lexemeId": "lex_heavy" },
-            { "id": "p5", "az": "rahat", "en": "comfortable", "audioText": "comfortable", "lexemeId": "lex_comfortable" }
+            {
+              "id": "p1",
+              "az": "-dan / -dən (müqayisədə)",
+              "en": "than",
+              "audioText": "than",
+              "lexemeId": "lex_than"
+            },
+            {
+              "id": "p2",
+              "az": "sürətli",
+              "en": "fast",
+              "audioText": "fast",
+              "lexemeId": "lex_fast"
+            },
+            {
+              "id": "p3",
+              "az": "daha sürətli",
+              "en": "faster",
+              "audioText": "faster",
+              "lexemeId": "lex_faster"
+            },
+            {
+              "id": "p4",
+              "az": "ağır",
+              "en": "heavy",
+              "audioText": "heavy",
+              "lexemeId": "lex_heavy"
+            },
+            {
+              "id": "p5",
+              "az": "rahat",
+              "en": "comfortable",
+              "audioText": "comfortable",
+              "lexemeId": "lex_comfortable"
+            }
           ],
           "explanationAz": "Müqayisə dərəcəsini əla öyrəndiniz!"
         },
@@ -423,7 +689,13 @@
           "id": "u10-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_car", "lex_is", "lex_very", "lex_fast"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_car",
+            "lex_is",
+            "lex_very",
+            "lex_fast"
+          ],
           "prompt": "Bu maşın çox sürətlidir.",
           "audioText": "This car is very fast.",
           "correctAnswer": "This car is very fast",
@@ -444,11 +716,14 @@
         {
           "id": "u10-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_better", "lex_worse"],
+          "lexemeIds": [
+            "lex_better",
+            "lex_worse"
+          ],
           "wordEn": "better / worse",
           "audioText": "better, worse",
           "icon": "thumbs_up",
-          "phoneticHintAz": "«BE-tır» (daha yaxşı) | «wö:rs» (daha pis) — «more good / more bad» OLMAZ!",
+          "phoneticHintAz": "«BE-tır» | «wö:rs» («w» yumru dodaqla!) — «more» əlavə olunmur!",
           "promptAz": "«better» və «worse» hansı sifətlərin müqayisə dərəcəsidir?",
           "options": [
             "daha yaxşı (good) və daha pis (bad)",
@@ -462,11 +737,14 @@
         {
           "id": "u10-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_best", "lex_worst"],
+          "lexemeIds": [
+            "lex_best",
+            "lex_worst"
+          ],
           "wordEn": "the best / the worst",
           "audioText": "the best, the worst",
           "icon": "trophy",
-          "phoneticHintAz": "«thı best» (ən yaxşı) | «thı wö:rst» (ən pis) — qarşısında «the» gəlir!",
+          "phoneticHintAz": "«thı best» | «thı wö:rst» («w» yumru dodaqla!) — qarşısında «the» gəlir!",
           "promptAz": "«the best» və «the worst» nə deməkdir?",
           "options": [
             "ən yaxşı və ən pis",
@@ -480,24 +758,34 @@
         {
           "id": "u10-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_most"],
+          "lexemeIds": [
+            "lex_most"
+          ],
           "wordEn": "the most...",
-          "audioText": "the most popular city",
+          "audioText": "the most beautiful city",
           "icon": "trophy",
-          "phoneticHintAz": "«thı moust» — uzun sifətlərin qarşısında «ən...» düzəldir",
+          "phoneticHintAz": "«thı moust» — uzun sifətlərin qarşısında üstünlük dərəcəsi düzəldir",
           "promptAz": "Uzun sifətlərin üstünlük dərəcəsində («ən...») hansı söz işlənir?",
-          "options": ["most (the most)", "more", "than", "too"],
+          "options": [
+            "most (the most)",
+            "more",
+            "than",
+            "too"
+          ],
           "correctAnswer": "most (the most)",
           "explanationAz": "Uzun sifətlərin önünə «the most» qoyularaq üstünlük dərəcəsi düzəlir: «the most expensive»."
         },
         {
           "id": "u10-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_beautiful", "lex_modern"],
+          "lexemeIds": [
+            "lex_beautiful",
+            "lex_modern"
+          ],
           "wordEn": "beautiful / modern",
           "audioText": "beautiful, modern",
           "icon": "star",
-          "phoneticHintAz": "«BYU:-ti-ful» (gözəl) | «MO-dırn» (müasir)",
+          "phoneticHintAz": "«BYU:-ti-fıl» | «MA-dırn» (Amerika tələffüzü; Britaniya: «MO-dın»)",
           "promptAz": "«beautiful» və «modern» sifətləri nə deməkdir?",
           "options": [
             "gözəl və müasir",
@@ -511,26 +799,49 @@
         {
           "id": "u10-l3-e05",
           "type": "fill_blank",
-          "lexemeIds": ["lex_this", "lex_cafe", "lex_is", "lex_better", "lex_than", "lex_that", "lex_hotel"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_cafe",
+            "lex_is",
+            "lex_better",
+            "lex_than",
+            "lex_that",
+            "lex_hotel"
+          ],
           "promptAz": "Qaydasız müqayisə: «Bu kafe o oteldən daha yaxşıdır.»",
           "translationAz": "Bu kafe o oteldən daha yaxşıdır.",
           "sentenceBefore": "This cafe is",
           "sentenceAfter": "than that hotel.",
           "audioText": "This cafe is better than that hotel.",
-          "options": ["better", "more good", "best"],
+          "options": [
+            "better",
+            "more good",
+            "best"
+          ],
           "correctAnswer": "better",
           "explanationAz": "«good» sifətinin müqayisəsi «better»dir («more good» OLMAZ!)."
         },
         {
           "id": "u10-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_baku", "lex_is", "lex_the", "lex_most", "lex_beautiful", "lex_city"],
+          "lexemeIds": [
+            "lex_baku",
+            "lex_is",
+            "lex_the",
+            "lex_most",
+            "lex_beautiful",
+            "lex_city"
+          ],
           "promptAz": "Üstünlük dərəcəsində «the» artiklını unutmayın: «Bakı ən gözəl şəhərdir.»",
           "translationAz": "Bakı ən gözəl şəhərdir.",
           "sentenceBefore": "Baku is",
           "sentenceAfter": "city.",
           "audioText": "Baku is the most beautiful city.",
-          "options": ["the most beautiful", "more beautiful", "most beautiful"],
+          "options": [
+            "the most beautiful",
+            "more beautiful",
+            "most beautiful"
+          ],
           "correctAnswer": "the most beautiful",
           "explanationAz": "Üstünlük dərəcəsində mütləq «the» işlənir: «the most beautiful city»!"
         },
@@ -538,46 +849,138 @@
           "id": "u10-l3-e07",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_today", "lex_the", "lex_weather", "lex_is", "lex_worse", "lex_than", "lex_yesterday"],
-          "prompt": "Bu gün hava dünəndən daha pisdir.",
+          "lexemeIds": [
+            "lex_today",
+            "lex_the",
+            "lex_weather",
+            "lex_is",
+            "lex_worse",
+            "lex_than",
+            "lex_yesterday"
+          ],
+          "prompt": "Bu gün hava dünənkindən daha pisdir.",
           "audioText": "Today the weather is worse than yesterday.",
           "correctSentence": "Today the weather is worse than yesterday",
-          "tiles": ["Today", "the", "weather", "is", "worse", "than", "yesterday", "better", "worst"],
-          "explanationAz": "«bad» -> «worse than»: «Today the weather is worse than yesterday.»"
+          "tiles": [
+            "Today",
+            "the",
+            "weather",
+            "is",
+            "worse",
+            "than",
+            "yesterday",
+            "better",
+            "worst"
+          ],
+          "explanationAz": "«bad» -> «worse than»: «Today the weather is worse than yesterday.»",
+          "acceptedAnswers": [
+            "The weather is worse today than yesterday",
+            "The weather today is worse than yesterday"
+          ]
         },
         {
           "id": "u10-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_yesterday", "lex_was", "lex_the", "lex_worst", "lex_day"],
+          "lexemeIds": [
+            "lex_yesterday",
+            "lex_was",
+            "lex_the",
+            "lex_worst",
+            "lex_day"
+          ],
           "prompt": "Dünən ən pis gün idi.",
           "audioText": "Yesterday was the worst day.",
           "correctSentence": "Yesterday was the worst day",
-          "tiles": ["Yesterday", "was", "the", "worst", "day", "worse", "best"],
+          "tiles": [
+            "Yesterday",
+            "was",
+            "the",
+            "worst",
+            "day",
+            "worse",
+            "best"
+          ],
           "explanationAz": "«bad» sifətinin üstünlüyü: «the worst» («Yesterday was the worst day.»)."
         },
         {
           "id": "u10-l3-e09",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_she", "lex_is", "lex_the", "lex_best", "lex_teacher", "lex_in", "lex_our", "lex_school"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_is",
+            "lex_the",
+            "lex_best",
+            "lex_teacher",
+            "lex_in",
+            "lex_our",
+            "lex_school"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "She is the best teacher in our school.",
           "meaningAz": "O (qadın) məktəbimizin ən yaxşı müəllimidir.",
           "correctSentence": "She is the best teacher in our school",
-          "tiles": ["She", "is", "the", "best", "teacher", "in", "our", "school", "better", "worst"],
+          "tiles": [
+            "She",
+            "is",
+            "the",
+            "best",
+            "teacher",
+            "in",
+            "our",
+            "school",
+            "better",
+            "worst"
+          ],
           "explanationAz": "«She is the best teacher in our school.» — «the best» = ən yaxşı!"
         },
         {
           "id": "u10-l3-e10",
           "type": "match_pairs",
-          "lexemeIds": ["lex_better", "lex_worse", "lex_best", "lex_worst", "lex_beautiful"],
+          "lexemeIds": [
+            "lex_better",
+            "lex_worse",
+            "lex_best",
+            "lex_worst",
+            "lex_beautiful"
+          ],
           "promptAz": "Qaydasız formaları və sifəti uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "daha yaxşı", "en": "better", "audioText": "better", "lexemeId": "lex_better" },
-            { "id": "p2", "az": "daha pis", "en": "worse", "audioText": "worse", "lexemeId": "lex_worse" },
-            { "id": "p3", "az": "ən yaxşı", "en": "best", "audioText": "best", "lexemeId": "lex_best" },
-            { "id": "p4", "az": "ən pis", "en": "worst", "audioText": "worst", "lexemeId": "lex_worst" },
-            { "id": "p5", "az": "gözəl", "en": "beautiful", "audioText": "beautiful", "lexemeId": "lex_beautiful" }
+            {
+              "id": "p1",
+              "az": "daha yaxşı",
+              "en": "better",
+              "audioText": "better",
+              "lexemeId": "lex_better"
+            },
+            {
+              "id": "p2",
+              "az": "daha pis",
+              "en": "worse",
+              "audioText": "worse",
+              "lexemeId": "lex_worse"
+            },
+            {
+              "id": "p3",
+              "az": "ən yaxşı",
+              "en": "best",
+              "audioText": "best",
+              "lexemeId": "lex_best"
+            },
+            {
+              "id": "p4",
+              "az": "ən pis",
+              "en": "worst",
+              "audioText": "worst",
+              "lexemeId": "lex_worst"
+            },
+            {
+              "id": "p5",
+              "az": "gözəl",
+              "en": "beautiful",
+              "audioText": "beautiful",
+              "lexemeId": "lex_beautiful"
+            }
           ],
           "explanationAz": "Qaydasız dərəcələri əla mənimsədiniz!"
         },
@@ -585,7 +988,13 @@
           "id": "u10-l3-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_hotel", "lex_is", "lex_very", "lex_modern"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_hotel",
+            "lex_is",
+            "lex_very",
+            "lex_modern"
+          ],
           "prompt": "Bu otel çox müasirdir.",
           "audioText": "This hotel is very modern.",
           "correctAnswer": "This hotel is very modern",
@@ -606,24 +1015,33 @@
         {
           "id": "u10-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_size"],
+          "lexemeIds": [
+            "lex_size"
+          ],
           "wordEn": "size",
           "audioText": "Do you have a bigger size?",
           "icon": "tag",
-          "phoneticHintAz": "«sayz» — ölçü / bədən ölçüsü («What size do you wear?»)",
+          "phoneticHintAz": "«sayz» — «What size do you wear?»",
           "promptAz": "Mağazada «Do you have a bigger size?» sualında «size» nə deməkdir?",
-          "options": ["ölçü / bədən ölçüsü", "rəng", "qiymət", "cüt"],
+          "options": [
+            "ölçü / bədən ölçüsü",
+            "rəng",
+            "qiymət",
+            "cüt"
+          ],
           "correctAnswer": "ölçü / bədən ölçüsü",
           "explanationAz": "«size» — ölçü / bədən ölçüsü; «a bigger size» = daha böyük ölçü."
         },
         {
           "id": "u10-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_try_on"],
+          "lexemeIds": [
+            "lex_try_on"
+          ],
           "wordEn": "try on",
           "audioText": "Can I try on this jacket?",
           "icon": "shopping",
-          "phoneticHintAz": "«tray on» — geyinib ölçmək / yoxlamaq",
+          "phoneticHintAz": "«tray an» — Amerika tələffüzündə «on» açıq «a» ilə səslənir",
           "promptAz": "«Can I try on this jacket?» nə deməkdir?",
           "options": [
             "Bu gödəkçəni geyinib yoxlaya bilərəm?",
@@ -637,11 +1055,13 @@
         {
           "id": "u10-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_fit"],
+          "lexemeIds": [
+            "lex_fit"
+          ],
           "wordEn": "fit",
           "audioText": "These shoes don't fit me.",
           "icon": "check",
-          "phoneticHintAz": "«fit» — ölçü əyninə / ayağına uyğun gəlmək",
+          "phoneticHintAz": "«fit» — qısa «i» səsi ilə; «shoes» cəm olduğu üçün «fit» qalır",
           "promptAz": "«These shoes don't fit me» cümləsi nə deməkdir?",
           "options": [
             "Bu ayaqqabılar ayağıma olmur (uyğun gəlmir)",
@@ -655,7 +1075,10 @@
         {
           "id": "u10-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_too", "lex_enough"],
+          "lexemeIds": [
+            "lex_too",
+            "lex_enough"
+          ],
           "wordEn": "too / enough",
           "audioText": "too small, big enough",
           "icon": "alert",
@@ -673,11 +1096,14 @@
         {
           "id": "u10-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_same", "lex_different"],
+          "lexemeIds": [
+            "lex_same",
+            "lex_different"
+          ],
           "wordEn": "the same / different",
           "audioText": "the same shirt, a different color",
           "icon": "layers",
-          "phoneticHintAz": "«thı seym» (eyni) | «DİF-rınt» (fərqli — «different from»)",
+          "phoneticHintAz": "«thı seym» | «DİF-rınt» (ortadakı «e» oxunmur, 2 heca!)",
           "promptAz": "«the same» və «different» nə deməkdir?",
           "options": [
             "eyni və fərqli (başqa)",
@@ -691,26 +1117,48 @@
         {
           "id": "u10-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_is", "lex_this", "lex_room", "lex_big", "lex_enough"],
+          "lexemeIds": [
+            "lex_is",
+            "lex_this",
+            "lex_room",
+            "lex_big",
+            "lex_enough"
+          ],
           "promptAz": "Söz sırası tələsinə düşməyin! «Bu otaq kifayət qədər böyükdür?»",
           "translationAz": "Bu otaq kifayət qədər böyükdür?",
           "sentenceBefore": "Is this room",
           "sentenceAfter": "?",
           "audioText": "Is this room big enough?",
-          "options": ["big enough", "enough big", "too enough"],
+          "options": [
+            "big enough",
+            "enough big",
+            "too enough"
+          ],
           "correctAnswer": "big enough",
           "explanationAz": "«enough» həmişə sifətdən SONRA gəlir: «big enough» («enough big» OLMAZ!)."
         },
         {
           "id": "u10-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_this", "lex_jacket", "lex_is", "lex_too", "lex_small", "lex_for", "lex_me"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_jacket",
+            "lex_is",
+            "lex_too",
+            "lex_small",
+            "lex_for",
+            "lex_me"
+          ],
           "promptAz": "Düzgün sıranı seçin: «Bu gödəkçə mənə həddindən artıq kiçikdir.»",
           "translationAz": "Bu gödəkçə mənə həddindən artıq kiçikdir.",
           "sentenceBefore": "This jacket is",
           "sentenceAfter": "for me.",
           "audioText": "This jacket is too small for me.",
-          "options": ["too small", "small too", "enough small"],
+          "options": [
+            "too small",
+            "small too",
+            "enough small"
+          ],
           "correctAnswer": "too small",
           "explanationAz": "«too» həmişə sifətdən ƏVVƏL gəlir: «too small»!"
         },
@@ -718,46 +1166,133 @@
           "id": "u10-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_can", "lex_i", "lex_try_on", "lex_this", "lex_jacket"],
+          "lexemeIds": [
+            "lex_can",
+            "lex_i",
+            "lex_try_on",
+            "lex_this",
+            "lex_jacket"
+          ],
           "prompt": "Bu gödəkçəni geyinib yoxlaya bilərəm?",
           "audioText": "Can I try on this jacket?",
           "correctSentence": "Can I try on this jacket",
-          "tiles": ["Can", "I", "try", "on", "this", "jacket", "wear", "in"],
-          "explanationAz": "«Can I try on this jacket?» — mağazada geyinib baxmaq üçün ən vacib sual!"
+          "tiles": [
+            "Can",
+            "I",
+            "try",
+            "on",
+            "this",
+            "jacket",
+            "wear",
+            "in"
+          ],
+          "explanationAz": "«Can I try on this jacket?» — mağazada geyinib baxmaq üçün ən vacib sual!",
+          "acceptedAnswers": [
+            "Can I try this jacket on"
+          ]
         },
         {
           "id": "u10-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_these", "lex_shoes", "lex_dont", "lex_fit", "lex_me"],
+          "lexemeIds": [
+            "lex_these",
+            "lex_shoes",
+            "lex_dont",
+            "lex_fit",
+            "lex_me"
+          ],
           "prompt": "Bu ayaqqabılar ayağıma olmur.",
           "audioText": "These shoes don't fit me.",
           "correctSentence": "These shoes don't fit me",
-          "tiles": ["These", "shoes", "don't", "fit", "me", "doesn't", "fits"],
-          "explanationAz": "«shoes» cəm olduğu üçün «don't fit» işlənir!"
+          "tiles": [
+            "These",
+            "shoes",
+            "don't",
+            "fit",
+            "me",
+            "doesn't",
+            "fits"
+          ],
+          "explanationAz": "«shoes» cəm olduğu üçün «don't fit» işlənir!",
+          "acceptedAnswers": [
+            "These shoes don't fit"
+          ]
         },
         {
           "id": "u10-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_do", "lex_you", "lex_have", "lex_a", "lex_big", "lex_size"],
+          "lexemeIds": [
+            "lex_do",
+            "lex_you",
+            "lex_have",
+            "lex_a",
+            "lex_big",
+            "lex_size"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Do you have a bigger size?",
           "meaningAz": "Daha böyük ölçünüz varmı?",
           "correctSentence": "Do you have a bigger size",
-          "tiles": ["Do", "you", "have", "a", "bigger", "size", "smaller", "color"],
+          "tiles": [
+            "Do",
+            "you",
+            "have",
+            "a",
+            "bigger",
+            "size",
+            "smaller",
+            "color"
+          ],
           "explanationAz": "«Do you have a bigger size?» — «bigger» = daha böyük!"
         },
         {
           "id": "u10-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_size", "lex_try_on", "lex_fit", "lex_same", "lex_different"],
+          "lexemeIds": [
+            "lex_size",
+            "lex_try_on",
+            "lex_fit",
+            "lex_same",
+            "lex_different"
+          ],
           "promptAz": "Alış-veriş sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "ölçü", "en": "size", "audioText": "size", "lexemeId": "lex_size" },
-            { "id": "p2", "az": "geyinib yoxlamaq", "en": "try on", "audioText": "try on", "lexemeId": "lex_try_on" },
-            { "id": "p3", "az": "əyninə olmaq", "en": "fit", "audioText": "fit", "lexemeId": "lex_fit" },
-            { "id": "p4", "az": "eyni", "en": "same", "audioText": "same", "lexemeId": "lex_same" },
-            { "id": "p5", "az": "fərqli / başqa", "en": "different", "audioText": "different", "lexemeId": "lex_different" }
+            {
+              "id": "p1",
+              "az": "ölçü",
+              "en": "size",
+              "audioText": "size",
+              "lexemeId": "lex_size"
+            },
+            {
+              "id": "p2",
+              "az": "geyinib yoxlamaq",
+              "en": "try on",
+              "audioText": "try on",
+              "lexemeId": "lex_try_on"
+            },
+            {
+              "id": "p3",
+              "az": "əyninə olmaq",
+              "en": "fit",
+              "audioText": "fit",
+              "lexemeId": "lex_fit"
+            },
+            {
+              "id": "p4",
+              "az": "eyni",
+              "en": "same",
+              "audioText": "same",
+              "lexemeId": "lex_same"
+            },
+            {
+              "id": "p5",
+              "az": "fərqli / başqa",
+              "en": "different",
+              "audioText": "different",
+              "lexemeId": "lex_different"
+            }
           ],
           "explanationAz": "Mağazada alış-veriş ifadələrini tam öyrəndiniz!"
         },
@@ -765,7 +1300,13 @@
           "id": "u10-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_bought", "lex_the", "lex_same", "lex_shirt"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_bought",
+            "lex_the",
+            "lex_same",
+            "lex_shirt"
+          ],
           "prompt": "Biz eyni köynəyi aldıq.",
           "audioText": "We bought the same shirt.",
           "correctAnswer": "We bought the same shirt",
@@ -786,26 +1327,48 @@
         {
           "id": "u10-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_this", "lex_color", "lex_is", "lex_different", "lex_from", "lex_that"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_color",
+            "lex_is",
+            "lex_different",
+            "lex_from",
+            "lex_that"
+          ],
           "promptAz": "Sözönünü seçin: «Bu rəng o rəngdən fərqlidir.»",
           "translationAz": "Bu rəng o rəngdən fərqlidir.",
           "sentenceBefore": "This color is",
           "sentenceAfter": "that color.",
           "audioText": "This color is different from that color.",
-          "options": ["different from", "different than", "same from"],
+          "options": [
+            "different from",
+            "different with",
+            "same from"
+          ],
           "correctAnswer": "different from",
           "explanationAz": "«...-dan fərqli» demək üçün «different from» işlənir!"
         },
         {
           "id": "u10-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_our", "lex_new", "lex_school", "lex_is", "lex_more", "lex_modern"],
+          "lexemeIds": [
+            "lex_our",
+            "lex_new",
+            "lex_school",
+            "lex_is",
+            "lex_more",
+            "lex_modern"
+          ],
           "promptAz": "Müqayisə formasını seçin: «Bizim yeni məktəbimiz daha müasirdir.»",
           "translationAz": "Bizim yeni məktəbimiz daha müasirdir.",
           "sentenceBefore": "Our new school is",
           "sentenceAfter": ".",
           "audioText": "Our new school is more modern.",
-          "options": ["more modern", "moderner", "most modern"],
+          "options": [
+            "more modern",
+            "moderner",
+            "most modern"
+          ],
           "correctAnswer": "more modern",
           "explanationAz": "«modern» uzun sifət kimi «more modern» formasında müqayisə edilir!"
         },
@@ -813,48 +1376,141 @@
           "id": "u10-l5-e03",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_my", "lex_coat", "lex_is", "lex_more", "lex_expensive", "lex_than", "lex_her", "lex_jacket"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_coat",
+            "lex_is",
+            "lex_more",
+            "lex_expensive",
+            "lex_than",
+            "lex_her",
+            "lex_jacket"
+          ],
           "prompt": "Mənim paltom onun gödəkçəsindən daha bahalıdır.",
           "contextHintAz": "Leylanın gödəkçəsi (sahib qadındır)",
           "audioText": "My coat is more expensive than her jacket.",
           "correctSentence": "My coat is more expensive than her jacket",
-          "tiles": ["My", "coat", "is", "more", "expensive", "than", "her", "jacket", "from", "his"],
+          "tiles": [
+            "My",
+            "coat",
+            "is",
+            "more",
+            "expensive",
+            "than",
+            "her",
+            "jacket",
+            "from",
+            "his"
+          ],
           "explanationAz": "«more expensive than» — uzun sifətlərlə müqayisə!"
         },
         {
           "id": "u10-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_train", "lex_is", "lex_faster", "lex_than", "lex_that", "lex_bus"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_train",
+            "lex_is",
+            "lex_faster",
+            "lex_than",
+            "lex_that",
+            "lex_bus"
+          ],
           "prompt": "Bu qatar o avtobusdan daha sürətlidir.",
           "contextHintAz": "uzaqdakı avtobus (that)",
           "audioText": "This train is faster than that bus.",
           "correctSentence": "This train is faster than that bus",
-          "tiles": ["This", "train", "is", "faster", "than", "that", "bus", "slower", "from"],
+          "tiles": [
+            "This",
+            "train",
+            "is",
+            "faster",
+            "than",
+            "that",
+            "bus",
+            "slower",
+            "from"
+          ],
           "explanationAz": "«This train is faster than that bus.» — «faster than»!"
         },
         {
           "id": "u10-l5-e05",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_i", "lex_want", "lex_a", "lex_comfortable", "lex_pair", "lex_black", "lex_shoes"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_want",
+            "lex_a",
+            "lex_comfortable",
+            "lex_pair",
+            "lex_black",
+            "lex_shoes"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "I want a comfortable pair of black shoes.",
           "meaningAz": "Mən rahat bir cüt qara ayaqqabı istəyirəm.",
           "correctSentence": "I want a comfortable pair of black shoes",
-          "tiles": ["I", "want", "a", "comfortable", "pair", "of", "black", "shoes", "heavy", "shirt"],
+          "tiles": [
+            "I",
+            "want",
+            "a",
+            "comfortable",
+            "pair",
+            "of",
+            "black",
+            "shoes",
+            "heavy",
+            "shirt"
+          ],
           "explanationAz": "«a comfortable pair of black shoes» — rahat bir cüt qara ayaqqabı!"
         },
         {
           "id": "u10-l5-e06",
           "type": "match_pairs",
-          "lexemeIds": ["lex_dress", "lex_wear", "lex_slow", "lex_light", "lex_enough"],
+          "lexemeIds": [
+            "lex_dress",
+            "lex_wear",
+            "lex_slow",
+            "lex_light",
+            "lex_enough"
+          ],
           "promptAz": "10-cu Bölmənin sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "don / paltar", "en": "dress", "audioText": "dress", "lexemeId": "lex_dress" },
-            { "id": "p2", "az": "geyinmək", "en": "wear", "audioText": "wear", "lexemeId": "lex_wear" },
-            { "id": "p3", "az": "yavaş / ləng", "en": "slow", "audioText": "slow", "lexemeId": "lex_slow" },
-            { "id": "p4", "az": "yüngül", "en": "light", "audioText": "light", "lexemeId": "lex_light" },
-            { "id": "p5", "az": "kifayət qədər", "en": "enough", "audioText": "enough", "lexemeId": "lex_enough" }
+            {
+              "id": "p1",
+              "az": "don / paltar",
+              "en": "dress",
+              "audioText": "dress",
+              "lexemeId": "lex_dress"
+            },
+            {
+              "id": "p2",
+              "az": "geyinmək",
+              "en": "wear",
+              "audioText": "wear",
+              "lexemeId": "lex_wear"
+            },
+            {
+              "id": "p3",
+              "az": "yavaş / ləng",
+              "en": "slow",
+              "audioText": "slow",
+              "lexemeId": "lex_slow"
+            },
+            {
+              "id": "p4",
+              "az": "yüngül",
+              "en": "light",
+              "audioText": "light",
+              "lexemeId": "lex_light"
+            },
+            {
+              "id": "p5",
+              "az": "kifayət qədər",
+              "en": "enough",
+              "audioText": "enough",
+              "lexemeId": "lex_enough"
+            }
           ],
           "explanationAz": "Möhtəşəm! Bütün sözləri dəqiq uyğunlaşdırdınız."
         },
@@ -862,23 +1518,52 @@
           "id": "u10-l5-e07",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_this", "lex_is", "lex_the", "lex_most", "lex_beautiful", "lex_coat", "lex_in", "lex_shop"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_is",
+            "lex_the",
+            "lex_most",
+            "lex_beautiful",
+            "lex_coat",
+            "lex_in",
+            "lex_shop"
+          ],
           "prompt": "This is the most beautiful coat in the shop.",
           "audioText": "This is the most beautiful coat in the shop.",
           "correctSentence": "Bu mağazadakı ən gözəl paltodur",
-          "tiles": ["Bu", "mağazadakı", "ən", "gözəl", "paltodur", "köynəkdir", "daha"],
+          "tiles": [
+            "Bu",
+            "mağazadakı",
+            "ən",
+            "gözəl",
+            "paltodur",
+            "köynəkdir",
+            "daha"
+          ],
           "explanationAz": "«This is the most beautiful coat in the shop» — «Bu, mağazadakı ən gözəl paltodur»."
         },
         {
           "id": "u10-l5-e08",
           "type": "fill_blank",
-          "lexemeIds": ["lex_this", "lex_bag", "lex_is", "lex_too", "lex_heavy", "lex_for", "lex_me"],
-          "promptAz": "«too» söz sırası: «Bu çanta mənim üçün həddindən artıq ağırdır.»",
+          "lexemeIds": [
+            "lex_this",
+            "lex_bag",
+            "lex_is",
+            "lex_too",
+            "lex_heavy",
+            "lex_for",
+            "lex_me"
+          ],
+          "promptAz": "Düzgün ifadəni seçin: «Bu çanta mənim üçün həddindən artıq ağırdır.»",
           "translationAz": "Bu çanta mənim üçün həddindən artıq ağırdır.",
           "sentenceBefore": "This bag is",
           "sentenceAfter": "for me.",
           "audioText": "This bag is too heavy for me.",
-          "options": ["too heavy", "heavy enough", "heavy too"],
+          "options": [
+            "too heavy",
+            "heavy enough",
+            "heavy too"
+          ],
           "correctAnswer": "too heavy",
           "explanationAz": "«həddindən artıq ağır» = «too heavy» («too» sifətdən əvvəl gəlir!)."
         },
@@ -886,44 +1571,95 @@
           "id": "u10-l5-e09",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_is", "lex_this", "lex_room", "lex_big", "lex_enough", "lex_for", "lex_us"],
+          "lexemeIds": [
+            "lex_is",
+            "lex_this",
+            "lex_room",
+            "lex_big",
+            "lex_enough",
+            "lex_for",
+            "lex_us"
+          ],
           "prompt": "Is this room big enough for us?",
           "audioText": "Is this room big enough for us?",
           "correctAnswer": "Bu otaq bizim üçün kifayət qədər böyükdür",
-          "acceptedAnswers": ["Bu otaq bizim üçün kifayət qədər böyükdürmü"],
+          "acceptedAnswers": [
+            "Bu otaq bizim üçün kifayət qədər böyükdürmü",
+            "Bu otaq bizə kifayət qədər böyükdür",
+            "Bu otaq bizə kifayət qədər böyükdürmü",
+            "Bizim üçün bu otaq kifayət qədər böyükdür",
+            "Bizim üçün bu otaq kifayət qədər böyükdürmü",
+            "Bu otaq bizim üçün yetərincə böyükdür",
+            "Bu otaq bizim üçün yetərincə böyükdürmü",
+            "Bu otaq bizə yetərincə böyükdür",
+            "Bu otaq bizə yetərincə böyükdürmü"
+          ],
           "explanationAz": "«Is this room big enough for us?» — «Bu otaq bizim üçün kifayət qədər böyükdür?»"
         },
         {
           "id": "u10-l5-e10",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_book", "lex_is", "lex_better", "lex_than", "lex_that"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_book",
+            "lex_is",
+            "lex_better",
+            "lex_than",
+            "lex_that"
+          ],
           "prompt": "Bu kitab o kitabdan daha yaxşıdır.",
           "contextHintAz": "uzaqdakı kitab (that)",
           "audioText": "This book is better than that book.",
           "correctAnswer": "This book is better than that book",
-          "acceptedAnswers": ["This book is better than that one"],
+          "acceptedAnswers": [
+            "This book is better than that one",
+            "This book is better than that"
+          ],
           "explanationAz": "«good» -> «better than»: «This book is better than that book.»"
         },
         {
           "id": "u10-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_wear", "lex_a", "lex_black", "lex_coat", "lex_in", "lex_winter"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_wear",
+            "lex_a",
+            "lex_black",
+            "lex_coat",
+            "lex_in",
+            "lex_winter"
+          ],
           "prompt": "Mən qışda qara palto geyinirəm.",
           "audioText": "I wear a black coat in winter.",
           "correctAnswer": "I wear a black coat in winter",
-          "explanationAz": "«I wear a black coat in winter.» — rəng sifəti isimdən əvvəl!"
+          "explanationAz": "«I wear a black coat in winter.» — rəng sifəti isimdən əvvəl!",
+          "acceptedAnswers": [
+            "I wear a black coat in the winter",
+            "In winter I wear a black coat",
+            "In the winter I wear a black coat"
+          ]
         },
         {
           "id": "u10-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_is", "lex_the", "lex_worst", "lex_cafe", "lex_in", "lex_city"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_is",
+            "lex_the",
+            "lex_worst",
+            "lex_cafe",
+            "lex_in",
+            "lex_city"
+          ],
           "prompt": "Bu, şəhərdəki ən pis kafedir.",
           "audioText": "This is the worst cafe in the city.",
           "correctAnswer": "This is the worst cafe in the city",
-          "acceptedAnswers": ["It is the worst cafe in the city"],
+          "acceptedAnswers": [
+            "It is the worst cafe in the city"
+          ],
           "explanationAz": "Əla! 10-cu Bölməni möhtəşəm tamamladınız — müqayisə, üstünlük və alış-veriş ifadələrini tam mənimsədiniz!"
         }
       ]

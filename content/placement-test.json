@@ -9,7 +9,12 @@
       "sentenceContext": "She ___ a doctor.",
       "contextHintAz": "Leyla haqqında (qadın)",
       "audioText": "She is a doctor.",
-      "options": ["is", "am", "are", "be"],
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
       "correctAnswer": "is",
       "explanationAz": "İngiliscədə «he / she / it» ilə mütləq «is» xəbər bağlayıcısı işlənir («She doctor» demək olmaz!)."
     },
@@ -20,7 +25,12 @@
       "sentenceContext": "___ she speak English?",
       "contextHintAz": "qadın haqqında",
       "audioText": "Does she speak English?",
-      "options": ["Does", "Do", "Is", "Are"],
+      "options": [
+        "Does",
+        "Do",
+        "Is",
+        "Are"
+      ],
       "correctAnswer": "Does",
       "explanationAz": "Hərəkət felləri («speak») ilə «he / she / it» üçün sualda «Does» köməkçi feli işlənir."
     },
@@ -31,7 +41,12 @@
       "sentenceContext": "___ sister is a teacher.",
       "contextHintAz": "Kamranın bacısı (sahib kişidir)",
       "audioText": "His sister is a teacher.",
-      "options": ["His", "Her", "My", "He"],
+      "options": [
+        "His",
+        "Her",
+        "My",
+        "He"
+      ],
       "correctAnswer": "His",
       "explanationAz": "İngiliscədə «his / her» əşyanın yox, sahib olan şəxsin cinsinə görə seçilir! Kamran kişi olduğu üçün «His sister» deyilir."
     },
@@ -42,7 +57,12 @@
       "sentenceContext": "She ___ a new car.",
       "contextHintAz": "Leyla haqqında (qadın)",
       "audioText": "She has a new car.",
-      "options": ["has", "have", "is", "are"],
+      "options": [
+        "has",
+        "have",
+        "is",
+        "are"
+      ],
       "correctAnswer": "has",
       "explanationAz": "Azərbaycancadakı «... var» (sahiblik) ingiliscədə «have / has» ilə ifadə olunur; «he / she / it» ilə «has» seçilir."
     },
@@ -52,7 +72,12 @@
       "promptAz": "Vaxt sözönünü seçin: «Mən bazar ertəsi saat səkkizdə işləyirəm.»",
       "sentenceContext": "I work ___ Monday ___ eight o'clock.",
       "audioText": "I work on Monday at eight o'clock.",
-      "options": ["on ... at", "in ... on", "at ... in", "to ... at"],
+      "options": [
+        "on ... at",
+        "in ... on",
+        "at ... in",
+        "to ... at"
+      ],
       "correctAnswer": "on ... at",
       "explanationAz": "Həftənin günləri ilə «on» («on Monday»), dəqiq saatlarla isə «at» («at eight o'clock») işlənir!"
     },
@@ -63,7 +88,12 @@
       "sentenceContext": "She ___ a book now.",
       "contextHintAz": "Elə indi davam edir (now)",
       "audioText": "She is reading a book now.",
-      "options": ["is reading", "reads", "reading", "is read"],
+      "options": [
+        "is reading",
+        "reads",
+        "reading",
+        "is read"
+      ],
       "correctAnswer": "is reading",
       "explanationAz": "Elə indi baş verən hərəkətlərdə həm «am/is/are», həm də «-ing» mütləqdir: «She is reading»!"
     },
@@ -73,7 +103,12 @@
       "promptAz": "Keçmiş inkarı tamamlayın: «Mən dünən işə getmədim.»",
       "sentenceContext": "I ___ to work yesterday.",
       "audioText": "I didn't go to work yesterday.",
-      "options": ["didn't go", "didn't went", "wasn't go", "don't went"],
+      "options": [
+        "didn't go",
+        "didn't went",
+        "wasn't go",
+        "don't went"
+      ],
       "correctAnswer": "didn't go",
       "explanationAz": "Keçmiş zaman inkarında «didn't» sözündən sonra fel sadə formada qalır: «didn't go»!"
     },
@@ -84,17 +119,27 @@
       "sentenceContext": "She ___ visit her mother tomorrow.",
       "contextHintAz": "Leyla haqqında (qadın)",
       "audioText": "She is going to visit her mother tomorrow.",
-      "options": ["is going to", "going to", "will to", "is go to"],
+      "options": [
+        "is going to",
+        "going to",
+        "will to",
+        "is go to"
+      ],
       "correctAnswer": "is going to",
       "explanationAz": "Planlaşdırılmış gələcək zaman «am / is / are + going to + fel» ilə düzəlir və «visit»dən sonra «to» işlənmir."
     },
     {
       "id": "pl-9",
       "difficultyUnit": 9,
-      "promptAz": "Keçmiş zamanı seçin: «Qatar on dəqiqə əvvəl yola düşdü.»",
+      "promptAz": "Cümləni tamamlayın: «Qatar on dəqiqə əvvəl yola düşdü.»",
       "sentenceContext": "The train ___ ten minutes ago.",
       "audioText": "The train left ten minutes ago.",
-      "options": ["left", "leaves", "is leaving", "leave"],
+      "options": [
+        "left",
+        "leaves",
+        "is leaving",
+        "leaved"
+      ],
       "correctAnswer": "left",
       "explanationAz": "«ago» keçmiş zaman göstəricisidir; «leave» (yola düşmək) felinin qaydasız keçmiş forması «left»dir."
     },
@@ -104,7 +149,12 @@
       "promptAz": "Müqayisə cümləsini tamamlayın: «Təyyarə qatardan daha sürətlidir.»",
       "sentenceContext": "A plane is faster ___ a train.",
       "audioText": "A plane is faster than a train.",
-      "options": ["than", "from", "that", "to"],
+      "options": [
+        "than",
+        "from",
+        "that",
+        "to"
+      ],
       "correctAnswer": "than",
       "explanationAz": "Azərbaycancadakı «-dan/-dən» müqayisə şəkilçisi ingiliscədə «from» ilə deyil, «than» sözü ilə verilir!"
     },
@@ -114,17 +164,27 @@
       "promptAz": "Qəti qadağa: «Burada maşın saxlamaq olmaz (qadağandır)!»",
       "sentenceContext": "You ___ park your car here!",
       "audioText": "You mustn't park your car here!",
-      "options": ["mustn't", "don't have to", "aren't", "shouldn't to"],
+      "options": [
+        "mustn't",
+        "don't have to",
+        "aren't",
+        "shouldn't to"
+      ],
       "correctAnswer": "mustn't",
       "explanationAz": "«don't have to» «məcbur deyilsən» deməkdir; qəti qadağa («olmaz!») üçün «mustn't» işlənir."
     },
     {
       "id": "pl-12",
       "difficultyUnit": 12,
-      "promptAz": "Sayılmayan isimlə miqdar: «Şorbaya bir az duz əlavə et.»",
+      "promptAz": "Boşluğu doldurun: «Şorbaya bir az duz əlavə et.»",
       "sentenceContext": "Add ___ salt to the soup.",
       "audioText": "Add a little salt to the soup.",
-      "options": ["a little", "a few", "many", "several"],
+      "options": [
+        "a little",
+        "a few",
+        "many",
+        "several"
+      ],
       "correctAnswer": "a little",
       "explanationAz": "«salt» (duz) sayılmayan isim olduğu üçün «a few» və ya «many» deyil, «a little» işlənir."
     },
@@ -134,7 +194,12 @@
       "promptAz": "Həyat təcrübəsi: «Heç Londonda olmusan?»",
       "sentenceContext": "Have you ever ___ to London?",
       "audioText": "Have you ever been to London?",
-      "options": ["been", "gone", "went", "was"],
+      "options": [
+        "been",
+        "gone",
+        "went",
+        "was"
+      ],
       "correctAnswer": "been",
       "explanationAz": "Bir yerə gedib geri qayıtdığımız həyat təcrübəsini soruşanda «Have you ever been to...?» deyirik."
     },
@@ -144,9 +209,14 @@
       "promptAz": "«enjoy» felindən sonra düzgün formanı seçin: «Komandamla işləməkdən zövq alıram.»",
       "sentenceContext": "I enjoy ___ with my team.",
       "audioText": "I enjoy working with my team.",
-      "options": ["working", "to work", "work", "worked"],
+      "options": [
+        "working",
+        "to work",
+        "work",
+        "worked"
+      ],
       "correctAnswer": "working",
-      "explanationAz": "«enjoy», «finish», «stop» fellərindən sonra ikinci fel «to» ilə deyil, «-ing» ilə gəlir: «enjoy working»!"
+      "explanationAz": "«enjoy», «finish», «stop» (bir işi tərgitmək mənasında) fellərindən sonra ikinci fel «to» ilə deyil, «-ing» ilə gəlir: «enjoy working»!"
     },
     {
       "id": "pl-15",
@@ -154,7 +224,12 @@
       "promptAz": "Şərt cümləsi: «Əgər sabah yağış yağsa, evdə qalacağıq.»",
       "sentenceContext": "If it ___ tomorrow, we will stay home.",
       "audioText": "If it rains tomorrow, we will stay home.",
-      "options": ["rains", "will rain", "rained", "is rain"],
+      "options": [
+        "rains",
+        "will rain",
+        "rained",
+        "is rain"
+      ],
       "correctAnswer": "rains",
       "explanationAz": "Birinci Şərt Cümləsində «If» olan hissədə gələcək mənası olsa belə «will» işlənmir — Sadə indiki zaman («rains») yazılır!"
     },
@@ -164,7 +239,12 @@
       "promptAz": "Davam edən keçmiş: «Mən gəzərkən yağış yağmağa başladı.»",
       "sentenceContext": "It started to rain while I ___.",
       "audioText": "It started to rain while I was walking.",
-      "options": ["was walking", "walked", "am walking", "were walking"],
+      "options": [
+        "was walking",
+        "was walk",
+        "am walking",
+        "were walking"
+      ],
       "correctAnswer": "was walking",
       "explanationAz": "Keçmişdə müəyyən an davam edən hərəkəti («gəzirdim / gəzərkən») bildirmək üçün «while» ilə «was / were + -ing» işlənir."
     },
@@ -174,7 +254,12 @@
       "promptAz": "Davamlı müddət: «Üç ildir ki, bu şəhərdə yaşayıram.»",
       "sentenceContext": "I ___ in this city for three years.",
       "audioText": "I have been living in this city for three years.",
-      "options": ["have been living", "am living", "live", "was living"],
+      "options": [
+        "have been living",
+        "am living",
+        "live",
+        "was living"
+      ],
       "correctAnswer": "have been living",
       "explanationAz": "Azərbaycancada indiki zamanla desək də, keçmişdə başlayıb hələ də davam edən müddət («for three years») üçün ingiliscədə Present Perfect Continuous («have been living») işlənir!"
     },
@@ -184,7 +269,12 @@
       "promptAz": "İkinci Şərt (xəyali vəziyyət): «Sənin yerində olsaydım, təklifi qəbul edərdim.»",
       "sentenceContext": "If I ___ you, I would accept the offer.",
       "audioText": "If I were you, I would accept the offer.",
-      "options": ["were", "am", "would be", "will be"],
+      "options": [
+        "were",
+        "am",
+        "would be",
+        "will be"
+      ],
       "correctAnswer": "were",
       "explanationAz": "İkinci Şərt Cümləsində «If» hissəsində «Past Simple» (xüsusilə «If I were you») işlənir, «would» isə nəticə hissəsində qalır."
     },
@@ -194,7 +284,12 @@
       "promptAz": "Məchul növ: «Bu qəzet hər səhər Bakıda çap olunur.»",
       "sentenceContext": "This newspaper ___ in Baku every morning.",
       "audioText": "This newspaper is printed in Baku every morning.",
-      "options": ["is printed", "prints", "is print", "printed"],
+      "options": [
+        "is printed",
+        "prints",
+        "is print",
+        "printed"
+      ],
       "correctAnswer": "is printed",
       "explanationAz": "Hərəkəti qəzet özü etmir, onun üzərində edilir (məchul növ): «is / are + V3» -> «is printed»."
     },
@@ -204,7 +299,12 @@
       "promptAz": "Keçmişdən əvvəlki keçmiş: «Biz çatana qədər qatar artıq yola düşmüşdü.»",
       "sentenceContext": "By the time we arrived, the train ___.",
       "audioText": "By the time we arrived, the train had already left.",
-      "options": ["had already left", "has already left", "already leaves", "was leave"],
+      "options": [
+        "had already left",
+        "has already left",
+        "already leaves",
+        "was leave"
+      ],
       "correctAnswer": "had already left",
       "explanationAz": "Keçmişdəki başqa bir hadisədən («arrived») daha əvvəl baş vermiş iş üçün Past Perfect («had + V3» -> «had already left») işlənir."
     },
@@ -215,7 +315,12 @@
       "sentenceContext": "She ___ me that the deadline was tomorrow.",
       "contextHintAz": "Leyla haqqında (qadın)",
       "audioText": "She told me that the deadline was tomorrow.",
-      "options": ["told", "said", "spoke", "asked"],
+      "options": [
+        "told",
+        "said",
+        "spoke",
+        "asked"
+      ],
       "correctAnswer": "told",
       "explanationAz": "«say» felindən sonra «to me» tələb olunur («said me» səhvdir!); birbaşa «me» gəldiyi üçün mütləq «told me» seçilir."
     },
@@ -225,7 +330,12 @@
       "promptAz": "İfadəli fel və əvəzlik sırası: «Televizor bərkdən işləyir — zəhmət olmasa, onu söndür.»",
       "sentenceContext": "The TV is loud — please ___.",
       "audioText": "The TV is loud — please turn it off.",
-      "options": ["turn it off", "turn off it", "turn it out", "put off it"],
+      "options": [
+        "turn it off",
+        "turn off it",
+        "turn it out",
+        "put off it"
+      ],
       "correctAnswer": "turn it off",
       "explanationAz": "Ayrılan ifadəli fellərdə («turn off») obyekt əvəzlikdirsə («it / them»), həmişə ortada gəlir: «turn it off» (heç vaxt «turn off it» deyilmir!)."
     },
@@ -235,7 +345,12 @@
       "promptAz": "Nəzakətli dolayı sual: «Zəhmət olmasa, bankın harada olduğunu deyə bilərsinizmi?»",
       "sentenceContext": "Could you tell me where ___?",
       "audioText": "Could you tell me where the bank is?",
-      "options": ["the bank is", "is the bank", "does the bank is", "was the bank be"],
+      "options": [
+        "the bank is",
+        "is the bank",
+        "does the bank is",
+        "was the bank be"
+      ],
       "correctAnswer": "the bank is",
       "explanationAz": "«Could you tell me...» ilə başlayan dolayı suallarda sual sözündən sonra düz (nəqli) söz sırası gəlir: «where the bank is»!"
     },
@@ -245,7 +360,12 @@
       "promptAz": "Bağlayıcı seçin: «Güclü yağışa baxmayaraq, onlar festivaldan zövq aldılar.»",
       "sentenceContext": "___ the heavy rain, they enjoyed the festival.",
       "audioText": "Despite the heavy rain, they enjoyed the festival.",
-      "options": ["Despite", "Although", "However", "Because"],
+      "options": [
+        "Despite",
+        "Although",
+        "However",
+        "Because"
+      ],
       "correctAnswer": "Despite",
       "explanationAz": "Ardınca cümlə deyil, isim birləşməsi («the heavy rain») gəldiyi üçün «Although» yox, «Despite» (və ya «In spite of») işlənir!"
     },
@@ -316,7 +436,12 @@
       "promptAz": "Əlavə nisbi cümlə: «Əsərləri məşhur olan yazıçı Bakıda doğulub.»",
       "sentenceContext": "The writer, ___ novels are famous, was born in Baku.",
       "audioText": "The writer, whose novels are famous, was born in Baku.",
-      "options": ["whose", "who", "which", "whom"],
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "whom"
+      ],
       "correctAnswer": "whose",
       "explanationAz": "Sahiblik («əsərləri / onun romanları») bildirmək üçün nisbi əvəzlik olaraq «whose» işlənir."
     },
@@ -326,7 +451,12 @@
       "promptAz": "Məna fərqi: «Qapını bağladığımı dəqiq xatırlayıram» (keçmiş xatirə).",
       "sentenceContext": "I clearly remember ___ the door.",
       "audioText": "I clearly remember locking the door.",
-      "options": ["locking", "to lock", "lock", "locked"],
+      "options": [
+        "locking",
+        "to lock",
+        "lock",
+        "locked"
+      ],
       "correctAnswer": "locking",
       "explanationAz": "«remember + -ing» artıq edilmiş işi xatırlamaqdır; «remember + to V» isə etməli olduğun işi unutmamaqdır!"
     },
@@ -337,7 +467,12 @@
       "sentenceContext": "Not only ___ the competition, but she also broke the record.",
       "contextHintAz": "Leyla haqqında (qadın)",
       "audioText": "Not only did she win the competition, but she also broke the record.",
-      "options": ["did she win", "she won", "she did win", "won she"],
+      "options": [
+        "did she win",
+        "she won",
+        "she did win",
+        "won she"
+      ],
       "correctAnswer": "did she win",
       "explanationAz": "«Not only» cümlənin başında gələndə sual söz sırası (inversiya) işlənir: «Not only did she win...»!"
     },

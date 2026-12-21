@@ -424,7 +424,7 @@ export default function PlacementPage() {
             )}
           </div>
 
-          {q.audioText && (
+          {checked && q.audioText && (
             <button
               type="button"
               className="audio-btn"

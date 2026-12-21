@@ -72,7 +72,7 @@
             "wrongEn": "Before we will leave, I will confirm the reservation."
           }
         ],
-        "phoneticNoteAz": "Tələffüz tələsi: «won't» («wount» — etməyəcək) ilə «want» («wont» — istəmək) sözlərini qarışdırmayın! «flight» («flayt») sözündə «gh» oxunmur, «guide» («qayd») sözündə isə başdakı «u» hərfi tələffüz olunmur."
+        "phoneticNoteAz": "Tələffüz tələsi: «won't» («wount» — etməyəcək) ilə «want» («want» — istəmək) sözlərini qarışdırmayın! «flight» («flayt») sözündə «gh» oxunmur, «guide» («qayd») sözündə isə başdakı «u» hərfi tələffüz olunmur."
       }
     ]
   },
@@ -90,11 +90,14 @@
         {
           "id": "u15-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_will", "lex_wont"],
+          "lexemeIds": [
+            "lex_will",
+            "lex_wont"
+          ],
           "wordEn": "will / won't",
           "audioText": "will, won't",
           "icon": "arrow",
-          "phoneticHintAz": "«wil» (-acaq / -əcək) | «wount» (-mayacaq / -məyəcək — «want» = istəmək sözü ilə qarışdırmayın!)",
+          "phoneticHintAz": "«wil» | «wount» — «w» yumru dodaqla; «want» («want» / istəmək) ilə qarışdırmayın!",
           "promptAz": "«will» və «won't» gələcək zaman köməkçiləri nə bildirir?",
           "options": [
             "-acaq/-əcək və -mayacaq/-məyəcək",
@@ -108,11 +111,14 @@
         {
           "id": "u15-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_think", "lex_promise"],
+          "lexemeIds": [
+            "lex_think",
+            "lex_promise"
+          ],
           "wordEn": "I think / I promise",
           "audioText": "I think, I promise",
           "icon": "lightbulb",
-          "phoneticHintAz": "«think» (düşünmək — «th» dil dişlər arasında) | «PRO-mis» (söz vermək)",
+          "phoneticHintAz": "«ay think» («th» dilin ucu dişlərin arasında kar) | «ay PRA-mis»",
           "promptAz": "«I think» və «I promise» ifadələrinin mənası nədir?",
           "options": [
             "Düşünürəm və söz verirəm",
@@ -126,11 +132,14 @@
         {
           "id": "u15-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_maybe", "lex_probably"],
+          "lexemeIds": [
+            "lex_maybe",
+            "lex_probably"
+          ],
           "wordEn": "maybe / probably",
           "audioText": "maybe, probably",
           "icon": "sparkles",
-          "phoneticHintAz": "«MEY-bi» (bəlkə) | «PROB-ab-li» (çox güman ki — «will»dən sonra gəlir)",
+          "phoneticHintAz": "«MEY-bi» | «PRA-bıb-li» — «will»dən sonra gəlir",
           "promptAz": "«maybe» və «probably» sözləri nə deməkdir?",
           "options": [
             "bəlkə və çox güman ki",
@@ -144,52 +153,86 @@
         {
           "id": "u15-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_soon"],
+          "lexemeIds": [
+            "lex_soon"
+          ],
           "wordEn": "soon",
           "audioText": "soon",
           "icon": "clock",
-          "phoneticHintAz": "«su:n» — uzun «u:» səsi ilə; «See you soon!» (Tezliklə görüşərik!)",
+          "phoneticHintAz": "«su:n» — uzun «u:» səsi ilə; «See you soon!»",
           "promptAz": "«soon» zərfinin mənası nədir?",
-          "options": ["tezliklə / yaxın vaxtda", "dünən gecə", "keçən il", "hər səhər"],
+          "options": [
+            "tezliklə / yaxın vaxtda",
+            "dünən gecə",
+            "keçən il",
+            "hər səhər"
+          ],
           "correctAnswer": "tezliklə / yaxın vaxtda",
           "explanationAz": "«soon» — «tezliklə / yaxın vaxtda» deməkdir."
         },
         {
           "id": "u15-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_later"],
+          "lexemeIds": [
+            "lex_later"
+          ],
           "wordEn": "later",
           "audioText": "later",
           "icon": "clock",
-          "phoneticHintAz": "«LEY-tır» — «See you later!» (Bir azdan / sonra görüşərik!)",
+          "phoneticHintAz": "«LEY-tır» — «See you later!»",
           "promptAz": "«I will call you later» cümləsində «later» nə deməkdir?",
-          "options": ["daha sonra / bir azdan", "indi", "sabah səhər", "həmişə"],
+          "options": [
+            "daha sonra / bir azdan",
+            "indi",
+            "sabah səhər",
+            "həmişə"
+          ],
           "correctAnswer": "daha sonra / bir azdan",
           "explanationAz": "«later» — «daha sonra / bir azdan» deməkdir."
         },
         {
           "id": "u15-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_think", "lex_it", "lex_will", "lex_sunny", "lex_tomorrow"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_think",
+            "lex_it",
+            "lex_will",
+            "lex_sunny",
+            "lex_tomorrow"
+          ],
           "promptAz": "Proqnozu tamamlayın: «Düşünürəm ki, sabah günəşli olacaq.»",
           "translationAz": "Düşünürəm ki, sabah günəşli olacaq.",
           "sentenceBefore": "I think it",
           "sentenceAfter": "be sunny tomorrow.",
           "audioText": "I think it will be sunny tomorrow.",
-          "options": ["will", "is going", "does"],
+          "options": [
+            "will",
+            "is going",
+            "does"
+          ],
           "correctAnswer": "will",
           "explanationAz": "«I think...» ilə edilən proqnozda «will + fel» işlənir: «it will be sunny»."
         },
         {
           "id": "u15-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_promise", "lex_wont"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_promise",
+            "lex_wont",
+            "lex_late"
+          ],
           "promptAz": "Vədi tamamlayın: «Söz verirəm, gecikməyəcəyəm.»",
           "translationAz": "Söz verirəm, gecikməyəcəyəm.",
           "sentenceBefore": "I promise I",
           "sentenceAfter": "be late.",
           "audioText": "I promise I won't be late.",
-          "options": ["won't", "want", "not"],
+          "options": [
+            "won't",
+            "want",
+            "not"
+          ],
           "correctAnswer": "won't",
           "explanationAz": "İnkar vəd üçün «won't» («will not») işlənir — «want» (istəmək) ilə qarışdırmayın!"
         },
@@ -197,47 +240,136 @@
           "id": "u15-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_will", "lex_probably", "lex_come", "lex_soon"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_will",
+            "lex_probably",
+            "lex_come",
+            "lex_soon"
+          ],
           "prompt": "O yəqin ki, tezliklə gələcək.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She will probably come soon.",
           "correctSentence": "She will probably come soon",
-          "tiles": ["She", "will", "probably", "come", "soon", "maybe", "won't"],
-          "explanationAz": "«probably» təsdiq cümləsində «will»dən sonra gəlir: «She will probably come soon.»"
+          "tiles": [
+            "She",
+            "will",
+            "probably",
+            "come",
+            "soon",
+            "maybe",
+            "won't"
+          ],
+          "explanationAz": "«probably» təsdiq cümləsində «will»dən sonra gəlir: «She will probably come soon.»",
+          "acceptedAnswers": [
+            "Probably she will come soon",
+            "She probably will come soon"
+          ]
         },
         {
           "id": "u15-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_maybe", "lex_we", "lex_will", "lex_travel", "lex_next", "lex_month"],
+          "lexemeIds": [
+            "lex_maybe",
+            "lex_we",
+            "lex_will",
+            "lex_travel",
+            "lex_next",
+            "lex_month"
+          ],
           "prompt": "Bəlkə gələn ay səyahət edərik.",
           "audioText": "Maybe we will travel next month.",
           "correctSentence": "Maybe we will travel next month",
-          "tiles": ["Maybe", "we", "will", "travel", "next", "month", "are", "last"],
-          "explanationAz": "«Maybe» cümlənin əvvəlində işlənir: «Maybe we will travel next month.»"
+          "tiles": [
+            "Maybe",
+            "we",
+            "will",
+            "travel",
+            "next",
+            "month",
+            "are",
+            "last"
+          ],
+          "explanationAz": "«Maybe» cümlənin əvvəlində işlənir: «Maybe we will travel next month.»",
+          "acceptedAnswers": [
+            "Maybe next month we will travel",
+            "Next month maybe we will travel",
+            "We will maybe travel next month"
+          ]
         },
         {
           "id": "u15-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_i", "lex_will", "lex_call", "lex_you", "lex_later"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_will",
+            "lex_call",
+            "lex_you",
+            "lex_later"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "I will call you later.",
           "meaningAz": "Sənə bir azdan zəng edəcəyəm.",
           "correctSentence": "I will call you later",
-          "tiles": ["I", "will", "call", "you", "later", "soon", "am"],
+          "tiles": [
+            "I",
+            "will",
+            "call",
+            "you",
+            "later",
+            "soon",
+            "am"
+          ],
           "explanationAz": "«I will call you later.» — «call» felindən sonra «to» işlənmir!"
         },
         {
           "id": "u15-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_will", "lex_wont", "lex_think", "lex_promise", "lex_probably"],
+          "lexemeIds": [
+            "lex_will",
+            "lex_wont",
+            "lex_think",
+            "lex_promise",
+            "lex_probably"
+          ],
           "promptAz": "Gələcək zaman sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "-acaq / -əcək", "en": "will", "audioText": "will", "lexemeId": "lex_will" },
-            { "id": "p2", "az": "-mayacaq / -məyəcək", "en": "won't", "audioText": "won't", "lexemeId": "lex_wont" },
-            { "id": "p3", "az": "düşünmək", "en": "think", "audioText": "think", "lexemeId": "lex_think" },
-            { "id": "p4", "az": "söz vermək", "en": "promise", "audioText": "promise", "lexemeId": "lex_promise" },
-            { "id": "p5", "az": "çox güman ki", "en": "probably", "audioText": "probably", "lexemeId": "lex_probably" }
+            {
+              "id": "p1",
+              "az": "-acaq / -əcək",
+              "en": "will",
+              "audioText": "will",
+              "lexemeId": "lex_will"
+            },
+            {
+              "id": "p2",
+              "az": "-mayacaq / -məyəcək",
+              "en": "won't",
+              "audioText": "won't",
+              "lexemeId": "lex_wont"
+            },
+            {
+              "id": "p3",
+              "az": "düşünmək",
+              "en": "think",
+              "audioText": "think",
+              "lexemeId": "lex_think"
+            },
+            {
+              "id": "p4",
+              "az": "söz vermək",
+              "en": "promise",
+              "audioText": "promise",
+              "lexemeId": "lex_promise"
+            },
+            {
+              "id": "p5",
+              "az": "çox güman ki",
+              "en": "probably",
+              "audioText": "probably",
+              "lexemeId": "lex_probably"
+            }
           ],
           "explanationAz": "Gələcək zaman və ehtimal sözlərini əla uyğunlaşdırdınız!"
         },
@@ -245,11 +377,21 @@
           "id": "u15-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_it", "lex_wont", "lex_rain", "lex_tomorrow"],
+          "lexemeIds": [
+            "lex_it",
+            "lex_wont",
+            "lex_rain",
+            "lex_tomorrow"
+          ],
           "prompt": "Sabah yağış yağmayacaq.",
           "audioText": "It won't rain tomorrow.",
           "correctAnswer": "It won't rain tomorrow",
-          "explanationAz": "Həm «It won't rain tomorrow», həm də «It will not rain tomorrow» tam doğrudur!"
+          "explanationAz": "Həm «It won't rain tomorrow», həm də «It will not rain tomorrow» tam doğrudur!",
+          "acceptedAnswers": [
+            "Tomorrow it won't rain",
+            "It is not going to rain tomorrow",
+            "Tomorrow it is not going to rain"
+          ]
         }
       ]
     },
@@ -266,11 +408,14 @@
         {
           "id": "u15-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_passport", "lex_suitcase"],
+          "lexemeIds": [
+            "lex_passport",
+            "lex_suitcase"
+          ],
           "wordEn": "passport / suitcase",
           "audioText": "passport, suitcase",
           "icon": "luggage",
-          "phoneticHintAz": "«PƏS-port» (pasport — ilk sait bizim «ə»dir) | «SU:T-keys» (çamadan — «ui» uzun «u:» olur)",
+          "phoneticHintAz": "«PƏS-port» (ilk sait bizim «ə»dir) | «SU:T-keys» («ui» = uzun «u:»)",
           "promptAz": "«passport» və «suitcase» nə deməkdir?",
           "options": [
             "pasport və çamadan",
@@ -284,11 +429,14 @@
         {
           "id": "u15-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_flight", "lex_gate"],
+          "lexemeIds": [
+            "lex_flight",
+            "lex_gate"
+          ],
           "wordEn": "flight / gate",
           "audioText": "flight, gate",
           "icon": "plane",
-          "phoneticHintAz": "«flayt» (uçuş — ortadakı «gh» oxunmur!) | «qeyt» (minik qapısı)",
+          "phoneticHintAz": "«flayt» (ortadakı «gh» oxunmur!) | «qeyt» («a» = «ey»)",
           "promptAz": "Hava limanında «flight» və «gate» nə bildirir?",
           "options": [
             "uçuş (reys) və minik qapısı",
@@ -302,11 +450,14 @@
         {
           "id": "u15-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_seat", "lex_delay"],
+          "lexemeIds": [
+            "lex_seat",
+            "lex_delay"
+          ],
           "wordEn": "seat / delay",
           "audioText": "seat, delay",
           "icon": "ticket",
-          "phoneticHintAz": "«si:t» (oturacaq — uzun «i:») | «di-LEY» (gecikmə — vurğu ikinci hecadadır)",
+          "phoneticHintAz": "«si:t» (uzun «i:»; «sit» ilə qarışdırmayın!) | «di-LEY»",
           "promptAz": "«seat» və «delay» sözlərinin mənası nədir?",
           "options": [
             "oturacaq və gecikmə",
@@ -320,11 +471,13 @@
         {
           "id": "u15-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_pack"],
+          "lexemeIds": [
+            "lex_pack"
+          ],
           "wordEn": "pack",
           "audioText": "pack my suitcase",
           "icon": "luggage",
-          "phoneticHintAz": "«pək» — bizim «ə» səsi ilə; çamadan yığmaq",
+          "phoneticHintAz": "«pək» — bizim «ə» səsi ilə!",
           "promptAz": "«pack your suitcase» nə deməkdir?",
           "options": [
             "çamadanını yığmaq",
@@ -338,11 +491,13 @@
         {
           "id": "u15-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_return"],
+          "lexemeIds": [
+            "lex_return"
+          ],
           "wordEn": "return",
           "audioText": "return home",
           "icon": "arrow_left",
-          "phoneticHintAz": "«ri-TÖ:RN» — vurğu ikinci hecadadır; qayıtmaq / geri qaytarmaq",
+          "phoneticHintAz": "«ri-TÖ:RN» — vurğu ikinci hecadadır",
           "promptAz": "«return» feli nə deməkdir?",
           "options": [
             "qayıtmaq / geri qaytarmaq",
@@ -356,26 +511,46 @@
         {
           "id": "u15-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_your", "lex_passport", "lex_at", "lex_the", "lex_gate"],
+          "lexemeIds": [
+            "lex_your",
+            "lex_passport",
+            "lex_at",
+            "lex_the",
+            "lex_gate"
+          ],
           "promptAz": "Hava limanı cümləsini tamamlayın: «Minik qapısında pasportunu göstər.»",
           "translationAz": "Minik qapısında pasportunu göstər.",
           "sentenceBefore": "Show your",
           "sentenceAfter": "at the gate.",
           "audioText": "Show your passport at the gate.",
-          "options": ["passport", "suitcase", "delay"],
+          "options": [
+            "passport",
+            "suitcase",
+            "delay"
+          ],
           "correctAnswer": "passport",
           "explanationAz": "Minik qapısında («at the gate») pasport («passport») göstərilir."
         },
         {
           "id": "u15-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_there", "lex_is", "lex_a", "lex_delay", "lex_today"],
+          "lexemeIds": [
+            "lex_there",
+            "lex_is",
+            "lex_a",
+            "lex_delay",
+            "lex_today"
+          ],
           "promptAz": "Boşluğu doldurun: «Bu gün qısa bir gecikmə var.»",
           "translationAz": "Bu gün qısa bir gecikmə var.",
           "sentenceBefore": "There is a short",
           "sentenceAfter": "today.",
           "audioText": "There is a short delay today.",
-          "options": ["delay", "seat", "gate"],
+          "options": [
+            "delay",
+            "seat",
+            "gate"
+          ],
           "correctAnswer": "delay",
           "explanationAz": "«gecikmə» — «delay» deməkdir."
         },
@@ -383,46 +558,133 @@
           "id": "u15-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_am", "lex_pack", "lex_my", "lex_suitcase", "lex_now"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_am",
+            "lex_pack",
+            "lex_my",
+            "lex_suitcase",
+            "lex_now"
+          ],
           "prompt": "Mən indi çamadanımı yığıram.",
           "audioText": "I am packing my suitcase now.",
           "correctSentence": "I am packing my suitcase now",
-          "tiles": ["I", "am", "packing", "my", "suitcase", "now", "pack", "passport"],
-          "explanationAz": "Elə indi davam edən hərəkət üçün «am packing» işlənir."
+          "tiles": [
+            "I",
+            "am",
+            "packing",
+            "my",
+            "suitcase",
+            "now",
+            "pack",
+            "passport"
+          ],
+          "explanationAz": "Elə indi davam edən hərəkət üçün «am packing» işlənir.",
+          "acceptedAnswers": [
+            "Now I am packing my suitcase"
+          ]
         },
         {
           "id": "u15-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_our", "lex_flight", "lex_is", "lex_at", "lex_ten", "lex_oclock"],
+          "lexemeIds": [
+            "lex_our",
+            "lex_flight",
+            "lex_is",
+            "lex_at",
+            "lex_ten",
+            "lex_oclock"
+          ],
           "prompt": "Uçuşumuz saat ondadır.",
           "audioText": "Our flight is at ten o'clock.",
           "correctSentence": "Our flight is at ten o'clock",
-          "tiles": ["Our", "flight", "is", "at", "ten", "o'clock", "in", "gate"],
+          "tiles": [
+            "Our",
+            "flight",
+            "is",
+            "at",
+            "ten",
+            "o'clock",
+            "in",
+            "gate"
+          ],
           "explanationAz": "Dəqiq saatla «at» sözönü işlənir: «Our flight is at ten o'clock.»"
         },
         {
           "id": "u15-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_we", "lex_will", "lex_return", "lex_home", "lex_on", "lex_sunday"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_will",
+            "lex_return",
+            "lex_home",
+            "lex_on",
+            "lex_sunday"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "We will return home on Sunday.",
           "meaningAz": "Bazar günü evə qayıdacağıq.",
           "correctSentence": "We will return home on Sunday",
-          "tiles": ["We", "will", "return", "home", "on", "Sunday", "Monday", "in"],
+          "tiles": [
+            "We",
+            "will",
+            "return",
+            "home",
+            "on",
+            "Sunday",
+            "Monday",
+            "in"
+          ],
           "explanationAz": "«return home» ifadəsində «to» işlənmir, günlərlə isə «on» gəlir: «on Sunday»."
         },
         {
           "id": "u15-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_passport", "lex_suitcase", "lex_flight", "lex_gate", "lex_seat"],
+          "lexemeIds": [
+            "lex_passport",
+            "lex_suitcase",
+            "lex_flight",
+            "lex_gate",
+            "lex_seat"
+          ],
           "promptAz": "Hava limanı sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "pasport", "en": "passport", "audioText": "passport", "lexemeId": "lex_passport" },
-            { "id": "p2", "az": "çamadan", "en": "suitcase", "audioText": "suitcase", "lexemeId": "lex_suitcase" },
-            { "id": "p3", "az": "uçuş / reys", "en": "flight", "audioText": "flight", "lexemeId": "lex_flight" },
-            { "id": "p4", "az": "minik qapısı", "en": "gate", "audioText": "gate", "lexemeId": "lex_gate" },
-            { "id": "p5", "az": "oturacaq / yer", "en": "seat", "audioText": "seat", "lexemeId": "lex_seat" }
+            {
+              "id": "p1",
+              "az": "pasport",
+              "en": "passport",
+              "audioText": "passport",
+              "lexemeId": "lex_passport"
+            },
+            {
+              "id": "p2",
+              "az": "çamadan",
+              "en": "suitcase",
+              "audioText": "suitcase",
+              "lexemeId": "lex_suitcase"
+            },
+            {
+              "id": "p3",
+              "az": "uçuş / reys",
+              "en": "flight",
+              "audioText": "flight",
+              "lexemeId": "lex_flight"
+            },
+            {
+              "id": "p4",
+              "az": "minik qapısı",
+              "en": "gate",
+              "audioText": "gate",
+              "lexemeId": "lex_gate"
+            },
+            {
+              "id": "p5",
+              "az": "oturacaq / yer",
+              "en": "seat",
+              "audioText": "seat",
+              "lexemeId": "lex_seat"
+            }
           ],
           "explanationAz": "Hava limanı lüğətini əla öyrəndiniz!"
         },
@@ -430,7 +692,12 @@
           "id": "u15-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_where", "lex_is", "lex_my", "lex_seat"],
+          "lexemeIds": [
+            "lex_where",
+            "lex_is",
+            "lex_my",
+            "lex_seat"
+          ],
           "prompt": "Mənim oturacağım haradadır?",
           "audioText": "Where is my seat?",
           "correctAnswer": "Where is my seat",
@@ -451,11 +718,13 @@
         {
           "id": "u15-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_if"],
+          "lexemeIds": [
+            "lex_if"
+          ],
           "wordEn": "if",
           "audioText": "If it rains, we will stay home.",
           "icon": "question",
-          "phoneticHintAz": "«if» — DİQQƏT: «If» olan hissədə «will» İŞLƏNMİR, sadə indiki zaman olur!",
+          "phoneticHintAz": "«if» — DİQQƏT: bu sözdən sonra «will» İŞLƏNMİR, sadə indiki zaman olur!",
           "promptAz": "«If it rains» hissəsi nə deməkdir?",
           "options": [
             "Əgər yağış yağsa",
@@ -469,24 +738,34 @@
         {
           "id": "u15-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_after"],
+          "lexemeIds": [
+            "lex_after"
+          ],
           "wordEn": "after",
           "audioText": "After we arrive, we will eat.",
           "icon": "arrow",
           "phoneticHintAz": "«ƏF-tır» — ilk sait bizim «ə»dir; zaman cümləsində indiki zamanla işlənir",
           "promptAz": "«after» bağlayıcısının mənası nədir?",
-          "options": ["-dan / -dən sonra", "-mazdan əvvəl", "əgər", "bəlkə"],
+          "options": [
+            "-dan / -dən sonra",
+            "-mazdan əvvəl",
+            "əgər",
+            "bəlkə"
+          ],
           "correctAnswer": "-dan / -dən sonra",
           "explanationAz": "«after» — «-dan/-dən sonra» deməkdir; gələcək mənada da «after» hissəsi indiki zamanda olur."
         },
         {
           "id": "u15-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_catch", "lex_miss"],
+          "lexemeIds": [
+            "lex_catch",
+            "lex_miss"
+          ],
           "wordEn": "catch / miss",
           "audioText": "catch the bus, miss the train",
           "icon": "bus",
-          "phoneticHintAz": "«kəç» (çatmaq / tutmaq — bizim «ə» ilə!) | «mis» (gecikmək / darıxmaq)",
+          "phoneticHintAz": "«kəç» (bizim «ə» + «ç»!) | «mis» (qısa «i»)",
           "promptAz": "Nəqliyyatla bağlı «catch» və «miss» felləri nə bildirir?",
           "options": [
             "çatmaq və gecikmək",
@@ -500,11 +779,14 @@
         {
           "id": "u15-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_reservation", "lex_confirm"],
+          "lexemeIds": [
+            "lex_reservation",
+            "lex_confirm"
+          ],
           "wordEn": "confirm a reservation",
           "audioText": "confirm a reservation",
           "icon": "calendar",
-          "phoneticHintAz": "«kın-FÖ:RM» (təsdiqləmək) | «re-zır-VEY-şın» (rezervasiya / bron)",
+          "phoneticHintAz": "«kın-FÖ:RM» | «re-zır-VEY-şın»",
           "promptAz": "«confirm a reservation» ifadəsi nə deməkdir?",
           "options": [
             "rezervasiyanı təsdiqləmək",
@@ -518,7 +800,9 @@
         {
           "id": "u15-l3-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_change"],
+          "lexemeIds": [
+            "lex_change"
+          ],
           "wordEn": "change",
           "audioText": "change my flight",
           "icon": "repeat",
@@ -536,26 +820,47 @@
         {
           "id": "u15-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_if", "lex_it", "lex_rain", "lex_we", "lex_will", "lex_home"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_it",
+            "lex_rain",
+            "lex_we",
+            "lex_will",
+            "lex_home",
+            "lex_stay"
+          ],
           "promptAz": "Şərt cümləsini tamamlayın («If» tələsinə düşməyin!): «Əgər yağış yağsa, evdə qalacağıq.»",
           "translationAz": "Əgər yağış yağsa, evdə qalacağıq.",
           "sentenceBefore": "If it",
           "sentenceAfter": ", we will stay home.",
           "audioText": "If it rains, we will stay home.",
-          "options": ["rains", "will rain", "raining"],
+          "options": [
+            "rains",
+            "will rain",
+            "raining"
+          ],
           "correctAnswer": "rains",
           "explanationAz": "«If» olan hissədə «will» işlənmir — «it» ilə sadə indiki zaman «rains» seçilir!"
         },
         {
           "id": "u15-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_please", "lex_confirm", "lex_your", "lex_reservation"],
+          "lexemeIds": [
+            "lex_please",
+            "lex_confirm",
+            "lex_your",
+            "lex_reservation"
+          ],
           "promptAz": "Boşluğu doldurun: «Zəhmət olmasa, rezervasiyanızı təsdiqləyin.»",
           "translationAz": "Zəhmət olmasa, rezervasiyanızı təsdiqləyin.",
           "sentenceBefore": "Please",
           "sentenceAfter": "your reservation.",
           "audioText": "Please confirm your reservation.",
-          "options": ["confirm", "miss", "return"],
+          "options": [
+            "confirm",
+            "miss",
+            "return"
+          ],
           "correctAnswer": "confirm",
           "explanationAz": "«rezervasiyanı təsdiqləmək» — «confirm your reservation»."
         },
@@ -563,46 +868,146 @@
           "id": "u15-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_if", "lex_we", "lex_go", "lex_now", "lex_will", "lex_catch", "lex_the", "lex_bus"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_we",
+            "lex_go",
+            "lex_now",
+            "lex_will",
+            "lex_catch",
+            "lex_the",
+            "lex_bus"
+          ],
           "prompt": "İndi getsək, avtobusa çatacağıq.",
           "audioText": "If we go now, we will catch the bus.",
           "correctSentence": "If we go now we will catch the bus",
-          "tiles": ["If", "we", "go", "now", "we", "will", "catch", "the", "bus", "miss", "train"],
-          "explanationAz": "«If we go now» (indiki zaman) + «we will catch the bus» (nəticə — will)!"
+          "tiles": [
+            "If",
+            "we",
+            "go",
+            "now",
+            "we",
+            "will",
+            "catch",
+            "the",
+            "bus",
+            "miss",
+            "train"
+          ],
+          "explanationAz": "«If we go now» (indiki zaman) + «we will catch the bus» (nəticə — will)!",
+          "acceptedAnswers": [
+            "We will catch the bus if we go now"
+          ]
         },
         {
           "id": "u15-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_after", "lex_we", "lex_eat", "lex_will", "lex_walk", "lex_in", "lex_the", "lex_park"],
+          "lexemeIds": [
+            "lex_after",
+            "lex_we",
+            "lex_eat",
+            "lex_will",
+            "lex_walk",
+            "lex_in",
+            "lex_the",
+            "lex_park"
+          ],
           "prompt": "Yeyəndən sonra parkda gəzəcəyik.",
           "audioText": "After we eat, we will walk in the park.",
           "correctSentence": "After we eat we will walk in the park",
-          "tiles": ["After", "we", "eat", "we", "will", "walk", "in", "the", "park", "ate", "if"],
-          "explanationAz": "«After» zaman bağlayıcısından sonra sadə indiki zaman («eat»), əsas hissədə isə «will walk» işlənir."
+          "tiles": [
+            "After",
+            "we",
+            "eat",
+            "we",
+            "will",
+            "walk",
+            "in",
+            "the",
+            "park",
+            "ate",
+            "if"
+          ],
+          "explanationAz": "«After» zaman bağlayıcısından sonra sadə indiki zaman («eat»), əsas hissədə isə «will walk» işlənir.",
+          "acceptedAnswers": [
+            "We will walk in the park after we eat"
+          ]
         },
         {
           "id": "u15-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_can", "lex_i", "lex_change", "lex_my", "lex_flight", "lex_tomorrow"],
+          "lexemeIds": [
+            "lex_can",
+            "lex_i",
+            "lex_change",
+            "lex_my",
+            "lex_flight",
+            "lex_tomorrow"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Can I change my flight tomorrow?",
           "meaningAz": "Sabah uçuşumu dəyişə bilərəmmi?",
           "correctSentence": "Can I change my flight tomorrow",
-          "tiles": ["Can", "I", "change", "my", "flight", "tomorrow", "confirm", "ticket"],
+          "tiles": [
+            "Can",
+            "I",
+            "change",
+            "my",
+            "flight",
+            "tomorrow",
+            "confirm",
+            "ticket"
+          ],
           "explanationAz": "«Can I change my flight tomorrow?» — «Sabah uçuşumu dəyişə bilərəmmi?»"
         },
         {
           "id": "u15-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_if", "lex_after", "lex_catch", "lex_miss", "lex_confirm"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_after",
+            "lex_catch",
+            "lex_miss",
+            "lex_confirm"
+          ],
           "promptAz": "Şərt və səyahət sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "əgər / -sa, -sə", "en": "if", "audioText": "if", "lexemeId": "lex_if" },
-            { "id": "p2", "az": "-dan / -dən sonra", "en": "after", "audioText": "after", "lexemeId": "lex_after" },
-            { "id": "p3", "az": "çatmaq (avtobusa)", "en": "catch", "audioText": "catch", "lexemeId": "lex_catch" },
-            { "id": "p4", "az": "gecikmək (qatara)", "en": "miss", "audioText": "miss", "lexemeId": "lex_miss" },
-            { "id": "p5", "az": "təsdiqləmək", "en": "confirm", "audioText": "confirm", "lexemeId": "lex_confirm" }
+            {
+              "id": "p1",
+              "az": "əgər / -sa, -sə",
+              "en": "if",
+              "audioText": "if",
+              "lexemeId": "lex_if"
+            },
+            {
+              "id": "p2",
+              "az": "-dan / -dən sonra",
+              "en": "after",
+              "audioText": "after",
+              "lexemeId": "lex_after"
+            },
+            {
+              "id": "p3",
+              "az": "çatmaq (avtobusa)",
+              "en": "catch",
+              "audioText": "catch",
+              "lexemeId": "lex_catch"
+            },
+            {
+              "id": "p4",
+              "az": "gecikmək (qatara)",
+              "en": "miss",
+              "audioText": "miss",
+              "lexemeId": "lex_miss"
+            },
+            {
+              "id": "p5",
+              "az": "təsdiqləmək",
+              "en": "confirm",
+              "audioText": "confirm",
+              "lexemeId": "lex_confirm"
+            }
           ],
           "explanationAz": "Əla! Birinci şərt və səyahət fellərini tam mənimsədiniz."
         },
@@ -610,11 +1015,22 @@
           "id": "u15-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_will", "lex_miss", "lex_the", "lex_train"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_will",
+            "lex_miss",
+            "lex_the",
+            "lex_train"
+          ],
           "prompt": "Biz qatara gecikəcəyik.",
           "audioText": "We will miss the train.",
           "correctAnswer": "We will miss the train",
-          "explanationAz": "«miss the train» — qatara gecikmək (çata bilməmək). «We'll miss the train» da doğrudur!"
+          "explanationAz": "«miss the train» — qatara gecikmək (çata bilməmək). «We'll miss the train» da doğrudur!",
+          "acceptedAnswers": [
+            "We are going to miss the train",
+            "We will be late for the train",
+            "We are going to be late for the train"
+          ]
         }
       ]
     },
@@ -631,11 +1047,14 @@
         {
           "id": "u15-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_museum", "lex_bridge"],
+          "lexemeIds": [
+            "lex_museum",
+            "lex_bridge"
+          ],
           "wordEn": "museum / bridge",
           "audioText": "museum, bridge",
           "icon": "landmark",
-          "phoneticHintAz": "«myu-Zİ:-ım» (muzey) | «bric» (körpü — sondakı «dge» yumşaq «c» olur)",
+          "phoneticHintAz": "«myu-Zİ:-ım» | «bric» — sondakı «dge» yumşaq «c» olur",
           "promptAz": "«museum» və «bridge» sözlərinin tərcüməsi nədir?",
           "options": [
             "muzey və körpü",
@@ -644,16 +1063,19 @@
             "hava limanı və qatar"
           ],
           "correctAnswer": "muzey və körpü",
-          "explanationAz": "«museum» — muzey, «bridge» — körpü."
+          "explanationAz": "«museum» — muzey, «bridge» — körpü. İstiqamət bildirərkən: «Turn left after the bridge.» («turn left» = sola dön)."
         },
         {
           "id": "u15-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_guide", "lex_map"],
+          "lexemeIds": [
+            "lex_guide",
+            "lex_map"
+          ],
           "wordEn": "guide / map",
           "audioText": "guide, map",
           "icon": "compass",
-          "phoneticHintAz": "«qayd» (bələdçi — «u» oxunmur!) | «məp» (xəritə — bizim «ə» ilə)",
+          "phoneticHintAz": "«qayd» (başdakı «u» oxunmur!) | «məp» (bizim «ə» ilə)",
           "promptAz": "Səyahətdə «guide» və «map» nədir?",
           "options": [
             "bələdçi və xəritə",
@@ -667,24 +1089,33 @@
         {
           "id": "u15-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_safe"],
+          "lexemeIds": [
+            "lex_safe"
+          ],
           "wordEn": "safe",
           "audioText": "safe",
           "icon": "check",
-          "phoneticHintAz": "«seyf» — «dangerous» (təhlükəli) sözünün əksidir",
+          "phoneticHintAz": "«seyf» — «dangerous» sözünün əksidir",
           "promptAz": "«Baku is a safe city» cümləsində «safe» nə deməkdir?",
-          "options": ["təhlükəsiz / etibarlı", "bahalı", "soyuq", "kiçik"],
+          "options": [
+            "təhlükəsiz / etibarlı",
+            "bahalı",
+            "soyuq",
+            "kiçik"
+          ],
           "correctAnswer": "təhlükəsiz / etibarlı",
           "explanationAz": "«safe» — «təhlükəsiz / etibarlı» deməkdir."
         },
         {
           "id": "u15-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_free"],
+          "lexemeIds": [
+            "lex_free"
+          ],
           "wordEn": "free",
           "audioText": "free",
           "icon": "sparkles",
-          "phoneticHintAz": "«fri:» — uzun «i:» ilə; həm «pulsuz», həm «boş / azad» deməkdir",
+          "phoneticHintAz": "«fri:» — uzun «i:» ilə səslənir",
           "promptAz": "«free» sifəti hansı iki mənada işlənir?",
           "options": [
             "pulsuz və boş (vaxt/yer)",
@@ -698,11 +1129,13 @@
         {
           "id": "u15-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_available"],
+          "lexemeIds": [
+            "lex_available"
+          ],
           "wordEn": "available",
           "audioText": "available",
           "icon": "check",
-          "phoneticHintAz": "«a-VEY-la-bıl» — vurğu ikinci hecadadır",
+          "phoneticHintAz": "«a-VEY-lı-bıl» — vurğu ikinci hecadadır",
           "promptAz": "Oteldə «Is a room available?» sualı nə soruşur?",
           "options": [
             "Boş (mövcud) otaq varmı?",
@@ -716,26 +1149,47 @@
         {
           "id": "u15-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_is", "lex_a", "lex_room", "lex_available", "lex_tonight"],
+          "lexemeIds": [
+            "lex_is",
+            "lex_a",
+            "lex_room",
+            "lex_available",
+            "lex_tonight"
+          ],
           "promptAz": "Otel qəbulunda soruşun: «Bu axşam boş otaq varmı?»",
           "translationAz": "Bu axşam boş otaq varmı?",
           "sentenceBefore": "Is a room",
           "sentenceAfter": "tonight?",
           "audioText": "Is a room available tonight?",
-          "options": ["available", "safe", "bridge"],
+          "options": [
+            "available",
+            "safe",
+            "bridge"
+          ],
           "correctAnswer": "available",
           "explanationAz": "«Boş / mövcud otaq» üçün «Is a room available?» deyilir."
         },
         {
           "id": "u15-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_museum", "lex_is", "lex_near", "lex_old", "lex_bridge"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_museum",
+            "lex_is",
+            "lex_near",
+            "lex_old",
+            "lex_bridge"
+          ],
           "promptAz": "Yeri təsvir edin: «Muzey köhnə körpünün yaxınlığındadır.»",
           "translationAz": "Muzey köhnə körpünün yaxınlığındadır.",
           "sentenceBefore": "The",
           "sentenceAfter": "is near the old bridge.",
           "audioText": "The museum is near the old bridge.",
-          "options": ["museum", "map", "guide"],
+          "options": [
+            "museum",
+            "map",
+            "guide"
+          ],
           "correctAnswer": "museum",
           "explanationAz": "«muzey» — «museum» deməkdir."
         },
@@ -743,46 +1197,134 @@
           "id": "u15-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_have", "lex_a", "lex_good", "lex_guide", "lex_and", "lex_map"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_a",
+            "lex_good",
+            "lex_guide",
+            "lex_and",
+            "lex_map"
+          ],
           "prompt": "Bizim yaxşı bələdçimiz və xəritəmiz var.",
           "audioText": "We have a good guide and a map.",
           "correctSentence": "We have a good guide and a map",
-          "tiles": ["We", "have", "a", "good", "guide", "and", "a", "map", "bridge", "museum"],
-          "explanationAz": "«We have a good guide and a map.» — tək sayılan isimlərin önündə «a» artiklı gəlir."
+          "tiles": [
+            "We",
+            "have",
+            "a",
+            "good",
+            "guide",
+            "and",
+            "a",
+            "map",
+            "bridge",
+            "museum"
+          ],
+          "explanationAz": "«We have a good guide and a map.» — tək sayılan isimlərin önündə «a» artiklı gəlir.",
+          "acceptedAnswers": [
+            "We have a good guide and map"
+          ]
         },
         {
           "id": "u15-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_baku", "lex_is", "lex_a", "lex_very", "lex_safe", "lex_city"],
+          "lexemeIds": [
+            "lex_baku",
+            "lex_is",
+            "lex_a",
+            "lex_very",
+            "lex_safe",
+            "lex_city"
+          ],
           "prompt": "Bakı çox təhlükəsiz şəhərdir.",
           "audioText": "Baku is a very safe city.",
           "correctSentence": "Baku is a very safe city",
-          "tiles": ["Baku", "is", "a", "very", "safe", "city", "free", "old"],
+          "tiles": [
+            "Baku",
+            "is",
+            "a",
+            "very",
+            "safe",
+            "city",
+            "free",
+            "old"
+          ],
           "explanationAz": "«Baku is a very safe city.» — sifət isimdən əvvəl işlənir."
         },
         {
           "id": "u15-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_are", "lex_you", "lex_free", "lex_tomorrow", "lex_evening"],
+          "lexemeIds": [
+            "lex_are",
+            "lex_you",
+            "lex_free",
+            "lex_tomorrow",
+            "lex_evening"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Are you free tomorrow evening?",
           "meaningAz": "Sabah axşam boşsanmı?",
           "correctSentence": "Are you free tomorrow evening",
-          "tiles": ["Are", "you", "free", "tomorrow", "evening", "available", "today"],
+          "tiles": [
+            "Are",
+            "you",
+            "free",
+            "tomorrow",
+            "evening",
+            "available",
+            "today"
+          ],
           "explanationAz": "«Are you free tomorrow evening?» — «Sabah axşam boşsanmı?»"
         },
         {
           "id": "u15-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_museum", "lex_bridge", "lex_guide", "lex_map", "lex_safe"],
+          "lexemeIds": [
+            "lex_museum",
+            "lex_bridge",
+            "lex_guide",
+            "lex_map",
+            "lex_safe"
+          ],
           "promptAz": "Şəhər və turizm sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "muzey", "en": "museum", "audioText": "museum", "lexemeId": "lex_museum" },
-            { "id": "p2", "az": "körpü", "en": "bridge", "audioText": "bridge", "lexemeId": "lex_bridge" },
-            { "id": "p3", "az": "bələdçi", "en": "guide", "audioText": "guide", "lexemeId": "lex_guide" },
-            { "id": "p4", "az": "xəritə", "en": "map", "audioText": "map", "lexemeId": "lex_map" },
-            { "id": "p5", "az": "təhlükəsiz", "en": "safe", "audioText": "safe", "lexemeId": "lex_safe" }
+            {
+              "id": "p1",
+              "az": "muzey",
+              "en": "museum",
+              "audioText": "museum",
+              "lexemeId": "lex_museum"
+            },
+            {
+              "id": "p2",
+              "az": "körpü",
+              "en": "bridge",
+              "audioText": "bridge",
+              "lexemeId": "lex_bridge"
+            },
+            {
+              "id": "p3",
+              "az": "bələdçi",
+              "en": "guide",
+              "audioText": "guide",
+              "lexemeId": "lex_guide"
+            },
+            {
+              "id": "p4",
+              "az": "xəritə",
+              "en": "map",
+              "audioText": "map",
+              "lexemeId": "lex_map"
+            },
+            {
+              "id": "p5",
+              "az": "təhlükəsiz",
+              "en": "safe",
+              "audioText": "safe",
+              "lexemeId": "lex_safe"
+            }
           ],
           "explanationAz": "Turizm və istiqamət sözlərini tam öyrəndiniz!"
         },
@@ -790,12 +1332,23 @@
           "id": "u15-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_left", "lex_after", "lex_the", "lex_bridge"],
+          "lexemeIds": [
+            "lex_left",
+            "lex_after",
+            "lex_the",
+            "lex_bridge"
+          ],
           "prompt": "Körpüdən sonra sola dön.",
           "audioText": "Turn left after the bridge.",
           "correctAnswer": "Turn left after the bridge",
-          "acceptedAnswers": ["After the bridge turn left"],
-          "explanationAz": "«Turn left after the bridge.» — istiqamət göstərərkən əmr cümləsi ilə başlayırıq."
+          "acceptedAnswers": [
+            "After the bridge turn left",
+            "Go left after the bridge",
+            "After the bridge go left",
+            "Turn to the left after the bridge"
+          ],
+          "explanationAz": "«Turn left after the bridge.» — istiqamət göstərərkən əmr cümləsi ilə başlayırıq.",
+          "contextHintAz": "«turn left» = sola dön"
         }
       ]
     },
@@ -812,39 +1365,75 @@
         {
           "id": "u15-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_when", "lex_i", "lex_at", "lex_the", "lex_airport", "lex_will", "lex_call", "lex_you"],
+          "lexemeIds": [
+            "lex_when",
+            "lex_i",
+            "lex_at",
+            "lex_the",
+            "lex_airport",
+            "lex_will",
+            "lex_call",
+            "lex_you",
+            "lex_arrive"
+          ],
           "promptAz": "Zaman bağlayıcısı qaydasını seçin: «Hava limanına çatanda sənə zəng edəcəyəm.»",
           "translationAz": "Hava limanına çatanda sənə zəng edəcəyəm.",
           "sentenceBefore": "When I",
           "sentenceAfter": "at the airport, I will call you.",
           "audioText": "When I arrive at the airport, I will call you.",
-          "options": ["arrive", "will arrive", "arrived"],
+          "options": [
+            "arrive",
+            "will arrive",
+            "arrived"
+          ],
           "correctAnswer": "arrive",
           "explanationAz": "«when» olan hissədə gələcək üçün «will» işlənmir — sadə indiki zaman («arrive») olur!"
         },
         {
           "id": "u15-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_if", "lex_we", "lex_dont", "lex_will", "lex_miss", "lex_our", "lex_flight"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_we",
+            "lex_dont",
+            "lex_will",
+            "lex_miss",
+            "lex_our",
+            "lex_flight"
+          ],
           "promptAz": "Birinci şərt cümləsini tamamlayın: «Tələsməsək, uçuşumuza gecikəcəyik.»",
           "translationAz": "Tələsməsək, uçuşumuza gecikəcəyik.",
           "sentenceBefore": "If we don't hurry, we",
           "sentenceAfter": "our flight.",
           "audioText": "If we don't hurry, we will miss our flight.",
-          "options": ["will miss", "miss", "missed"],
+          "options": [
+            "will miss",
+            "miss",
+            "missed"
+          ],
           "correctAnswer": "will miss",
           "explanationAz": "«If» hissəsi indiki zamandadır («don't hurry»), nəticə hissəsi isə «will miss»!"
         },
         {
           "id": "u15-l5-e03",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_will", "lex_probably", "lex_return", "lex_tomorrow"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_will",
+            "lex_probably",
+            "lex_return",
+            "lex_tomorrow"
+          ],
           "promptAz": "Proqnoz cümləsini tamamlayın: «O (qadın) yəqin ki, sabah qayıdacaq.»",
           "translationAz": "O (qadın) yəqin ki, sabah qayıdacaq.",
           "sentenceBefore": "She",
           "sentenceAfter": "probably return tomorrow.",
           "audioText": "She will probably return tomorrow.",
-          "options": ["will", "is going", "does"],
+          "options": [
+            "will",
+            "is going",
+            "does"
+          ],
           "correctAnswer": "will",
           "explanationAz": "«will probably + fel» gələcək ehtimalı bildirir!"
         },
@@ -852,68 +1441,215 @@
           "id": "u15-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_if", "lex_the", "lex_weather", "lex_is", "lex_sunny", "lex_we", "lex_will", "lex_go", "lex_to", "lex_museum"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_the",
+            "lex_weather",
+            "lex_is",
+            "lex_sunny",
+            "lex_we",
+            "lex_will",
+            "lex_go",
+            "lex_to",
+            "lex_museum"
+          ],
           "prompt": "Hava günəşli olsa, muzeyə gedəcəyik.",
           "audioText": "If the weather is sunny, we will go to the museum.",
           "correctSentence": "If the weather is sunny we will go to the museum",
-          "tiles": ["If", "the", "weather", "is", "sunny", "we", "will", "go", "to", "the", "museum", "rain", "won't"],
-          "explanationAz": "«If the weather is sunny» (indiki zaman) + «we will go to the museum» (nəticə)."
+          "tiles": [
+            "If",
+            "the",
+            "weather",
+            "is",
+            "sunny",
+            "we",
+            "will",
+            "go",
+            "to",
+            "the",
+            "museum",
+            "rain",
+            "won't"
+          ],
+          "explanationAz": "«If the weather is sunny» (indiki zaman) + «we will go to the museum» (nəticə).",
+          "acceptedAnswers": [
+            "We will go to the museum if the weather is sunny"
+          ]
         },
         {
           "id": "u15-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_please", "lex_confirm", "lex_your", "lex_ticket", "lex_and", "lex_passport"],
-          "prompt": "Zəhmət olmasa, biletini və pasportunu təsdiqlə.",
-          "audioText": "Please confirm your ticket and passport.",
-          "correctSentence": "Please confirm your ticket and passport",
-          "tiles": ["Please", "confirm", "your", "ticket", "and", "passport", "change", "delay"],
-          "explanationAz": "«Please confirm your ticket and passport.» — səyahət hazırlığı!"
+          "lexemeIds": [
+            "lex_please",
+            "lex_confirm",
+            "lex_your",
+            "lex_flight",
+            "lex_and",
+            "lex_reservation"
+          ],
+          "prompt": "Zəhmət olmasa, uçuşunu və rezervasiyanı təsdiqlə.",
+          "audioText": "Please confirm your flight and reservation.",
+          "correctSentence": "Please confirm your flight and reservation",
+          "tiles": [
+            "Please",
+            "confirm",
+            "your",
+            "flight",
+            "and",
+            "reservation",
+            "change",
+            "delay"
+          ],
+          "explanationAz": "«Please confirm your flight and reservation.» — uçuş və rezervasiyanı təsdiqləmək!",
+          "acceptedAnswers": [
+            "Confirm your flight and reservation please",
+            "Please confirm your reservation and flight",
+            "Confirm your reservation and flight please"
+          ]
         },
         {
           "id": "u15-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_if", "lex_there", "lex_is", "lex_a", "lex_delay", "lex_i", "lex_will", "lex_wait", "lex_at", "lex_cafe"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_there",
+            "lex_is",
+            "lex_a",
+            "lex_delay",
+            "lex_i",
+            "lex_will",
+            "lex_wait",
+            "lex_at",
+            "lex_cafe"
+          ],
           "prompt": "If there is a delay, I will wait at the cafe.",
           "audioText": "If there is a delay, I will wait at the cafe.",
           "correctSentence": "Əgər gecikmə olsa mən kafedə gözləyəcəyəm",
-          "tiles": ["Əgər", "gecikmə", "olsa", "mən", "kafedə", "gözləyəcəyəm", "qayıdacağam", "uçuş"],
-          "explanationAz": "«If there is a delay, I will wait at the cafe.» — «Əgər gecikmə olsa, mən kafedə gözləyəcəyəm.»"
+          "tiles": [
+            "Əgər",
+            "gecikmə",
+            "olsa",
+            "mən",
+            "kafedə",
+            "gözləyəcəyəm",
+            "qayıdacağam",
+            "uçuş"
+          ],
+          "explanationAz": "«If there is a delay, I will wait at the cafe.» — «Əgər gecikmə olsa, mən kafedə gözləyəcəyəm.»",
+          "acceptedAnswers": [
+            "Əgər gecikmə olsa kafedə gözləyəcəyəm",
+            "Gecikmə olsa mən kafedə gözləyəcəyəm",
+            "Gecikmə olsa kafedə gözləyəcəyəm"
+          ]
         },
         {
           "id": "u15-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_i", "lex_promise", "lex_will", "lex_pack", "lex_my", "lex_suitcase", "lex_tonight"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_promise",
+            "lex_will",
+            "lex_pack",
+            "lex_my",
+            "lex_suitcase",
+            "lex_tonight"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "I promise I will pack my suitcase tonight.",
           "meaningAz": "Söz verirəm, bu axşam çamadanımı yığacağam.",
           "correctSentence": "I promise I will pack my suitcase tonight",
-          "tiles": ["I", "promise", "I", "will", "pack", "my", "suitcase", "tonight", "passport", "won't"],
+          "tiles": [
+            "I",
+            "promise",
+            "I",
+            "will",
+            "pack",
+            "my",
+            "suitcase",
+            "tonight",
+            "passport",
+            "won't"
+          ],
           "explanationAz": "«I promise I will pack my suitcase tonight.» — söz verərkən «will» işlənir!"
         },
         {
           "id": "u15-l5-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_maybe", "lex_we", "lex_will", "lex_visit", "lex_the", "lex_museum", "lex_later"],
+          "lexemeIds": [
+            "lex_maybe",
+            "lex_we",
+            "lex_will",
+            "lex_visit",
+            "lex_the",
+            "lex_museum",
+            "lex_later"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Maybe we will visit the museum later.",
           "meaningAz": "Bəlkə bir azdan muzeyə baş çəkərik.",
           "correctSentence": "Maybe we will visit the museum later",
-          "tiles": ["Maybe", "we", "will", "visit", "the", "museum", "later", "probably", "soon"],
+          "tiles": [
+            "Maybe",
+            "we",
+            "will",
+            "visit",
+            "the",
+            "museum",
+            "later",
+            "probably",
+            "soon"
+          ],
           "explanationAz": "«visit the museum» ifadəsində «to» işlənmir!"
         },
         {
           "id": "u15-l5-e09",
           "type": "match_pairs",
-          "lexemeIds": ["lex_probably", "lex_delay", "lex_reservation", "lex_change", "lex_available"],
+          "lexemeIds": [
+            "lex_probably",
+            "lex_delay",
+            "lex_reservation",
+            "lex_change",
+            "lex_available"
+          ],
           "promptAz": "Bölmə 15-in əsas sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "çox güman ki", "en": "probably", "audioText": "probably", "lexemeId": "lex_probably" },
-            { "id": "p2", "az": "gecikmə", "en": "delay", "audioText": "delay", "lexemeId": "lex_delay" },
-            { "id": "p3", "az": "rezervasiya / bron", "en": "reservation", "audioText": "reservation", "lexemeId": "lex_reservation" },
-            { "id": "p4", "az": "dəyişmək", "en": "change", "audioText": "change", "lexemeId": "lex_change" },
-            { "id": "p5", "az": "mövcud / boş", "en": "available", "audioText": "available", "lexemeId": "lex_available" }
+            {
+              "id": "p1",
+              "az": "çox güman ki",
+              "en": "probably",
+              "audioText": "probably",
+              "lexemeId": "lex_probably"
+            },
+            {
+              "id": "p2",
+              "az": "gecikmə",
+              "en": "delay",
+              "audioText": "delay",
+              "lexemeId": "lex_delay"
+            },
+            {
+              "id": "p3",
+              "az": "rezervasiya / bron",
+              "en": "reservation",
+              "audioText": "reservation",
+              "lexemeId": "lex_reservation"
+            },
+            {
+              "id": "p4",
+              "az": "dəyişmək",
+              "en": "change",
+              "audioText": "change",
+              "lexemeId": "lex_change"
+            },
+            {
+              "id": "p5",
+              "az": "mövcud / boş",
+              "en": "available",
+              "audioText": "available",
+              "lexemeId": "lex_available"
+            }
           ],
           "explanationAz": "Bölmə 15 lüğətini əla təkrarladınız!"
         },
@@ -921,33 +1657,67 @@
           "id": "u15-l5-e10",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_if", "lex_it", "lex_rain", "lex_the", "lex_guide", "lex_will", "lex_help", "lex_us"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_it",
+            "lex_rain",
+            "lex_the",
+            "lex_guide",
+            "lex_will",
+            "lex_help",
+            "lex_us"
+          ],
           "prompt": "If it rains, the guide will help us.",
           "audioText": "If it rains, the guide will help us.",
           "correctAnswer": "Əgər yağış yağsa bələdçi bizə kömək edəcək",
-          "acceptedAnswers": ["Yağış yağsa bələdçi bizə kömək edəcək"],
+          "acceptedAnswers": [
+            "Yağış yağsa bələdçi bizə kömək edəcək",
+            "Əgər yağış yağarsa bələdçi bizə kömək edəcək",
+            "Yağış yağarsa bələdçi bizə kömək edəcək",
+            "Əgər yağış yağsa bizə bələdçi kömək edəcək",
+            "Yağış yağsa bizə bələdçi kömək edəcək",
+            "Bələdçi yağış yağsa bizə kömək edəcək"
+          ],
           "explanationAz": "«If it rains, the guide will help us.» — «Əgər yağış yağsa, bələdçi bizə kömək edəcək.»"
         },
         {
           "id": "u15-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_think", "lex_this", "lex_city", "lex_is", "lex_safe"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_think",
+            "lex_this",
+            "lex_city",
+            "lex_is",
+            "lex_safe"
+          ],
           "prompt": "Düşünürəm ki, bu şəhər təhlükəsizdir.",
           "audioText": "I think this city is safe.",
           "correctAnswer": "I think this city is safe",
-          "acceptedAnswers": ["I think that this city is safe"],
+          "acceptedAnswers": [
+            "I think that this city is safe"
+          ],
           "explanationAz": "«I think (that) this city is safe.» — fikir bildirərkən «that» işlədilə də bilər, atıla da bilər."
         },
         {
           "id": "u15-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_promise", "lex_wont"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_promise",
+            "lex_wont",
+            "lex_late"
+          ],
           "prompt": "Söz verirəm, gecikməyəcəyəm.",
           "audioText": "I promise I won't be late.",
           "correctAnswer": "I promise I won't be late",
-          "acceptedAnswers": ["I promise that I won't be late"],
+          "acceptedAnswers": [
+            "I promise that I won't be late",
+            "I promise not to be late",
+            "I won't be late I promise"
+          ],
           "explanationAz": "Əla! «I promise I won't be late.» — Bölmə 15-i uğurla başa vurdunuz!"
         }
       ]

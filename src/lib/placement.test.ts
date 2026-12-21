@@ -45,7 +45,7 @@ describe("Tier-gated Placement Scoring Engine (placement.ts)", () => {
     expect(res.bonusXp).toBe(13);
   });
 
-  it("maps partial A1 scores (< 75%) monotonically within Units 1–7 and ignores lucky higher guesses", () => {
+  it("maps partial A1 scores (< 75%) monotonically within Units 1–6 and ignores lucky higher guesses", () => {
     expect(computePlacementOutcome(makeResults(1, 0, 0, 0), 32).unlockedUnit).toBe(2);
     expect(computePlacementOutcome(makeResults(2, 0, 0, 0), 32).unlockedUnit).toBe(3);
     expect(computePlacementOutcome(makeResults(4, 0, 0, 0), 32).unlockedUnit).toBe(5);
@@ -56,32 +56,34 @@ describe("Tier-gated Placement Scoring Engine (placement.ts)", () => {
     expect(luckyHigher.b2Correct).toBe(6);
   });
 
-  it("places borderline A1 (6/8 A1, <= 1/8 A2) at Unit 8", () => {
-    expect(computePlacementOutcome(makeResults(6, 0, 0, 0), 32).unlockedUnit).toBe(8);
+  it("places borderline A1 (6/8 A1, <= 1/8 A2) at Units 7–8", () => {
+    expect(computePlacementOutcome(makeResults(6, 0, 0, 0), 32).unlockedUnit).toBe(7);
     expect(computePlacementOutcome(makeResults(6, 1, 0, 0), 32).unlockedUnit).toBe(8);
   });
 
-  it("gates A2 (< 75% A2) monotonically across Units 9–15 and ignores lucky B1/B2 guesses", () => {
+  it("gates A2 (< 75% A2) monotonically across Units 9–14 (with 1-unit penalty if A1=6) and ignores lucky B1/B2 guesses", () => {
     expect(computePlacementOutcome(makeResults(8, 0, 0, 0), 32).unlockedUnit).toBe(9);
+    expect(computePlacementOutcome(makeResults(6, 2, 0, 0), 32).unlockedUnit).toBe(10);
     expect(computePlacementOutcome(makeResults(7, 2, 0, 0), 32).unlockedUnit).toBe(11);
     expect(computePlacementOutcome(makeResults(8, 4, 6, 6), 32).unlockedUnit).toBe(13);
-    expect(computePlacementOutcome(makeResults(8, 5, 8, 8), 32).unlockedUnit).toBe(15);
+    expect(computePlacementOutcome(makeResults(8, 5, 8, 8), 32).unlockedUnit).toBe(14);
   });
 
-  it("places borderline A2 (8/8 A1, 6/8 A2, <= 1/8 B1) at Unit 16", () => {
-    expect(computePlacementOutcome(makeResults(8, 6, 0, 0), 32).unlockedUnit).toBe(16);
+  it("places borderline A2 (8/8 A1, 6/8 A2, <= 1/8 B1) at Units 15–16", () => {
+    expect(computePlacementOutcome(makeResults(8, 6, 0, 0), 32).unlockedUnit).toBe(15);
     expect(computePlacementOutcome(makeResults(8, 6, 1, 0), 32).unlockedUnit).toBe(16);
   });
 
-  it("gates B1 (< 75% B1) monotonically across Units 17–23 and ignores lucky B2 guesses", () => {
+  it("gates B1 (< 75% B1) monotonically across Units 17–22 (with 1-unit penalty if A2=6) and ignores lucky B2 guesses", () => {
     expect(computePlacementOutcome(makeResults(8, 7, 0, 0), 32).unlockedUnit).toBe(17);
+    expect(computePlacementOutcome(makeResults(8, 6, 2, 0), 32).unlockedUnit).toBe(18);
     expect(computePlacementOutcome(makeResults(8, 8, 2, 6), 32).unlockedUnit).toBe(19);
     expect(computePlacementOutcome(makeResults(8, 8, 4, 8), 32).unlockedUnit).toBe(21);
-    expect(computePlacementOutcome(makeResults(8, 8, 5, 8), 32).unlockedUnit).toBe(23);
+    expect(computePlacementOutcome(makeResults(8, 8, 5, 8), 32).unlockedUnit).toBe(22);
   });
 
-  it("places borderline B1 (8/8 A1, 8/8 A2, 6/8 B1, <= 1/8 B2) at Unit 24", () => {
-    expect(computePlacementOutcome(makeResults(8, 8, 6, 0), 32).unlockedUnit).toBe(24);
+  it("places borderline B1 (8/8 A1, 8/8 A2, 6/8 B1, <= 1/8 B2) at Units 23–24", () => {
+    expect(computePlacementOutcome(makeResults(8, 8, 6, 0), 32).unlockedUnit).toBe(23);
     expect(computePlacementOutcome(makeResults(8, 8, 6, 1), 32).unlockedUnit).toBe(24);
   });
 
@@ -97,6 +99,39 @@ describe("Tier-gated Placement Scoring Engine (placement.ts)", () => {
     expect(computePlacementOutcome(makeResults(8, 8, 6, 8), 32).unlockedUnit).toBe(31);
     // 7/8 A1 + 7/8 A2 + 7/8 B1 + 8/8 B2 unlocks Unit 32
     expect(computePlacementOutcome(makeResults(7, 7, 7, 8), 32).unlockedUnit).toBe(32);
+  });
+
+  it("makes every unit 1..32 reachable and stays monotonically non-decreasing across all 6,561 score combinations", () => {
+    const reachable = new Set<number>();
+
+    for (let a1 = 0; a1 <= 8; a1++) {
+      for (let a2 = 0; a2 <= 8; a2++) {
+        for (let b1 = 0; b1 <= 8; b1++) {
+          for (let b2 = 0; b2 <= 8; b2++) {
+            const cur = computePlacementOutcome(makeResults(a1, a2, b1, b2), 32).unlockedUnit;
+            reachable.add(cur);
+
+            if (a1 < 8) {
+              expect(computePlacementOutcome(makeResults(a1 + 1, a2, b1, b2), 32).unlockedUnit).toBeGreaterThanOrEqual(cur);
+            }
+            if (a2 < 8) {
+              expect(computePlacementOutcome(makeResults(a1, a2 + 1, b1, b2), 32).unlockedUnit).toBeGreaterThanOrEqual(cur);
+            }
+            if (b1 < 8) {
+              expect(computePlacementOutcome(makeResults(a1, a2, b1 + 1, b2), 32).unlockedUnit).toBeGreaterThanOrEqual(cur);
+            }
+            if (b2 < 8) {
+              expect(computePlacementOutcome(makeResults(a1, a2, b1, b2 + 1), 32).unlockedUnit).toBeGreaterThanOrEqual(cur);
+            }
+          }
+        }
+      }
+    }
+
+    expect(reachable.size).toBe(32);
+    for (let unit = 1; unit <= 32; unit++) {
+      expect(reachable.has(unit)).toBe(true);
+    }
   });
 
   it("awards full Unit 32 unlock and capped bonus XP (90) on 32/32", () => {

@@ -65,6 +65,33 @@ describe("Smart Answer Grader (grader.ts)", () => {
       });
       expect(res.isCorrect).toBe(true);
     });
+
+    it("folds English Latin diacritics (café <-> cafe) and hyphenated e-mail(s) without affecting Azerbaijani", () => {
+      const cafe = gradeAnswer("This is the worst café in the city", "This is the worst cafe in the city", {
+        targetLanguage: "en",
+      });
+      expect(cafe.isCorrect).toBe(true);
+      expect(cafe.isExact).toBe(true);
+
+      const email = gradeAnswer("She wrote two e-mails today", "She wrote two emails today", {
+        targetLanguage: "en",
+      });
+      expect(email.isCorrect).toBe(true);
+      expect(email.isExact).toBe(true);
+
+      const singleEmail = gradeAnswer("Check my e-mail", "Check my email", {
+        targetLanguage: "en",
+      });
+      expect(singleEmail.isCorrect).toBe(true);
+      expect(singleEmail.isExact).toBe(true);
+
+      // Azerbaijani diacritics must still trigger diacriticReminder (never folded away)
+      const azRes = gradeAnswer("men cay icirem", "Mən çay içirəm", {
+        targetLanguage: "az",
+      });
+      expect(azRes.isCorrect).toBe(true);
+      expect(azRes.diacriticReminder).toBe(true);
+    });
   });
 
   describe("Azerbaijani ASCII keyboard normalization & diacriticReminder", () => {

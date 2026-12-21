@@ -32,7 +32,7 @@
       },
       {
         "headingAz": "2. Məsləhət Vermək: «should / shouldn't» («to»suz!)",
-        "explanationAz": "Məsləhət verərkən «should» (-malı/-məli) və «shouldn't» (etməməlisən) işlənir. Bütün şəxslərlə forması dəyişmir və özündən sonra «to» gəlmir:",
+        "explanationAz": "Məsləhət verərkən «should» (-malı/-məli) və «shouldn't» (etməməlisən) işlənir. Bütün şəxslərlə forması dəyişmir və özündən sonra «to» gəlmir: Sifətlərlə «olmaq» üçün «should / must + be + sifət» işlənir: «You must be careful!» (Ehtiyatlı olmalısan!).",
         "contrastPairs": [
           {
             "az": "Sən həkimə görünməlisən.",
@@ -46,7 +46,7 @@
             "en": "He shouldn't drink cold water.",
             "audioText": "He shouldn't drink cold water.",
             "wrongEn": "He doesn't should drink cold water.",
-            "noteAz": "«should»un inkarı «shouldn't»dir; «don't / doesn't» ilə işlənmir."
+            "noteAz": "«should»un inkarı «shouldn't»dır; «don't / doesn't» ilə işlənmir."
           }
         ]
       },
@@ -68,7 +68,7 @@
             "noteAz": "Təhlükə və qəti qadağa üçün «mustn't» («qadağandır») işlədilir."
           }
         ],
-        "phoneticNoteAz": "Tələffüz qeydləri: «should» («şud») və «shouldn't» («ŞU-dınt») sözlərində «l» oxunmur; «mustn't» («MA-sınt») sözündə birinci «t» oxunmur! «pharmacy» («FAR-ma-si») sözündə «ph=/f/», «stomach» («STA-mık») və «headache» («HED-eyk») sözlərində isə «ch=/k/» kimi tələffüz olunur."
+        "phoneticNoteAz": "Tələffüz qeydləri: «should» («şud») və «shouldn't» («ŞU-dınt») sözlərində «l» oxunmur; «mustn't» («MA-sınt») sözündə birinci «t» oxunmur! «pharmacy» («FAR-mı-si») sözündə «ph=/f/», «stomach» («STA-mık») və «headache» («HED-eyk») sözlərində isə «ch=/k/» kimi tələffüz olunur."
       }
     ]
   },
@@ -86,50 +86,76 @@
         {
           "id": "u11-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_head", "lex_stomach"],
+          "lexemeIds": [
+            "lex_head",
+            "lex_stomach"
+          ],
           "wordEn": "head / stomach",
           "audioText": "head, stomach",
           "icon": "activity",
-          "phoneticHintAz": "«hed» (baş) | «STA-mık» (mədə — «ch» = «k»!)",
+          "phoneticHintAz": "«hed» («ea» = qısa «e») | «STA-mık» (sondakı «ch» = «k»!)",
           "promptAz": "«head» və «stomach» sözlərinin tərcüməsi nədir?",
-          "options": ["baş və mədə", "əl və göz", "bel və diş", "üz və qol"],
+          "options": [
+            "baş və mədə",
+            "əl və göz",
+            "bel və diş",
+            "üz və qol"
+          ],
           "correctAnswer": "baş və mədə",
           "explanationAz": "«head» — baş, «stomach» — mədə / qarın deməkdir («ch» burada «k» kimi oxunur)."
         },
         {
           "id": "u11-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_back", "lex_hand"],
+          "lexemeIds": [
+            "lex_back",
+            "lex_hand"
+          ],
           "wordEn": "back / hand",
           "audioText": "back, hand",
           "icon": "wave",
-          "phoneticHintAz": "«bək» (bel / arxa) | «hənd» (əl) — hər ikisi bizim «ə» səsi ilə!",
+          "phoneticHintAz": "«bək» | «hənd» — hər ikisi bizim «ə» səsi ilə!",
           "promptAz": "«back» və «hand» bədən üzvləri hansılardır?",
-          "options": ["bel və əl", "baş və göz", "mədə və diş", "göz və əl"],
+          "options": [
+            "bel və əl",
+            "baş və göz",
+            "mədə və diş",
+            "göz və əl"
+          ],
           "correctAnswer": "bel və əl",
           "explanationAz": "«back» — bel / arxa (həmçinin «geri»), «hand» — əl deməkdir."
         },
         {
           "id": "u11-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_eye", "lex_tooth"],
+          "lexemeIds": [
+            "lex_eye",
+            "lex_tooth"
+          ],
           "wordEn": "eye / tooth",
           "audioText": "eye, tooth",
           "icon": "smile",
-          "phoneticHintAz": "«ay» (göz — «I» ilə eyni!) | «tu:th» (diş, cəmi: «teeth» — «ti:th»)",
+          "phoneticHintAz": "«ay» («I» ilə eyni!) | «tu:th» («th» dişlər arasında kar; cəmi: «teeth» — «ti:th»)",
           "promptAz": "«eye» və «tooth» sözləri nə deməkdir?",
-          "options": ["göz və diş", "baş və bel", "əl və mədə", "diş və əl"],
+          "options": [
+            "göz və diş",
+            "baş və bel",
+            "əl və mədə",
+            "diş və əl"
+          ],
           "correctAnswer": "göz və diş",
           "explanationAz": "«eye» — göz, «tooth» — diş (qaydasız cəm forması: «teeth»)."
         },
         {
           "id": "u11-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_hurt"],
+          "lexemeIds": [
+            "lex_hurt"
+          ],
           "wordEn": "My head hurts.",
           "audioText": "My head hurts.",
           "icon": "activity",
-          "phoneticHintAz": "«may hed hö:rts» — «hurt» = ağrımaq (təkdə «hurts»)",
+          "phoneticHintAz": "«may hed hö:rts» — uzun «ö:r»; təkdə «-s» artırılır",
           "promptAz": "«My head hurts» cümləsi nə deməkdir?",
           "options": [
             "Başım ağrıyır",
@@ -143,26 +169,44 @@
         {
           "id": "u11-l1-e05",
           "type": "fill_blank",
-          "lexemeIds": ["lex_my", "lex_stomach", "lex_hurt", "lex_today"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_stomach",
+            "lex_hurt",
+            "lex_today"
+          ],
           "promptAz": "Boşluğu doldurun: «Bu gün mədəm ağrıyır.»",
           "translationAz": "Bu gün mədəm ağrıyır.",
           "sentenceBefore": "My",
           "sentenceAfter": "hurts today.",
           "audioText": "My stomach hurts today.",
-          "options": ["stomach", "hand", "eye"],
+          "options": [
+            "stomach",
+            "hand",
+            "eye"
+          ],
           "correctAnswer": "stomach",
           "explanationAz": "«stomach» — mədə / qarın deməkdir."
         },
         {
           "id": "u11-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_my", "lex_back", "lex_hurt", "lex_now"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_back",
+            "lex_hurt",
+            "lex_now"
+          ],
           "promptAz": "Boşluğu doldurun: «İndi belim ağrıyır.»",
           "translationAz": "İndi belim ağrıyır.",
           "sentenceBefore": "My",
           "sentenceAfter": "hurts now.",
           "audioText": "My back hurts now.",
-          "options": ["back", "tooth", "head"],
+          "options": [
+            "back",
+            "tooth",
+            "head"
+          ],
           "correctAnswer": "back",
           "explanationAz": "«back» bədən üzvü kimi «bel» mənasını verir."
         },
@@ -170,47 +214,120 @@
           "id": "u11-l1-e07",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_her", "lex_eye", "lex_are", "lex_big"],
+          "lexemeIds": [
+            "lex_her",
+            "lex_eye",
+            "lex_are",
+            "lex_big"
+          ],
           "prompt": "Onun gözləri böyükdür.",
           "contextHintAz": "Leylanın gözləri (sahib qadındır)",
           "audioText": "Her eyes are big.",
           "correctSentence": "Her eyes are big",
-          "tiles": ["Her", "eyes", "are", "big", "His", "is", "hand"],
+          "tiles": [
+            "Her",
+            "eyes",
+            "are",
+            "big",
+            "His",
+            "is",
+            "hand"
+          ],
           "explanationAz": "Sahib Leyla (qadın) olduğu üçün «Her eyes are big.» deyilir."
         },
         {
           "id": "u11-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_my", "lex_tooth", "lex_hurt"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_tooth",
+            "lex_hurt"
+          ],
           "prompt": "Mənim dişlərim ağrıyır.",
           "audioText": "My teeth hurt.",
           "correctSentence": "My teeth hurt",
-          "tiles": ["My", "teeth", "hurt", "tooth", "hurts", "hands"],
+          "tiles": [
+            "My",
+            "teeth",
+            "hurt",
+            "tooth",
+            "hurts",
+            "hands"
+          ],
           "explanationAz": "«tooth» sözünün cəmi «teeth»dir və cəm olduğu üçün «hurt» «-s» qəbul etmir!"
         },
         {
           "id": "u11-l1-e09",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_my", "lex_hand", "lex_hurt", "lex_today"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_hand",
+            "lex_hurt",
+            "lex_today"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "My hand hurts today.",
           "meaningAz": "Bu gün əlim ağrıyır.",
           "correctSentence": "My hand hurts today",
-          "tiles": ["My", "hand", "hurts", "today", "head", "hurt", "yesterday"],
+          "tiles": [
+            "My",
+            "hand",
+            "hurts",
+            "today",
+            "head",
+            "hurt",
+            "yesterday"
+          ],
           "explanationAz": "«My hand hurts today.» — «Bu gün əlim ağrıyır.»"
         },
         {
           "id": "u11-l1-e10",
           "type": "match_pairs",
-          "lexemeIds": ["lex_head", "lex_stomach", "lex_back", "lex_eye", "lex_tooth"],
+          "lexemeIds": [
+            "lex_head",
+            "lex_stomach",
+            "lex_back",
+            "lex_eye",
+            "lex_tooth"
+          ],
           "promptAz": "Bədən üzvlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "baş", "en": "head", "audioText": "head", "lexemeId": "lex_head" },
-            { "id": "p2", "az": "mədə / qarın", "en": "stomach", "audioText": "stomach", "lexemeId": "lex_stomach" },
-            { "id": "p3", "az": "bel", "en": "back", "audioText": "back", "lexemeId": "lex_back" },
-            { "id": "p4", "az": "göz", "en": "eye", "audioText": "eye", "lexemeId": "lex_eye" },
-            { "id": "p5", "az": "diş", "en": "tooth", "audioText": "tooth", "lexemeId": "lex_tooth" }
+            {
+              "id": "p1",
+              "az": "baş",
+              "en": "head",
+              "audioText": "head",
+              "lexemeId": "lex_head"
+            },
+            {
+              "id": "p2",
+              "az": "mədə / qarın",
+              "en": "stomach",
+              "audioText": "stomach",
+              "lexemeId": "lex_stomach"
+            },
+            {
+              "id": "p3",
+              "az": "bel",
+              "en": "back",
+              "audioText": "back",
+              "lexemeId": "lex_back"
+            },
+            {
+              "id": "p4",
+              "az": "göz",
+              "en": "eye",
+              "audioText": "eye",
+              "lexemeId": "lex_eye"
+            },
+            {
+              "id": "p5",
+              "az": "diş",
+              "en": "tooth",
+              "audioText": "tooth",
+              "lexemeId": "lex_tooth"
+            }
           ],
           "explanationAz": "Əla! Əsas bədən üzvlərini dəqiq öyrəndiniz."
         },
@@ -218,11 +335,24 @@
           "id": "u11-l1-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_my", "lex_head", "lex_hurt", "lex_today"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_head",
+            "lex_hurt",
+            "lex_today"
+          ],
           "prompt": "Bu gün başım ağrıyır.",
           "audioText": "My head hurts today.",
           "correctAnswer": "My head hurts today",
-          "acceptedAnswers": ["Today my head hurts"],
+          "acceptedAnswers": [
+            "Today my head hurts",
+            "I have a headache today",
+            "Today I have a headache",
+            "I have got a headache today",
+            "Today I have got a headache",
+            "My head is hurting today",
+            "Today my head is hurting"
+          ],
           "explanationAz": "«My head hurts today.» — ağrını bildirməyin ən təbii yolu!"
         }
       ]
@@ -240,7 +370,10 @@
         {
           "id": "u11-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_sick", "lex_feel"],
+          "lexemeIds": [
+            "lex_sick",
+            "lex_feel"
+          ],
           "wordEn": "I feel sick.",
           "audioText": "I feel sick.",
           "icon": "thermometer",
@@ -258,11 +391,14 @@
         {
           "id": "u11-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_headache", "lex_fever"],
+          "lexemeIds": [
+            "lex_headache",
+            "lex_fever"
+          ],
           "wordEn": "headache / fever",
           "audioText": "a headache, a fever",
           "icon": "frown",
-          "phoneticHintAz": "«HED-eyk» (baş ağrısı — «ch» = «k») | «Fİ:-vır» (qızdırma)",
+          "phoneticHintAz": "«HED-eyk» («ch» = «k») | «Fİ:-vır» (uzun «i:»)",
           "promptAz": "«headache» və «fever» hansı simptomlardır?",
           "options": [
             "baş ağrısı və qızdırma",
@@ -276,11 +412,13 @@
         {
           "id": "u11-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_a_cold"],
+          "lexemeIds": [
+            "lex_a_cold"
+          ],
           "wordEn": "have a cold",
           "audioText": "Nigar has a cold today.",
           "icon": "snowflake",
-          "phoneticHintAz": "«a kould» — xəstəlik mənasında «have a cold» kimi «a» artiklı ilə işlənir!",
+          "phoneticHintAz": "«həv ı kould» — xəstəlik bildirəndə «a» artiklı ilə işlənir!",
           "promptAz": "«Nigar has a cold today» nə deməkdir?",
           "options": [
             "Bu gün Nigarın soyuqdəyməsi var",
@@ -294,11 +432,14 @@
         {
           "id": "u11-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_hospital", "lex_pharmacy"],
+          "lexemeIds": [
+            "lex_hospital",
+            "lex_pharmacy"
+          ],
           "wordEn": "hospital / pharmacy",
           "audioText": "hospital, pharmacy",
           "icon": "hospital",
-          "phoneticHintAz": "«HOS-pi-tıl» (xəstəxana) | «FAR-ma-si» (aptek — «ph» = «f»!)",
+          "phoneticHintAz": "«HOS-pi-tıl» | «FAR-mı-si» («ph» = «f»!)",
           "promptAz": "«hospital» və «pharmacy» sözlərinin mənası nədir?",
           "options": [
             "xəstəxana və aptek",
@@ -312,11 +453,13 @@
         {
           "id": "u11-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_medicine"],
+          "lexemeIds": [
+            "lex_medicine"
+          ],
           "wordEn": "take medicine",
           "audioText": "take medicine",
           "icon": "pill",
-          "phoneticHintAz": "«teyk ME-di-sın» — dərman qəbul etmək = «take medicine» («drink» yox!)",
+          "phoneticHintAz": "«teyk ME-di-sın» — «drink» yox, həmişə «take» ilə işlənir!",
           "promptAz": "«medicine» sözü və «take medicine» ifadəsi nə deməkdir?",
           "options": [
             "dərman / dərman qəbul etmək",
@@ -330,26 +473,46 @@
         {
           "id": "u11-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_take", "lex_medicine", "lex_in", "lex_the", "lex_morning"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_take",
+            "lex_medicine",
+            "lex_in",
+            "lex_the",
+            "lex_morning"
+          ],
           "promptAz": "Düzgün feli seçin: «Mən səhər dərman qəbul edirəm.»",
           "translationAz": "Mən səhər dərman qəbul edirəm.",
           "sentenceBefore": "I",
           "sentenceAfter": "medicine in the morning.",
           "audioText": "I take medicine in the morning.",
-          "options": ["take", "drink", "eat"],
+          "options": [
+            "take",
+            "drink",
+            "eat"
+          ],
           "correctAnswer": "take",
           "explanationAz": "Dərman üçün «drink» yox, həmişə «take medicine» işlənir!"
         },
         {
           "id": "u11-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_has", "lex_a_cold", "lex_today"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_has",
+            "lex_a_cold",
+            "lex_today"
+          ],
           "promptAz": "Boşluğu doldurun: «Bu gün onun (Leylanın) soyuqdəyməsi var.»",
           "translationAz": "Bu gün onun soyuqdəyməsi var.",
           "sentenceBefore": "She",
           "sentenceAfter": "today.",
           "audioText": "She has a cold today.",
-          "options": ["has a cold", "is a cold", "has cold"],
+          "options": [
+            "has a cold",
+            "is a cold",
+            "has cold"
+          ],
           "correctAnswer": "has a cold",
           "explanationAz": "Soyuqdəymə üçün «have / has a cold» («a» artiklı ilə) işlənir."
         },
@@ -357,35 +520,110 @@
           "id": "u11-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_went", "lex_to", "lex_the", "lex_pharmacy", "lex_because", "lex_had", "lex_a", "lex_headache"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_went",
+            "lex_to",
+            "lex_the",
+            "lex_pharmacy",
+            "lex_because",
+            "lex_had",
+            "lex_a",
+            "lex_headache"
+          ],
           "prompt": "Mən aptekə getdim, çünki baş ağrım var idi.",
           "audioText": "I went to the pharmacy because I had a headache.",
           "correctSentence": "I went to the pharmacy because I had a headache",
-          "tiles": ["I", "went", "to", "the", "pharmacy", "because", "I", "had", "a", "headache", "hospital", "fever"],
+          "tiles": [
+            "I",
+            "went",
+            "to",
+            "the",
+            "pharmacy",
+            "because",
+            "I",
+            "had",
+            "a",
+            "headache",
+            "hospital",
+            "fever"
+          ],
           "explanationAz": "«I went to the pharmacy because I had a headache.» — keçmişdə səbəb cümləsi!"
         },
         {
           "id": "u11-l2-e09",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_my", "lex_sister", "lex_work", "lex_in", "lex_a", "lex_hospital"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_sister",
+            "lex_work",
+            "lex_in",
+            "lex_a",
+            "lex_hospital"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "My sister works in a hospital.",
           "meaningAz": "Bacım xəstəxanada işləyir.",
           "correctSentence": "My sister works in a hospital",
-          "tiles": ["My", "sister", "works", "in", "a", "hospital", "pharmacy", "work"],
+          "tiles": [
+            "My",
+            "sister",
+            "works",
+            "in",
+            "a",
+            "hospital",
+            "pharmacy",
+            "work"
+          ],
           "explanationAz": "«My sister works in a hospital.» — «Bacım xəstəxanada işləyir.»"
         },
         {
           "id": "u11-l2-e10",
           "type": "match_pairs",
-          "lexemeIds": ["lex_sick", "lex_feel", "lex_headache", "lex_fever", "lex_pharmacy"],
+          "lexemeIds": [
+            "lex_sick",
+            "lex_feel",
+            "lex_headache",
+            "lex_fever",
+            "lex_pharmacy"
+          ],
           "promptAz": "Simptom və məkan sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "xəstə", "en": "sick", "audioText": "sick", "lexemeId": "lex_sick" },
-            { "id": "p2", "az": "hiss etmək", "en": "feel", "audioText": "feel", "lexemeId": "lex_feel" },
-            { "id": "p3", "az": "baş ağrısı", "en": "headache", "audioText": "headache", "lexemeId": "lex_headache" },
-            { "id": "p4", "az": "qızdırma / hərarət", "en": "fever", "audioText": "fever", "lexemeId": "lex_fever" },
-            { "id": "p5", "az": "aptek", "en": "pharmacy", "audioText": "pharmacy", "lexemeId": "lex_pharmacy" }
+            {
+              "id": "p1",
+              "az": "xəstə",
+              "en": "sick",
+              "audioText": "sick",
+              "lexemeId": "lex_sick"
+            },
+            {
+              "id": "p2",
+              "az": "hiss etmək",
+              "en": "feel",
+              "audioText": "feel",
+              "lexemeId": "lex_feel"
+            },
+            {
+              "id": "p3",
+              "az": "baş ağrısı",
+              "en": "headache",
+              "audioText": "headache",
+              "lexemeId": "lex_headache"
+            },
+            {
+              "id": "p4",
+              "az": "qızdırma / hərarət",
+              "en": "fever",
+              "audioText": "fever",
+              "lexemeId": "lex_fever"
+            },
+            {
+              "id": "p5",
+              "az": "aptek",
+              "en": "pharmacy",
+              "audioText": "pharmacy",
+              "lexemeId": "lex_pharmacy"
+            }
           ],
           "explanationAz": "Həkim və aptek lüğətini əla mənimsədiniz!"
         },
@@ -393,23 +631,57 @@
           "id": "u11-l2-e11",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_i", "lex_feel", "lex_better", "lex_today"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_feel",
+            "lex_better",
+            "lex_today"
+          ],
           "prompt": "I feel better today.",
           "audioText": "I feel better today.",
           "correctSentence": "Bu gün özümü daha yaxşı hiss edirəm",
-          "tiles": ["Bu", "gün", "özümü", "daha", "yaxşı", "hiss", "edirəm", "pis", "dünən"],
-          "explanationAz": "«I feel better today.» — «Bu gün özümü daha yaxşı hiss edirəm.»"
+          "tiles": [
+            "Bu",
+            "gün",
+            "özümü",
+            "daha",
+            "yaxşı",
+            "hiss",
+            "edirəm",
+            "pis",
+            "dünən"
+          ],
+          "explanationAz": "«I feel better today.» — «Bu gün özümü daha yaxşı hiss edirəm.»",
+          "acceptedAnswers": [
+            "Özümü bu gün daha yaxşı hiss edirəm"
+          ]
         },
         {
           "id": "u11-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_is", "lex_sick", "lex_and", "lex_has", "lex_a", "lex_fever"],
-          "prompt": "O xəstədir və qızdırması var.",
+          "lexemeIds": [
+            "lex_he",
+            "lex_is",
+            "lex_sick",
+            "lex_and",
+            "lex_has",
+            "lex_a",
+            "lex_fever"
+          ],
+          "prompt": "O, xəstədir və qızdırması var.",
           "contextHintAz": "Murad (kişi)",
           "audioText": "He is sick and has a fever.",
           "correctAnswer": "He is sick and has a fever",
-          "acceptedAnswers": ["He is sick and he has a fever"],
+          "acceptedAnswers": [
+            "He is sick and he has a fever",
+            "He is ill and has a fever",
+            "He is ill and he has a fever",
+            "He is sick and has got a fever",
+            "He is sick and he has got a fever",
+            "He is ill and has got a fever",
+            "He is ill and he has got a fever"
+          ],
           "explanationAz": "Murad (kişi) olduğu üçün «He is sick and has a fever.»"
         }
       ]
@@ -427,7 +699,10 @@
         {
           "id": "u11-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_should", "lex_shouldnt"],
+          "lexemeIds": [
+            "lex_should",
+            "lex_shouldnt"
+          ],
           "wordEn": "should / shouldn't",
           "audioText": "should, shouldn't",
           "icon": "lightbulb",
@@ -445,11 +720,14 @@
         {
           "id": "u11-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_advice", "lex_problem"],
+          "lexemeIds": [
+            "lex_advice",
+            "lex_problem"
+          ],
           "wordEn": "some advice / a problem",
           "audioText": "some advice, a problem",
           "icon": "message",
-          "phoneticHintAz": "«sam ad-VAYS» (məsləhət — sayılmır!) | «a PROB-lım» (problem)",
+          "phoneticHintAz": "«sam ıd-VAYS» (sayılmır!) | «ı PROB-lım»",
           "promptAz": "«advice» və «problem» sözlərinin tərcüməsi nədir?",
           "options": [
             "məsləhət və problem",
@@ -463,11 +741,13 @@
         {
           "id": "u11-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_rest"],
+          "lexemeIds": [
+            "lex_rest"
+          ],
           "wordEn": "rest at home",
           "audioText": "rest at home",
           "icon": "bed",
-          "phoneticHintAz": "«rest» — həm isim («istirahət»), həm fel («dincəlmək») kimi işlənir",
+          "phoneticHintAz": "«rest ət houm» — ilk söz həm isim, həm fel kimi işlənir",
           "promptAz": "«rest» sözünün mənası nədir?",
           "options": [
             "istirahət / dincəlmək",
@@ -481,11 +761,14 @@
         {
           "id": "u11-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_healthy", "lex_exercise"],
+          "lexemeIds": [
+            "lex_healthy",
+            "lex_exercise"
+          ],
           "wordEn": "healthy / exercise",
           "audioText": "healthy, exercise",
           "icon": "activity",
-          "phoneticHintAz": "«HEL-thi» (sağlam / faydalı) | «EK-sır-sayz» (idman / məşq)",
+          "phoneticHintAz": "«HEL-thi» («th» dilin ucu dişlərin arasında kar) | «EK-sır-sayz»",
           "promptAz": "«healthy» və «exercise» sözləri nə deməkdir?",
           "options": [
             "sağlam və idman / məşq",
@@ -499,26 +782,46 @@
         {
           "id": "u11-l3-e05",
           "type": "fill_blank",
-          "lexemeIds": ["lex_you", "lex_should", "lex_see", "lex_a", "lex_doctor"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_should",
+            "lex_see",
+            "lex_a",
+            "lex_doctor"
+          ],
           "promptAz": "Məsləhət verin: «Sən həkimə görünməlisən.»",
           "translationAz": "Sən həkimə görünməlisən.",
           "sentenceBefore": "You",
           "sentenceAfter": "a doctor.",
           "audioText": "You should see a doctor.",
-          "options": ["should see", "should to see", "shoulds see"],
+          "options": [
+            "should see",
+            "should to see",
+            "shoulds see"
+          ],
           "correctAnswer": "should see",
           "explanationAz": "«should»dan sonra «to» işlənmir və şəxsə görə «-s» qəbul etmir!"
         },
         {
           "id": "u11-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_you", "lex_shouldnt", "lex_drink", "lex_cold", "lex_water"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_shouldnt",
+            "lex_drink",
+            "lex_cold",
+            "lex_water"
+          ],
           "promptAz": "Məsləhət verin: «Soyuq su içməməlisən.»",
           "translationAz": "Soyuq su içməməlisən.",
           "sentenceBefore": "You",
           "sentenceAfter": "cold water.",
           "audioText": "You shouldn't drink cold water.",
-          "options": ["shouldn't drink", "don't should drink", "shouldn't to drink"],
+          "options": [
+            "shouldn't drink",
+            "don't should drink",
+            "shouldn't to drink"
+          ],
           "correctAnswer": "shouldn't drink",
           "explanationAz": "«shouldn't» birbaşa sadə fellə («to»suz) işlənir!"
         },
@@ -526,46 +829,125 @@
           "id": "u11-l3-e07",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_you", "lex_should", "lex_rest", "lex_at", "lex_home"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_should",
+            "lex_rest",
+            "lex_at",
+            "lex_home"
+          ],
           "prompt": "Evdə istirahət etməlisən.",
           "audioText": "You should rest at home.",
           "correctSentence": "You should rest at home",
-          "tiles": ["You", "should", "rest", "at", "home", "to", "shouldn't"],
+          "tiles": [
+            "You",
+            "should",
+            "rest",
+            "at",
+            "home",
+            "to",
+            "shouldn't"
+          ],
           "explanationAz": "«You should rest at home.» — «at home» ifadəsində artikl işlənmir."
         },
         {
           "id": "u11-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_thank_you", "lex_for", "lex_your", "lex_good", "lex_advice"],
+          "lexemeIds": [
+            "lex_thank_you",
+            "lex_for",
+            "lex_your",
+            "lex_good",
+            "lex_advice"
+          ],
           "prompt": "Yaxşı məsləhətiniz üçün təşəkkür edirəm.",
           "audioText": "Thank you for your good advice.",
           "correctSentence": "Thank you for your good advice",
-          "tiles": ["Thank", "you", "for", "your", "good", "advice", "an", "problem"],
+          "tiles": [
+            "Thank",
+            "you",
+            "for",
+            "your",
+            "good",
+            "advice",
+            "an",
+            "problem"
+          ],
           "explanationAz": "«advice» sayılmayan isim olduğu üçün tək qalır və «an» almır!"
         },
         {
           "id": "u11-l3-e09",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_morning", "lex_exercise", "lex_is", "lex_very", "lex_healthy"],
+          "lexemeIds": [
+            "lex_morning",
+            "lex_exercise",
+            "lex_is",
+            "lex_very",
+            "lex_healthy"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Morning exercise is very healthy.",
           "meaningAz": "Səhər idmanı çox faydalıdır.",
           "correctSentence": "Morning exercise is very healthy",
-          "tiles": ["Morning", "exercise", "is", "very", "healthy", "sick", "are"],
+          "tiles": [
+            "Morning",
+            "exercise",
+            "is",
+            "very",
+            "healthy",
+            "sick",
+            "are"
+          ],
           "explanationAz": "«Morning exercise is very healthy.» — «Səhər idmanı çox faydalıdır.»"
         },
         {
           "id": "u11-l3-e10",
           "type": "match_pairs",
-          "lexemeIds": ["lex_should", "lex_shouldnt", "lex_advice", "lex_rest", "lex_problem"],
+          "lexemeIds": [
+            "lex_should",
+            "lex_shouldnt",
+            "lex_advice",
+            "lex_rest",
+            "lex_problem"
+          ],
           "promptAz": "Məsləhət sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "-malı / -məli (məsləhət)", "en": "should", "audioText": "should", "lexemeId": "lex_should" },
-            { "id": "p2", "az": "etməməlisən", "en": "shouldn't", "audioText": "shouldn't", "lexemeId": "lex_shouldnt" },
-            { "id": "p3", "az": "məsləhət", "en": "advice", "audioText": "advice", "lexemeId": "lex_advice" },
-            { "id": "p4", "az": "istirahət / dincəlmək", "en": "rest", "audioText": "rest", "lexemeId": "lex_rest" },
-            { "id": "p5", "az": "problem / çətinlik", "en": "problem", "audioText": "problem", "lexemeId": "lex_problem" }
+            {
+              "id": "p1",
+              "az": "-malı / -məli (məsləhət)",
+              "en": "should",
+              "audioText": "should",
+              "lexemeId": "lex_should"
+            },
+            {
+              "id": "p2",
+              "az": "etməməlisən",
+              "en": "shouldn't",
+              "audioText": "shouldn't",
+              "lexemeId": "lex_shouldnt"
+            },
+            {
+              "id": "p3",
+              "az": "məsləhət",
+              "en": "advice",
+              "audioText": "advice",
+              "lexemeId": "lex_advice"
+            },
+            {
+              "id": "p4",
+              "az": "istirahət / dincəlmək",
+              "en": "rest",
+              "audioText": "rest",
+              "lexemeId": "lex_rest"
+            },
+            {
+              "id": "p5",
+              "az": "problem / çətinlik",
+              "en": "problem",
+              "audioText": "problem",
+              "lexemeId": "lex_problem"
+            }
           ],
           "explanationAz": "Məsləhət ifadələrini əla öyrəndiniz!"
         },
@@ -573,12 +955,23 @@
           "id": "u11-l3-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_has", "lex_a", "lex_stomach", "lex_problem"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_has",
+            "lex_a",
+            "lex_stomach",
+            "lex_problem"
+          ],
           "prompt": "Onun mədə problemi var.",
           "contextHintAz": "Murad (kişi)",
           "audioText": "He has a stomach problem.",
           "correctAnswer": "He has a stomach problem",
-          "explanationAz": "Murad (kişi) olduğu üçün «He has a stomach problem.»"
+          "explanationAz": "Murad (kişi) olduğu üçün «He has a stomach problem.»",
+          "acceptedAnswers": [
+            "He has got a stomach problem",
+            "He has a problem with his stomach",
+            "He has got a problem with his stomach"
+          ]
         }
       ]
     },
@@ -595,11 +988,13 @@
         {
           "id": "u11-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_have_to"],
+          "lexemeIds": [
+            "lex_have_to"
+          ],
           "wordEn": "have to",
           "audioText": "I have to go early.",
           "icon": "check",
-          "phoneticHintAz": "«həv tu» — zərurət bildirir; inkarı «don't have to» = məcbur deyilsən",
+          "phoneticHintAz": "«HƏF-tı» — «t»dən əvvəl «v» səsi «f» kimi oxunur; inkarı: «don't have to»",
           "promptAz": "«have to» ifadəsinin mənası nədir?",
           "options": [
             "məcbur olmaq / -malı (zərurət)",
@@ -613,11 +1008,14 @@
         {
           "id": "u11-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_must", "lex_mustnt"],
+          "lexemeIds": [
+            "lex_must",
+            "lex_mustnt"
+          ],
           "wordEn": "must / mustn't",
           "audioText": "must, mustn't",
           "icon": "alert",
-          "phoneticHintAz": "«mast» (mütləq -malı) | «MA-sınt» (olmaz! / qadağandır — birinci «t» oxunmur!)",
+          "phoneticHintAz": "«mast» | «MA-sınt» — birinci «t» oxunmur!",
           "promptAz": "«must» və «mustn't» sözləri nə bildirir?",
           "options": [
             "mütləq zərurət və qəti qadağa",
@@ -631,11 +1029,13 @@
         {
           "id": "u11-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_appointment"],
+          "lexemeIds": [
+            "lex_appointment"
+          ],
           "wordEn": "appointment",
           "audioText": "a doctor's appointment",
           "icon": "calendar",
-          "phoneticHintAz": "«a-POYNT-mınt» — görüş / həkim qəbulu vaxtı",
+          "phoneticHintAz": "«ı-POYNT-mınt» — vurğu ikinci hecadadır",
           "promptAz": "«appointment» sözü nə deməkdir?",
           "options": [
             "görüş / həkim qəbulu vaxtı",
@@ -649,11 +1049,14 @@
         {
           "id": "u11-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_strong", "lex_weak"],
+          "lexemeIds": [
+            "lex_strong",
+            "lex_weak"
+          ],
           "wordEn": "strong / weak",
           "audioText": "strong, weak",
           "icon": "zap",
-          "phoneticHintAz": "«stronq» (güclü / tünd) | «wi:k» (zəif — «week» ilə eyni tələffüz!)",
+          "phoneticHintAz": "«stronq» (burun «nq») | «wi:k» («w» yumru dodaqla; «week» ilə eyni!)",
           "promptAz": "«strong» və «weak» əks mənalı sifətləri hansılardır?",
           "options": [
             "güclü və zəif",
@@ -667,11 +1070,14 @@
         {
           "id": "u11-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_careful", "lex_dangerous"],
+          "lexemeIds": [
+            "lex_careful",
+            "lex_dangerous"
+          ],
           "wordEn": "careful / dangerous",
           "audioText": "careful, dangerous",
           "icon": "alert",
-          "phoneticHintAz": "«KER-ful» (ehtiyatlı) | «DEYN-cı-rıs» (təhlükəli)",
+          "phoneticHintAz": "«KER-fıl» | «DEYN-cı-rıs» («g» = «c»)",
           "promptAz": "«careful» və «dangerous» sözlərinin mənası nədir?",
           "options": [
             "ehtiyatlı və təhlükəli",
@@ -680,31 +1086,52 @@
             "təmiz və rahat"
           ],
           "correctAnswer": "ehtiyatlı və təhlükəli",
-          "explanationAz": "«careful» — diqqətli / ehtiyatlı («Be careful!»), «dangerous» — təhlükəli."
+          "explanationAz": "«careful» — diqqətli / ehtiyatlı, «dangerous» — təhlükəli. Sifətlərlə «olmaq» üçün «be» işlənir: «Be careful!» (Ehtiyatlı ol!), «You must be careful!» (Ehtiyatlı olmalısan!)."
         },
         {
           "id": "u11-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_you", "lex_mustnt", "lex_drive", "lex_fast", "lex_here"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_mustnt",
+            "lex_drive",
+            "lex_fast",
+            "lex_here"
+          ],
           "promptAz": "Qəti qadağa bildirin: «Burada sürətli sürmək olmaz (qadağandır)!»",
           "translationAz": "Burada sürətli sürmək olmaz!",
           "sentenceBefore": "You",
           "sentenceAfter": "drive fast here!",
           "audioText": "You mustn't drive fast here!",
-          "options": ["mustn't", "don't have to", "should"],
+          "options": [
+            "mustn't",
+            "don't have to",
+            "should"
+          ],
           "correctAnswer": "mustn't",
           "explanationAz": "Təhlükəli və qadağan olan hərəkətlər üçün «mustn't» işlənir!"
         },
         {
           "id": "u11-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_you", "lex_dont", "lex_have_to", "lex_work", "lex_early", "lex_tomorrow"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_dont",
+            "lex_have_to",
+            "lex_work",
+            "lex_early",
+            "lex_tomorrow"
+          ],
           "promptAz": "Zərurət yoxdur: «Sabah erkən işləməyə məcbur deyilsən.»",
           "translationAz": "Sabah erkən işləməyə məcbur deyilsən.",
           "sentenceBefore": "You",
           "sentenceAfter": "work early tomorrow.",
           "audioText": "You don't have to work early tomorrow.",
-          "options": ["don't have to", "mustn't", "must"],
+          "options": [
+            "don't have to",
+            "mustn't",
+            "must"
+          ],
           "correctAnswer": "don't have to",
           "explanationAz": "«don't have to» = «məcbur deyilsən» (qadağa deyil, sərbəstlikdir)."
         },
@@ -712,46 +1139,137 @@
           "id": "u11-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_have", "lex_an", "lex_appointment", "lex_with", "lex_the", "lex_doctor", "lex_at", "lex_three"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_an",
+            "lex_appointment",
+            "lex_with",
+            "lex_the",
+            "lex_doctor",
+            "lex_at",
+            "lex_three"
+          ],
           "prompt": "Saat üçdə həkimlə görüşüm var.",
           "audioText": "I have an appointment with the doctor at three.",
           "correctSentence": "I have an appointment with the doctor at three",
-          "tiles": ["I", "have", "an", "appointment", "with", "the", "doctor", "at", "three", "a", "for"],
-          "explanationAz": "«appointment» saitlə başladığı üçün «an appointment» işlənir."
+          "tiles": [
+            "I",
+            "have",
+            "an",
+            "appointment",
+            "with",
+            "the",
+            "doctor",
+            "at",
+            "three",
+            "a",
+            "for"
+          ],
+          "explanationAz": "«appointment» saitlə başladığı üçün «an appointment» işlənir.",
+          "acceptedAnswers": [
+            "At three I have an appointment with the doctor",
+            "I have an appointment at three with the doctor"
+          ]
         },
         {
           "id": "u11-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_feel", "lex_weak", "lex_not", "lex_strong"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_feel",
+            "lex_weak",
+            "lex_not",
+            "lex_strong"
+          ],
           "prompt": "Özümü zəif hiss edirəm, güclü deyiləm.",
           "audioText": "I feel weak, not strong.",
           "correctSentence": "I feel weak not strong",
-          "tiles": ["I", "feel", "weak", "not", "strong", "sick", "healthy"],
+          "tiles": [
+            "I",
+            "feel",
+            "weak",
+            "not",
+            "strong",
+            "sick",
+            "healthy"
+          ],
           "explanationAz": "«I feel weak, not strong.» — «weak» (zəif) və «strong» (güclü) ziddiyyəti."
         },
         {
           "id": "u11-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_careful", "lex_this", "lex_street", "lex_is", "lex_dangerous"],
+          "lexemeIds": [
+            "lex_careful",
+            "lex_this",
+            "lex_street",
+            "lex_is",
+            "lex_dangerous"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Be careful, this street is dangerous.",
           "meaningAz": "Ehtiyatlı ol, bu küçə təhlükəlidir.",
           "correctSentence": "Be careful this street is dangerous",
-          "tiles": ["Be", "careful", "this", "street", "is", "dangerous", "good", "are"],
+          "tiles": [
+            "Be",
+            "careful",
+            "this",
+            "street",
+            "is",
+            "dangerous",
+            "good",
+            "are"
+          ],
           "explanationAz": "«Be careful, this street is dangerous.» — xəbərdarlıq cümləsi!"
         },
         {
           "id": "u11-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_have_to", "lex_must", "lex_mustnt", "lex_careful", "lex_dangerous"],
+          "lexemeIds": [
+            "lex_have_to",
+            "lex_must",
+            "lex_mustnt",
+            "lex_careful",
+            "lex_dangerous"
+          ],
           "promptAz": "Qayda və təhlükə sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "məcbur olmaq", "en": "have to", "audioText": "have to", "lexemeId": "lex_have_to" },
-            { "id": "p2", "az": "mütləq -malı", "en": "must", "audioText": "must", "lexemeId": "lex_must" },
-            { "id": "p3", "az": "olmaz / qadağandır", "en": "mustn't", "audioText": "mustn't", "lexemeId": "lex_mustnt" },
-            { "id": "p4", "az": "ehtiyatlı", "en": "careful", "audioText": "careful", "lexemeId": "lex_careful" },
-            { "id": "p5", "az": "təhlükəli", "en": "dangerous", "audioText": "dangerous", "lexemeId": "lex_dangerous" }
+            {
+              "id": "p1",
+              "az": "məcbur olmaq",
+              "en": "have to",
+              "audioText": "have to",
+              "lexemeId": "lex_have_to"
+            },
+            {
+              "id": "p2",
+              "az": "mütləq -malı",
+              "en": "must",
+              "audioText": "must",
+              "lexemeId": "lex_must"
+            },
+            {
+              "id": "p3",
+              "az": "olmaz / qadağandır",
+              "en": "mustn't",
+              "audioText": "mustn't",
+              "lexemeId": "lex_mustnt"
+            },
+            {
+              "id": "p4",
+              "az": "ehtiyatlı",
+              "en": "careful",
+              "audioText": "careful",
+              "lexemeId": "lex_careful"
+            },
+            {
+              "id": "p5",
+              "az": "təhlükəli",
+              "en": "dangerous",
+              "audioText": "dangerous",
+              "lexemeId": "lex_dangerous"
+            }
           ],
           "explanationAz": "Zərurət və qadağa ifadələrini əla ayırd etdiniz!"
         },
@@ -759,11 +1277,20 @@
           "id": "u11-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_you", "lex_must", "lex_take", "lex_this", "lex_medicine"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_must",
+            "lex_take",
+            "lex_this",
+            "lex_medicine"
+          ],
           "prompt": "Sən mütləq bu dərmanı qəbul etməlisən.",
           "audioText": "You must take this medicine.",
           "correctAnswer": "You must take this medicine",
-          "explanationAz": "«You must take this medicine.» — dərman qəbul etmək = «take medicine»!"
+          "explanationAz": "«You must take this medicine.» — dərman qəbul etmək = «take medicine»!",
+          "acceptedAnswers": [
+            "You have to take this medicine"
+          ]
         }
       ]
     },
@@ -780,26 +1307,48 @@
         {
           "id": "u11-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_have", "lex_a", "lex_bad", "lex_tooth"],
-          "promptAz": "Boşluğu doldurun: «Mənim dişim ağrıyır (pis dişim var).»",
-          "translationAz": "Mənim dişim ağrıyır.",
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_a",
+            "lex_bad",
+            "lex_tooth"
+          ],
+          "promptAz": "Boşluğu doldurun: «Bir dişim xarabdır (pis dişim var).»",
+          "translationAz": "Bir dişim xarabdır.",
           "sentenceBefore": "I have a bad",
           "sentenceAfter": ".",
           "audioText": "I have a bad tooth.",
-          "options": ["tooth", "eye", "hand"],
+          "options": [
+            "tooth",
+            "eye",
+            "hand"
+          ],
           "correctAnswer": "tooth",
-          "explanationAz": "«I have a bad tooth.» — «Dişim ağrıyır.»"
+          "explanationAz": "«I have a bad tooth.» — «Bir dişim xarabdır.»"
         },
         {
           "id": "u11-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_you", "lex_mustnt", "lex_go", "lex_there", "lex_it", "lex_is", "lex_dangerous"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_mustnt",
+            "lex_go",
+            "lex_there",
+            "lex_it",
+            "lex_is",
+            "lex_dangerous"
+          ],
           "promptAz": "Qadağa bildirin: «Oraya getmək olmaz — təhlükəlidir!»",
           "translationAz": "Oraya getmək olmaz — təhlükəlidir!",
           "sentenceBefore": "You",
           "sentenceAfter": "go there — it is dangerous!",
-          "audioText": "You mustn't go there, it is dangerous!",
-          "options": ["mustn't", "don't have to", "should"],
+          "audioText": "You mustn't go there — it is dangerous!",
+          "options": [
+            "mustn't",
+            "don't have to",
+            "should"
+          ],
           "correctAnswer": "mustn't",
           "explanationAz": "Təhlükə olduğu üçün qəti qadağa — «mustn't» işlənir!"
         },
@@ -807,69 +1356,212 @@
           "id": "u11-l5-e03",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_should", "lex_rest", "lex_at", "lex_home", "lex_because", "lex_has", "lex_a_cold"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_should",
+            "lex_rest",
+            "lex_at",
+            "lex_home",
+            "lex_because",
+            "lex_has",
+            "lex_a_cold"
+          ],
           "prompt": "O, evdə istirahət etməlidir, çünki onun soyuqdəyməsi var.",
           "contextHintAz": "Leyla (qadın)",
           "audioText": "She should rest at home because she has a cold.",
           "correctSentence": "She should rest at home because she has a cold",
-          "tiles": ["She", "should", "rest", "at", "home", "because", "she", "has", "a", "cold", "to", "mustn't"],
+          "tiles": [
+            "She",
+            "should",
+            "rest",
+            "at",
+            "home",
+            "because",
+            "she",
+            "has",
+            "a",
+            "cold",
+            "to",
+            "mustn't"
+          ],
           "explanationAz": "«should»dan sonra «to» gəlmir və «have a cold» artiklla işlənir."
         },
         {
           "id": "u11-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_dont", "lex_have_to", "lex_call", "lex_the", "lex_doctor", "lex_today"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_dont",
+            "lex_have_to",
+            "lex_call",
+            "lex_the",
+            "lex_doctor",
+            "lex_today"
+          ],
           "prompt": "Biz bu gün həkimə zəng etməyə məcbur deyilik.",
           "audioText": "We don't have to call the doctor today.",
           "correctSentence": "We don't have to call the doctor today",
-          "tiles": ["We", "don't", "have", "to", "call", "the", "doctor", "today", "mustn't", "doesn't"],
-          "explanationAz": "«don't have to» = məcbur deyilik; həmçinin «call»dan sonra «to» işlənmir!"
+          "tiles": [
+            "We",
+            "don't",
+            "have",
+            "to",
+            "call",
+            "the",
+            "doctor",
+            "today",
+            "mustn't",
+            "doesn't"
+          ],
+          "explanationAz": "«don't have to» = məcbur deyilik; həmçinin «call»dan sonra «to» işlənmir!",
+          "acceptedAnswers": [
+            "Today we don't have to call the doctor"
+          ]
         },
         {
           "id": "u11-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_you", "lex_shouldnt", "lex_drink", "lex_strong", "lex_tea", "lex_because", "lex_your", "lex_stomach", "lex_hurt"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_shouldnt",
+            "lex_drink",
+            "lex_strong",
+            "lex_tea",
+            "lex_because",
+            "lex_your",
+            "lex_stomach",
+            "lex_hurt"
+          ],
           "prompt": "Sən tünd çay içməməlisən, çünki mədən ağrıyır.",
           "audioText": "You shouldn't drink strong tea because your stomach hurts.",
           "correctSentence": "You shouldn't drink strong tea because your stomach hurts",
-          "tiles": ["You", "shouldn't", "drink", "strong", "tea", "because", "your", "stomach", "hurts", "weak", "hurt"],
+          "tiles": [
+            "You",
+            "shouldn't",
+            "drink",
+            "strong",
+            "tea",
+            "because",
+            "your",
+            "stomach",
+            "hurts",
+            "weak",
+            "hurt"
+          ],
           "explanationAz": "«strong tea» = tünd çay; «your stomach» tək olduğu üçün «hurts»!"
         },
         {
           "id": "u11-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_i", "lex_went", "lex_to", "lex_the", "lex_pharmacy", "lex_and", "lex_bought", "lex_medicine"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_went",
+            "lex_to",
+            "lex_the",
+            "lex_pharmacy",
+            "lex_and",
+            "lex_bought",
+            "lex_medicine"
+          ],
           "prompt": "I went to the pharmacy and bought medicine.",
           "audioText": "I went to the pharmacy and bought medicine.",
           "correctSentence": "Mən aptekə getdim və dərman aldım",
-          "tiles": ["Mən", "aptekə", "getdim", "və", "dərman", "aldım", "xəstəxanaya", "satdım"],
-          "explanationAz": "«pharmacy» — aptek, «medicine» — dərman."
+          "tiles": [
+            "Mən",
+            "aptekə",
+            "getdim",
+            "və",
+            "dərman",
+            "aldım",
+            "xəstəxanaya",
+            "satdım"
+          ],
+          "explanationAz": "«pharmacy» — aptek, «medicine» — dərman.",
+          "acceptedAnswers": [
+            "Aptekə getdim və dərman aldım"
+          ]
         },
         {
           "id": "u11-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_he", "lex_has", "lex_a", "lex_fever", "lex_and", "lex_feel", "lex_very", "lex_weak"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_has",
+            "lex_a",
+            "lex_fever",
+            "lex_and",
+            "lex_feel",
+            "lex_very",
+            "lex_weak"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "He has a fever and feels very weak.",
           "meaningAz": "Onun (kişinin) qızdırması var və özünü çox zəif hiss edir.",
           "correctSentence": "He has a fever and feels very weak",
-          "tiles": ["He", "has", "a", "fever", "and", "feels", "very", "weak", "strong", "have"],
+          "tiles": [
+            "He",
+            "has",
+            "a",
+            "fever",
+            "and",
+            "feels",
+            "very",
+            "weak",
+            "strong",
+            "have"
+          ],
           "explanationAz": "«He has a fever and feels very weak.» — «weak» və «week» eyni tələffüz olunur!"
         },
         {
           "id": "u11-l5-e08",
           "type": "match_pairs",
-          "lexemeIds": ["lex_headache", "lex_back", "lex_hand", "lex_hospital", "lex_appointment"],
+          "lexemeIds": [
+            "lex_headache",
+            "lex_back",
+            "lex_hand",
+            "lex_hospital",
+            "lex_appointment"
+          ],
           "promptAz": "11-ci Bölmənin əsas sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "baş ağrısı", "en": "headache", "audioText": "headache", "lexemeId": "lex_headache" },
-            { "id": "p2", "az": "bel", "en": "back", "audioText": "back", "lexemeId": "lex_back" },
-            { "id": "p3", "az": "əl", "en": "hand", "audioText": "hand", "lexemeId": "lex_hand" },
-            { "id": "p4", "az": "xəstəxana", "en": "hospital", "audioText": "hospital", "lexemeId": "lex_hospital" },
-            { "id": "p5", "az": "həkim qəbulu / görüş", "en": "appointment", "audioText": "appointment", "lexemeId": "lex_appointment" }
+            {
+              "id": "p1",
+              "az": "baş ağrısı",
+              "en": "headache",
+              "audioText": "headache",
+              "lexemeId": "lex_headache"
+            },
+            {
+              "id": "p2",
+              "az": "bel",
+              "en": "back",
+              "audioText": "back",
+              "lexemeId": "lex_back"
+            },
+            {
+              "id": "p3",
+              "az": "əl",
+              "en": "hand",
+              "audioText": "hand",
+              "lexemeId": "lex_hand"
+            },
+            {
+              "id": "p4",
+              "az": "xəstəxana",
+              "en": "hospital",
+              "audioText": "hospital",
+              "lexemeId": "lex_hospital"
+            },
+            {
+              "id": "p5",
+              "az": "həkim qəbulu / görüş",
+              "en": "appointment",
+              "audioText": "appointment",
+              "lexemeId": "lex_appointment"
+            }
           ],
           "explanationAz": "Əla! Bütün sağlamlıq sözlərini dəqiq uyğunlaşdırdınız."
         },
@@ -877,14 +1569,29 @@
           "id": "u11-l5-e09",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_my", "lex_eye", "lex_hurt", "lex_and", "lex_i", "lex_have", "lex_a", "lex_headache"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_eye",
+            "lex_hurt",
+            "lex_and",
+            "lex_i",
+            "lex_have",
+            "lex_a",
+            "lex_headache"
+          ],
           "prompt": "My eyes hurt and I have a headache.",
           "audioText": "My eyes hurt and I have a headache.",
           "correctAnswer": "Gözlərim ağrıyır və baş ağrım var",
           "acceptedAnswers": [
             "Mənim gözlərim ağrıyır və baş ağrım var",
             "Gözlərim ağrıyır və başım ağrıyır",
-            "Mənim gözlərim ağrıyır və başım ağrıyır"
+            "Mənim gözlərim ağrıyır və başım ağrıyır",
+            "Mənim gözlərim ağrıyır və mənim baş ağrım var",
+            "Gözlərim ağrıyır və mənim baş ağrım var",
+            "Mənim gözlərim ağrıyır və mənim başım ağrıyır",
+            "Gözlərim ağrıyır və mənim başım ağrıyır",
+            "Gözlərim ağrıyır və məndə baş ağrısı var",
+            "Mənim gözlərim ağrıyır və məndə baş ağrısı var"
           ],
           "explanationAz": "«My eyes hurt and I have a headache.» — «Gözlərim ağrıyır və baş ağrım var.»"
         },
@@ -892,23 +1599,53 @@
           "id": "u11-l5-e10",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_doctor", "lex_gave", "lex_me", "lex_good", "lex_advice"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_doctor",
+            "lex_gave",
+            "lex_me",
+            "lex_good",
+            "lex_advice"
+          ],
           "prompt": "Həkim mənə yaxşı məsləhət verdi.",
           "audioText": "The doctor gave me good advice.",
           "correctAnswer": "The doctor gave me good advice",
-          "explanationAz": "«advice» sayılmayan isim olduğu üçün təkdə qalır: «good advice»!"
+          "explanationAz": "«advice» sayılmayan isim olduğu üçün təkdə qalır: «good advice»!",
+          "acceptedAnswers": [
+            "The doctor gave me some good advice",
+            "A doctor gave me good advice",
+            "A doctor gave me some good advice",
+            "The doctor gave good advice to me",
+            "The doctor gave some good advice to me"
+          ]
         },
         {
           "id": "u11-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_you", "lex_must", "lex_careful", "lex_in", "lex_the", "lex_hospital"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_must",
+            "lex_careful",
+            "lex_in",
+            "lex_the",
+            "lex_hospital"
+          ],
           "prompt": "Siz xəstəxanada ehtiyatlı olmalısınız.",
           "audioText": "You must be careful in the hospital.",
           "correctAnswer": "You must be careful in the hospital",
           "acceptedAnswers": [
             "You should be careful in the hospital",
-            "You have to be careful in the hospital"
+            "You have to be careful in the hospital",
+            "You must be careful in hospital",
+            "You should be careful in hospital",
+            "You have to be careful in hospital",
+            "You must be careful at the hospital",
+            "You should be careful at the hospital",
+            "You have to be careful at the hospital",
+            "In the hospital you must be careful",
+            "In the hospital you should be careful",
+            "In the hospital you have to be careful"
           ],
           "explanationAz": "Əla! 11-ci bölməni — sağlamlıq, məsləhət və qayda ifadələrini tam mənimsədiniz!"
         }

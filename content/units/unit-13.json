@@ -25,7 +25,7 @@
             "az": "O (qadın) artıq yeyib. / Mən hələ yazmamışam.",
             "en": "She has already eaten. / I haven't written yet.",
             "audioText": "She has already eaten. I haven't written yet.",
-            "wrongEn": "I haven't yet written.",
+            "wrongEn": "I yet haven't written.",
             "noteAz": "«already» (artıq) və «just» (indicə) «have / has» ilə V3 arasında, «yet» (hələ) isə inkar və sual cümləsinin ƏN SONUNDA gəlir!"
           }
         ]
@@ -69,7 +69,7 @@
             "noteAz": "Vaxt dəqiq bağlanıbsa («two years ago»), Past Simple («went») işlənir."
           }
         ],
-        "phoneticNoteAz": "Tələffüz və isim qeydi: «once» («wans» — «w» səsi ilə!) və «twice» («tways») deyilir. «written» («Rİ-tın») sözündə başdakı «w» oxunmur! «news» («nyu:z») sözünün sonu «-s» olsa da HƏMİŞƏ tək sayılır: «The news is good!»"
+        "phoneticNoteAz": "Tələffüz və isim qeydi: «once» («wans» — «w» dodaqları yumrulayaraq!) və «twice» («tways») deyilir. «written» («Rİ-tın») sözündə başdakı «w» oxunmur! «news» («nu:z», Britaniya: «nyu:z») sözünün sonu «-s» olsa da HƏMİŞƏ tək sayılır: «The news is good!»"
       }
     ]
   },
@@ -87,11 +87,14 @@
         {
           "id": "u13-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_ever", "lex_never"],
+          "lexemeIds": [
+            "lex_ever",
+            "lex_never"
+          ],
           "wordEn": "ever / never",
           "audioText": "ever, never",
           "icon": "question",
-          "phoneticHintAz": "«E-vır» (heç / nə vaxtsa — sualda) | «NE-vır» (heç vaxt — özü inkar mənalıdır!)",
+          "phoneticHintAz": "«E-vır» (suallarda) | «NE-vır» (özü inkar mənalıdır — «haven't» ilə işlənmir!)",
           "promptAz": "«ever» və «never» sözlərinin mənası nədir?",
           "options": [
             "heç (nə vaxtsa) və heç vaxt",
@@ -105,11 +108,13 @@
         {
           "id": "u13-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_been"],
+          "lexemeIds": [
+            "lex_been"
+          ],
           "wordEn": "been",
           "audioText": "Have you ever been to London?",
           "icon": "pin",
-          "phoneticHintAz": "«bin» — «have been to» = gedib və geri qayıdıb (orada olub)!",
+          "phoneticHintAz": "«bin» (US qısa; UK: «bi:n») — «have been to» = gedib və geri qayıdıb!",
           "promptAz": "«Have you ever been to London?» sualı nə deməkdir?",
           "options": [
             "Heç Londonda olmusan?",
@@ -123,11 +128,14 @@
         {
           "id": "u13-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_abroad", "lex_country"],
+          "lexemeIds": [
+            "lex_abroad",
+            "lex_country"
+          ],
           "wordEn": "abroad / country",
           "audioText": "abroad, country",
           "icon": "globe",
-          "phoneticHintAz": "«a-BRO:D» (xaricdə / xaricə — «in/to» olmadan!) | «KAN-tri» (ölkə)",
+          "phoneticHintAz": "«a-BRO:D» («in/to» olmadan işlənir!) | «KAN-tri» (cəmi: «countries»)",
           "promptAz": "«abroad» və «country» sözlərinin tərcüməsi nədir?",
           "options": [
             "xaricdə (xaricə) və ölkə",
@@ -141,7 +149,9 @@
         {
           "id": "u13-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_visited"],
+          "lexemeIds": [
+            "lex_visited"
+          ],
           "wordEn": "visited",
           "audioText": "visited",
           "icon": "landmark",
@@ -159,11 +169,14 @@
         {
           "id": "u13-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_once", "lex_twice"],
+          "lexemeIds": [
+            "lex_once",
+            "lex_twice"
+          ],
           "wordEn": "once / twice",
           "audioText": "once, twice",
           "icon": "repeat",
-          "phoneticHintAz": "«wans» (bir dəfə — «w» səsi ilə!) | «tways» (iki dəfə)",
+          "phoneticHintAz": "«wans» | «tways» — hər ikisi dodaqları irəli yumrulayan «w» səsi ilə!",
           "promptAz": "«once» və «twice» sözləri nə deməkdir?",
           "options": [
             "bir dəfə və iki dəfə",
@@ -177,26 +190,47 @@
         {
           "id": "u13-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_have", "lex_you", "lex_ever", "lex_been", "lex_to", "lex_london"],
+          "lexemeIds": [
+            "lex_have",
+            "lex_you",
+            "lex_ever",
+            "lex_been",
+            "lex_to",
+            "lex_london"
+          ],
           "promptAz": "Təcrübə sualını tamamlayın: «Heç Londonda olmusan?»",
           "translationAz": "Sən heç Londonda olmusan?",
           "sentenceBefore": "Have you",
           "sentenceAfter": "been to London?",
           "audioText": "Have you ever been to London?",
-          "options": ["ever", "never", "twice"],
+          "options": [
+            "ever",
+            "never",
+            "twice"
+          ],
           "correctAnswer": "ever",
           "explanationAz": "Həyat təcrübəsini soruşan suallarda «Have you ever + V3...?» qəlibi işlənir."
         },
         {
           "id": "u13-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_has", "lex_never", "lex_been", "lex_abroad"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_has",
+            "lex_never",
+            "lex_been",
+            "lex_abroad"
+          ],
           "promptAz": "İnkar cümləsini tamamlayın: «O (qadın) heç vaxt xaricdə olmayıb.»",
           "translationAz": "O (qadın) heç vaxt xaricdə olmayıb.",
           "sentenceBefore": "She has",
           "sentenceAfter": "been abroad.",
           "audioText": "She has never been abroad.",
-          "options": ["never", "ever", "once"],
+          "options": [
+            "never",
+            "ever",
+            "once"
+          ],
           "correctAnswer": "never",
           "explanationAz": "«has» ilə birlikdə «never» inkar verir; «hasn't never» demək səhvdir!"
         },
@@ -204,46 +238,128 @@
           "id": "u13-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_have", "lex_been", "lex_to", "lex_baku", "lex_twice"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_been",
+            "lex_to",
+            "lex_baku",
+            "lex_twice"
+          ],
           "prompt": "Biz Bakıda iki dəfə olmuşuq.",
           "audioText": "We have been to Baku twice.",
           "correctSentence": "We have been to Baku twice",
-          "tiles": ["We", "have", "been", "to", "Baku", "twice", "gone", "once"],
+          "tiles": [
+            "We",
+            "have",
+            "been",
+            "to",
+            "Baku",
+            "twice",
+            "gone",
+            "once"
+          ],
           "explanationAz": "«We have been to Baku twice.» — gedib qayıtdığımız üçün «been to», iki dəfə üçün isə «twice»!"
         },
         {
           "id": "u13-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_have", "lex_visited", "lex_this", "lex_country", "lex_once"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_visited",
+            "lex_this",
+            "lex_country",
+            "lex_once"
+          ],
           "prompt": "Mən bu ölkəyə bir dəfə baş çəkmişəm.",
           "audioText": "I have visited this country once.",
           "correctSentence": "I have visited this country once",
-          "tiles": ["I", "have", "visited", "this", "country", "once", "twice", "has"],
+          "tiles": [
+            "I",
+            "have",
+            "visited",
+            "this",
+            "country",
+            "once",
+            "twice",
+            "has"
+          ],
           "explanationAz": "«visited»dən sonra «to» gəlmir: «visited this country once»."
         },
         {
           "id": "u13-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_have", "lex_you", "lex_ever", "lex_visited", "lex_baku"],
+          "lexemeIds": [
+            "lex_have",
+            "lex_you",
+            "lex_ever",
+            "lex_visited",
+            "lex_baku"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Have you ever visited Baku?",
           "meaningAz": "Heç Bakıya baş çəkmisən?",
           "correctSentence": "Have you ever visited Baku",
-          "tiles": ["Have", "you", "ever", "visited", "Baku", "never", "did"],
+          "tiles": [
+            "Have",
+            "you",
+            "ever",
+            "visited",
+            "Baku",
+            "never",
+            "did"
+          ],
           "explanationAz": "«Have you ever visited Baku?» — «ever» əsas feldən («visited») əvvəl gəlir."
         },
         {
           "id": "u13-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_ever", "lex_never", "lex_abroad", "lex_country", "lex_twice"],
+          "lexemeIds": [
+            "lex_ever",
+            "lex_never",
+            "lex_abroad",
+            "lex_country",
+            "lex_twice"
+          ],
           "promptAz": "Yeni sözləri uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "heç / nə vaxtsa", "en": "ever", "audioText": "ever", "lexemeId": "lex_ever" },
-            { "id": "p2", "az": "heç vaxt", "en": "never", "audioText": "never", "lexemeId": "lex_never" },
-            { "id": "p3", "az": "xaricdə / xaricə", "en": "abroad", "audioText": "abroad", "lexemeId": "lex_abroad" },
-            { "id": "p4", "az": "ölkə", "en": "country", "audioText": "country", "lexemeId": "lex_country" },
-            { "id": "p5", "az": "iki dəfə", "en": "twice", "audioText": "twice", "lexemeId": "lex_twice" }
+            {
+              "id": "p1",
+              "az": "heç / nə vaxtsa",
+              "en": "ever",
+              "audioText": "ever",
+              "lexemeId": "lex_ever"
+            },
+            {
+              "id": "p2",
+              "az": "heç vaxt",
+              "en": "never",
+              "audioText": "never",
+              "lexemeId": "lex_never"
+            },
+            {
+              "id": "p3",
+              "az": "xaricdə / xaricə",
+              "en": "abroad",
+              "audioText": "abroad",
+              "lexemeId": "lex_abroad"
+            },
+            {
+              "id": "p4",
+              "az": "ölkə",
+              "en": "country",
+              "audioText": "country",
+              "lexemeId": "lex_country"
+            },
+            {
+              "id": "p5",
+              "az": "iki dəfə",
+              "en": "twice",
+              "audioText": "twice",
+              "lexemeId": "lex_twice"
+            }
           ],
           "explanationAz": "Əla! Həyat təcrübəsi sözlərini tam mənimsədiniz."
         },
@@ -251,7 +367,13 @@
           "id": "u13-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_have", "lex_never", "lex_been", "lex_abroad"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_never",
+            "lex_been",
+            "lex_abroad"
+          ],
           "prompt": "Mən heç vaxt xaricdə olmamışam.",
           "audioText": "I have never been abroad.",
           "correctAnswer": "I have never been abroad",
@@ -272,11 +394,14 @@
         {
           "id": "u13-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_already", "lex_just"],
+          "lexemeIds": [
+            "lex_already",
+            "lex_just"
+          ],
           "wordEn": "already / just",
           "audioText": "already, just",
           "icon": "zap",
-          "phoneticHintAz": "«o:l-RE-di» (artıq) | «cast» (indicə / elə indi)",
+          "phoneticHintAz": "«o:l-RE-di» | «cast» — «have / has» ilə V3 arasında işlənir",
           "promptAz": "«already» və «just» sözlərinin mənası nədir?",
           "options": [
             "artıq və indicə",
@@ -290,29 +415,34 @@
         {
           "id": "u13-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_yet"],
+          "lexemeIds": [
+            "lex_yet"
+          ],
           "wordEn": "yet",
           "audioText": "I haven't eaten yet.",
           "icon": "clock",
           "phoneticHintAz": "«yet» — inkar və sual cümlələrinin ƏN SONUNDA işlənir!",
           "promptAz": "«yet» sözü Present Perfect cümləsində nə bildirir və harada durur?",
           "options": [
-            "hələ — inkar və sual cümləsinin sonunda",
+            "hələ (inkarda) / artıq (sualda) — cümlənin sonunda",
             "artıq — cümlənin əvvəlində",
             "indicə — mübtədadan əvvəl",
             "heç vaxt — təsdiq cümlədə"
           ],
-          "correctAnswer": "hələ — inkar və sual cümləsinin sonunda",
-          "explanationAz": "«yet» inkar («I haven't... yet») və sual («Have you... yet?») cümlələrinin sonunda gəlir."
+          "correctAnswer": "hələ (inkarda) / artıq (sualda) — cümlənin sonunda",
+          "explanationAz": "«yet» inkarda «hələ» («I haven't eaten yet.» — Hələ yeməmişəm), sualda isə «artıq» («Have you called your mother yet?» — Anana artıq zəng etmisənmi?) mənasında cümlənin sonunda gəlir."
         },
         {
           "id": "u13-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_havent", "lex_hasnt"],
+          "lexemeIds": [
+            "lex_havent",
+            "lex_hasnt"
+          ],
           "wordEn": "haven't / hasn't",
           "audioText": "haven't, hasn't",
           "icon": "close",
-          "phoneticHintAz": "«HƏ-vınt» («have not») | «HƏ-zınt» («has not») — ilk sait bizim «ə»dir",
+          "phoneticHintAz": "«HƏ-vınt» | «HƏ-zınt» — ilk sait bizim «ə»dir",
           "promptAz": "«haven't» və «hasn't» nə zaman işlənir?",
           "options": [
             "Present Perfect inkarında («I/you/we/they» və «he/she/it» ilə)",
@@ -326,11 +456,14 @@
         {
           "id": "u13-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_done", "lex_seen"],
+          "lexemeIds": [
+            "lex_done",
+            "lex_seen"
+          ],
           "wordEn": "done / seen",
           "audioText": "done, seen",
           "icon": "camera",
-          "phoneticHintAz": "«dan» («do» V3 — etmiş) | «si:n» («see» V3 — görmüş)",
+          "phoneticHintAz": "«dan» (V3) | «si:n» (uzun «i:», V3)",
           "promptAz": "«done» və «seen» hansı fellərin 3-cü formasıdır (V3)?",
           "options": [
             "do (etmək) və see (görmək)",
@@ -344,39 +477,68 @@
         {
           "id": "u13-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_eaten"],
+          "lexemeIds": [
+            "lex_eaten"
+          ],
           "wordEn": "eaten",
           "audioText": "eaten",
           "icon": "utensils",
           "phoneticHintAz": "«İ:-tın» — uzun «i:» ilə («eat — ate — eaten»)",
           "promptAz": "«He has already eaten» cümləsində «eaten» nə deməkdir?",
-          "options": ["yemiş", "içmiş", "bişirmiş", "almış"],
+          "options": [
+            "yemiş",
+            "içmiş",
+            "bişirmiş",
+            "almış"
+          ],
           "correctAnswer": "yemiş",
           "explanationAz": "«eat» (yemək) -> keçmişdə «ate», 3-cü formada (V3) «eaten» olur."
         },
         {
           "id": "u13-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_havent", "lex_seen", "lex_my", "lex_friend", "lex_yet"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_havent",
+            "lex_seen",
+            "lex_my",
+            "lex_friend",
+            "lex_yet"
+          ],
           "promptAz": "Cümləni tamamlayın: «Mən hələ dostumu görməmişəm.»",
           "translationAz": "Mən hələ dostumu görməmişəm.",
           "sentenceBefore": "I",
           "sentenceAfter": "seen my friend yet.",
           "audioText": "I haven't seen my friend yet.",
-          "options": ["haven't", "hasn't", "didn't"],
+          "options": [
+            "haven't",
+            "hasn't",
+            "didn't"
+          ],
           "correctAnswer": "haven't",
           "explanationAz": "«I» və V3 («seen») ilə Present Perfect inkarında «haven't» işlənir."
         },
         {
           "id": "u13-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_has", "lex_already", "lex_eaten", "lex_an", "lex_apple"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_has",
+            "lex_already",
+            "lex_eaten",
+            "lex_an",
+            "lex_apple"
+          ],
           "promptAz": "Boşluğu doldurun: «O (qadın) artıq alma yeyib.»",
           "translationAz": "O (qadın) artıq alma yeyib.",
           "sentenceBefore": "She has",
           "sentenceAfter": "eaten an apple.",
           "audioText": "She has already eaten an apple.",
-          "options": ["already", "yet", "ever"],
+          "options": [
+            "already",
+            "yet",
+            "ever"
+          ],
           "correctAnswer": "already",
           "explanationAz": "Təsdiq cümlədə «artıq» mənası üçün «has» ilə «eaten» arasında «already» gəlir."
         },
@@ -384,47 +546,128 @@
           "id": "u13-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_hasnt", "lex_eaten", "lex_yet"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_hasnt",
+            "lex_eaten",
+            "lex_yet"
+          ],
           "prompt": "O hələ yeməyib.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She hasn't eaten yet.",
           "correctSentence": "She hasn't eaten yet",
-          "tiles": ["She", "hasn't", "eaten", "yet", "haven't", "already", "ate"],
+          "tiles": [
+            "She",
+            "hasn't",
+            "eaten",
+            "yet",
+            "haven't",
+            "already",
+            "ate"
+          ],
           "explanationAz": "«She hasn't eaten yet.» — «yet» cümlənin sonunda işlənir!"
         },
         {
           "id": "u13-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_have", "lex_just", "lex_done", "lex_it"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_just",
+            "lex_done",
+            "lex_it"
+          ],
           "prompt": "Biz bunu indicə etmişik.",
           "audioText": "We have just done it.",
           "correctSentence": "We have just done it",
-          "tiles": ["We", "have", "just", "done", "it", "yet", "did"],
+          "tiles": [
+            "We",
+            "have",
+            "just",
+            "done",
+            "it",
+            "yet",
+            "has"
+          ],
           "explanationAz": "«We have just done it.» — «just» indicə tamamlanmış hərəkəti göstərir."
         },
         {
           "id": "u13-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_he", "lex_has", "lex_already", "lex_eaten", "lex_bread", "lex_and", "lex_egg"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_has",
+            "lex_already",
+            "lex_eaten",
+            "lex_bread",
+            "lex_and",
+            "lex_egg"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "He has already eaten bread and eggs.",
           "meaningAz": "O (kişi) artıq çörək və yumurta yeyib.",
           "correctSentence": "He has already eaten bread and eggs",
-          "tiles": ["He", "has", "already", "eaten", "bread", "and", "eggs", "have", "yet"],
+          "tiles": [
+            "He",
+            "has",
+            "already",
+            "eaten",
+            "bread",
+            "and",
+            "eggs",
+            "have",
+            "yet"
+          ],
           "explanationAz": "«He has already eaten bread and eggs.» — «has» + «already» + V3 («eaten»)."
         },
         {
           "id": "u13-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_already", "lex_just", "lex_yet", "lex_done", "lex_seen"],
+          "lexemeIds": [
+            "lex_already",
+            "lex_just",
+            "lex_yet",
+            "lex_done",
+            "lex_seen"
+          ],
           "promptAz": "Sözləri və V3 formalarını uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "artıq", "en": "already", "audioText": "already", "lexemeId": "lex_already" },
-            { "id": "p2", "az": "indicə / elə indi", "en": "just", "audioText": "just", "lexemeId": "lex_just" },
-            { "id": "p3", "az": "hələ (sonda)", "en": "yet", "audioText": "yet", "lexemeId": "lex_yet" },
-            { "id": "p4", "az": "etmiş (V3)", "en": "done", "audioText": "done", "lexemeId": "lex_done" },
-            { "id": "p5", "az": "görmüş (V3)", "en": "seen", "audioText": "seen", "lexemeId": "lex_seen" }
+            {
+              "id": "p1",
+              "az": "artıq",
+              "en": "already",
+              "audioText": "already",
+              "lexemeId": "lex_already"
+            },
+            {
+              "id": "p2",
+              "az": "indicə / elə indi",
+              "en": "just",
+              "audioText": "just",
+              "lexemeId": "lex_just"
+            },
+            {
+              "id": "p3",
+              "az": "hələ (sonda)",
+              "en": "yet",
+              "audioText": "yet",
+              "lexemeId": "lex_yet"
+            },
+            {
+              "id": "p4",
+              "az": "etmiş (V3)",
+              "en": "done",
+              "audioText": "done",
+              "lexemeId": "lex_done"
+            },
+            {
+              "id": "p5",
+              "az": "görmüş (V3)",
+              "en": "seen",
+              "audioText": "seen",
+              "lexemeId": "lex_seen"
+            }
           ],
           "explanationAz": "«already, just, yet» və əsas V3 formalarını əla öyrəndiniz!"
         },
@@ -432,11 +675,21 @@
           "id": "u13-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_havent", "lex_eaten", "lex_bread", "lex_yet"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_havent",
+            "lex_eaten",
+            "lex_bread",
+            "lex_yet"
+          ],
           "prompt": "Mən hələ çörək yeməmişəm.",
           "audioText": "I haven't eaten bread yet.",
           "correctAnswer": "I haven't eaten bread yet",
-          "acceptedAnswers": ["I haven't eaten any bread yet"],
+          "acceptedAnswers": [
+            "I haven't eaten any bread yet",
+            "I still haven't eaten bread",
+            "I still haven't eaten any bread"
+          ],
           "explanationAz": "«I haven't eaten bread yet.» (və ya «I have not eaten bread yet.») — «yet» cümlənin sonunda!"
         }
       ]
@@ -454,7 +707,9 @@
         {
           "id": "u13-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_gone"],
+          "lexemeIds": [
+            "lex_gone"
+          ],
           "wordEn": "gone",
           "audioText": "Murad has gone to school.",
           "icon": "arrow",
@@ -472,29 +727,35 @@
         {
           "id": "u13-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_since", "lex_still"],
+          "lexemeIds": [
+            "lex_since",
+            "lex_still"
+          ],
           "wordEn": "since / still",
           "audioText": "since Monday, still",
           "icon": "calendar",
-          "phoneticHintAz": "«sins» (-dan / -dən bəri — başlanğıc nöqtəsi) | «stil» (hələ də)",
+          "phoneticHintAz": "«sins» (başlanğıc nöqtəsi ilə) | «stil» (feldən və ya «haven't»dan əvvəl)",
           "promptAz": "«since» və «still» sözlərinin mənası nədir?",
           "options": [
             "-dan bəri (başlanğıc) və hələ də",
-            "üçün (müddət) və artıq",
+            "müddət (-dır/-dir) və artıq",
             "əvvəl və son vaxtlar",
             "heç vaxt və indicə"
           ],
           "correctAnswer": "-dan bəri (başlanğıc) və hələ də",
-          "explanationAz": "«since» dəqiq başlanğıc vaxtını göstərir («since Monday, since 2020»); «still» («hələ də») təsdiq feldən və ya «haven't»dan əvvəl gəlir."
+          "explanationAz": "«since» dəqiq başlanğıc nöqtəsini göstərir («since Monday, since 2020»), «for» isə müddət bildirir («for five years» — beş ildir); «still» («hələ də») təsdiq feldən və ya «haven't»dan əvvəl gəlir."
         },
         {
           "id": "u13-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_written", "lex_spoken"],
+          "lexemeIds": [
+            "lex_written",
+            "lex_spoken"
+          ],
           "wordEn": "written / spoken",
           "audioText": "written, spoken",
           "icon": "pen",
-          "phoneticHintAz": "«Rİ-tın» (yazmış — başdakı «w» oxunmur!) | «SPOU-kın» (danışmış)",
+          "phoneticHintAz": "«Rİ-tın» (başdakı «w» oxunmur!) | «SPOU-kın»",
           "promptAz": "«written» və «spoken» sözləri nə deməkdir?",
           "options": [
             "yazmış və danışmış",
@@ -508,11 +769,14 @@
         {
           "id": "u13-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_news", "lex_recently"],
+          "lexemeIds": [
+            "lex_news",
+            "lex_recently"
+          ],
           "wordEn": "news / recently",
           "audioText": "the news, recently",
           "icon": "message",
-          "phoneticHintAz": "«nyu:z» (xəbər — həmişə tək!) | «Rİ:-sınt-li» (son vaxtlar / bu yaxınlarda)",
+          "phoneticHintAz": "«nu:z» (UK: «nyu:z»; həmişə tək!) | «Rİ:-sınt-li» («c» = «s»)",
           "promptAz": "«news» və «recently» sözlərinin tərcüməsi nədir?",
           "options": [
             "xəbər (tək!) və son vaxtlar",
@@ -526,39 +790,73 @@
         {
           "id": "u13-l3-e05",
           "type": "fill_blank",
-          "lexemeIds": ["lex_has", "lex_gone", "lex_to", "lex_school", "lex_he", "lex_is", "lex_not", "lex_here"],
+          "lexemeIds": [
+            "lex_has",
+            "lex_gone",
+            "lex_to",
+            "lex_school",
+            "lex_he",
+            "lex_is",
+            "lex_not",
+            "lex_here"
+          ],
           "promptAz": "Murad hələ də məktəbdədir, burada deyil. Düzgün V3 seçin:",
           "translationAz": "Murad məktəbə gedib. O, burada deyil.",
           "sentenceBefore": "Murad has",
           "sentenceAfter": "to school. He is not here.",
           "audioText": "Murad has gone to school. He is not here.",
-          "options": ["gone", "been", "went"],
+          "options": [
+            "gone",
+            "been",
+            "went"
+          ],
           "correctAnswer": "gone",
           "explanationAz": "«He is not here» dediyinə görə Murad hələ oradadır — ona görə «has gone to school»!"
         },
         {
           "id": "u13-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_have", "lex_been", "lex_here", "lex_since", "lex_monday"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_been",
+            "lex_here",
+            "lex_since",
+            "lex_monday"
+          ],
           "promptAz": "Başlanğıc nöqtəsini seçin: «Bazar ertəsindən bəri buradayam.»",
           "translationAz": "Mən bazar ertəsindən bəri buradayam.",
           "sentenceBefore": "I have been here",
           "sentenceAfter": "Monday.",
           "audioText": "I have been here since Monday.",
-          "options": ["since", "for", "from"],
+          "options": [
+            "since",
+            "for",
+            "from"
+          ],
           "correctAnswer": "since",
           "explanationAz": "Bazar ertəsi («Monday») başlanğıc nöqtəsi olduğu üçün «since Monday» işlənir!"
         },
         {
           "id": "u13-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_news", "lex_is", "lex_very", "lex_good"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_news",
+            "lex_is",
+            "lex_very",
+            "lex_good"
+          ],
           "promptAz": "Düzgün xəbər bağlayıcısını seçin: «Xəbər çox yaxşıdır!»",
           "translationAz": "Xəbər çox yaxşıdır!",
           "sentenceBefore": "The news",
           "sentenceAfter": "very good!",
           "audioText": "The news is very good!",
-          "options": ["is", "are", "were"],
+          "options": [
+            "is",
+            "are",
+            "were"
+          ],
           "correctAnswer": "is",
           "explanationAz": "«news» sözü sayılmayan TƏK isimdir, ona görə həmişə «The news is...» işlənir!"
         },
@@ -566,47 +864,142 @@
           "id": "u13-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_has", "lex_written", "lex_two", "lex_book", "lex_today"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_has",
+            "lex_written",
+            "lex_two",
+            "lex_book",
+            "lex_today"
+          ],
           "prompt": "O bu gün iki kitab yazıb.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She has written two books today.",
           "correctSentence": "She has written two books today",
-          "tiles": ["She", "has", "written", "two", "books", "today", "write", "have"],
-          "explanationAz": "«She has written two books today.» — «today» hələ bitməmiş açıq vaxt olduğu üçün Present Perfect işlənir!"
+          "tiles": [
+            "She",
+            "has",
+            "written",
+            "two",
+            "books",
+            "today",
+            "write",
+            "have"
+          ],
+          "explanationAz": "«She has written two books today.» — «today» hələ bitməmiş açıq vaxt olduğu üçün Present Perfect işlənir!",
+          "acceptedAnswers": [
+            "Today she has written two books"
+          ]
         },
         {
           "id": "u13-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_havent", "lex_spoken", "lex_to", "lex_the", "lex_teacher", "lex_recently"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_havent",
+            "lex_spoken",
+            "lex_to",
+            "lex_the",
+            "lex_teacher",
+            "lex_recently"
+          ],
           "prompt": "Biz son vaxtlar müəllimlə danışmamışıq.",
           "audioText": "We haven't spoken to the teacher recently.",
           "correctSentence": "We haven't spoken to the teacher recently",
-          "tiles": ["We", "haven't", "spoken", "to", "the", "teacher", "recently", "speak", "hasn't"],
-          "explanationAz": "«speak to someone» = kiminləsə danışmaq; «We haven't spoken to the teacher recently.»"
+          "tiles": [
+            "We",
+            "haven't",
+            "spoken",
+            "to",
+            "the",
+            "teacher",
+            "recently",
+            "speak",
+            "hasn't"
+          ],
+          "explanationAz": "«speak to someone» = kiminləsə danışmaq; «We haven't spoken to the teacher recently.»",
+          "acceptedAnswers": [
+            "Recently we haven't spoken to the teacher",
+            "We haven't recently spoken to the teacher"
+          ]
         },
         {
           "id": "u13-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_we", "lex_have", "lex_live", "lex_here", "lex_for", "lex_five", "lex_year"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_live",
+            "lex_here",
+            "lex_for",
+            "lex_five",
+            "lex_year"
+          ],
           "promptAz": "Dinləyin və cümləni qurun («for» = müddət):",
           "audioText": "We have lived here for five years.",
           "meaningAz": "Biz beş ildir burada yaşayırıq.",
           "correctSentence": "We have lived here for five years",
-          "tiles": ["We", "have", "lived", "here", "for", "five", "years", "since", "has"],
+          "tiles": [
+            "We",
+            "have",
+            "lived",
+            "here",
+            "for",
+            "five",
+            "years",
+            "since",
+            "has"
+          ],
           "explanationAz": "Müddət («five years») olduqda «since» deyil, «for» işlənir: «for five years»!"
         },
         {
           "id": "u13-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_gone", "lex_since", "lex_written", "lex_spoken", "lex_news"],
+          "lexemeIds": [
+            "lex_gone",
+            "lex_since",
+            "lex_written",
+            "lex_spoken",
+            "lex_news"
+          ],
           "promptAz": "Sözləri uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "getmiş (hələ oradadır)", "en": "gone", "audioText": "gone", "lexemeId": "lex_gone" },
-            { "id": "p2", "az": "-dan bəri", "en": "since", "audioText": "since", "lexemeId": "lex_since" },
-            { "id": "p3", "az": "yazmış (V3)", "en": "written", "audioText": "written", "lexemeId": "lex_written" },
-            { "id": "p4", "az": "danışmış (V3)", "en": "spoken", "audioText": "spoken", "lexemeId": "lex_spoken" },
-            { "id": "p5", "az": "xəbər (həmişə tək)", "en": "news", "audioText": "news", "lexemeId": "lex_news" }
+            {
+              "id": "p1",
+              "az": "getmiş (hələ oradadır)",
+              "en": "gone",
+              "audioText": "gone",
+              "lexemeId": "lex_gone"
+            },
+            {
+              "id": "p2",
+              "az": "-dan bəri",
+              "en": "since",
+              "audioText": "since",
+              "lexemeId": "lex_since"
+            },
+            {
+              "id": "p3",
+              "az": "yazmış (V3)",
+              "en": "written",
+              "audioText": "written",
+              "lexemeId": "lex_written"
+            },
+            {
+              "id": "p4",
+              "az": "danışmış (V3)",
+              "en": "spoken",
+              "audioText": "spoken",
+              "lexemeId": "lex_spoken"
+            },
+            {
+              "id": "p5",
+              "az": "xəbər (həmişə tək)",
+              "en": "news",
+              "audioText": "news",
+              "lexemeId": "lex_news"
+            }
           ],
           "explanationAz": "Əla! «gone, since, written, spoken, news» sözlərini tam öyrəndiniz."
         },
@@ -614,12 +1007,23 @@
           "id": "u13-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_still", "lex_live", "lex_in", "lex_baku"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_still",
+            "lex_live",
+            "lex_in",
+            "lex_baku"
+          ],
           "prompt": "O hələ də Bakıda yaşayır.",
           "contextHintAz": "Murad haqqında (kişi)",
           "audioText": "He still lives in Baku.",
           "correctAnswer": "He still lives in Baku",
-          "explanationAz": "«He still lives in Baku.» — «still» («hələ də») əsas feldən («lives») əvvəl gəlir."
+          "explanationAz": "«He still lives in Baku.» — «still» («hələ də») əsas feldən («lives») əvvəl gəlir.",
+          "acceptedAnswers": [
+            "He is still living in Baku",
+            "Murad still lives in Baku",
+            "Murad is still living in Baku"
+          ]
         }
       ]
     },
@@ -636,11 +1040,14 @@
         {
           "id": "u13-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_try", "lex_tried"],
+          "lexemeIds": [
+            "lex_try",
+            "lex_tried"
+          ],
           "wordEn": "try / tried",
           "audioText": "try, tried",
           "icon": "sparkles",
-          "phoneticHintAz": "«tray» (sınamaq / dadına baxmaq) | «trayd» (sınamış / sınadı)",
+          "phoneticHintAz": "«tray» | «trayd» («y» → «i» + «-ed»)",
           "promptAz": "«try» və «tried» sözlərinin mənası nədir?",
           "options": [
             "sınamaq (dadına baxmaq) və sınamış / sınadı",
@@ -654,11 +1061,14 @@
         {
           "id": "u13-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_experience", "lex_before"],
+          "lexemeIds": [
+            "lex_experience",
+            "lex_before"
+          ],
           "wordEn": "experience / before",
           "audioText": "experience, before",
           "icon": "trophy",
-          "phoneticHintAz": "«ik-SPİ-ri-ıns» (təcrübə) | «bi-FO:R» (əvvəl / bundan əvvəl)",
+          "phoneticHintAz": "«ik-SPİ-ri-ıns» | «bi-FO:R» (vurğu ikinci hecada)",
           "promptAz": "«experience» və «before» sözləri nə deməkdir?",
           "options": [
             "təcrübə və əvvəl (bundan əvvəl)",
@@ -672,11 +1082,14 @@
         {
           "id": "u13-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_forget", "lex_forgotten"],
+          "lexemeIds": [
+            "lex_forget",
+            "lex_forgotten"
+          ],
           "wordEn": "forget / forgotten",
           "audioText": "forget, forgotten",
           "icon": "alert",
-          "phoneticHintAz": "«fır-QET» (unutmaq) | «fır-QO-tın» («forget» V3 — unutmuş)",
+          "phoneticHintAz": "«fır-QET» (bərk «q») | «fır-QO-tın» (V3)",
           "promptAz": "«forget» və «forgotten» sözlərinin tərcüməsi nədir?",
           "options": [
             "unutmaq və unutmuş",
@@ -690,7 +1103,9 @@
         {
           "id": "u13-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_remember"],
+          "lexemeIds": [
+            "lex_remember"
+          ],
           "wordEn": "remember",
           "audioText": "remember",
           "icon": "lightbulb",
@@ -708,39 +1123,71 @@
         {
           "id": "u13-l4-e05",
           "type": "fill_blank",
-          "lexemeIds": ["lex_have", "lex_you", "lex_ever", "lex_tried", "lex_this", "lex_tea"],
+          "lexemeIds": [
+            "lex_have",
+            "lex_you",
+            "lex_ever",
+            "lex_tried",
+            "lex_this",
+            "lex_tea"
+          ],
           "promptAz": "Boşluğu doldurun: «Heç bu çayı sınamısan?»",
           "translationAz": "Sən heç bu çayı sınamısan?",
           "sentenceBefore": "Have you ever",
           "sentenceAfter": "this tea?",
           "audioText": "Have you ever tried this tea?",
-          "options": ["tried", "try", "trying"],
+          "options": [
+            "tried",
+            "try",
+            "trying"
+          ],
           "correctAnswer": "tried",
           "explanationAz": "«Have you ever...» sualında felin 3-cü forması (V3) — «tried» işlənir."
         },
         {
           "id": "u13-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_have", "lex_forgotten", "lex_my", "lex_key"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_forgotten",
+            "lex_my",
+            "lex_key"
+          ],
           "promptAz": "Düzgün V3 formasını seçin: «Mən açarımı unutmuşam.»",
           "translationAz": "Mən açarımı unutmuşam.",
           "sentenceBefore": "I have",
           "sentenceAfter": "my key.",
           "audioText": "I have forgotten my key.",
-          "options": ["forgotten", "forget", "forgot"],
+          "options": [
+            "forgotten",
+            "forget",
+            "forgot"
+          ],
           "correctAnswer": "forgotten",
           "explanationAz": "«have + V3» quruluşunda «forget» felinin 3-cü forması «forgotten» işlənir!"
         },
         {
           "id": "u13-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_went", "lex_to", "lex_london", "lex_last", "lex_week"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_went",
+            "lex_to",
+            "lex_london",
+            "lex_last",
+            "lex_week"
+          ],
           "promptAz": "«last week» dəqiq keçmiş vaxtdır! Düzgün zamanı seçin:",
           "translationAz": "Biz keçən həftə Londona getdik.",
           "sentenceBefore": "We",
           "sentenceAfter": "to London last week.",
           "audioText": "We went to London last week.",
-          "options": ["went", "have been", "gone"],
+          "options": [
+            "went",
+            "have been",
+            "gone"
+          ],
           "correctAnswer": "went",
           "explanationAz": "«last week» (keçən həftə) bitmiş vaxt olduğu üçün Present Perfect («have been») deyil, Past Simple («went») işlənir!"
         },
@@ -748,46 +1195,128 @@
           "id": "u13-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_havent", "lex_tried", "lex_this", "lex_tea", "lex_before"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_havent",
+            "lex_tried",
+            "lex_this",
+            "lex_tea",
+            "lex_before"
+          ],
           "prompt": "Mən əvvəl bu çayı sınamamışam.",
           "audioText": "I haven't tried this tea before.",
           "correctSentence": "I haven't tried this tea before",
-          "tiles": ["I", "haven't", "tried", "this", "tea", "before", "try", "never"],
+          "tiles": [
+            "I",
+            "haven't",
+            "tried",
+            "this",
+            "tea",
+            "before",
+            "try",
+            "never"
+          ],
           "explanationAz": "«I haven't tried this tea before.» — «before» («əvvəl») cümlənin sonunda gəlir."
         },
         {
           "id": "u13-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_it", "lex_was", "lex_a", "lex_good", "lex_experience"],
+          "lexemeIds": [
+            "lex_it",
+            "lex_was",
+            "lex_a",
+            "lex_good",
+            "lex_experience"
+          ],
           "prompt": "Bu, yaxşı təcrübə idi.",
           "audioText": "It was a good experience.",
           "correctSentence": "It was a good experience",
-          "tiles": ["It", "was", "a", "good", "experience", "is", "news"],
+          "tiles": [
+            "It",
+            "was",
+            "a",
+            "good",
+            "experience",
+            "is",
+            "news"
+          ],
           "explanationAz": "«It was a good experience.» — «Bu, yaxşı təcrübə idi.»"
         },
         {
           "id": "u13-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_dont", "lex_forget", "lex_to", "lex_try", "lex_azerbaijani", "lex_tea"],
+          "lexemeIds": [
+            "lex_dont",
+            "lex_forget",
+            "lex_to",
+            "lex_try",
+            "lex_azerbaijani",
+            "lex_tea"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Don't forget to try Azerbaijani tea.",
           "meaningAz": "Azərbaycan çayını sınamağı unutma.",
           "correctSentence": "Don't forget to try Azerbaijani tea",
-          "tiles": ["Don't", "forget", "to", "try", "Azerbaijani", "tea", "tried", "remember"],
+          "tiles": [
+            "Don't",
+            "forget",
+            "to",
+            "try",
+            "Azerbaijani",
+            "tea",
+            "tried",
+            "remember"
+          ],
           "explanationAz": "«Don't forget to try Azerbaijani tea.» — «forget to + fel» = nəyisə etməyi unutmaq."
         },
         {
           "id": "u13-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_try", "lex_tried", "lex_experience", "lex_forgotten", "lex_remember"],
+          "lexemeIds": [
+            "lex_try",
+            "lex_tried",
+            "lex_experience",
+            "lex_forgotten",
+            "lex_remember"
+          ],
           "promptAz": "Yeni sözləri uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "sınamaq / dadına baxmaq", "en": "try", "audioText": "try", "lexemeId": "lex_try" },
-            { "id": "p2", "az": "sınamış / sınadı", "en": "tried", "audioText": "tried", "lexemeId": "lex_tried" },
-            { "id": "p3", "az": "təcrübə", "en": "experience", "audioText": "experience", "lexemeId": "lex_experience" },
-            { "id": "p4", "az": "unutmuş (V3)", "en": "forgotten", "audioText": "forgotten", "lexemeId": "lex_forgotten" },
-            { "id": "p5", "az": "xatırlamaq", "en": "remember", "audioText": "remember", "lexemeId": "lex_remember" }
+            {
+              "id": "p1",
+              "az": "sınamaq / dadına baxmaq",
+              "en": "try",
+              "audioText": "try",
+              "lexemeId": "lex_try"
+            },
+            {
+              "id": "p2",
+              "az": "sınamış / sınadı",
+              "en": "tried",
+              "audioText": "tried",
+              "lexemeId": "lex_tried"
+            },
+            {
+              "id": "p3",
+              "az": "təcrübə",
+              "en": "experience",
+              "audioText": "experience",
+              "lexemeId": "lex_experience"
+            },
+            {
+              "id": "p4",
+              "az": "unutmuş (V3)",
+              "en": "forgotten",
+              "audioText": "forgotten",
+              "lexemeId": "lex_forgotten"
+            },
+            {
+              "id": "p5",
+              "az": "xatırlamaq",
+              "en": "remember",
+              "audioText": "remember",
+              "lexemeId": "lex_remember"
+            }
           ],
           "explanationAz": "Əla! «try, experience, forget, remember» sözlərini uğurla öyrəndiniz."
         },
@@ -795,12 +1324,20 @@
           "id": "u13-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_do", "lex_you", "lex_remember", "lex_his", "lex_name"],
+          "lexemeIds": [
+            "lex_do",
+            "lex_you",
+            "lex_remember",
+            "lex_his",
+            "lex_name"
+          ],
           "prompt": "Sən onun adını xatırlayırsan?",
           "contextHintAz": "Muradın adı (sahib kişidir)",
           "audioText": "Do you remember his name?",
           "correctAnswer": "Do you remember his name",
-          "acceptedAnswers": ["Can you remember his name"],
+          "acceptedAnswers": [
+            "Can you remember his name"
+          ],
           "explanationAz": "Sahib kişi olduğu üçün «his name»: «Do you remember his name?»"
         }
       ]
@@ -818,52 +1355,95 @@
         {
           "id": "u13-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_has", "lex_gone", "lex_to", "lex_the", "lex_park"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_has",
+            "lex_gone",
+            "lex_to",
+            "lex_the",
+            "lex_park"
+          ],
           "promptAz": "Leyla parka gedib və hələ də oradadır:",
           "translationAz": "O (qadın) parka gedib (hələ qayıtmayıb).",
           "sentenceBefore": "She has",
           "sentenceAfter": "to the park.",
           "audioText": "She has gone to the park.",
-          "options": ["gone", "been", "went"],
+          "options": [
+            "gone",
+            "been",
+            "went"
+          ],
           "correctAnswer": "gone",
           "explanationAz": "Gedib hələ qayıtmayıbsa, «has gone to» işlənir!"
         },
         {
           "id": "u13-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_have", "lex_live", "lex_here", "lex_for", "lex_three", "lex_year"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_live",
+            "lex_here",
+            "lex_for",
+            "lex_three",
+            "lex_year"
+          ],
           "promptAz": "Müddət göstərən sözönünü seçin: «Biz üç ildir burada yaşayırıq.»",
           "translationAz": "Biz üç ildir burada yaşayırıq.",
           "sentenceBefore": "We have lived here",
           "sentenceAfter": "three years.",
           "audioText": "We have lived here for three years.",
-          "options": ["for", "since", "ago"],
+          "options": [
+            "for",
+            "since",
+            "ago"
+          ],
           "correctAnswer": "for",
           "explanationAz": "Müddət («three years») ilə «for», başlanğıc nöqtəsi («2020») ilə «since» işlənir."
         },
         {
           "id": "u13-l5-e03",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_saw", "lex_my", "lex_friend", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_saw",
+            "lex_my",
+            "lex_friend",
+            "lex_yesterday"
+          ],
           "promptAz": "«yesterday» olduğu üçün düzgün zamanı seçin:",
           "translationAz": "Mən dünən dostumu gördüm.",
           "sentenceBefore": "I",
           "sentenceAfter": "my friend yesterday.",
           "audioText": "I saw my friend yesterday.",
-          "options": ["saw", "have seen", "seen"],
+          "options": [
+            "saw",
+            "have seen",
+            "seen"
+          ],
           "correctAnswer": "saw",
           "explanationAz": "«yesterday» bitmiş vaxtdır — mütləq Past Simple («saw») işlədilir!"
         },
         {
           "id": "u13-l5-e04",
           "type": "fill_blank",
-          "lexemeIds": ["lex_he", "lex_has", "lex_never", "lex_been", "lex_abroad"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_has",
+            "lex_never",
+            "lex_been",
+            "lex_abroad"
+          ],
           "promptAz": "İkiqat inkardan qaçın: «O (kişi) heç vaxt xaricdə olmayıb.»",
           "translationAz": "O (kişi) heç vaxt xaricdə olmayıb.",
           "sentenceBefore": "He has",
           "sentenceAfter": "been abroad.",
           "audioText": "He has never been abroad.",
-          "options": ["never", "haven't", "yet"],
+          "options": [
+            "never",
+            "not never",
+            "yet"
+          ],
           "correctAnswer": "never",
           "explanationAz": "«has never been» — «never» özü inkar mənasını verir!"
         },
@@ -871,57 +1451,169 @@
           "id": "u13-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_news", "lex_is", "lex_very", "lex_good", "lex_today"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_news",
+            "lex_is",
+            "lex_very",
+            "lex_good",
+            "lex_today"
+          ],
           "prompt": "Bu gün xəbər çox yaxşıdır.",
           "audioText": "The news is very good today.",
           "correctSentence": "The news is very good today",
-          "tiles": ["The", "news", "is", "very", "good", "today", "are", "bad"],
-          "explanationAz": "«The news is...» — «news» sonu «-s» olsa da həmişə təkdir!"
+          "tiles": [
+            "The",
+            "news",
+            "is",
+            "very",
+            "good",
+            "today",
+            "are",
+            "bad"
+          ],
+          "explanationAz": "«The news is...» — «news» sonu «-s» olsa da həmişə təkdir!",
+          "acceptedAnswers": [
+            "Today the news is very good",
+            "The news today is very good"
+          ]
         },
         {
           "id": "u13-l5-e06",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_have", "lex_you", "lex_ever", "lex_visited", "lex_this", "lex_country"],
+          "lexemeIds": [
+            "lex_have",
+            "lex_you",
+            "lex_ever",
+            "lex_visited",
+            "lex_this",
+            "lex_country"
+          ],
           "prompt": "Sən heç bu ölkəyə baş çəkmisən?",
           "audioText": "Have you ever visited this country?",
           "correctSentence": "Have you ever visited this country",
-          "tiles": ["Have", "you", "ever", "visited", "this", "country", "never", "did"],
+          "tiles": [
+            "Have",
+            "you",
+            "ever",
+            "visited",
+            "this",
+            "country",
+            "never",
+            "did"
+          ],
           "explanationAz": "«Have you ever visited this country?» — sualda «ever» işlənir."
         },
         {
           "id": "u13-l5-e07",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_she", "lex_hasnt", "lex_spoken", "lex_to", "lex_her", "lex_mother", "lex_yet"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_hasnt",
+            "lex_spoken",
+            "lex_to",
+            "lex_her",
+            "lex_mother",
+            "lex_yet"
+          ],
           "prompt": "She hasn't spoken to her mother yet.",
           "audioText": "She hasn't spoken to her mother yet.",
           "correctSentence": "O hələ anası ilə danışmayıb",
-          "tiles": ["O", "hələ", "anası", "ilə", "danışmayıb", "artıq", "danışıb"],
-          "explanationAz": "«She hasn't spoken to her mother yet.» — «O hələ anası ilə danışmayıb.»"
+          "tiles": [
+            "O",
+            "hələ",
+            "anası",
+            "ilə",
+            "danışmayıb",
+            "artıq",
+            "danışıb"
+          ],
+          "explanationAz": "«She hasn't spoken to her mother yet.» — «O hələ anası ilə danışmayıb.»",
+          "acceptedAnswers": [
+            "O anası ilə hələ danışmayıb",
+            "Hələ anası ilə danışmayıb",
+            "Anası ilə hələ danışmayıb",
+            "Hələ o anası ilə danışmayıb"
+          ]
         },
         {
           "id": "u13-l5-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_we", "lex_have", "lex_been", "lex_to", "lex_london", "lex_twice", "lex_before"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_been",
+            "lex_to",
+            "lex_london",
+            "lex_twice",
+            "lex_before"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "We have been to London twice before.",
           "meaningAz": "Biz əvvəl Londonda iki dəfə olmuşuq.",
           "correctSentence": "We have been to London twice before",
-          "tiles": ["We", "have", "been", "to", "London", "twice", "before", "gone", "once"],
+          "tiles": [
+            "We",
+            "have",
+            "been",
+            "to",
+            "London",
+            "twice",
+            "before",
+            "gone",
+            "once"
+          ],
           "explanationAz": "«We have been to London twice before.» — təcrübə üçün «have been to»!"
         },
         {
           "id": "u13-l5-e09",
           "type": "match_pairs",
-          "lexemeIds": ["lex_since", "lex_still", "lex_recently", "lex_once", "lex_before"],
+          "lexemeIds": [
+            "lex_since",
+            "lex_still",
+            "lex_recently",
+            "lex_once",
+            "lex_before"
+          ],
           "promptAz": "Zaman və tezlik sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "-dan / -dən bəri", "en": "since", "audioText": "since", "lexemeId": "lex_since" },
-            { "id": "p2", "az": "hələ də", "en": "still", "audioText": "still", "lexemeId": "lex_still" },
-            { "id": "p3", "az": "son vaxtlar", "en": "recently", "audioText": "recently", "lexemeId": "lex_recently" },
-            { "id": "p4", "az": "bir dəfə", "en": "once", "audioText": "once", "lexemeId": "lex_once" },
-            { "id": "p5", "az": "əvvəl / bundan əvvəl", "en": "before", "audioText": "before", "lexemeId": "lex_before" }
+            {
+              "id": "p1",
+              "az": "-dan / -dən bəri",
+              "en": "since",
+              "audioText": "since",
+              "lexemeId": "lex_since"
+            },
+            {
+              "id": "p2",
+              "az": "hələ də",
+              "en": "still",
+              "audioText": "still",
+              "lexemeId": "lex_still"
+            },
+            {
+              "id": "p3",
+              "az": "son vaxtlar",
+              "en": "recently",
+              "audioText": "recently",
+              "lexemeId": "lex_recently"
+            },
+            {
+              "id": "p4",
+              "az": "bir dəfə",
+              "en": "once",
+              "audioText": "once",
+              "lexemeId": "lex_once"
+            },
+            {
+              "id": "p5",
+              "az": "əvvəl / bundan əvvəl",
+              "en": "before",
+              "audioText": "before",
+              "lexemeId": "lex_before"
+            }
           ],
           "explanationAz": "Əla! Bütün əsas zaman zərflərini dəqiq uyğunlaşdırdınız."
         },
@@ -929,32 +1621,70 @@
           "id": "u13-l5-e10",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_he", "lex_has", "lex_forgotten", "lex_his", "lex_key"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_has",
+            "lex_forgotten",
+            "lex_his",
+            "lex_key"
+          ],
           "prompt": "He has forgotten his key.",
           "audioText": "He has forgotten his key.",
           "correctAnswer": "O açarını unudub",
-          "acceptedAnswers": ["Açarını unudub", "O öz açarını unudub"],
+          "acceptedAnswers": [
+            "Açarını unudub",
+            "O öz açarını unudub",
+            "Öz açarını unudub",
+            "O açarını unutdu",
+            "Açarını unutdu",
+            "O açarını yaddan çıxarıb",
+            "Açarını yaddan çıxarıb"
+          ],
           "explanationAz": "«He has forgotten his key.» — «O, açarını unudub.»"
         },
         {
           "id": "u13-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_have", "lex_live", "lex_in", "lex_baku", "lex_since"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_live",
+            "lex_in",
+            "lex_baku",
+            "lex_since"
+          ],
           "prompt": "Biz 2020-ci ildən bəri Bakıda yaşayırıq.",
           "audioText": "We have lived in Baku since 2020.",
           "correctAnswer": "We have lived in Baku since 2020",
-          "explanationAz": "Keçmişdə başlayıb indi də davam edən vəziyyətdə ingiliscədə Present Perfect işlənir: «We have lived in Baku since 2020.»"
+          "explanationAz": "Keçmişdə başlayıb indi də davam edən vəziyyətdə ingiliscədə Present Perfect işlənir: «We have lived in Baku since 2020.»",
+          "acceptedAnswers": [
+            "We have been living in Baku since 2020",
+            "Since 2020 we have lived in Baku",
+            "Since 2020 we have been living in Baku"
+          ]
         },
         {
           "id": "u13-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_havent", "lex_done", "lex_it", "lex_yet"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_havent",
+            "lex_done",
+            "lex_it",
+            "lex_yet"
+          ],
           "prompt": "Mən hələ bunu etməmişəm.",
           "audioText": "I haven't done it yet.",
           "correctAnswer": "I haven't done it yet",
-          "acceptedAnswers": ["I haven't done this yet"],
+          "acceptedAnswers": [
+            "I haven't done this yet",
+            "I haven't done that yet",
+            "I still haven't done it",
+            "I still haven't done this",
+            "I still haven't done that"
+          ],
           "explanationAz": "Təbriklər! 13-cü Bölməni (Present Perfect, V3 fellər, for/since, been/gone) əla tamamladınız!"
         }
       ]

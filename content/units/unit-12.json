@@ -4,7 +4,7 @@
   "cefrLevel": "A2",
   "titleAz": "Mətbəx, Miqdar və Restoran",
   "titleEn": "Food, Quantifiers & Dining Out",
-  "descriptionAz": "Ərzaqlar, öyünlər, qab-qacaq, sayılan və sayılmayan isimlər («how many / how much», «a few / a little», «a lot of»).",
+  "descriptionAz": "Ərzaqlar, yemək vaxtları, qab-qacaq, sayılan və sayılmayan isimlər («how many / how much», «a few / a little», «a lot of»).",
   "theme": "lapis",
   "grammarTip": {
     "titleAz": "Bölmə 12 Qrammatika İpucu: Sayılan və Sayılmayan İsimlər, Miqdar və Qablar",
@@ -64,10 +64,10 @@
             "az": "Bizə iki təmiz bıçaq və çəngəl verin.",
             "en": "Give us two clean knives and forks.",
             "audioText": "Give us two clean knives and forks.",
-            "noteAz": "«knife» (bıçaq) sözünün qaydasız cəm forması «knives»dir!"
+            "noteAz": "«knife» (bıçaq) sözünün qaydasız cəm forması «knives»dır!"
           }
         ],
-        "phoneticNoteAz": "Tələffüz qeydləri: «knife» («nayf») sözündə başdakı «k» oxunmur (cəmi: «knives» — «nayvz»)! «sugar» («ŞU-qır») sözündə ilk «s» hərfi «ş» (/s=ş/) kimi deyilir. «vegetable» («VEC-ta-bıl») isə 4 yox, 3 heca kimi tələffüz olunur."
+        "phoneticNoteAz": "Tələffüz qeydləri: «knife» («nayf») sözündə başdakı «k» oxunmur (cəmi: «knives» — «nayvz»)! «sugar» («ŞU-qır») sözündə ilk «s» hərfi «ş» (/s=ş/) kimi deyilir. «vegetable» («VEC-tı-bıl») isə 4 yox, 3 heca kimi tələffüz olunur."
       }
     ]
   },
@@ -85,91 +85,148 @@
         {
           "id": "u12-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_chicken", "lex_meat"],
+          "lexemeIds": [
+            "lex_chicken",
+            "lex_meat"
+          ],
           "wordEn": "chicken / meat",
           "audioText": "chicken, meat",
           "icon": "utensils",
-          "phoneticHintAz": "«Çİ-kın» (toyuq / toyuq əti) | «mi:t» (ət — sayılmayan isim)",
+          "phoneticHintAz": "«Çİ-kın» («ch» = «ç») | «mi:t» («meet» ilə eyni səslənir)",
           "promptAz": "«chicken» və «meat» sözlərinin tərcüməsi nədir?",
-          "options": ["toyuq və ət", "balıq və düyü", "şorba və salat", "pendir və çörək"],
+          "options": [
+            "toyuq və ət",
+            "balıq və düyü",
+            "şorba və salat",
+            "pendir və çörək"
+          ],
           "correctAnswer": "toyuq və ət",
           "explanationAz": "«chicken» — toyuq / toyuq əti, «meat» — ət (sayılmayan isimdir)."
         },
         {
           "id": "u12-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_fish", "lex_rice"],
+          "lexemeIds": [
+            "lex_fish",
+            "lex_rice"
+          ],
           "wordEn": "fish / rice",
           "audioText": "fish, rice",
           "icon": "fish",
-          "phoneticHintAz": "«fiş» (balıq) | «rays» (düyü / plov — sayılmır!)",
+          "phoneticHintAz": "«fiş» (qısa «i» + «ş») | «rays» (sayılmır!)",
           "promptAz": "«fish» və «rice» sözləri nə deməkdir?",
-          "options": ["balıq və düyü / plov", "ət və şorba", "meyvə və tərəvəz", "çay və şəkər"],
-          "correctAnswer": "balıq və düyü / plov",
-          "explanationAz": "«fish» — balıq, «rice» — düyü / plov («rices» deyilmir!)."
+          "options": [
+            "balıq və düyü",
+            "ət və şorba",
+            "meyvə və tərəvəz",
+            "çay və şəkər"
+          ],
+          "correctAnswer": "balıq və düyü",
+          "explanationAz": "«fish» — balıq, «rice» — düyü («rices» deyilmir!)."
         },
         {
           "id": "u12-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_soup", "lex_fruit"],
+          "lexemeIds": [
+            "lex_soup",
+            "lex_fruit"
+          ],
           "wordEn": "soup / fruit",
           "audioText": "soup, fruit",
           "icon": "soup",
-          "phoneticHintAz": "«su:p» (şorba — sayılmır) | «fru:t» (meyvə — «u» uzun oxunur)",
+          "phoneticHintAz": "«su:p» (sayılmır) | «fru:t» («u» uzun, «i» oxunmur!)",
           "promptAz": "«soup» və «fruit» sözlərinin mənası nədir?",
-          "options": ["şorba və meyvə", "salat və tərəvəz", "pendir və yağ", "balıq və toyuq"],
+          "options": [
+            "şorba və meyvə",
+            "salat və tərəvəz",
+            "pendir və yağ",
+            "balıq və toyuq"
+          ],
           "correctAnswer": "şorba və meyvə",
           "explanationAz": "«soup» — şorba (sayılmır), «fruit» — meyvə."
         },
         {
           "id": "u12-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_salad"],
+          "lexemeIds": [
+            "lex_salad"
+          ],
           "wordEn": "salad",
           "audioText": "salad",
           "icon": "salad",
           "phoneticHintAz": "«SƏ-lıd» — ilk sait bizim «ə» səsimizdir!",
           "promptAz": "«salad» hansı yeməkdir?",
-          "options": ["salat", "şorba", "düyü", "pendir"],
+          "options": [
+            "salat",
+            "şorba",
+            "düyü",
+            "pendir"
+          ],
           "correctAnswer": "salat",
           "explanationAz": "«salad» — salat deməkdir."
         },
         {
           "id": "u12-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_vegetable"],
+          "lexemeIds": [
+            "lex_vegetable"
+          ],
           "wordEn": "vegetables",
           "audioText": "vegetables",
           "icon": "salad",
-          "phoneticHintAz": "«VEC-ta-bılz» — 4 yox, 3 heca kimi deyilir! Təki: «vegetable»",
+          "phoneticHintAz": "«VEC-tı-bılz» — 4 yox, 3 heca kimi deyilir! Təki: «vegetable»",
           "promptAz": "«vegetable / vegetables» nə deməkdir?",
-          "options": ["tərəvəz / tərəvəzlər", "meyvələr", "şorbalar", "içkilər"],
+          "options": [
+            "tərəvəz / tərəvəzlər",
+            "meyvələr",
+            "şorbalar",
+            "içkilər"
+          ],
           "correctAnswer": "tərəvəz / tərəvəzlər",
           "explanationAz": "«vegetable» — tərəvəz (sayılan isimdir, cəmi: «vegetables»)."
         },
         {
           "id": "u12-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_like", "lex_rice", "lex_and", "lex_chicken"],
-          "promptAz": "«rice» sayılmayan isimdir: «Mən plov və toyuq xoşlayıram.»",
-          "translationAz": "Mən plov və toyuq xoşlayıram.",
+          "lexemeIds": [
+            "lex_i",
+            "lex_like",
+            "lex_rice",
+            "lex_and",
+            "lex_chicken"
+          ],
+          "promptAz": "«rice» sayılmayan isimdir: «Mən düyü və toyuq xoşlayıram.»",
+          "translationAz": "Mən düyü və toyuq xoşlayıram.",
           "sentenceBefore": "I like",
           "sentenceAfter": "and chicken.",
           "audioText": "I like rice and chicken.",
-          "options": ["rice", "rices", "a rice"],
+          "options": [
+            "rice",
+            "rices",
+            "a rice"
+          ],
           "correctAnswer": "rice",
           "explanationAz": "«rice» sayılmayan isim olduğu üçün təkdə qalır («rices» və «a rice» olmaz!)."
         },
         {
           "id": "u12-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_want", "lex_hot", "lex_soup"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_want",
+            "lex_hot",
+            "lex_soup"
+          ],
           "promptAz": "Sayılmayan isim təkdə qalır: «O (Leyla) isti şorba istəyir.»",
-          "translationAz": "O isti şorba istəyir.",
+          "translationAz": "O, isti şorba istəyir.",
           "sentenceBefore": "She wants hot",
           "sentenceAfter": ".",
           "audioText": "She wants hot soup.",
-          "options": ["soup", "soups", "a soup"],
+          "options": [
+            "soup",
+            "soups",
+            "a soup"
+          ],
           "correctAnswer": "soup",
           "explanationAz": "«soup» sayılmayan isimdir — artikl və «-s» olmadan işlənir!"
         },
@@ -177,46 +234,132 @@
           "id": "u12-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_dont", "lex_eat", "lex_meat", "lex_or", "lex_fish"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_dont",
+            "lex_eat",
+            "lex_meat",
+            "lex_or",
+            "lex_fish"
+          ],
           "prompt": "Mən ət və ya balıq yemirəm.",
           "audioText": "I don't eat meat or fish.",
           "correctSentence": "I don't eat meat or fish",
-          "tiles": ["I", "don't", "eat", "meat", "or", "fish", "and", "rice"],
+          "tiles": [
+            "I",
+            "don't",
+            "eat",
+            "meat",
+            "or",
+            "fish",
+            "and",
+            "rice"
+          ],
           "explanationAz": "İnkar cümləsində «və ya» mənasında «or» işlənir: «meat or fish»."
         },
         {
           "id": "u12-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_always", "lex_eat", "lex_fruit", "lex_and", "lex_vegetable"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_always",
+            "lex_eat",
+            "lex_fruit",
+            "lex_and",
+            "lex_vegetable"
+          ],
           "prompt": "Biz həmişə meyvə və tərəvəz yeyirik.",
           "audioText": "We always eat fruit and vegetables.",
           "correctSentence": "We always eat fruit and vegetables",
-          "tiles": ["We", "always", "eat", "fruit", "and", "vegetables", "rice", "meat"],
+          "tiles": [
+            "We",
+            "always",
+            "eat",
+            "fruit",
+            "and",
+            "vegetables",
+            "rice",
+            "meat"
+          ],
           "explanationAz": "«We always eat fruit and vegetables.» — «always» əsas feldən əvvəl gəlir!"
         },
         {
           "id": "u12-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_my", "lex_mother", "lex_made", "lex_chicken", "lex_soup", "lex_and", "lex_salad"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_mother",
+            "lex_made",
+            "lex_chicken",
+            "lex_soup",
+            "lex_and",
+            "lex_salad"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "My mother made chicken soup and salad.",
           "meaningAz": "Anam toyuq şorbası və salat hazırladı.",
           "correctSentence": "My mother made chicken soup and salad",
-          "tiles": ["My", "mother", "made", "chicken", "soup", "and", "salad", "fish", "rice"],
+          "tiles": [
+            "My",
+            "mother",
+            "made",
+            "chicken",
+            "soup",
+            "and",
+            "salad",
+            "fish",
+            "rice"
+          ],
           "explanationAz": "«My mother made chicken soup and salad.» — keçmişdə «made»!"
         },
         {
           "id": "u12-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_chicken", "lex_meat", "lex_fish", "lex_rice", "lex_vegetable"],
+          "lexemeIds": [
+            "lex_chicken",
+            "lex_meat",
+            "lex_fish",
+            "lex_rice",
+            "lex_vegetable"
+          ],
           "promptAz": "Ərzaqları uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "toyuq / toyuq əti", "en": "chicken", "audioText": "chicken", "lexemeId": "lex_chicken" },
-            { "id": "p2", "az": "ət", "en": "meat", "audioText": "meat", "lexemeId": "lex_meat" },
-            { "id": "p3", "az": "balıq", "en": "fish", "audioText": "fish", "lexemeId": "lex_fish" },
-            { "id": "p4", "az": "düyü / plov", "en": "rice", "audioText": "rice", "lexemeId": "lex_rice" },
-            { "id": "p5", "az": "tərəvəz", "en": "vegetable", "audioText": "vegetable", "lexemeId": "lex_vegetable" }
+            {
+              "id": "p1",
+              "az": "toyuq / toyuq əti",
+              "en": "chicken",
+              "audioText": "chicken",
+              "lexemeId": "lex_chicken"
+            },
+            {
+              "id": "p2",
+              "az": "ət",
+              "en": "meat",
+              "audioText": "meat",
+              "lexemeId": "lex_meat"
+            },
+            {
+              "id": "p3",
+              "az": "balıq",
+              "en": "fish",
+              "audioText": "fish",
+              "lexemeId": "lex_fish"
+            },
+            {
+              "id": "p4",
+              "az": "düyü",
+              "en": "rice",
+              "audioText": "rice",
+              "lexemeId": "lex_rice"
+            },
+            {
+              "id": "p5",
+              "az": "tərəvəz",
+              "en": "vegetable",
+              "audioText": "vegetable",
+              "lexemeId": "lex_vegetable"
+            }
           ],
           "explanationAz": "Əla! Əsas yemək və ərzaq sözlərini tam öyrəndiniz."
         },
@@ -224,11 +367,23 @@
           "id": "u12-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_would_like", "lex_chicken", "lex_and", "lex_rice", "lex_please"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_would_like",
+            "lex_chicken",
+            "lex_and",
+            "lex_rice",
+            "lex_please"
+          ],
           "prompt": "Mən toyuq və düyü istərdim, zəhmət olmasa.",
           "audioText": "I would like chicken and rice, please.",
           "correctAnswer": "I would like chicken and rice please",
-          "explanationAz": "Kafedə nəzakətli sifariş: «I would like chicken and rice, please.»"
+          "explanationAz": "Kafedə nəzakətli sifariş: «I would like chicken and rice, please.»",
+          "acceptedAnswers": [
+            "I would like some chicken and rice please",
+            "Please I would like chicken and rice",
+            "Please I would like some chicken and rice"
+          ]
         }
       ]
     },
@@ -236,7 +391,7 @@
       "id": "12-2",
       "unitId": "unit-12",
       "order": 2,
-      "titleAz": "Öyünlər, Süd Məhsulları və Dadlar",
+      "titleAz": "Yemək Vaxtları, Süd Məhsulları və Dadlar",
       "titleEn": "Meals, Dairy & Flavors",
       "subtitleAz": "«breakfast, lunch, dinner», «cheese, butter, sugar, salt» və «sweet»",
       "xpReward": 15,
@@ -245,12 +400,15 @@
         {
           "id": "u12-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_breakfast", "lex_lunch"],
+          "lexemeIds": [
+            "lex_breakfast",
+            "lex_lunch"
+          ],
           "wordEn": "breakfast / lunch",
           "audioText": "breakfast, lunch",
           "icon": "egg",
-          "phoneticHintAz": "«BREK-fıst» (səhər yeməyi) | «lanç» (nahar / günorta yeməyi)",
-          "promptAz": "«breakfast» və «lunch» hansı öyünlərdir?",
+          "phoneticHintAz": "«BREK-fıst» | «lanç» («u» qısa «a», «ch» = «ç»)",
+          "promptAz": "«breakfast» və «lunch» günün hansı yemək vaxtlarıdır?",
           "options": [
             "səhər yeməyi və nahar",
             "axşam yeməyi və səhər",
@@ -263,11 +421,13 @@
         {
           "id": "u12-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_dinner"],
+          "lexemeIds": [
+            "lex_dinner"
+          ],
           "wordEn": "have dinner",
           "audioText": "have dinner",
           "icon": "moon",
-          "phoneticHintAz": "«Dİ-nır» — axşam yeməyi / şam («have dinner»)",
+          "phoneticHintAz": "«həv Dİ-nır» — vurğu birinci hecadadır",
           "promptAz": "«dinner» nə deməkdir?",
           "options": [
             "axşam yeməyi / şam",
@@ -281,11 +441,14 @@
         {
           "id": "u12-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_cheese", "lex_butter"],
+          "lexemeIds": [
+            "lex_cheese",
+            "lex_butter"
+          ],
           "wordEn": "cheese / butter",
           "audioText": "cheese, butter",
           "icon": "bread",
-          "phoneticHintAz": "«çi:z» (pendir — sayılmır) | «BA-tır» (kərə yağı — sayılmır)",
+          "phoneticHintAz": "«çi:z» (uzun «i:» + «z») | «BA-tır» («u» = qısa «a»)",
           "promptAz": "«cheese» və «butter» hansı ərzaqlardır?",
           "options": [
             "pendir və kərə yağı",
@@ -299,11 +462,14 @@
         {
           "id": "u12-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_sugar", "lex_salt"],
+          "lexemeIds": [
+            "lex_sugar",
+            "lex_salt"
+          ],
           "wordEn": "sugar / salt",
           "audioText": "sugar, salt",
           "icon": "coffee",
-          "phoneticHintAz": "«ŞU-qır» (şəkər — «s» = «ş»!) | «so:lt» (duz)",
+          "phoneticHintAz": "«ŞU-qır» (ilk «s» = «ş»!) | «so:lt» («a» = «o:»)",
           "promptAz": "«sugar» və «salt» sözlərinin mənası nədir?",
           "options": [
             "şəkər və duz",
@@ -317,98 +483,233 @@
         {
           "id": "u12-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_sweet"],
+          "lexemeIds": [
+            "lex_sweet"
+          ],
           "wordEn": "sweet",
           "audioText": "sweet",
           "icon": "heart",
-          "phoneticHintAz": "«swi:t» — şirin (dodaqları yumrulayaraq «w» + uzun «i:»)",
+          "phoneticHintAz": "«swi:t» — dodaqları irəli yumrulayaraq «w» + uzun «i:»",
           "promptAz": "«sweet» sifətinin mənası nədir?",
-          "options": ["şirin", "duzlu", "acı", "soyuq"],
+          "options": [
+            "şirin",
+            "duzlu",
+            "acı",
+            "soyuq"
+          ],
           "correctAnswer": "şirin",
           "explanationAz": "«sweet» — şirin deməkdir («sweet tea», «sweet apples»)."
         },
         {
           "id": "u12-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_eat", "lex_cheese", "lex_and", "lex_butter", "lex_for", "lex_breakfast"],
-          "promptAz": "Öyünlərlə «for» işlənir: «Səhər yeməyində pendir və kərə yağı yeyirik.»",
+          "lexemeIds": [
+            "lex_we",
+            "lex_eat",
+            "lex_cheese",
+            "lex_and",
+            "lex_butter",
+            "lex_for",
+            "lex_breakfast"
+          ],
+          "promptAz": "Yemək vaxtları ilə «for» işlənir: «Səhər yeməyində pendir və kərə yağı yeyirik.»",
           "translationAz": "Səhər yeməyində pendir və kərə yağı yeyirik.",
           "sentenceBefore": "We eat cheese and butter",
           "sentenceAfter": ".",
           "audioText": "We eat cheese and butter for breakfast.",
-          "options": ["for breakfast", "in breakfast", "to breakfast"],
+          "options": [
+            "for breakfast",
+            "in breakfast",
+            "to breakfast"
+          ],
           "correctAnswer": "for breakfast",
-          "explanationAz": "Öyünlərdə yemək üçün «for breakfast / for lunch / for dinner» deyilir!"
+          "explanationAz": "Yemək vaxtları ilə «for» sözönü işlənir: «for breakfast / for lunch / for dinner»!"
         },
         {
           "id": "u12-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_dont", "lex_take", "lex_sugar", "lex_in", "lex_my", "lex_tea"],
-          "promptAz": "Boşluğu doldurun: «Mən çayıma şəkər atmıram (götürmürəm).»",
+          "lexemeIds": [
+            "lex_i",
+            "lex_dont",
+            "lex_take",
+            "lex_sugar",
+            "lex_in",
+            "lex_my",
+            "lex_tea"
+          ],
+          "promptAz": "Boşluğu doldurun: «Mən çayıma şəkər atmıram.»",
           "translationAz": "Mən çayıma şəkər atmıram.",
           "sentenceBefore": "I don't take",
           "sentenceAfter": "in my tea.",
           "audioText": "I don't take sugar in my tea.",
-          "options": ["sugar", "salt", "butter"],
+          "options": [
+            "sugar",
+            "salt",
+            "butter"
+          ],
           "correctAnswer": "sugar",
-          "explanationAz": "Çayla «take sugar in tea» ifadəsi işlənir."
+          "explanationAz": "İngiliscədə çaya şəkər atmaq «take sugar in tea» (hərfən: «götürmək») ifadəsi ilə verilir."
         },
         {
           "id": "u12-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_had", "lex_lunch", "lex_at", "lex_one", "lex_oclock"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_had",
+            "lex_lunch",
+            "lex_at",
+            "lex_one",
+            "lex_oclock"
+          ],
           "prompt": "Biz saat birdə nahar etdik.",
           "audioText": "We had lunch at one o'clock.",
           "correctSentence": "We had lunch at one o'clock",
-          "tiles": ["We", "had", "lunch", "at", "one", "o'clock", "dinner", "in"],
-          "explanationAz": "«have lunch» keçmişdə «had lunch» olur; saatla «at» işlənir!"
+          "tiles": [
+            "We",
+            "had",
+            "lunch",
+            "at",
+            "one",
+            "o'clock",
+            "dinner",
+            "in"
+          ],
+          "explanationAz": "«have lunch» keçmişdə «had lunch» olur; saatla «at» işlənir!",
+          "acceptedAnswers": [
+            "At one o'clock we had lunch",
+            "We had lunch at one",
+            "At one we had lunch"
+          ]
         },
         {
           "id": "u12-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_these", "lex_apple", "lex_are", "lex_very", "lex_sweet"],
+          "lexemeIds": [
+            "lex_these",
+            "lex_apple",
+            "lex_are",
+            "lex_very",
+            "lex_sweet"
+          ],
           "prompt": "Bu almalar çox şirindir.",
           "audioText": "These apples are very sweet.",
           "correctSentence": "These apples are very sweet",
-          "tiles": ["These", "apples", "are", "very", "sweet", "This", "is", "salt"],
+          "tiles": [
+            "These",
+            "apples",
+            "are",
+            "very",
+            "sweet",
+            "This",
+            "is",
+            "salt"
+          ],
           "explanationAz": "Cəm yaxın işarə əvəzliyi «These»dir: «These apples are very sweet.»"
         },
         {
           "id": "u12-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_we", "lex_have", "lex_bread", "lex_cheese", "lex_and", "lex_butter", "lex_for", "lex_dinner"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_bread",
+            "lex_cheese",
+            "lex_and",
+            "lex_butter",
+            "lex_for",
+            "lex_dinner"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "We have bread, cheese, and butter for dinner.",
           "meaningAz": "Şam yeməyində çörək, pendir və kərə yağı yeyirik.",
           "correctSentence": "We have bread cheese and butter for dinner",
-          "tiles": ["We", "have", "bread", "cheese", "and", "butter", "for", "dinner", "lunch", "sugar"],
+          "tiles": [
+            "We",
+            "have",
+            "bread",
+            "cheese",
+            "and",
+            "butter",
+            "for",
+            "dinner",
+            "lunch",
+            "sugar"
+          ],
           "explanationAz": "«We have bread, cheese, and butter for dinner.» — səhər/şam yeməyi üçün «have» da işlənir!"
         },
         {
           "id": "u12-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_breakfast", "lex_lunch", "lex_dinner", "lex_butter", "lex_salt"],
-          "promptAz": "Öyün və ərzaqları uyğunlaşdırın:",
-          "pairs": [
-            { "id": "p1", "az": "səhər yeməyi", "en": "breakfast", "audioText": "breakfast", "lexemeId": "lex_breakfast" },
-            { "id": "p2", "az": "nahar / günorta yeməyi", "en": "lunch", "audioText": "lunch", "lexemeId": "lex_lunch" },
-            { "id": "p3", "az": "axşam yeməyi / şam", "en": "dinner", "audioText": "dinner", "lexemeId": "lex_dinner" },
-            { "id": "p4", "az": "kərə yağı", "en": "butter", "audioText": "butter", "lexemeId": "lex_butter" },
-            { "id": "p5", "az": "duz", "en": "salt", "audioText": "salt", "lexemeId": "lex_salt" }
+          "lexemeIds": [
+            "lex_breakfast",
+            "lex_lunch",
+            "lex_dinner",
+            "lex_butter",
+            "lex_salt"
           ],
-          "explanationAz": "Öyünlər və gündəlik ərzaqlar lüğətini əla öyrəndiniz!"
+          "promptAz": "Yemək vaxtı və ərzaqları uyğunlaşdırın:",
+          "pairs": [
+            {
+              "id": "p1",
+              "az": "səhər yeməyi",
+              "en": "breakfast",
+              "audioText": "breakfast",
+              "lexemeId": "lex_breakfast"
+            },
+            {
+              "id": "p2",
+              "az": "nahar / günorta yeməyi",
+              "en": "lunch",
+              "audioText": "lunch",
+              "lexemeId": "lex_lunch"
+            },
+            {
+              "id": "p3",
+              "az": "axşam yeməyi / şam",
+              "en": "dinner",
+              "audioText": "dinner",
+              "lexemeId": "lex_dinner"
+            },
+            {
+              "id": "p4",
+              "az": "kərə yağı",
+              "en": "butter",
+              "audioText": "butter",
+              "lexemeId": "lex_butter"
+            },
+            {
+              "id": "p5",
+              "az": "duz",
+              "en": "salt",
+              "audioText": "salt",
+              "lexemeId": "lex_salt"
+            }
+          ],
+          "explanationAz": "Yemək vaxtları və gündəlik ərzaqlar lüğətini əla öyrəndiniz!"
         },
         {
           "id": "u12-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_there", "lex_is", "lex_salt", "lex_in", "lex_the", "lex_soup"],
+          "lexemeIds": [
+            "lex_there",
+            "lex_is",
+            "lex_salt",
+            "lex_in",
+            "lex_the",
+            "lex_soup"
+          ],
           "prompt": "Şorbada duz var.",
           "audioText": "There is salt in the soup.",
           "correctAnswer": "There is salt in the soup",
-          "explanationAz": "«salt» və «soup» sayılmayan olduğu üçün təkdə «There is» ilə işlənir."
+          "explanationAz": "«salt» və «soup» sayılmayan olduğu üçün təkdə «There is» ilə işlənir.",
+          "acceptedAnswers": [
+            "There is some salt in the soup",
+            "In the soup there is salt",
+            "In the soup there is some salt"
+          ]
         }
       ]
     },
@@ -425,11 +726,14 @@
         {
           "id": "u12-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_thirsty", "lex_fresh"],
+          "lexemeIds": [
+            "lex_thirsty",
+            "lex_fresh"
+          ],
           "wordEn": "thirsty / fresh",
           "audioText": "thirsty, fresh",
           "icon": "droplet",
-          "phoneticHintAz": "«THÖ:RS-ti» (susamış — «th» dil dişlər arasında) | «freş» (təzə / təravətli)",
+          "phoneticHintAz": "«THÖ:RS-ti» («th» dilin ucu dişlərin arasında kar) | «freş»",
           "promptAz": "«thirsty» və «fresh» sifətləri nə deməkdir?",
           "options": [
             "susamış və təzə",
@@ -443,11 +747,13 @@
         {
           "id": "u12-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_glass"],
+          "lexemeIds": [
+            "lex_glass"
+          ],
           "wordEn": "a glass of water",
           "audioText": "a glass of water",
           "icon": "cup",
-          "phoneticHintAz": "«a qləs ov WO-tır» — stəkan; «glass» bizim «ə» səsi ilə!",
+          "phoneticHintAz": "«a qləs ov WO-tır» — «glass» bizim «ə» səsi ilə; «w» yumru dodaqla!",
           "promptAz": "«a glass of water» ifadəsi nə deməkdir?",
           "options": [
             "bir stəkan su",
@@ -461,11 +767,14 @@
         {
           "id": "u12-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_bottle", "lex_cup"],
+          "lexemeIds": [
+            "lex_bottle",
+            "lex_cup"
+          ],
           "wordEn": "a bottle / a cup",
           "audioText": "a bottle, a cup",
           "icon": "tea",
-          "phoneticHintAz": "«a BO-tıl» (butulka) | «a kap» (fincan — isti içkilər)",
+          "phoneticHintAz": "«a BO-tıl» | «a kap» («u» = qısa «a»)",
           "promptAz": "«bottle» və «cup» sözlərinin mənası nədir?",
           "options": [
             "butulka və fincan",
@@ -479,24 +788,34 @@
         {
           "id": "u12-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_plate"],
+          "lexemeIds": [
+            "lex_plate"
+          ],
           "wordEn": "plate",
           "audioText": "a clean plate",
           "icon": "utensils",
-          "phoneticHintAz": "«pleyt» — boşqab («a» burada «ey» kimi oxunur)",
+          "phoneticHintAz": "«pleyt» — «a» burada «ey» kimi oxunur",
           "promptAz": "«plate» hansı əşyadır?",
-          "options": ["boşqab", "bıçaq", "çəngəl", "fincan"],
+          "options": [
+            "boşqab",
+            "bıçaq",
+            "çəngəl",
+            "fincan"
+          ],
           "correctAnswer": "boşqab",
           "explanationAz": "«plate» — boşqab deməkdir."
         },
         {
           "id": "u12-l3-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_knife", "lex_fork"],
+          "lexemeIds": [
+            "lex_knife",
+            "lex_fork"
+          ],
           "wordEn": "knife / fork",
           "audioText": "a knife, a fork",
           "icon": "utensils",
-          "phoneticHintAz": "«nayf» (bıçaq — «k» oxunmur! cəmi: «knives») | «fo:rk» (çəngəl)",
+          "phoneticHintAz": "«nayf» (başdakı «k» oxunmur! cəmi: «knives» — «nayvz») | «fo:rk»",
           "promptAz": "«knife» və «fork» nə deməkdir?",
           "options": [
             "bıçaq və çəngəl",
@@ -510,26 +829,47 @@
         {
           "id": "u12-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_would_like", "lex_a", "lex_cup", "lex_green", "lex_tea"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_would_like",
+            "lex_a",
+            "lex_cup",
+            "lex_green",
+            "lex_tea"
+          ],
           "promptAz": "İsti çay üçün düzgün qabı seçin: «Bir fincan yaşıl çay istərdim.»",
           "translationAz": "Bir fincan yaşıl çay istərdim.",
           "sentenceBefore": "I would like a",
           "sentenceAfter": "of green tea.",
           "audioText": "I would like a cup of green tea.",
-          "options": ["cup", "plate", "fork"],
+          "options": [
+            "cup",
+            "plate",
+            "fork"
+          ],
           "correctAnswer": "cup",
           "explanationAz": "Çay və qəhvə üçün «a cup of ...» işlənir!"
         },
         {
           "id": "u12-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_bought", "lex_two", "lex_bottle", "lex_milk"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_bought",
+            "lex_two",
+            "lex_bottle",
+            "lex_milk"
+          ],
           "promptAz": "Boşluğu doldurun: «O (Leyla) iki butulka süd aldı.»",
-          "translationAz": "O iki butulka süd aldı.",
+          "translationAz": "O, iki butulka süd aldı.",
           "sentenceBefore": "She bought two",
           "sentenceAfter": "of milk.",
           "audioText": "She bought two bottles of milk.",
-          "options": ["bottles", "plates", "knives"],
+          "options": [
+            "bottles",
+            "plates",
+            "knives"
+          ],
           "correctAnswer": "bottles",
           "explanationAz": "«two» olduğu üçün «bottle» cəmlənir: «two bottles of milk»."
         },
@@ -537,46 +877,145 @@
           "id": "u12-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_am", "lex_thirsty", "lex_and", "lex_want", "lex_a", "lex_glass", "lex_water"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_am",
+            "lex_thirsty",
+            "lex_and",
+            "lex_want",
+            "lex_a",
+            "lex_glass",
+            "lex_water"
+          ],
           "prompt": "Mən susamışam və bir stəkan su istəyirəm.",
           "audioText": "I am thirsty and want a glass of water.",
           "correctSentence": "I am thirsty and want a glass of water",
-          "tiles": ["I", "am", "thirsty", "and", "want", "a", "glass", "of", "water", "hungry", "cup"],
+          "tiles": [
+            "I",
+            "am",
+            "thirsty",
+            "and",
+            "want",
+            "a",
+            "glass",
+            "of",
+            "water",
+            "hungry",
+            "cup"
+          ],
           "explanationAz": "«I am thirsty and want a glass of water.» — susadıqda ən təbii ifadə!"
         },
         {
           "id": "u12-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_please", "lex_give", "lex_me", "lex_a", "lex_clean", "lex_knife", "lex_and", "lex_fork"],
+          "lexemeIds": [
+            "lex_please",
+            "lex_give",
+            "lex_me",
+            "lex_a",
+            "lex_clean",
+            "lex_knife",
+            "lex_and",
+            "lex_fork"
+          ],
           "prompt": "Zəhmət olmasa, mənə təmiz bıçaq və çəngəl verin.",
           "audioText": "Please give me a clean knife and fork.",
           "correctSentence": "Please give me a clean knife and fork",
-          "tiles": ["Please", "give", "me", "a", "clean", "knife", "and", "fork", "plate", "cup"],
-          "explanationAz": "«knife» sözündə «k» oxunmur: «Please give me a clean knife and fork.»"
+          "tiles": [
+            "Please",
+            "give",
+            "me",
+            "a",
+            "clean",
+            "knife",
+            "and",
+            "fork",
+            "plate",
+            "cup"
+          ],
+          "explanationAz": "«knife» sözündə «k» oxunmur: «Please give me a clean knife and fork.»",
+          "acceptedAnswers": [
+            "Give me a clean knife and fork please"
+          ]
         },
         {
           "id": "u12-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_the", "lex_fresh", "lex_salad", "lex_is", "lex_on", "lex_big", "lex_plate"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_fresh",
+            "lex_salad",
+            "lex_is",
+            "lex_on",
+            "lex_big",
+            "lex_plate"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "The fresh salad is on the big plate.",
           "meaningAz": "Təzə salat böyük boşqabın üstündədir.",
           "correctSentence": "The fresh salad is on the big plate",
-          "tiles": ["The", "fresh", "salad", "is", "on", "the", "big", "plate", "small", "cup"],
+          "tiles": [
+            "The",
+            "fresh",
+            "salad",
+            "is",
+            "on",
+            "the",
+            "big",
+            "plate",
+            "small",
+            "cup"
+          ],
           "explanationAz": "«The fresh salad is on the big plate.» — «on the plate» (boşqabın üstündə)."
         },
         {
           "id": "u12-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_glass", "lex_bottle", "lex_cup", "lex_plate", "lex_knife"],
+          "lexemeIds": [
+            "lex_glass",
+            "lex_bottle",
+            "lex_cup",
+            "lex_plate",
+            "lex_knife"
+          ],
           "promptAz": "Qab-qacaq sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "stəkan", "en": "glass", "audioText": "glass", "lexemeId": "lex_glass" },
-            { "id": "p2", "az": "butulka", "en": "bottle", "audioText": "bottle", "lexemeId": "lex_bottle" },
-            { "id": "p3", "az": "fincan", "en": "cup", "audioText": "cup", "lexemeId": "lex_cup" },
-            { "id": "p4", "az": "boşqab", "en": "plate", "audioText": "plate", "lexemeId": "lex_plate" },
-            { "id": "p5", "az": "bıçaq", "en": "knife", "audioText": "knife", "lexemeId": "lex_knife" }
+            {
+              "id": "p1",
+              "az": "stəkan",
+              "en": "glass",
+              "audioText": "glass",
+              "lexemeId": "lex_glass"
+            },
+            {
+              "id": "p2",
+              "az": "butulka",
+              "en": "bottle",
+              "audioText": "bottle",
+              "lexemeId": "lex_bottle"
+            },
+            {
+              "id": "p3",
+              "az": "fincan",
+              "en": "cup",
+              "audioText": "cup",
+              "lexemeId": "lex_cup"
+            },
+            {
+              "id": "p4",
+              "az": "boşqab",
+              "en": "plate",
+              "audioText": "plate",
+              "lexemeId": "lex_plate"
+            },
+            {
+              "id": "p5",
+              "az": "bıçaq",
+              "en": "knife",
+              "audioText": "knife",
+              "lexemeId": "lex_knife"
+            }
           ],
           "explanationAz": "Qab-qacaq sözlərini əla mənimsədiniz!"
         },
@@ -584,11 +1023,22 @@
           "id": "u12-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_bought", "lex_fresh", "lex_bread", "lex_this", "lex_morning"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_bought",
+            "lex_fresh",
+            "lex_bread",
+            "lex_this",
+            "lex_morning"
+          ],
           "prompt": "Bu səhər təzə çörək aldım.",
           "audioText": "I bought fresh bread this morning.",
           "correctAnswer": "I bought fresh bread this morning",
-          "acceptedAnswers": ["This morning I bought fresh bread"],
+          "acceptedAnswers": [
+            "This morning I bought fresh bread",
+            "I bought some fresh bread this morning",
+            "This morning I bought some fresh bread"
+          ],
           "explanationAz": "«bread» sayılmadığı üçün «a fresh bread» deyil, sadəcə «fresh bread» yazılır!"
         }
       ]
@@ -598,7 +1048,7 @@
       "unitId": "unit-12",
       "order": 4,
       "titleAz": "Miqdar Sözləri: «many / much / a few / a little»",
-      "titleEn": "Quantifiers & Dining Out",
+      "titleEn": "Quantifiers: many, much, a few & a little",
       "subtitleAz": "«how many, many, much, a lot of, a few, a little, delicious»",
       "xpReward": 15,
       "isReview": false,
@@ -606,11 +1056,14 @@
         {
           "id": "u12-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_many", "lex_much"],
+          "lexemeIds": [
+            "lex_many",
+            "lex_much"
+          ],
           "wordEn": "many / much",
           "audioText": "many, much",
           "icon": "hash",
-          "phoneticHintAz": "«ME-ni» (çox — sayılan cəm: many eggs) | «maç» (çox — sayılmayan: much salt)",
+          "phoneticHintAz": "«ME-ni» (sayılan cəmlərlə) | «maç» (sayılmayanlarla)",
           "promptAz": "«many» və «much» arasındakı fərq nədir?",
           "options": [
             "«many» sayılan cəmlərlə, «much» sayılmayanlarla işlənir",
@@ -624,7 +1077,9 @@
         {
           "id": "u12-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_how_many"],
+          "lexemeIds": [
+            "lex_how_many"
+          ],
           "wordEn": "How many eggs?",
           "audioText": "How many eggs?",
           "icon": "question",
@@ -642,11 +1097,14 @@
         {
           "id": "u12-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_a_few", "lex_a_little"],
+          "lexemeIds": [
+            "lex_a_few",
+            "lex_a_little"
+          ],
           "wordEn": "a few / a little",
           "audioText": "a few, a little",
           "icon": "droplet",
-          "phoneticHintAz": "«a fyu:» (bir neçə — sayılan cəm) | «a Lİ-tıl» (bir az — sayılmayan)",
+          "phoneticHintAz": "«a fyu:» (sayılan cəmlərlə) | «a Lİ-tıl» (sayılmayanlarla)",
           "promptAz": "«a few» və «a little» ifadələrinin mənası nədir?",
           "options": [
             "bir neçə (sayılan) və bir az (sayılmayan)",
@@ -660,7 +1118,9 @@
         {
           "id": "u12-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_a_lot_of"],
+          "lexemeIds": [
+            "lex_a_lot_of"
+          ],
           "wordEn": "a lot of",
           "audioText": "a lot of",
           "icon": "layers",
@@ -678,39 +1138,70 @@
         {
           "id": "u12-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_delicious"],
+          "lexemeIds": [
+            "lex_delicious"
+          ],
           "wordEn": "delicious",
           "audioText": "delicious",
           "icon": "star",
-          "phoneticHintAz": "«di-Lİ-şıs» — çox dadlı / ləzzətli («ci» burada «ş» kimi oxunur)",
+          "phoneticHintAz": "«di-Lİ-şıs» — vurğu ikinci hecada, «ci» = «ş» kimi oxunur!",
           "promptAz": "«delicious» sözü nə deməkdir?",
-          "options": ["çox dadlı / ləzzətli", "duzlu", "susamış", "bahalı"],
+          "options": [
+            "çox dadlı / ləzzətli",
+            "duzlu",
+            "susamış",
+            "bahalı"
+          ],
           "correctAnswer": "çox dadlı / ləzzətli",
           "explanationAz": "«delicious» — çox dadlı / ləzzətli («This soup is delicious!»)."
         },
         {
           "id": "u12-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_there", "lex_are", "lex_a_few", "lex_apple", "lex_on", "lex_the", "lex_table"],
+          "lexemeIds": [
+            "lex_there",
+            "lex_are",
+            "lex_a_few",
+            "lex_apple",
+            "lex_on",
+            "lex_the",
+            "lex_table"
+          ],
           "promptAz": "«apples» sayılan cəm olduğu üçün düzgün miqdarı seçin: «Masada bir neçə alma var.»",
           "translationAz": "Masada bir neçə alma var.",
           "sentenceBefore": "There are",
           "sentenceAfter": "apples on the table.",
           "audioText": "There are a few apples on the table.",
-          "options": ["a few", "a little", "much"],
+          "options": [
+            "a few",
+            "a little",
+            "much"
+          ],
           "correctAnswer": "a few",
           "explanationAz": "«apples» sayılan cəmdir — «a few apples» işlənir!"
         },
         {
           "id": "u12-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_there", "lex_isnt", "lex_much", "lex_salt", "lex_in", "lex_the", "lex_soup"],
+          "lexemeIds": [
+            "lex_there",
+            "lex_isnt",
+            "lex_much",
+            "lex_salt",
+            "lex_in",
+            "lex_the",
+            "lex_soup"
+          ],
           "promptAz": "«salt» sayılmayan olduğu üçün: «Şorbada çox duz yoxdur.»",
           "translationAz": "Şorbada çox duz yoxdur.",
           "sentenceBefore": "There isn't",
           "sentenceAfter": "salt in the soup.",
           "audioText": "There isn't much salt in the soup.",
-          "options": ["much", "many", "a few"],
+          "options": [
+            "much",
+            "many",
+            "a few"
+          ],
           "correctAnswer": "much",
           "explanationAz": "«salt» sayılmayan isim olduğu üçün inkarda «much» işlənir!"
         },
@@ -718,47 +1209,132 @@
           "id": "u12-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_how_many", "lex_egg", "lex_do", "lex_you", "lex_want"],
+          "lexemeIds": [
+            "lex_how_many",
+            "lex_egg",
+            "lex_do",
+            "lex_you",
+            "lex_want"
+          ],
           "prompt": "Neçə yumurta istəyirsən?",
           "audioText": "How many eggs do you want?",
           "correctSentence": "How many eggs do you want",
-          "tiles": ["How", "many", "eggs", "do", "you", "want", "much", "egg"],
+          "tiles": [
+            "How",
+            "many",
+            "eggs",
+            "do",
+            "you",
+            "want",
+            "much",
+            "egg"
+          ],
           "explanationAz": "«eggs» sayıldığı üçün «How many eggs...?» sualı verilir!"
         },
         {
           "id": "u12-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_eat", "lex_a_lot_of", "lex_vegetable"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_eat",
+            "lex_a_lot_of",
+            "lex_vegetable"
+          ],
           "prompt": "O, çoxlu tərəvəz yeyir.",
           "contextHintAz": "Leyla (qadın)",
           "audioText": "She eats a lot of vegetables.",
           "correctSentence": "She eats a lot of vegetables",
-          "tiles": ["She", "eats", "a", "lot", "of", "vegetables", "much", "vegetable"],
+          "tiles": [
+            "She",
+            "eats",
+            "a",
+            "lot",
+            "of",
+            "vegetables",
+            "much",
+            "vegetable"
+          ],
           "explanationAz": "«a lot of vegetables» — «çoxlu tərəvəz» (cəmdə «vegetables»)."
         },
         {
           "id": "u12-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_i", "lex_would_like", "lex_a_little", "lex_milk", "lex_in", "lex_my", "lex_coffee"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_would_like",
+            "lex_a_little",
+            "lex_milk",
+            "lex_in",
+            "lex_my",
+            "lex_coffee"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "I would like a little milk in my coffee.",
           "meaningAz": "Qəhvəmdə bir az süd istərdim.",
           "correctSentence": "I would like a little milk in my coffee",
-          "tiles": ["I", "would", "like", "a", "little", "milk", "in", "my", "coffee", "few", "many"],
+          "tiles": [
+            "I",
+            "would",
+            "like",
+            "a",
+            "little",
+            "milk",
+            "in",
+            "my",
+            "coffee",
+            "few",
+            "many"
+          ],
           "explanationAz": "«milk» sayılmadığı üçün «a little milk» işlənir!"
         },
         {
           "id": "u12-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_many", "lex_much", "lex_a_few", "lex_a_little", "lex_delicious"],
+          "lexemeIds": [
+            "lex_many",
+            "lex_much",
+            "lex_a_few",
+            "lex_a_little",
+            "lex_delicious"
+          ],
           "promptAz": "Miqdar və dad sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "çoxlu (sayılan cəm)", "en": "many", "audioText": "many", "lexemeId": "lex_many" },
-            { "id": "p2", "az": "çox (sayılmayan)", "en": "much", "audioText": "much", "lexemeId": "lex_much" },
-            { "id": "p3", "az": "bir neçə (sayılan cəm)", "en": "a few", "audioText": "a few", "lexemeId": "lex_a_few" },
-            { "id": "p4", "az": "bir az (sayılmayan)", "en": "a little", "audioText": "a little", "lexemeId": "lex_a_little" },
-            { "id": "p5", "az": "çox dadlı", "en": "delicious", "audioText": "delicious", "lexemeId": "lex_delicious" }
+            {
+              "id": "p1",
+              "az": "çoxlu (sayılan cəm)",
+              "en": "many",
+              "audioText": "many",
+              "lexemeId": "lex_many"
+            },
+            {
+              "id": "p2",
+              "az": "çox (sayılmayan)",
+              "en": "much",
+              "audioText": "much",
+              "lexemeId": "lex_much"
+            },
+            {
+              "id": "p3",
+              "az": "bir neçə (sayılan cəm)",
+              "en": "a few",
+              "audioText": "a few",
+              "lexemeId": "lex_a_few"
+            },
+            {
+              "id": "p4",
+              "az": "bir az (sayılmayan)",
+              "en": "a little",
+              "audioText": "a little",
+              "lexemeId": "lex_a_little"
+            },
+            {
+              "id": "p5",
+              "az": "çox dadlı",
+              "en": "delicious",
+              "audioText": "delicious",
+              "lexemeId": "lex_delicious"
+            }
           ],
           "explanationAz": "Miqdar sözlərini dəqiq ayıra bildiniz!"
         },
@@ -766,11 +1342,22 @@
           "id": "u12-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_there", "lex_arent", "lex_many", "lex_people", "lex_here"],
+          "lexemeIds": [
+            "lex_there",
+            "lex_arent",
+            "lex_many",
+            "lex_people",
+            "lex_here"
+          ],
           "prompt": "Burada çox adam yoxdur.",
           "audioText": "There aren't many people here.",
           "correctAnswer": "There aren't many people here",
-          "explanationAz": "«people» sayılan cəm olduğu üçün «There aren't many people here.» deyilir!"
+          "explanationAz": "«people» sayılan cəm olduğu üçün «There aren't many people here.» deyilir!",
+          "acceptedAnswers": [
+            "There aren't a lot of people here",
+            "Here there aren't many people",
+            "Here there aren't a lot of people"
+          ]
         }
       ]
     },
@@ -780,33 +1367,57 @@
       "order": 5,
       "titleAz": "Bölmə 12 Təkrarı və A2 Yarıyolu",
       "titleEn": "Unit 12 Review & CEFR A2 Midpoint",
-      "subtitleAz": "Ərzaqlar, öyünlər, qab-qacaq, miqdar sözləri və CEFR A2 yarıyol sınağı!",
+      "subtitleAz": "Ərzaqlar, yemək vaxtları, qab-qacaq, miqdar sözləri və CEFR A2 yarıyol sınağı!",
       "xpReward": 30,
       "isReview": true,
       "exercises": [
         {
           "id": "u12-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_how_much", "lex_sugar", "lex_do", "lex_you", "lex_want", "lex_in", "lex_your", "lex_tea"],
+          "lexemeIds": [
+            "lex_how_much",
+            "lex_sugar",
+            "lex_do",
+            "lex_you",
+            "lex_want",
+            "lex_in",
+            "lex_your",
+            "lex_tea"
+          ],
           "promptAz": "Sayılmayan isim üçün sual: «Çayında nə qədər şəkər istəyirsən?»",
           "translationAz": "Çayında nə qədər şəkər istəyirsən?",
           "sentenceBefore": "",
           "sentenceAfter": "sugar do you want in your tea?",
           "audioText": "How much sugar do you want in your tea?",
-          "options": ["How much", "How many", "A few"],
+          "options": [
+            "How much",
+            "How many",
+            "A few"
+          ],
           "correctAnswer": "How much",
           "explanationAz": "«sugar» sayılmadığı üçün «How much sugar...?» soruşulur!"
         },
         {
           "id": "u12-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_how_many", "lex_plate", "lex_are", "lex_on", "lex_the", "lex_table"],
+          "lexemeIds": [
+            "lex_how_many",
+            "lex_plate",
+            "lex_are",
+            "lex_on",
+            "lex_the",
+            "lex_table"
+          ],
           "promptAz": "Sayılan cəm üçün sual: «Masada neçə boşqab var?»",
           "translationAz": "Masada neçə boşqab var?",
           "sentenceBefore": "",
           "sentenceAfter": "plates are on the table?",
           "audioText": "How many plates are on the table?",
-          "options": ["How many", "How much", "A little"],
+          "options": [
+            "How many",
+            "How much",
+            "A little"
+          ],
           "correctAnswer": "How many",
           "explanationAz": "«plates» sayılan cəmdir — «How many plates...?»!"
         },
@@ -814,69 +1425,204 @@
           "id": "u12-l5-e03",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_would_like", "lex_a", "lex_cup", "lex_hot", "lex_tea", "lex_and", "lex_a_little", "lex_cheese"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_would_like",
+            "lex_a",
+            "lex_cup",
+            "lex_hot",
+            "lex_tea",
+            "lex_and",
+            "lex_a_little",
+            "lex_cheese"
+          ],
           "prompt": "Mən bir fincan isti çay və bir az pendir istərdim.",
           "audioText": "I would like a cup of hot tea and a little cheese.",
           "correctSentence": "I would like a cup of hot tea and a little cheese",
-          "tiles": ["I", "would", "like", "a", "cup", "of", "hot", "tea", "and", "a", "little", "cheese", "few", "glass"],
+          "tiles": [
+            "I",
+            "would",
+            "like",
+            "a",
+            "cup",
+            "of",
+            "hot",
+            "tea",
+            "and",
+            "a",
+            "little",
+            "cheese",
+            "few",
+            "glass"
+          ],
           "explanationAz": "«a cup of hot tea» + «a little cheese» (sayılmayan pendir!)."
         },
         {
           "id": "u12-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_take", "lex_a_few", "lex_knife", "lex_and", "lex_fork"],
+          "lexemeIds": [
+            "lex_take",
+            "lex_a_few",
+            "lex_knife",
+            "lex_and",
+            "lex_fork"
+          ],
           "prompt": "Bir neçə bıçaq və çəngəl götür.",
           "audioText": "Take a few knives and forks.",
           "correctSentence": "Take a few knives and forks",
-          "tiles": ["Take", "a", "few", "knives", "and", "forks", "little", "knife"],
-          "explanationAz": "«knife» sözünün cəmi «knives»dir və sayıldığı üçün «a few» ilə işlənir!"
+          "tiles": [
+            "Take",
+            "a",
+            "few",
+            "knives",
+            "and",
+            "forks",
+            "little",
+            "knife"
+          ],
+          "explanationAz": "«knife» sözünün cəmi «knives»dır və sayıldığı üçün «a few» ilə işlənir!"
         },
         {
           "id": "u12-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_cook", "lex_fish", "lex_and", "lex_rice", "lex_for", "lex_dinner"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_cook",
+            "lex_fish",
+            "lex_and",
+            "lex_rice",
+            "lex_for",
+            "lex_dinner"
+          ],
           "prompt": "O, şam yeməyi üçün balıq və düyü bişirir.",
           "contextHintAz": "Murad (kişi)",
           "audioText": "He cooks fish and rice for dinner.",
           "correctSentence": "He cooks fish and rice for dinner",
-          "tiles": ["He", "cooks", "fish", "and", "rice", "for", "dinner", "She", "breakfast"],
-          "explanationAz": "Murad (kişi) olduğu üçün «He cooks fish and rice for dinner.»"
+          "tiles": [
+            "He",
+            "cooks",
+            "fish",
+            "and",
+            "rice",
+            "for",
+            "dinner",
+            "She",
+            "breakfast"
+          ],
+          "explanationAz": "Murad (kişi) olduğu üçün «He cooks fish and rice for dinner.»",
+          "acceptedAnswers": [
+            "For dinner he cooks fish and rice"
+          ]
         },
         {
           "id": "u12-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_she", "lex_is", "lex_thirsty", "lex_and", "lex_want", "lex_a", "lex_bottle", "lex_cold", "lex_water"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_is",
+            "lex_thirsty",
+            "lex_and",
+            "lex_want",
+            "lex_a",
+            "lex_bottle",
+            "lex_cold",
+            "lex_water"
+          ],
           "prompt": "She is thirsty and wants a bottle of cold water.",
           "audioText": "She is thirsty and wants a bottle of cold water.",
-          "correctSentence": "O susamışdır və bir butulka soyuq su istəyir",
-          "tiles": ["O", "susamışdır", "və", "bir", "butulka", "soyuq", "su", "istəyir", "acdır", "stəkan"],
-          "explanationAz": "«She is thirsty and wants a bottle of cold water.» — «bir butulka soyuq su»."
+          "correctSentence": "O susayıb və bir butulka soyuq su istəyir",
+          "tiles": [
+            "O",
+            "susayıb",
+            "və",
+            "bir",
+            "butulka",
+            "soyuq",
+            "su",
+            "istəyir",
+            "acdır",
+            "stəkan"
+          ],
+          "explanationAz": "«She is thirsty and wants a bottle of cold water.» — «bir butulka soyuq su».",
+          "acceptedAnswers": [
+            "Susayıb və bir butulka soyuq su istəyir"
+          ]
         },
         {
           "id": "u12-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_this", "lex_chicken", "lex_soup", "lex_is", "lex_very", "lex_delicious"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_chicken",
+            "lex_soup",
+            "lex_is",
+            "lex_delicious"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
-          "audioText": "This chicken soup is very delicious.",
+          "audioText": "This chicken soup is delicious.",
           "meaningAz": "Bu toyuq şorbası çox dadlıdır.",
-          "correctSentence": "This chicken soup is very delicious",
-          "tiles": ["This", "chicken", "soup", "is", "very", "delicious", "sweet", "are"],
-          "explanationAz": "«This chicken soup is very delicious.» — «Bu toyuq şorbası çox dadlıdır.»"
+          "correctSentence": "This chicken soup is delicious",
+          "tiles": [
+            "This",
+            "chicken",
+            "soup",
+            "is",
+            "delicious",
+            "sweet",
+            "are"
+          ],
+          "explanationAz": "«This chicken soup is delicious.» — «delicious» özü «çox dadlı» deməkdir, qarşısında «very» işlədilmir!"
         },
         {
           "id": "u12-l5-e08",
           "type": "match_pairs",
-          "lexemeIds": ["lex_meat", "lex_salad", "lex_fruit", "lex_a_lot_of", "lex_fresh"],
+          "lexemeIds": [
+            "lex_meat",
+            "lex_salad",
+            "lex_fruit",
+            "lex_a_lot_of",
+            "lex_fresh"
+          ],
           "promptAz": "12-ci Bölmənin əsas sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "ət", "en": "meat", "audioText": "meat", "lexemeId": "lex_meat" },
-            { "id": "p2", "az": "salat", "en": "salad", "audioText": "salad", "lexemeId": "lex_salad" },
-            { "id": "p3", "az": "meyvə", "en": "fruit", "audioText": "fruit", "lexemeId": "lex_fruit" },
-            { "id": "p4", "az": "çoxlu / xeyli", "en": "a lot of", "audioText": "a lot of", "lexemeId": "lex_a_lot_of" },
-            { "id": "p5", "az": "təzə / təravətli", "en": "fresh", "audioText": "fresh", "lexemeId": "lex_fresh" }
+            {
+              "id": "p1",
+              "az": "ət",
+              "en": "meat",
+              "audioText": "meat",
+              "lexemeId": "lex_meat"
+            },
+            {
+              "id": "p2",
+              "az": "salat",
+              "en": "salad",
+              "audioText": "salad",
+              "lexemeId": "lex_salad"
+            },
+            {
+              "id": "p3",
+              "az": "meyvə",
+              "en": "fruit",
+              "audioText": "fruit",
+              "lexemeId": "lex_fruit"
+            },
+            {
+              "id": "p4",
+              "az": "çoxlu / xeyli",
+              "en": "a lot of",
+              "audioText": "a lot of",
+              "lexemeId": "lex_a_lot_of"
+            },
+            {
+              "id": "p5",
+              "az": "təzə / təravətli",
+              "en": "fresh",
+              "audioText": "fresh",
+              "lexemeId": "lex_fresh"
+            }
           ],
           "explanationAz": "Əla! Bütün ərzaq və miqdar sözlərini dəqiq uyğunlaşdırdınız."
         },
@@ -884,12 +1630,34 @@
           "id": "u12-l5-e09",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_there", "lex_is", "lex_a_lot_of", "lex_butter", "lex_and", "lex_sweet", "lex_fruit", "lex_on", "lex_the", "lex_table"],
+          "lexemeIds": [
+            "lex_there",
+            "lex_is",
+            "lex_a_lot_of",
+            "lex_butter",
+            "lex_and",
+            "lex_sweet",
+            "lex_fruit",
+            "lex_on",
+            "lex_the",
+            "lex_table"
+          ],
           "prompt": "There is a lot of butter and sweet fruit on the table.",
           "audioText": "There is a lot of butter and sweet fruit on the table.",
           "correctAnswer": "Masada çoxlu kərə yağı və şirin meyvə var",
           "acceptedAnswers": [
-            "Masanın üstündə çoxlu kərə yağı və şirin meyvə var"
+            "Masanın üstündə çoxlu kərə yağı və şirin meyvə var",
+            "Masada xeyli kərə yağı və şirin meyvə var",
+            "Masanın üstündə xeyli kərə yağı və şirin meyvə var",
+            "Masada çox kərə yağı və şirin meyvə var",
+            "Masanın üstündə çox kərə yağı və şirin meyvə var",
+            "Masanın üzərində çoxlu kərə yağı və şirin meyvə var",
+            "Masanın üzərində xeyli kərə yağı və şirin meyvə var",
+            "Masanın üzərində çox kərə yağı və şirin meyvə var",
+            "Masada çoxlu kərə yağı və şirin meyvələr var",
+            "Masanın üstündə çoxlu kərə yağı və şirin meyvələr var",
+            "Masada xeyli kərə yağı və şirin meyvələr var",
+            "Masanın üstündə xeyli kərə yağı və şirin meyvələr var"
           ],
           "explanationAz": "«There is a lot of butter and sweet fruit on the table.» — sayılmayan isimlərlə «There is»!"
         },
@@ -897,30 +1665,60 @@
           "id": "u12-l5-e10",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_fish", "lex_and", "lex_salad", "lex_are", "lex_very", "lex_delicious"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_fish",
+            "lex_and",
+            "lex_salad",
+            "lex_are",
+            "lex_delicious"
+          ],
           "prompt": "Bu balıq və salat çox dadlıdır.",
-          "audioText": "This fish and salad are very delicious.",
-          "correctAnswer": "This fish and salad are very delicious",
+          "audioText": "This fish and salad are delicious.",
+          "correctAnswer": "This fish and salad are delicious",
           "acceptedAnswers": [
+            "This fish and salad is delicious",
+            "This fish and salad are very delicious",
             "This fish and salad is very delicious"
           ],
-          "explanationAz": "«delicious» — çox dadlı / ləzzətli!"
+          "explanationAz": "«delicious» özü «çox dadlı» deməkdir, ona görə təbii ingiliscədə qarşısına «very» qoyulmur!"
         },
         {
           "id": "u12-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_would_like", "lex_a", "lex_glass", "lex_water", "lex_please"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_would_like",
+            "lex_a",
+            "lex_glass",
+            "lex_water",
+            "lex_please"
+          ],
           "prompt": "Mən bir stəkan su istərdim, zəhmət olmasa.",
           "audioText": "I would like a glass of water, please.",
           "correctAnswer": "I would like a glass of water please",
-          "explanationAz": "Kafedə və restoranda nəzakətli sifariş: «I would like a glass of water, please.»"
+          "explanationAz": "Kafedə və restoranda nəzakətli sifariş: «I would like a glass of water, please.»",
+          "acceptedAnswers": [
+            "I would like one glass of water please",
+            "Please I would like a glass of water",
+            "Please I would like one glass of water"
+          ]
         },
         {
           "id": "u12-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_eat", "lex_bread", "lex_butter", "lex_and", "lex_cheese", "lex_for", "lex_breakfast"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_eat",
+            "lex_bread",
+            "lex_butter",
+            "lex_and",
+            "lex_cheese",
+            "lex_for",
+            "lex_breakfast"
+          ],
           "prompt": "Səhər yeməyində çörək, kərə yağı və pendir yeyirəm.",
           "audioText": "I eat bread, butter, and cheese for breakfast.",
           "correctAnswer": "I eat bread butter and cheese for breakfast",

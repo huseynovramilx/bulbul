@@ -22,10 +22,11 @@ export interface PlacementOutcome {
 
 /**
  * Tier-gated placement outcome across CEFR A1 (Units 1–8), A2 (Units 9–16), B1 (Units 17–24), and B2 (Units 25–32):
- * - Learners scoring < 75% on A1 fundamentals are placed monotonically within Units 1–7.
- * - Learners clearing A1 (>= 75%) but < 75% on A2 progress within Units 8–15.
- * - Learners clearing A1 & A2 (>= 75%) but < 75% on B1 progress within Units 16–23.
- * - Learners clearing A1, A2 & B1 (>= 75%) progress across B2 Units 24–32.
+ * - Every unit 1..32 is reachable and placement is monotonically non-decreasing in each tier score.
+ * - Learners scoring < 75% on A1 fundamentals are placed within Units 1–6; borderline A1 (6/8, <= 1/8 A2) maps to Units 7–8.
+ * - Learners clearing A1 (>= 75%) but < 75% on A2 progress within Units 9–14 (with a 1-unit penalty if A1=6/8); borderline A2 maps to Units 15–16.
+ * - Learners clearing A1 & A2 (>= 75%) but < 75% on B1 progress within Units 17–22 (with a 1-unit penalty if A2=6/8); borderline B1 maps to Units 23–24.
+ * - Learners clearing A1, A2 & B1 (>= 75%) progress across B2 Units 25–32 (with a 1-unit penalty if B1=6/8).
  */
 export function computePlacementOutcome(
   results: ReadonlyArray<PlacementAnswerRecord>,
@@ -75,42 +76,31 @@ export function computePlacementOutcome(
     rawUnit =
       a1Correct === 0
         ? 1
-        : Math.min(7, Math.max(2, Math.round(a1Ratio * 8) + 1));
+        : Math.min(6, Math.max(2, Math.round(a1Ratio * 8) + 1));
   } else if (a1Correct < a1Total - 1 && a2Correct <= 1) {
-    rawUnit = 8;
+    rawUnit = a2Correct === 0 ? 7 : 8;
   } else if (a2Ratio < 0.75) {
-    const a2GateUnits = [9, 10, 11, 12, 13, 15, 15];
-    const bucket = Math.min(6, Math.max(0, Math.round(a2Ratio * 8)));
-    rawUnit = a2GateUnits[bucket];
+    const bucket = Math.min(5, Math.max(0, Math.round(a2Ratio * 8)));
+    const penalty = a1Correct < a1Total - 1 ? 1 : 0;
+    rawUnit = 9 + bucket - penalty;
   } else if (a2Correct < a2Total - 1 && b1Correct <= 1) {
-    rawUnit = 16;
+    rawUnit = b1Correct === 0 ? 15 : 16;
   } else if (b1Ratio < 0.75) {
-    const b1GateUnits = [17, 18, 19, 20, 21, 23, 23];
-    const bucket = Math.min(6, Math.max(0, Math.round(b1Ratio * 8)));
-    rawUnit = b1GateUnits[bucket];
+    const bucket = Math.min(5, Math.max(0, Math.round(b1Ratio * 8)));
+    const penalty = a2Correct < a2Total - 1 ? 1 : 0;
+    rawUnit = 17 + bucket - penalty;
   } else if (b1Correct < b1Total - 1 && b2Correct <= 1) {
-    rawUnit = 24;
-  } else if (b2Scaled === 0) {
-    rawUnit = 25;
-  } else if (b2Scaled === 1) {
-    rawUnit = 26;
-  } else if (b2Scaled === 2) {
-    rawUnit = 27;
-  } else if (b2Scaled === 3) {
-    rawUnit = 28;
-  } else if (b2Scaled === 4) {
-    rawUnit = 29;
-  } else if (b2Scaled === 5) {
-    rawUnit = 30;
-  } else if (b2Scaled <= 7) {
-    rawUnit = 31;
+    rawUnit = b2Correct === 0 ? 23 : 24;
   } else {
+    const penalty = b1Correct < b1Total - 1 ? 1 : 0;
     rawUnit =
-      a1Correct >= a1Total - 1 &&
-      a2Correct >= a2Total - 1 &&
-      b1Correct >= b1Total - 1
-        ? 32
-        : 31;
+      b2Scaled >= 8
+        ? a1Correct >= a1Total - 1 &&
+          a2Correct >= a2Total - 1 &&
+          b1Correct >= b1Total - 1
+          ? 32
+          : 31
+        : Math.min(31, 25 + b2Scaled - penalty);
   }
 
   const unlockedUnit = Math.min(safeMaxUnit, Math.max(1, rawUnit));
