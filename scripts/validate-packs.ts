@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { VocabPackMetaSchema, VocabPackSchema } from "../src/lib/packSchema";
-import { buildPackSessionExercises } from "../src/lib/packs";
+import { buildPackSessionExercises, loadVocabPack } from "../src/lib/packs";
 import { ExerciseSchema, LexemeSchema } from "../src/lib/schema";
 import { gradeAnswer, normalizeText } from "../src/lib/grader";
 import { SUPPORTED_VOCAB_ICONS } from "../src/components/VocabIllustration";
@@ -22,7 +22,7 @@ function readJson(fullPath: string): unknown {
   return JSON.parse(raw);
 }
 
-function main() {
+async function main() {
   console.log("🔍 Validating Bülbül thematic vocabulary packs...");
 
   const coreLexemes = LexemeSchema.array().parse(
@@ -60,6 +60,13 @@ function main() {
       throw new Error(`Duplicate pack id "${meta.id}" in index.json`);
     }
     seenPackIds.add(meta.id);
+
+    const loaded = await loadVocabPack(meta.id);
+    if (!loaded) {
+      throw new Error(
+        `[${meta.id}] Missing loader entry in PACK_LOADERS inside src/lib/packs.ts`
+      );
+    }
 
     const packPath = path.join(PACKS_DIR, `${meta.id}.json`);
     const pack = VocabPackSchema.parse(readJson(packPath));
@@ -157,12 +164,19 @@ function main() {
         }
       }
 
+      const escapedCloze = word.clozeBlankEn.replace(
+        /[.*+?^${}()|[\]\\]/g,
+        "\\$&"
+      );
+      const clozeBoundaryRe = new RegExp(
+        `(?<![A-Za-z])${escapedCloze}(?![A-Za-z])`
+      );
       if (
         word.clozeBlankEn.trim().length === 0 ||
-        !word.exampleEn.includes(word.clozeBlankEn)
+        !clozeBoundaryRe.test(word.exampleEn)
       ) {
         throw new Error(
-          `[${pack.id} / ${word.id}] clozeBlankEn "${word.clozeBlankEn}" not found inside exampleEn "${word.exampleEn}"`
+          `[${pack.id} / ${word.id}] clozeBlankEn "${word.clozeBlankEn}" not found on whole-word boundary inside exampleEn "${word.exampleEn}"`
         );
       }
 
@@ -230,4 +244,7 @@ function main() {
   );
 }
 
-main();
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

@@ -1,0 +1,933 @@
+{
+  "id": "b1-feelings-people",
+  "cefrLevel": "B1",
+  "titleAz": "Xarakter, Hisslər və Münasibətlər",
+  "titleEn": "Personality, Emotions & Relationships",
+  "descriptionAz": "Duyğular, xarakter xüsusiyyətləri və insan münasibətləri üçün 50 canlı B1 sözü.",
+  "theme": "walnut",
+  "icon": "heart",
+  "ieltsBandHintAz": "Danışıq B1 • IELTS 5.0 → 6.5",
+  "words": [
+    {
+      "id": "vlex_fl_anxious",
+      "en": "anxious",
+      "az": "narahat",
+      "ipa": "/ˈæŋkʃəs/",
+      "phoneticHintAz": "«ƏNK-şıs» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "adjective",
+      "icon": "frown",
+      "collocationEn": "feel anxious",
+      "collocationAz": "təşviş hiss etmək",
+      "exampleEn": "It is normal to feel slightly anxious before a speaking test.",
+      "exampleAz": "Danışıq imtahanından əvvəl bir az narahat hiss etmək normaldır.",
+      "clozeBlankEn": "anxious",
+      "register": "neutral",
+      "ieltsTopics": [
+        "health",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_fl_nervous",
+      "en": "nervous",
+      "az": "həyəcanlı",
+      "ipa": "/ˈnɜːvəs/",
+      "phoneticHintAz": "«NÖR-vıs» — «er» qısa «ö» kimi oxunur",
+      "partOfSpeech": "adjective",
+      "icon": "frown",
+      "collocationEn": "a bit nervous",
+      "collocationAz": "bir az təlaşlı",
+      "exampleEn": "Deep breathing calms you down when you feel nervous.",
+      "exampleAz": "Dərin nəfəs almaq həyəcanlı olanda səni sakitləşdirir.",
+      "clozeBlankEn": "nervous",
+      "register": "neutral",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_fl_relieved",
+      "en": "relieved",
+      "az": "rahatlamış",
+      "ipa": "/rɪˈliːvd/",
+      "phoneticHintAz": "«ri-LİİVD» — narahatlıq keçəndən sonra yüngülləşmə",
+      "partOfSpeech": "adjective",
+      "icon": "smile",
+      "collocationEn": "feel relieved",
+      "collocationAz": "yüngüllük hiss etmək",
+      "exampleEn": "We felt hugely relieved when the lost suitcase arrived safely.",
+      "exampleAz": "İtmiş çamadan sağ-salamat çatanda xeyli rahatladıq.",
+      "clozeBlankEn": "relieved",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_ashamed",
+      "en": "ashamed",
+      "az": "utanmış",
+      "ipa": "/əˈʃeɪmd/",
+      "phoneticHintAz": "«ı-ŞEYMD» — səhv davranışa görə xəcalət hissi",
+      "partOfSpeech": "adjective",
+      "icon": "frown",
+      "collocationEn": "feel ashamed",
+      "collocationAz": "xəcalət çəkmək",
+      "exampleEn": "Never feel ashamed of making mistakes while learning a language.",
+      "exampleAz": "Dil öyrənərkən səhv etməkdən heç vaxt utanma.",
+      "clozeBlankEn": "ashamed",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_embarrassed",
+      "en": "embarrassed",
+      "az": "pərt olmuş",
+      "ipa": "/ɪmˈbærəst/",
+      "phoneticHintAz": "«im-BƏ-rıst» — ortada açıq «ə», sonu «t» səsi ilə",
+      "partOfSpeech": "adjective",
+      "icon": "frown",
+      "collocationEn": "feel embarrassed",
+      "collocationAz": "utancaq vəziyyətə düşmək",
+      "exampleEn": "He felt slightly embarrassed when he forgot his colleague's name.",
+      "exampleAz": "Həmkarının adını unudanda özünü bir az pərt hiss etdi.",
+      "clozeBlankEn": "embarrassed",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_jealous",
+      "en": "jealous",
+      "az": "qısqanc",
+      "ipa": "/ˈdʒeləs/",
+      "phoneticHintAz": "«CEL-ıs» — vurğu birinci hecadadır",
+      "partOfSpeech": "adjective",
+      "icon": "frown",
+      "collocationEn": "feel jealous",
+      "collocationAz": "qısqanclıq etmək",
+      "exampleEn": "True friends celebrate your success instead of feeling jealous.",
+      "exampleAz": "Əsl dostlar qısqanmaq əvəzinə uğurunu qeyd edirlər.",
+      "clozeBlankEn": "jealous",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_frustrated",
+      "en": "frustrated",
+      "az": "məyus və əsəbi",
+      "ipa": "/frʌˈstreɪtɪd/",
+      "phoneticHintAz": "«fras-TREY-tid» — iş alınmayanda yaranan gərginlik",
+      "partOfSpeech": "adjective",
+      "icon": "frown",
+      "collocationEn": "feel frustrated",
+      "collocationAz": "əsəbiləşmək",
+      "exampleEn": "Take a short break whenever you feel frustrated with a hard chapter.",
+      "exampleAz": "Çətin fəsilə görə məyus və əsəbi hiss edəndə qısa fasilə ver.",
+      "clozeBlankEn": "frustrated",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_fl_annoyed",
+      "en": "annoyed",
+      "az": "qıcıqlanmış",
+      "ipa": "/əˈnɔɪd/",
+      "phoneticHintAz": "«ı-NOYD» — «oi» səsi «oy» kimi oxunur",
+      "partOfSpeech": "adjective",
+      "icon": "thumbs_down",
+      "collocationEn": "mildly annoyed",
+      "collocationAz": "bir az narazı",
+      "exampleEn": "Passengers grew annoyed after the third flight delay.",
+      "exampleAz": "Üçüncü uçuş gecikməsindən sonra sərnişinlər qıcıqlandılar.",
+      "clozeBlankEn": "annoyed",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_furious",
+      "en": "furious",
+      "az": "hiddətli",
+      "ipa": "/ˈfjʊəriəs/",
+      "phoneticHintAz": "«FYU-ri-ıs» — çox şiddətli qəzəb hissi",
+      "partOfSpeech": "adjective",
+      "icon": "flame",
+      "collocationEn": "absolutely furious",
+      "collocationAz": "son dərəcə qəzəbli",
+      "exampleEn": "The coach was furious about the careless mistake.",
+      "exampleAz": "Məşqçi diqqətsiz səhvə görə çox hiddətli idi.",
+      "clozeBlankEn": "furious",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_delighted",
+      "en": "delighted",
+      "az": "çox məmnun",
+      "ipa": "/dɪˈlaɪtɪd/",
+      "phoneticHintAz": "«di-LAY-tid» — «gh» yazılır, lakin oxunmur",
+      "partOfSpeech": "adjective",
+      "icon": "smile",
+      "collocationEn": "delighted to hear",
+      "collocationAz": "eşitdiyinə sevinmək",
+      "exampleEn": "We were delighted to hear about your scholarship offer.",
+      "exampleAz": "Təqaüd təklifini eşidəndə çox məmnun olduq.",
+      "clozeBlankEn": "delighted",
+      "register": "formal",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_thrilled",
+      "en": "thrilled",
+      "az": "hədsiz sevincli",
+      "ipa": "/θrɪld/",
+      "phoneticHintAz": "«SRİLD» — başlanğıcda dişarası «th» səsi var",
+      "partOfSpeech": "adjective",
+      "icon": "sparkles",
+      "collocationEn": "thrilled about the trip",
+      "collocationAz": "səfərə görə həyəcanla sevinmək",
+      "exampleEn": "The children were thrilled to see snow on the mountains.",
+      "exampleAz": "Uşaqlar dağlarda qar görəndə hədsiz sevindilər.",
+      "clozeBlankEn": "thrilled",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_cheerful",
+      "en": "cheerful",
+      "az": "gülərüz",
+      "ipa": "/ˈtʃɪəfl/",
+      "phoneticHintAz": "«ÇİR-fıl» — pozitiv əhval-ruhiyyəli",
+      "partOfSpeech": "adjective",
+      "icon": "smile",
+      "collocationEn": "a cheerful voice",
+      "collocationAz": "şən səs",
+      "exampleEn": "Her cheerful greeting brightens the whole office every morning.",
+      "exampleAz": "Onun gülərüz salamı hər səhər bütün ofisi canlandırır.",
+      "clozeBlankEn": "cheerful",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_miserable",
+      "en": "miserable",
+      "az": "bədbəxt",
+      "ipa": "/ˈmɪzrəbl/",
+      "phoneticHintAz": "«MİZ-rı-bıl» — çox kədərli və ya narahat",
+      "partOfSpeech": "adjective",
+      "icon": "frown",
+      "collocationEn": "feel miserable",
+      "collocationAz": "özünü çox pis hiss etmək",
+      "exampleEn": "Wet shoes in freezing rain can make anyone feel miserable.",
+      "exampleAz": "Şaxtalı yağışda yaş ayaqqabı hər kəsi özünü çox pis hiss etdirə bilər.",
+      "clozeBlankEn": "miserable",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_lonely",
+      "en": "lonely",
+      "az": "tənha",
+      "ipa": "/ˈləʊnli/",
+      "phoneticHintAz": "«LOUN-li» — «o» yumşaq «ou» kimi uzanır",
+      "partOfSpeech": "adjective",
+      "icon": "moon",
+      "collocationEn": "feel lonely",
+      "collocationAz": "təklik hiss etmək",
+      "exampleEn": "Calling family regularly helps students abroad feel less lonely.",
+      "exampleAz": "Ailəyə tez-tez zəng etmək xaricdəki tələbələrin tənhalıq hissini azaldır.",
+      "clozeBlankEn": "lonely",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_fl_homesick",
+      "en": "homesick",
+      "az": "vətən həsrətli",
+      "ipa": "/ˈhəʊmsɪk/",
+      "phoneticHintAz": "«HOUM-sik» — evi və ailəsi üçün darıxan",
+      "partOfSpeech": "adjective",
+      "icon": "home",
+      "collocationEn": "feel homesick",
+      "collocationAz": "evi üçün darıxmaq",
+      "exampleEn": "Cooking familiar dishes helps when you feel homesick abroad.",
+      "exampleAz": "Xaricdə vətən həsrəti çəkəndə tanış yeməklər bişirmək kömək edir.",
+      "clozeBlankEn": "homesick",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_fl_nostalgic",
+      "en": "nostalgic",
+      "az": "nostalji hissləri keçirən",
+      "ipa": "/nɒˈstældʒɪk/",
+      "phoneticHintAz": "«nos-TƏL-cik» — keçmişi şirin xatırlayan",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "feel nostalgic",
+      "collocationAz": "keçmişi xatırlamaq",
+      "exampleEn": "Old childhood photos always make me feel nostalgic.",
+      "exampleAz": "Köhnə uşaqlıq şəkilləri məndə həmişə nostalji hissi yaradır.",
+      "clozeBlankEn": "nostalgic",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_fl_optimistic",
+      "en": "optimistic",
+      "az": "nikbin",
+      "ipa": "/ˌɒptɪˈmɪstɪk/",
+      "phoneticHintAz": "«op-ti-MİS-tik» — gələcəyə ümidlə baxan",
+      "partOfSpeech": "adjective",
+      "icon": "sun",
+      "collocationEn": "stay optimistic",
+      "collocationAz": "ümidli qalmaq",
+      "exampleEn": "She remains optimistic even when projects face delays.",
+      "exampleAz": "Layihələr gecikəndə belə o, nikbin qalır.",
+      "clozeBlankEn": "optimistic",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_pessimistic",
+      "en": "pessimistic",
+      "az": "bədbin",
+      "ipa": "/ˌpesɪˈmɪstɪk/",
+      "phoneticHintAz": "«pes-i-MİS-tik» — həmişə ən pis nəticəni gözləyən",
+      "partOfSpeech": "adjective",
+      "icon": "cloud_rain",
+      "collocationEn": "a pessimistic view",
+      "collocationAz": "ümidsiz baxış",
+      "exampleEn": "Try not to be overly pessimistic before seeing the results.",
+      "exampleAz": "Nəticələri görməzdən əvvəl həddən artıq bədbin olmağa çalışma.",
+      "clozeBlankEn": "pessimistic",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_insecure",
+      "en": "insecure",
+      "az": "özünə güvənsiz",
+      "ipa": "/ˌɪnsɪˈkjʊə/",
+      "phoneticHintAz": "«in-si-KYUR» — vurğu son hecadadır",
+      "partOfSpeech": "adjective",
+      "icon": "frown",
+      "collocationEn": "feel insecure",
+      "collocationAz": "özünə şübhə etmək",
+      "exampleEn": "Positive feedback helps insecure speakers open up.",
+      "exampleAz": "Müsbət rəy özünə güvənsiz natiqlərin açılmasına kömək edir.",
+      "clozeBlankEn": "insecure",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_stubborn",
+      "en": "stubborn",
+      "az": "inadkar",
+      "ipa": "/ˈstʌbən/",
+      "phoneticHintAz": "«STAB-ırn» — fikrindən asanlıqla dönməyən",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "a stubborn habit",
+      "collocationAz": "dəyişməyən vərdiş",
+      "exampleEn": "He can be stubborn, yet he listens when shown clear facts.",
+      "exampleAz": "O, inadkar ola bilir, amma aydın faktlar göstəriləndə dinləyir.",
+      "clozeBlankEn": "stubborn",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_generous",
+      "en": "generous",
+      "az": "səxavətli",
+      "ipa": "/ˈdʒenərəs/",
+      "phoneticHintAz": "«CEN-ı-rıs» — paylaşmağı sevən",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "a generous gift",
+      "collocationAz": "bol hədiyyə",
+      "exampleEn": "Our neighbors are always generous with fresh garden fruit.",
+      "exampleAz": "Qonşularımız təzə bağ meyvələrini paylaşmaqda həmişə səxavətlidirlər.",
+      "clozeBlankEn": "generous",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_selfish",
+      "en": "selfish",
+      "az": "eqoist",
+      "ipa": "/ˈselfɪʃ/",
+      "phoneticHintAz": "«SEL-fiş» — yalnız özünü düşünən",
+      "partOfSpeech": "adjective",
+      "icon": "thumbs_down",
+      "collocationEn": "a selfish choice",
+      "collocationAz": "xudbin seçim",
+      "exampleEn": "Sharing credit shows teamwork rather than selfish behavior.",
+      "exampleAz": "Uğuru bölüşmək eqoist davranış yox, komanda ruhunu göstərir.",
+      "clozeBlankEn": "selfish",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_loyal",
+      "en": "loyal",
+      "az": "sadiq",
+      "ipa": "/ˈlɔɪəl/",
+      "phoneticHintAz": "«LOY-ıl» — etibarlı və dönməz dost",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "a loyal friend",
+      "collocationAz": "vəfalı dost",
+      "exampleEn": "A loyal friend stands beside you during difficult chapters.",
+      "exampleAz": "Sadiq dost çətin dövrlərdə sənin yanında dayanır.",
+      "clozeBlankEn": "loyal",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_honest",
+      "en": "honest",
+      "az": "dürüst",
+      "ipa": "/ˈɒnɪst/",
+      "phoneticHintAz": "«ON-ist» — başlanğıcdakı «h» yazılır, lakin oxunmur!",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "an honest answer",
+      "collocationAz": "səmimi cavab",
+      "exampleEn": "I appreciate your honest feedback on my essay draft.",
+      "exampleAz": "İnşa qaralamam haqqında dürüst rəyini yüksək qiymətləndirirəm.",
+      "clozeBlankEn": "honest",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_reliable",
+      "en": "reliable",
+      "az": "etibarlı",
+      "ipa": "/rɪˈlaɪəbl/",
+      "phoneticHintAz": "«ri-LAY-ı-bıl» — sözünün üstündə duran",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "a reliable partner",
+      "collocationAz": "güvənilən tərəfdaş",
+      "exampleEn": "Kamran is the most reliable teammate on our project.",
+      "exampleAz": "Kamran layihəmizdəki ən etibarlı komanda yoldaşıdır.",
+      "clozeBlankEn": "reliable",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_fl_ambitious",
+      "en": "ambitious",
+      "az": "iddialı",
+      "ipa": "/æmˈbɪʃəs/",
+      "phoneticHintAz": "«əm-BİŞ-ıs» — böyük hədəflər qoyan",
+      "partOfSpeech": "adjective",
+      "icon": "trophy",
+      "collocationEn": "an ambitious goal",
+      "collocationAz": "böyük məqsəd",
+      "exampleEn": "Setting an ambitious yet realistic study plan keeps you focused.",
+      "exampleAz": "İddialı, lakin real təhsil planı qurmaq diqqətini cəmləyir.",
+      "clozeBlankEn": "ambitious",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_fl_modest",
+      "en": "modest",
+      "az": "təvazökar",
+      "ipa": "/ˈmɒdɪst/",
+      "phoneticHintAz": "«MOD-ist» — öz uğurları ilə öyünməyən",
+      "partOfSpeech": "adjective",
+      "icon": "smile",
+      "collocationEn": "stay modest",
+      "collocationAz": "sadə qalmaq",
+      "exampleEn": "Despite winning first prize, she remained calm and modest.",
+      "exampleAz": "Birinci mükafatı qazanmasına baxmayaraq, o, sakit və təvazökar qaldı.",
+      "clozeBlankEn": "modest",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_humble",
+      "en": "humble",
+      "az": "sadəqəlbli",
+      "ipa": "/ˈhʌmbl/",
+      "phoneticHintAz": "«HAM-bıl» — təkəbbürsüz və hörmətli",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "a humble leader",
+      "collocationAz": "təkəbbürsüz rəhbər",
+      "exampleEn": "A humble learner welcomes corrections as chances to improve.",
+      "exampleAz": "Sadəqəlbli öyrənci düzəlişləri inkişaf fürsəti kimi qarşılayır.",
+      "clozeBlankEn": "humble",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_arrogant",
+      "en": "arrogant",
+      "az": "təkəbbürlü",
+      "ipa": "/ˈærəɡənt/",
+      "phoneticHintAz": "«Ə-rı-qınt» — özünü başqalarından üstün tutan",
+      "partOfSpeech": "adjective",
+      "icon": "thumbs_down",
+      "collocationEn": "sound arrogant",
+      "collocationAz": "lovğa səslənmək",
+      "exampleEn": "Speaking with empathy prevents you from sounding arrogant.",
+      "exampleAz": "Empatiya ilə danışmaq sənin təkəbbürlü səslənməyinin qarşısını alır.",
+      "clozeBlankEn": "arrogant",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_rude",
+      "en": "rude",
+      "az": "kobud",
+      "ipa": "/ruːd/",
+      "phoneticHintAz": "«RUUD» — nəzakətsiz davranış",
+      "partOfSpeech": "adjective",
+      "icon": "thumbs_down",
+      "collocationEn": "a rude remark",
+      "collocationAz": "nəzakətsiz söz",
+      "exampleEn": "Interrupting someone mid-sentence is often seen as rude.",
+      "exampleAz": "Kiminsə sözünü yarıda kəsmək çox vaxt kobudluq sayılır.",
+      "clozeBlankEn": "rude",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_fl_gentle",
+      "en": "gentle",
+      "az": "mülayim",
+      "ipa": "/ˈdʒentl/",
+      "phoneticHintAz": "«CEN-tıl» — yumşaq xasiyyətli və incə",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "a gentle tone",
+      "collocationAz": "yumşaq ahəng",
+      "exampleEn": "Speak in a gentle voice so the nervous puppy calms down.",
+      "exampleAz": "Həyəcanlı küçüyün sakitləşməsi üçün mülayim səslə danış.",
+      "clozeBlankEn": "gentle",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_strict",
+      "en": "strict",
+      "az": "tələbkar",
+      "ipa": "/strɪkt/",
+      "phoneticHintAz": "«STRİKT» — qaydalara ciddi əməl edən",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "a strict rule",
+      "collocationAz": "sərt qayda",
+      "exampleEn": "Our piano teacher was strict, yet she helped us shine.",
+      "exampleAz": "Piano müəllimimiz tələbkar idi, amma parlamamıza kömək etdi.",
+      "clozeBlankEn": "strict",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_fl_easygoing",
+      "en": "easygoing",
+      "az": "üzüyola",
+      "ipa": "/ˌiːziˈɡəʊɪŋ/",
+      "phoneticHintAz": "«ii-zi-QOU-in» — rahat və uyğunlaşan xarakterli",
+      "partOfSpeech": "adjective",
+      "icon": "smile",
+      "collocationEn": "an easygoing friend",
+      "collocationAz": "rahat xasiyyətli dost",
+      "exampleEn": "Traveling with an easygoing companion makes delays stress-free.",
+      "exampleAz": "Üzüyola yol yoldaşı ilə səyahət gecikmələri stresssiz edir.",
+      "clozeBlankEn": "easygoing",
+      "register": "informal",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_outgoing",
+      "en": "outgoing",
+      "az": "ünsiyyətcil",
+      "ipa": "/ˌaʊtˈɡəʊɪŋ/",
+      "phoneticHintAz": "«aut-QOU-in» — insanlarla tez qaynayıb-qarışan",
+      "partOfSpeech": "adjective",
+      "icon": "users",
+      "collocationEn": "an outgoing person",
+      "collocationAz": "açıq xasiyyətli insan",
+      "exampleEn": "His outgoing nature helped him meet neighbors on day one.",
+      "exampleAz": "Ünsiyyətcil təbiəti ona elə ilk gündən qonşularla tanış olmağa kömək etdi.",
+      "clozeBlankEn": "outgoing",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_introverted",
+      "en": "introverted",
+      "az": "özünəqapanıq",
+      "ipa": "/ˈɪntrəvɜːtɪd/",
+      "phoneticHintAz": "«İN-trı-vör-tid» — sakit mühitdə enerji toplayan",
+      "partOfSpeech": "adjective",
+      "icon": "book",
+      "collocationEn": "an introverted thinker",
+      "collocationAz": "sakit təbiətli insan",
+      "exampleEn": "Many introverted students excel in deep independent research.",
+      "exampleAz": "Bir çox özünəqapanıq tələbə dərin müstəqil araşdırmalarda fərqlənir.",
+      "clozeBlankEn": "introverted",
+      "register": "academic",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_extroverted",
+      "en": "extroverted",
+      "az": "açıq təbiətli",
+      "ipa": "/ˈekstrəvɜːtɪd/",
+      "phoneticHintAz": "«EK-strı-vör-tid» — sosiallaşmaqdan enerji alan",
+      "partOfSpeech": "adjective",
+      "icon": "users",
+      "collocationEn": "an extroverted host",
+      "collocationAz": "canlı aparıcı",
+      "exampleEn": "An extroverted personality thrives in lively group discussions.",
+      "exampleAz": "Açıq təbiətli şəxsiyyət canlı qrup müzakirələrində özünü əla hiss edir.",
+      "clozeBlankEn": "extroverted",
+      "register": "academic",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_sensitive",
+      "en": "sensitive",
+      "az": "həssas",
+      "ipa": "/ˈsensətɪv/",
+      "phoneticHintAz": "«SEN-sı-tiv» — incə duyğulu və tez təsirlənən",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "a sensitive topic",
+      "collocationAz": "incə mövzu",
+      "exampleEn": "Choose kind words when discussing a sensitive personal topic.",
+      "exampleAz": "Həssas şəxsi mövzunu müzakirə edərkən nəzakətli sözlər seç.",
+      "clozeBlankEn": "sensitive",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_empathetic",
+      "en": "empathetic",
+      "az": "empatik",
+      "ipa": "/ˌempəˈθetɪk/",
+      "phoneticHintAz": "«em-pı-SET-ik» — başqasının hissini dərindən anlayan",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "an empathetic listener",
+      "collocationAz": "anlayışlı dinləyici",
+      "exampleEn": "Doctors who are empathetic build stronger trust with patients.",
+      "exampleAz": "Empatik həkimlər xəstələrlə daha güclü etibar qururlar.",
+      "clozeBlankEn": "empathetic",
+      "register": "academic",
+      "ieltsTopics": [
+        "people",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_fl_sympathetic",
+      "en": "sympathetic",
+      "az": "canıyanan",
+      "ipa": "/ˌsɪmpəˈθetɪk/",
+      "phoneticHintAz": "«sim-pı-SET-ik» — başqasının dərdinə şərik olan",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "a sympathetic ear",
+      "collocationAz": "şəfqətli yanaşma",
+      "exampleEn": "Her friends were deeply sympathetic after her tough week.",
+      "exampleAz": "Çətin həftəsindən sonra dostları ona dərin qayğı göstərdilər.",
+      "clozeBlankEn": "sympathetic",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_quarrel",
+      "en": "quarrel",
+      "az": "mübahisə etmək",
+      "ipa": "/ˈkwɒrəl/",
+      "phoneticHintAz": "«KWO-rıl» — xırda məsələyə görə sözləşmək",
+      "partOfSpeech": "verb",
+      "icon": "alert",
+      "collocationEn": "quarrel over chores",
+      "collocationAz": "ev işlərinə görə sözləşmək",
+      "exampleEn": "Siblings sometimes quarrel briefly and laugh ten minutes later.",
+      "exampleAz": "Bacı-qardaşlar bəzən qısa mübahisə edib on dəqiqə sonra gülürlər.",
+      "clozeBlankEn": "quarrel",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_reconcile",
+      "en": "reconcile",
+      "az": "barışdırmaq",
+      "ipa": "/ˈrekənsaɪl/",
+      "phoneticHintAz": "«REK-ın-sayl» — küsülülükdən sonra münasibəti bərpa etmək",
+      "partOfSpeech": "verb",
+      "icon": "heart",
+      "collocationEn": "reconcile differences",
+      "collocationAz": "fikir ayrılığını aradan qaldırmaq",
+      "exampleEn": "An honest coffee chat helped the two friends reconcile.",
+      "exampleAz": "Səmimi qəhvə söhbəti iki dostun barışmasına kömək etdi.",
+      "clozeBlankEn": "reconcile",
+      "register": "formal",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_bond",
+      "en": "bond",
+      "az": "möhkəm bağ",
+      "ipa": "/bɒnd/",
+      "phoneticHintAz": "«BOND» — insanlar arasında yaxın emosional əlaqə",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "a close bond",
+      "collocationAz": "yaxın münasibət",
+      "exampleEn": "Shared travel memories create a lasting family bond.",
+      "exampleAz": "Birlikdə səyahət xatirələri davamlı ailə bağı yaradır.",
+      "clozeBlankEn": "bond",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "family"
+      ]
+    },
+    {
+      "id": "vlex_fl_trustworthy",
+      "en": "trustworthy",
+      "az": "güvənilən",
+      "ipa": "/ˈtrʌstwɜːði/",
+      "phoneticHintAz": "«TRAST-wör-zi» — «th» yumşaq dişarası səsidir",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "a trustworthy source",
+      "collocationAz": "etibarlı mənbə",
+      "exampleEn": "Verify news from at least two trustworthy journalists.",
+      "exampleAz": "Xəbərləri ən azı iki güvənilən jurnalistdən dəqiqləşdir.",
+      "clozeBlankEn": "trustworthy",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_fl_supportive",
+      "en": "supportive",
+      "az": "dəstəkləyici",
+      "ipa": "/səˈpɔːtɪv/",
+      "phoneticHintAz": "«sı-POR-tiv» — çətin anda arxa duran",
+      "partOfSpeech": "adjective",
+      "icon": "thumbs_up",
+      "collocationEn": "a supportive family",
+      "collocationAz": "arxa duran ailə",
+      "exampleEn": "A supportive study group keeps your motivation steady.",
+      "exampleAz": "Dəstəkləyici dərs qrupu motivasiyanı sabit saxlayır.",
+      "clozeBlankEn": "supportive",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_fl_encouraging",
+      "en": "encouraging",
+      "az": "ruhlandırıcı",
+      "ipa": "/ɪnˈkʌrɪdʒɪŋ/",
+      "phoneticHintAz": "«in-KA-ric-in» — ümid və cəsarət verən",
+      "partOfSpeech": "adjective",
+      "icon": "sparkles",
+      "collocationEn": "encouraging words",
+      "collocationAz": "həvəsləndirici sözlər",
+      "exampleEn": "A few encouraging remarks can transform a shy learner.",
+      "exampleAz": "Bir neçə ruhlandırıcı söz utancaq öyrəncini tam dəyişə bilər.",
+      "clozeBlankEn": "encouraging",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_fl_acquaintance",
+      "en": "acquaintance",
+      "az": "tanış",
+      "ipa": "/əˈkweɪntəns/",
+      "phoneticHintAz": "«ı-KWEYN-tıns» — yaxın dost deyil, sadəcə tanınan şəxs",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "a casual acquaintance",
+      "collocationAz": "uzaq tanışlıq",
+      "exampleEn": "We met through a mutual acquaintance at a book launch.",
+      "exampleAz": "Kitab təqdimatında ortaq bir tanış vasitəsilə tanış olduq.",
+      "clozeBlankEn": "acquaintance",
+      "register": "formal",
+      "ieltsTopics": [
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_fl_companion",
+      "en": "companion",
+      "az": "yol yoldaşı",
+      "ipa": "/kəmˈpænjən/",
+      "phoneticHintAz": "«kım-PƏN-yın» — səfərdə və ya həyatda yanında olan insan",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "a travel companion",
+      "collocationAz": "səyahət dostu",
+      "exampleEn": "A calm travel companion makes long train rides enjoyable.",
+      "exampleAz": "Sakit yol yoldaşı uzun qatar səfərlərini xoş edir.",
+      "clozeBlankEn": "companion",
+      "register": "formal",
+      "ieltsTopics": [
+        "people",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_fl_roommate",
+      "en": "roommate",
+      "az": "otaq yoldaşı",
+      "acceptedEn": [
+        "flatmate"
+      ],
+      "ipa": "/ˈruːmmeɪt/",
+      "phoneticHintAz": "«RUUM-meyt» — eyni mənzili və ya otağı bölüşən şəxs",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "a tidy roommate",
+      "collocationAz": "səliqəli ev yoldaşı",
+      "exampleEn": "Clear chore lists help every roommate live peacefully.",
+      "exampleAz": "Aydın iş bölgüsü hər otaq yoldaşının rahat yaşamasına kömək edir.",
+      "clozeBlankEn": "roommate",
+      "register": "neutral",
+      "ieltsTopics": [
+        "people",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_fl_sibling",
+      "en": "sibling",
+      "az": "bacı və ya qardaş",
+      "ipa": "/ˈsɪblɪŋ/",
+      "phoneticHintAz": "«SİB-lin» — vurğu ilk hecadadır; «ng» səsi burundan çıxır",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "an older sibling",
+      "collocationAz": "böyük övlad",
+      "exampleEn": "Growing up with an older sibling teaches patience early.",
+      "exampleAz": "Böyük bacı və ya qardaşla böyümək səbri erkən öyrədir.",
+      "clozeBlankEn": "sibling",
+      "register": "academic",
+      "ieltsTopics": [
+        "people",
+        "family"
+      ]
+    },
+    {
+      "id": "vlex_fl_spouse",
+      "en": "spouse",
+      "az": "həyat yoldaşı",
+      "ipa": "/spaʊs/",
+      "phoneticHintAz": "«SPAUS» — rəsmi sənədlərdə ər və ya arvad",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "a supportive spouse",
+      "collocationAz": "dəstək olan tərəf",
+      "exampleEn": "The form asks for the full name of your spouse.",
+      "exampleAz": "Formada həyat yoldaşının tam adı soruşulur.",
+      "clozeBlankEn": "spouse",
+      "register": "formal",
+      "ieltsTopics": [
+        "people",
+        "family"
+      ]
+    }
+  ]
+}

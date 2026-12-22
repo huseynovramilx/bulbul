@@ -20,6 +20,11 @@ import {
 } from "lucide-react";
 import { CEFR_TIER_GROUPS, UNITS, isLessonUnlocked } from "@/lib/curriculum";
 import { computeLearnerLevel } from "@/lib/levels";
+import {
+  getRecommendedPacksForCefr,
+  TOTAL_PACK_WORDS,
+  VOCAB_PACK_CATALOG,
+} from "@/lib/packs";
 import type { CefrLevel, GrammarTip } from "@/lib/schema";
 import {
   computeLiveStreak,
@@ -27,13 +32,14 @@ import {
   getLocalDateKey,
   useLearnerStore,
 } from "@/lib/store";
-import { selectWeakLexemeIds } from "@/lib/srs";
+import { getLexemeMasteryTier, selectWeakLexemeIds } from "@/lib/srs";
 import { playCorrectSfx, playTapSfx } from "@/lib/audio";
 import { BulbulMascot } from "@/components/BulbulMascot";
 import { BottomNav } from "@/components/BottomNav";
 import { GrammarTipDrawer } from "@/components/GrammarTipDrawer";
 import { LevelProgressCard } from "@/components/LevelProgressCard";
 import { StreakShareModal } from "@/components/StreakShareModal";
+import { VocabIllustration } from "@/components/VocabIllustration";
 
 const CEFR_STAGE_STYLE: Record<
   CefrLevel,
@@ -139,6 +145,11 @@ export default function LearnPage() {
   const weakLexemeIds = useMemo(
     () => selectWeakLexemeIds(srs, new Date(), 20),
     [srs]
+  );
+
+  const recommendedPacks = useMemo(
+    () => getRecommendedPacksForCefr(levelInfo.cefrLevel, 3),
+    [levelInfo.cefrLevel]
   );
 
   const nextActiveLessonId = useMemo(() => {
@@ -465,6 +476,168 @@ export default function LearnPage() {
             Başla
           </span>
         </Link>
+
+        {/* Recommended Thematic Vocabulary Packs for Current Level */}
+        <section
+          className="card"
+          style={{
+            padding: 14,
+            display: "flex",
+            flexDirection: "column",
+            gap: 10,
+          }}
+        >
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              gap: 8,
+            }}
+          >
+            <div>
+              <h2 style={{ fontSize: "0.96rem", fontWeight: 900 }}>
+                Səviyyənə Uyğun Söz Paketləri
+              </h2>
+              <div
+                style={{
+                  fontSize: "0.75rem",
+                  fontWeight: 700,
+                  color: "var(--ink-secondary)",
+                }}
+              >
+                {VOCAB_PACK_CATALOG.length} tematik paket • +{TOTAL_PACK_WORDS}{" "}
+                əlavə söz
+              </div>
+            </div>
+
+            <Link
+              href="/vocabulary"
+              id="learn-all-packs-link"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 4,
+                fontSize: "0.78rem",
+                fontWeight: 900,
+                color: "var(--brand-600)",
+                flexShrink: 0,
+              }}
+            >
+              Lüğət <ArrowRight size={14} />
+            </Link>
+          </div>
+
+          <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+            {recommendedPacks.map((pack) => {
+              const now = new Date();
+              let learned = 0;
+              let strong = 0;
+              for (const id of pack.wordIds) {
+                const tier = getLexemeMasteryTier(srs[id], now);
+                if (tier === "strong") {
+                  strong += 1;
+                  learned += 1;
+                } else if (tier === "learning") {
+                  learned += 1;
+                }
+              }
+              const pct = Math.round(
+                (((learned - strong) * 0.5 + strong) /
+                  Math.max(1, pack.wordCount)) *
+                  100
+              );
+
+              return (
+                <Link
+                  key={pack.id}
+                  href={`/vocabulary/pack/${pack.id}`}
+                  id={`learn-rec-pack-${pack.id}`}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 10,
+                    padding: "10px 11px",
+                    borderRadius: 12,
+                    backgroundColor: "var(--bg-subtle)",
+                    border: "1px solid var(--border-card)",
+                  }}
+                >
+                  <VocabIllustration icon={pack.icon} />
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 6,
+                        marginBottom: 2,
+                      }}
+                    >
+                      <span
+                        style={{
+                          fontSize: "0.66rem",
+                          fontWeight: 900,
+                          padding: "1px 6px",
+                          borderRadius: 999,
+                          backgroundColor: "var(--brand-50)",
+                          color: "var(--brand-600)",
+                          border: "1px solid var(--brand-100)",
+                        }}
+                      >
+                        CEFR {pack.cefrLevel}
+                      </span>
+                      <span
+                        style={{
+                          fontSize: "0.7rem",
+                          fontWeight: 700,
+                          color: "var(--ink-muted)",
+                        }}
+                      >
+                        {learned} / {pack.wordCount} söz
+                      </span>
+                    </div>
+                    <div
+                      style={{
+                        fontSize: "0.88rem",
+                        fontWeight: 900,
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      {pack.titleAz}
+                    </div>
+                    <div
+                      style={{
+                        width: "100%",
+                        height: 5,
+                        borderRadius: 999,
+                        backgroundColor: "rgba(11, 36, 48, 0.08)",
+                        marginTop: 5,
+                        overflow: "hidden",
+                      }}
+                      aria-hidden="true"
+                    >
+                      <div
+                        style={{
+                          width: `${pct}%`,
+                          height: "100%",
+                          borderRadius: 999,
+                          backgroundColor: "var(--brand-500)",
+                        }}
+                      />
+                    </div>
+                  </div>
+                  <ChevronRight
+                    size={16}
+                    color="var(--ink-muted)"
+                    style={{ flexShrink: 0 }}
+                  />
+                </Link>
+              );
+            })}
+          </div>
+        </section>
 
         {/* Dynamic Units Journey Timeline */}
         <div

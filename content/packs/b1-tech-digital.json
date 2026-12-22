@@ -1,0 +1,930 @@
+{
+  "id": "b1-tech-digital",
+  "cefrLevel": "B1",
+  "titleAz": "Texnologiya, İnternet və Rəqəmsal Həyat",
+  "titleEn": "Technology, Internet & Digital Life",
+  "descriptionAz": "Tətbiqlər, kibertəhlükəsizlik, bulud yaddaşı və rəqəmsal cihazlar üçün 50 B1 sözü.",
+  "theme": "caspian",
+  "icon": "laptop",
+  "ieltsBandHintAz": "Texnologiya • IELTS 5.0 → 6.5",
+  "words": [
+    {
+      "id": "vlex_tch_browser",
+      "en": "browser",
+      "az": "brauzer",
+      "ipa": "/ˈbraʊzə/",
+      "phoneticHintAz": "«BRAU-zır» — veb səhifələri açan proqram",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "a web browser",
+      "collocationAz": "internet proqramı",
+      "exampleEn": "Clear your browser cache if the page loads slowly.",
+      "exampleAz": "Səhifə yavaş yüklənirsə, brauzerin keşini təmizlə.",
+      "clozeBlankEn": "browser",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_search_engine",
+      "en": "search engine",
+      "az": "axtarış sistemi",
+      "ipa": "/sɜːtʃ ˈendʒɪn/",
+      "phoneticHintAz": "«SÖRÇ EN-cin» — internetdə məlumat tapan xidmət",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "use a search engine",
+      "collocationAz": "internetdə axtarmaq",
+      "exampleEn": "Type specific keywords into the search engine for better hits.",
+      "exampleAz": "Daha dəqiq nəticə üçün axtarış sisteminə konkret açar sözlər yaz.",
+      "clozeBlankEn": "search engine",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_bookmark",
+      "en": "bookmark",
+      "az": "əlfəcin",
+      "ipa": "/ˈbʊkmɑːk/",
+      "phoneticHintAz": "«BUK-maak» — sevimli səhifəni yadda saxlamaq",
+      "partOfSpeech": "noun",
+      "icon": "star",
+      "collocationEn": "save a bookmark",
+      "collocationAz": "səhifəni yadda saxlamaq",
+      "exampleEn": "Add a bookmark so you can reopen this dictionary anytime.",
+      "exampleAz": "Bu lüğəti istənilən vaxt yenidən açmaq üçün əlfəcin əlavə et.",
+      "clozeBlankEn": "bookmark",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_hyperlink",
+      "en": "hyperlink",
+      "az": "keçid linki",
+      "ipa": "/ˈhaɪpəlɪŋk/",
+      "phoneticHintAz": "«HAY-pır-link» — başqa səhifəyə aparan kliklənən yazı",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "click a hyperlink",
+      "collocationAz": "bağlantıya klikləmək",
+      "exampleEn": "Check the address of a hyperlink before clicking it.",
+      "exampleAz": "Klikləməzdən əvvəl keçid linkinin ünvanını yoxla.",
+      "clozeBlankEn": "hyperlink",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_bandwidth",
+      "en": "bandwidth",
+      "az": "buraxılış zolağı",
+      "ipa": "/ˈbændwɪdθ/",
+      "phoneticHintAz": "«BƏND-widz» — internet bağlantısının məlumat tutumu",
+      "partOfSpeech": "noun",
+      "icon": "wifi",
+      "collocationEn": "high bandwidth",
+      "collocationAz": "yüksək sürət tutumu",
+      "exampleEn": "HD video calls require stable bandwidth at home.",
+      "exampleAz": "HD video zənglər evdə sabit buraxılış zolağı tələb edir.",
+      "clozeBlankEn": "bandwidth",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_router",
+      "en": "router",
+      "az": "router",
+      "ipa": "/ˈruːtə/",
+      "phoneticHintAz": "«RUU-tır» — ABŞ-da «RAU-tır» da deyilir",
+      "partOfSpeech": "noun",
+      "icon": "wifi",
+      "collocationEn": "restart the router",
+      "collocationAz": "modemi yenidən başlatmaq",
+      "exampleEn": "Place the Wi-Fi router in the middle of the apartment.",
+      "exampleAz": "Wi-Fi routerini mənzilin mərkəzinə yerləşdir.",
+      "clozeBlankEn": "router",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_server",
+      "en": "server",
+      "az": "server",
+      "ipa": "/ˈsɜːvə/",
+      "phoneticHintAz": "«SÖR-vır» — məlumat və xidmətləri saxlayan kompüter",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "a cloud server",
+      "collocationAz": "bulud sistemi",
+      "exampleEn": "The game went offline briefly for server maintenance.",
+      "exampleAz": "Oyun server baxımı üçün qısa müddətə oflayn oldu.",
+      "clozeBlankEn": "server",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_cloud_storage",
+      "en": "cloud storage",
+      "az": "bulud yaddaşı",
+      "ipa": "/klaʊd ˈstɔːrɪdʒ/",
+      "phoneticHintAz": "«KLAUD STOR-ic» — faylları onlayn saxlama xidməti",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "use cloud storage",
+      "collocationAz": "onlayn saxlama işlətmək",
+      "exampleEn": "Reliable cloud storage lets you open your notes on any device.",
+      "exampleAz": "Etibarlı bulud yaddaşı qeydlərini istənilən cihazda açmağa imkan verir.",
+      "clozeBlankEn": "cloud storage",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_database",
+      "en": "database",
+      "az": "məlumat bazası",
+      "ipa": "/ˈdeɪtəbeɪs/",
+      "phoneticHintAz": "«DEY-tı-beys» — sistemli saxlanılan məlumat toplusu",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "query a database",
+      "collocationAz": "bazada axtarış etmək",
+      "exampleEn": "The library tracks every borrowed book in a database.",
+      "exampleAz": "Kitabxana götürülən hər kitabı məlumat bazasında izləyir.",
+      "clozeBlankEn": "database",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_backup",
+      "en": "backup",
+      "az": "ehtiyat nüsxə",
+      "ipa": "/ˈbækʌp/",
+      "phoneticHintAz": "«BƏK-ap» — faylların qoruyucu kopyası",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "make a backup",
+      "collocationAz": "kopya saxlamaq",
+      "exampleEn": "Always keep a weekly backup of important photos.",
+      "exampleAz": "Vacib şəkillərin həftəlik ehtiyat nüsxəsini həmişə saxla.",
+      "clozeBlankEn": "backup",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_download",
+      "en": "download",
+      "az": "yükləmək (endirmək)",
+      "ipa": "/ˌdaʊnˈləʊd/",
+      "phoneticHintAz": "«daun-LOUD» — internetdən cihaza fayl almaq",
+      "partOfSpeech": "verb",
+      "icon": "arrow",
+      "collocationEn": "download an app",
+      "collocationAz": "tətbiq endirmək",
+      "exampleEn": "You can download offline lessons before boarding the plane.",
+      "exampleAz": "Təyyarəyə minməzdən əvvəl oflayn dərsləri yükləyə bilərsən.",
+      "clozeBlankEn": "download",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_upload",
+      "en": "upload",
+      "az": "yükləmək (göndərmək)",
+      "ipa": "/ˌʌpˈləʊd/",
+      "phoneticHintAz": "«ap-LOUD» — cihazdan internetə fayl ötürmək",
+      "partOfSpeech": "verb",
+      "icon": "arrow",
+      "collocationEn": "upload a file",
+      "collocationAz": "fayl göndərmək",
+      "exampleEn": "Please upload your signed form in PDF format.",
+      "exampleAz": "Zəhmət olmasa, imzalanmış formanı PDF formatında yüklə.",
+      "clozeBlankEn": "upload",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_uninstall",
+      "en": "uninstall",
+      "az": "silmək (proqramı)",
+      "ipa": "/ˌʌnɪnˈstɔːl/",
+      "phoneticHintAz": "«an-in-STOL» — tətbiqi cihazdan tam qaldırmaq",
+      "partOfSpeech": "verb",
+      "icon": "close",
+      "collocationEn": "uninstall unused apps",
+      "collocationAz": "lazımsız proqramı qaldırmaq",
+      "exampleEn": "You can uninstall old games to free up phone storage.",
+      "exampleAz": "Telefon yaddaşını boşaltmaq üçün köhnə oyunları silə bilərsən.",
+      "clozeBlankEn": "uninstall",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_update",
+      "en": "update",
+      "az": "yeniləmək",
+      "ipa": "/ʌpˈdeɪt/",
+      "phoneticHintAz": "«ap-DEYT» — proqramın yeni versiyasını qurmaq",
+      "partOfSpeech": "verb",
+      "icon": "repeat",
+      "collocationEn": "update software",
+      "collocationAz": "versiyanı yeniləmək",
+      "exampleEn": "Remember to update your phone regularly for security fixes.",
+      "exampleAz": "Təhlükəsizlik düzəlişləri üçün telefonunu mütəmadi yeniləməyi unutma.",
+      "clozeBlankEn": "update",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_restart",
+      "en": "restart",
+      "az": "yenidən başlatmaq",
+      "acceptedEn": [
+        "reboot"
+      ],
+      "ipa": "/ˌriːˈstɑːt/",
+      "phoneticHintAz": "«rii-STAAT» — cihazı söndürüb təzədən açmaq",
+      "partOfSpeech": "verb",
+      "icon": "repeat",
+      "collocationEn": "restart the laptop",
+      "collocationAz": "kompüteri söndürüb yandırmaq",
+      "exampleEn": "Try to restart your laptop if the screen freezes.",
+      "exampleAz": "Ekran donarsa, noutbuku yenidən başlatmağa çalış.",
+      "clozeBlankEn": "restart",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_crash",
+      "en": "crash",
+      "az": "sıradan çıxmaq (proqram)",
+      "ipa": "/kræʃ/",
+      "phoneticHintAz": "«KRƏŞ» — proqramın qəfil bağlanması",
+      "partOfSpeech": "verb",
+      "icon": "alert",
+      "collocationEn": "the app crashed",
+      "collocationAz": "proqram dayandı",
+      "exampleEn": "Save your draft often in case the editor might crash.",
+      "exampleAz": "Redaktor qəfil sıradan çıxsa deyə qaralamanı tez-tez yadda saxla.",
+      "clozeBlankEn": "crash",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_glitch",
+      "en": "glitch",
+      "az": "kiçik nasazlıq",
+      "ipa": "/ɡlɪtʃ/",
+      "phoneticHintAz": "«QLİÇ» — müvəqqəti texniki xəta",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "a minor glitch",
+      "collocationAz": "xırda xəta",
+      "exampleEn": "The developers quickly fixed a minor audio glitch.",
+      "exampleAz": "Tərtibatçılar kiçik səs nasazlığını tez aradan qaldırdılar.",
+      "clozeBlankEn": "glitch",
+      "register": "informal",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_bug",
+      "en": "bug",
+      "az": "proqram xətası",
+      "ipa": "/bʌɡ/",
+      "phoneticHintAz": "«BAQ» — kodda səhv davranış yaradan qüsur",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "fix a bug",
+      "collocationAz": "xətanı düzəltmək",
+      "exampleEn": "Thank you for reporting that display bug to our team.",
+      "exampleAz": "Həmin ekran xətasını komandamıza bildirdiyiniz üçün təşəkkür edirik.",
+      "clozeBlankEn": "bug",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_malware",
+      "en": "malware",
+      "az": "zərərli proqram",
+      "ipa": "/ˈmælweə/",
+      "phoneticHintAz": "«MƏL-weyr» — cihaza zərər vuran gizli kod",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "block malware",
+      "collocationAz": "zərərli kodu əngəlləmək",
+      "exampleEn": "Never open unknown attachments that could hide malware.",
+      "exampleAz": "Zərərli proqram gizlədə biləcək naməlum əlavələri heç vaxt açma.",
+      "clozeBlankEn": "malware",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_firewall",
+      "en": "firewall",
+      "az": "təhlükəsizlik divarı",
+      "ipa": "/ˈfaɪəwɔːl/",
+      "phoneticHintAz": "«FAY-ır-wol» — şəbəkəni icazəsiz girişdən qoruyan sistem",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "enable the firewall",
+      "collocationAz": "qoruma sistemini açmaq",
+      "exampleEn": "The office firewall blocks unsafe websites automatically.",
+      "exampleAz": "Ofisin təhlükəsizlik divarı təhlükəli saytları avtomatik bloklayır.",
+      "clozeBlankEn": "firewall",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_encryption",
+      "en": "encryption",
+      "az": "şifrələmə",
+      "ipa": "/ɪnˈkrɪpʃən/",
+      "phoneticHintAz": "«in-KRİP-şın» — məlumatı məxfi koda çevirmə",
+      "partOfSpeech": "noun",
+      "icon": "key",
+      "collocationEn": "end-to-end encryption",
+      "collocationAz": "tam məxfi qoruma",
+      "exampleEn": "Strong encryption protects private messages during transfer.",
+      "exampleAz": "Güclü şifrələmə ötürmə zamanı şəxsi mesajları qoruyur.",
+      "clozeBlankEn": "encryption",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_cybersecurity",
+      "en": "cybersecurity",
+      "az": "kibertəhlükəsizlik",
+      "ipa": "/ˌsaɪbəsɪˈkjʊərəti/",
+      "phoneticHintAz": "«say-bır-si-KYUR-ı-ti» — rəqəmsal sistemlərin mühafizəsi",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "invest in cybersecurity",
+      "collocationAz": "rəqəmsal müdafiəyə yatırım etmək",
+      "exampleEn": "Banks spend heavily on cybersecurity to guard accounts.",
+      "exampleAz": "Banklar hesabları qorumaq üçün kibertəhlükəsizliyə böyük vəsait xərcləyirlər.",
+      "clozeBlankEn": "cybersecurity",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_tch_phishing",
+      "en": "phishing",
+      "az": "fişinq (saxta tələ)",
+      "ipa": "/ˈfɪʃɪŋ/",
+      "phoneticHintAz": "«FİŞ-in» — şifrə oğurlamaq üçün saxta məktub üsulu",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "a phishing email",
+      "collocationAz": "saxta tələ məktubu",
+      "exampleEn": "Urgent messages demanding your password are often phishing.",
+      "exampleAz": "Şifrəni təcili tələb edən mesajlar çox vaxt fişinq olur.",
+      "clozeBlankEn": "phishing",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_tch_username",
+      "en": "username",
+      "az": "istifadəçi adı",
+      "ipa": "/ˈjuːzəneɪm/",
+      "phoneticHintAz": "«YUU-zır-neym» — hesabın unikal adı",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "choose a username",
+      "collocationAz": "hesab adı seçmək",
+      "exampleEn": "Enter your username and six-digit code to sign in.",
+      "exampleAz": "Daxil olmaq üçün istifadəçi adını və altı rəqəmli kodu yaz.",
+      "clozeBlankEn": "username",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_login",
+      "en": "login",
+      "az": "giriş (hesaba)",
+      "ipa": "/ˈlɒɡɪn/",
+      "phoneticHintAz": "«LOQ-in» — hesaba daxil olma mərhələsi",
+      "partOfSpeech": "noun",
+      "icon": "key",
+      "collocationEn": "secure login",
+      "collocationAz": "təhlükəsiz daxilolma",
+      "exampleEn": "Two-step login keeps your cloud profile much safer.",
+      "exampleAz": "İki mərhələli giriş bulud profilini xeyli daha təhlükəsiz saxlayır.",
+      "clozeBlankEn": "login",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_settings",
+      "en": "settings",
+      "az": "tənzimləmələr",
+      "ipa": "/ˈsetɪŋz/",
+      "phoneticHintAz": "«SET-inz» — tətbiq seçimləri menyusu",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "open settings",
+      "collocationAz": "parametrləri açmaq",
+      "exampleEn": "You can turn off sound effects inside the app settings.",
+      "exampleAz": "Səs effektlərini tətbiqin tənzimləmələr bölməsindən söndürə bilərsən.",
+      "clozeBlankEn": "settings",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_notification",
+      "en": "notification",
+      "az": "bildiriş",
+      "ipa": "/ˌnəʊtɪfɪˈkeɪʃən/",
+      "phoneticHintAz": "«nou-ti-fi-KEY-şın» — ekranda çıxan xəbərdarlıq",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "a push notification",
+      "collocationAz": "ekran xəbərdarlığı",
+      "exampleEn": "A gentle daily notification reminds me to practice English.",
+      "exampleAz": "Zərif gündəlik bildiriş mənə ingilis dilini məşq etməyi xatırladır.",
+      "clozeBlankEn": "notification",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_attachment",
+      "en": "attachment",
+      "az": "əlavə fayl",
+      "ipa": "/əˈtætʃmənt/",
+      "phoneticHintAz": "«ı-TƏÇ-mınt» — məktuba qoşulan sənəd və ya şəkil",
+      "partOfSpeech": "noun",
+      "icon": "mail",
+      "collocationEn": "an email attachment",
+      "collocationAz": "məktuba qoşulmuş fayl",
+      "exampleEn": "I forgot to include the PDF attachment in my first email.",
+      "exampleAz": "İlk məktubumda PDF əlavə faylını qoşmağı unutdum.",
+      "clozeBlankEn": "attachment",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_tch_inbox",
+      "en": "inbox",
+      "az": "gələn qutusu",
+      "ipa": "/ˈɪnbɒks/",
+      "phoneticHintAz": "«İN-boks» — yeni məktubların toplandığı yer",
+      "partOfSpeech": "noun",
+      "icon": "mail",
+      "collocationEn": "check your inbox",
+      "collocationAz": "məktub qutusuna baxmaq",
+      "exampleEn": "Check your email inbox for the confirmation link.",
+      "exampleAz": "Təsdiq linki üçün elektron poçtunun gələn qutusunu yoxla.",
+      "clozeBlankEn": "inbox",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_spam",
+      "en": "spam",
+      "az": "spam",
+      "ipa": "/spæm/",
+      "phoneticHintAz": "«SPƏM» — istənilməyən kütləvi reklam məktubları",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "a spam folder",
+      "collocationAz": "lazımsız məktublar qovluğu",
+      "exampleEn": "Look inside the spam folder if the code does not arrive.",
+      "exampleAz": "Kod gəlməsə, spam qovluğuna bax.",
+      "clozeBlankEn": "spam",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_subscribe",
+      "en": "subscribe",
+      "az": "abunə olmaq",
+      "ipa": "/səbˈskraɪb/",
+      "phoneticHintAz": "«sıb-SKRAYB» — vurğu ikinci hecadadır",
+      "partOfSpeech": "verb",
+      "icon": "star",
+      "collocationEn": "subscribe to a channel",
+      "collocationAz": "kanala qoşulmaq",
+      "exampleEn": "Click the button to subscribe to our weekly podcast.",
+      "exampleAz": "Həftəlik podkastımıza abunə olmaq üçün düyməyə kliklə.",
+      "clozeBlankEn": "subscribe",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_tch_podcast",
+      "en": "podcast",
+      "az": "podkast",
+      "ipa": "/ˈpɒdkɑːst/",
+      "phoneticHintAz": "«POD-kaast» — mövzulu səsli veriliş",
+      "partOfSpeech": "noun",
+      "icon": "headphones",
+      "collocationEn": "listen to a podcast",
+      "collocationAz": "səsli veriliş dinləmək",
+      "exampleEn": "Listening to an English podcast on the metro saves time.",
+      "exampleAz": "Metroda ingiliscə podkast dinləmək vaxta qənaət edir.",
+      "clozeBlankEn": "podcast",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_tch_playlist",
+      "en": "playlist",
+      "az": "pleylist",
+      "ipa": "/ˈpleɪlɪst/",
+      "phoneticHintAz": "«PLEY-list» — seçilmiş mahnı və ya video siyahısı",
+      "partOfSpeech": "noun",
+      "icon": "play",
+      "collocationEn": "a study playlist",
+      "collocationAz": "dərs musiqi siyahısı",
+      "exampleEn": "She created a calm instrumental playlist for reading.",
+      "exampleAz": "O, mütaliə üçün sakit instrumental pleylist yaratdı.",
+      "clozeBlankEn": "playlist",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_tch_algorithm",
+      "en": "algorithm",
+      "az": "alqoritm",
+      "ipa": "/ˈælɡərɪðəm/",
+      "phoneticHintAz": "«ƏL-qı-ri-zım» — ilk heca açıq «ə», sonda yumşaq «th»",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "a smart algorithm",
+      "collocationAz": "ağıllı hesablama qaydası",
+      "exampleEn": "Our spaced-repetition algorithm schedules tricky words sooner.",
+      "exampleAz": "Aralıqlı təkrar alqoritmimiz çətin sözləri daha tez planlaşdırır.",
+      "clozeBlankEn": "algorithm",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_interface",
+      "en": "interface",
+      "az": "interfeys",
+      "ipa": "/ˈɪntəfeɪs/",
+      "phoneticHintAz": "«İN-tır-feys» — istifadəçinin gördüyü proqram ekranı",
+      "partOfSpeech": "noun",
+      "icon": "laptop",
+      "collocationEn": "a clean interface",
+      "collocationAz": "sadə görünüş",
+      "exampleEn": "A clean interface makes the mobile app easy for beginners.",
+      "exampleAz": "Təmiz interfeys mobil tətbiqi yeni başlayanlar üçün asan edir.",
+      "clozeBlankEn": "interface",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_touchscreen",
+      "en": "touchscreen",
+      "az": "sensor ekran",
+      "ipa": "/ˈtʌtʃskriːn/",
+      "phoneticHintAz": "«TAÇ-skriin» — toxunuşla idarə olunan displey",
+      "partOfSpeech": "noun",
+      "icon": "phone",
+      "collocationEn": "a responsive touchscreen",
+      "collocationAz": "həssas displey",
+      "exampleEn": "Wipe the phone touchscreen gently with a microfiber cloth.",
+      "exampleAz": "Telefonun sensor ekranını mikrofiber parça ilə yavaşca sil.",
+      "clozeBlankEn": "touchscreen",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_keyboard",
+      "en": "keyboard",
+      "az": "klaviatura",
+      "ipa": "/ˈkiːbɔːd/",
+      "phoneticHintAz": "«Kİİ-bord» — yazı yazmaq üçün düymələr paneli",
+      "partOfSpeech": "noun",
+      "icon": "laptop",
+      "collocationEn": "a wireless keyboard",
+      "collocationAz": "simsiz yazı paneli",
+      "exampleEn": "Switch your keyboard layout to type Azerbaijani letters easily.",
+      "exampleAz": "Azərbaycan hərflərini rahat yazmaq üçün klaviatura düzülüşünü dəyiş.",
+      "clozeBlankEn": "keyboard",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_charger",
+      "en": "charger",
+      "az": "şarj cihazı",
+      "ipa": "/ˈtʃɑːdʒə/",
+      "phoneticHintAz": "«ÇAA-cır» — batareyanı dolduran adapter",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "a phone charger",
+      "collocationAz": "telefon adapteri",
+      "exampleEn": "Always pack a spare phone charger in your carry-on bag.",
+      "exampleAz": "Əl yükündə həmişə ehtiyat telefon şarj cihazı saxla.",
+      "clozeBlankEn": "charger",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_cable",
+      "en": "cable",
+      "az": "kabel",
+      "ipa": "/ˈkeɪbl/",
+      "phoneticHintAz": "«KEY-bıl» — elektrik və ya məlumat naqili",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "a USB cable",
+      "collocationAz": "USB naqil",
+      "exampleEn": "Connect the monitor using a braided HDMI cable.",
+      "exampleAz": "Monitoru toxunmuş HDMI kabeli ilə qoş.",
+      "clozeBlankEn": "cable",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_headset",
+      "en": "headset",
+      "az": "qulaqlıqlı mikrofon",
+      "ipa": "/ˈhedset/",
+      "phoneticHintAz": "«HED-set» — səs dinləmə və danışma cihazı",
+      "partOfSpeech": "noun",
+      "icon": "headphones",
+      "collocationEn": "wear a headset",
+      "collocationAz": "qulaqlıq taxmaq",
+      "exampleEn": "Use a noise-canceling headset during online interviews.",
+      "exampleAz": "Onlayn müsahibələr zamanı səsboğucu qulaqlıqlı mikrofon istifadə et.",
+      "clozeBlankEn": "headset",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_microphone",
+      "en": "microphone",
+      "az": "mikrofon",
+      "acceptedEn": [
+        "mic"
+      ],
+      "ipa": "/ˈmaɪkrəfəʊn/",
+      "phoneticHintAz": "«MAY-krı-foun» — səsi yazan cihaz",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "mute the microphone",
+      "collocationAz": "səsi bağlamaq",
+      "exampleEn": "Test your microphone before joining the video lesson.",
+      "exampleAz": "Video dərsə qoşulmazdan əvvəl mikrofonunu yoxla.",
+      "clozeBlankEn": "microphone",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_webcam",
+      "en": "webcam",
+      "az": "veb-kamera",
+      "ipa": "/ˈwebkæm/",
+      "phoneticHintAz": "«WEB-kəm» — kompüter kamerası; ikinci heca açıq «ə»",
+      "partOfSpeech": "noun",
+      "icon": "camera",
+      "collocationEn": "turn on the webcam",
+      "collocationAz": "kameranı açmaq",
+      "exampleEn": "Adjust the lighting so you look clear on the webcam.",
+      "exampleAz": "Veb-kamerada aydın görünmək üçün işıqlandırmanı tənzimlə.",
+      "clozeBlankEn": "webcam",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_printer",
+      "en": "printer",
+      "az": "printer",
+      "ipa": "/ˈprɪntə/",
+      "phoneticHintAz": "«PRİN-tır» — kağıza çap edən cihaz",
+      "partOfSpeech": "noun",
+      "icon": "newspaper",
+      "collocationEn": "a laser printer",
+      "collocationAz": "lazer çap cihazı",
+      "exampleEn": "The office printer ran out of black ink this afternoon.",
+      "exampleAz": "Ofis printerinin qara mürəkkəbi bu günorta qurtardı.",
+      "clozeBlankEn": "printer",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_tch_scanner",
+      "en": "scanner",
+      "az": "skaner",
+      "ipa": "/ˈskænə/",
+      "phoneticHintAz": "«SKƏN-ır» — kağız sənədi rəqəmsala çevirən cihaz",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "use a scanner",
+      "collocationAz": "sənədi rəqəmsallaşdırmaq",
+      "exampleEn": "Place the passport flat on the glass of the scanner.",
+      "exampleAz": "Pasportu skanerin şüşəsinin üstünə düz qoy.",
+      "clozeBlankEn": "scanner",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_resolution",
+      "en": "resolution",
+      "az": "görüntü keyfiyyəti",
+      "ipa": "/ˌrezəˈluːʃən/",
+      "phoneticHintAz": "«rez-ı-LUU-şın» — ekrandakı piksel sıxlığı",
+      "partOfSpeech": "noun",
+      "icon": "tv",
+      "collocationEn": "high resolution",
+      "collocationAz": "yüksək dəqiqlik",
+      "exampleEn": "This photo looks sharp even at high screen resolution.",
+      "exampleAz": "Bu şəkil yüksək ekran görüntü keyfiyyətində belə aydın görünür.",
+      "clozeBlankEn": "resolution",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_screenshot",
+      "en": "screenshot",
+      "az": "ekran şəkli",
+      "ipa": "/ˈskriːnʃɒt/",
+      "phoneticHintAz": "«SKRİİN-şot» — displeyin ani görüntüsü",
+      "partOfSpeech": "noun",
+      "icon": "camera",
+      "collocationEn": "take a screenshot",
+      "collocationAz": "ekranı çəkmək",
+      "exampleEn": "Take a screenshot of the error message and send it to support.",
+      "exampleAz": "Xəta mesajının ekran şəklini çəkib dəstək xidmətinə göndər.",
+      "clozeBlankEn": "screenshot",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_shortcut",
+      "en": "shortcut",
+      "az": "qısa yol (klaviatura)",
+      "ipa": "/ˈʃɔːtkʌt/",
+      "phoneticHintAz": "«ŞORT-kat» — əmri tez icra edən düymə birləşməsi",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "a keyboard shortcut",
+      "collocationAz": "sürətli düymə birləşməsi",
+      "exampleEn": "Learning a simple copy-paste shortcut saves time every day.",
+      "exampleAz": "Sadə kopyalama-yapışdırma qısa yolunu öyrənmək hər gün vaxta qənaət edir.",
+      "clozeBlankEn": "shortcut",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_offline",
+      "en": "offline",
+      "az": "oflayn",
+      "ipa": "/ˌɒfˈlaɪn/",
+      "phoneticHintAz": "«of-LAYN» — internet bağlantısı olmadan",
+      "partOfSpeech": "adjective",
+      "icon": "wifi",
+      "collocationEn": "work offline",
+      "collocationAz": "internetsiz çalışmaq",
+      "exampleEn": "Bülbül lets you practice vocabulary completely offline.",
+      "exampleAz": "Bülbül sözləri tamamilə oflayn şəkildə məşq etməyə imkan verir.",
+      "clozeBlankEn": "offline",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_sync",
+      "en": "sync",
+      "az": "sinxronlaşdırmaq",
+      "acceptedEn": [
+        "synchronize",
+        "synchronise"
+      ],
+      "ipa": "/sɪŋk/",
+      "phoneticHintAz": "«SİNK» — cihazlar arasında məlumatı eyniləşdirmək",
+      "partOfSpeech": "verb",
+      "icon": "repeat",
+      "collocationEn": "sync your progress",
+      "collocationAz": "irəliləyişi eyniləşdirmək",
+      "exampleEn": "Sign in to sync your study streak across phone and web.",
+      "exampleAz": "Öyrənmə seriyanı telefon və veb arasında sinxronlaşdırmaq üçün daxil ol.",
+      "clozeBlankEn": "sync",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_tch_streaming",
+      "en": "streaming",
+      "az": "canlı yayım axını",
+      "ipa": "/ˈstriːmɪŋ/",
+      "phoneticHintAz": "«STRİİ-min» — yükləmədən onlayn video/səs izləmə",
+      "partOfSpeech": "noun",
+      "icon": "play",
+      "collocationEn": "music streaming",
+      "collocationAz": "onlayn musiqi dinləmə",
+      "exampleEn": "Video streaming uses much more mobile data than text.",
+      "exampleAz": "Video yayım axını mətndən qat-qat çox mobil internet sərf edir.",
+      "clozeBlankEn": "streaming",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "media"
+      ]
+    }
+  ]
+}

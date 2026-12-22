@@ -1,9 +1,11 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import {
+  ArrowRight,
   Bell,
+  BookOpen,
   Cloud,
   Flame,
   Gem,
@@ -17,8 +19,14 @@ import {
   Trash2,
   Zap,
 } from "lucide-react";
-import { ALL_LESSONS, UNITS } from "@/lib/curriculum";
+import { ALL_LESSONS, LEXEMES, UNITS } from "@/lib/curriculum";
 import { computeLearnerLevel } from "@/lib/levels";
+import {
+  computePackCatalogProgress,
+  TOTAL_PACK_WORDS,
+  VOCAB_PACK_CATALOG,
+} from "@/lib/packs";
+import { getLexemeMasteryTier } from "@/lib/srs";
 import { playTapSfx } from "@/lib/audio";
 import {
   computeLiveStreak,
@@ -63,6 +71,7 @@ export default function ProfilePage() {
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const dailyReminderEnabled = useLearnerStore((s) => s.dailyReminderEnabled);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
+  const srs = useLearnerStore((s) => s.srs);
   const reports = useLearnerStore((s) => s.reports);
   const setDailyGoalMinutes = useLearnerStore((s) => s.setDailyGoalMinutes);
   const setLevelScale = useLearnerStore((s) => s.setLevelScale);
@@ -103,6 +112,43 @@ export default function ProfilePage() {
     lastActiveDate,
     streakFreezes,
   });
+
+  const vocabStats = useMemo(() => {
+    const now = new Date();
+    let coreLearned = 0;
+    let coreStrong = 0;
+    let coreWeak = 0;
+    for (const lex of LEXEMES) {
+      const tier = getLexemeMasteryTier(srs[lex.id], now);
+      if (tier === "strong") {
+        coreStrong += 1;
+        coreLearned += 1;
+      } else if (tier === "learning") {
+        coreLearned += 1;
+      } else if (tier === "weak") {
+        coreWeak += 1;
+      }
+    }
+    const packProg = computePackCatalogProgress(srs, now);
+    const totalWords = LEXEMES.length + TOTAL_PACK_WORDS;
+    const totalLearned = coreLearned + packProg.learnedPackWords;
+    const totalStrong = coreStrong + packProg.strongPackWords;
+    const totalWeak = coreWeak + packProg.weakPackWordIds.length;
+    const masteryPct = Math.round(
+      (((totalLearned - totalStrong) * 0.5 + totalStrong) /
+        Math.max(1, totalWords)) *
+        100
+    );
+    return {
+      totalWords,
+      totalLearned,
+      totalStrong,
+      totalWeak,
+      coreLearned,
+      packLearned: packProg.learnedPackWords,
+      masteryPct,
+    };
+  }, [srs]);
 
   useEffect(() => {
     const supabase = getSupabaseClient();
@@ -367,6 +413,127 @@ export default function ProfilePage() {
             <div style={{ fontSize: "1.42rem", fontWeight: 900, marginTop: 4 }}>
               {streakFreezes} ədəd
             </div>
+          </div>
+        </section>
+
+        <section
+          className="card"
+          id="profile-vocab-mastery-card"
+          style={{ display: "flex", flexDirection: "column", gap: 10 }}
+        >
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              gap: 8,
+            }}
+          >
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 7,
+                color: "var(--brand-600)",
+                fontWeight: 900,
+                fontSize: "0.94rem",
+              }}
+            >
+              <BookOpen size={17} />
+              <span>Lüğət Mənimsəməsi</span>
+            </div>
+            <Link
+              href="/vocabulary"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 4,
+                fontSize: "0.78rem",
+                fontWeight: 900,
+                color: "var(--brand-600)",
+              }}
+            >
+              Lüğəti aç <ArrowRight size={14} />
+            </Link>
+          </div>
+
+          <div
+            style={{
+              display: "flex",
+              alignItems: "baseline",
+              justifyContent: "space-between",
+              gap: 8,
+            }}
+          >
+            <div style={{ fontSize: "1.35rem", fontWeight: 900 }}>
+              {vocabStats.totalLearned}{" "}
+              <span
+                style={{
+                  fontSize: "0.86rem",
+                  fontWeight: 700,
+                  color: "var(--ink-muted)",
+                }}
+              >
+                / {vocabStats.totalWords} söz
+              </span>
+            </div>
+            <span
+              style={{
+                fontSize: "0.8rem",
+                fontWeight: 900,
+                color: "var(--brand-600)",
+              }}
+            >
+              {vocabStats.masteryPct}%
+            </span>
+          </div>
+
+          <div
+            style={{
+              width: "100%",
+              height: 8,
+              borderRadius: 999,
+              backgroundColor: "var(--bg-subtle)",
+              overflow: "hidden",
+            }}
+            aria-hidden="true"
+          >
+            <div
+              style={{
+                width: `${vocabStats.masteryPct}%`,
+                height: "100%",
+                borderRadius: 999,
+                backgroundColor: "var(--brand-500)",
+                transition: "width 0.25s ease",
+              }}
+            />
+          </div>
+
+          <div
+            style={{
+              display: "flex",
+              flexWrap: "wrap",
+              gap: 10,
+              fontSize: "0.76rem",
+              fontWeight: 800,
+              color: "var(--ink-secondary)",
+            }}
+          >
+            <span>
+              Əsas: {vocabStats.coreLearned}/{LEXEMES.length}
+            </span>
+            <span>
+              Paketlər ({VOCAB_PACK_CATALOG.length}): {vocabStats.packLearned}/
+              {TOTAL_PACK_WORDS}
+            </span>
+            <span style={{ color: "var(--brand-600)" }}>
+              Möhkəm: {vocabStats.totalStrong}
+            </span>
+            {vocabStats.totalWeak > 0 && (
+              <span style={{ color: "var(--pomegranate-600)" }}>
+                Zəif: {vocabStats.totalWeak}
+              </span>
+            )}
           </div>
         </section>
 

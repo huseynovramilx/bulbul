@@ -2,13 +2,24 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Check, Search, Turtle, Volume2 } from "lucide-react";
+import {
+  ArrowRight,
+  Check,
+  Dumbbell,
+  Search,
+  Turtle,
+  Volume2,
+} from "lucide-react";
 import {
   CEFR_TIER_GROUPS,
   LEXEMES,
   UNITS,
 } from "@/lib/curriculum";
-import { TOTAL_PACK_WORDS, VOCAB_PACK_CATALOG } from "@/lib/packs";
+import {
+  computePackCatalogProgress,
+  TOTAL_PACK_WORDS,
+  VOCAB_PACK_CATALOG,
+} from "@/lib/packs";
 import type { VocabPackMeta } from "@/lib/packSchema";
 import { playEnglishAudio } from "@/lib/audio";
 import type { CefrLevel } from "@/lib/schema";
@@ -95,6 +106,7 @@ export default function VocabularyPage() {
   const [query, setQuery] = useState("");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [packCefrFilter, setPackCefrFilter] = useState<PackCefrFilter>("all");
+  const [packQuery, setPackQuery] = useState("");
 
   const visibleUnits = useMemo(() => {
     if (primaryFilter === "all" || primaryFilter === "weak") {
@@ -129,6 +141,11 @@ export default function VocabularyPage() {
   const visibleLexemes = filteredLexemes.slice(0, visibleCount);
   const remainingCount = filteredLexemes.length - visibleLexemes.length;
 
+  const packProgress = useMemo(
+    () => computePackCatalogProgress(srs, new Date()),
+    [srs]
+  );
+
   const packCefrLevels = useMemo(() => {
     const seen = new Set<CefrLevel>();
     const ordered: CefrLevel[] = [];
@@ -142,9 +159,23 @@ export default function VocabularyPage() {
   }, []);
 
   const filteredPacks = useMemo(() => {
-    if (packCefrFilter === "all") return VOCAB_PACK_CATALOG;
-    return VOCAB_PACK_CATALOG.filter((p) => p.cefrLevel === packCefrFilter);
-  }, [packCefrFilter]);
+    const q = packQuery.trim().toLocaleLowerCase("az");
+    return VOCAB_PACK_CATALOG.filter((p) => {
+      if (packCefrFilter !== "all" && p.cefrLevel !== packCefrFilter) {
+        return false;
+      }
+      if (q) {
+        return (
+          p.titleAz.toLocaleLowerCase("az").includes(q) ||
+          p.titleEn.toLowerCase().includes(q) ||
+          p.descriptionAz.toLocaleLowerCase("az").includes(q) ||
+          p.ieltsBandHintAz.toLocaleLowerCase("az").includes(q) ||
+          p.cefrLevel.toLowerCase().includes(q)
+        );
+      }
+      return true;
+    });
+  }, [packCefrFilter, packQuery]);
 
   const now = new Date();
 
@@ -264,6 +295,75 @@ export default function VocabularyPage() {
 
         {activeTab === "packs" ? (
           <>
+            {packProgress.weakPackWordIds.length > 0 && (
+              <Link
+                href="/practice"
+                id="vocab-weak-packs-cta"
+                className="card"
+                style={{
+                  padding: "12px 14px",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: 10,
+                  backgroundColor: "var(--pomegranate-50)",
+                  borderColor: "var(--pomegranate-500)",
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                  <Dumbbell size={18} color="var(--pomegranate-600)" />
+                  <div>
+                    <div
+                      style={{
+                        fontSize: "0.88rem",
+                        fontWeight: 900,
+                        color: "var(--pomegranate-600)",
+                      }}
+                    >
+                      {packProgress.weakPackWordIds.length} paket sözü təkrar
+                      gözləyir
+                    </div>
+                    <div
+                      style={{
+                        fontSize: "0.75rem",
+                        fontWeight: 700,
+                        color: "var(--ink-secondary)",
+                      }}
+                    >
+                      SM-2 məşqində zəif sözləri möhkəmlət
+                    </div>
+                  </div>
+                </div>
+                <span
+                  style={{
+                    fontSize: "0.75rem",
+                    fontWeight: 900,
+                    color: "var(--pomegranate-600)",
+                    flexShrink: 0,
+                  }}
+                >
+                  Təkrarla →
+                </span>
+              </Link>
+            )}
+
+            <div style={{ position: "relative" }}>
+              <Search
+                size={18}
+                color="var(--ink-muted)"
+                style={{ position: "absolute", left: 14, top: 15 }}
+              />
+              <input
+                id="vocab-pack-search-input"
+                type="search"
+                value={packQuery}
+                onChange={(e) => setPackQuery(e.target.value)}
+                placeholder="Paket axtar (məs: səyahət, iş, IELTS, A2)..."
+                className="lesson-input"
+                style={{ minHeight: 48, paddingLeft: 40, fontSize: "0.95rem" }}
+              />
+            </div>
+
             <div
               className="chip-scroller"
               role="group"
@@ -298,6 +398,14 @@ export default function VocabularyPage() {
               })}
             </div>
 
+            {filteredPacks.length === 0 ? (
+              <div
+                className="card"
+                style={{ textAlign: "center", color: "var(--ink-secondary)" }}
+              >
+                Axtarışa uyğun tematik paket tapılmadı.
+              </div>
+            ) : (
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {filteredPacks.map((pack) => {
                 const colors = getPackThemeColors(pack.theme);
@@ -473,6 +581,7 @@ export default function VocabularyPage() {
                 );
               })}
             </div>
+            )}
           </>
         ) : (
           <>

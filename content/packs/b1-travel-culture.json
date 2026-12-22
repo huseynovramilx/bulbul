@@ -1,0 +1,944 @@
+{
+  "id": "b1-travel-culture",
+  "cefrLevel": "B1",
+  "titleAz": "Səyahət, Turizm və Mədəniyyət",
+  "titleEn": "Travel, Tourism & Culture",
+  "descriptionAz": "Uçuşlar, otellər, gömrük, görməli yerlər və dünya mədəniyyətləri üçün 50 B1 sözü.",
+  "theme": "saffron",
+  "icon": "plane",
+  "ieltsBandHintAz": "Səyahət & IELTS • IELTS 5.0 → 6.0",
+  "words": [
+    {
+      "id": "vlex_trv_itinerary",
+      "en": "itinerary",
+      "az": "səyahət planı",
+      "ipa": "/aɪˈtɪnərəri/",
+      "phoneticHintAz": "«ay-TİN-ı-rı-ri» — gün-gün gəzinti cədvəli",
+      "partOfSpeech": "noun",
+      "icon": "map",
+      "collocationEn": "plan an itinerary",
+      "collocationAz": "gəzinti cədvəli qurmaq",
+      "exampleEn": "We shared our five-day Rome itinerary in a group chat.",
+      "exampleAz": "Beşgünlük Roma səyahət planımızı qrup çatında paylaşdıq.",
+      "clozeBlankEn": "itinerary",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_boarding_pass",
+      "en": "boarding pass",
+      "az": "minik talonu",
+      "ipa": "/ˈbɔːdɪŋ pɑːs/",
+      "phoneticHintAz": "«BOR-din paas» — təyyarəyə minmək üçün bilet",
+      "partOfSpeech": "noun",
+      "icon": "ticket",
+      "collocationEn": "show a boarding pass",
+      "collocationAz": "minik sənədini göstərmək",
+      "exampleEn": "Save your digital boarding pass on your phone before security.",
+      "exampleAz": "Təhlükəsizlik yoxlamasından əvvəl rəqəmsal minik talonunu telefonda saxla.",
+      "clozeBlankEn": "boarding pass",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_check_in",
+      "en": "check-in",
+      "az": "qeydiyyat (səyahət)",
+      "ipa": "/ˈtʃekɪn/",
+      "phoneticHintAz": "«ÇEK-in» — uçuş və ya otel qəbul prosesi",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "online check-in",
+      "collocationAz": "onlayn qəbul",
+      "exampleEn": "Online check-in opens twenty-four hours before departure.",
+      "exampleAz": "Onlayn qeydiyyat uçuşdan iyirmi dörd saat əvvəl açılır.",
+      "clozeBlankEn": "check-in",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_terminal",
+      "en": "terminal",
+      "az": "terminal",
+      "ipa": "/ˈtɜːmɪnl/",
+      "phoneticHintAz": "«TÖR-mi-nıl» — hava limanının sərnişin binası",
+      "partOfSpeech": "noun",
+      "icon": "plane",
+      "collocationEn": "international terminal",
+      "collocationAz": "beynəlxalq bina",
+      "exampleEn": "International flights depart from the newly built terminal.",
+      "exampleAz": "Beynəlxalq reyslər yeni tikilmiş terminaldan yola düşür.",
+      "clozeBlankEn": "terminal",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_runway",
+      "en": "runway",
+      "az": "uçuş-enmə zolağı",
+      "ipa": "/ˈrʌnweɪ/",
+      "phoneticHintAz": "«RAN-wey» — təyyarənin qalxdığı və endiyi yol",
+      "partOfSpeech": "noun",
+      "icon": "plane",
+      "collocationEn": "clear the runway",
+      "collocationAz": "zolağı boşaltmaq",
+      "exampleEn": "Our plane waited five minutes before entering the runway.",
+      "exampleAz": "Təyyarəmiz uçuş-enmə zolağına çıxmazdan əvvəl beş dəqiqə gözlədi.",
+      "clozeBlankEn": "runway",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_layover",
+      "en": "layover",
+      "az": "tranzit gözləməsi",
+      "acceptedEn": [
+        "stopover"
+      ],
+      "ipa": "/ˈleɪəʊvə/",
+      "phoneticHintAz": "«LEY-ou-vır» — iki uçuş arası qısa dayanacaq",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "a short layover",
+      "collocationAz": "qısa ara dayanma",
+      "exampleEn": "We had a three-hour layover in Istanbul on our way to London.",
+      "exampleAz": "Londona gedərkən İstanbulda üç saatlıq tranzit gözləməmiz oldu.",
+      "clozeBlankEn": "layover",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_jet_lag",
+      "en": "jet lag",
+      "az": "saat qurşağı yorğunluğu",
+      "ipa": "/ˈdʒet læɡ/",
+      "phoneticHintAz": "«CET ləq» — ikinci söz açıq «ə» ilə oxunur",
+      "partOfSpeech": "noun",
+      "icon": "battery_low",
+      "collocationEn": "recover from jet lag",
+      "collocationAz": "saat fərqinə öyrəşmək",
+      "exampleEn": "Sunlight and hydration help you beat jet lag quickly.",
+      "exampleAz": "Günəş işığı və bol su saat qurşağı yorğunluğunu tez aradan qaldırır.",
+      "clozeBlankEn": "jet lag",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_trv_customs",
+      "en": "customs",
+      "az": "gömrük",
+      "ipa": "/ˈkʌstəmz/",
+      "phoneticHintAz": "«KAS-tımz» — sərhəddə yük yoxlama xidməti",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "go through customs",
+      "collocationAz": "sərhəd yoxlamasından keçmək",
+      "exampleEn": "Passengers passed through airport customs in ten minutes.",
+      "exampleAz": "Sərnişinlər hava limanı gömrüyündən on dəqiqədə keçdilər.",
+      "clozeBlankEn": "customs",
+      "register": "formal",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_visa",
+      "en": "visa",
+      "az": "viza",
+      "ipa": "/ˈviːzə/",
+      "phoneticHintAz": "«Vİİ-zı» — ölkəyə giriş icazəsi",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "apply for a visa",
+      "collocationAz": "giriş icazəsinə müraciət etmək",
+      "exampleEn": "Check whether you need a tourist visa months in advance.",
+      "exampleAz": "Turist vizasına ehtiyacın olub-olmadığını aylar əvvəldən yoxla.",
+      "clozeBlankEn": "visa",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_embassy",
+      "en": "embassy",
+      "az": "səfirlik",
+      "ipa": "/ˈembəsi/",
+      "phoneticHintAz": "«EM-bı-si» — xarici dövlətin diplomatik nümayəndəliyi",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "visit the embassy",
+      "collocationAz": "nümayəndəliyə getmək",
+      "exampleEn": "Contact your embassy immediately if you lose your passport.",
+      "exampleAz": "Pasportunu itirsən, dərhal səfirliyinlə əlaqə saxla.",
+      "clozeBlankEn": "embassy",
+      "register": "formal",
+      "ieltsTopics": [
+        "travel",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_trv_currency",
+      "en": "currency",
+      "az": "valyuta",
+      "ipa": "/ˈkʌrənsi/",
+      "phoneticHintAz": "«KA-rın-si» — ölkənin pul vahidi",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "local currency",
+      "collocationAz": "yerli pul vahidi",
+      "exampleEn": "Always keep a small amount of local currency for taxis.",
+      "exampleAz": "Taksilər üçün həmişə bir az yerli valyuta saxla.",
+      "clozeBlankEn": "currency",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_trv_exchange_rate",
+      "en": "exchange rate",
+      "az": "məzənnə",
+      "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+      "phoneticHintAz": "«iks-ÇEYNC reyt» — valyutaların dəyişmə nisbəti",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "a fair exchange rate",
+      "collocationAz": "sərfəli dəyişmə kursu",
+      "exampleEn": "Compare the bank exchange rate before changing cash.",
+      "exampleAz": "Nağd pul dəyişməzdən əvvəl bank məzənnəsini müqayisə et.",
+      "clozeBlankEn": "exchange rate",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_trv_souvenir",
+      "en": "souvenir",
+      "az": "suvenir",
+      "ipa": "/ˌsuːvəˈnɪə/",
+      "phoneticHintAz": "«suu-vı-NİR» — səfərdən xatirə hədiyyəsi",
+      "partOfSpeech": "noun",
+      "icon": "star",
+      "collocationEn": "buy a souvenir",
+      "collocationAz": "xatirə hədiyyəsi almaq",
+      "exampleEn": "She bought a hand-painted ceramic mug as a souvenir.",
+      "exampleAz": "O, xatirə olaraq əl işi keramik fincan aldı.",
+      "clozeBlankEn": "souvenir",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_guidebook",
+      "en": "guidebook",
+      "az": "bələdçi kitabı",
+      "ipa": "/ˈɡaɪdbʊk/",
+      "phoneticHintAz": "«QAYD-buk» — şəhər haqqında məlumat kitabçası",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "read a guidebook",
+      "collocationAz": "məlumat kitabçası oxumaq",
+      "exampleEn": "This pocket guidebook lists hidden cafes and walking trails.",
+      "exampleAz": "Bu cib bələdçi kitabı gizli kafeləri və gəzinti marşrutlarını göstərir.",
+      "clozeBlankEn": "guidebook",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_tour_guide",
+      "en": "tour guide",
+      "az": "tur bələdçisi",
+      "ipa": "/tʊə ɡaɪd/",
+      "phoneticHintAz": "«TUR qayd» — turistlərə məkanları tanıdan şəxs",
+      "partOfSpeech": "noun",
+      "icon": "compass",
+      "collocationEn": "hire a tour guide",
+      "collocationAz": "bələdçi tutmaq",
+      "exampleEn": "Our cheerful tour guide shared fascinating stories of Gobustan.",
+      "exampleAz": "Şən tur bələdçimiz Qobustan haqqında maraqlı hekayələr danışdı.",
+      "clozeBlankEn": "tour guide",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_excursion",
+      "en": "excursion",
+      "az": "ekskursiya",
+      "ipa": "/ɪkˈskɜːʃən/",
+      "phoneticHintAz": "«ik-SKÖR-şın» — qısa təşkil olunmuş gəzinti",
+      "partOfSpeech": "noun",
+      "icon": "bus",
+      "collocationEn": "a day excursion",
+      "collocationAz": "birgünlük gəzinti",
+      "exampleEn": "We booked a full-day excursion to Lahij village.",
+      "exampleAz": "Lahıc kəndinə tamgünlük ekskursiya sifariş etdik.",
+      "clozeBlankEn": "excursion",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_sightseeing",
+      "en": "sightseeing",
+      "az": "görməli yerləri gəzmək",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "phoneticHintAz": "«SAYT-sii-in» — şəhərin məşhur məkanlarını ziyarət",
+      "partOfSpeech": "noun",
+      "icon": "camera",
+      "collocationEn": "go sightseeing",
+      "collocationAz": "şəhəri gəzmək",
+      "exampleEn": "Wear comfortable shoes for a full day of sightseeing.",
+      "exampleAz": "Bütün gün görməli yerləri gəzmək üçün rahat ayaqqabı geyin.",
+      "clozeBlankEn": "sightseeing",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_landmark",
+      "en": "landmark",
+      "az": "görməli abidə",
+      "ipa": "/ˈlændmɑːk/",
+      "phoneticHintAz": "«LƏND-maak» — şəhərin rəmzinə çevrilmiş tikili",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "an iconic landmark",
+      "collocationAz": "məşhur rəmz",
+      "exampleEn": "The Maiden Tower is Baku's most recognizable landmark.",
+      "exampleAz": "Qız Qalası Bakının ən tanınmış görməli abidəsidir.",
+      "clozeBlankEn": "landmark",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_cathedral",
+      "en": "cathedral",
+      "az": "katedral",
+      "ipa": "/kəˈθiːdrəl/",
+      "phoneticHintAz": "«kı-Sİİ-drıl» — böyük tarixi kilsə; ortada dişarası «th»",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "a gothic cathedral",
+      "collocationAz": "qotik məbəd",
+      "exampleEn": "Sunlight poured through the stained glass of the cathedral.",
+      "exampleAz": "Günəş işığı katedralın rəngli şüşələrindən içəri süzülürdü.",
+      "clozeBlankEn": "cathedral",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_palace",
+      "en": "palace",
+      "az": "saray",
+      "ipa": "/ˈpælɪs/",
+      "phoneticHintAz": "«PƏL-is» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "a royal palace",
+      "collocationAz": "şah sarayı",
+      "exampleEn": "Visitors admire the stone carvings at Shirvanshahs' palace.",
+      "exampleAz": "Ziyarətçilər Şirvanşahlar sarayındakı daş oymalarına heyran qalırlar.",
+      "clozeBlankEn": "palace",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_ruins",
+      "en": "ruins",
+      "az": "xarabalıqlar",
+      "ipa": "/ˈruːɪnz/",
+      "phoneticHintAz": "«RUU-inz» — qədim tikililərin qalıqları",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "ancient ruins",
+      "collocationAz": "qədim qalıqlar",
+      "exampleEn": "Archaeologists carefully study the ancient stone ruins.",
+      "exampleAz": "Arxeoloqlar qədim daş xarabalıqları diqqətlə öyrənirlər.",
+      "clozeBlankEn": "ruins",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_gallery",
+      "en": "gallery",
+      "az": "qalereya",
+      "ipa": "/ˈɡæləri/",
+      "phoneticHintAz": "«QƏL-ı-ri» — rəsm və sənət sərgisi məkanı",
+      "partOfSpeech": "noun",
+      "icon": "camera",
+      "collocationEn": "an art gallery",
+      "collocationAz": "incəsənət məkanı",
+      "exampleEn": "Entry to the modern art gallery is free on Sundays.",
+      "exampleAz": "Müasir incəsənət qalereyasına giriş bazar günləri pulsuzdur.",
+      "clozeBlankEn": "gallery",
+      "register": "neutral",
+      "ieltsTopics": [
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_festival",
+      "en": "festival",
+      "az": "festival",
+      "ipa": "/ˈfestɪvl/",
+      "phoneticHintAz": "«FES-ti-vıl» — musiqi, film və ya ənənə bayramı",
+      "partOfSpeech": "noun",
+      "icon": "sparkles",
+      "collocationEn": "a music festival",
+      "collocationAz": "musiqi bayramı",
+      "exampleEn": "The autumn pomegranate festival draws thousands of guests.",
+      "exampleAz": "Payız nar festivalı minlərlə qonağı cəlb edir.",
+      "clozeBlankEn": "festival",
+      "register": "neutral",
+      "ieltsTopics": [
+        "culture",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_parade",
+      "en": "parade",
+      "az": "parad",
+      "ipa": "/pəˈreɪd/",
+      "phoneticHintAz": "«pı-REYD» — bayram yürüşü",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "watch a parade",
+      "collocationAz": "yürüşü izləmək",
+      "exampleEn": "Families lined the boulevard to watch the festive parade.",
+      "exampleAz": "Ailələr bayram paradını izləmək üçün bulvara düzüldülər.",
+      "clozeBlankEn": "parade",
+      "register": "neutral",
+      "ieltsTopics": [
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_craft",
+      "en": "craft",
+      "az": "sənətkarlıq",
+      "ipa": "/krɑːft/",
+      "phoneticHintAz": "«KRAAFT» — ənənəvi əl sənəti",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "traditional craft",
+      "collocationAz": "ənənəvi əl işi",
+      "exampleEn": "Copper engraving is a centuries-old craft in Lahij.",
+      "exampleAz": "Misgərlik Lahıcda əsrlər boyu yaşayan sənətkarlıqdır.",
+      "clozeBlankEn": "craft",
+      "register": "neutral",
+      "ieltsTopics": [
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_folklore",
+      "en": "folklore",
+      "az": "folklor",
+      "ipa": "/ˈfəʊklɔː/",
+      "phoneticHintAz": "«FOUK-lor» — xalq dastanları, nağıllar və adətlər",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "rich folklore",
+      "collocationAz": "zəngin xalq irsi",
+      "exampleEn": "Mugham music and ashug poetry enrich Azerbaijani folklore.",
+      "exampleAz": "Muğam musiqisi və aşıq poeziyası Azərbaycan folklorunu zənginləşdirir.",
+      "clozeBlankEn": "folklore",
+      "register": "academic",
+      "ieltsTopics": [
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_hospitality",
+      "en": "hospitality",
+      "az": "qonaqpərvərlik",
+      "ipa": "/ˌhɒspɪˈtæləti/",
+      "phoneticHintAz": "«hos-pi-TƏL-ı-ti» — vurğu açıq «ə» hecasındadır",
+      "partOfSpeech": "noun",
+      "icon": "tea",
+      "collocationEn": "warm hospitality",
+      "collocationAz": "səmimi qarşılama",
+      "exampleEn": "Travelers always remember the warm hospitality of local families.",
+      "exampleAz": "Səyahətçilər yerli ailələrin səmimi qonaqpərvərliyini həmişə xatırlayırlar.",
+      "clozeBlankEn": "hospitality",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_etiquette",
+      "en": "etiquette",
+      "az": "etiket qaydaları",
+      "ipa": "/ˈetɪket/",
+      "phoneticHintAz": "«ET-i-ket» — mədəni davranış normaları",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "dining etiquette",
+      "collocationAz": "süfrə ədəbi",
+      "exampleEn": "Learning basic greeting etiquette shows respect abroad.",
+      "exampleAz": "Əsas salamlaşma etiketini öyrənmək xaricdə hörmət göstəricisidir.",
+      "clozeBlankEn": "etiquette",
+      "register": "formal",
+      "ieltsTopics": [
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_cuisine",
+      "en": "cuisine",
+      "az": "milli mətbəx",
+      "ipa": "/kwɪˈziːn/",
+      "phoneticHintAz": "«kwi-ZİİN» — vurğu ikinci uzun hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "utensils",
+      "collocationEn": "local cuisine",
+      "collocationAz": "yerli yemək mədəniyyəti",
+      "exampleEn": "Tasting regional cuisine is half the joy of traveling.",
+      "exampleAz": "Bölgənin milli mətbəxini dadmaq səyahətin yarısı qədər zövq verir.",
+      "clozeBlankEn": "cuisine",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_specialty",
+      "en": "specialty",
+      "az": "xüsusi təam",
+      "acceptedEn": [
+        "speciality"
+      ],
+      "ipa": "/ˈspeʃəlti/",
+      "phoneticHintAz": "«SPEŞ-ıl-ti» — bir məkanın ən məşhur məhsulu",
+      "partOfSpeech": "noun",
+      "icon": "star",
+      "collocationEn": "a regional specialty",
+      "collocationAz": "yerli özəl məhsul",
+      "exampleEn": "Sheki halva is a beloved regional specialty.",
+      "exampleAz": "Şəki halvası sevilən yerli xüsusi təamdır.",
+      "clozeBlankEn": "specialty",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_hostel",
+      "en": "hostel",
+      "az": "hostel",
+      "ipa": "/ˈhɒstl/",
+      "phoneticHintAz": "«HOS-tıl» — sərfəli gənclər qonaq evi",
+      "partOfSpeech": "noun",
+      "icon": "bed",
+      "collocationEn": "stay at a hostel",
+      "collocationAz": "sərfəli yataqxanada qalmaq",
+      "exampleEn": "Solo travelers often pick a clean hostel to meet people.",
+      "exampleAz": "Tək səyahətçilər insanlarla tanış olmaq üçün tez-tez təmiz hostel seçirlər.",
+      "clozeBlankEn": "hostel",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_resort",
+      "en": "resort",
+      "az": "kurort",
+      "ipa": "/rɪˈzɔːt/",
+      "phoneticHintAz": "«ri-ZORT» — istirahət mərkəzi",
+      "partOfSpeech": "noun",
+      "icon": "sun",
+      "collocationEn": "a mountain resort",
+      "collocationAz": "dağ istirahət mərkəzi",
+      "exampleEn": "Families visit the seaside resort every July.",
+      "exampleAz": "Ailələr hər iyul dənizkənarı kurorta gedirlər.",
+      "clozeBlankEn": "resort",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_guesthouse",
+      "en": "guesthouse",
+      "az": "qonaq evi",
+      "acceptedEn": [
+        "guest house"
+      ],
+      "ipa": "/ˈɡesthaʊs/",
+      "phoneticHintAz": "«QEST-haus» — kiçik ailə tipli mehmanxana",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "a cozy guesthouse",
+      "collocationAz": "səmimi kiçik otel",
+      "exampleEn": "We stayed in a stone guesthouse with fresh village breakfast.",
+      "exampleAz": "Təzə kənd səhər yeməyi olan daş qonaq evində qaldıq.",
+      "clozeBlankEn": "guesthouse",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_reception",
+      "en": "reception",
+      "az": "qəbul masası",
+      "ipa": "/rɪˈsepʃən/",
+      "phoneticHintAz": "«ri-SEP-şın» — otelin giriş qeydiyyat bölümü",
+      "partOfSpeech": "noun",
+      "icon": "door",
+      "collocationEn": "ask at reception",
+      "collocationAz": "qeydiyyatdan soruşmaq",
+      "exampleEn": "Leave your room key at reception when heading out.",
+      "exampleAz": "Çölə çıxanda otaq açarını qəbul masasında qoy.",
+      "clozeBlankEn": "reception",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_concierge",
+      "en": "concierge",
+      "az": "konsyerj",
+      "ipa": "/ˌkɒnsiˈeəʒ/",
+      "phoneticHintAz": "«kon-si-EYJ» — oteldə qonaqlara kömək edən işçi",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "ask the concierge",
+      "collocationAz": "otel köməkçisinə müraciət etmək",
+      "exampleEn": "The hotel concierge booked us great theater seats.",
+      "exampleAz": "Otel konsyerji bizim üçün əla teatr yerləri sifariş etdi.",
+      "clozeBlankEn": "concierge",
+      "register": "formal",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_checkout",
+      "en": "checkout",
+      "az": "oteldən çıxış",
+      "acceptedEn": [
+        "check-out"
+      ],
+      "ipa": "/ˈtʃekaʊt/",
+      "phoneticHintAz": "«ÇEK-aut» — otağı təhvil vermə vaxtı",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "late checkout",
+      "collocationAz": "gec təhvil",
+      "exampleEn": "Standard hotel checkout is usually at twelve noon.",
+      "exampleAz": "Standart oteldən çıxış adətən günorta saat on ikidədir.",
+      "clozeBlankEn": "checkout",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_deposit",
+      "en": "deposit",
+      "az": "depozit",
+      "ipa": "/dɪˈpɒzɪt/",
+      "phoneticHintAz": "«di-POZ-it» — əvvəlcədən qoyulan zəmanət məbləği",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "a refundable deposit",
+      "collocationAz": "qaytarılan ödəniş",
+      "exampleEn": "The car rental agency returned our security deposit immediately.",
+      "exampleAz": "Avtomobil icarəsi şirkəti təhlükəsizlik depozitimizi dərhal qaytardı.",
+      "clozeBlankEn": "deposit",
+      "register": "formal",
+      "ieltsTopics": [
+        "travel",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_trv_tip",
+      "en": "tip",
+      "az": "bəxşiş",
+      "ipa": "/tɪp/",
+      "phoneticHintAz": "«TİP» — xidmətə görə əlavə ödənilən kiçik məbləğ",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "leave a tip",
+      "collocationAz": "xidmət haqqı qoymaq",
+      "exampleEn": "We left a generous tip because the service was outstanding.",
+      "exampleAz": "Xidmət əla olduğu üçün səxavətli bəxşiş qoyduq.",
+      "clozeBlankEn": "tip",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_backpacker",
+      "en": "backpacker",
+      "az": "sırt çantalı səyahətçi",
+      "ipa": "/ˈbækpækə/",
+      "phoneticHintAz": "«BƏK-pək-ır» — qənaətcil müstəqil turist",
+      "partOfSpeech": "noun",
+      "icon": "bag",
+      "collocationEn": "a solo backpacker",
+      "collocationAz": "tək gəzən turist",
+      "exampleEn": "Each budget backpacker compares train passes carefully.",
+      "exampleAz": "Hər qənaətcil səyahətçi qatar biletlərini diqqətlə müqayisə edir.",
+      "clozeBlankEn": "backpacker",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_dialect",
+      "en": "dialect",
+      "az": "dialekt",
+      "ipa": "/ˈdaɪəlekt/",
+      "phoneticHintAz": "«DAY-ı-lekt» — dilin bölgəyə məxsus danışığı",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "a regional dialect",
+      "collocationAz": "yerli şivə",
+      "exampleEn": "Every mountain region preserves its own colorful dialect.",
+      "exampleAz": "Hər dağ bölgəsi özünəməxsus rəngarəng dialektini qoruyur.",
+      "clozeBlankEn": "dialect",
+      "register": "academic",
+      "ieltsTopics": [
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_multicultural",
+      "en": "multicultural",
+      "az": "çoxmədəniyyətli",
+      "ipa": "/ˌmʌltiˈkʌltʃərəl/",
+      "phoneticHintAz": "«mal-ti-KAL-çı-rıl» — müxtəlif xalqların birgə yaşadığı",
+      "partOfSpeech": "adjective",
+      "icon": "globe",
+      "collocationEn": "a multicultural city",
+      "collocationAz": "müxtəlif mədəniyyətli şəhər",
+      "exampleEn": "London is famous for its vibrant multicultural neighborhoods.",
+      "exampleAz": "London canlı çoxmədəniyyətli məhəllələri ilə məşhurdur.",
+      "clozeBlankEn": "multicultural",
+      "register": "academic",
+      "ieltsTopics": [
+        "culture",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_trv_domestic",
+      "en": "domestic",
+      "az": "daxili (ölkəiçi)",
+      "ipa": "/dəˈmestɪk/",
+      "phoneticHintAz": "«dı-MES-tik» — xarici olmayan, ölkə daxilindəki",
+      "partOfSpeech": "adjective",
+      "icon": "plane",
+      "collocationEn": "a domestic flight",
+      "collocationAz": "ölkədaxili uçuş",
+      "exampleEn": "Last summer, domestic tourism grew rapidly across all regions.",
+      "exampleAz": "Ötən yay bütün bölgələrdə daxili turizm sürətlə artdı.",
+      "clozeBlankEn": "domestic",
+      "register": "formal",
+      "ieltsTopics": [
+        "travel",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_trv_scenic",
+      "en": "scenic",
+      "az": "mənzərəli",
+      "ipa": "/ˈsiːnɪk/",
+      "phoneticHintAz": "«Sİİ-nik» — gözəl görünüşlü yol və ya yer",
+      "partOfSpeech": "adjective",
+      "icon": "trees",
+      "collocationEn": "a scenic drive",
+      "collocationAz": "gözəl görüntülü yol",
+      "exampleEn": "We took the scenic coastal road instead of the tunnel.",
+      "exampleAz": "Tunel əvəzinə mənzərəli sahil yolunu seçdik.",
+      "clozeBlankEn": "scenic",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_remote",
+      "en": "remote",
+      "az": "ucqar",
+      "ipa": "/rɪˈməʊt/",
+      "phoneticHintAz": "«ri-MOUT» — mərkəzdən çox uzaq məkan",
+      "partOfSpeech": "adjective",
+      "icon": "compass",
+      "collocationEn": "a remote village",
+      "collocationAz": "uzaq kənd",
+      "exampleEn": "Khinalug is a breathtaking remote village high in the mountains.",
+      "exampleAz": "Xınalıq dağların yüksəkliyində yerləşən heyrətamiz ucqar kənddir.",
+      "clozeBlankEn": "remote",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "geography"
+      ]
+    },
+    {
+      "id": "vlex_trv_voucher",
+      "en": "voucher",
+      "az": "kupon",
+      "ipa": "/ˈvaʊtʃə/",
+      "phoneticHintAz": "«VAU-çır» — ödəniş və ya endirim kağızı",
+      "partOfSpeech": "noun",
+      "icon": "ticket",
+      "collocationEn": "a hotel voucher",
+      "collocationAz": "otel sənədi",
+      "exampleEn": "Present your printed voucher at the shuttle desk.",
+      "exampleAz": "Çap olunmuş kuponunu transfer masasında təqdim et.",
+      "clozeBlankEn": "voucher",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_shuttle",
+      "en": "shuttle",
+      "az": "transfer avtobusu",
+      "ipa": "/ˈʃʌtl/",
+      "phoneticHintAz": "«ŞAT-ıl» — iki nöqtə arası daimi nəqliyyat",
+      "partOfSpeech": "noun",
+      "icon": "bus",
+      "collocationEn": "airport shuttle",
+      "collocationAz": "hava limanı avtobusu",
+      "exampleEn": "The airport shuttle runs every thirty minutes all day.",
+      "exampleAz": "Hava limanı transfer avtobusu bütün gün hər otuz dəqiqədən bir işləyir.",
+      "clozeBlankEn": "shuttle",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_carnival",
+      "en": "carnival",
+      "az": "karnaval",
+      "ipa": "/ˈkɑːnɪvl/",
+      "phoneticHintAz": "«KAA-ni-vıl» — musiqili və kostyumlu küçə şənliyi",
+      "partOfSpeech": "noun",
+      "icon": "sparkles",
+      "collocationEn": "a street carnival",
+      "collocationAz": "küçə şənliyi",
+      "exampleEn": "Colorful masks and live drums filled the spring carnival.",
+      "exampleAz": "Rəngarəng maskalar və canlı nağaralar yaz karnavalını canlandırdı.",
+      "clozeBlankEn": "carnival",
+      "register": "neutral",
+      "ieltsTopics": [
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_pilgrimage",
+      "en": "pilgrimage",
+      "az": "ziyarət səfəri",
+      "ipa": "/ˈpɪlɡrɪmɪdʒ/",
+      "phoneticHintAz": "«PİL-qri-mic» — müqəddəs və ya mənəvi məkana səyahət",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "make a pilgrimage",
+      "collocationAz": "mənəvi səfərə çıxmaq",
+      "exampleEn": "Thousands of travelers make an annual pilgrimage to historic shrines.",
+      "exampleAz": "Minlərlə səyahətçi hər il tarixi ziyarətgahlara səfər edir.",
+      "clozeBlankEn": "pilgrimage",
+      "register": "formal",
+      "ieltsTopics": [
+        "culture",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_trv_local",
+      "en": "local",
+      "az": "yerli",
+      "ipa": "/ˈləʊkl/",
+      "phoneticHintAz": "«LOU-kıl» — müəyyən əraziyə məxsus",
+      "partOfSpeech": "adjective",
+      "icon": "pin",
+      "collocationEn": "local traditions",
+      "collocationAz": "bölgə ənənələri",
+      "exampleEn": "Ask local shopkeepers for the best lunch spots.",
+      "exampleAz": "Ən yaxşı nahar yerləri üçün yerli dükan sahiblərindən soruş.",
+      "clozeBlankEn": "local",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_trv_luggage_tag",
+      "en": "luggage tag",
+      "az": "baqaj etiketi",
+      "ipa": "/ˈlʌɡɪdʒ tæɡ/",
+      "phoneticHintAz": "«LAQ-ic təq» — çamadanın üzərindəki ad-ünvan kartı",
+      "partOfSpeech": "noun",
+      "icon": "luggage",
+      "collocationEn": "attach a luggage tag",
+      "collocationAz": "ünvan kartı bağlamaq",
+      "exampleEn": "Write your phone number clearly on your luggage tag.",
+      "exampleAz": "Telefon nömrəni baqaj etiketinin üstünə aydın yaz.",
+      "clozeBlankEn": "luggage tag",
+      "register": "neutral",
+      "ieltsTopics": [
+        "travel"
+      ]
+    }
+  ]
+}

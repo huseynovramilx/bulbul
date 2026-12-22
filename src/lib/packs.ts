@@ -8,6 +8,7 @@ import {
   VocabPackSchema,
 } from "./packSchema";
 import type {
+  CefrLevel,
   Exercise,
   FillBlankExercise,
   MatchPairsExercise,
@@ -43,10 +44,86 @@ export function getPackMetaById(packId: string): VocabPackMeta | undefined {
   return PACK_META_MAP[packId];
 }
 
+const CEFR_RANK: Record<CefrLevel, number> = {
+  A1: 0,
+  A2: 1,
+  B1: 2,
+  B2: 3,
+  C1: 4,
+  C2: 5,
+};
+
+/**
+ * Selects thematic packs best matched to the learner's current CEFR tier
+ * (closest CEFR distance first, preserving catalog order on ties).
+ */
+export function getRecommendedPacksForCefr(
+  cefrLevel: CefrLevel,
+  limit = 3
+): VocabPackMeta[] {
+  const targetRank = CEFR_RANK[cefrLevel];
+  return [...VOCAB_PACK_CATALOG]
+    .sort((a, b) => {
+      const distA = Math.abs(CEFR_RANK[a.cefrLevel] - targetRank);
+      const distB = Math.abs(CEFR_RANK[b.cefrLevel] - targetRank);
+      if (distA !== distB) return distA - distB;
+      return CEFR_RANK[a.cefrLevel] - CEFR_RANK[b.cefrLevel];
+    })
+    .slice(0, limit);
+}
+
+export interface PackCatalogProgress {
+  totalPackWords: number;
+  learnedPackWords: number;
+  strongPackWords: number;
+  weakPackWordIds: string[];
+}
+
+export function computePackCatalogProgress(
+  srs: Record<string, LexemeSrsState>,
+  now: Date = new Date()
+): PackCatalogProgress {
+  let learnedPackWords = 0;
+  let strongPackWords = 0;
+  const weakPackWordIds: string[] = [];
+
+  for (const pack of VOCAB_PACK_CATALOG) {
+    for (const id of pack.wordIds) {
+      const tier = getLexemeMasteryTier(srs[id], now);
+      if (tier === "strong") {
+        strongPackWords += 1;
+        learnedPackWords += 1;
+      } else if (tier === "learning") {
+        learnedPackWords += 1;
+      } else if (tier === "weak") {
+        weakPackWordIds.push(id);
+      }
+    }
+  }
+
+  return {
+    totalPackWords: TOTAL_PACK_WORDS,
+    learnedPackWords,
+    strongPackWords,
+    weakPackWordIds,
+  };
+}
+
 // Static dynamic-import map so Next.js static export and Capacitor Android stay 100% offline-safe.
 const PACK_LOADERS: Record<string, () => Promise<{ default: unknown }>> = {
   "a2-home-everyday": () => import("@content/packs/a2-home-everyday.json"),
+  "a2-food-cooking": () => import("@content/packs/a2-food-cooking.json"),
+  "a2-city-transport": () => import("@content/packs/a2-city-transport.json"),
+  "a2-health-body": () => import("@content/packs/a2-health-body.json"),
+  "a2-clothes-shopping": () =>
+    import("@content/packs/a2-clothes-shopping.json"),
+  "a2-nature-hobbies": () => import("@content/packs/a2-nature-hobbies.json"),
   "b1-phrasal-verbs": () => import("@content/packs/b1-phrasal-verbs.json"),
+  "b1-work-career": () => import("@content/packs/b1-work-career.json"),
+  "b1-education-study": () => import("@content/packs/b1-education-study.json"),
+  "b1-travel-culture": () => import("@content/packs/b1-travel-culture.json"),
+  "b1-tech-digital": () => import("@content/packs/b1-tech-digital.json"),
+  "b1-feelings-people": () => import("@content/packs/b1-feelings-people.json"),
   "b2-ielts-environment": () =>
     import("@content/packs/b2-ielts-environment.json"),
 };

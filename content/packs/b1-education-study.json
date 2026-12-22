@@ -1,0 +1,938 @@
+{
+  "id": "b1-education-study",
+  "cefrLevel": "B1",
+  "titleAz": "Təhsil, Universitet və İmtahanlar",
+  "titleEn": "Education, University & Exams",
+  "descriptionAz": "Universitet həyatı, tədqiqat, imtahan hazırlığı və akademik bacarıqlar üzrə 50 B1 sözü.",
+  "theme": "lapis",
+  "icon": "graduation",
+  "ieltsBandHintAz": "Akademik B1 • IELTS 5.0 → 6.5",
+  "words": [
+    {
+      "id": "vlex_edu_syllabus",
+      "en": "syllabus",
+      "az": "tədris proqramı",
+      "ipa": "/ˈsɪləbəs/",
+      "phoneticHintAz": "«SİL-ı-bıs» — fənnin mövzu və qiymətləndirmə planı",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "course syllabus",
+      "collocationAz": "fənn planı",
+      "exampleEn": "Read the course syllabus carefully during the first week.",
+      "exampleAz": "İlk həftə ərzində fənnin tədris proqramını diqqətlə oxu.",
+      "clozeBlankEn": "syllabus",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_curriculum",
+      "en": "curriculum",
+      "az": "kurikulum",
+      "ipa": "/kəˈrɪkjələm/",
+      "phoneticHintAz": "«kı-RİK-yu-lım» — məktəb və ya universitetin ümumi proqramı",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "national curriculum",
+      "collocationAz": "milli təhsil sistemi",
+      "exampleEn": "Coding is now part of the modern school curriculum.",
+      "exampleAz": "Proqramlaşdırma artıq müasir məktəb kurikulumunun hissəsidir.",
+      "clozeBlankEn": "curriculum",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_lecture",
+      "en": "lecture",
+      "az": "mühazirə",
+      "ipa": "/ˈlektʃə/",
+      "phoneticHintAz": "«LEK-çır» — auditoriyada akademik dərs",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "attend a lecture",
+      "collocationAz": "dərsdə iştirak etmək",
+      "exampleEn": "Professor Aliyev gave a fascinating lecture on history.",
+      "exampleAz": "Professor Əliyev tarix üzrə maraqlı mühazirə oxudu.",
+      "clozeBlankEn": "lecture",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_lecturer",
+      "en": "lecturer",
+      "az": "mühazirəçi",
+      "ipa": "/ˈlektʃərə/",
+      "phoneticHintAz": "«LEK-çır-ır» — universitetdə dərs deyən müəllim",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "a university lecturer",
+      "collocationAz": "ali məktəb müəllimi",
+      "exampleEn": "Our economics lecturer encourages open questions in class.",
+      "exampleAz": "İqtisadiyyat mühazirəçimiz dərsdə açıq sualları təşviq edir.",
+      "clozeBlankEn": "lecturer",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_professor",
+      "en": "professor",
+      "az": "professor",
+      "ipa": "/prəˈfesə/",
+      "phoneticHintAz": "«prı-FES-ır» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "ask the professor",
+      "collocationAz": "alimdən soruşmaq",
+      "exampleEn": "The physics professor published three papers this year.",
+      "exampleAz": "Fizika professoru bu il üç elmi məqalə dərc etdi.",
+      "clozeBlankEn": "professor",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_tutor",
+      "en": "tutor",
+      "az": "repetitor",
+      "ipa": "/ˈtjuːtə/",
+      "phoneticHintAz": "«TYUU-tır» — fərdi dərs keçən müəllim",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "a private tutor",
+      "collocationAz": "fərdi müəllim",
+      "exampleEn": "Working with a speaking tutor boosted her IELTS confidence.",
+      "exampleAz": "Danışıq repetitoru ilə çalışmaq onun IELTS inamını artırdı.",
+      "clozeBlankEn": "tutor",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_undergraduate",
+      "en": "undergraduate",
+      "az": "bakalavr tələbəsi",
+      "ipa": "/ˌʌndəˈɡrædʒuət/",
+      "phoneticHintAz": "«an-dır-QRƏC-u-ıt» — ilk ali təhsil pilləsi",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "an undergraduate degree",
+      "collocationAz": "bakalavr dərəcəsi",
+      "exampleEn": "Every undergraduate completes a final project in year four.",
+      "exampleAz": "Hər bakalavr tələbəsi dördüncü kursda yekun layihə hazırlayır.",
+      "clozeBlankEn": "undergraduate",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_graduate",
+      "en": "graduate",
+      "az": "məzun",
+      "ipa": "/ˈɡrædʒuət/",
+      "phoneticHintAz": "«QRƏC-u-ıt» — fel kimi «QRƏC-u-eyt» oxunur",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "a university graduate",
+      "collocationAz": "universiteti bitirmiş şəxs",
+      "exampleEn": "Every engineering graduate attended the June ceremony.",
+      "exampleAz": "Hər mühəndislik məzunu iyun mərasimində iştirak etdi.",
+      "clozeBlankEn": "graduate",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_edu_postgraduate",
+      "en": "postgraduate",
+      "az": "magistrant",
+      "ipa": "/ˌpəʊstˈɡrædʒuət/",
+      "phoneticHintAz": "«poust-QRƏC-u-ıt» — bakalavrdan sonrakı təhsil pilləsi",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "postgraduate study",
+      "collocationAz": "magistratura təhsili",
+      "exampleEn": "She applied for a postgraduate program in data science.",
+      "exampleAz": "O, data elmi üzrə magistratura proqramına müraciət etdi.",
+      "clozeBlankEn": "postgraduate",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_scholarship",
+      "en": "scholarship",
+      "az": "təqaüd (təhsil)",
+      "ipa": "/ˈskɒləʃɪp/",
+      "phoneticHintAz": "«SKOL-ır-şip» — təhsil xərclərini qarşılayan dəstək",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "win a scholarship",
+      "collocationAz": "qrant qazanmaq",
+      "exampleEn": "Strong exam scores helped him win a full scholarship.",
+      "exampleAz": "Yüksək imtahan balları ona tam təhsil təqaüdü qazandırdı.",
+      "clozeBlankEn": "scholarship",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_tuition",
+      "en": "tuition",
+      "az": "təhsil haqqı",
+      "ipa": "/tjuˈɪʃən/",
+      "phoneticHintAz": "«tyu-İŞ-ın» — universitet ödənişi",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "tuition fees",
+      "collocationAz": "illik təhsil ödənişi",
+      "exampleEn": "Many students work part-time to help cover tuition.",
+      "exampleAz": "Bir çox tələbə təhsil haqqını qarşılamağa kömək üçün yarımştat işləyir.",
+      "clozeBlankEn": "tuition",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_edu_campus",
+      "en": "campus",
+      "az": "kampus",
+      "ipa": "/ˈkæmpəs/",
+      "phoneticHintAz": "«KƏM-pıs» — universitet şəhərciyi",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "live on campus",
+      "collocationAz": "şəhərcikdə yaşamaq",
+      "exampleEn": "The green campus includes two libraries and a sports hall.",
+      "exampleAz": "Yaşıl kampusa iki kitabxana və idman zalı daxildir.",
+      "clozeBlankEn": "campus",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_dormitory",
+      "en": "dormitory",
+      "az": "tələbə yataqxanası",
+      "acceptedEn": [
+        "dorm"
+      ],
+      "ipa": "/ˈdɔːmətri/",
+      "phoneticHintAz": "«DOR-mı-tri» — qısaca «dorm» da deyilir",
+      "partOfSpeech": "noun",
+      "icon": "bed",
+      "collocationEn": "stay in a dormitory",
+      "collocationAz": "yataqxanada qalmaq",
+      "exampleEn": "Living in a dormitory helped her make lifelong friends.",
+      "exampleAz": "Tələbə yataqxanasında yaşamaq ona ömürlük dostlar qazandırdı.",
+      "clozeBlankEn": "dormitory",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_faculty",
+      "en": "faculty",
+      "az": "fakültə",
+      "ipa": "/ˈfæklti/",
+      "phoneticHintAz": "«FƏK-ıl-ti» — universitetin müəyyən elm bölməsi",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "the law faculty",
+      "collocationAz": "hüquq bölməsi",
+      "exampleEn": "He teaches literature in the humanities faculty.",
+      "exampleAz": "O, humanitar elmlər fakültəsində ədəbiyyatdan dərs deyir.",
+      "clozeBlankEn": "faculty",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_major",
+      "en": "major",
+      "az": "əsas ixtisas",
+      "ipa": "/ˈmeɪdʒə/",
+      "phoneticHintAz": "«MEY-cır» — universitetdə seçilən əsas sahə",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "choose a major",
+      "collocationAz": "ixtisas seçmək",
+      "exampleEn": "Her university major is environmental engineering.",
+      "exampleAz": "Onun universitetdə əsas ixtisası ekologiya mühəndisliyidir.",
+      "clozeBlankEn": "major",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_thesis",
+      "en": "thesis",
+      "az": "diplom işi",
+      "ipa": "/ˈθiːsɪs/",
+      "phoneticHintAz": "«Sİİ-sis» — başlanğıcda dişarası «th» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "defend a thesis",
+      "collocationAz": "elmi işi müdafiə etmək",
+      "exampleEn": "He spent six months researching his master's thesis.",
+      "exampleAz": "O, magistr diplom işini araşdırmaq üçün altı ay sərf etdi.",
+      "clozeBlankEn": "thesis",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_assignment",
+      "en": "assignment",
+      "az": "tapşırıq",
+      "ipa": "/əˈsaɪnmənt/",
+      "phoneticHintAz": "«ı-SAYN-mınt» — «g» yazılır, lakin oxunmur",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "hand in an assignment",
+      "collocationAz": "işi təhvil vermək",
+      "exampleEn": "Submit your written assignment online before midnight.",
+      "exampleAz": "Yazılı tapşırığını gecəyarısından əvvəl onlayn təhvil ver.",
+      "clozeBlankEn": "assignment",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_quiz",
+      "en": "quiz",
+      "az": "qısa test",
+      "ipa": "/kwɪz/",
+      "phoneticHintAz": "«KWİZ» — kiçik yoxlama sualları",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "a weekly quiz",
+      "collocationAz": "həftəlik yoxlama",
+      "exampleEn": "A quick Friday quiz helps us review new vocabulary.",
+      "exampleAz": "Cümə günkü qısa test yeni lüğəti təkrarlamağımıza kömək edir.",
+      "clozeBlankEn": "quiz",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_midterm",
+      "en": "midterm",
+      "az": "aralıq imtahanı",
+      "ipa": "/ˈmɪdtɜːm/",
+      "phoneticHintAz": "«MİD-törm» — semestrin ortasındakı yoxlama",
+      "partOfSpeech": "noun",
+      "icon": "calendar",
+      "collocationEn": "study for a midterm",
+      "collocationAz": "imtahanına hazırlaşmaq",
+      "exampleEn": "The chemistry midterm covers chapters one through five.",
+      "exampleAz": "Kimya aralıq imtahanı birdən beşə qədər fəsilləri əhatə edir.",
+      "clozeBlankEn": "midterm",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_grade",
+      "en": "grade",
+      "az": "qiymət (bal)",
+      "ipa": "/ɡreɪd/",
+      "phoneticHintAz": "«QREYD» — dərs və ya imtahan nəticəsi",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "a high grade",
+      "collocationAz": "yüksək nəticə",
+      "exampleEn": "Careful revision helped her earn the highest grade in class.",
+      "exampleAz": "Diqqətli təkrar ona sinifdə ən yüksək qiyməti qazandırdı.",
+      "clozeBlankEn": "grade",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_transcript",
+      "en": "transcript",
+      "az": "qiymət cədvəli",
+      "ipa": "/ˈtrænskrɪpt/",
+      "phoneticHintAz": "«TRƏN-skript» — rəsmi fənn və bal siyahısı",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "an official transcript",
+      "collocationAz": "rəsmi sənəd",
+      "exampleEn": "Universities abroad require an official academic transcript.",
+      "exampleAz": "Xaricdəki universitetlər rəsmi akademik qiymət cədvəli tələb edirlər.",
+      "clozeBlankEn": "transcript",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_diploma",
+      "en": "diploma",
+      "az": "diplom",
+      "ipa": "/dɪˈpləʊmə/",
+      "phoneticHintAz": "«di-PLOU-mı» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "earn a diploma",
+      "collocationAz": "sənəd almaq",
+      "exampleEn": "She framed her architecture diploma on the office wall.",
+      "exampleAz": "O, memarlıq diplomunu ofis divarına çərçivədə asdı.",
+      "clozeBlankEn": "diploma",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_enroll",
+      "en": "enroll",
+      "az": "qeydiyyatdan keçmək",
+      "acceptedEn": [
+        "enrol"
+      ],
+      "ipa": "/ɪnˈrəʊl/",
+      "phoneticHintAz": "«in-ROUL» — Britaniyada «enrol» da yazılır",
+      "partOfSpeech": "verb",
+      "icon": "check",
+      "collocationEn": "enroll in a course",
+      "collocationAz": "kursa yazılmaq",
+      "exampleEn": "Over three hundred learners decided to enroll this autumn.",
+      "exampleAz": "Bu payız üç yüzdən çox öyrənci qeydiyyatdan keçməyə qərar verdi.",
+      "clozeBlankEn": "enroll",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_attend",
+      "en": "attend",
+      "az": "iştirak etmək (dərsdə)",
+      "ipa": "/əˈtend/",
+      "phoneticHintAz": "«ı-TEND» — vurğu ikinci hecadadır",
+      "partOfSpeech": "verb",
+      "icon": "users",
+      "collocationEn": "attend classes",
+      "collocationAz": "dərslərə qatılmaq",
+      "exampleEn": "Students who attend regularly score higher on final exams.",
+      "exampleAz": "Dərslərdə müntəzəm iştirak edən tələbələr yekun imtahanda daha yüksək bal yığırlar.",
+      "clozeBlankEn": "attend",
+      "register": "formal",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_revise",
+      "en": "revise",
+      "az": "təkrarlamaq",
+      "ipa": "/rɪˈvaɪz/",
+      "phoneticHintAz": "«ri-VAYZ» — imtahandan əvvəl mövzuları gözdən keçirmək",
+      "partOfSpeech": "verb",
+      "icon": "repeat",
+      "collocationEn": "revise for exams",
+      "collocationAz": "imtahanlara hazırlaşmaq",
+      "exampleEn": "Start to revise two weeks before the exam, not one night prior.",
+      "exampleAz": "İmtahandan bir gecə əvvəl yox, iki həftə əvvəl təkrarlamağa başla.",
+      "clozeBlankEn": "revise",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_memorize",
+      "en": "memorize",
+      "az": "əzbərləmək",
+      "acceptedEn": [
+        "memorise"
+      ],
+      "ipa": "/ˈmeməraɪz/",
+      "phoneticHintAz": "«MEM-ı-rayz» — Britaniyada «memorise» yazılır",
+      "partOfSpeech": "verb",
+      "icon": "lightbulb",
+      "collocationEn": "memorize phrases",
+      "collocationAz": "ifadələri yadda saxlamaq",
+      "exampleEn": "Context sentences help you memorize words faster than lists.",
+      "exampleAz": "Kontekst cümlələri sözləri siyahılardan daha tez yadda saxlamağa kömək edir.",
+      "clozeBlankEn": "memorize",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_summarize",
+      "en": "summarize",
+      "az": "xülasə etmək",
+      "acceptedEn": [
+        "summarise"
+      ],
+      "ipa": "/ˈsʌməraɪz/",
+      "phoneticHintAz": "«SAM-ı-rayz» — əsas fikirləri qısa toplamaq",
+      "partOfSpeech": "verb",
+      "icon": "pen",
+      "collocationEn": "summarize an article",
+      "collocationAz": "məqaləni qısaltmaq",
+      "exampleEn": "Try to summarize each paragraph in one clear sentence.",
+      "exampleAz": "Hər abzası bir aydın cümlə ilə xülasə etməyə çalış.",
+      "clozeBlankEn": "summarize",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_paraphrase",
+      "en": "paraphrase",
+      "az": "öz sözləri ilə ifadə etmək",
+      "ipa": "/ˈpærəfreɪz/",
+      "phoneticHintAz": "«PƏR-ı-freyz» — IELTS yazısı üçün əsas bacarıq",
+      "partOfSpeech": "verb",
+      "icon": "message",
+      "collocationEn": "paraphrase a question",
+      "collocationAz": "sualı başqa sözlə yazmaq",
+      "exampleEn": "In IELTS Writing, always paraphrase the prompt in your opening.",
+      "exampleAz": "IELTS Yazısında girişdə sualı həmişə öz sözlərinlə ifadə et.",
+      "clozeBlankEn": "paraphrase",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_cite",
+      "en": "cite",
+      "az": "istinad etmək",
+      "ipa": "/saɪt/",
+      "phoneticHintAz": "«SAYT» — «site» sözü ilə eyni oxunur",
+      "partOfSpeech": "verb",
+      "icon": "book",
+      "collocationEn": "cite a source",
+      "collocationAz": "mənbə göstərmək",
+      "exampleEn": "Academic essays must cite every study accurately.",
+      "exampleAz": "Akademik inşalar hər araşdırmaya dəqiq istinad etməlidir.",
+      "clozeBlankEn": "cite",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_plagiarism",
+      "en": "plagiarism",
+      "az": "plagiat",
+      "ipa": "/ˈpleɪdʒərɪzəm/",
+      "phoneticHintAz": "«PLEY-cı-ri-zım» — başqasının mətnini icazəsiz köçürmə",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "avoid plagiarism",
+      "collocationAz": "köçürmədən qaçmaq",
+      "exampleEn": "Proper quotation marks protect students against plagiarism.",
+      "exampleAz": "Düzgün dırnaq işarələri tələbələri plagiatdan qoruyur.",
+      "clozeBlankEn": "plagiarism",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_experiment",
+      "en": "experiment",
+      "az": "təcrübə (elmi)",
+      "ipa": "/ɪkˈsperɪmənt/",
+      "phoneticHintAz": "«ik-SPER-i-mınt» — laboratoriyada sınaq",
+      "partOfSpeech": "noun",
+      "icon": "lightbulb",
+      "collocationEn": "conduct an experiment",
+      "collocationAz": "sınaq aparmaq",
+      "exampleEn": "The biology class ran a simple seed experiment.",
+      "exampleAz": "Biologiya sinfi sadə toxum təcrübəsi apardı.",
+      "clozeBlankEn": "experiment",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_edu_laboratory",
+      "en": "laboratory",
+      "az": "laboratoriya",
+      "acceptedEn": [
+        "lab"
+      ],
+      "ipa": "/ləˈbɒrətri/",
+      "phoneticHintAz": "«lı-BOR-ı-tri» — qısaca «lab» da deyilir",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "a science laboratory",
+      "collocationAz": "elm otağı",
+      "exampleEn": "Safety goggles are mandatory inside the chemistry laboratory.",
+      "exampleAz": "Kimya laboratoriyasının içində qoruyucu eynək məcburidir.",
+      "clozeBlankEn": "laboratory",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_edu_hypothesis",
+      "en": "hypothesis",
+      "az": "fərziyyə",
+      "ipa": "/haɪˈpɒθəsɪs/",
+      "phoneticHintAz": "«hay-POS-ı-sis» — ortada dişarası «th» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "question",
+      "collocationEn": "test a hypothesis",
+      "collocationAz": "ehtimalı yoxlamaq",
+      "exampleEn": "Data from the survey confirmed the researcher's hypothesis.",
+      "exampleAz": "Sorğunun məlumatları tədqiqatçının fərziyyəsini təsdiqlədi.",
+      "clozeBlankEn": "hypothesis",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_edu_formula",
+      "en": "formula",
+      "az": "düstur",
+      "ipa": "/ˈfɔːmjələ/",
+      "phoneticHintAz": "«FOR-myu-lı» — riyazi və ya kimyəvi qayda",
+      "partOfSpeech": "noun",
+      "icon": "hash",
+      "collocationEn": "a math formula",
+      "collocationAz": "riyazi qayda",
+      "exampleEn": "Write each physics formula on a separate revision card.",
+      "exampleAz": "Hər fizika düsturunu ayrıca təkrar kartına yaz.",
+      "clozeBlankEn": "formula",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_edu_diagram",
+      "en": "diagram",
+      "az": "diaqram",
+      "ipa": "/ˈdaɪəɡræm/",
+      "phoneticHintAz": "«DAY-ı-qrəm» — son hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "label a diagram",
+      "collocationAz": "sxemi işarələmək",
+      "exampleEn": "IELTS Task One often asks you to describe a process diagram.",
+      "exampleAz": "IELTS Tapşırıq 1 çox vaxt proses diaqramını təsvir etməyi istəyir.",
+      "clozeBlankEn": "diagram",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_textbook",
+      "en": "textbook",
+      "az": "dərslik",
+      "ipa": "/ˈtekstbʊk/",
+      "phoneticHintAz": "«TEKST-buk» — «text» + «book» birləşməsidir",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "an English textbook",
+      "collocationAz": "ingilis dili kitabı",
+      "exampleEn": "Bring both your workbook and grammar textbook to class.",
+      "exampleAz": "Dərsə həm iş dəftərini, həm də qrammatika dərsliyini gətir.",
+      "clozeBlankEn": "textbook",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_flashcard",
+      "en": "flashcard",
+      "az": "yaddaş kartı",
+      "ipa": "/ˈflæʃkɑːd/",
+      "phoneticHintAz": "«FLƏŞ-kaad» — önü sual, arxası cavab olan kart",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "review a flashcard",
+      "collocationAz": "kartı təkrarlamaq",
+      "exampleEn": "Reviewing one flashcard set daily builds strong recall.",
+      "exampleAz": "Hər gün bir yaddaş kartı dəstini təkrarlamaq güclü yaddaş yaradır.",
+      "clozeBlankEn": "flashcard",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_presentation",
+      "en": "presentation",
+      "az": "təqdimat",
+      "ipa": "/ˌpreznˈteɪʃən/",
+      "phoneticHintAz": "«prez-ın-TEY-şın» — vurğu «TEY» hecasındadır",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "give a presentation",
+      "collocationAz": "çıxış etmək",
+      "exampleEn": "Keep slides visual and concise during your presentation.",
+      "exampleAz": "Təqdimat zamanı slaydları vizual və yığcam saxla.",
+      "clozeBlankEn": "presentation",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_edu_extension",
+      "en": "extension",
+      "az": "müddət uzadılması",
+      "ipa": "/ɪkˈstenʃən/",
+      "phoneticHintAz": "«ik-STEN-şın» — əlavə vaxt icazəsi",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "ask for an extension",
+      "collocationAz": "əlavə vaxt istəmək",
+      "exampleEn": "He asked the lecturer for a two-day essay extension.",
+      "exampleAz": "O, mühazirəçidən inşa üçün iki günlük müddət uzadılması istədi.",
+      "clozeBlankEn": "extension",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_literacy",
+      "en": "literacy",
+      "az": "savadlılıq",
+      "ipa": "/ˈlɪtərəsi/",
+      "phoneticHintAz": "«LİT-ı-rı-si» — oxuyub-yazma bacarığı",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "digital literacy",
+      "collocationAz": "rəqəmsal bacarıq",
+      "exampleEn": "Public libraries play a vital role in youth literacy.",
+      "exampleAz": "İctimai kitabxanalar gənclərin savadlılığında mühüm rol oynayır.",
+      "clozeBlankEn": "literacy",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_edu_fluency",
+      "en": "fluency",
+      "az": "səlis danışıq",
+      "ipa": "/ˈfluːənsi/",
+      "phoneticHintAz": "«FLUU-ın-si» — tərəddüdsüz və təbii danışma qabiliyyəti",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "speaking fluency",
+      "collocationAz": "danışıq axıcılığı",
+      "exampleEn": "Daily conversation practice builds real English fluency.",
+      "exampleAz": "Gündəlik söhbət məşqi həqiqi ingiliscə səlis danışıq formalaşdırır.",
+      "clozeBlankEn": "fluency",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_accent",
+      "en": "accent",
+      "az": "ləhcə",
+      "ipa": "/ˈæksent/",
+      "phoneticHintAz": "«ƏK-sent» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "a clear accent",
+      "collocationAz": "aydın tələffüz tərzi",
+      "exampleEn": "Clarity matters far more than having a native accent.",
+      "exampleAz": "Aydınlıq ana dili ləhcəsinə sahib olmaqdan qat-qat vacibdir.",
+      "clozeBlankEn": "accent",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_edu_pronunciation",
+      "en": "pronunciation",
+      "az": "tələffüz",
+      "ipa": "/prəˌnʌnsiˈeɪʃən/",
+      "phoneticHintAz": "«prı-nan-si-EY-şın» — «noun» yox, «nan» deyilir!",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "accurate pronunciation",
+      "collocationAz": "düzgün səsləndirmə",
+      "exampleEn": "Listening to native audio sharpens your pronunciation.",
+      "exampleAz": "Təbii səs yazılarını dinləmək tələffüzünü itiləşdirir.",
+      "clozeBlankEn": "pronunciation",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_vocabulary",
+      "en": "vocabulary",
+      "az": "söz ehtiyatı",
+      "ipa": "/vəˈkæbjələri/",
+      "phoneticHintAz": "«vı-KƏB-yu-lı-ri» — vurğu ikinci açıq «ə» hecasındadır",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "expand vocabulary",
+      "collocationAz": "lüğəti zənginləşdirmək",
+      "exampleEn": "Reading articles daily steadily expands your vocabulary.",
+      "exampleAz": "Hər gün məqalə oxumaq söz ehtiyatını davamlı genişləndirir.",
+      "clozeBlankEn": "vocabulary",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_grammar",
+      "en": "grammar",
+      "az": "qrammatika",
+      "ipa": "/ˈɡræmə/",
+      "phoneticHintAz": "«QRƏM-ır» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "grammar rules",
+      "collocationAz": "dil qaydaları",
+      "exampleEn": "Good grammar lets you express complex ideas accurately.",
+      "exampleAz": "Yaxşı qrammatika mürəkkəb fikirləri dəqiq ifadə etməyə imkan verir.",
+      "clozeBlankEn": "grammar",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_extracurricular",
+      "en": "extracurricular",
+      "az": "dərsdənkənar",
+      "ipa": "/ˌekstrəkəˈrɪkjələ/",
+      "phoneticHintAz": "«ek-strı-kı-RİK-yu-lır» — klub, idman və musiqi fəaliyyətləri",
+      "partOfSpeech": "adjective",
+      "icon": "star",
+      "collocationEn": "extracurricular clubs",
+      "collocationAz": "məktəb dərnəkləri",
+      "exampleEn": "Debate club is her favorite extracurricular activity.",
+      "exampleAz": "Debat klubu onun sevimli dərsdənkənar fəaliyyətidir.",
+      "clozeBlankEn": "extracurricular",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_peer_review",
+      "en": "peer review",
+      "az": "həmkar rəyi",
+      "ipa": "/pɪə rɪˈvjuː/",
+      "phoneticHintAz": "«PİR ri-VYUU» — tələbələrin bir-birinin işini yoxlaması",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "conduct peer review",
+      "collocationAz": "qarşılıqlı yoxlama aparmaq",
+      "exampleEn": "Thoughtful peer review catches errors before final grading.",
+      "exampleAz": "Diqqətli həmkar rəyi yekun qiymətləndirmədən əvvəl səhvləri tutur.",
+      "clozeBlankEn": "peer review",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_dissertation",
+      "en": "dissertation",
+      "az": "dissertasiya",
+      "ipa": "/ˌdɪsəˈteɪʃən/",
+      "phoneticHintAz": "«dis-ır-TEY-şın» — geniş akademik tədqiqat işi",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "write a dissertation",
+      "collocationAz": "elmi əsər yazmaq",
+      "exampleEn": "Her doctoral dissertation examines solar storage systems.",
+      "exampleAz": "Onun doktorluq dissertasiyası günəş enerjisi saxlama sistemlərini araşdırır.",
+      "clozeBlankEn": "dissertation",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_edu_microscope",
+      "en": "microscope",
+      "az": "mikroskop",
+      "ipa": "/ˈmaɪkrəskəʊp/",
+      "phoneticHintAz": "«MAY-krı-skoup» — çox kiçik obyektləri böyüdən cihaz",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "under a microscope",
+      "collocationAz": "böyüdücü cihaz altında",
+      "exampleEn": "Students examined plant cells under a bright microscope.",
+      "exampleAz": "Tələbələr parlaq mikroskop altında bitki hüceyrələrini araşdırdılar.",
+      "clozeBlankEn": "microscope",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_edu_equation",
+      "en": "equation",
+      "az": "tənlik",
+      "ipa": "/ɪˈkweɪʒən/",
+      "phoneticHintAz": "«i-KWEY-jın» — bərabərlik işarəli riyazi ifadə",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "solve an equation",
+      "collocationAz": "riyazi məsələni çözmək",
+      "exampleEn": "Show every step clearly when you solve the equation.",
+      "exampleAz": "Tənliyi həll edərkən hər addımı aydın göstər.",
+      "clozeBlankEn": "equation",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "science"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,946 @@
+{
+  "id": "b1-work-career",
+  "cefrLevel": "B1",
+  "titleAz": "İş Həyatı, Karyera və Müsahibə",
+  "titleEn": "Work, Career & Interviews",
+  "descriptionAz": "İşə qəbul, vəzifə artımı, iclaslar, müqavilələr və ofis ünsiyyəti üçün 50 B1 sözü.",
+  "theme": "indigo",
+  "icon": "briefcase",
+  "ieltsBandHintAz": "İş və IELTS • IELTS 5.0 → 6.0",
+  "words": [
+    {
+      "id": "vlex_wrk_resume",
+      "en": "resume",
+      "az": "tərcümeyi-hal (CV)",
+      "acceptedEn": [
+        "cv"
+      ],
+      "ipa": "/ˈrezjʊmeɪ/",
+      "phoneticHintAz": "«REZ-yu-mey» — Britaniyada «CV» daha yayğındır",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "update your resume",
+      "collocationAz": "CV-ni yeniləmək",
+      "exampleEn": "Tailor your resume to highlight relevant projects.",
+      "exampleAz": "Uyğun layihələri önə çıxarmaq üçün CV-ni yenilə.",
+      "clozeBlankEn": "resume",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_applicant",
+      "en": "applicant",
+      "az": "namizəd",
+      "ipa": "/ˈæplɪkənt/",
+      "phoneticHintAz": "«ƏP-li-kınt» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "a strong applicant",
+      "collocationAz": "güclü müraciətçi",
+      "exampleEn": "Each applicant must submit two writing samples.",
+      "exampleAz": "Hər namizəd iki yazı nümunəsi təqdim etməlidir.",
+      "clozeBlankEn": "applicant",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_vacancy",
+      "en": "vacancy",
+      "az": "vakansiya",
+      "ipa": "/ˈveɪkənsi/",
+      "phoneticHintAz": "«VEY-kın-si» — vurğu birinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "briefcase",
+      "collocationEn": "a job vacancy",
+      "collocationAz": "boş iş yeri",
+      "exampleEn": "The bank advertised a new vacancy in its design team.",
+      "exampleAz": "Bank dizayn komandasında yeni vakansiya elan etdi.",
+      "clozeBlankEn": "vacancy",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_recruit",
+      "en": "recruit",
+      "az": "işə cəlb etmək",
+      "ipa": "/rɪˈkruːt/",
+      "phoneticHintAz": "«ri-KRUUT» — vurğu ikinci uzun hecadadır",
+      "partOfSpeech": "verb",
+      "icon": "users",
+      "collocationEn": "recruit talent",
+      "collocationAz": "istedad cəlb etmək",
+      "exampleEn": "Tech startups compete to recruit skilled engineers.",
+      "exampleAz": "Texnologiya startapları bacarıqlı mühəndisləri cəlb etmək üçün yarışırlar.",
+      "clozeBlankEn": "recruit",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_intern",
+      "en": "intern",
+      "az": "təcrübəçi",
+      "ipa": "/ˈɪntɜːn/",
+      "phoneticHintAz": "«İN-törn» — vurğu birinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "a summer intern",
+      "collocationAz": "yay təcrübəçisi",
+      "exampleEn": "She joined the studio as a paid marketing intern.",
+      "exampleAz": "O, studiyaya ödənişli marketinq təcrübəçisi kimi qoşuldu.",
+      "clozeBlankEn": "intern",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_wrk_internship",
+      "en": "internship",
+      "az": "təcrübə proqramı",
+      "ipa": "/ˈɪntɜːnʃɪp/",
+      "phoneticHintAz": "«İN-törn-şip» — universitetlə iş arası mərhələ",
+      "partOfSpeech": "noun",
+      "icon": "briefcase",
+      "collocationEn": "complete an internship",
+      "collocationAz": "təcrübə keçmək",
+      "exampleEn": "A six-month internship gave him real industry skills.",
+      "exampleAz": "Altıaylıq təcrübə proqramı ona real sahə bacarıqları qazandırdı.",
+      "clozeBlankEn": "internship",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_wrk_probation",
+      "en": "probation",
+      "az": "sınaq müddəti",
+      "ipa": "/prəˈbeɪʃən/",
+      "phoneticHintAz": "«prı-BEY-şın» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "pass probation",
+      "collocationAz": "sınağı uğurla keçmək",
+      "exampleEn": "Her salary increased after she finished three months of probation.",
+      "exampleAz": "Üç aylıq sınaq müddətini bitirdikdən sonra maaşı artdı.",
+      "clozeBlankEn": "probation",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_promotion",
+      "en": "promotion",
+      "az": "vəzifə artımı",
+      "ipa": "/prəˈməʊʃən/",
+      "phoneticHintAz": "«prı-MOU-şın» — işdə daha yüksək pilləyə qalxma",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "earn a promotion",
+      "collocationAz": "yüksəliş qazanmaq",
+      "exampleEn": "Consistent results helped him earn a well-deserved promotion.",
+      "exampleAz": "Davamlı nəticələr ona layiqli vəzifə artımı qazandırdı.",
+      "clozeBlankEn": "promotion",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_resign",
+      "en": "resign",
+      "az": "istefa vermək",
+      "ipa": "/rɪˈzaɪn/",
+      "phoneticHintAz": "«ri-ZAYN» — «g» yazılır, lakin oxunmur",
+      "partOfSpeech": "verb",
+      "icon": "door",
+      "collocationEn": "resign from a post",
+      "collocationAz": "vəzifədən ayrılmaq",
+      "exampleEn": "He decided to resign so he could launch his own studio.",
+      "exampleAz": "Öz studiyasını açmaq üçün istefa verməyə qərar verdi.",
+      "clozeBlankEn": "resign",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_retire",
+      "en": "retire",
+      "az": "təqaüdə çıxmaq",
+      "ipa": "/rɪˈtaɪə/",
+      "phoneticHintAz": "«ri-TAY-ır» — vurğu ikinci hecadadır",
+      "partOfSpeech": "verb",
+      "icon": "sun",
+      "collocationEn": "retire early",
+      "collocationAz": "erkən istirahətə çıxmaq",
+      "exampleEn": "My uncle plans to retire next year and travel.",
+      "exampleAz": "Əmim gələn il təqaüdə çıxıb səyahət etməyi planlaşdırır.",
+      "clozeBlankEn": "retire",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_wrk_overtime",
+      "en": "overtime",
+      "az": "əlavə iş saatı",
+      "ipa": "/ˈəʊvətaɪm/",
+      "phoneticHintAz": "«OU-vır-taym» — normal qrafikdən artıq iş",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "work overtime",
+      "collocationAz": "artıq saat işləmək",
+      "exampleEn": "Employees receive extra pay whenever they work overtime.",
+      "exampleAz": "İşçilər əlavə iş saatı işləyəndə əlavə ödəniş alırlar.",
+      "clozeBlankEn": "overtime",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_shift",
+      "en": "shift",
+      "az": "növbə",
+      "ipa": "/ʃɪft/",
+      "phoneticHintAz": "«ŞİFT» — gündüz və ya gecə iş növbəsi",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "a night shift",
+      "collocationAz": "gecə növbəsi",
+      "exampleEn": "Nurses rotate between morning and evening shift schedules.",
+      "exampleAz": "Tibb bacıları səhər və axşam növbə qrafikləri arasında dəyişirlər.",
+      "clozeBlankEn": "shift",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_bonus",
+      "en": "bonus",
+      "az": "mükafat pulu",
+      "ipa": "/ˈbəʊnəs/",
+      "phoneticHintAz": "«BOU-nıs» — maaşdan əlavə ödənilən məbləğ",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "an annual bonus",
+      "collocationAz": "illik əlavə ödəniş",
+      "exampleEn": "Every team member received a year-end performance bonus.",
+      "exampleAz": "Hər komanda üzvü il sonu nəticə mükafatı aldı.",
+      "clozeBlankEn": "bonus",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_wrk_wage",
+      "en": "wage",
+      "az": "əməkhaqqı",
+      "ipa": "/weɪdʒ/",
+      "phoneticHintAz": "«WEYC» — adətən saatlıq və ya həftəlik ödəniş",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "minimum wage",
+      "collocationAz": "minimum ödəniş",
+      "exampleEn": "Fair hourly wage standards protect part-time workers.",
+      "exampleAz": "Ədalətli saatlıq əməkhaqqı standartları yarımştat işçiləri qoruyur.",
+      "clozeBlankEn": "wage",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_wrk_pension",
+      "en": "pension",
+      "az": "təqaüd",
+      "ipa": "/ˈpenʃən/",
+      "phoneticHintAz": "«PEN-şın» — yaşa görə aylıq ödəniş",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "a state pension",
+      "collocationAz": "dövlət ödənişi",
+      "exampleEn": "Workers contribute monthly toward their future pension.",
+      "exampleAz": "İşçilər gələcək təqaüdləri üçün hər ay ödəniş edirlər.",
+      "clozeBlankEn": "pension",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_wrk_employer",
+      "en": "employer",
+      "az": "işəgötürən",
+      "ipa": "/ɪmˈplɔɪə/",
+      "phoneticHintAz": "«im-PLOY-ır» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "a fair employer",
+      "collocationAz": "ədalətli şirkət sahibi",
+      "exampleEn": "A responsible employer invests in staff training.",
+      "exampleAz": "Məsuliyyətli işəgötürən heyətin təliminə sərmayə qoyur.",
+      "clozeBlankEn": "employer",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_supervisor",
+      "en": "supervisor",
+      "az": "nəzarətçi rəhbər",
+      "ipa": "/ˈsuːpəvaɪzə/",
+      "phoneticHintAz": "«SUU-pır-vay-zır» — komandaya nəzarət edən şəxs",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "report to a supervisor",
+      "collocationAz": "rəhbərə hesabat vermək",
+      "exampleEn": "Ask your immediate supervisor before changing the schedule.",
+      "exampleAz": "Qrafiki dəyişməzdən əvvəl birbaşa rəhbərindən soruş.",
+      "clozeBlankEn": "supervisor",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_executive",
+      "en": "executive",
+      "az": "icraçı rəhbər",
+      "ipa": "/ɪɡˈzekjətɪv/",
+      "phoneticHintAz": "«iq-ZEK-yu-tiv» — yüksək idarəetmə vəzifəsi",
+      "partOfSpeech": "noun",
+      "icon": "briefcase",
+      "collocationEn": "a senior executive",
+      "collocationAz": "yüksək rütbəli idarəçi",
+      "exampleEn": "The senior executive approved the regional expansion plan.",
+      "exampleAz": "Yüksək səviyyəli icraçı rəhbər regional genişlənmə planını təsdiqlədi.",
+      "clozeBlankEn": "executive",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_founder",
+      "en": "founder",
+      "az": "təsisçi",
+      "ipa": "/ˈfaʊndə/",
+      "phoneticHintAz": "«FAUN-dır» — şirkəti quran şəxs",
+      "partOfSpeech": "noun",
+      "icon": "star",
+      "collocationEn": "startup founder",
+      "collocationAz": "startap qurucusu",
+      "exampleEn": "The young founder built the platform from a small desk.",
+      "exampleAz": "Gənc təsisçi platformanı kiçik bir masadan qurdu.",
+      "clozeBlankEn": "founder",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_freelancer",
+      "en": "freelancer",
+      "az": "sərbəst işçi",
+      "ipa": "/ˈfriːlɑːnsə/",
+      "phoneticHintAz": "«FRİİ-laan-sır» — müstəqil layihələrlə işləyən mütəxəssis",
+      "partOfSpeech": "noun",
+      "icon": "laptop",
+      "collocationEn": "work as a freelancer",
+      "collocationAz": "müstəqil çalışmaq",
+      "exampleEn": "As a graphic freelancer, she sets her own working hours.",
+      "exampleAz": "Qrafik dizayner kimi müstəqil çalışaraq öz iş saatlarını özü seçir.",
+      "clozeBlankEn": "freelancer",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_wrk_partner",
+      "en": "partner",
+      "az": "tərəfdaş",
+      "ipa": "/ˈpɑːtnə/",
+      "phoneticHintAz": "«PAAT-nır» — iş və ya həyat ortağı",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "a business partner",
+      "collocationAz": "biznes ortağı",
+      "exampleEn": "Trust is essential when choosing a long-term business partner.",
+      "exampleAz": "Uzunmüddətli biznes tərəfdaşı seçərkən etibar əsasdır.",
+      "clozeBlankEn": "partner",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_department",
+      "en": "department",
+      "az": "şöbə",
+      "ipa": "/dɪˈpɑːtmənt/",
+      "phoneticHintAz": "«di-PAAT-mınt» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "the sales department",
+      "collocationAz": "satış bölməsi",
+      "exampleEn": "Our finance department reviews every receipt on Fridays.",
+      "exampleAz": "Maliyyə şöbəmiz hər cümə bütün qəbzləri yoxlayır.",
+      "clozeBlankEn": "department",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_agenda",
+      "en": "agenda",
+      "az": "gündəlik (iclas)",
+      "ipa": "/əˈdʒendə/",
+      "phoneticHintAz": "«ı-CEN-dı» — iclasda müzakirə olunacaq mövzular siyahısı",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "on the agenda",
+      "collocationAz": "müzakirə siyahısında",
+      "exampleEn": "Please send the meeting agenda at least one hour early.",
+      "exampleAz": "Zəhmət olmasa, iclas gündəliyini ən azı bir saat əvvəl göndər.",
+      "clozeBlankEn": "agenda",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_workshop",
+      "en": "workshop",
+      "az": "praktik seminar",
+      "ipa": "/ˈwɜːkʃɒp/",
+      "phoneticHintAz": "«WÖRK-şop» — bacarıq öyrədən tətbiqi məşğələ",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "attend a workshop",
+      "collocationAz": "təlimdə iştirak etmək",
+      "exampleEn": "The design workshop taught us useful prototyping habits.",
+      "exampleAz": "Dizayn seminarı bizə faydalı prototipləmə vərdişləri öyrətdi.",
+      "clozeBlankEn": "workshop",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_wrk_seminar",
+      "en": "seminar",
+      "az": "seminar",
+      "ipa": "/ˈsemɪnɑː/",
+      "phoneticHintAz": "«SEM-i-naa» — kiçik qrupla müzakirəli dərs",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "lead a seminar",
+      "collocationAz": "məşğələ aparmaq",
+      "exampleEn": "We joined a lively afternoon seminar on leadership.",
+      "exampleAz": "Günortadan sonra liderlik üzrə canlı seminara qoşulduq.",
+      "clozeBlankEn": "seminar",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_wrk_conference",
+      "en": "conference",
+      "az": "konfrans",
+      "ipa": "/ˈkɒnfərəns/",
+      "phoneticHintAz": "«KON-fı-rıns» — geniş peşəkar toplantı",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "an annual conference",
+      "collocationAz": "illik toplantı",
+      "exampleEn": "Speakers from twenty countries attended the tech conference.",
+      "exampleAz": "İyirmi ölkədən natiqlər texnologiya konfransında iştirak etdilər.",
+      "clozeBlankEn": "conference",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_proposal",
+      "en": "proposal",
+      "az": "təklif layihəsi",
+      "ipa": "/prəˈpəʊzl/",
+      "phoneticHintAz": "«prı-POU-zıl» — rəsmi yazılı plan və ya fikir",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "submit a proposal",
+      "collocationAz": "layihə təqdim etmək",
+      "exampleEn": "The committee approved our proposal for flexible hours.",
+      "exampleAz": "Komitə çevik iş saatları ilə bağlı təklif layihəmizi təsdiqlədi.",
+      "clozeBlankEn": "proposal",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_invoice",
+      "en": "invoice",
+      "az": "hesab-faktura",
+      "ipa": "/ˈɪnvɔɪs/",
+      "phoneticHintAz": "«İN-voys» — ödəniş üçün rəsmi sənəd",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "send an invoice",
+      "collocationAz": "ödəniş sənədi göndərmək",
+      "exampleEn": "Remember to include the tax number on every invoice.",
+      "exampleAz": "Hər hesab-fakturada vergi nömrəsini qeyd etməyi unutma.",
+      "clozeBlankEn": "invoice",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_profit",
+      "en": "profit",
+      "az": "mənfəət",
+      "ipa": "/ˈprɒfɪt/",
+      "phoneticHintAz": "«PROF-it» — xərclər çıxılandan sonra qalan gəlir",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "make a profit",
+      "collocationAz": "qazanc əldə etmək",
+      "exampleEn": "The small bakery made a healthy profit in its second year.",
+      "exampleAz": "Kiçik çörəkxana ikinci ilində yaxşı mənfəət əldə etdi.",
+      "clozeBlankEn": "profit",
+      "register": "neutral",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_wrk_loss",
+      "en": "loss",
+      "az": "zərər",
+      "ipa": "/lɒs/",
+      "phoneticHintAz": "«LOS» — gəlirdən çox xərc və ya itki",
+      "partOfSpeech": "noun",
+      "icon": "thumbs_down",
+      "collocationEn": "a financial loss",
+      "collocationAz": "maliyyə itkisi",
+      "exampleEn": "Careful planning helped the store avoid a major loss.",
+      "exampleAz": "Diqqətli planlaşdırma mağazanın böyük zərərdən yayınmasına kömək etdi.",
+      "clozeBlankEn": "loss",
+      "register": "neutral",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_wrk_target",
+      "en": "target",
+      "az": "hədəf",
+      "ipa": "/ˈtɑːɡɪt/",
+      "phoneticHintAz": "«TAA-qit» — çatmaq istənilən konkret məqsəd",
+      "partOfSpeech": "noun",
+      "icon": "target",
+      "collocationEn": "meet a target",
+      "collocationAz": "məqsədə çatmaq",
+      "exampleEn": "Our regional office exceeded its quarterly sales target.",
+      "exampleAz": "Regional ofisimiz rüblük satış hədəfini üstələdi.",
+      "clozeBlankEn": "target",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_milestone",
+      "en": "milestone",
+      "az": "mühüm mərhələ",
+      "ipa": "/ˈmaɪlstəʊn/",
+      "phoneticHintAz": "«MAYL-stoun» — layihədə əsas dönüş nöqtəsi",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "reach a milestone",
+      "collocationAz": "dönüş nöqtəsinə çatmaq",
+      "exampleEn": "Launching version one was a proud milestone for the team.",
+      "exampleAz": "Birinci versiyanı buraxmaq komanda üçün qürurlu mərhələ oldu.",
+      "clozeBlankEn": "milestone",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_workflow",
+      "en": "workflow",
+      "az": "iş axını",
+      "ipa": "/ˈwɜːkfləʊ/",
+      "phoneticHintAz": "«WÖRK-flou» — tapşırıqların ardıcıl icra qaydası",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "improve the workflow",
+      "collocationAz": "prosesi yaxşılaşdırmaq",
+      "exampleEn": "Simple checklists made our daily workflow much smoother.",
+      "exampleAz": "Sadə yoxlama siyahıları gündəlik iş axınımızı xeyli asanlaşdırdı.",
+      "clozeBlankEn": "workflow",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_wrk_delegate",
+      "en": "delegate",
+      "az": "həvalə etmək",
+      "ipa": "/ˈdelɪɡeɪt/",
+      "phoneticHintAz": "«DEL-i-qeyt» — tapşırığı başqasına ötürmək",
+      "partOfSpeech": "verb",
+      "icon": "users",
+      "collocationEn": "delegate tasks",
+      "collocationAz": "işləri bölüşdürmək",
+      "exampleEn": "Good managers know when to delegate routine tasks.",
+      "exampleAz": "Yaxşı menecerlər gündəlik işləri nə vaxt həvalə etməyi bilirlər.",
+      "clozeBlankEn": "delegate",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_mentor",
+      "en": "mentor",
+      "az": "mentor",
+      "ipa": "/ˈmentɔː/",
+      "phoneticHintAz": "«MEN-tor» — təcrübəsini bölüşən yolgöstərən",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "find a mentor",
+      "collocationAz": "yolgöstərən tapmaq",
+      "exampleEn": "Having an experienced mentor accelerated her career growth.",
+      "exampleAz": "Təcrübəli mentorun olması onun karyera inkişafını sürətləndirdi.",
+      "clozeBlankEn": "mentor",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_wrk_reference",
+      "en": "reference",
+      "az": "tövsiyə məktubu",
+      "ipa": "/ˈrefərəns/",
+      "phoneticHintAz": "«REF-ı-rıns» — keçmiş rəhbərdən verilən rəy",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "a job reference",
+      "collocationAz": "iş rəyi",
+      "exampleEn": "My former professor kindly offered to write a reference.",
+      "exampleAz": "Keçmiş professorum məmnuniyyətlə tövsiyə məktubu yazmağı təklif etdi.",
+      "clozeBlankEn": "reference",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_wrk_appraisal",
+      "en": "appraisal",
+      "az": "fəaliyyət qiymətləndirməsi",
+      "ipa": "/əˈpreɪzl/",
+      "phoneticHintAz": "«ı-PREY-zıl» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "an annual appraisal",
+      "collocationAz": "illik dəyərləndirmə",
+      "exampleEn": "During her yearly appraisal, they discussed new leadership goals.",
+      "exampleAz": "İllik qiymətləndirmə zamanı yeni liderlik hədəflərini müzakirə etdilər.",
+      "clozeBlankEn": "appraisal",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_dismiss",
+      "en": "dismiss",
+      "az": "işdən çıxarmaq",
+      "ipa": "/dɪsˈmɪs/",
+      "phoneticHintAz": "«dis-MİS» — vurğu ikinci hecadadır",
+      "partOfSpeech": "verb",
+      "icon": "close",
+      "collocationEn": "dismiss unfairly",
+      "collocationAz": "haqsız uzaqlaşdırmaq",
+      "exampleEn": "A company cannot dismiss staff without clear legal reasons.",
+      "exampleAz": "Şirkət aydın hüquqi əsas olmadan əməkdaşı işdən çıxara bilməz.",
+      "clozeBlankEn": "dismiss",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_wrk_unemployed",
+      "en": "unemployed",
+      "az": "işsiz",
+      "ipa": "/ˌʌnɪmˈplɔɪd/",
+      "phoneticHintAz": "«an-im-PLOYD» — vurğu son hecadadır",
+      "partOfSpeech": "adjective",
+      "icon": "frown",
+      "collocationEn": "temporarily unemployed",
+      "collocationAz": "müvəqqəti işi olmayan",
+      "exampleEn": "Free retraining courses help unemployed graduates find roles.",
+      "exampleAz": "Pulsuz yenidən hazırlıq kursları işsiz məzunlara iş tapmağa kömək edir.",
+      "clozeBlankEn": "unemployed",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_wrk_self_employed",
+      "en": "self-employed",
+      "az": "özünüməşğul",
+      "ipa": "/ˌselfɪmˈplɔɪd/",
+      "phoneticHintAz": "«self-im-PLOYD» — öz hesabına çalışan",
+      "partOfSpeech": "adjective",
+      "icon": "briefcase",
+      "collocationEn": "become self-employed",
+      "collocationAz": "öz biznesini qurmaq",
+      "exampleEn": "Many skilled photographers prefer to stay self-employed.",
+      "exampleAz": "Bir çox bacarıqlı fotoqraf özünüməşğul qalmağı üstün tutur.",
+      "clozeBlankEn": "self-employed",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_workplace",
+      "en": "workplace",
+      "az": "iş yeri",
+      "ipa": "/ˈwɜːkpleɪs/",
+      "phoneticHintAz": "«WÖRK-pleys» — «work» + «place» birləşməsidir",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "a safe workplace",
+      "collocationAz": "təhlükəsiz mühit",
+      "exampleEn": "Open communication creates a healthier modern workplace.",
+      "exampleAz": "Açıq ünsiyyət daha sağlam müasir iş yeri yaradır.",
+      "clozeBlankEn": "workplace",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_commute",
+      "en": "commute",
+      "az": "işə gedib-gəlmək",
+      "ipa": "/kəˈmjuːt/",
+      "phoneticHintAz": "«kı-MYUUT» — vurğu ikinci uzun hecadadır",
+      "partOfSpeech": "verb",
+      "icon": "train",
+      "collocationEn": "commute by train",
+      "collocationAz": "qatarla gedib-gəlmək",
+      "exampleEn": "Thousands of residents commute into central Baku daily.",
+      "exampleAz": "Minlərlə sakin hər gün Bakının mərkəzinə işə gedib-gəlir.",
+      "clozeBlankEn": "commute",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_wrk_briefing",
+      "en": "briefing",
+      "az": "qısa təlimat",
+      "ipa": "/ˈbriːfɪŋ/",
+      "phoneticHintAz": "«BRİİ-fin» — işə başlamazdan əvvəl sürətli məlumatlandırma",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "a morning briefing",
+      "collocationAz": "səhər toplantısı",
+      "exampleEn": "Every shift opens with a ten-minute safety briefing.",
+      "exampleAz": "Hər növbə on dəqiqəlik təhlükəsizlik təlimatı ilə başlayır.",
+      "clozeBlankEn": "briefing",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_commission",
+      "en": "commission",
+      "az": "komissiya haqqı",
+      "ipa": "/kəˈmɪʃən/",
+      "phoneticHintAz": "«kı-MİŞ-ın» — satışdan alınan faiz ödənişi",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "earn a commission",
+      "collocationAz": "faiz qazanmaq",
+      "exampleEn": "Sales agents earn a five percent commission on each deal.",
+      "exampleAz": "Satış nümayəndələri hər sövdələşmədən beş faiz komissiya qazanırlar.",
+      "clozeBlankEn": "commission",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_payroll",
+      "en": "payroll",
+      "az": "əməkhaqqı cədvəli",
+      "ipa": "/ˈpeɪrəʊl/",
+      "phoneticHintAz": "«PEY-roul» — işçilərin maaş siyahısı",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "on the payroll",
+      "collocationAz": "maaş siyahısında",
+      "exampleEn": "Accounting runs the company payroll on the last Friday.",
+      "exampleAz": "Mühasibatlıq şirkətin əməkhaqqı ödənişini son cümə günü icra edir.",
+      "clozeBlankEn": "payroll",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_multitask",
+      "en": "multitask",
+      "az": "eyni anda bir neçə iş görmək",
+      "ipa": "/ˌmʌltiˈtɑːsk/",
+      "phoneticHintAz": "«mal-ti-TAASK» — paralel tapşırıqları icra etmək",
+      "partOfSpeech": "verb",
+      "icon": "zap",
+      "collocationEn": "try to multitask",
+      "collocationAz": "paralel çalışmaq",
+      "exampleEn": "Trying to multitask during calls often lowers accuracy.",
+      "exampleAz": "Zənglər zamanı eyni anda bir neçə iş görmək çox vaxt dəqiqliyi azaldır.",
+      "clozeBlankEn": "multitask",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_retirement",
+      "en": "retirement",
+      "az": "təqaüd dövrü",
+      "ipa": "/rɪˈtaɪəmənt/",
+      "phoneticHintAz": "«ri-TAY-ır-mınt» — uzun iş həyatından sonrakı mərhələ",
+      "partOfSpeech": "noun",
+      "icon": "sun",
+      "collocationEn": "save for retirement",
+      "collocationAz": "gələcək üçün yığmaq",
+      "exampleEn": "Financial advisors suggest saving early for retirement.",
+      "exampleAz": "Maliyyə məsləhətçiləri təqaüd dövrü üçün erkən yığım etməyi tövsiyə edirlər.",
+      "clozeBlankEn": "retirement",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_wrk_minutes",
+      "en": "minutes",
+      "az": "iclas protokolu",
+      "ipa": "/ˈmɪnɪts/",
+      "phoneticHintAz": "«MİN-its» — iclas qərarlarının yazılı qeydi",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "take the minutes",
+      "collocationAz": "qeydləri aparmaq",
+      "exampleEn": "Nigar took clear minutes during the project review.",
+      "exampleAz": "Nigar layihə icmalı zamanı aydın iclas protokolu tutdu.",
+      "clozeBlankEn": "minutes",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_wrk_branch_office",
+      "en": "branch office",
+      "az": "filial",
+      "ipa": "/brɑːntʃ ˈɒfɪs/",
+      "phoneticHintAz": "«BRAANÇ OF-is» — baş şirkətin yerli şöbəsi",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "open a branch office",
+      "collocationAz": "yeni bölmə açmaq",
+      "exampleEn": "The logistics firm opened a regional branch office in Sumgayit.",
+      "exampleAz": "Logistika şirkəti Sumqayıtda regional filial açdı.",
+      "clozeBlankEn": "branch office",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_wrk_roster",
+      "en": "roster",
+      "az": "növbə qrafiki",
+      "ipa": "/ˈrɒstə/",
+      "phoneticHintAz": "«ROS-tır» — kimin nə vaxt işləyəcəyini göstərən siyahı",
+      "partOfSpeech": "noun",
+      "icon": "calendar",
+      "collocationEn": "check the roster",
+      "collocationAz": "siyahıya baxmaq",
+      "exampleEn": "The weekly duty roster is posted on Monday morning.",
+      "exampleAz": "Həftəlik növbə qrafiki bazar ertəsi səhər elan olunur.",
+      "clozeBlankEn": "roster",
+      "register": "formal",
+      "ieltsTopics": [
+        "work"
+      ]
+    }
+  ]
+}

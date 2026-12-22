@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import {
   buildCombinedSrsExercises,
   buildPackSessionExercises,
+  computePackCatalogProgress,
+  getRecommendedPacksForCefr,
   isPackLexemeId,
   loadPacksForLexemeIds,
   loadVocabPack,
@@ -14,25 +16,35 @@ import { gradeAnswer } from "./grader";
 import { createInitialSrsState, type LexemeSrsState, updateSm2 } from "./srs";
 
 describe("Thematic Vocabulary Packs (packs.ts)", () => {
-  it("loads catalog metadata for all 3 pilot packs totaling 150 net-new words", () => {
-    expect(VOCAB_PACK_CATALOG.length).toBe(3);
-    expect(TOTAL_PACK_WORDS).toBe(150);
-    expect(Object.keys(PACK_ID_BY_LEXEME_ID).length).toBe(150);
+  it("loads catalog metadata for all 13 packs totaling 650 net-new words", () => {
+    expect(VOCAB_PACK_CATALOG.length).toBe(13);
+    expect(TOTAL_PACK_WORDS).toBe(650);
+    expect(Object.keys(PACK_ID_BY_LEXEME_ID).length).toBe(650);
     expect(VOCAB_PACK_CATALOG.map((p) => p.id)).toEqual([
       "a2-home-everyday",
+      "a2-food-cooking",
+      "a2-city-transport",
+      "a2-health-body",
+      "a2-clothes-shopping",
+      "a2-nature-hobbies",
       "b1-phrasal-verbs",
+      "b1-work-career",
+      "b1-education-study",
+      "b1-travel-culture",
+      "b1-tech-digital",
+      "b1-feelings-people",
       "b2-ielts-environment",
     ]);
     expect(isPackLexemeId("vlex_home_kitchen")).toBe(true);
     expect(isPackLexemeId("lex_hello")).toBe(false);
   });
 
-  it("lazily loads and validates all 3 packs and keeps hints clean of raw IPA and spoilers", async () => {
+  it("lazily loads and validates all 13 packs and keeps hints clean of raw IPA, spoilers, and mid-word clozes", async () => {
     const rawIpaRe = /[ðθʃʒŋæʌɔʊɪɜɑ]/;
 
     for (const meta of VOCAB_PACK_CATALOG) {
       const pack = await loadVocabPack(meta.id);
-      expect(pack).not.toBeNull();
+      expect(pack, `missing loader for ${meta.id}`).not.toBeNull();
       expect(pack!.words.length).toBe(50);
 
       for (const word of pack!.words) {
@@ -40,6 +52,16 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
         expect(rawIpaRe.test(word.phoneticHintAz), `raw IPA in ${word.id}`).toBe(
           false
         );
+
+        const escapedCloze = word.clozeBlankEn.replace(
+          /[.*+?^${}()|[\]\\]/g,
+          "\\$&"
+        );
+        const clozeRe = new RegExp(`(?<![A-Za-z])${escapedCloze}(?![A-Za-z])`);
+        expect(
+          clozeRe.test(word.exampleEn),
+          `bad cloze boundary in ${word.id}: "${word.clozeBlankEn}" in "${word.exampleEn}"`
+        ).toBe(true);
 
         const prose = word.phoneticHintAz
           .replace(/«[^»]*»/g, " ")
@@ -66,8 +88,47 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
     }
   });
 
+  it("recommends packs matched to the learner's CEFR tier and computes catalog SRS progress", () => {
+    const a2Recs = getRecommendedPacksForCefr("A2", 3);
+    expect(a2Recs).toHaveLength(3);
+    expect(a2Recs.every((p) => p.cefrLevel === "A2")).toBe(true);
+
+    const b1Recs = getRecommendedPacksForCefr("B1", 3);
+    expect(b1Recs).toHaveLength(3);
+    expect(b1Recs.every((p) => p.cefrLevel === "B1")).toBe(true);
+
+    const b2Recs = getRecommendedPacksForCefr("B2", 3);
+    expect(b2Recs).toHaveLength(3);
+    expect(b2Recs[0].cefrLevel).toBe("B2");
+
+    const now = new Date("2026-12-22T12:00:00.000Z");
+    let strongState = createInitialSrsState("vlex_food_flour", now);
+    strongState = updateSm2(strongState, "vlex_food_flour", 5, now);
+    strongState = updateSm2(strongState, "vlex_food_flour", 5, now);
+    strongState = updateSm2(strongState, "vlex_food_flour", 5, now);
+
+    const weakState = updateSm2(
+      createInitialSrsState("vlex_wrk_resume", now),
+      "vlex_wrk_resume",
+      1,
+      now
+    );
+
+    const progress = computePackCatalogProgress(
+      {
+        vlex_food_flour: strongState,
+        vlex_wrk_resume: weakState,
+      },
+      now
+    );
+    expect(progress.totalPackWords).toBe(650);
+    expect(progress.strongPackWords).toBe(1);
+    expect(progress.learnedPackWords).toBe(1);
+    expect(progress.weakPackWordIds).toEqual(["vlex_wrk_resume"]);
+  });
+
   it("builds valid Exercise objects across smart, learn_new, weak, and mixed modes", async () => {
-    const pack = (await loadVocabPack("b1-phrasal-verbs"))!;
+    const pack = (await loadVocabPack("b1-work-career"))!;
     const weakWord = pack.words[0];
     const srs: Record<string, LexemeSrsState> = {
       [weakWord.id]: updateSm2(
@@ -117,22 +178,29 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
   it("interleaves weak core lex_* and pack vlex_* words in urgency order without duplicates", async () => {
     const loadedPacks = await loadPacksForLexemeIds([
       "vlex_env_emissions",
-      "vlex_home_kettle",
+      "vlex_food_garlic",
+      "vlex_tch_browser",
     ]);
-    expect(loadedPacks.length).toBe(2);
+    expect(loadedPacks.length).toBe(3);
 
     const combined = buildCombinedSrsExercises({
-      weakIds: ["vlex_env_emissions", "lex_thank_you", "vlex_home_kettle"],
+      weakIds: [
+        "vlex_env_emissions",
+        "lex_thank_you",
+        "vlex_food_garlic",
+        "vlex_tch_browser",
+      ],
       loadedPacks,
       completedLessons: ["1-1", "1-2"],
       unlockedUnit: 1,
-      maxCount: 6,
+      maxCount: 8,
     });
 
-    expect(combined.length).toBe(6);
-    expect(new Set(combined.map((e) => e.id)).size).toBe(6);
+    expect(combined.length).toBe(8);
+    expect(new Set(combined.map((e) => e.id)).size).toBe(8);
     expect(combined[0].lexemeIds).toContain("vlex_env_emissions");
     expect(combined[1].lexemeIds).toContain("lex_thank_you");
-    expect(combined[2].lexemeIds).toContain("vlex_home_kettle");
+    expect(combined[2].lexemeIds).toContain("vlex_food_garlic");
+    expect(combined[3].lexemeIds).toContain("vlex_tch_browser");
   });
 });
