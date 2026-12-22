@@ -22,7 +22,7 @@
             "noteAz": "Vergüldən sonra «that» olmaz — insan üçün «who», əşya üçün «which» yazın!"
           },
           {
-            "az": "Çıxışı tamaşaçıları ruhlandıran bəstəkar / dünən danışdığımız qadın / tələbələrin pulsuz girdiyi plan",
+            "az": "Çıxışı tamaşaçıları ruhlandıran bəstəkar gülümsədi. / Danışdığımız qadın şah əsər yaratdı. / Bu, tələbələrin sərgini pulsuz ziyarət etdiyi bir plandır.",
             "en": "The composer, whose performance inspired the audience, smiled. / The woman with whom we spoke created a masterpiece. / This is a plan whereby students visit the exhibition for free.",
             "audioText": "The composer, whose performance inspired the audience, smiled. The woman with whom we spoke created a masterpiece. This is a plan whereby students visit the exhibition for free.",
             "wrongEn": "The composer, who performance inspired the audience, smiled.",
@@ -85,7 +85,10 @@
         {
           "id": "u29-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_whose", "lex_whom"],
+          "lexemeIds": [
+            "lex_whose",
+            "lex_whom"
+          ],
           "wordEn": "whose / whom",
           "audioText": "whose, whom",
           "icon": "link",
@@ -103,7 +106,9 @@
         {
           "id": "u29-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_whereby"],
+          "lexemeIds": [
+            "lex_whereby"
+          ],
           "wordEn": "whereby",
           "audioText": "whereby",
           "icon": "link",
@@ -121,11 +126,14 @@
         {
           "id": "u29-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_masterpiece", "lex_exhibition"],
+          "lexemeIds": [
+            "lex_masterpiece",
+            "lex_exhibition"
+          ],
           "wordEn": "masterpiece / exhibition",
           "audioText": "masterpiece, exhibition",
           "icon": "award",
-          "phoneticHintAz": "«MƏS-tır-pi:s» (şah əsər) | «ek-sı-Bİ-şın» (sərgi — «h» oxunmur!)",
+          "phoneticHintAz": "«MƏS-tır-pi:s» | «ek-sı-Bİ-şın» («h» oxunmur!)",
           "promptAz": "«masterpiece» və «exhibition» sözlərinin mənası nədir?",
           "options": [
             "şah əsər və sərgi",
@@ -139,7 +147,9 @@
         {
           "id": "u29-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_sculpture"],
+          "lexemeIds": [
+            "lex_sculpture"
+          ],
           "wordEn": "sculpture",
           "audioText": "sculpture",
           "icon": "landmark",
@@ -157,11 +167,14 @@
         {
           "id": "u29-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_admire", "lex_unique"],
+          "lexemeIds": [
+            "lex_admire",
+            "lex_unique"
+          ],
           "wordEn": "admire / unique",
           "audioText": "admire, unique",
           "icon": "sparkles",
-          "phoneticHintAz": "«ıd-MAY-ır» (heyran olmaq) | «yu:-Nİ:K» (bənzərsiz — «que» = «k»)",
+          "phoneticHintAz": "«ıd-MAY-ır» | «yu:-Nİ:K» («que» = «k»)",
           "promptAz": "«admire» və «unique» sözlərinin mənası nədir?",
           "options": [
             "heyran olmaq və bənzərsiz (nadir)",
@@ -175,26 +188,54 @@
         {
           "id": "u29-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_my", "lex_friend", "lex_whose", "lex_exhibition", "lex_open", "lex_yesterday", "lex_made", "lex_a", "lex_masterpiece"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_friend",
+            "lex_whose",
+            "lex_exhibition",
+            "lex_open",
+            "lex_yesterday",
+            "lex_made",
+            "lex_a",
+            "lex_masterpiece"
+          ],
           "promptAz": "Yiyəlik bildirən nisbi əvəzliyi seçin:",
           "translationAz": "Sərgisi dünən açılan dostum şah əsər yaratdı.",
           "sentenceBefore": "My friend,",
           "sentenceAfter": "exhibition opened yesterday, made a masterpiece.",
           "audioText": "My friend, whose exhibition opened yesterday, made a masterpiece.",
-          "options": ["whose", "who", "that"],
+          "options": [
+            "whose",
+            "who",
+            "that"
+          ],
           "correctAnswer": "whose",
           "explanationAz": "«exhibition» (sərgi) dostuma aid olduğu üçün yiyəlik bildirən «whose» seçilir! Vergüldən sonra «that» olmaz."
         },
         {
           "id": "u29-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_woman", "lex_with", "lex_whom", "lex_we", "lex_speak", "lex_made", "lex_unique", "lex_sculpture"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_woman",
+            "lex_with",
+            "lex_whom",
+            "lex_we",
+            "lex_speak",
+            "lex_made",
+            "lex_unique",
+            "lex_sculpture"
+          ],
           "promptAz": "Sözönündən («with») sonra gələn rəsmi əvəzliyi seçin:",
           "translationAz": "Danışdığımız qadın bənzərsiz bir heykəl düzəltdi.",
-          "sentenceBefore": "The woman, with",
-          "sentenceAfter": "we spoke, made a unique sculpture.",
-          "audioText": "The woman, with whom we spoke, made a unique sculpture.",
-          "options": ["whom", "who", "that"],
+          "sentenceBefore": "The woman with",
+          "sentenceAfter": "we spoke made a unique sculpture.",
+          "audioText": "The woman with whom we spoke made a unique sculpture.",
+          "options": [
+            "whom",
+            "who",
+            "that"
+          ],
           "correctAnswer": "whom",
           "explanationAz": "«with», «to», «for» kimi sözönülərindən sonra dərhal insan üçün yalnız rəsmi «whom» işlənir!"
         },
@@ -202,46 +243,150 @@
           "id": "u29-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_is", "lex_a", "lex_plan", "lex_whereby", "lex_student", "lex_visit", "lex_the", "lex_exhibition", "lex_for", "lex_free"],
-          "prompt": "Bu, tələbələrin sərgini pulsuz ziyarət edə bildiyi bir plandır.",
+          "lexemeIds": [
+            "lex_this",
+            "lex_is",
+            "lex_a",
+            "lex_plan",
+            "lex_whereby",
+            "lex_student",
+            "lex_visit",
+            "lex_the",
+            "lex_exhibition",
+            "lex_for",
+            "lex_free"
+          ],
+          "prompt": "Bu, tələbələrin sərgini pulsuz ziyarət etdiyi bir plandır.",
           "audioText": "This is a plan whereby students visit the exhibition for free.",
           "correctSentence": "This is a plan whereby students visit the exhibition for free",
-          "tiles": ["This", "is", "a", "plan", "whereby", "students", "visit", "the", "exhibition", "for", "free", "whose", "whom"],
+          "tiles": [
+            "This",
+            "is",
+            "a",
+            "plan",
+            "whereby",
+            "students",
+            "visit",
+            "the",
+            "exhibition",
+            "for",
+            "free",
+            "whose",
+            "whom"
+          ],
           "explanationAz": "«a plan whereby...» = «vasitəsilə ... edilən bir plan». Rəsmi B2 yazılı üslubunda çox işlənir."
         },
         {
           "id": "u29-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_people", "lex_admire", "lex_this", "lex_unique", "lex_sculpture", "lex_and", "lex_masterpiece"],
+          "lexemeIds": [
+            "lex_people",
+            "lex_admire",
+            "lex_this",
+            "lex_unique",
+            "lex_sculpture",
+            "lex_and",
+            "lex_masterpiece"
+          ],
           "prompt": "İnsanlar bu bənzərsiz heykələ və şah əsərə heyran olurlar.",
           "audioText": "People admire this unique sculpture and masterpiece.",
           "correctSentence": "People admire this unique sculpture and masterpiece",
-          "tiles": ["People", "admire", "this", "unique", "sculpture", "and", "masterpiece", "exhibition", "whereby"],
+          "tiles": [
+            "People",
+            "admire",
+            "this",
+            "unique",
+            "sculpture",
+            "and",
+            "masterpiece",
+            "exhibition",
+            "whereby"
+          ],
           "explanationAz": "«admire» birbaşa tamamlıq alır («to»suz!): «admire this unique sculpture and masterpiece»."
         },
         {
           "id": "u29-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_my", "lex_friend", "lex_whose", "lex_exhibition", "lex_open", "lex_yesterday", "lex_made", "lex_a", "lex_unique", "lex_masterpiece"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_friend",
+            "lex_whose",
+            "lex_exhibition",
+            "lex_open",
+            "lex_yesterday",
+            "lex_made",
+            "lex_a",
+            "lex_unique",
+            "lex_masterpiece"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "My friend, whose exhibition opened yesterday, made a unique masterpiece.",
           "meaningAz": "Sərgisi dünən açılan dostum bənzərsiz bir şah əsər yaratdı.",
           "correctSentence": "My friend whose exhibition opened yesterday made a unique masterpiece",
-          "tiles": ["My", "friend", "whose", "exhibition", "opened", "yesterday", "made", "a", "unique", "masterpiece", "whom", "sculpture"],
+          "tiles": [
+            "My",
+            "friend",
+            "whose",
+            "exhibition",
+            "opened",
+            "yesterday",
+            "made",
+            "a",
+            "unique",
+            "masterpiece",
+            "whom",
+            "sculpture"
+          ],
           "explanationAz": "Vergüllə ayrılan «whose exhibition opened yesterday» əlavə nisbi cümləsidir."
         },
         {
           "id": "u29-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_whose", "lex_whom", "lex_whereby", "lex_masterpiece", "lex_sculpture"],
+          "lexemeIds": [
+            "lex_whose",
+            "lex_whom",
+            "lex_whereby",
+            "lex_masterpiece",
+            "lex_sculpture"
+          ],
           "promptAz": "Yeni sözləri mənaları ilə uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "kimin / hansının", "en": "whose", "audioText": "whose", "lexemeId": "lex_whose" },
-            { "id": "p2", "az": "kimi / kimə (rəsmi)", "en": "whom", "audioText": "whom", "lexemeId": "lex_whom" },
-            { "id": "p3", "az": "vasitəsilə (rəsmi)", "en": "whereby", "audioText": "whereby", "lexemeId": "lex_whereby" },
-            { "id": "p4", "az": "şah əsər", "en": "masterpiece", "audioText": "masterpiece", "lexemeId": "lex_masterpiece" },
-            { "id": "p5", "az": "heykəl", "en": "sculpture", "audioText": "sculpture", "lexemeId": "lex_sculpture" }
+            {
+              "id": "p1",
+              "az": "kimin / hansının",
+              "en": "whose",
+              "audioText": "whose",
+              "lexemeId": "lex_whose"
+            },
+            {
+              "id": "p2",
+              "az": "kimi / kimə (rəsmi)",
+              "en": "whom",
+              "audioText": "whom",
+              "lexemeId": "lex_whom"
+            },
+            {
+              "id": "p3",
+              "az": "vasitəsilə (rəsmi)",
+              "en": "whereby",
+              "audioText": "whereby",
+              "lexemeId": "lex_whereby"
+            },
+            {
+              "id": "p4",
+              "az": "şah əsər",
+              "en": "masterpiece",
+              "audioText": "masterpiece",
+              "lexemeId": "lex_masterpiece"
+            },
+            {
+              "id": "p5",
+              "az": "heykəl",
+              "en": "sculpture",
+              "audioText": "sculpture",
+              "lexemeId": "lex_sculpture"
+            }
           ],
           "explanationAz": "Əla! Əlavə nisbi əvəzlikləri və sənət sözlərini mənimsədiniz."
         },
@@ -249,14 +394,31 @@
           "id": "u29-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_woman", "lex_with", "lex_whom", "lex_we", "lex_speak", "lex_yesterday", "lex_create", "lex_a", "lex_unique", "lex_masterpiece"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_woman",
+            "lex_with",
+            "lex_whom",
+            "lex_we",
+            "lex_speak",
+            "lex_yesterday",
+            "lex_create",
+            "lex_a",
+            "lex_unique",
+            "lex_masterpiece"
+          ],
           "prompt": "Dünən danışdığımız qadın bənzərsiz bir şah əsər yaratdı.",
           "contextHintAz": "Rəsmi «with whom» qəlibindən istifadə edin",
           "audioText": "The woman with whom we spoke yesterday created a unique masterpiece.",
           "correctAnswer": "The woman with whom we spoke yesterday created a unique masterpiece",
           "acceptedAnswers": [
             "The woman whom we spoke with yesterday created a unique masterpiece",
-            "The woman whom we spoke to yesterday created a unique masterpiece"
+            "The woman whom we spoke to yesterday created a unique masterpiece",
+            "The woman to whom we spoke yesterday created a unique masterpiece",
+            "The woman with whom we talked yesterday created a unique masterpiece",
+            "The woman with whom we spoke yesterday made a unique masterpiece",
+            "The woman whom we spoke with yesterday made a unique masterpiece",
+            "The woman to whom we spoke yesterday made a unique masterpiece"
           ],
           "explanationAz": "Rəsmi üslubda «with whom we spoke» formasından istifadə olunur."
         }
@@ -275,11 +437,14 @@
         {
           "id": "u29-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_heritage", "lex_architecture"],
+          "lexemeIds": [
+            "lex_heritage",
+            "lex_architecture"
+          ],
           "wordEn": "heritage / architecture",
           "audioText": "heritage, architecture",
           "icon": "landmark",
-          "phoneticHintAz": "«HE-ri-tic» (mədəni irs) | «A:R-ki-tek-çır» (memarlıq — «ch» = «k»)",
+          "phoneticHintAz": "«HE-ri-tic» | «A:R-ki-tek-çır» («ch» = «k»)",
           "promptAz": "«heritage» və «architecture» sözlərinin mənası nədir?",
           "options": [
             "mədəni irs və memarlıq",
@@ -293,7 +458,9 @@
         {
           "id": "u29-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_monument"],
+          "lexemeIds": [
+            "lex_monument"
+          ],
           "wordEn": "monument",
           "audioText": "monument",
           "icon": "building",
@@ -311,7 +478,10 @@
         {
           "id": "u29-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_preserve", "lex_restore"],
+          "lexemeIds": [
+            "lex_preserve",
+            "lex_restore"
+          ],
           "wordEn": "preserve / restore",
           "audioText": "preserve, restore",
           "icon": "shield",
@@ -329,11 +499,14 @@
         {
           "id": "u29-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_represent", "lex_symbol"],
+          "lexemeIds": [
+            "lex_represent",
+            "lex_symbol"
+          ],
           "wordEn": "represent / symbol",
           "audioText": "represent, symbol",
           "icon": "star",
-          "phoneticHintAz": "«rep-ri-ZENT» (təmsil etmək) | «SİM-bıl» (simvol / rəmz)",
+          "phoneticHintAz": "«rep-ri-ZENT» | «SİM-bıl»",
           "promptAz": "«represent» və «symbol» sözlərinin mənası nədir?",
           "options": [
             "təmsil etmək və simvol (rəmz)",
@@ -347,11 +520,13 @@
         {
           "id": "u29-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_authentic"],
+          "lexemeIds": [
+            "lex_authentic"
+          ],
           "wordEn": "authentic",
           "audioText": "authentic",
           "icon": "check",
-          "phoneticHintAz": "«o:-THEN-tik» — «th» nəfəsli oxunur; əsl / orijinal",
+          "phoneticHintAz": "«o:-THEN-tik» — «th» dilin ucu dişlərin arasında kar oxunur",
           "promptAz": "«authentic» sifəti nə bildirir?",
           "options": [
             "əsl / orijinal / həqiqi",
@@ -365,26 +540,49 @@
         {
           "id": "u29-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_build", "lex_the", "lex_monument", "lex_represent", "lex_our", "lex_heritage"],
+          "lexemeIds": [
+            "lex_build",
+            "lex_the",
+            "lex_monument",
+            "lex_represent",
+            "lex_our",
+            "lex_heritage"
+          ],
           "promptAz": "Məchul feli bağlama («V3») formasını seçin:",
           "translationAz": "1890-cı ildə tikilən bu abidə bizim irsimizi təmsil edir.",
           "sentenceBefore": "",
           "sentenceAfter": "in 1890, the monument represents our heritage.",
           "audioText": "Built in 1890, the monument represents our heritage.",
-          "options": ["Built", "Building", "Build"],
+          "options": [
+            "Built",
+            "Building",
+            "Build"
+          ],
           "correctAnswer": "Built",
           "explanationAz": "Abidə özü tikmir, «tikilmiş» olduğu üçün məchul feli bağlama olan «V3» («Built») işlənir!"
         },
         {
           "id": "u29-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_walk", "lex_old", "lex_street", "lex_we", "lex_admire", "lex_authentic", "lex_architecture"],
+          "lexemeIds": [
+            "lex_walk",
+            "lex_old",
+            "lex_street",
+            "lex_we",
+            "lex_admire",
+            "lex_authentic",
+            "lex_architecture"
+          ],
           "promptAz": "Məlum feli bağlama («-ing») formasını seçin:",
           "translationAz": "Köhnə küçədə gəzərkən biz əsl memarlığa heyran olduq.",
           "sentenceBefore": "",
           "sentenceAfter": "through the old street, we admired the authentic architecture.",
           "audioText": "Walking through the old street, we admired the authentic architecture.",
-          "options": ["Walking", "Walked", "Walk"],
+          "options": [
+            "Walking",
+            "Walked",
+            "Walk"
+          ],
           "correctAnswer": "Walking",
           "explanationAz": "Hərəkəti biz etdiyimiz üçün (məlum) «-ing» forması («Walking») seçilir!"
         },
@@ -392,46 +590,142 @@
           "id": "u29-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_must", "lex_preserve", "lex_our", "lex_heritage", "lex_and", "lex_old", "lex_monument"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_must",
+            "lex_preserve",
+            "lex_our",
+            "lex_heritage",
+            "lex_and",
+            "lex_old",
+            "lex_monument"
+          ],
           "prompt": "Biz irsimizi və köhnə abidələri qoruyub saxlamalıyıq.",
           "audioText": "We must preserve our heritage and old monuments.",
           "correctSentence": "We must preserve our heritage and old monuments",
-          "tiles": ["We", "must", "preserve", "our", "heritage", "and", "old", "monuments", "restore", "represent"],
+          "tiles": [
+            "We",
+            "must",
+            "preserve",
+            "our",
+            "heritage",
+            "and",
+            "old",
+            "monuments",
+            "restore",
+            "represent"
+          ],
           "explanationAz": "«preserve» — olduğu kimi qoruyub saxlamaq; «monuments» cəmdədir."
         },
         {
           "id": "u29-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_symbol", "lex_represent", "lex_our", "lex_city", "lex_authentic", "lex_architecture"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_symbol",
+            "lex_represent",
+            "lex_our",
+            "lex_city",
+            "lex_authentic",
+            "lex_architecture"
+          ],
           "prompt": "Bu simvol şəhərimizin əsl memarlığını təmsil edir.",
           "audioText": "This symbol represents our city's authentic architecture.",
           "correctSentence": "This symbol represents our city's authentic architecture",
-          "tiles": ["This", "symbol", "represents", "our", "city's", "authentic", "architecture", "heritage", "monument"],
+          "tiles": [
+            "This",
+            "symbol",
+            "represents",
+            "our",
+            "city's",
+            "authentic",
+            "architecture",
+            "heritage",
+            "monument"
+          ],
           "explanationAz": "«This symbol represents...» — tək mübtəda olduğu üçün «represents» sonuna «-s» alır."
         },
         {
           "id": "u29-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_restore", "lex_last", "lex_year", "lex_the", "lex_authentic", "lex_monument", "lex_is", "lex_open", "lex_today"],
+          "lexemeIds": [
+            "lex_restore",
+            "lex_last",
+            "lex_year",
+            "lex_the",
+            "lex_authentic",
+            "lex_monument",
+            "lex_is",
+            "lex_open",
+            "lex_today"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Restored last year, the authentic monument is open today.",
           "meaningAz": "Keçən il bərpa edilən orijinal abidə bu gün açıqdır.",
           "correctSentence": "Restored last year the authentic monument is open today",
-          "tiles": ["Restored", "last", "year", "the", "authentic", "monument", "is", "open", "today", "Preserved", "Restoring"],
+          "tiles": [
+            "Restored",
+            "last",
+            "year",
+            "the",
+            "authentic",
+            "monument",
+            "is",
+            "open",
+            "today",
+            "Preserved",
+            "Restoring"
+          ],
           "explanationAz": "«Restored last year, ...» — «V3» məchul feli bağlama cümləsinin klassik nümunəsidir!"
         },
         {
           "id": "u29-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_heritage", "lex_architecture", "lex_preserve", "lex_restore", "lex_symbol"],
+          "lexemeIds": [
+            "lex_heritage",
+            "lex_architecture",
+            "lex_preserve",
+            "lex_restore",
+            "lex_symbol"
+          ],
           "promptAz": "Memarlıq və irs sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "mədəni irs", "en": "heritage", "audioText": "heritage", "lexemeId": "lex_heritage" },
-            { "id": "p2", "az": "memarlıq", "en": "architecture", "audioText": "architecture", "lexemeId": "lex_architecture" },
-            { "id": "p3", "az": "qoruyub saxlamaq", "en": "preserve", "audioText": "preserve", "lexemeId": "lex_preserve" },
-            { "id": "p4", "az": "bərpa etmək", "en": "restore", "audioText": "restore", "lexemeId": "lex_restore" },
-            { "id": "p5", "az": "simvol / rəmz", "en": "symbol", "audioText": "symbol", "lexemeId": "lex_symbol" }
+            {
+              "id": "p1",
+              "az": "mədəni irs",
+              "en": "heritage",
+              "audioText": "heritage",
+              "lexemeId": "lex_heritage"
+            },
+            {
+              "id": "p2",
+              "az": "memarlıq",
+              "en": "architecture",
+              "audioText": "architecture",
+              "lexemeId": "lex_architecture"
+            },
+            {
+              "id": "p3",
+              "az": "qoruyub saxlamaq",
+              "en": "preserve",
+              "audioText": "preserve",
+              "lexemeId": "lex_preserve"
+            },
+            {
+              "id": "p4",
+              "az": "bərpa etmək",
+              "en": "restore",
+              "audioText": "restore",
+              "lexemeId": "lex_restore"
+            },
+            {
+              "id": "p5",
+              "az": "simvol / rəmz",
+              "en": "symbol",
+              "audioText": "symbol",
+              "lexemeId": "lex_symbol"
+            }
           ],
           "explanationAz": "Əla! «preserve / restore» və mədəni irs lüğətini tam öyrəndiniz."
         },
@@ -439,13 +733,26 @@
           "id": "u29-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_restore", "lex_last", "lex_year", "lex_this", "lex_monument", "lex_is", "lex_a", "lex_symbol", "lex_our", "lex_heritage"],
+          "lexemeIds": [
+            "lex_restore",
+            "lex_last",
+            "lex_year",
+            "lex_this",
+            "lex_monument",
+            "lex_is",
+            "lex_a",
+            "lex_symbol",
+            "lex_our",
+            "lex_heritage"
+          ],
           "prompt": "Keçən il bərpa edilən bu abidə irsimizin simvoludur.",
           "contextHintAz": "Məchul feli bağlama («Restored...») ilə başlayın",
           "audioText": "Restored last year, this monument is a symbol of our heritage.",
           "correctAnswer": "Restored last year, this monument is a symbol of our heritage",
           "acceptedAnswers": [
-            "This monument, restored last year, is a symbol of our heritage"
+            "This monument, restored last year, is a symbol of our heritage",
+            "Restored last year, this monument is the symbol of our heritage",
+            "This monument, restored last year, is the symbol of our heritage"
           ],
           "explanationAz": "Həm başda «Restored last year, this monument...», həm də ortada vergüllərlə «This monument, restored last year,...» doğrudur!"
         }
@@ -464,11 +771,14 @@
         {
           "id": "u29-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_literature", "lex_novel"],
+          "lexemeIds": [
+            "lex_literature",
+            "lex_novel"
+          ],
           "wordEn": "literature / novel",
           "audioText": "literature, novel",
           "icon": "book",
-          "phoneticHintAz": "«Lİ-tı-rı-çır» (ədəbiyyat) | «NA-vıl» (roman)",
+          "phoneticHintAz": "«Lİ-tı-rı-çır» | «NA-vıl»",
           "promptAz": "«literature» və «novel» sözlərinin mənası nədir?",
           "options": [
             "ədəbiyyat və roman",
@@ -482,11 +792,13 @@
         {
           "id": "u29-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_poet"],
+          "lexemeIds": [
+            "lex_poet"
+          ],
           "wordEn": "poet",
           "audioText": "poet",
           "icon": "pen",
-          "phoneticHintAz": "«PO-ıt» — iki aydın heca ilə oxunur",
+          "phoneticHintAz": "«POU-ıt» — iki aydın heca ilə oxunur",
           "promptAz": "«poet» sözü nə deməkdir?",
           "options": [
             "şair",
@@ -500,11 +812,13 @@
         {
           "id": "u29-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_composer"],
+          "lexemeIds": [
+            "lex_composer"
+          ],
           "wordEn": "composer",
           "audioText": "composer",
           "icon": "headphones",
-          "phoneticHintAz": "«kım-PO-zır» — vurğu ikinci hecadadır",
+          "phoneticHintAz": "«kım-POU-zır» — vurğu ikinci hecadadır",
           "promptAz": "«composer» sözünün mənası nədir?",
           "options": [
             "bəstəkar",
@@ -518,11 +832,14 @@
         {
           "id": "u29-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_performance", "lex_audience"],
+          "lexemeIds": [
+            "lex_performance",
+            "lex_audience"
+          ],
           "wordEn": "performance / audience",
           "audioText": "performance, audience",
           "icon": "mic",
-          "phoneticHintAz": "«pır-FO:R-mıns» (çıxış / tamaşa) | «O:-di-ıns» (tamaşaçılar / auditoriya)",
+          "phoneticHintAz": "«pır-FO:R-mıns» | «O:-di-ıns»",
           "promptAz": "«performance» və «audience» sözləri nə bildirir?",
           "options": [
             "çıxış (tamaşa) və tamaşaçılar (auditoriya)",
@@ -536,7 +853,9 @@
         {
           "id": "u29-l3-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_inspire"],
+          "lexemeIds": [
+            "lex_inspire"
+          ],
           "wordEn": "inspire",
           "audioText": "inspire",
           "icon": "lightbulb",
@@ -554,26 +873,52 @@
         {
           "id": "u29-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_who", "lex_was", "lex_a", "lex_poet", "lex_still", "lex_inspire", "lex_modern", "lex_literature"],
+          "lexemeIds": [
+            "lex_who",
+            "lex_was",
+            "lex_a",
+            "lex_poet",
+            "lex_still",
+            "lex_inspire",
+            "lex_modern",
+            "lex_literature"
+          ],
           "promptAz": "İnsan üçün vergüldən sonra düzgün nisbi əvəzliyi seçin:",
           "translationAz": "Böyük şair olan Nizami hələ də müasir ədəbiyyata ilham verir.",
           "sentenceBefore": "Nizami,",
           "sentenceAfter": "was a great poet, still inspires modern literature.",
           "audioText": "Nizami, who was a great poet, still inspires modern literature.",
-          "options": ["who", "that", "which"],
+          "options": [
+            "who",
+            "that",
+            "which"
+          ],
           "correctAnswer": "who",
           "explanationAz": "Vergüllə ayrılan əlavə nisbi cümlədə insan üçün «who» işlənir — «that» HEÇ VAXT olmaz!"
         },
         {
           "id": "u29-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_this", "lex_novel", "lex_which", "lex_inspire", "lex_people"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_novel",
+            "lex_which",
+            "lex_inspire",
+            "lex_people",
+            "lex_come",
+            "lex_last",
+            "lex_year"
+          ],
           "promptAz": "Əşya (roman) üçün vergüldən sonra düzgün nisbi əvəzliyi seçin:",
           "translationAz": "Keçən il nəşr olunan bu roman gəncləri ruhlandırır.",
           "sentenceBefore": "This novel,",
           "sentenceAfter": "came out last year, inspires young people.",
           "audioText": "This novel, which came out last year, inspires young people.",
-          "options": ["which", "that", "who"],
+          "options": [
+            "which",
+            "that",
+            "who"
+          ],
           "correctAnswer": "which",
           "explanationAz": "Vergüldən sonra əşya və ya kitab («This novel») üçün yalnız «which» işlənir, «that» olmaz!"
         },
@@ -581,46 +926,138 @@
           "id": "u29-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_composer", "lex_performance", "lex_inspire", "lex_whole", "lex_audience"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_composer",
+            "lex_performance",
+            "lex_inspire",
+            "lex_whole",
+            "lex_audience"
+          ],
           "prompt": "Bəstəkarın çıxışı bütün tamaşaçıları ruhlandırdı.",
           "audioText": "The composer's performance inspired the whole audience.",
           "correctSentence": "The composer's performance inspired the whole audience",
-          "tiles": ["The", "composer's", "performance", "inspired", "the", "whole", "audience", "poet's", "novel"],
+          "tiles": [
+            "The",
+            "composer's",
+            "performance",
+            "inspired",
+            "the",
+            "whole",
+            "audience",
+            "poet's",
+            "novel"
+          ],
           "explanationAz": "«the whole audience» = «bütün auditoriya / bütün tamaşaçılar»."
         },
         {
           "id": "u29-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_novel", "lex_inspire", "lex_people", "lex_who", "lex_love", "lex_literature"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_novel",
+            "lex_inspire",
+            "lex_people",
+            "lex_who",
+            "lex_love",
+            "lex_literature"
+          ],
           "prompt": "Bu roman ədəbiyyatı sevən insanları ruhlandırır.",
           "audioText": "This novel inspires people who love literature.",
           "correctSentence": "This novel inspires people who love literature",
-          "tiles": ["This", "novel", "inspires", "people", "who", "love", "literature", "poet", "which"],
+          "tiles": [
+            "This",
+            "novel",
+            "inspires",
+            "people",
+            "who",
+            "love",
+            "literature",
+            "poet",
+            "which"
+          ],
           "explanationAz": "«people who love literature» — təyinedici nisbi cümlədir, ona görə vergül yoxdur."
         },
         {
           "id": "u29-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_the", "lex_composer", "lex_whose", "lex_performance", "lex_inspire", "lex_audience", "lex_love", "lex_literature"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_composer",
+            "lex_whose",
+            "lex_performance",
+            "lex_inspire",
+            "lex_audience",
+            "lex_love",
+            "lex_literature"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "The composer, whose performance inspired the audience, loves literature.",
           "meaningAz": "Çıxışı tamaşaçıları ruhlandıran bəstəkar ədəbiyyatı sevir.",
           "correctSentence": "The composer whose performance inspired the audience loves literature",
-          "tiles": ["The", "composer", "whose", "performance", "inspired", "the", "audience", "loves", "literature", "whom", "novel"],
+          "tiles": [
+            "The",
+            "composer",
+            "whose",
+            "performance",
+            "inspired",
+            "the",
+            "audience",
+            "loves",
+            "literature",
+            "whom",
+            "novel"
+          ],
           "explanationAz": "Əlavə nisbi cümlə («whose performance inspired the audience») vergüllərlə ayrılır."
         },
         {
           "id": "u29-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_literature", "lex_novel", "lex_poet", "lex_composer", "lex_audience"],
+          "lexemeIds": [
+            "lex_literature",
+            "lex_novel",
+            "lex_poet",
+            "lex_composer",
+            "lex_audience"
+          ],
           "promptAz": "Ədəbiyyat və səhnə sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "ədəbiyyat", "en": "literature", "audioText": "literature", "lexemeId": "lex_literature" },
-            { "id": "p2", "az": "roman", "en": "novel", "audioText": "novel", "lexemeId": "lex_novel" },
-            { "id": "p3", "az": "şair", "en": "poet", "audioText": "poet", "lexemeId": "lex_poet" },
-            { "id": "p4", "az": "bəstəkar", "en": "composer", "audioText": "composer", "lexemeId": "lex_composer" },
-            { "id": "p5", "az": "tamaşaçılar", "en": "audience", "audioText": "audience", "lexemeId": "lex_audience" }
+            {
+              "id": "p1",
+              "az": "ədəbiyyat",
+              "en": "literature",
+              "audioText": "literature",
+              "lexemeId": "lex_literature"
+            },
+            {
+              "id": "p2",
+              "az": "roman",
+              "en": "novel",
+              "audioText": "novel",
+              "lexemeId": "lex_novel"
+            },
+            {
+              "id": "p3",
+              "az": "şair",
+              "en": "poet",
+              "audioText": "poet",
+              "lexemeId": "lex_poet"
+            },
+            {
+              "id": "p4",
+              "az": "bəstəkar",
+              "en": "composer",
+              "audioText": "composer",
+              "lexemeId": "lex_composer"
+            },
+            {
+              "id": "p5",
+              "az": "tamaşaçılar",
+              "en": "audience",
+              "audioText": "audience",
+              "lexemeId": "lex_audience"
+            }
           ],
           "explanationAz": "Əla! Ədəbiyyat və musiqi lüğətini tam mənimsədiniz."
         },
@@ -628,13 +1065,21 @@
           "id": "u29-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_performance", "lex_inspire", "lex_the", "lex_whole", "lex_audience"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_performance",
+            "lex_inspire",
+            "lex_the",
+            "lex_whole",
+            "lex_audience"
+          ],
           "prompt": "Bu çıxış bütün tamaşaçıları ruhlandırdı.",
           "audioText": "This performance inspired the whole audience.",
           "correctAnswer": "This performance inspired the whole audience",
           "acceptedAnswers": [
             "This performance inspired the entire audience",
-            "This performance inspired all the audience"
+            "This performance inspired all the audience",
+            "This performance inspired all of the audience"
           ],
           "explanationAz": "«This performance inspired the whole audience.» — «inspire» feli birbaşa tamamlıq alır."
         }
@@ -653,11 +1098,14 @@
         {
           "id": "u29-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_critic", "lex_review"],
+          "lexemeIds": [
+            "lex_critic",
+            "lex_review"
+          ],
           "wordEn": "critic / review",
           "audioText": "critic, review",
           "icon": "newspaper",
-          "phoneticHintAz": "«KRİ-tik» (tənqidçi) | «ri-VYU:» (rəy / tənqidi məqalə)",
+          "phoneticHintAz": "«KRİ-tik» | «ri-VYU:»",
           "promptAz": "«critic» və «review» sözlərinin mənası nədir?",
           "options": [
             "tənqidçi və rəy (tənqidi məqalə)",
@@ -671,7 +1119,9 @@
         {
           "id": "u29-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_contemporary"],
+          "lexemeIds": [
+            "lex_contemporary"
+          ],
           "wordEn": "contemporary",
           "audioText": "contemporary",
           "icon": "sparkles",
@@ -689,11 +1139,14 @@
         {
           "id": "u29-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_remarkable", "lex_fascinating"],
+          "lexemeIds": [
+            "lex_remarkable",
+            "lex_fascinating"
+          ],
           "wordEn": "remarkable / fascinating",
           "audioText": "remarkable, fascinating",
           "icon": "star",
-          "phoneticHintAz": "«ri-MA:R-kı-bıl» (diqqətəlayiq) | «FƏ-si-ney-tinq» (valehedici — «sc» = «s»)",
+          "phoneticHintAz": "«ri-MA:R-kı-bıl» | «FƏ-si-ney-tinq» («sc» = «s»)",
           "promptAz": "«remarkable» və «fascinating» sözləri nə bildirir?",
           "options": [
             "diqqətəlayiq və valehedici (çox maraqlı)",
@@ -707,7 +1160,9 @@
         {
           "id": "u29-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_breathtaking"],
+          "lexemeIds": [
+            "lex_breathtaking"
+          ],
           "wordEn": "breathtaking",
           "audioText": "breathtaking",
           "icon": "camera",
@@ -725,7 +1180,9 @@
         {
           "id": "u29-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_vivid"],
+          "lexemeIds": [
+            "lex_vivid"
+          ],
           "wordEn": "vivid",
           "audioText": "vivid",
           "icon": "sun",
@@ -743,26 +1200,50 @@
         {
           "id": "u29-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_critic", "lex_write", "lex_a", "lex_remarkable", "lex_review", "lex_exhibition"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_critic",
+            "lex_write",
+            "lex_a",
+            "lex_remarkable",
+            "lex_review",
+            "lex_exhibition"
+          ],
           "promptAz": "Məntiqi ismi seçin:",
           "translationAz": "Tənqidçi sərgi haqqında diqqətəlayiq bir rəy yazdı.",
           "sentenceBefore": "The critic wrote a remarkable",
           "sentenceAfter": "of the exhibition.",
           "audioText": "The critic wrote a remarkable review of the exhibition.",
-          "options": ["review", "critic", "audience"],
+          "options": [
+            "review",
+            "critic",
+            "audience"
+          ],
           "correctAnswer": "review",
           "explanationAz": "Tənqidçinin yazdığı yazı «review» (rəy / tənqidi məqalə) adlanır!"
         },
         {
           "id": "u29-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_walk", "lex_museum", "lex_we", "lex_saw", "lex_a", "lex_breathtaking", "lex_baku"],
+          "lexemeIds": [
+            "lex_walk",
+            "lex_museum",
+            "lex_we",
+            "lex_saw",
+            "lex_a",
+            "lex_breathtaking",
+            "lex_baku"
+          ],
           "promptAz": "Mənzərə üçün ən güclü B2 sifətini seçin:",
           "translationAz": "Muzeydən çıxarkən biz Bakının nəfəskəsici mənzərəsini gördük.",
           "sentenceBefore": "Walking out of the museum, we saw a",
           "sentenceAfter": "view of Baku.",
           "audioText": "Walking out of the museum, we saw a breathtaking view of Baku.",
-          "options": ["breathtaking", "weak", "tiny"],
+          "options": [
+            "breathtaking",
+            "weak",
+            "tiny"
+          ],
           "correctAnswer": "breathtaking",
           "explanationAz": "«a breathtaking view» — «nəfəskəsici mənzərə» sabit B2 birləşməsidir."
         },
@@ -770,47 +1251,142 @@
           "id": "u29-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_critic", "lex_write", "lex_a", "lex_fascinating", "lex_review", "lex_this", "lex_contemporary", "lex_work"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_critic",
+            "lex_write",
+            "lex_a",
+            "lex_fascinating",
+            "lex_review",
+            "lex_this",
+            "lex_contemporary",
+            "lex_work"
+          ],
           "prompt": "Tənqidçi bu müasir əsər haqqında valehedici bir rəy yazdı.",
           "audioText": "The critic wrote a fascinating review of this contemporary work.",
           "correctSentence": "The critic wrote a fascinating review of this contemporary work",
-          "tiles": ["The", "critic", "wrote", "a", "fascinating", "review", "of", "this", "contemporary", "work", "vivid", "novel"],
+          "tiles": [
+            "The",
+            "critic",
+            "wrote",
+            "a",
+            "fascinating",
+            "review",
+            "of",
+            "this",
+            "contemporary",
+            "work",
+            "vivid",
+            "novel"
+          ],
           "explanationAz": "«wrote a fascinating review of...» — «... haqqında valehedici rəy yazdı»."
         },
         {
           "id": "u29-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_his", "lex_vivid", "lex_story", "lex_was", "lex_very", "lex_remarkable"],
-          "prompt": "Onun (kişi) parlaq hekayəsi çox diqqətəlayiq idi.",
+          "lexemeIds": [
+            "lex_his",
+            "lex_vivid",
+            "lex_story",
+            "lex_was",
+            "lex_very",
+            "lex_remarkable"
+          ],
+          "prompt": "Onun parlaq hekayəsi həqiqətən diqqətəlayiq idi.",
           "contextHintAz": "Kişi haqqında («his»)",
-          "audioText": "His vivid story was very remarkable.",
-          "correctSentence": "His vivid story was very remarkable",
-          "tiles": ["His", "vivid", "story", "was", "very", "remarkable", "Her", "contemporary"],
+          "audioText": "His vivid story was truly remarkable.",
+          "correctSentence": "His vivid story was truly remarkable",
+          "tiles": [
+            "His",
+            "vivid",
+            "story",
+            "was",
+            "truly",
+            "remarkable",
+            "ordinary",
+            "minor"
+          ],
           "explanationAz": "«His vivid story was very remarkable.» — «vivid story» = canlı, parlaq hekayə."
         },
         {
           "id": "u29-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_contemporary", "lex_create", "lex_a", "lex_vivid", "lex_and", "lex_breathtaking", "lex_experience"],
+          "lexemeIds": [
+            "lex_contemporary",
+            "lex_create",
+            "lex_a",
+            "lex_vivid",
+            "lex_and",
+            "lex_breathtaking",
+            "lex_experience"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Contemporary art often creates a vivid and breathtaking experience.",
           "meaningAz": "Müasir incəsənət çox vaxt parlaq və nəfəskəsici təəssürat yaradır.",
           "correctSentence": "Contemporary art often creates a vivid and breathtaking experience",
-          "tiles": ["Contemporary", "art", "often", "creates", "a", "vivid", "and", "breathtaking", "experience", "authentic", "review"],
+          "tiles": [
+            "Contemporary",
+            "art",
+            "often",
+            "creates",
+            "a",
+            "vivid",
+            "and",
+            "breathtaking",
+            "experience",
+            "authentic",
+            "review"
+          ],
           "explanationAz": "«vivid and breathtaking experience» — iki canlı B2 sifəti birləşməsi!"
         },
         {
           "id": "u29-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_critic", "lex_review", "lex_contemporary", "lex_fascinating", "lex_vivid"],
+          "lexemeIds": [
+            "lex_critic",
+            "lex_review",
+            "lex_contemporary",
+            "lex_fascinating",
+            "lex_vivid"
+          ],
           "promptAz": "Rəy və təsvir sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "tənqidçi", "en": "critic", "audioText": "critic", "lexemeId": "lex_critic" },
-            { "id": "p2", "az": "rəy / məqalə", "en": "review", "audioText": "review", "lexemeId": "lex_review" },
-            { "id": "p3", "az": "müasir / çağdaş", "en": "contemporary", "audioText": "contemporary", "lexemeId": "lex_contemporary" },
-            { "id": "p4", "az": "valehedici", "en": "fascinating", "audioText": "fascinating", "lexemeId": "lex_fascinating" },
-            { "id": "p5", "az": "parlaq / canlı", "en": "vivid", "audioText": "vivid", "lexemeId": "lex_vivid" }
+            {
+              "id": "p1",
+              "az": "tənqidçi",
+              "en": "critic",
+              "audioText": "critic",
+              "lexemeId": "lex_critic"
+            },
+            {
+              "id": "p2",
+              "az": "rəy / məqalə",
+              "en": "review",
+              "audioText": "review",
+              "lexemeId": "lex_review"
+            },
+            {
+              "id": "p3",
+              "az": "müasir / çağdaş",
+              "en": "contemporary",
+              "audioText": "contemporary",
+              "lexemeId": "lex_contemporary"
+            },
+            {
+              "id": "p4",
+              "az": "valehedici",
+              "en": "fascinating",
+              "audioText": "fascinating",
+              "lexemeId": "lex_fascinating"
+            },
+            {
+              "id": "p5",
+              "az": "parlaq / canlı",
+              "en": "vivid",
+              "audioText": "vivid",
+              "lexemeId": "lex_vivid"
+            }
           ],
           "explanationAz": "Super! Tənqid və təsvir sifətlərini əla mənimsədiniz."
         },
@@ -818,7 +1394,15 @@
           "id": "u29-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_critic", "lex_write", "lex_remarkable", "lex_review", "lex_this", "lex_breathtaking", "lex_exhibition"],
+          "lexemeIds": [
+            "lex_critic",
+            "lex_write",
+            "lex_remarkable",
+            "lex_review",
+            "lex_this",
+            "lex_breathtaking",
+            "lex_exhibition"
+          ],
           "prompt": "Tənqidçilər bu nəfəskəsici sərgi haqqında diqqətəlayiq rəylər yazdılar.",
           "contextHintAz": "«remarkable» və «breathtaking» sözlərindən istifadə edin",
           "audioText": "Critics wrote remarkable reviews about this breathtaking exhibition.",
@@ -826,7 +1410,9 @@
           "acceptedAnswers": [
             "Critics wrote remarkable reviews of this breathtaking exhibition",
             "The critics wrote remarkable reviews of this breathtaking exhibition",
-            "The critics wrote remarkable reviews about this breathtaking exhibition"
+            "The critics wrote remarkable reviews about this breathtaking exhibition",
+            "Critics wrote remarkable reviews on this breathtaking exhibition",
+            "The critics wrote remarkable reviews on this breathtaking exhibition"
           ],
           "explanationAz": "«review of» və ya «review about» — hər iki sözönü ilə istifadə oluna bilər."
         }
@@ -845,39 +1431,75 @@
         {
           "id": "u29-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_is", "lex_a", "lex_symbol", "lex_baku", "lex_which", "lex_preserve", "lex_heritage"],
+          "lexemeIds": [
+            "lex_is",
+            "lex_a",
+            "lex_symbol",
+            "lex_baku",
+            "lex_which",
+            "lex_preserve",
+            "lex_heritage"
+          ],
           "promptAz": "Vergüllü əlavə nisbi cümlədə düzgün əvəzliyi seçin:",
           "translationAz": "Bakının simvolu olan Qız Qalası bizim irsimizi qoruyur.",
-          "sentenceBefore": "Maiden Tower,",
+          "sentenceBefore": "The Maiden Tower,",
           "sentenceAfter": "is a symbol of Baku, preserves our heritage.",
-          "audioText": "Maiden Tower, which is a symbol of Baku, preserves our heritage.",
-          "options": ["which", "that", "who"],
+          "audioText": "The Maiden Tower, which is a historic monument, is in Baku.",
+          "options": [
+            "which",
+            "that",
+            "who"
+          ],
           "correctAnswer": "which",
           "explanationAz": "Vergüldən sonra «that» heç vaxt işlənmir — abidə üçün «which» seçilir!"
         },
         {
           "id": "u29-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_composer", "lex_whose", "lex_we", "lex_admire", "lex_performance"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_composer",
+            "lex_whose",
+            "lex_we",
+            "lex_admire",
+            "lex_performance",
+            "lex_gave"
+          ],
           "promptAz": "Yiyəlik bildirən nisbi əvəzliyi seçin:",
           "translationAz": "Musiqisinə heyran olduğumuz bəstəkar möhtəşəm çıxış etdi.",
           "sentenceBefore": "The composer,",
           "sentenceAfter": "music we admire, gave a great performance.",
           "audioText": "The composer, whose music we admire, gave a great performance.",
-          "options": ["whose", "whom", "who"],
+          "options": [
+            "whose",
+            "whom",
+            "who"
+          ],
           "correctAnswer": "whose",
           "explanationAz": "«music» bəstəkara aid olduğu üçün «whose music» (musiqisi hansının ki) işlənir."
         },
         {
           "id": "u29-l5-e03",
           "type": "fill_blank",
-          "lexemeIds": ["lex_inspire", "lex_poet", "lex_she", "lex_write", "lex_a", "lex_vivid", "lex_novel"],
+          "lexemeIds": [
+            "lex_inspire",
+            "lex_poet",
+            "lex_she",
+            "lex_write",
+            "lex_a",
+            "lex_vivid",
+            "lex_novel"
+          ],
           "promptAz": "Məchul feli bağlama formasını seçin:",
           "translationAz": "Şairdən ilham alan qadın parlaq bir roman yazdı.",
           "sentenceBefore": "",
           "sentenceAfter": "by the poet, she wrote a vivid novel.",
           "audioText": "Inspired by the poet, she wrote a vivid novel.",
-          "options": ["Inspired", "Inspiring", "Inspire"],
+          "options": [
+            "Inspired",
+            "Inspiring",
+            "Inspire"
+          ],
           "correctAnswer": "Inspired",
           "explanationAz": "«ilham alan» = «ruhlandırılmış» məchul məna daşıdığı üçün «V3» («Inspired») seçilir."
         },
@@ -885,69 +1507,223 @@
           "id": "u29-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_is", "lex_a", "lex_project", "lex_whereby", "lex_we", "lex_restore", "lex_old", "lex_monument"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_is",
+            "lex_a",
+            "lex_project",
+            "lex_whereby",
+            "lex_we",
+            "lex_restore",
+            "lex_old",
+            "lex_monument"
+          ],
           "prompt": "Bu, köhnə abidələri bərpa etdiyimiz bir layihədir.",
           "contextHintAz": "Rəsmi «whereby» bağlayıcısından istifadə edin",
           "audioText": "This is a project whereby we restore old monuments.",
           "correctSentence": "This is a project whereby we restore old monuments",
-          "tiles": ["This", "is", "a", "project", "whereby", "we", "restore", "old", "monuments", "whose", "whom"],
+          "tiles": [
+            "This",
+            "is",
+            "a",
+            "project",
+            "whereby",
+            "we",
+            "restore",
+            "old",
+            "monuments",
+            "whose",
+            "whom"
+          ],
           "explanationAz": "«whereby» («vasitəsilə») bir layihənin və ya planın necə işlədiyini göstərir."
         },
         {
           "id": "u29-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_should", "lex_preserve", "lex_our", "lex_heritage", "lex_and", "lex_restore", "lex_authentic", "lex_architecture"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_should",
+            "lex_preserve",
+            "lex_our",
+            "lex_heritage",
+            "lex_and",
+            "lex_restore",
+            "lex_authentic",
+            "lex_architecture"
+          ],
           "prompt": "Biz irsimizi qorumalı və əsl memarlığı bərpa etməliyik.",
           "audioText": "We should preserve our heritage and restore authentic architecture.",
           "correctSentence": "We should preserve our heritage and restore authentic architecture",
-          "tiles": ["We", "should", "preserve", "our", "heritage", "and", "restore", "authentic", "architecture", "represent", "novel"],
+          "tiles": [
+            "We",
+            "should",
+            "preserve",
+            "our",
+            "heritage",
+            "and",
+            "restore",
+            "authentic",
+            "architecture",
+            "represent",
+            "novel"
+          ],
           "explanationAz": "«preserve heritage» (irsi qorumaq) və «restore authentic architecture» (əsl memarlığı bərpa etmək)."
         },
         {
           "id": "u29-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_restore", "lex_careful", "lex_this", "lex_monument", "lex_represent", "lex_our", "lex_unique", "lex_heritage"],
+          "lexemeIds": [
+            "lex_restore",
+            "lex_careful",
+            "lex_this",
+            "lex_monument",
+            "lex_represent",
+            "lex_our",
+            "lex_unique",
+            "lex_heritage"
+          ],
           "prompt": "Restored carefully, this monument represents our unique heritage.",
           "audioText": "Restored carefully, this monument represents our unique heritage.",
           "correctSentence": "Diqqətlə bərpa edilən bu abidə bizim bənzərsiz irsimizi təmsil edir",
-          "tiles": ["Diqqətlə", "bərpa", "edilən", "bu", "abidə", "bizim", "bənzərsiz", "irsimizi", "təmsil", "edir", "sərgi", "ruhlandırır"],
-          "explanationAz": "«Restored carefully, ...» — məchul feli bağlama cümləsinin dəqiq Azərbaycan dilində qarşılığı!"
+          "tiles": [
+            "Diqqətlə",
+            "bərpa",
+            "edilən",
+            "bu",
+            "abidə",
+            "bizim",
+            "bənzərsiz",
+            "irsimizi",
+            "təmsil",
+            "edir",
+            "sərgi",
+            "ruhlandırır"
+          ],
+          "explanationAz": "«Restored carefully, ...» — məchul feli bağlama cümləsinin dəqiq Azərbaycan dilində qarşılığı!",
+          "acceptedAnswers": [
+            "Diqqətlə bərpa edilən bu abidə bənzərsiz irsimizi təmsil edir"
+          ]
         },
         {
           "id": "u29-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_the", "lex_critic", "lex_whom", "lex_we", "lex_met", "lex_at", "lex_exhibition", "lex_write", "lex_a", "lex_fascinating", "lex_review"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_critic",
+            "lex_whom",
+            "lex_we",
+            "lex_met",
+            "lex_at",
+            "lex_exhibition",
+            "lex_write",
+            "lex_a",
+            "lex_fascinating",
+            "lex_review"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "The critic, whom we met at the exhibition, wrote a fascinating review.",
           "meaningAz": "Sərgidə görüşdüyümüz tənqidçi valehedici bir rəy yazdı.",
           "correctSentence": "The critic whom we met at the exhibition wrote a fascinating review",
-          "tiles": ["The", "critic", "whom", "we", "met", "at", "the", "exhibition", "wrote", "a", "fascinating", "review", "whose", "whereby"],
+          "tiles": [
+            "The",
+            "critic",
+            "whom",
+            "we",
+            "met",
+            "at",
+            "the",
+            "exhibition",
+            "wrote",
+            "a",
+            "fascinating",
+            "review",
+            "whose",
+            "whereby"
+          ],
           "explanationAz": "«whom we met» — rəsmi tamamlıq nisbi əvəzliyinin vergüllü əlavə cümlədə işlənməsi."
         },
         {
           "id": "u29-l5-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_walk", "lex_near", "lex_authentic", "lex_sculpture", "lex_the", "lex_audience", "lex_admire", "lex_masterpiece"],
+          "lexemeIds": [
+            "lex_walk",
+            "lex_near",
+            "lex_authentic",
+            "lex_sculpture",
+            "lex_the",
+            "lex_audience",
+            "lex_admire",
+            "lex_masterpiece"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Walking near the authentic sculpture, the audience admired the masterpiece.",
           "meaningAz": "Əsl heykəlin yanında gəzərkən tamaşaçılar şah əsərə heyran oldular.",
           "correctSentence": "Walking near the authentic sculpture the audience admired the masterpiece",
-          "tiles": ["Walking", "near", "the", "authentic", "sculpture", "the", "audience", "admired", "the", "masterpiece", "Walked", "symbol"],
+          "tiles": [
+            "Walking",
+            "near",
+            "the",
+            "authentic",
+            "sculpture",
+            "the",
+            "audience",
+            "admired",
+            "the",
+            "masterpiece",
+            "Walked",
+            "symbol"
+          ],
           "explanationAz": "«Walking near...» — hərəkəti tamaşaçılar özləri etdiyi üçün «-ing» feli bağlama seçilir."
         },
         {
           "id": "u29-l5-e09",
           "type": "match_pairs",
-          "lexemeIds": ["lex_breathtaking", "lex_whereby", "lex_authentic", "lex_preserve", "lex_composer"],
+          "lexemeIds": [
+            "lex_breathtaking",
+            "lex_whereby",
+            "lex_authentic",
+            "lex_preserve",
+            "lex_composer"
+          ],
           "promptAz": "Bölmə 29-un əsas sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "nəfəskəsici", "en": "breathtaking", "audioText": "breathtaking", "lexemeId": "lex_breathtaking" },
-            { "id": "p2", "az": "vasitəsilə (rəsmi)", "en": "whereby", "audioText": "whereby", "lexemeId": "lex_whereby" },
-            { "id": "p3", "az": "əsl / orijinal", "en": "authentic", "audioText": "authentic", "lexemeId": "lex_authentic" },
-            { "id": "p4", "az": "qoruyub saxlamaq", "en": "preserve", "audioText": "preserve", "lexemeId": "lex_preserve" },
-            { "id": "p5", "az": "bəstəkar", "en": "composer", "audioText": "composer", "lexemeId": "lex_composer" }
+            {
+              "id": "p1",
+              "az": "nəfəskəsici",
+              "en": "breathtaking",
+              "audioText": "breathtaking",
+              "lexemeId": "lex_breathtaking"
+            },
+            {
+              "id": "p2",
+              "az": "vasitəsilə (rəsmi)",
+              "en": "whereby",
+              "audioText": "whereby",
+              "lexemeId": "lex_whereby"
+            },
+            {
+              "id": "p3",
+              "az": "əsl / orijinal",
+              "en": "authentic",
+              "audioText": "authentic",
+              "lexemeId": "lex_authentic"
+            },
+            {
+              "id": "p4",
+              "az": "qoruyub saxlamaq",
+              "en": "preserve",
+              "audioText": "preserve",
+              "lexemeId": "lex_preserve"
+            },
+            {
+              "id": "p5",
+              "az": "bəstəkar",
+              "en": "composer",
+              "audioText": "composer",
+              "lexemeId": "lex_composer"
+            }
           ],
           "explanationAz": "Əla! Bölmə 29 lüğətini tam təkrarladınız."
         },
@@ -955,13 +1731,27 @@
           "id": "u29-l5-e10",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_the", "lex_poet", "lex_whose", "lex_novel", "lex_give", "lex_a", "lex_vivid", "lex_contemporary"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_poet",
+            "lex_whose",
+            "lex_novel",
+            "lex_give",
+            "lex_a",
+            "lex_vivid",
+            "lex_contemporary"
+          ],
           "prompt": "The poet, whose novel won a prize, gives a vivid view of contemporary life.",
           "audioText": "The poet, whose novel won a prize, gives a vivid view of contemporary life.",
-          "correctAnswer": "Romanı mükafat qazanan şair müasir həyatın parlaq mənzərəsini verir",
+          "correctAnswer": "Romanı mükafat qazanan şair müasir həyatın parlaq mənzərəsini təqdim edir",
           "acceptedAnswers": [
             "Romanı mükafat qazanan şair müasir həyatın canlı mənzərəsini verir",
-            "Romanı mükafat udan şair müasir həyatın parlaq mənzərəsini verir"
+            "Romanı mükafat udan şair müasir həyatın parlaq mənzərəsini verir",
+            "Romanı mükafat qazanan şair müasir həyatın parlaq mənzərəsini verir",
+            "Romanı mükafat qazanan şair çağdaş həyatın parlaq mənzərəsini təqdim edir",
+            "Romanı mükafat qazanan şair müasir həyatın parlaq təsvirini verir",
+            "Romanı mükafat qazanan şair çağdaş həyatın parlaq təsvirini verir",
+            "Romanı bir mükafat qazanan şair müasir həyatın parlaq mənzərəsini təqdim edir"
           ],
           "explanationAz": "«whose novel won a prize» — vergüllü yiyəlik əlavə nisbi cümləsi!"
         },
@@ -969,13 +1759,27 @@
           "id": "u29-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_build", "lex_in", "lex_baku", "lex_this", "lex_authentic", "lex_monument", "lex_represent", "lex_our", "lex_culture", "lex_heritage"],
+          "lexemeIds": [
+            "lex_build",
+            "lex_in",
+            "lex_baku",
+            "lex_this",
+            "lex_authentic",
+            "lex_monument",
+            "lex_represent",
+            "lex_our",
+            "lex_culture",
+            "lex_heritage"
+          ],
           "prompt": "Bakıda tikilən bu əsl abidə bizim mədəni irsimizi təmsil edir.",
           "contextHintAz": "Məchul feli bağlama («Built...») ilə başlayın",
           "audioText": "Built in Baku, this authentic monument represents our cultural heritage.",
           "correctAnswer": "Built in Baku, this authentic monument represents our cultural heritage",
           "acceptedAnswers": [
-            "This authentic monument, built in Baku, represents our cultural heritage"
+            "This authentic monument, built in Baku, represents our cultural heritage",
+            "Our heritage is represented by this authentic monument built in Baku",
+            "Built in Baku, this authentic monument represents our heritage",
+            "This authentic monument, built in Baku, represents our heritage"
           ],
           "explanationAz": "«Built in Baku, this authentic monument...» — mükəmməl B2 feli bağlama konstruksiyası!"
         },
@@ -983,13 +1787,24 @@
           "id": "u29-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_composer", "lex_whose", "lex_performance", "lex_was", "lex_breathtaking", "lex_inspire", "lex_us", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_composer",
+            "lex_whose",
+            "lex_performance",
+            "lex_was",
+            "lex_breathtaking",
+            "lex_inspire",
+            "lex_us",
+            "lex_yesterday"
+          ],
           "prompt": "Çıxışı nəfəskəsici olan bəstəkar dünən bizi ruhlandırdı.",
           "contextHintAz": "Vergüllü «whose» əlavə nisbi cümləsindən istifadə edin",
           "audioText": "The composer, whose performance was breathtaking, inspired us yesterday.",
           "correctAnswer": "The composer, whose performance was breathtaking, inspired us yesterday",
           "acceptedAnswers": [
-            "The composer, whose performance was remarkable, inspired us yesterday"
+            "The composer, whose performance was remarkable, inspired us yesterday",
+            "Yesterday, the composer, whose performance was breathtaking, inspired us"
           ],
           "explanationAz": "Təbriklər! Bölmə 29-un əlavə nisbi və feli bağlama cümlələrini, həmçinin incəsənət və irs lüğətini uğurla tamamladınız!"
         }

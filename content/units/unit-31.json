@@ -86,7 +86,9 @@
         {
           "id": "u31-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_what_matters"],
+          "lexemeIds": [
+            "lex_what_matters"
+          ],
           "wordEn": "what matters",
           "audioText": "What matters most is clear evidence.",
           "icon": "target",
@@ -104,7 +106,9 @@
         {
           "id": "u31-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_it_was_who"],
+          "lexemeIds": [
+            "lex_it_was_who"
+          ],
           "wordEn": "it was ... who",
           "audioText": "It was Leyla who solved the issue.",
           "icon": "sparkles",
@@ -122,7 +126,9 @@
         {
           "id": "u31-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_not_only"],
+          "lexemeIds": [
+            "lex_not_only"
+          ],
           "wordEn": "not only",
           "audioText": "Not only did she finish early, but she also helped us.",
           "icon": "layers",
@@ -140,7 +146,10 @@
         {
           "id": "u31-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_rarely", "lex_seldom"],
+          "lexemeIds": [
+            "lex_rarely",
+            "lex_seldom"
+          ],
           "wordEn": "rarely / seldom",
           "audioText": "rarely, seldom",
           "icon": "clock",
@@ -158,11 +167,14 @@
         {
           "id": "u31-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_emphasize", "lex_highlight"],
+          "lexemeIds": [
+            "lex_emphasize",
+            "lex_highlight"
+          ],
           "wordEn": "emphasize / highlight",
           "audioText": "emphasize, highlight",
           "icon": "mic",
-          "phoneticHintAz": "«EM-fı-sayz» (vurğulamaq — «ph» = «f») | «HAY-layt» (ön plana çıxarmaq — «gh» oxunmur)",
+          "phoneticHintAz": "«EM-fı-sayz» («ph» = «f») | «HAY-layt» («gh» oxunmur)",
           "promptAz": "«emphasize» və «highlight» felləri nə bildirir?",
           "options": [
             "vurğulamaq və ön plana çıxarmaq (diqqət çəkmək)",
@@ -176,26 +188,51 @@
         {
           "id": "u31-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_not_only", "lex_did", "lex_she", "lex_finish", "lex_early", "lex_but", "lex_help", "lex_us"],
+          "lexemeIds": [
+            "lex_not_only",
+            "lex_did",
+            "lex_she",
+            "lex_finish",
+            "lex_early",
+            "lex_but",
+            "lex_help",
+            "lex_us"
+          ],
           "promptAz": "İnversiya cümləsini tamamlayın: «O (qadın) təkcə tez bitirmədi, həm də bizə kömək etdi.»",
           "translationAz": "O (qadın) təkcə tez bitirmədi, həm də bizə kömək etdi.",
           "sentenceBefore": "",
           "sentenceAfter": "did she finish early, but she also helped us.",
           "audioText": "Not only did she finish early, but she also helped us.",
-          "options": ["Not only", "Seldom", "Because"],
+          "options": [
+            "Not only",
+            "Seldom",
+            "Because"
+          ],
           "correctAnswer": "Not only",
           "explanationAz": "Cümlənin ikinci hissəsində «but she also...» olduğu üçün başda «Not only» işlənir!"
         },
         {
           "id": "u31-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_rarely", "lex_have", "lex_we", "lex_seen", "lex_such", "lex_strong", "lex_evidence"],
+          "lexemeIds": [
+            "lex_rarely",
+            "lex_have",
+            "lex_we",
+            "lex_seen",
+            "lex_such",
+            "lex_strong",
+            "lex_evidence"
+          ],
           "promptAz": "Doğru inversiya zərfini seçin: «Biz nadir hallarda belə güclü sübut görmüşük.»",
           "translationAz": "Biz nadir hallarda belə güclü sübut görmüşük.",
           "sentenceBefore": "",
           "sentenceAfter": "have we seen such strong evidence.",
           "audioText": "Rarely have we seen such strong evidence.",
-          "options": ["Rarely", "Not only", "What"],
+          "options": [
+            "Rarely",
+            "Not only",
+            "What"
+          ],
           "correctAnswer": "Rarely",
           "explanationAz": "«have we seen» inversiyası «Rarely» (nadir hallarda) zərfi ilə tam uyğundur."
         },
@@ -203,47 +240,139 @@
           "id": "u31-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_what_matters", "lex_most", "lex_is", "lex_evidence", "lex_and", "lex_trust"],
+          "lexemeIds": [
+            "lex_what_matters",
+            "lex_most",
+            "lex_is",
+            "lex_evidence",
+            "lex_and",
+            "lex_trust"
+          ],
           "prompt": "Ən vacib olan aydın sübut və etimaddır.",
           "audioText": "What matters most is clear evidence and trust.",
           "correctSentence": "What matters most is clear evidence and trust",
-          "tiles": ["What", "matters", "most", "is", "clear", "evidence", "and", "trust", "who", "are"],
+          "tiles": [
+            "What",
+            "matters",
+            "most",
+            "is",
+            "clear",
+            "evidence",
+            "and",
+            "trust",
+            "who",
+            "are"
+          ],
           "explanationAz": "«What matters most is...» — bütöv mübtəda tək sayıldığı üçün «is» işlənir."
         },
         {
           "id": "u31-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_it_was_who", "lex_finish", "lex_the", "lex_on", "lex_time"],
+          "lexemeIds": [
+            "lex_it_was_who",
+            "lex_finish",
+            "lex_the",
+            "lex_on",
+            "lex_time",
+            "lex_project"
+          ],
           "prompt": "Layihəni vaxtında bitirən məhz Leyla idi.",
           "contextHintAz": "Şəxsi vurğulayan cümlə (Leyla)",
           "audioText": "It was Leyla who finished the project on time.",
           "correctSentence": "It was Leyla who finished the project on time",
-          "tiles": ["It", "was", "Leyla", "who", "finished", "the", "project", "on", "time", "which", "what"],
+          "tiles": [
+            "It",
+            "was",
+            "Leyla",
+            "who",
+            "finished",
+            "the",
+            "project",
+            "on",
+            "time",
+            "which",
+            "what"
+          ],
           "explanationAz": "«It was Leyla who finished...» — insanı vurğulamaq üçün «who» işlənir."
         },
         {
           "id": "u31-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_seldom", "lex_does", "lex_the", "lex_report", "lex_emphasize", "lex_this", "lex_issue"],
+          "lexemeIds": [
+            "lex_seldom",
+            "lex_does",
+            "lex_the",
+            "lex_report",
+            "lex_emphasize",
+            "lex_this",
+            "lex_issue"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Seldom does the report emphasize this key issue.",
           "meaningAz": "Hesabat bu əsas məsələni nadirən vurğulayır.",
           "correctSentence": "Seldom does the report emphasize this key issue",
-          "tiles": ["Seldom", "does", "the", "report", "emphasize", "this", "key", "issue", "highlight", "did"],
+          "tiles": [
+            "Seldom",
+            "does",
+            "the",
+            "report",
+            "emphasize",
+            "this",
+            "key",
+            "issue",
+            "highlight",
+            "did"
+          ],
           "explanationAz": "«Seldom does the report emphasize...» — indiki zamanda inversiya üçün «does» önə keçir."
         },
         {
           "id": "u31-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_what_matters", "lex_not_only", "lex_rarely", "lex_emphasize", "lex_highlight"],
+          "lexemeIds": [
+            "lex_what_matters",
+            "lex_not_only",
+            "lex_rarely",
+            "lex_emphasize",
+            "lex_highlight"
+          ],
           "promptAz": "Vurğu və inversiya ifadələrini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "əsas olan / vacib olan", "en": "what matters", "audioText": "what matters", "lexemeId": "lex_what_matters" },
-            { "id": "p2", "az": "təkcə ... deyil", "en": "not only", "audioText": "not only", "lexemeId": "lex_not_only" },
-            { "id": "p3", "az": "nadir hallarda", "en": "rarely", "audioText": "rarely", "lexemeId": "lex_rarely" },
-            { "id": "p4", "az": "vurğulamaq", "en": "emphasize", "audioText": "emphasize", "lexemeId": "lex_emphasize" },
-            { "id": "p5", "az": "ön plana çıxarmaq", "en": "highlight", "audioText": "highlight", "lexemeId": "lex_highlight" }
+            {
+              "id": "p1",
+              "az": "əsas olan / vacib olan",
+              "en": "what matters",
+              "audioText": "what matters",
+              "lexemeId": "lex_what_matters"
+            },
+            {
+              "id": "p2",
+              "az": "təkcə ... deyil",
+              "en": "not only",
+              "audioText": "not only",
+              "lexemeId": "lex_not_only"
+            },
+            {
+              "id": "p3",
+              "az": "nadir hallarda",
+              "en": "rarely",
+              "audioText": "rarely",
+              "lexemeId": "lex_rarely"
+            },
+            {
+              "id": "p4",
+              "az": "vurğulamaq",
+              "en": "emphasize",
+              "audioText": "emphasize",
+              "lexemeId": "lex_emphasize"
+            },
+            {
+              "id": "p5",
+              "az": "ön plana çıxarmaq",
+              "en": "highlight",
+              "audioText": "highlight",
+              "lexemeId": "lex_highlight"
+            }
           ],
           "explanationAz": "Əla! Vurğu cümlələri və inversiya ifadələrini dəqiq uyğunlaşdırdınız."
         },
@@ -251,12 +380,23 @@
           "id": "u31-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_article", "lex_highlight", "lex_the", "lex_cause", "lex_problem"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_article",
+            "lex_highlight",
+            "lex_the",
+            "lex_cause",
+            "lex_problem"
+          ],
           "prompt": "Bu məqalə problemin əsas səbəbini ön plana çıxarır.",
           "audioText": "This article highlights the main cause of the problem.",
           "correctAnswer": "This article highlights the main cause of the problem",
           "acceptedAnswers": [
-            "This article highlights the main cause of the issue"
+            "This article highlights the main cause of the issue",
+            "This article highlights the key cause of the issue",
+            "This article highlights the major cause of the issue",
+            "This article highlights the primary cause of the issue",
+            "This article highlights the main reason for the problem"
           ],
           "explanationAz": "Üçüncü şəxs tək («This article») ilə «highlights» forması işlənir."
         }
@@ -275,7 +415,9 @@
         {
           "id": "u31-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_nevertheless"],
+          "lexemeIds": [
+            "lex_nevertheless"
+          ],
           "wordEn": "nevertheless",
           "audioText": "nevertheless",
           "icon": "repeat",
@@ -293,11 +435,14 @@
         {
           "id": "u31-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_furthermore", "lex_moreover"],
+          "lexemeIds": [
+            "lex_furthermore",
+            "lex_moreover"
+          ],
           "wordEn": "furthermore / moreover",
           "audioText": "furthermore, moreover",
           "icon": "arrow",
-          "phoneticHintAz": "«fö:r-thır-MO:R» | «mo:r-OU-vır» — hər ikisi yeni arqument əlavə edir",
+          "phoneticHintAz": "«fö:r-thır-MO:R» — vurğu son hecadadır; «th» dilin ucu dişlərin arasında cingiltili",
           "promptAz": "«furthermore» və «moreover» nə üçün işlənir?",
           "options": [
             "əvvəlki fikrə yeni güclü arqument əlavə etmək üçün («bundan əlavə»)",
@@ -311,11 +456,14 @@
         {
           "id": "u31-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_whereas", "lex_while_contrast"],
+          "lexemeIds": [
+            "lex_whereas",
+            "lex_while_contrast"
+          ],
           "wordEn": "whereas / while",
           "audioText": "whereas, while",
           "icon": "scale",
-          "phoneticHintAz": "«wer-ƏZ» (halbuki — vurğu sonda) | «wayl» (qarşılaşdırma bağlayıcısı)",
+          "phoneticHintAz": "«wer-ƏZ» (vurğu sonda) | «wayl» (qarşılaşdırma bağlayıcısı)",
           "promptAz": "«whereas» və qarşılaşdırmalı «while» nə bildirir?",
           "options": [
             "halbuki / -sa/-sə (iki faktı qarşılaşdırmaq üçün)",
@@ -329,7 +477,9 @@
         {
           "id": "u31-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_consequently"],
+          "lexemeIds": [
+            "lex_consequently"
+          ],
           "wordEn": "consequently",
           "audioText": "consequently",
           "icon": "arrow",
@@ -347,11 +497,13 @@
         {
           "id": "u31-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_regarding"],
+          "lexemeIds": [
+            "lex_regarding"
+          ],
           "wordEn": "regarding",
           "audioText": "regarding",
           "icon": "message",
-          "phoneticHintAz": "«ri-QAR-dinq» — rəsmi məktublarda «about» əvəzinə işlənir",
+          "phoneticHintAz": "«ri-QA:R-dinq» — rəsmi məktublarda «about» əvəzinə işlənir",
           "promptAz": "«regarding the new policy» ifadəsi nə deməkdir?",
           "options": [
             "yeni siyasətlə bağlı / barəsində",
@@ -365,26 +517,50 @@
         {
           "id": "u31-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_plan", "lex_had", "lex_risk", "lex_nevertheless", "lex_they", "lex_decide", "lex_try", "lex_it"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_plan",
+            "lex_had",
+            "lex_risk",
+            "lex_nevertheless",
+            "lex_they",
+            "lex_decide",
+            "lex_try",
+            "lex_it"
+          ],
           "promptAz": "Düzgün ziddiyyət bağlayıcısını seçin: «Planın ciddi riski var idi; buna baxmayaraq, onlar onu sınamağa qərar verdilər.»",
           "translationAz": "Planın ciddi riski var idi; buna baxmayaraq, onlar onu sınamağa qərar verdilər.",
           "sentenceBefore": "The plan had serious risks;",
           "sentenceAfter": ", they decided to try it.",
           "audioText": "The plan had serious risks; nevertheless, they decided to try it.",
-          "options": ["nevertheless", "whereas", "regarding"],
+          "options": [
+            "nevertheless",
+            "whereas",
+            "regarding"
+          ],
           "correctAnswer": "nevertheless",
           "explanationAz": "İki müstəqil cümlə arasında güclü ziddiyyət üçün «; nevertheless,» işlənir."
         },
         {
           "id": "u31-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_work", "lex_alone", "lex_whereas", "lex_enjoy", "lex_the"],
+          "lexemeIds": [
+            "lex_work",
+            "lex_alone",
+            "lex_whereas",
+            "lex_enjoy",
+            "lex_prefer"
+          ],
           "promptAz": "Qarşılaşdırma bağlayıcısını seçin: «Murad tək işləməyə üstünlük verir, halbuki Leyla komanda işini sevir.»",
           "translationAz": "Murad tək işləməyə üstünlük verir, halbuki Leyla komanda işini sevir.",
           "sentenceBefore": "Murad prefers working alone,",
           "sentenceAfter": "Leyla enjoys teamwork.",
           "audioText": "Murad prefers working alone, whereas Leyla enjoys teamwork.",
-          "options": ["whereas", "consequently", "moreover"],
+          "options": [
+            "whereas",
+            "consequently",
+            "moreover"
+          ],
           "correctAnswer": "whereas",
           "explanationAz": "İki şəxsin fərqli seçimini eyni cümlədə qarşılaşdıranda «, whereas» seçilir."
         },
@@ -392,47 +568,145 @@
           "id": "u31-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_report", "lex_is", "lex_furthermore", "lex_it", "lex_give", "lex_strong", "lex_evidence"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_report",
+            "lex_is",
+            "lex_furthermore",
+            "lex_it",
+            "lex_give",
+            "lex_strong",
+            "lex_evidence"
+          ],
           "prompt": "Bu hesabat aydındır; bundan əlavə, güclü sübut verir.",
           "contextHintAz": "Hesabat haqqında (əşya)",
           "audioText": "This report is clear; furthermore, it gives strong evidence.",
           "correctSentence": "This report is clear furthermore it gives strong evidence",
-          "tiles": ["This", "report", "is", "clear", "furthermore", "it", "gives", "strong", "evidence", "whereas", "nevertheless"],
+          "tiles": [
+            "This",
+            "report",
+            "is",
+            "clear",
+            "furthermore",
+            "it",
+            "gives",
+            "strong",
+            "evidence",
+            "whereas",
+            "nevertheless"
+          ],
           "explanationAz": "«furthermore» əvvəlki müsbət fikrə yeni arqument əlavə edir."
         },
         {
           "id": "u31-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_written", "lex_you", "lex_an", "lex_email", "lex_regarding", "lex_the", "lex_new", "lex_rule"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_you",
+            "lex_an",
+            "lex_email",
+            "lex_regarding",
+            "lex_the",
+            "lex_new",
+            "lex_rule",
+            "lex_write"
+          ],
           "prompt": "Yeni qaydalarla bağlı sizə elektron məktub yazdım.",
           "audioText": "I wrote you an email regarding the new rules.",
           "correctSentence": "I wrote you an email regarding the new rules",
-          "tiles": ["I", "wrote", "you", "an", "email", "regarding", "the", "new", "rules", "whereas", "about"],
+          "tiles": [
+            "I",
+            "wrote",
+            "you",
+            "an",
+            "email",
+            "regarding",
+            "the",
+            "new",
+            "rules",
+            "moreover",
+            "whereas"
+          ],
           "explanationAz": "«regarding the new rules» — «about» sözünün rəsmi qarşılığıdır."
         },
         {
           "id": "u31-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_they", "lex_miss", "lex_the", "lex_deadline", "lex_consequently", "lex_client", "lex_refuse"],
+          "lexemeIds": [
+            "lex_they",
+            "lex_miss",
+            "lex_the",
+            "lex_deadline",
+            "lex_consequently",
+            "lex_client",
+            "lex_refuse"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "They missed the deadline; consequently, the client refused.",
           "meaningAz": "Onlar son tarixi qaçırdılar; nəticə etibarilə, müştəri imtina etdi.",
           "correctSentence": "They missed the deadline consequently the client refused",
-          "tiles": ["They", "missed", "the", "deadline", "consequently", "the", "client", "refused", "nevertheless", "moreover"],
+          "tiles": [
+            "They",
+            "missed",
+            "the",
+            "deadline",
+            "consequently",
+            "the",
+            "client",
+            "refused",
+            "nevertheless",
+            "moreover"
+          ],
           "explanationAz": "«consequently» son tarixin qaçırılmasının birbaşa nəticəsini bağlayır."
         },
         {
           "id": "u31-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_nevertheless", "lex_furthermore", "lex_moreover", "lex_while_contrast", "lex_consequently"],
+          "lexemeIds": [
+            "lex_nevertheless",
+            "lex_furthermore",
+            "lex_moreover",
+            "lex_while_contrast",
+            "lex_consequently"
+          ],
           "promptAz": "Rəsmi bağlayıcıları uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "buna baxmayaraq", "en": "nevertheless", "audioText": "nevertheless", "lexemeId": "lex_nevertheless" },
-            { "id": "p2", "az": "bundan əlavə", "en": "furthermore", "audioText": "furthermore", "lexemeId": "lex_furthermore" },
-            { "id": "p3", "az": "bununla yanaşı", "en": "moreover", "audioText": "moreover", "lexemeId": "lex_moreover" },
-            { "id": "p4", "az": "halbuki (qarşılaşdırma)", "en": "while", "audioText": "while", "lexemeId": "lex_while_contrast" },
-            { "id": "p5", "az": "nəticə etibarilə", "en": "consequently", "audioText": "consequently", "lexemeId": "lex_consequently" }
+            {
+              "id": "p1",
+              "az": "buna baxmayaraq",
+              "en": "nevertheless",
+              "audioText": "nevertheless",
+              "lexemeId": "lex_nevertheless"
+            },
+            {
+              "id": "p2",
+              "az": "bundan əlavə",
+              "en": "furthermore",
+              "audioText": "furthermore",
+              "lexemeId": "lex_furthermore"
+            },
+            {
+              "id": "p3",
+              "az": "bununla yanaşı",
+              "en": "moreover",
+              "audioText": "moreover",
+              "lexemeId": "lex_moreover"
+            },
+            {
+              "id": "p4",
+              "az": "halbuki (qarşılaşdırma)",
+              "en": "while",
+              "audioText": "while",
+              "lexemeId": "lex_while_contrast"
+            },
+            {
+              "id": "p5",
+              "az": "nəticə etibarilə",
+              "en": "consequently",
+              "audioText": "consequently",
+              "lexemeId": "lex_consequently"
+            }
           ],
           "explanationAz": "Əla! Akademik bağlayıcıları tam fərqləndirirsiniz."
         },
@@ -440,7 +714,16 @@
           "id": "u31-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_plan", "lex_save", "lex_time", "lex_moreover", "lex_it", "lex_reduce", "lex_waste"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_plan",
+            "lex_save",
+            "lex_time",
+            "lex_moreover",
+            "lex_it",
+            "lex_reduce",
+            "lex_waste"
+          ],
           "prompt": "Plan vaxta qənaət edir; bununla yanaşı, israfı azaldır.",
           "contextHintAz": "Plan haqqında (əşya) — rəsmi «moreover» istifadə edin",
           "audioText": "The plan saves time; moreover, it reduces waste.",
@@ -465,11 +748,14 @@
         {
           "id": "u31-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_acknowledge", "lex_contradict"],
+          "lexemeIds": [
+            "lex_acknowledge",
+            "lex_contradict"
+          ],
           "wordEn": "acknowledge / contradict",
           "audioText": "acknowledge, contradict",
           "icon": "check",
-          "phoneticHintAz": "«ık-NA-lic» («k» oxunmur — etiraf etmək) | «kan-trı-DİKT» (ziddiyyət təşkil etmək)",
+          "phoneticHintAz": "«ık-NA-lic» | «kan-trı-DİKT»",
           "promptAz": "«acknowledge» və «contradict» felləri nə deməkdir?",
           "options": [
             "etiraf (qəbul) etmək və ziddiyyət təşkil etmək",
@@ -483,11 +769,14 @@
         {
           "id": "u31-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_justify", "lex_clarify"],
+          "lexemeIds": [
+            "lex_justify",
+            "lex_clarify"
+          ],
           "wordEn": "justify / clarify",
           "audioText": "justify, clarify",
           "icon": "shield",
-          "phoneticHintAz": "«CAS-ti-fay» (əsaslandırmaq) | «KLƏ-rı-fay» (aydınlaşdırmaq — ilk «a» = «ə»)",
+          "phoneticHintAz": "«CAS-ti-fay» | «KLƏ-rı-fay» (ilk «a» = «ə»)",
           "promptAz": "«justify» və «clarify» fellərinin mənası nədir?",
           "options": [
             "əsaslandırmaq və aydınlaşdırmaq",
@@ -501,11 +790,14 @@
         {
           "id": "u31-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_interpret", "lex_evaluate"],
+          "lexemeIds": [
+            "lex_interpret",
+            "lex_evaluate"
+          ],
           "wordEn": "interpret / evaluate",
           "audioText": "interpret, evaluate",
           "icon": "book",
-          "phoneticHintAz": "«in-TÖ:R-prıt» (şərh etmək) | «i-VƏL-yu-eyt» (qiymətləndirmək)",
+          "phoneticHintAz": "«in-TÖ:R-prıt» | «i-VƏL-yu-eyt»",
           "promptAz": "«interpret» və «evaluate» felləri nə bildirir?",
           "options": [
             "şərh etmək və qiymətləndirmək",
@@ -519,7 +811,9 @@
         {
           "id": "u31-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_perspective"],
+          "lexemeIds": [
+            "lex_perspective"
+          ],
           "wordEn": "perspective",
           "audioText": "perspective",
           "icon": "compass",
@@ -537,39 +831,69 @@
         {
           "id": "u31-l3-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_factor"],
+          "lexemeIds": [
+            "lex_factor"
+          ],
           "wordEn": "factor",
           "audioText": "factor",
           "icon": "layers",
           "phoneticHintAz": "«FƏK-tır» — ilk hecadakı «a» bizim «ə» səsimizdir",
           "promptAz": "«factor» ismi nə deməkdir?",
-          "options": ["amil / faktor", "sübut", "ənənə", "cihaz"],
+          "options": [
+            "amil / faktor",
+            "sübut",
+            "ənənə",
+            "cihaz"
+          ],
           "correctAnswer": "amil / faktor",
           "explanationAz": "«a key factor» (əsas amil) — bir nəticəyə təsir edən səbəb və ya şərt."
         },
         {
           "id": "u31-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_these", "lex_new", "lex_fact", "lex_contradict", "lex_his", "lex_point"],
+          "lexemeIds": [
+            "lex_these",
+            "lex_new",
+            "lex_fact",
+            "lex_contradict",
+            "lex_his",
+            "lex_point",
+            "lex_completely"
+          ],
           "promptAz": "Uyğun təhlil felini seçin: «Bu yeni faktlar onun (kişinin) əvvəlki fikri ilə tamamilə ziddiyyət təşkil edir.»",
           "translationAz": "Bu yeni faktlar onun (kişinin) əvvəlki fikri ilə tamamilə ziddiyyət təşkil edir.",
           "sentenceBefore": "These new facts",
           "sentenceAfter": "his earlier point completely.",
           "audioText": "These new facts contradict his earlier point completely.",
-          "options": ["contradict", "clarify", "justify"],
+          "options": [
+            "contradict",
+            "clarify",
+            "justify"
+          ],
           "correctAnswer": "contradict",
           "explanationAz": "«contradict» birbaşa tamamlıq alır («with» olmadan!): «contradict his earlier point»."
         },
         {
           "id": "u31-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_good", "lex_acknowledge", "lex_their", "lex_mistake", "lex_and", "lex_learn"],
+          "lexemeIds": [
+            "lex_good",
+            "lex_acknowledge",
+            "lex_their",
+            "lex_mistake",
+            "lex_and",
+            "lex_learn"
+          ],
           "promptAz": "Uyğun feli seçin: «Yaxşı rəhbərlər səhvlərini etiraf edirlər və onlardan öyrənirlər.»",
           "translationAz": "Yaxşı rəhbərlər səhvlərini etiraf edirlər və onlardan öyrənirlər.",
           "sentenceBefore": "Good leaders",
           "sentenceAfter": "their mistakes and learn from them.",
           "audioText": "Good leaders acknowledge their mistakes and learn from them.",
-          "options": ["acknowledge", "contradict", "interpret"],
+          "options": [
+            "acknowledge",
+            "contradict",
+            "interpret"
+          ],
           "correctAnswer": "acknowledge",
           "explanationAz": "Səhvi və ya faktı açıq qəbul etmək üçün «acknowledge» feli işlənir."
         },
@@ -577,46 +901,136 @@
           "id": "u31-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_can", "lex_you", "lex_justify", "lex_your", "lex_from", "lex_this", "lex_perspective"],
+          "lexemeIds": [
+            "lex_can",
+            "lex_you",
+            "lex_justify",
+            "lex_your",
+            "lex_from",
+            "lex_this",
+            "lex_perspective"
+          ],
           "prompt": "Bu baxış bucağından qərarınızı əsaslandıra bilərsiniz?",
           "audioText": "Can you justify your decision from this perspective?",
           "correctSentence": "Can you justify your decision from this perspective",
-          "tiles": ["Can", "you", "justify", "your", "decision", "from", "this", "perspective", "factor", "clarify"],
+          "tiles": [
+            "Can",
+            "you",
+            "justify",
+            "your",
+            "decision",
+            "from",
+            "this",
+            "perspective",
+            "factor",
+            "clarify"
+          ],
           "explanationAz": "«from this perspective» — «bu baxış bucağından»; «justify a decision» — qərarı əsaslandırmaq."
         },
         {
           "id": "u31-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_could", "lex_you", "lex_clarify", "lex_this", "lex_factor", "lex_please"],
+          "lexemeIds": [
+            "lex_could",
+            "lex_you",
+            "lex_clarify",
+            "lex_this",
+            "lex_factor",
+            "lex_please"
+          ],
           "prompt": "Zəhmət olmasa, bu əsas amili aydınlaşdıra bilərsiniz?",
           "audioText": "Could you clarify this main factor, please?",
           "correctSentence": "Could you clarify this main factor please",
-          "tiles": ["Could", "you", "clarify", "this", "main", "factor", "please", "contradict", "perspective"],
+          "tiles": [
+            "Could",
+            "you",
+            "clarify",
+            "this",
+            "main",
+            "factor",
+            "please",
+            "contradict",
+            "perspective"
+          ],
           "explanationAz": "«Could you clarify...?» nəzakətli və akademik dəqiqləşdirmə sualıdır."
         },
         {
           "id": "u31-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_interpret", "lex_the", "lex_data", "lex_and", "lex_evaluate", "lex_result"],
+          "lexemeIds": [
+            "lex_interpret",
+            "lex_the",
+            "lex_data",
+            "lex_and",
+            "lex_evaluate",
+            "lex_result"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Experts interpret the data and evaluate every result.",
           "meaningAz": "Mütəxəssislər məlumatları şərh edir və hər nəticəni qiymətləndirirlər.",
           "correctSentence": "Experts interpret the data and evaluate every result",
-          "tiles": ["Experts", "interpret", "the", "data", "and", "evaluate", "every", "result", "justify", "factor"],
+          "tiles": [
+            "Experts",
+            "interpret",
+            "the",
+            "data",
+            "and",
+            "evaluate",
+            "every",
+            "result",
+            "justify",
+            "factor"
+          ],
           "explanationAz": "«interpret the data» (məlumatları şərh etmək) + «evaluate every result» (hər nəticəni qiymətləndirmək)."
         },
         {
           "id": "u31-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_acknowledge", "lex_contradict", "lex_justify", "lex_interpret", "lex_perspective"],
+          "lexemeIds": [
+            "lex_acknowledge",
+            "lex_contradict",
+            "lex_justify",
+            "lex_interpret",
+            "lex_perspective"
+          ],
           "promptAz": "Təhlil felləri və ifadələrini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "etiraf etmək", "en": "acknowledge", "audioText": "acknowledge", "lexemeId": "lex_acknowledge" },
-            { "id": "p2", "az": "ziddiyyət təşkil etmək", "en": "contradict", "audioText": "contradict", "lexemeId": "lex_contradict" },
-            { "id": "p3", "az": "əsaslandırmaq", "en": "justify", "audioText": "justify", "lexemeId": "lex_justify" },
-            { "id": "p4", "az": "şərh etmək", "en": "interpret", "audioText": "interpret", "lexemeId": "lex_interpret" },
-            { "id": "p5", "az": "baxış bucağı", "en": "perspective", "audioText": "perspective", "lexemeId": "lex_perspective" }
+            {
+              "id": "p1",
+              "az": "etiraf etmək",
+              "en": "acknowledge",
+              "audioText": "acknowledge",
+              "lexemeId": "lex_acknowledge"
+            },
+            {
+              "id": "p2",
+              "az": "ziddiyyət təşkil etmək",
+              "en": "contradict",
+              "audioText": "contradict",
+              "lexemeId": "lex_contradict"
+            },
+            {
+              "id": "p3",
+              "az": "əsaslandırmaq",
+              "en": "justify",
+              "audioText": "justify",
+              "lexemeId": "lex_justify"
+            },
+            {
+              "id": "p4",
+              "az": "şərh etmək",
+              "en": "interpret",
+              "audioText": "interpret",
+              "lexemeId": "lex_interpret"
+            },
+            {
+              "id": "p5",
+              "az": "baxış bucağı",
+              "en": "perspective",
+              "audioText": "perspective",
+              "lexemeId": "lex_perspective"
+            }
           ],
           "explanationAz": "Əla! Akademik müzakirə üçün əsas təhlil fellərini mənimsədiniz."
         },
@@ -624,13 +1038,26 @@
           "id": "u31-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_must", "lex_evaluate", "lex_important", "lex_factor"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_must",
+            "lex_evaluate",
+            "lex_important",
+            "lex_factor"
+          ],
           "prompt": "Biz hər bir vacib amili diqqətlə qiymətləndirməliyik.",
           "audioText": "We must evaluate every important factor carefully.",
           "correctAnswer": "We must evaluate every important factor carefully",
           "acceptedAnswers": [
             "We have to evaluate every important factor carefully",
-            "We should evaluate every important factor carefully"
+            "We should evaluate every important factor carefully",
+            "We must evaluate each important factor carefully",
+            "We have to evaluate each important factor carefully",
+            "We should evaluate each important factor carefully",
+            "We must carefully evaluate every important factor",
+            "We have to carefully evaluate every important factor",
+            "We should carefully evaluate every important factor",
+            "We must carefully evaluate each important factor"
           ],
           "explanationAz": "«evaluate» — nəyisə ölçüb-biçərək dəyərləndirmək / qiymətləndirmək."
         }
@@ -649,11 +1076,14 @@
         {
           "id": "u31-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_aspect", "lex_impact"],
+          "lexemeIds": [
+            "lex_aspect",
+            "lex_impact"
+          ],
           "wordEn": "aspect / impact",
           "audioText": "aspect, impact",
           "icon": "zap",
-          "phoneticHintAz": "«ƏS-pekt» (cəhət) | «İM-pəkt» (güclü təsir — «on» ilə işlənir)",
+          "phoneticHintAz": "«ƏS-pekt» | «İM-pəkt» («on» ilə işlənir)",
           "promptAz": "«aspect» və «impact» sözləri nə bildirir?",
           "options": [
             "cəhət (tərəf) və güclü təsir",
@@ -667,11 +1097,13 @@
         {
           "id": "u31-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_priority_issue"],
+          "lexemeIds": [
+            "lex_priority_issue"
+          ],
           "wordEn": "priority issue",
           "audioText": "priority issue",
           "icon": "alert",
-          "phoneticHintAz": "«pray-OR-ı-ti İ-şu:» — birinci dərəcəli əhəmiyyət daşıyan problem",
+          "phoneticHintAz": "«pray-O:-rı-ti İ-şu:» — birinci dərəcəli əhəmiyyət daşıyan problem",
           "promptAz": "«priority issue» birləşməsi nə deməkdir?",
           "options": [
             "prioritet məsələ / əsas problem",
@@ -685,7 +1117,9 @@
         {
           "id": "u31-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_controversial"],
+          "lexemeIds": [
+            "lex_controversial"
+          ],
           "wordEn": "controversial",
           "audioText": "controversial",
           "icon": "flame",
@@ -703,11 +1137,14 @@
         {
           "id": "u31-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_significant", "lex_crucial"],
+          "lexemeIds": [
+            "lex_significant",
+            "lex_crucial"
+          ],
           "wordEn": "significant / crucial",
           "audioText": "significant, crucial",
           "icon": "star",
-          "phoneticHintAz": "«siq-Nİ-fi-kınt» (əhəmiyyətli) | «KRU:-şıl» (həlledici)",
+          "phoneticHintAz": "«siq-Nİ-fi-kınt» | «KRU:-şıl»",
           "promptAz": "«significant» və «crucial» sifətləri nə bildirir?",
           "options": [
             "əhəmiyyətli və həlledici (son dərəcə vacib)",
@@ -721,11 +1158,14 @@
         {
           "id": "u31-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_inevitable", "lex_undoubtedly"],
+          "lexemeIds": [
+            "lex_inevitable",
+            "lex_undoubtedly"
+          ],
           "wordEn": "inevitable / undoubtedly",
           "audioText": "inevitable, undoubtedly",
           "icon": "award",
-          "phoneticHintAz": "«in-E-vi-tı-bıl» (qaçılmaz) | «an-DAU-tid-li» («b» oxunmur — şübhəsiz)",
+          "phoneticHintAz": "«in-E-vi-tı-bıl» | «an-DAU-tid-li»",
           "promptAz": "«inevitable» və «undoubtedly» sözləri nə deməkdir?",
           "options": [
             "qaçılmaz və şübhəsiz",
@@ -739,26 +1179,50 @@
         {
           "id": "u31-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_new", "lex_public", "lex_rule", "lex_controversial", "lex_in", "lex_debate"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_new",
+            "lex_public",
+            "lex_rule",
+            "lex_controversial",
+            "lex_in",
+            "lex_debate"
+          ],
           "promptAz": "Uyğun sifəti seçin: «Yeni ictimai qayda müzakirədə mübahisəli bir mövzuya çevrildi.»",
           "translationAz": "Yeni ictimai qayda müzakirədə mübahisəli bir mövzuya çevrildi.",
           "sentenceBefore": "The new public rule became a",
           "sentenceAfter": "topic in the debate.",
           "audioText": "The new public rule became a controversial topic in the debate.",
-          "options": ["controversial", "inevitable", "undoubtedly"],
+          "options": [
+            "controversial",
+            "inevitable",
+            "undoubtedly"
+          ],
           "correctAnswer": "controversial",
           "explanationAz": "Müzakirə və fikir ayrılığı doğuran mövzu «controversial topic» adlanır."
         },
         {
           "id": "u31-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_fast", "lex_change", "lex_in", "lex_modern", "lex_technology", "lex_is", "lex_inevitable"],
+          "lexemeIds": [
+            "lex_fast",
+            "lex_change",
+            "lex_in",
+            "lex_modern",
+            "lex_technology",
+            "lex_is",
+            "lex_inevitable"
+          ],
           "promptAz": "Cümləni tamamlayın: «Müasir texnologiyada sürətli dəyişiklik demək olar ki, qaçılmazdır.»",
           "translationAz": "Müasir texnologiyada sürətli dəyişiklik demək olar ki, qaçılmazdır.",
           "sentenceBefore": "Fast change in modern technology is almost",
           "sentenceAfter": ".",
           "audioText": "Fast change in modern technology is almost inevitable.",
-          "options": ["inevitable", "controversial", "crucial"],
+          "options": [
+            "inevitable",
+            "controversial",
+            "crucial"
+          ],
           "correctAnswer": "inevitable",
           "explanationAz": "Qarşısı alına bilməyən dəyişiklik «inevitable» (qaçılmaz) kimi ifadə edilir."
         },
@@ -766,46 +1230,141 @@
           "id": "u31-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_priority_issue", "lex_has", "lex_a", "lex_strong", "lex_impact", "lex_on", "lex_society"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_priority_issue",
+            "lex_has",
+            "lex_a",
+            "lex_strong",
+            "lex_impact",
+            "lex_on",
+            "lex_society"
+          ],
           "prompt": "Bu prioritet məsələnin cəmiyyətə güclü təsiri var.",
           "audioText": "This priority issue has a strong impact on society.",
           "correctSentence": "This priority issue has a strong impact on society",
-          "tiles": ["This", "priority", "issue", "has", "a", "strong", "impact", "on", "society", "aspect", "factor"],
+          "tiles": [
+            "This",
+            "priority",
+            "issue",
+            "has",
+            "a",
+            "strong",
+            "impact",
+            "on",
+            "society",
+            "aspect",
+            "factor"
+          ],
           "explanationAz": "«have a strong impact on...» — sabit akademik birləşmədir."
         },
         {
           "id": "u31-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_aspect", "lex_this", "lex_is", "lex_crucial", "lex_for", "lex_us"],
+          "lexemeIds": [
+            "lex_aspect",
+            "lex_this",
+            "lex_is",
+            "lex_crucial",
+            "lex_for",
+            "lex_us",
+            "lex_project"
+          ],
           "prompt": "Bu layihənin hər bir cəhəti bizim üçün həlledicidir.",
           "audioText": "Every aspect of this project is crucial for us.",
           "correctSentence": "Every aspect of this project is crucial for us",
-          "tiles": ["Every", "aspect", "of", "this", "project", "is", "crucial", "for", "us", "impact", "inevitable"],
+          "tiles": [
+            "Every",
+            "aspect",
+            "of",
+            "this",
+            "project",
+            "is",
+            "crucial",
+            "for",
+            "us",
+            "impact",
+            "inevitable"
+          ],
           "explanationAz": "«Every aspect» tək olduğu üçün «is crucial» işlənir."
         },
         {
           "id": "u31-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_undoubtedly", "lex_made", "lex_significant", "lex_progress", "lex_this", "lex_year"],
+          "lexemeIds": [
+            "lex_undoubtedly",
+            "lex_made",
+            "lex_significant",
+            "lex_progress",
+            "lex_this",
+            "lex_year"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "The team undoubtedly made significant progress this year.",
-          "meaningAz": "Komanda bu il şübhəsiz ki, əhəmiyyətli irəliləyiş əldə etdi.",
+          "meaningAz": "Komanda bu il, şübhəsiz ki, əhəmiyyətli irəliləyiş əldə etdi.",
           "correctSentence": "The team undoubtedly made significant progress this year",
-          "tiles": ["The", "team", "undoubtedly", "made", "significant", "progress", "this", "year", "crucial", "inevitable"],
+          "tiles": [
+            "The",
+            "team",
+            "undoubtedly",
+            "made",
+            "significant",
+            "progress",
+            "this",
+            "year",
+            "crucial",
+            "inevitable"
+          ],
           "explanationAz": "«undoubtedly» əsas feldən əvvəl işlənərək əminliyi gücləndirir."
         },
         {
           "id": "u31-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_aspect", "lex_impact", "lex_priority_issue", "lex_controversial", "lex_inevitable"],
+          "lexemeIds": [
+            "lex_aspect",
+            "lex_impact",
+            "lex_priority_issue",
+            "lex_controversial",
+            "lex_inevitable"
+          ],
           "promptAz": "Akademik isim və sifətləri uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "cəhət / aspekt", "en": "aspect", "audioText": "aspect", "lexemeId": "lex_aspect" },
-            { "id": "p2", "az": "güclü təsir", "en": "impact", "audioText": "impact", "lexemeId": "lex_impact" },
-            { "id": "p3", "az": "prioritet məsələ", "en": "priority issue", "audioText": "priority issue", "lexemeId": "lex_priority_issue" },
-            { "id": "p4", "az": "mübahisəli", "en": "controversial", "audioText": "controversial", "lexemeId": "lex_controversial" },
-            { "id": "p5", "az": "qaçılmaz", "en": "inevitable", "audioText": "inevitable", "lexemeId": "lex_inevitable" }
+            {
+              "id": "p1",
+              "az": "cəhət / aspekt",
+              "en": "aspect",
+              "audioText": "aspect",
+              "lexemeId": "lex_aspect"
+            },
+            {
+              "id": "p2",
+              "az": "güclü təsir",
+              "en": "impact",
+              "audioText": "impact",
+              "lexemeId": "lex_impact"
+            },
+            {
+              "id": "p3",
+              "az": "prioritet məsələ",
+              "en": "priority issue",
+              "audioText": "priority issue",
+              "lexemeId": "lex_priority_issue"
+            },
+            {
+              "id": "p4",
+              "az": "mübahisəli",
+              "en": "controversial",
+              "audioText": "controversial",
+              "lexemeId": "lex_controversial"
+            },
+            {
+              "id": "p5",
+              "az": "qaçılmaz",
+              "en": "inevitable",
+              "audioText": "inevitable",
+              "lexemeId": "lex_inevitable"
+            }
           ],
           "explanationAz": "Əla! B2 təhlil və qiymətləndirmə lüğətini tam öyrəndiniz."
         },
@@ -813,8 +1372,15 @@
           "id": "u31-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_education", "lex_is", "lex_undoubtedly", "lex_a", "lex_crucial", "lex_factor"],
-          "prompt": "Təhsil şübhəsiz ki, həlledici bir amildir.",
+          "lexemeIds": [
+            "lex_education",
+            "lex_is",
+            "lex_undoubtedly",
+            "lex_a",
+            "lex_crucial",
+            "lex_factor"
+          ],
+          "prompt": "Təhsil, şübhəsiz ki, həlledici bir amildir.",
           "audioText": "Education is undoubtedly a crucial factor.",
           "correctAnswer": "Education is undoubtedly a crucial factor",
           "acceptedAnswers": [
@@ -837,39 +1403,72 @@
         {
           "id": "u31-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_some", "lex_student", "lex_study", "lex_while_contrast", "lex_prefer", "lex_the"],
+          "lexemeIds": [
+            "lex_some",
+            "lex_student",
+            "lex_study",
+            "lex_while_contrast",
+            "lex_prefer",
+            "lex_the"
+          ],
           "promptAz": "Qarşılaşdırma bağlayıcısını seçin: «Bəzi tələbələr onlayn oxuyur, halbuki digərləri sinif otağına üstünlük verir.»",
           "translationAz": "Bəzi tələbələr onlayn oxuyur, halbuki digərləri sinif otağına üstünlük verir.",
           "sentenceBefore": "Some students study online,",
           "sentenceAfter": "others prefer the classroom.",
           "audioText": "Some students study online, while others prefer the classroom.",
-          "options": ["while", "furthermore", "consequently"],
+          "options": [
+            "while",
+            "furthermore",
+            "consequently"
+          ],
           "correctAnswer": "while",
           "explanationAz": "İki əks faktı vergüllə qarşılaşdıran «while» burada «whereas» ilə eyni mənadadır."
         },
         {
           "id": "u31-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_it_was_who", "lex_notice", "lex_the", "lex_mistake"],
+          "lexemeIds": [
+            "lex_it_was_who",
+            "lex_notice",
+            "lex_the",
+            "lex_mistake"
+          ],
           "promptAz": "Vurğu cümləsini tamamlayın: «Səhvi ilk görən məhz Murad idi.»",
           "translationAz": "Səhvi ilk görən məhz Murad idi.",
           "sentenceBefore": "It was Murad",
           "sentenceAfter": "noticed the mistake first.",
           "audioText": "It was Murad who noticed the mistake first.",
-          "options": ["who", "which", "where"],
+          "options": [
+            "who",
+            "which",
+            "where"
+          ],
           "correctAnswer": "who",
           "explanationAz": "Murad şəxs olduğu üçün «It was Murad who...» seçilir."
         },
         {
           "id": "u31-l5-e03",
           "type": "fill_blank",
-          "lexemeIds": ["lex_evidence", "lex_is", "lex_crucial", "lex_when", "lex_we", "lex_evaluate", "lex_a", "lex_report"],
+          "lexemeIds": [
+            "lex_evidence",
+            "lex_is",
+            "lex_crucial",
+            "lex_when",
+            "lex_we",
+            "lex_evaluate",
+            "lex_a",
+            "lex_report"
+          ],
           "promptAz": "Doğru sifəti seçin: «Hesabatı qiymətləndirərkən aydın sübut həlledicidir.»",
           "translationAz": "Hesabatı qiymətləndirərkən aydın sübut həlledicidir.",
           "sentenceBefore": "Clear evidence is",
           "sentenceAfter": "when we evaluate a report.",
           "audioText": "Clear evidence is crucial when we evaluate a report.",
-          "options": ["crucial", "rarely", "whereas"],
+          "options": [
+            "crucial",
+            "rarely",
+            "whereas"
+          ],
           "correctAnswer": "crucial",
           "explanationAz": "«is» bağlayıcısından sonra sifət gəlməlidir: «crucial» (həlledici)."
         },
@@ -877,69 +1476,210 @@
           "id": "u31-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_rarely", "lex_have", "lex_we", "lex_seen", "lex_such", "lex_a", "lex_significant", "lex_impact"],
+          "lexemeIds": [
+            "lex_rarely",
+            "lex_have",
+            "lex_we",
+            "lex_seen",
+            "lex_such",
+            "lex_a",
+            "lex_significant",
+            "lex_impact"
+          ],
           "prompt": "Biz nadir hallarda belə əhəmiyyətli bir təsir görmüşük.",
           "audioText": "Rarely have we seen such a significant impact.",
           "correctSentence": "Rarely have we seen such a significant impact",
-          "tiles": ["Rarely", "have", "we", "seen", "such", "a", "significant", "impact", "Seldom", "has"],
-          "explanationAz": "«Rarely» cümlə başında gəldiyi üçün «have we seen» inversiyası işlənir."
+          "tiles": [
+            "Rarely",
+            "have",
+            "we",
+            "seen",
+            "such",
+            "a",
+            "significant",
+            "impact",
+            "Seldom",
+            "has"
+          ],
+          "explanationAz": "«Rarely» cümlə başında gəldiyi üçün «have we seen» inversiyası işlənir.",
+          "acceptedAnswers": [
+            "Seldom have we seen such a significant impact"
+          ]
         },
         {
           "id": "u31-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_not_only", "lex_did", "lex_the", "lex_report", "lex_highlight", "lex_issue", "lex_but", "lex_it", "lex_help"],
+          "lexemeIds": [
+            "lex_not_only",
+            "lex_did",
+            "lex_the",
+            "lex_report",
+            "lex_highlight",
+            "lex_issue",
+            "lex_but",
+            "lex_it",
+            "lex_help"
+          ],
           "prompt": "Hesabat təkcə məsələni ön plana çıxarmadı, həm də kömək etdi.",
           "contextHintAz": "Hesabat haqqında (əşya)",
           "audioText": "Not only did the report highlight the issue, but it also helped.",
           "correctSentence": "Not only did the report highlight the issue but it also helped",
-          "tiles": ["Not", "only", "did", "the", "report", "highlight", "the", "issue", "but", "it", "also", "helped", "emphasize", "rarely"],
+          "tiles": [
+            "Not",
+            "only",
+            "did",
+            "the",
+            "report",
+            "highlight",
+            "the",
+            "issue",
+            "but",
+            "it",
+            "also",
+            "helped",
+            "emphasize",
+            "rarely"
+          ],
           "explanationAz": "«Not only did the report highlight..., but it also helped.» — klassik B2 inversiyası."
         },
         {
           "id": "u31-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_nevertheless", "lex_we", "lex_must", "lex_acknowledge", "lex_this", "lex_priority_issue"],
+          "lexemeIds": [
+            "lex_nevertheless",
+            "lex_we",
+            "lex_must",
+            "lex_acknowledge",
+            "lex_this",
+            "lex_priority_issue"
+          ],
           "prompt": "Nevertheless, we must acknowledge this priority issue.",
           "audioText": "Nevertheless, we must acknowledge this priority issue.",
           "correctSentence": "Buna baxmayaraq biz bu prioritet məsələni etiraf etməliyik",
-          "tiles": ["Buna", "baxmayaraq", "biz", "bu", "prioritet", "məsələni", "etiraf", "etməliyik", "Halbuki", "şərh"],
-          "explanationAz": "«nevertheless» — buna baxmayaraq; «acknowledge» — etiraf etmək."
+          "tiles": [
+            "Buna",
+            "baxmayaraq",
+            "biz",
+            "bu",
+            "prioritet",
+            "məsələni",
+            "etiraf",
+            "etməliyik",
+            "Halbuki",
+            "şərh"
+          ],
+          "explanationAz": "«nevertheless» — buna baxmayaraq; «acknowledge» — etiraf etmək.",
+          "acceptedAnswers": [
+            "Buna baxmayaraq bu prioritet məsələni etiraf etməliyik"
+          ]
         },
         {
           "id": "u31-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_what_matters", "lex_most", "lex_is", "lex_clarify", "lex_your", "lex_perspective"],
+          "lexemeIds": [
+            "lex_what_matters",
+            "lex_most",
+            "lex_is",
+            "lex_clarify",
+            "lex_your",
+            "lex_perspective"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
-          "audioText": "What matters most is clarifying your perspective clearly.",
-          "meaningAz": "Ən vacib olan baxış bucağını aydın şəkildə izah etməkdir.",
-          "correctSentence": "What matters most is clarifying your perspective clearly",
-          "tiles": ["What", "matters", "most", "is", "clarifying", "your", "perspective", "clearly", "aspect", "factor"],
+          "audioText": "What matters most is clarifying your perspective carefully.",
+          "meaningAz": "Ən önəmlisi öz baxış bucağını diqqətlə aydınlaşdırmaqdır.",
+          "correctSentence": "What matters most is clarifying your perspective carefully",
+          "tiles": [
+            "What",
+            "matters",
+            "most",
+            "is",
+            "clarifying",
+            "your",
+            "perspective",
+            "carefully",
+            "controversial",
+            "rarely"
+          ],
           "explanationAz": "«What matters most is + -ing» — aydınlaşdırmaq prosesini vurğulayan qəlib."
         },
         {
           "id": "u31-l5-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_seldom", "lex_does", "lex_contradict", "lex_the", "lex_evidence", "lex_result"],
+          "lexemeIds": [
+            "lex_seldom",
+            "lex_does",
+            "lex_contradict",
+            "lex_the",
+            "lex_evidence",
+            "lex_result"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Seldom does clear evidence contradict the final result.",
           "meaningAz": "Aydın sübut nadirən yekun nəticə ilə ziddiyyət təşkil edir.",
           "correctSentence": "Seldom does clear evidence contradict the final result",
-          "tiles": ["Seldom", "does", "clear", "evidence", "contradict", "the", "final", "result", "justify", "do"],
+          "tiles": [
+            "Seldom",
+            "does",
+            "clear",
+            "evidence",
+            "contradict",
+            "the",
+            "final",
+            "result",
+            "justify",
+            "do"
+          ],
           "explanationAz": "«clear evidence» sayılmayan isim olduğu üçün «Seldom does...» işlənir."
         },
         {
           "id": "u31-l5-e09",
           "type": "match_pairs",
-          "lexemeIds": ["lex_furthermore", "lex_moreover", "lex_regarding", "lex_justify", "lex_inevitable"],
+          "lexemeIds": [
+            "lex_furthermore",
+            "lex_moreover",
+            "lex_regarding",
+            "lex_justify",
+            "lex_inevitable"
+          ],
           "promptAz": "Bölmə 31-in əsas ifadələrini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "bundan əlavə", "en": "furthermore", "audioText": "furthermore", "lexemeId": "lex_furthermore" },
-            { "id": "p2", "az": "bununla yanaşı", "en": "moreover", "audioText": "moreover", "lexemeId": "lex_moreover" },
-            { "id": "p3", "az": "ilə bağlı", "en": "regarding", "audioText": "regarding", "lexemeId": "lex_regarding" },
-            { "id": "p4", "az": "əsaslandırmaq", "en": "justify", "audioText": "justify", "lexemeId": "lex_justify" },
-            { "id": "p5", "az": "qaçılmaz", "en": "inevitable", "audioText": "inevitable", "lexemeId": "lex_inevitable" }
+            {
+              "id": "p1",
+              "az": "bundan əlavə",
+              "en": "furthermore",
+              "audioText": "furthermore",
+              "lexemeId": "lex_furthermore"
+            },
+            {
+              "id": "p2",
+              "az": "bununla yanaşı",
+              "en": "moreover",
+              "audioText": "moreover",
+              "lexemeId": "lex_moreover"
+            },
+            {
+              "id": "p3",
+              "az": "ilə bağlı",
+              "en": "regarding",
+              "audioText": "regarding",
+              "lexemeId": "lex_regarding"
+            },
+            {
+              "id": "p4",
+              "az": "əsaslandırmaq",
+              "en": "justify",
+              "audioText": "justify",
+              "lexemeId": "lex_justify"
+            },
+            {
+              "id": "p5",
+              "az": "qaçılmaz",
+              "en": "inevitable",
+              "audioText": "inevitable",
+              "lexemeId": "lex_inevitable"
+            }
           ],
           "explanationAz": "Bölmə 31 lüğətini yüksək səviyyədə mənimsədiniz!"
         },
@@ -947,13 +1687,24 @@
           "id": "u31-l5-e10",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_evaluate", "lex_the", "lex_whereas", "lex_focus", "lex_on", "lex_quality"],
+          "lexemeIds": [
+            "lex_evaluate",
+            "lex_the",
+            "lex_whereas",
+            "lex_focus",
+            "lex_on",
+            "lex_quality"
+          ],
           "prompt": "Murad evaluated the price, whereas Leyla focused on quality.",
           "audioText": "Murad evaluated the price, whereas Leyla focused on quality.",
-          "correctAnswer": "Murad qiyməti qiymətləndirdi halbuki Leyla keyfiyyətə diqqət yetirdi",
+          "correctAnswer": "Murad qiyməti dəyərləndirdi, halbuki Leyla keyfiyyətə diqqət yetirdi",
           "acceptedAnswers": [
             "Murad qiyməti qiymətləndirdi amma Leyla keyfiyyətə diqqət yetirdi",
-            "Murad qiyməti dəyərləndirdi halbuki Leyla keyfiyyətə diqqət yetirdi"
+            "Murad qiyməti qiymətləndirdi halbuki Leyla keyfiyyətə diqqət yetirdi",
+            "Murad qiyməti dəyərləndirdi, amma Leyla keyfiyyətə diqqət yetirdi",
+            "Murad qiyməti dəyərləndirdi, lakin Leyla keyfiyyətə diqqət yetirdi",
+            "Murad qiyməti dəyərləndirdi, halbuki Leyla keyfiyyətə fokuslandı",
+            "Murad qiyməti dəyərləndirdi, halbuki Leyla keyfiyyətə diqqətini yönəltdi"
           ],
           "explanationAz": "«whereas» iki fərqli yanaşmanı qarşılaşdırır: «halbuki»."
         },
@@ -961,12 +1712,22 @@
           "id": "u31-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_consequently", "lex_they", "lex_interpret", "lex_the", "lex_data"],
+          "lexemeIds": [
+            "lex_consequently",
+            "lex_they",
+            "lex_interpret",
+            "lex_the",
+            "lex_data"
+          ],
           "prompt": "Nəticə etibarilə, onlar məlumatları diqqətlə şərh etdilər.",
           "audioText": "Consequently, they interpreted the data carefully.",
           "correctAnswer": "Consequently, they interpreted the data carefully",
           "acceptedAnswers": [
-            "Therefore, they interpreted the data carefully"
+            "Therefore, they interpreted the data carefully",
+            "Consequently, they carefully interpreted the data",
+            "Therefore, they carefully interpreted the data",
+            "Consequently, they interpreted the information carefully",
+            "Therefore, they interpreted the information carefully"
           ],
           "explanationAz": "«Consequently» — «nəticə etibarilə / buna görə də»."
         },
@@ -974,12 +1735,25 @@
           "id": "u31-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_controversial", "lex_issue", "lex_will", "lex_undoubtedly", "lex_have", "lex_a", "lex_significant", "lex_impact"],
-          "prompt": "Bu mübahisəli məsələ şübhəsiz ki, əhəmiyyətli təsir göstərəcək.",
+          "lexemeIds": [
+            "lex_this",
+            "lex_controversial",
+            "lex_issue",
+            "lex_will",
+            "lex_undoubtedly",
+            "lex_have",
+            "lex_a",
+            "lex_significant",
+            "lex_impact"
+          ],
+          "prompt": "Bu mübahisəli məsələ, şübhəsiz ki, əhəmiyyətli təsir göstərəcək.",
           "audioText": "This controversial issue will undoubtedly have a significant impact.",
           "correctAnswer": "This controversial issue will undoubtedly have a significant impact",
           "acceptedAnswers": [
-            "Undoubtedly, this controversial issue will have a significant impact"
+            "Undoubtedly, this controversial issue will have a significant impact",
+            "This controversial topic will undoubtedly have a significant impact",
+            "This controversial problem will undoubtedly have a significant impact",
+            "This controversial issue will undoubtedly have a significant effect"
           ],
           "explanationAz": "Əla! «controversial issue», «undoubtedly» və «significant impact» ifadələrini bir cümlədə ustalıqla birləşdirdiniz!"
         }

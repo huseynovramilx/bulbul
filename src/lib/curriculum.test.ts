@@ -280,16 +280,69 @@ describe("Curriculum & SRS Practice Session Builder (curriculum.ts)", () => {
     expect(checkWordBank("16-5", "u16-l5-e05", "We enjoyed the trip although it rained").isCorrect).toBe(true);
   });
 
-  it("keeps A2 intro hints free of whole-word translation spoilers and raw IPA symbols", () => {
-    const rawIpaRe = /[ðθʃʒŋæʌɔʊɪɜɑ]/;
-    const a2Units = UNITS.filter((u) => u.cefrLevel === "A2");
-    const a2Lexemes = LEXEMES.filter((l) => l.unit >= 9 && l.unit <= 16);
+  it("accepts reviewed B1 and B2 type_answer and word_bank variants cleanly", () => {
+    const checkTypeAnswer = (lessonId: string, exId: string, input: string) => {
+      const lesson = getLessonById(lessonId)!;
+      const ex = lesson.exercises.find((e) => e.id === exId) as TypeAnswerExercise;
+      return gradeAnswer(input, ex.correctAnswer, {
+        targetLanguage: ex.direction === "az_to_en" ? "en" : "az",
+        acceptedAnswers: ex.acceptedAnswers,
+      });
+    };
+    const checkWordBank = (lessonId: string, exId: string, input: string) => {
+      const lesson = getLessonById(lessonId)!;
+      const ex = lesson.exercises.find((e) => e.id === exId) as WordBankExercise;
+      return gradeAnswer(input, ex.correctSentence, {
+        targetLanguage: ex.direction === "az_to_en" ? "en" : "az",
+        acceptedAnswers: ex.acceptedAnswers,
+      });
+    };
 
-    for (const lex of a2Lexemes) {
+    expect(checkTypeAnswer("18-5", "u18-l5-e11", "I wouldn't take this risk if I were you").isCorrect).toBe(true);
+    expect(checkWordBank("20-1", "u20-l1-e08", "I realized I had forgotten my key").isCorrect).toBe(true);
+    expect(checkTypeAnswer("21-5", "u21-l5-e12", "He said he would tell the client the truth and reply soon").isCorrect).toBe(true);
+    expect(checkTypeAnswer("22-1", "u22-l1-e12", "They set a new company up last year").isCorrect).toBe(true);
+    expect(checkTypeAnswer("23-4", "u23-l4-e12", "I apologise for the delay").isCorrect).toBe(true);
+    expect(checkWordBank("24-5", "u24-l5-e04", "We enjoyed the trip despite the cold weather").isCorrect).toBe(true);
+    expect(checkWordBank("25-2", "u25-l2-e08", "As long as we are careful we can prevent this problem").isCorrect).toBe(true);
+    expect(checkTypeAnswer("26-5", "u26-l5-e10", "Leyla dəqiq vacib bir ipucunu gözündən qaçırdı").isCorrect).toBe(true);
+    expect(checkTypeAnswer("26-5", "u26-l5-e10", "Leyla qətiyyən vacib bir ipucunu gözündən qaçırdı").isCorrect).toBe(false);
+    expect(checkTypeAnswer("27-1", "u27-l1-e12", "She will have completed the new book by next year").isCorrect).toBe(true);
+    expect(
+      checkTypeAnswer(
+        "28-5",
+        "u28-l5-e12",
+        "According to the rumour, they are getting the office renovated and upgrading the furniture"
+      ).isCorrect
+    ).toBe(true);
+    expect(
+      checkTypeAnswer(
+        "30-5",
+        "u30-l5-e10",
+        "Yüksək təzyiq altında işləmək tükənmişliyə səbəb ola bilər buna görə də biz dözümlü qalmalıyıq"
+      ).isCorrect
+    ).toBe(true);
+    expect(checkWordBank("31-5", "u31-l5-e04", "Seldom have we seen such a significant impact").isCorrect).toBe(true);
+    expect(checkWordBank("32-1", "u32-l1-e08", "We must take into account every important risk").isCorrect).toBe(true);
+    expect(
+      checkTypeAnswer(
+        "32-5",
+        "u32-l5-e12",
+        "I am now fluent in English and can share practical solutions to complex issues"
+      ).isCorrect
+    ).toBe(true);
+  });
+
+  it("keeps A2–B2 intro hints free of whole-word translation spoilers and raw IPA symbols", () => {
+    const rawIpaRe = /[ðθʃʒŋæʌɔʊɪɜɑ]/;
+    const targetUnits = UNITS.filter((u) => u.number >= 9 && u.number <= 32);
+    const targetLexemes = LEXEMES.filter((l) => l.unit >= 9);
+
+    for (const lex of targetLexemes) {
       expect(rawIpaRe.test(lex.phoneticHintAz ?? ""), `raw IPA in ${lex.id}`).toBe(false);
     }
 
-    for (const unit of a2Units) {
+    for (const unit of targetUnits) {
       for (const lesson of unit.lessons) {
         for (const ex of lesson.exercises) {
           if (ex.type !== "multiple_choice_intro") continue;

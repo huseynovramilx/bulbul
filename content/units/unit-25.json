@@ -22,7 +22,7 @@
             "noteAz": "«if» hissəsində heç vaxt «would have» olmur — yalnız «had + V3»!"
           },
           {
-            "az": "O (kişi) diqqətsiz olmasaydı, qatarı vaxtında tutardı.",
+            "az": "O (kişi), diqqətsiz olmasaydı, qatara vaxtında çatardı.",
             "en": "If he had not been careless, he would have caught the train in time.",
             "audioText": "If he had not been careless, he would have caught the train in time.",
             "wrongEn": "If he wasn't careless, he would catch the train yesterday.",
@@ -62,7 +62,7 @@
             "noteAz": "Nəticə «now» (indi) olduğu üçün «would have worked» yox, «would work» seçilir!"
           },
           {
-            "az": "Əgər Leyla vaxtında reaksiya verməsəydi, indi özümüzü belə rahat hiss etməzdik.",
+            "az": "Əgər Leyla vaxtında reaksiya verməsəydi, bu gün özümüzü belə təhlükəsiz hiss etməzdik.",
             "en": "If Leyla had not reacted in time, we would not feel so safe today.",
             "audioText": "If Leyla had not reacted in time, we would not feel so safe today.",
             "noteAz": "Keçmiş hərəkət («had not reacted») → indiki hal («would not feel today»)."
@@ -113,7 +113,7 @@
           "wordEn": "blame / fault",
           "audioText": "blame, fault",
           "icon": "alert",
-          "phoneticHintAz": "«bleym» (günahlandırmaq) | «fo:lt» (günah / təqsir)",
+          "phoneticHintAz": "«bleym» | «fo:lt»",
           "promptAz": "«blame» və «fault» sözləri nə bildirir?",
           "options": [
             "günahlandırmaq və günah (təqsir)",
@@ -133,7 +133,7 @@
           "wordEn": "warned",
           "audioText": "warned",
           "icon": "alert",
-          "phoneticHintAz": "«vo:rnd» — «warn» felinin keçmiş və V3 forması; sonu cingiltili «d» ilə bitir",
+          "phoneticHintAz": "«wo:rnd» — «warn» felinin keçmiş və V3 forması; sonu cingiltili «d» ilə bitir",
           "promptAz": "Üçüncü Şərt cümləsində «If you had warned me» nə deməkdir?",
           "options": [
             "Əgər mənə xəbərdarlıq etsəydin",
@@ -154,7 +154,7 @@
           "wordEn": "careless / in time",
           "audioText": "careless, in time",
           "icon": "clock",
-          "phoneticHintAz": "«KER-lıs» (diqqətsiz) | «in TAYM» (vaxtında, gec qalmadan)",
+          "phoneticHintAz": "«KER-lıs» | «in TAYM»",
           "promptAz": "«careless» və «in time» ifadələrinin mənası nədir?",
           "options": [
             "diqqətsiz və vaxtında (gec qalmadan)",
@@ -175,7 +175,7 @@
           "wordEn": "consequence / outcome",
           "audioText": "consequence, outcome",
           "icon": "target",
-          "phoneticHintAz": "«KAN-sı-kwens» (nəticə / aqibət) | «AUT-kam» (son nəticə / yekun)",
+          "phoneticHintAz": "«KAN-sı-kwens» | «AUT-kam»",
           "promptAz": "«consequence» və «outcome» sözləri nə deməkdir?",
           "options": [
             "nəticə (aqibət) və son nəticə (yekun)",
@@ -222,7 +222,8 @@
             "lex_left_past",
             "lex_early",
             "lex_arrive",
-            "lex_in_time"
+            "lex_in_time",
+            "lex_airport"
           ],
           "promptAz": "Əsas cümlədə düzgün keçmiş nəticə formasını seçin:",
           "translationAz": "Daha tez çıxsaydıq, hava limanına vaxtında çatardıq.",
@@ -252,7 +253,7 @@
             "lex_blame",
             "lex_me"
           ],
-          "prompt": "Bu, mənim günahım deyildi və məni günahlandırma.",
+          "prompt": "Bu, mənim günahım deyildi, buna görə də məni günahlandırma.",
           "audioText": "It was not my fault, so do not blame me.",
           "correctSentence": "It was not my fault so do not blame me",
           "tiles": [
@@ -396,7 +397,13 @@
           "audioText": "If he had warned me, I would have arrived in time.",
           "correctAnswer": "If he had warned me, I would have arrived in time",
           "acceptedAnswers": [
-            "If he had warned me, I would have gotten there in time"
+            "If he had warned me, I would have gotten there in time",
+            "I would have arrived in time if he had warned me",
+            "I would have arrived on time if he had warned me",
+            "If he had warned me, I would have arrived on time",
+            "I would have gotten there in time if he had warned me",
+            "If he had warned me, I would have got there in time",
+            "I would have got there in time if he had warned me"
           ],
           "explanationAz": "Keçmişə aid əks-fərziyyə: «If he had warned me, I would have arrived in time.» («he'd warned» / «I'd have» da qəbul olunur)."
         }
@@ -422,7 +429,7 @@
           "wordEn": "provided that / as long as",
           "audioText": "provided that, as long as",
           "icon": "link",
-          "phoneticHintAz": "«prı-VAY-did thət» | «ız LO:NG ız» — hər ikisindən sonra indiki zaman gəlir!",
+          "phoneticHintAz": "«prı-VAY-did thət» («th» dilin ucu dişlərin arasında cingiltili) | «ız LO:NQ ız»",
           "promptAz": "«provided that» və «as long as» nə deməkdir?",
           "options": [
             "bir şərtlə ki / nə qədər ki",
@@ -462,7 +469,7 @@
           "wordEn": "otherwise",
           "audioText": "otherwise",
           "icon": "arrow",
-          "phoneticHintAz": "«A-thır-vayz» — cingiltili «th» ilə; əks nəticəni açır",
+          "phoneticHintAz": "«A-thır-wayz» — «th» dilin ucu dişlərin arasında cingiltili deyilir",
           "promptAz": "«otherwise» zərfi nə deməkdir?",
           "options": [
             "əks halda / yoxsa",
@@ -504,7 +511,7 @@
           "wordEn": "wise / sensible",
           "audioText": "wise, sensible",
           "icon": "lightbulb",
-          "phoneticHintAz": "«vayz» (müdrik) | «SEN-sı-bıl» (ağlabatan — «sensitive» = həssas deməkdir!)",
+          "phoneticHintAz": "«wayz» | «SEN-sı-bıl» («sensitive» = həssas deməkdir!)",
           "promptAz": "«wise» və «sensible» sifətlərinin mənası nədir?",
           "options": [
             "müdrik (ağıllı) və ağlabatan (məntiqli)",
@@ -524,10 +531,11 @@
             "lex_coat",
             "lex_in_case",
             "lex_it",
-            "lex_cold"
+            "lex_cold",
+            "lex_later"
           ],
           "promptAz": "Qabaqcadan ehtiyat tədbiri üçün düzgün bağlayıcını seçin:",
-          "translationAz": "Birdən hava soyuyar deyə palto götür.",
+          "translationAz": "Birdən sonra hava soyuyar deyə palto götür.",
           "sentenceBefore": "Take a coat",
           "sentenceAfter": "it turns cold later.",
           "audioText": "Take a coat in case it turns cold later.",
@@ -596,7 +604,10 @@
             "otherwise",
             "avoid"
           ],
-          "explanationAz": "«as long as» = «bir şərtlə ki / müddətcə»; ardınca indiki zaman («are careful») gəlir."
+          "explanationAz": "«as long as» = «bir şərtlə ki / müddətcə»; ardınca indiki zaman («are careful») gəlir.",
+          "acceptedAnswers": [
+            "As long as we are careful we can prevent this problem"
+          ]
         },
         {
           "id": "u25-l2-e09",
@@ -632,7 +643,12 @@
             "case",
             "wise"
           ],
-          "explanationAz": "«provided that you make...» — gələcək mənada olsa da «provided that»dən sonra «will» işlənmir!"
+          "explanationAz": "«provided that you make...» — gələcək mənada olsa da «provided that»dən sonra «will» işlənmir!",
+          "acceptedAnswers": [
+            "Provided that you make a sensible plan I will help you",
+            "I will help you provided you make a sensible plan",
+            "Provided you make a sensible plan I will help you"
+          ]
         },
         {
           "id": "u25-l2-e10",
@@ -732,7 +748,11 @@
           "correctAnswer": "Take a coat in case it rains",
           "acceptedAnswers": [
             "Take your coat in case it rains",
-            "Bring a coat in case it rains"
+            "Bring a coat in case it rains",
+            "Bring your coat in case it rains",
+            "Take a coat with you in case it rains",
+            "Take your coat with you in case it rains",
+            "In case it rains, take a coat"
           ],
           "explanationAz": "«in case»dən sonra «will» işlənmir: «Take a coat in case it rains.»"
         }
@@ -757,7 +777,7 @@
           "wordEn": "turning point",
           "audioText": "a turning point",
           "icon": "compass",
-          "phoneticHintAz": "«TÖR-ning poynt» — həyatda və ya karyerada gedişatı dəyişən an",
+          "phoneticHintAz": "«TÖR-ninq poynt» — həyatda və ya karyerada gedişatı dəyişən an",
           "promptAz": "«turning point» ifadəsi nə deməkdir?",
           "options": [
             "dönüş nöqtəsi",
@@ -778,7 +798,7 @@
           "wordEn": "fortunate / unfortunate",
           "audioText": "fortunate, unfortunate",
           "icon": "sparkles",
-          "phoneticHintAz": "«FOR-çı-nıt» (şanslı) | «an-FOR-çı-nıt» (uğursuz / təəssüf doğuran)",
+          "phoneticHintAz": "«FOR-çı-nıt» | «an-FOR-çı-nıt»",
           "promptAz": "«fortunate» və «unfortunate» cütlüyü nə bildirir?",
           "options": [
             "şanslı və uğursuz (təəssüf doğuran)",
@@ -799,7 +819,7 @@
           "wordEn": "relief / grateful",
           "audioText": "relief, grateful",
           "icon": "heart",
-          "phoneticHintAz": "«ri-Lİ:F» (rahatlıq) | «GREYT-fıl» (minnətdar)",
+          "phoneticHintAz": "«ri-Lİ:F» | «GREYT-fıl»",
           "promptAz": "«relief» və «grateful» sözlərinin mənası nədir?",
           "options": [
             "rahatlıq (yüngüllük) və minnətdar",
@@ -1066,12 +1086,18 @@
             "lex_safe",
             "lex_today"
           ],
-          "prompt": "Əgər Leyla vaxtında reaksiya verməsəydi, indi özümüzü belə təhlükəsiz hiss etməzdik.",
+          "prompt": "Əgər Leyla vaxtında reaksiya verməsəydi, bu gün özümüzü belə təhlükəsiz hiss etməzdik.",
           "contextHintAz": "Qarışıq Şərt: If + hadn't + V3, wouldn't + V1 + today",
           "audioText": "If Leyla had not reacted in time, we would not feel safe today.",
           "correctAnswer": "If Leyla had not reacted in time, we would not feel safe today",
           "acceptedAnswers": [
-            "If Leyla had not reacted in time, we would not feel so safe today"
+            "If Leyla had not reacted in time, we would not feel so safe today",
+            "If Leyla had not reacted in time, we would not feel safe now",
+            "If Leyla had not reacted in time, we would not feel so safe now",
+            "We would not feel safe today if Leyla had not reacted in time",
+            "We would not feel so safe today if Leyla had not reacted in time",
+            "We would not feel safe now if Leyla had not reacted in time",
+            "We would not feel so safe now if Leyla had not reacted in time"
           ],
           "explanationAz": "Qarışıq Şərt: keçmiş səbəb («had not reacted in time») + bugünkü nəticə («would not feel safe today»)."
         }
@@ -1097,7 +1123,7 @@
           "wordEn": "recover / survive",
           "audioText": "recover, survive",
           "icon": "activity",
-          "phoneticHintAz": "«ri-KA-vır» (sağalmaq / bərpa olmaq) | «sır-VAYV» (sağ qalmaq / tab gətirmək)",
+          "phoneticHintAz": "«ri-KA-vır» | «sır-VAYV»",
           "promptAz": "«recover» və «survive» felləri nə deməkdir?",
           "options": [
             "sağalmaq (bərpa olmaq) və sağ qalmaq (tab gətirmək)",
@@ -1117,7 +1143,7 @@
           "wordEn": "miss out",
           "audioText": "miss out",
           "icon": "close",
-          "phoneticHintAz": "«mis AUT» — «miss out on» = yaxşı bir fürsəti əldən vermək",
+          "phoneticHintAz": "«mis AUT» — «miss out on» birləşməsi ilə işlənir",
           "promptAz": "«miss out» frazalı feli nə bildirir?",
           "options": [
             "fürsəti əldən vermək / kənarda qalmaq",
@@ -1137,7 +1163,7 @@
           "wordEn": "turn out",
           "audioText": "turn out well",
           "icon": "repeat",
-          "phoneticHintAz": "«TÖRN aut» — «turn out well» = yaxşı nəticələnmək",
+          "phoneticHintAz": "«törn AUT» — «turn out well» = yaxşı nəticələnmək",
           "promptAz": "«Everything turned out well» nə deməkdir?",
           "options": [
             "Hər şey yaxşı nəticələndi",
@@ -1178,7 +1204,7 @@
           "wordEn": "make up for / at least",
           "audioText": "make up for, at least",
           "icon": "wrench",
-          "phoneticHintAz": "«meyk AP fo:r» (əvəzini ödəmək) | «ıt Lİ:ST» (ən azı / heç olmasa)",
+          "phoneticHintAz": "«meyk AP fo:r» | «ıt Lİ:ST»",
           "promptAz": "«make up for» və «at least» nə bildirir?",
           "options": [
             "əvəzini ödəmək (kompensasiya) və ən azı (heç olmasa)",
@@ -1249,7 +1275,8 @@
             "lex_train",
             "lex_but",
             "lex_at_least",
-            "lex_safe"
+            "lex_safe",
+            "lex_now"
           ],
           "prompt": "Qatarı qaçırdıq, amma heç olmasa indi təhlükəsizik.",
           "audioText": "We missed the train, but at least we are safe now.",
@@ -1270,7 +1297,10 @@
             "time",
             "case"
           ],
-          "explanationAz": "«at least» — mənfi xəbərdən sonra təsəlli və ya minimum məlumat verir («heç olmasa»)."
+          "explanationAz": "«at least» — mənfi xəbərdən sonra təsəlli və ya minimum məlumat verir («heç olmasa»).",
+          "acceptedAnswers": [
+            "We missed the train but we are safe now at least"
+          ]
         },
         {
           "id": "u25-l4-e09",
@@ -1286,7 +1316,7 @@
             "lex_the",
             "lex_year"
           ],
-          "prompt": "Leyla tez sağaldı və şirkətimiz çətin ilə tab gətirdi.",
+          "prompt": "Leyla tez sağaldı və şirkətimiz çətin ildən sağ çıxdı.",
           "audioText": "Leyla recovered quickly and our company survived the hard year.",
           "correctSentence": "Leyla recovered quickly and our company survived the hard year",
           "tiles": [
@@ -1404,7 +1434,11 @@
           "audioText": "When I look back, I feel grateful for that choice.",
           "correctAnswer": "When I look back, I feel grateful for that choice",
           "acceptedAnswers": [
-            "When I look back, I am grateful for that choice"
+            "When I look back, I am grateful for that choice",
+            "I feel grateful for that choice when I look back",
+            "I am grateful for that choice when I look back",
+            "Looking back, I am grateful for that choice",
+            "Looking back, I feel grateful for that choice"
           ],
           "explanationAz": "«look back» (geriyə baxmaq) + «grateful for» (nəyəsə görə minnətdar)."
         }
@@ -1481,7 +1515,9 @@
             "lex_more",
             "lex_not",
             "lex_hesitate",
-            "lex_now"
+            "lex_now",
+            "lex_last",
+            "lex_year"
           ],
           "promptAz": "Qarışıq Şərt (keçmiş → indi) üçün düzgün nəticəni seçin:",
           "translationAz": "Murad keçən il qənaət etsəydi, indi tərəddüd etməzdi.",
@@ -1555,7 +1591,12 @@
             "otherwise",
             "prevent"
           ],
-          "explanationAz": "«provided that» + indiki zaman («check»); «avoid» = çəkinmək."
+          "explanationAz": "«provided that» + indiki zaman («check»); «avoid» = çəkinmək.",
+          "acceptedAnswers": [
+            "Provided that we check in time we can avoid consequences",
+            "We can avoid consequences provided we check in time",
+            "Provided we check in time we can avoid consequences"
+          ]
         },
         {
           "id": "u25-l5-e06",
@@ -1566,7 +1607,9 @@
             "lex_an",
             "lex_unfortunate",
             "lex_outcome",
-            "lex_happen"
+            "lex_happen",
+            "lex_leave",
+            "lex_early"
           ],
           "prompt": "Leave early; otherwise, an unfortunate outcome may happen.",
           "audioText": "Leave early; otherwise, an unfortunate outcome may happen.",
@@ -1712,7 +1755,6 @@
           "direction": "en_to_az",
           "lexemeIds": [
             "lex_fortunate",
-            "lex_she",
             "lex_recover",
             "lex_and",
             "lex_at_least",
@@ -1725,7 +1767,13 @@
           "audioText": "Fortunately, Nigar recovered and at least we felt huge relief.",
           "correctAnswer": "Xoşbəxtlikdən Nigar sağaldı və heç olmasa biz böyük rahatlıq hiss etdik",
           "acceptedAnswers": [
-            "Xoşbəxtlikdən Nigar sağaldı və ən azı biz böyük rahatlıq hiss etdik"
+            "Xoşbəxtlikdən Nigar sağaldı və ən azı biz böyük rahatlıq hiss etdik",
+            "Xoşbəxtlikdən Nigar sağaldı və heç olmasa böyük rahatlıq hiss etdik",
+            "Xoşbəxtlikdən Nigar sağaldı və ən azı böyük rahatlıq hiss etdik",
+            "Xoşbəxtlikdən Nigar sağaldı və biz heç olmasa böyük rahatlıq hiss etdik",
+            "Xoşbəxtlikdən Nigar sağaldı və biz ən azı böyük rahatlıq hiss etdik",
+            "Xoşbəxtlikdən Nigar sağaldı və heç olmasa biz böyük bir rahatlıq hiss etdik",
+            "Xoşbəxtlikdən Nigar sağaldı və heç olmasa böyük bir rahatlıq hiss etdik"
           ],
           "explanationAz": "«Fortunately» = «Xoşbəxtlikdən»; «at least» = «heç olmasa / ən azı»; «relief» = «rahatlıq»."
         },
@@ -1742,7 +1790,7 @@
             "lex_careless",
             "lex_mistake"
           ],
-          "prompt": "Kamran diqqətsiz səhvinin əvəzini ödəmək üçün gec işlədi.",
+          "prompt": "Kamran diqqətsiz səhvinin əvəzini ödəmək üçün gec saatlara qədər işlədi.",
           "audioText": "Kamran worked late to make up for his careless mistake.",
           "correctAnswer": "Kamran worked late to make up for his careless mistake",
           "acceptedAnswers": [

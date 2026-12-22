@@ -62,14 +62,14 @@
             "noteAz": "«hardly» + təsdiq fel («I hardly watch») artıq inkar məna verir!"
           },
           {
-            "az": "Son vaxtlar böyük irəliləyiş əldə etmisən. / Səy göstərməliyik.",
+            "az": "Son vaxtlar yaxşı irəliləyiş əldə etmisən.",
             "en": "You have made good progress lately. / We must make an effort.",
             "audioText": "You have made good progress lately. We must make an effort.",
             "wrongEn": "You have made a good progress.",
             "noteAz": "«progress» sayılmayan isimdir («a progress» deyilmir!); həm «make progress», həm də «make an effort» «make» feli ilə işlənir."
           }
         ],
-        "phoneticNoteAz": "Tələffüz tələsi: «used to» («YU:ST tu») ifadəsində «s» səsi kar «s» kimi oxunur («yuzd» yox!). «whole» («houl») sözündə başdakı «w» oxunmur! «routine» («ru:-Tİ:N») sözündə «ou» uzun «u:» kimi səslənir, «patience» («PEY-şıns») sözündə isə «-tience» «şıns» oxunur."
+        "phoneticNoteAz": "Tələffüz tələsi: «used to» («YU:ST tı») ifadəsində «s» səsi kar «s» kimi oxunur («yuzd» yox!). «whole» («houl») sözündə başdakı «w» oxunmur! «routine» («ru:-Tİ:N») sözündə «ou» uzun «u:» kimi səslənir, «patience» («PEY-şıns») sözündə isə «-tience» «şıns» oxunur."
       }
     ]
   },
@@ -87,11 +87,14 @@
         {
           "id": "u17-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_lately", "lex_all_day"],
+          "lexemeIds": [
+            "lex_lately",
+            "lex_all_day"
+          ],
           "wordEn": "lately / all day",
           "audioText": "lately, all day",
           "icon": "clock",
-          "phoneticHintAz": "«LEYT-li» (son vaxtlar) | «o:l dey» (bütün günü — «for» olmadan!)",
+          "phoneticHintAz": "«LEYT-li» | «o:l dey» («for» olmadan!)",
           "promptAz": "«lately» və «all day» ifadələri nə deməkdir?",
           "options": [
             "son vaxtlar və bütün günü",
@@ -105,37 +108,54 @@
         {
           "id": "u17-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_whole"],
+          "lexemeIds": [
+            "lex_whole"
+          ],
           "wordEn": "whole",
           "audioText": "the whole week",
           "icon": "maximize",
-          "phoneticHintAz": "«houl» — başdakı «w» oxunmur! «the whole week» = bütün həftə",
+          "phoneticHintAz": "«houl» — başdakı «w» oxunmur! «the whole week»",
           "promptAz": "«the whole morning» ifadəsində «whole» nə bildirir?",
-          "options": ["bütün / tam", "yarım", "sonuncu", "qısa"],
+          "options": [
+            "bütün / tam",
+            "yarım",
+            "sonuncu",
+            "qısa"
+          ],
           "correctAnswer": "bütün / tam",
           "explanationAz": "«whole» — «bütün / tam» deməkdir və sayılan tək isimlərlə «the whole day / the whole week» kimi işlənir."
         },
         {
           "id": "u17-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_several"],
+          "lexemeIds": [
+            "lex_several"
+          ],
           "wordEn": "several",
           "audioText": "several months",
           "icon": "hash",
           "phoneticHintAz": "«SEV-rıl» — ikidən çox, sayılan cəm isimlərlə işlənir",
           "promptAz": "«for several years» ifadəsində «several» nə deməkdir?",
-          "options": ["bir neçə", "heç biri", "bütün", "yalnız bir"],
+          "options": [
+            "bir neçə",
+            "heç biri",
+            "bütün",
+            "yalnız bir"
+          ],
           "correctAnswer": "bir neçə",
           "explanationAz": "«several» — «bir neçə» deməkdir və yalnız sayılan cəm isimlərlə («several days, several years») işlənir."
         },
         {
           "id": "u17-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_practice", "lex_improve"],
+          "lexemeIds": [
+            "lex_practice",
+            "lex_improve"
+          ],
           "wordEn": "practice / improve",
           "audioText": "practice, improve",
           "icon": "target",
-          "phoneticHintAz": "«PRƏK-tis» (məşq etmək — ilk sait bizim «ə»dir!) | «im-PRU:V» (yaxşılaşdırmaq)",
+          "phoneticHintAz": "«PRƏK-tis» (ilk sait bizim «ə»dir!) | «im-PRU:V»",
           "promptAz": "«practice» və «improve» felləri nə deməkdir?",
           "options": [
             "məşq etmək və yaxşılaşdırmaq",
@@ -149,11 +169,13 @@
         {
           "id": "u17-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_progress"],
+          "lexemeIds": [
+            "lex_progress"
+          ],
           "wordEn": "progress",
           "audioText": "make progress",
           "icon": "activity",
-          "phoneticHintAz": "«PRAQ-res» — sayılmayan isimdir: «make progress» («a progress» deyilmir!)",
+          "phoneticHintAz": "«PRA-qres» — sayılmayan isimdir: «make progress» («a progress» deyilmir!)",
           "promptAz": "«progress» sözünün mənası və işlənmə qaydası nədir?",
           "options": [
             "irəliləyiş (sayılmayan isim, «make progress»)",
@@ -167,26 +189,53 @@
         {
           "id": "u17-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_have", "lex_been", "lex_live", "lex_in", "lex_baku", "lex_for", "lex_three", "lex_year"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_been",
+            "lex_live",
+            "lex_in",
+            "lex_baku",
+            "lex_for",
+            "lex_three",
+            "lex_year"
+          ],
           "promptAz": "Azərbaycanca zaman tələsinə düşməyin: «Üç ildir ki, Bakıda yaşayıram.»",
           "translationAz": "Üç ildir ki, Bakıda yaşayıram.",
           "sentenceBefore": "I",
           "sentenceAfter": "in Baku for three years.",
           "audioText": "I have been living in Baku for three years.",
-          "options": ["have been living", "am living", "live"],
+          "options": [
+            "have been living",
+            "am living",
+            "live"
+          ],
           "correctAnswer": "have been living",
           "explanationAz": "Azərbaycanca indiki zamanda deyilsə də, «for three years» müddəti üçün ingiliscədə «have been living» (və ya «have lived») işlənir!"
         },
         {
           "id": "u17-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_have", "lex_been", "lex_practice", "lex_english", "lex_for", "lex_several", "lex_month"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_been",
+            "lex_practice",
+            "lex_english",
+            "lex_for",
+            "lex_several",
+            "lex_month"
+          ],
           "promptAz": "Müddət sözönünü seçin: «Bir neçə aydır ki, ingilis dilini məşq edirik.»",
           "translationAz": "Bir neçə aydır ki, ingilis dilini məşq edirik.",
           "sentenceBefore": "We have been practicing English",
           "sentenceAfter": "several months.",
           "audioText": "We have been practicing English for several months.",
-          "options": ["for", "since", "during"],
+          "options": [
+            "for",
+            "since",
+            "during"
+          ],
           "correctAnswer": "for",
           "explanationAz": "«several months» müddət ölçüsüdür — dəqiq başlanğıc nöqtəsi deyil, ona görə «for» işlənir!"
         },
@@ -194,47 +243,141 @@
           "id": "u17-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_have", "lex_been", "lex_work", "lex_all_day", "lex_lately"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_been",
+            "lex_work",
+            "lex_all_day",
+            "lex_lately"
+          ],
           "prompt": "Son vaxtlar bütün günü işləyirəm.",
           "audioText": "I have been working all day lately.",
           "correctSentence": "I have been working all day lately",
-          "tiles": ["I", "have", "been", "working", "all", "day", "lately", "am", "for"],
-          "explanationAz": "«I have been working all day lately.» — «all day» önünə «for» əlavə olunmur!"
+          "tiles": [
+            "I",
+            "have",
+            "been",
+            "working",
+            "all",
+            "day",
+            "lately",
+            "am",
+            "for"
+          ],
+          "explanationAz": "«I have been working all day lately.» — «all day» önünə «for» əlavə olunmur!",
+          "acceptedAnswers": [
+            "Lately I have been working all day"
+          ]
         },
         {
           "id": "u17-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_has", "lex_been", "lex_improve", "lex_his", "lex_english", "lex_the", "lex_whole", "lex_week"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_has",
+            "lex_been",
+            "lex_improve",
+            "lex_his",
+            "lex_english",
+            "lex_the",
+            "lex_whole",
+            "lex_week"
+          ],
           "prompt": "O, bütün həftədir ingilis dilini yaxşılaşdırır.",
           "contextHintAz": "Murad haqqında (kişi)",
           "audioText": "He has been improving his English the whole week.",
           "correctSentence": "He has been improving his English the whole week",
-          "tiles": ["He", "has", "been", "improving", "his", "English", "the", "whole", "week", "have", "all"],
+          "tiles": [
+            "He",
+            "has",
+            "been",
+            "improving",
+            "his",
+            "English",
+            "the",
+            "whole",
+            "week",
+            "have",
+            "since"
+          ],
           "explanationAz": "«He has been improving...» — üçüncü şəxs təkdə «has been + V-ing» işlənir."
         },
         {
           "id": "u17-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_she", "lex_has", "lex_made", "lex_good", "lex_progress", "lex_lately"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_has",
+            "lex_made",
+            "lex_good",
+            "lex_progress",
+            "lex_lately"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "She has made good progress lately.",
           "meaningAz": "O (qadın) son vaxtlar yaxşı irəliləyiş əldə edib.",
           "correctSentence": "She has made good progress lately",
-          "tiles": ["She", "has", "made", "good", "progress", "lately", "a", "did"],
+          "tiles": [
+            "She",
+            "has",
+            "made",
+            "good",
+            "progress",
+            "lately",
+            "a",
+            "did"
+          ],
           "explanationAz": "«She has made good progress lately.» — sayılmayan «progress» önündə «a» işlənmir."
         },
         {
           "id": "u17-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_lately", "lex_all_day", "lex_whole", "lex_several", "lex_progress"],
+          "lexemeIds": [
+            "lex_lately",
+            "lex_all_day",
+            "lex_whole",
+            "lex_several",
+            "lex_progress"
+          ],
           "promptAz": "Müddət və inkişaf sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "son vaxtlar", "en": "lately", "audioText": "lately", "lexemeId": "lex_lately" },
-            { "id": "p2", "az": "bütün günü", "en": "all day", "audioText": "all day", "lexemeId": "lex_all_day" },
-            { "id": "p3", "az": "bütün / tam", "en": "whole", "audioText": "whole", "lexemeId": "lex_whole" },
-            { "id": "p4", "az": "bir neçə", "en": "several", "audioText": "several", "lexemeId": "lex_several" },
-            { "id": "p5", "az": "irəliləyiş", "en": "progress", "audioText": "progress", "lexemeId": "lex_progress" }
+            {
+              "id": "p1",
+              "az": "son vaxtlar",
+              "en": "lately",
+              "audioText": "lately",
+              "lexemeId": "lex_lately"
+            },
+            {
+              "id": "p2",
+              "az": "bütün günü",
+              "en": "all day",
+              "audioText": "all day",
+              "lexemeId": "lex_all_day"
+            },
+            {
+              "id": "p3",
+              "az": "bütün / tam",
+              "en": "whole",
+              "audioText": "whole",
+              "lexemeId": "lex_whole"
+            },
+            {
+              "id": "p4",
+              "az": "bir neçə",
+              "en": "several",
+              "audioText": "several",
+              "lexemeId": "lex_several"
+            },
+            {
+              "id": "p5",
+              "az": "irəliləyiş",
+              "en": "progress",
+              "audioText": "progress",
+              "lexemeId": "lex_progress"
+            }
           ],
           "explanationAz": "Davamlı müddət ifadələrini əla uyğunlaşdırdınız!"
         },
@@ -242,11 +385,22 @@
           "id": "u17-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_have", "lex_been", "lex_live", "lex_here", "lex_since"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_been",
+            "lex_live",
+            "lex_here",
+            "lex_since"
+          ],
           "prompt": "Mən 2022-ci ildən bəri burada yaşayıram.",
           "audioText": "I have been living here since 2022.",
           "correctAnswer": "I have been living here since 2022",
-          "acceptedAnswers": ["I have lived here since 2022"],
+          "acceptedAnswers": [
+            "I have lived here since 2022",
+            "Since 2022 I have been living here",
+            "Since 2022 I have lived here"
+          ],
           "explanationAz": "Dəqiq başlanğıc ili («2022») ilə «since» işlənir və indiki zaman əvəzinə «have been living / have lived» deyilir!"
         }
       ]
@@ -264,11 +418,13 @@
         {
           "id": "u17-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_used_to"],
+          "lexemeIds": [
+            "lex_used_to"
+          ],
           "wordEn": "used to",
           "audioText": "I used to play football.",
           "icon": "repeat",
-          "phoneticHintAz": "«YU:ST tu» — keçmişdə tez-tez etdiyiniz, amma indi etmədiyiniz işlər üçün (+ sadə fel)",
+          "phoneticHintAz": "«YU:ST tı» — keçmişdə tez-tez etdiyiniz, amma indi etmədiyiniz işlər üçün (+ sadə fel)",
           "promptAz": "«I used to live in London» cümləsi nə bildirir?",
           "options": [
             "Əvvəllər Londonda yaşayırdım (amma indi yaşamıram)",
@@ -282,11 +438,14 @@
         {
           "id": "u17-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_habit", "lex_routine"],
+          "lexemeIds": [
+            "lex_habit",
+            "lex_routine"
+          ],
           "wordEn": "habit / routine",
           "audioText": "habit, routine",
           "icon": "calendar",
-          "phoneticHintAz": "«HƏ-bit» (vərdiş — ilk sait bizim «ə»dir!) | «ru:-Tİ:N» (gündəlik rejim)",
+          "phoneticHintAz": "«HƏ-bit» (ilk sait bizim «ə»dir!) | «ru:-Tİ:N»",
           "promptAz": "«habit» və «routine» sözlərinin mənası nədir?",
           "options": [
             "vərdiş və gündəlik rejim",
@@ -300,11 +459,14 @@
         {
           "id": "u17-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_childhood", "lex_memory"],
+          "lexemeIds": [
+            "lex_childhood",
+            "lex_memory"
+          ],
           "wordEn": "childhood / memory",
           "audioText": "childhood, memory",
           "icon": "footprints",
-          "phoneticHintAz": "«ÇAYLD-hud» (uşaqlıq) | «ME-mı-ri» (xatirə / yaddaş)",
+          "phoneticHintAz": "«ÇAYLD-hud» | «ME-mı-ri»",
           "promptAz": "«childhood» və «memory» sözləri nə deməkdir?",
           "options": [
             "uşaqlıq və xatirə",
@@ -318,24 +480,34 @@
         {
           "id": "u17-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_hobby"],
+          "lexemeIds": [
+            "lex_hobby"
+          ],
           "wordEn": "hobby",
           "audioText": "hobby",
           "icon": "star",
           "phoneticHintAz": "«HA-bi» — boş vaxtda sevərək gördüyünüz məşğuliyyət",
           "promptAz": "«hobby» sözünün tərcüməsi nədir?",
-          "options": ["hobbi / sevimli məşğuliyyət", "gündəlik iş", "imtahan", "gecikmə"],
+          "options": [
+            "hobbi / sevimli məşğuliyyət",
+            "gündəlik iş",
+            "imtahan",
+            "gecikmə"
+          ],
           "correctAnswer": "hobbi / sevimli məşğuliyyət",
           "explanationAz": "«hobby» — boş vaxtda həvəslə məşğul olduğunuz iş, hobbi (cəmi: «hobbies»)."
         },
         {
           "id": "u17-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_hardly", "lex_anymore"],
+          "lexemeIds": [
+            "lex_hardly",
+            "lex_anymore"
+          ],
           "wordEn": "hardly / anymore",
           "audioText": "hardly, anymore",
           "icon": "battery_low",
-          "phoneticHintAz": "«HARD-li» (demək olar ki, yox — özü inkardır!) | «e-ni-MO:R» (artıq — inkar cümlənin sonunda)",
+          "phoneticHintAz": "«HARD-li» (özü inkardır!) | «e-ni-MO:R»",
           "promptAz": "«hardly» və «anymore» sözləri cümlədə necə işlənir?",
           "options": [
             "«hardly» = demək olar ki, yox (təsdiq fellə); «anymore» = artıq (inkar sonunda)",
@@ -349,26 +521,45 @@
         {
           "id": "u17-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_didnt", "lex_used_to", "lex_drink", "lex_coffee"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_didnt",
+            "lex_used_to",
+            "lex_drink",
+            "lex_coffee"
+          ],
           "promptAz": "Keçmiş inkar formasını seçin: «O (qadın) əvvəllər qəhvə içmirdi.»",
           "translationAz": "O (qadın) əvvəllər qəhvə içmirdi.",
           "sentenceBefore": "She didn't",
           "sentenceAfter": "drink coffee.",
           "audioText": "She didn't use to drink coffee.",
-          "options": ["use to", "used to", "using to"],
+          "options": [
+            "use to",
+            "used to",
+            "using to"
+          ],
           "correctAnswer": "use to",
           "explanationAz": "«didn't» köməkçi feli gəldiyi üçün sondakı «-d» düşür: «didn't use to»!"
         },
         {
           "id": "u17-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_hardly", "lex_watch", "lex_anymore"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_hardly",
+            "lex_watch",
+            "lex_anymore"
+          ],
           "promptAz": "Boşluğu doldurun: «Artıq demək olar ki, televizora baxmıram.»",
           "translationAz": "Artıq demək olar ki, televizora baxmıram.",
           "sentenceBefore": "I",
           "sentenceAfter": "watch television anymore.",
           "audioText": "I hardly watch television anymore.",
-          "options": ["hardly", "don't hardly", "neverly"],
+          "options": [
+            "hardly",
+            "don't hardly",
+            "hard"
+          ],
           "correctAnswer": "hardly",
           "explanationAz": "«hardly» özü inkar mənası verir — «don't» ilə ikiqat inkar edilmir!"
         },
@@ -376,46 +567,157 @@
           "id": "u17-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_in", "lex_my", "lex_childhood", "lex_i", "lex_used_to", "lex_play", "lex_this", "lex_park"],
+          "lexemeIds": [
+            "lex_in",
+            "lex_my",
+            "lex_childhood",
+            "lex_i",
+            "lex_used_to",
+            "lex_play",
+            "lex_this",
+            "lex_park"
+          ],
           "prompt": "Uşaqlığımda mən bu parkda oynayırdım.",
           "audioText": "In my childhood, I used to play in this park.",
           "correctSentence": "In my childhood I used to play in this park",
-          "tiles": ["In", "my", "childhood", "I", "used", "to", "play", "in", "this", "park", "use", "memory"],
-          "explanationAz": "«In my childhood, I used to play in this park.» — uşaqlıq vərdişləri üçün «used to + sadə fel»!"
+          "tiles": [
+            "In",
+            "my",
+            "childhood",
+            "I",
+            "used",
+            "to",
+            "play",
+            "in",
+            "this",
+            "park",
+            "use",
+            "memory"
+          ],
+          "explanationAz": "«In my childhood, I used to play in this park.» — uşaqlıq vərdişləri üçün «used to + sadə fel»!",
+          "acceptedAnswers": [
+            "I used to play in this park in my childhood"
+          ]
         },
         {
           "id": "u17-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_had", "lex_an", "lex_old", "lex_hobby", "lex_and", "lex_a", "lex_good", "lex_morning", "lex_routine"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_had",
+            "lex_an",
+            "lex_old",
+            "lex_hobby",
+            "lex_and",
+            "lex_a",
+            "lex_good",
+            "lex_morning",
+            "lex_routine"
+          ],
           "prompt": "Mənim köhnə hobbim və yaxşı səhər rejimim var idi.",
           "audioText": "I had an old hobby and a good morning routine.",
           "correctSentence": "I had an old hobby and a good morning routine",
-          "tiles": ["I", "had", "an", "old", "hobby", "and", "a", "good", "morning", "routine", "habit", "have"],
+          "tiles": [
+            "I",
+            "had",
+            "an",
+            "old",
+            "hobby",
+            "and",
+            "a",
+            "good",
+            "morning",
+            "routine",
+            "habit",
+            "have"
+          ],
           "explanationAz": "«I had an old hobby and a good morning routine.»"
         },
         {
           "id": "u17-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_read", "lex_is", "lex_a", "lex_good", "lex_habit", "lex_and", "lex_nice", "lex_memory"],
+          "lexemeIds": [
+            "lex_our",
+            "lex_trip",
+            "lex_is",
+            "lex_a",
+            "lex_nice",
+            "lex_memory",
+            "lex_and",
+            "lex_read",
+            "lex_good",
+            "lex_habit"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
-          "audioText": "Reading is a good habit and a nice memory.",
-          "meaningAz": "Oxumaq yaxşı vərdiş və xoş xatirədir.",
-          "correctSentence": "Reading is a good habit and a nice memory",
-          "tiles": ["Reading", "is", "a", "good", "habit", "and", "a", "nice", "memory", "routine", "hobby"],
-          "explanationAz": "«Reading is a good habit and a nice memory.»"
+          "audioText": "Our trip is a nice memory and reading is a good habit.",
+          "meaningAz": "Səfərimiz xoş xatirədir və oxumaq yaxşı vərdişdir.",
+          "correctSentence": "Our trip is a nice memory and reading is a good habit",
+          "tiles": [
+            "Our",
+            "trip",
+            "is",
+            "a",
+            "nice",
+            "memory",
+            "and",
+            "reading",
+            "is",
+            "a",
+            "good",
+            "habit",
+            "routine",
+            "hobby"
+          ],
+          "explanationAz": "«Our trip is a nice memory and reading is a good habit.»"
         },
         {
           "id": "u17-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_used_to", "lex_habit", "lex_childhood", "lex_hobby", "lex_anymore"],
+          "lexemeIds": [
+            "lex_used_to",
+            "lex_habit",
+            "lex_childhood",
+            "lex_hobby",
+            "lex_anymore"
+          ],
           "promptAz": "Keçmiş vərdiş sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "əvvəllər ...-ardı", "en": "used to", "audioText": "used to", "lexemeId": "lex_used_to" },
-            { "id": "p2", "az": "vərdiş / adət", "en": "habit", "audioText": "habit", "lexemeId": "lex_habit" },
-            { "id": "p3", "az": "uşaqlıq", "en": "childhood", "audioText": "childhood", "lexemeId": "lex_childhood" },
-            { "id": "p4", "az": "hobbi", "en": "hobby", "audioText": "hobby", "lexemeId": "lex_hobby" },
-            { "id": "p5", "az": "artıq (inkarda)", "en": "anymore", "audioText": "anymore", "lexemeId": "lex_anymore" }
+            {
+              "id": "p1",
+              "az": "əvvəllər ...-ardı",
+              "en": "used to",
+              "audioText": "used to",
+              "lexemeId": "lex_used_to"
+            },
+            {
+              "id": "p2",
+              "az": "vərdiş / adət",
+              "en": "habit",
+              "audioText": "habit",
+              "lexemeId": "lex_habit"
+            },
+            {
+              "id": "p3",
+              "az": "uşaqlıq",
+              "en": "childhood",
+              "audioText": "childhood",
+              "lexemeId": "lex_childhood"
+            },
+            {
+              "id": "p4",
+              "az": "hobbi",
+              "en": "hobby",
+              "audioText": "hobby",
+              "lexemeId": "lex_hobby"
+            },
+            {
+              "id": "p5",
+              "az": "artıq (inkarda)",
+              "en": "anymore",
+              "audioText": "anymore",
+              "lexemeId": "lex_anymore"
+            }
           ],
           "explanationAz": "Keçmiş vərdiş və rutin sözlərini əla uyğunlaşdırdınız!"
         },
@@ -423,12 +725,23 @@
           "id": "u17-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_doesnt", "lex_live", "lex_in", "lex_this", "lex_city", "lex_anymore"],
-          "prompt": "O artıq bu şəhərdə yaşamır.",
+          "lexemeIds": [
+            "lex_he",
+            "lex_doesnt",
+            "lex_live",
+            "lex_in",
+            "lex_this",
+            "lex_city",
+            "lex_anymore"
+          ],
+          "prompt": "O, artıq bu şəhərdə yaşamır.",
           "contextHintAz": "Murad haqqında (kişi)",
           "audioText": "He doesn't live in this city anymore.",
           "correctAnswer": "He doesn't live in this city anymore",
-          "explanationAz": "«He doesn't live in this city anymore.» — inkar cümlənin sonunda «anymore» işlənir."
+          "explanationAz": "«He doesn't live in this city anymore.» — inkar cümlənin sonunda «anymore» işlənir.",
+          "acceptedAnswers": [
+            "He doesn't live in this city any more"
+          ]
         }
       ]
     },
@@ -445,11 +758,14 @@
         {
           "id": "u17-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_be_used_to", "lex_get_used_to"],
+          "lexemeIds": [
+            "lex_be_used_to",
+            "lex_get_used_to"
+          ],
           "wordEn": "be used to / get used to",
           "audioText": "be used to, get used to",
           "icon": "compass",
-          "phoneticHintAz": "«bi YU:ST tu» (öyrəşmiş olmaq) | «qet YU:ST tu» (öyrəşməyə başlamaq — ardınca isim və ya «-ing» gəlir!)",
+          "phoneticHintAz": "«bi: YU:ST tı» (öyrəşmiş olmaq) | «qet YU:ST tı» (öyrəşməyə başlamaq — ardınca isim və ya «-ing» gəlir!)",
           "promptAz": "«be used to» və «get used to» ifadələrindən sonra fel hansı formada gəlir?",
           "options": [
             "«-ing» formasında (və ya isim)",
@@ -463,11 +779,14 @@
         {
           "id": "u17-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_continue", "lex_quit"],
+          "lexemeIds": [
+            "lex_continue",
+            "lex_quit"
+          ],
           "wordEn": "continue / quit",
           "audioText": "continue, quit",
           "icon": "play",
-          "phoneticHintAz": "«kın-TİN-yu:» (davam etmək) | «kwit» (tərgitmək / çıxmaq)",
+          "phoneticHintAz": "«kın-TİN-yu:» | «kwit»",
           "promptAz": "«continue» və «quit» felləri nə deməkdir?",
           "options": [
             "davam etmək və tərgitmək (çıxmaq)",
@@ -481,11 +800,14 @@
         {
           "id": "u17-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_develop", "lex_focus"],
+          "lexemeIds": [
+            "lex_develop",
+            "lex_focus"
+          ],
           "wordEn": "develop / focus",
           "audioText": "develop, focus on",
           "icon": "layers",
-          "phoneticHintAz": "«di-VE-lıp» (inkişaf etdirmək) | «FOU-kıs» (diqqətini cəmləmək — «focus on»)",
+          "phoneticHintAz": "«di-VE-lıp» | «FOU-kıs» («focus on»)",
           "promptAz": "«develop» və «focus» fellərinin mənası nədir?",
           "options": [
             "inkişaf etdirmək və diqqətini cəmləmək",
@@ -499,52 +821,88 @@
         {
           "id": "u17-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_effort"],
+          "lexemeIds": [
+            "lex_effort"
+          ],
           "wordEn": "effort",
           "audioText": "make an effort",
           "icon": "zap",
-          "phoneticHintAz": "«E-fırt» — «make an effort» = səy göstərmək",
+          "phoneticHintAz": "«E-fırt» — vurğu birinci hecadadır; «make an effort»",
           "promptAz": "«effort» sözü nə deməkdir?",
-          "options": ["səy / zəhmət", "xatirə", "uğur", "şərait"],
+          "options": [
+            "səy / zəhmət",
+            "xatirə",
+            "uğur",
+            "şərait"
+          ],
           "correctAnswer": "səy / zəhmət",
           "explanationAz": "«effort» — «səy / zəhmət» deməkdir və «make an effort» kimi işlənir."
         },
         {
           "id": "u17-l3-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_patience"],
+          "lexemeIds": [
+            "lex_patience"
+          ],
           "wordEn": "patience",
           "audioText": "patience",
           "icon": "clock",
           "phoneticHintAz": "«PEY-şıns» — «-tience» hissəsi «şıns» kimi səslənir",
           "promptAz": "«patience» isminin mənası nədir?",
-          "options": ["səbir / dözüm", "tələsiklik", "həyəcan", "vərdiş"],
+          "options": [
+            "səbir / dözüm",
+            "tələsiklik",
+            "həyəcan",
+            "vərdiş"
+          ],
           "correctAnswer": "səbir / dözüm",
           "explanationAz": "«patience» — «səbir / dözüm» deməkdir («Thank you for your patience!»)."
         },
         {
           "id": "u17-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_be_used_to", "lex_work", "lex_early"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_be_used_to",
+            "lex_work",
+            "lex_early",
+            "lex_is"
+          ],
           "promptAz": "«be used to» qaydasını seçin: «O (qadın) erkən işləməyə öyrəşib.»",
           "translationAz": "O (qadın) erkən işləməyə öyrəşib.",
           "sentenceBefore": "She is used to",
           "sentenceAfter": "early.",
           "audioText": "She is used to working early.",
-          "options": ["working", "work", "worked"],
+          "options": [
+            "working",
+            "work",
+            "worked"
+          ],
           "correctAnswer": "working",
           "explanationAz": "«be used to» ifadəsindən sonra fel «-ing» formasında gəlir: «is used to working»!"
         },
         {
           "id": "u17-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_need", "lex_make", "lex_effort", "lex_progress"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_need",
+            "lex_make",
+            "lex_effort",
+            "lex_progress",
+            "lex_to",
+            "lex_an"
+          ],
           "promptAz": "Sabit ifadəni tamamlayın: «İrəliləyiş əldə etmək üçün səy göstərməliyik.»",
           "translationAz": "İrəliləyiş əldə etmək üçün səy göstərməliyik.",
           "sentenceBefore": "We need to",
           "sentenceAfter": "an effort to make progress.",
           "audioText": "We need to make an effort to make progress.",
-          "options": ["make", "do", "take"],
+          "options": [
+            "make",
+            "do",
+            "take"
+          ],
           "correctAnswer": "make",
           "explanationAz": "«səy göstərmək» ingiliscədə «make an effort» olur («do» yox!)."
         },
@@ -552,47 +910,149 @@
           "id": "u17-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_you", "lex_will", "lex_soon", "lex_get_used_to", "lex_this", "lex_new", "lex_routine"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_will",
+            "lex_soon",
+            "lex_get_used_to",
+            "lex_this",
+            "lex_new",
+            "lex_routine"
+          ],
           "prompt": "Sən tezliklə bu yeni rejimə öyrəşəcəksən.",
           "audioText": "You will soon get used to this new routine.",
           "correctSentence": "You will soon get used to this new routine",
-          "tiles": ["You", "will", "soon", "get", "used", "to", "this", "new", "routine", "be", "habit"],
-          "explanationAz": "Yeni bir şeyə alışma prosesini göstərmək üçün «get used to + isim» işlənir."
+          "tiles": [
+            "You",
+            "will",
+            "soon",
+            "get",
+            "used",
+            "to",
+            "this",
+            "new",
+            "routine",
+            "be",
+            "habit"
+          ],
+          "explanationAz": "Yeni bir şeyə alışma prosesini göstərmək üçün «get used to + isim» işlənir.",
+          "acceptedAnswers": [
+            "You will get used to this new routine soon",
+            "Soon you will get used to this new routine"
+          ]
         },
         {
           "id": "u17-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_quit", "lex_that", "lex_bad", "lex_habit", "lex_and", "lex_focus", "lex_on", "lex_his", "lex_work"],
-          "prompt": "O, pis vərdişi tərgitdi və işinə diqqət cəmlədi.",
+          "lexemeIds": [
+            "lex_he",
+            "lex_quit",
+            "lex_that",
+            "lex_bad",
+            "lex_habit",
+            "lex_and",
+            "lex_focus",
+            "lex_on",
+            "lex_his",
+            "lex_work"
+          ],
+          "prompt": "O, həmin pis vərdişi tərgitdi və diqqətini işinə cəmlədi.",
           "contextHintAz": "Kamran haqqında (kişi)",
           "audioText": "He quit that bad habit and focused on his work.",
           "correctSentence": "He quit that bad habit and focused on his work",
-          "tiles": ["He", "quit", "that", "bad", "habit", "and", "focused", "on", "his", "work", "continued", "in"],
+          "tiles": [
+            "He",
+            "quit",
+            "that",
+            "bad",
+            "habit",
+            "and",
+            "focused",
+            "on",
+            "his",
+            "work",
+            "continued",
+            "in"
+          ],
           "explanationAz": "«quit» keçmişdə də «quit» qalır; «focus on» = nəyəsə diqqət cəmləmək."
         },
         {
           "id": "u17-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_we", "lex_must", "lex_continue", "lex_to", "lex_develop", "lex_our", "lex_patience"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_must",
+            "lex_continue",
+            "lex_to",
+            "lex_develop",
+            "lex_our",
+            "lex_patience"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "We must continue to develop our patience.",
           "meaningAz": "Səbrimizi inkişaf etdirməyə davam etməliyik.",
           "correctSentence": "We must continue to develop our patience",
-          "tiles": ["We", "must", "continue", "to", "develop", "our", "patience", "quit", "effort"],
+          "tiles": [
+            "We",
+            "must",
+            "continue",
+            "to",
+            "develop",
+            "our",
+            "patience",
+            "quit",
+            "effort"
+          ],
           "explanationAz": "«We must continue to develop our patience.» — «continue»dan sonra «to + V1» və ya «V-ing» gələ bilər."
         },
         {
           "id": "u17-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_be_used_to", "lex_get_used_to", "lex_quit", "lex_effort", "lex_patience"],
+          "lexemeIds": [
+            "lex_be_used_to",
+            "lex_get_used_to",
+            "lex_quit",
+            "lex_effort",
+            "lex_patience"
+          ],
           "promptAz": "Uyğunlaşma və səy sözlərini birləşdirin:",
           "pairs": [
-            { "id": "p1", "az": "öyrəşmiş olmaq", "en": "be used to", "audioText": "be used to", "lexemeId": "lex_be_used_to" },
-            { "id": "p2", "az": "öyrəşməyə başlamaq", "en": "get used to", "audioText": "get used to", "lexemeId": "lex_get_used_to" },
-            { "id": "p3", "az": "tərgitmək / çıxmaq", "en": "quit", "audioText": "quit", "lexemeId": "lex_quit" },
-            { "id": "p4", "az": "səy / zəhmət", "en": "effort", "audioText": "effort", "lexemeId": "lex_effort" },
-            { "id": "p5", "az": "səbir / dözüm", "en": "patience", "audioText": "patience", "lexemeId": "lex_patience" }
+            {
+              "id": "p1",
+              "az": "öyrəşmiş olmaq",
+              "en": "be used to",
+              "audioText": "be used to",
+              "lexemeId": "lex_be_used_to"
+            },
+            {
+              "id": "p2",
+              "az": "öyrəşməyə başlamaq",
+              "en": "get used to",
+              "audioText": "get used to",
+              "lexemeId": "lex_get_used_to"
+            },
+            {
+              "id": "p3",
+              "az": "tərgitmək / çıxmaq",
+              "en": "quit",
+              "audioText": "quit",
+              "lexemeId": "lex_quit"
+            },
+            {
+              "id": "p4",
+              "az": "səy / zəhmət",
+              "en": "effort",
+              "audioText": "effort",
+              "lexemeId": "lex_effort"
+            },
+            {
+              "id": "p5",
+              "az": "səbir / dözüm",
+              "en": "patience",
+              "audioText": "patience",
+              "lexemeId": "lex_patience"
+            }
           ],
           "explanationAz": "Əla! «be / get used to» və əzmkarlıq sözlərini tam mənimsədiniz."
         },
@@ -600,11 +1060,20 @@
           "id": "u17-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_be_used_to", "lex_cold", "lex_weather"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_be_used_to",
+            "lex_cold",
+            "lex_weather",
+            "lex_am"
+          ],
           "prompt": "Mən soyuq havaya öyrəşmişəm.",
           "audioText": "I am used to cold weather.",
           "correctAnswer": "I am used to cold weather",
-          "explanationAz": "«be used to» ifadəsindən sonra birbaşa isim də («cold weather») işlənə bilər!"
+          "explanationAz": "«be used to» ifadəsindən sonra birbaşa isim də («cold weather») işlənə bilər!",
+          "acceptedAnswers": [
+            "I am used to the cold weather"
+          ]
         }
       ]
     },
@@ -621,11 +1090,14 @@
         {
           "id": "u17-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_skill", "lex_course"],
+          "lexemeIds": [
+            "lex_skill",
+            "lex_course"
+          ],
           "wordEn": "skill / course",
           "audioText": "skill, course",
           "icon": "book",
-          "phoneticHintAz": "«skil» (bacarıq / səriştə) | «ko:rs» (kurs — «take a course»)",
+          "phoneticHintAz": "«skil» | «ko:rs» (kurs — «take a course»)",
           "promptAz": "«skill» və «course» sözlərinin mənası nədir?",
           "options": [
             "bacarıq və tədris kursu",
@@ -639,11 +1111,14 @@
         {
           "id": "u17-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_goal", "lex_achieve"],
+          "lexemeIds": [
+            "lex_goal",
+            "lex_achieve"
+          ],
           "wordEn": "goal / achieve",
           "audioText": "achieve a goal",
           "icon": "trophy",
-          "phoneticHintAz": "«qoul» (məqsəd / hədəf) | «a-Çİ:V» (nail olmaq / əldə etmək)",
+          "phoneticHintAz": "«qoul» (məqsəd / hədəf) | «ı-Çİ:V» (nail olmaq / əldə etmək)",
           "promptAz": "«achieve a goal» ifadəsi nə deməkdir?",
           "options": [
             "məqsədə nail olmaq",
@@ -657,20 +1132,29 @@
         {
           "id": "u17-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_confident"],
+          "lexemeIds": [
+            "lex_confident"
+          ],
           "wordEn": "confident",
           "audioText": "confident",
           "icon": "smile",
-          "phoneticHintAz": "«KAN-fi-dınt» — vurğu birinci hecadadır; özünəinamlı",
+          "phoneticHintAz": "«KAN-fi-dınt» — vurğu birinci hecadadır",
           "promptAz": "«confident» sifəti nə bildirir?",
-          "options": ["özünəinamlı / əmin", "narahat / qorxmuş", "səbrsiz", "darıxmış"],
+          "options": [
+            "özünəinamlı / əmin",
+            "qəzəbli / əsəbi",
+            "səbirsiz / tələskən",
+            "qorxmuş / çəkinən"
+          ],
           "correctAnswer": "özünəinamlı / əmin",
           "explanationAz": "«confident» — «özünəinamlı / əmin» deməkdir («feel confident»)."
         },
         {
           "id": "u17-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_fluent"],
+          "lexemeIds": [
+            "lex_fluent"
+          ],
           "wordEn": "fluent",
           "audioText": "fluent in English",
           "icon": "message",
@@ -688,39 +1172,70 @@
         {
           "id": "u17-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_certificate"],
+          "lexemeIds": [
+            "lex_certificate"
+          ],
           "wordEn": "certificate",
           "audioText": "certificate",
           "icon": "award",
           "phoneticHintAz": "«sır-Tİ-fi-kıt» — vurğu ikinci hecadadır; başdakı «c» = «s»",
           "promptAz": "«certificate» sözünün tərcüməsi nədir?",
-          "options": ["sertifikat / şəhadətnamə", "vərdiş", "irəliləyiş", "hobbi"],
+          "options": [
+            "sertifikat / şəhadətnamə",
+            "vərdiş",
+            "irəliləyiş",
+            "hobbi"
+          ],
           "correctAnswer": "sertifikat / şəhadətnamə",
           "explanationAz": "«certificate» — kursu və ya imtahanı bitirdikdə verilən sertifikat / şəhadətnamədir."
         },
         {
           "id": "u17-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_is", "lex_fluent", "lex_in", "lex_english", "lex_and", "lex_azerbaijani"],
+          "lexemeIds": [
+            "lex_is",
+            "lex_fluent",
+            "lex_in",
+            "lex_english",
+            "lex_and",
+            "lex_azerbaijani"
+          ],
           "promptAz": "Sözönünü seçin: «Nigar ingilis və Azərbaycan dillərində səlis danışır.»",
           "translationAz": "Nigar ingilis və Azərbaycan dillərində səlis danışır.",
           "sentenceBefore": "Nigar is fluent",
           "sentenceAfter": "English and Azerbaijani.",
           "audioText": "Nigar is fluent in English and Azerbaijani.",
-          "options": ["in", "on", "at"],
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
           "correctAnswer": "in",
           "explanationAz": "Hansısa dildə səlis olmaq «fluent in [language]» ilə ifadə olunur!"
         },
         {
           "id": "u17-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_after", "lex_finish", "lex_this", "lex_course", "lex_you", "lex_will", "lex_a", "lex_certificate"],
+          "lexemeIds": [
+            "lex_after",
+            "lex_finish",
+            "lex_this",
+            "lex_course",
+            "lex_you",
+            "lex_will",
+            "lex_a",
+            "lex_certificate"
+          ],
           "promptAz": "Boşluğu doldurun: «Bu kursu bitirəndən sonra sertifikat alacaqsan.»",
           "translationAz": "Bu kursu bitirəndən sonra sertifikat alacaqsan.",
           "sentenceBefore": "After finishing this course, you will get a",
           "sentenceAfter": ".",
           "audioText": "After finishing this course, you will get a certificate.",
-          "options": ["certificate", "goal", "skill"],
+          "options": [
+            "certificate",
+            "goal",
+            "skill"
+          ],
           "correctAnswer": "certificate",
           "explanationAz": "Kurs bitdikdən sonra verilən sənəd «certificate» adlanır."
         },
@@ -728,47 +1243,150 @@
           "id": "u17-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_have", "lex_been", "lex_take", "lex_this", "lex_course", "lex_to", "lex_develop", "lex_a", "lex_new", "lex_skill"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_been",
+            "lex_take",
+            "lex_this",
+            "lex_course",
+            "lex_to",
+            "lex_develop",
+            "lex_a",
+            "lex_new",
+            "lex_skill"
+          ],
           "prompt": "Yeni bacarıq inkişaf etdirmək üçün bu kursu keçirəm.",
           "audioText": "I have been taking this course to develop a new skill.",
           "correctSentence": "I have been taking this course to develop a new skill",
-          "tiles": ["I", "have", "been", "taking", "this", "course", "to", "develop", "a", "new", "skill", "goal", "making"],
-          "explanationAz": "«take a course» (kurs keçmək) + «to develop a new skill» (yeni bacarıq inkişaf etdirmək üçün)."
+          "tiles": [
+            "I",
+            "have",
+            "been",
+            "taking",
+            "this",
+            "course",
+            "to",
+            "develop",
+            "a",
+            "new",
+            "skill",
+            "goal",
+            "making"
+          ],
+          "explanationAz": "«take a course» (kurs keçmək) + «to develop a new skill» (yeni bacarıq inkişaf etdirmək üçün).",
+          "acceptedAnswers": [
+            "To develop a new skill I have been taking this course"
+          ]
         },
         {
           "id": "u17-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_with", "lex_effort", "lex_she", "lex_achieve", "lex_her", "lex_goal"],
-          "prompt": "Səylə o öz məqsədinə nail oldu.",
+          "lexemeIds": [
+            "lex_with",
+            "lex_effort",
+            "lex_she",
+            "lex_achieve",
+            "lex_her",
+            "lex_goal"
+          ],
+          "prompt": "Səylə o, öz məqsədinə nail oldu.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "With effort, she achieved her goal.",
           "correctSentence": "With effort she achieved her goal",
-          "tiles": ["With", "effort", "she", "achieved", "her", "goal", "skill", "his"],
-          "explanationAz": "«With effort, she achieved her goal.» — «achieve» feli birbaşa obyektlə («achieved her goal») işlənir."
+          "tiles": [
+            "With",
+            "effort",
+            "she",
+            "achieved",
+            "her",
+            "goal",
+            "skill",
+            "his"
+          ],
+          "explanationAz": "«With effort, she achieved her goal.» — «achieve» feli birbaşa obyektlə («achieved her goal») işlənir.",
+          "acceptedAnswers": [
+            "She achieved her goal with effort"
+          ]
         },
         {
           "id": "u17-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_i", "lex_feel", "lex_more", "lex_confident", "lex_when", "lex_practice", "lex_speak"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_feel",
+            "lex_more",
+            "lex_confident",
+            "lex_when",
+            "lex_practice",
+            "lex_speak"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "I feel more confident when I practice speaking.",
           "meaningAz": "Danışığı məşq edəndə özümü daha inamlı hiss edirəm.",
           "correctSentence": "I feel more confident when I practice speaking",
-          "tiles": ["I", "feel", "more", "confident", "when", "I", "practice", "speaking", "fluent", "effort"],
+          "tiles": [
+            "I",
+            "feel",
+            "more",
+            "confident",
+            "when",
+            "I",
+            "practice",
+            "speaking",
+            "fluent",
+            "effort"
+          ],
           "explanationAz": "«I feel more confident when I practice speaking.» — «practice»dən sonra ikinci fel «-ing» alır!"
         },
         {
           "id": "u17-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_skill", "lex_goal", "lex_achieve", "lex_fluent", "lex_certificate"],
+          "lexemeIds": [
+            "lex_skill",
+            "lex_goal",
+            "lex_achieve",
+            "lex_fluent",
+            "lex_certificate"
+          ],
           "promptAz": "Bacarıq və nailiyyət sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "bacarıq / səriştə", "en": "skill", "audioText": "skill", "lexemeId": "lex_skill" },
-            { "id": "p2", "az": "məqsəd / hədəf", "en": "goal", "audioText": "goal", "lexemeId": "lex_goal" },
-            { "id": "p3", "az": "nail olmaq", "en": "achieve", "audioText": "achieve", "lexemeId": "lex_achieve" },
-            { "id": "p4", "az": "səlis (dildə)", "en": "fluent", "audioText": "fluent", "lexemeId": "lex_fluent" },
-            { "id": "p5", "az": "sertifikat", "en": "certificate", "audioText": "certificate", "lexemeId": "lex_certificate" }
+            {
+              "id": "p1",
+              "az": "bacarıq / səriştə",
+              "en": "skill",
+              "audioText": "skill",
+              "lexemeId": "lex_skill"
+            },
+            {
+              "id": "p2",
+              "az": "məqsəd / hədəf",
+              "en": "goal",
+              "audioText": "goal",
+              "lexemeId": "lex_goal"
+            },
+            {
+              "id": "p3",
+              "az": "nail olmaq",
+              "en": "achieve",
+              "audioText": "achieve",
+              "lexemeId": "lex_achieve"
+            },
+            {
+              "id": "p4",
+              "az": "səlis (dildə)",
+              "en": "fluent",
+              "audioText": "fluent",
+              "lexemeId": "lex_fluent"
+            },
+            {
+              "id": "p5",
+              "az": "sertifikat",
+              "en": "certificate",
+              "audioText": "certificate",
+              "lexemeId": "lex_certificate"
+            }
           ],
           "explanationAz": "Bölmə 17-nin bütün yeni sözlərini tamamladınız!"
         },
@@ -776,11 +1394,21 @@
           "id": "u17-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_they", "lex_feel", "lex_more", "lex_confident", "lex_now"],
+          "lexemeIds": [
+            "lex_they",
+            "lex_feel",
+            "lex_more",
+            "lex_confident",
+            "lex_now"
+          ],
           "prompt": "Onlar indi özlərini daha inamlı hiss edirlər.",
           "audioText": "They feel more confident now.",
           "correctAnswer": "They feel more confident now",
-          "acceptedAnswers": ["They are feeling more confident now"],
+          "acceptedAnswers": [
+            "They are feeling more confident now",
+            "Now they feel more confident",
+            "Now they are feeling more confident"
+          ],
           "explanationAz": "«They feel more confident now.» — «feel» ilə həm sadə, həm də davamedici forma işlənə bilir."
         }
       ]
@@ -798,39 +1426,78 @@
         {
           "id": "u17-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_have", "lex_been", "lex_work", "lex_in", "lex_this", "lex_company", "lex_for", "lex_five", "lex_year"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_been",
+            "lex_work",
+            "lex_in",
+            "lex_this",
+            "lex_company",
+            "lex_for",
+            "lex_five",
+            "lex_year"
+          ],
           "promptAz": "Davamlı müddət tələsinə diqqət: «Beş ildir ki, bu şirkətdə işləyirik.»",
           "translationAz": "Beş ildir ki, bu şirkətdə işləyirik.",
           "sentenceBefore": "We",
           "sentenceAfter": "in this company for five years.",
           "audioText": "We have been working in this company for five years.",
-          "options": ["have been working", "are working", "work"],
+          "options": [
+            "have been working",
+            "are working",
+            "work"
+          ],
           "correctAnswer": "have been working",
           "explanationAz": "Keçmişdə başlayıb hələ də davam edən iş («for five years») üçün «have been working» seçilir!"
         },
         {
           "id": "u17-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_be_used_to", "lex_live", "lex_in", "lex_a", "lex_big", "lex_city"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_be_used_to",
+            "lex_live",
+            "lex_in",
+            "lex_a",
+            "lex_big",
+            "lex_city",
+            "lex_am"
+          ],
           "promptAz": "Düzgün formanı seçin: «Mən böyük şəhərdə yaşamağa öyrəşmişəm.»",
           "translationAz": "Mən böyük şəhərdə yaşamağa öyrəşmişəm.",
           "sentenceBefore": "I am used to",
           "sentenceAfter": "in a big city.",
           "audioText": "I am used to living in a big city.",
-          "options": ["living", "live", "lived"],
+          "options": [
+            "living",
+            "live",
+            "lived"
+          ],
           "correctAnswer": "living",
           "explanationAz": "«be used to» ifadəsindən sonra mütləq «-ing» gəlir: «am used to living»!"
         },
         {
           "id": "u17-l5-e03",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_have", "lex_been", "lex_friend", "lex_since", "lex_childhood"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_been",
+            "lex_friend",
+            "lex_since",
+            "lex_childhood"
+          ],
           "promptAz": "«for / since» seçimi: «Biz uşaqlıqdan bəri dostuq.»",
           "translationAz": "Biz uşaqlıqdan bəri dostuq.",
           "sentenceBefore": "We have been friends",
           "sentenceAfter": "childhood.",
           "audioText": "We have been friends since childhood.",
-          "options": ["since", "for", "from"],
+          "options": [
+            "since",
+            "for",
+            "from"
+          ],
           "correctAnswer": "since",
           "explanationAz": "Başlanğıc dövrü («uşaqlıqdan bəri») ilə «since» işlənir!"
         },
@@ -838,69 +1505,212 @@
           "id": "u17-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_it", "lex_has", "lex_been", "lex_rain", "lex_all_day"],
+          "lexemeIds": [
+            "lex_it",
+            "lex_has",
+            "lex_been",
+            "lex_rain",
+            "lex_all_day"
+          ],
           "prompt": "Bütün günü yağış yağır.",
           "audioText": "It has been raining all day.",
           "correctSentence": "It has been raining all day",
-          "tiles": ["It", "has", "been", "raining", "all", "day", "is", "whole"],
+          "tiles": [
+            "It",
+            "has",
+            "been",
+            "raining",
+            "all",
+            "day",
+            "is",
+            "whole"
+          ],
           "explanationAz": "«It has been raining all day.» — gün boyu davam edən hərəkət!"
         },
         {
           "id": "u17-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_didnt", "lex_used_to", "lex_work", "lex_here", "lex_but", "lex_now", "lex_be_used_to", "lex_it"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_didnt",
+            "lex_used_to",
+            "lex_work",
+            "lex_here",
+            "lex_but",
+            "lex_now",
+            "lex_be_used_to",
+            "lex_it",
+            "lex_is"
+          ],
           "prompt": "Əvvəllər o, burada işləmirdi, amma indi buna öyrəşib.",
           "contextHintAz": "Murad haqqında (kişi)",
           "audioText": "He didn't use to work here, but now he is used to it.",
           "correctSentence": "He didn't use to work here but now he is used to it",
-          "tiles": ["He", "didn't", "use", "to", "work", "here", "but", "now", "he", "is", "used", "to", "it", "used", "anymore"],
-          "explanationAz": "İlk hissədə keçmiş vərdiş inkarı («didn't use to»), ikinci hissədə isə indiki uyğunlaşma («is used to it») işlənir!"
+          "tiles": [
+            "He",
+            "didn't",
+            "use",
+            "to",
+            "work",
+            "here",
+            "but",
+            "now",
+            "he",
+            "is",
+            "used",
+            "to",
+            "it",
+            "used",
+            "anymore"
+          ],
+          "explanationAz": "İlk hissədə keçmiş vərdiş inkarı («didn't use to»), ikinci hissədə isə indiki uyğunlaşma («is used to it») işlənir!",
+          "acceptedAnswers": [
+            "He didn't use to work here but he is used to it now"
+          ]
         },
         {
           "id": "u17-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_i", "lex_have", "lex_been", "lex_take", "lex_an", "lex_english", "lex_course", "lex_to", "lex_fluent"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_been",
+            "lex_take",
+            "lex_an",
+            "lex_english",
+            "lex_course",
+            "lex_to",
+            "lex_fluent"
+          ],
           "prompt": "I have been taking an English course to become fluent.",
           "audioText": "I have been taking an English course to become fluent.",
           "correctSentence": "Səlis danışmaq üçün ingilis dili kursu keçirəm",
-          "tiles": ["Səlis", "danışmaq", "üçün", "ingilis", "dili", "kursu", "keçirəm", "sertifikat", "əvvəllər"],
+          "tiles": [
+            "Səlis",
+            "danışmaq",
+            "üçün",
+            "ingilis",
+            "dili",
+            "kursu",
+            "keçirəm",
+            "sertifikat",
+            "əvvəllər"
+          ],
           "explanationAz": "«I have been taking an English course to become fluent.» — «Səlis danışmaq üçün ingilis dili kursu keçirəm.»"
         },
         {
           "id": "u17-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_with", "lex_patience", "lex_and", "lex_effort", "lex_you", "lex_will", "lex_achieve", "lex_your", "lex_goal"],
+          "lexemeIds": [
+            "lex_with",
+            "lex_patience",
+            "lex_and",
+            "lex_effort",
+            "lex_you",
+            "lex_will",
+            "lex_achieve",
+            "lex_your",
+            "lex_goal"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "With patience and effort, you will achieve your goal.",
           "meaningAz": "Səbir və səylə məqsədinə nail olacaqsan.",
           "correctSentence": "With patience and effort you will achieve your goal",
-          "tiles": ["With", "patience", "and", "effort", "you", "will", "achieve", "your", "goal", "progress", "habit"],
+          "tiles": [
+            "With",
+            "patience",
+            "and",
+            "effort",
+            "you",
+            "will",
+            "achieve",
+            "your",
+            "goal",
+            "progress",
+            "habit"
+          ],
           "explanationAz": "«With patience and effort, you will achieve your goal.»"
         },
         {
           "id": "u17-l5-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_she", "lex_hardly", "lex_has", "lex_time", "lex_for", "lex_her", "lex_hobby", "lex_anymore"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_hardly",
+            "lex_has",
+            "lex_time",
+            "lex_for",
+            "lex_her",
+            "lex_hobby",
+            "lex_anymore"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "She hardly has time for her hobby anymore.",
           "meaningAz": "Onun artıq hobbisi üçün demək olar ki, vaxtı yoxdur.",
           "correctSentence": "She hardly has time for her hobby anymore",
-          "tiles": ["She", "hardly", "has", "time", "for", "her", "hobby", "anymore", "doesn't", "memory"],
+          "tiles": [
+            "She",
+            "hardly",
+            "has",
+            "time",
+            "for",
+            "her",
+            "hobby",
+            "anymore",
+            "doesn't",
+            "memory"
+          ],
           "explanationAz": "«hardly» özü inkar verdiyi üçün «has» təsdiqdə qalır, «anymore» isə sonda gəlir."
         },
         {
           "id": "u17-l5-e09",
           "type": "match_pairs",
-          "lexemeIds": ["lex_used_to", "lex_get_used_to", "lex_improve", "lex_confident", "lex_focus"],
+          "lexemeIds": [
+            "lex_used_to",
+            "lex_get_used_to",
+            "lex_improve",
+            "lex_confident",
+            "lex_focus"
+          ],
           "promptAz": "Bölmə 17-nin əsas ifadələrini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "əvvəllər edərdi", "en": "used to", "audioText": "used to", "lexemeId": "lex_used_to" },
-            { "id": "p2", "az": "öyrəşməyə başlamaq", "en": "get used to", "audioText": "get used to", "lexemeId": "lex_get_used_to" },
-            { "id": "p3", "az": "yaxşılaşdırmaq", "en": "improve", "audioText": "improve", "lexemeId": "lex_improve" },
-            { "id": "p4", "az": "özünəinamlı", "en": "confident", "audioText": "confident", "lexemeId": "lex_confident" },
-            { "id": "p5", "az": "diqqətini cəmləmək", "en": "focus", "audioText": "focus", "lexemeId": "lex_focus" }
+            {
+              "id": "p1",
+              "az": "əvvəllər edərdi",
+              "en": "used to",
+              "audioText": "used to",
+              "lexemeId": "lex_used_to"
+            },
+            {
+              "id": "p2",
+              "az": "öyrəşməyə başlamaq",
+              "en": "get used to",
+              "audioText": "get used to",
+              "lexemeId": "lex_get_used_to"
+            },
+            {
+              "id": "p3",
+              "az": "yaxşılaşdırmaq",
+              "en": "improve",
+              "audioText": "improve",
+              "lexemeId": "lex_improve"
+            },
+            {
+              "id": "p4",
+              "az": "özünəinamlı",
+              "en": "confident",
+              "audioText": "confident",
+              "lexemeId": "lex_confident"
+            },
+            {
+              "id": "p5",
+              "az": "diqqətini cəmləmək",
+              "en": "focus",
+              "audioText": "focus",
+              "lexemeId": "lex_focus"
+            }
           ],
           "explanationAz": "Bölmə 17 lüğətini əla təkrarladınız!"
         },
@@ -908,13 +1718,27 @@
           "id": "u17-l5-e10",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_we", "lex_have", "lex_made", "lex_good", "lex_progress", "lex_the", "lex_whole", "lex_month"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_made",
+            "lex_good",
+            "lex_progress",
+            "lex_the",
+            "lex_whole",
+            "lex_month"
+          ],
           "prompt": "We have made good progress the whole month.",
           "audioText": "We have made good progress the whole month.",
           "correctAnswer": "Bütün ay ərzində yaxşı irəliləyiş əldə etmişik",
           "acceptedAnswers": [
             "Bütün ay boyunca yaxşı irəliləyiş əldə etmişik",
-            "Biz bütün ay ərzində yaxşı irəliləyiş əldə etmişik"
+            "Biz bütün ay ərzində yaxşı irəliləyiş əldə etmişik",
+            "Biz bütün ay boyunca yaxşı irəliləyiş əldə etmişik",
+            "Bütün ay yaxşı irəliləyiş əldə etmişik",
+            "Biz bütün ay yaxşı irəliləyiş əldə etmişik",
+            "Bütün ay ərzində yaxşı irəliləyiş əldə etdik",
+            "Biz bütün ay ərzində yaxşı irəliləyiş əldə etdik"
           ],
           "explanationAz": "«We have made good progress the whole month.» — «Bütün ay ərzində yaxşı irəliləyiş əldə etmişik.»"
         },
@@ -922,23 +1746,54 @@
           "id": "u17-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_have", "lex_been", "lex_live", "lex_in", "lex_this", "lex_city", "lex_for", "lex_several", "lex_year"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_have",
+            "lex_been",
+            "lex_live",
+            "lex_in",
+            "lex_this",
+            "lex_city",
+            "lex_for",
+            "lex_several",
+            "lex_year"
+          ],
           "prompt": "Bir neçə ildir ki, bu şəhərdə yaşayıram.",
           "audioText": "I have been living in this city for several years.",
           "correctAnswer": "I have been living in this city for several years",
-          "acceptedAnswers": ["I have lived in this city for several years"],
+          "acceptedAnswers": [
+            "I have lived in this city for several years",
+            "For several years I have been living in this city",
+            "For several years I have lived in this city"
+          ],
           "explanationAz": "Davamlı müddət («bir neçə ildir») üçün «I have been living / I have lived ... for several years» işlənir!"
         },
         {
           "id": "u17-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_continue", "lex_practice", "lex_with", "lex_patience", "lex_and", "lex_achieve", "lex_her", "lex_goal"],
-          "prompt": "O, səbrlə məşq etməyə davam etdi və məqsədinə nail oldu.",
+          "lexemeIds": [
+            "lex_she",
+            "lex_continue",
+            "lex_practice",
+            "lex_with",
+            "lex_patience",
+            "lex_and",
+            "lex_achieve",
+            "lex_her",
+            "lex_goal"
+          ],
+          "prompt": "O, səbirlə məşq etməyə davam etdi və məqsədinə nail oldu.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She continued practicing with patience and achieved her goal.",
           "correctAnswer": "She continued practicing with patience and achieved her goal",
-          "acceptedAnswers": ["She continued to practice with patience and achieved her goal"],
+          "acceptedAnswers": [
+            "She continued to practice with patience and achieved her goal",
+            "She continued practicing with patience and she achieved her goal",
+            "She continued to practice with patience and she achieved her goal",
+            "With patience she continued practicing and achieved her goal",
+            "With patience she continued to practice and achieved her goal"
+          ],
           "explanationAz": "Təbriklər! Bölmə 17-ni — davamlı müddət və keçmiş vərdişlər bölməsini uğurla başa vurdunuz!"
         }
       ]

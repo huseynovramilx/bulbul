@@ -327,7 +327,7 @@
     {
       "id": "pl-22",
       "difficultyUnit": 22,
-      "promptAz": "İfadəli fel və əvəzlik sırası: «Televizor bərkdən işləyir — zəhmət olmasa, onu söndür.»",
+      "promptAz": "İfadəli fel və əvəzlik sırası: «Televizorun səsi çox yüksəkdir — zəhmət olmasa, onu söndür.»",
       "sentenceContext": "The TV is loud — please ___.",
       "audioText": "The TV is loud — please turn it off.",
       "options": [
@@ -337,7 +337,7 @@
         "put off it"
       ],
       "correctAnswer": "turn it off",
-      "explanationAz": "Ayrılan ifadəli fellərdə («turn off») obyekt əvəzlikdirsə («it / them»), həmişə ortada gəlir: «turn it off» (heç vaxt «turn off it» deyilmir!)."
+      "explanationAz": "Ayrıla bilən ifadəli fellərdə («turn off») obyekt əvəzlikdirsə («it / them»), həmişə ortada gəlir: «turn it off» (heç vaxt «turn off it» deyilmir!)."
     },
     {
       "id": "pl-23",
@@ -357,7 +357,7 @@
     {
       "id": "pl-24",
       "difficultyUnit": 24,
-      "promptAz": "Bağlayıcı seçin: «Güclü yağışa baxmayaraq, onlar festivaldan zövq aldılar.»",
+      "promptAz": "Düzgün ifadəni seçin: «Güclü yağışa baxmayaraq, onlar festivaldan zövq aldılar.»",
       "sentenceContext": "___ the heavy rain, they enjoyed the festival.",
       "audioText": "Despite the heavy rain, they enjoyed the festival.",
       "options": [
@@ -387,15 +387,15 @@
     {
       "id": "pl-26",
       "difficultyUnit": 26,
-      "promptAz": "Keçmiş ehtimal/tənqid: «O (kişi), mütləq açarlarını ofisdə unudub.»",
+      "promptAz": "Keçmişə dair güclü ehtimal: «O (kişi), şübhəsiz ki, açarlarını ofisdə unudub.»",
       "sentenceContext": "He ___ his keys at the office.",
       "contextHintAz": "Murad haqqında (kişi, güclü keçmiş nəticə)",
       "audioText": "He must have left his keys at the office.",
       "options": [
         "must have left",
         "must leave",
-        "should left",
-        "can't left"
+        "should have left",
+        "can't have left"
       ],
       "correctAnswer": "must have left",
       "explanationAz": "Keçmiş hadisəyə dair güclü məntiqi nəticə üçün «must have + V3» işlənir: «must have left»."
@@ -403,7 +403,7 @@
     {
       "id": "pl-27",
       "difficultyUnit": 27,
-      "promptAz": "Gələcəkdə bitmiş zaman: «Gələn ilə qədər layihəni tamamlayacağıq.»",
+      "promptAz": "Gələcəkdə bitmiş zaman: «Gələn ilə qədər layihəni artıq tamamlamış olacağıq.»",
       "sentenceContext": "By next year, we ___ the project.",
       "audioText": "By next year, we will have completed the project.",
       "options": [
@@ -433,7 +433,7 @@
     {
       "id": "pl-29",
       "difficultyUnit": 29,
-      "promptAz": "Əlavə nisbi cümlə: «Əsərləri məşhur olan yazıçı Bakıda doğulub.»",
+      "promptAz": "Əlavə nisbi cümlə: «Romanları məşhur olan yazıçı Bakıda doğulub.»",
       "sentenceContext": "The writer, ___ novels are famous, was born in Baku.",
       "audioText": "The writer, whose novels are famous, was born in Baku.",
       "options": [
@@ -463,7 +463,7 @@
     {
       "id": "pl-31",
       "difficultyUnit": 31,
-      "promptAz": "Mənfi inversiya: «O (qadın) təkcə yarışmada qalib gəlmədi, həm də rekord qırdı.»",
+      "promptAz": "İnkar inversiyası: «O (qadın) təkcə yarışda qalib gəlmədi, həm də rekord qırdı.»",
       "sentenceContext": "Not only ___ the competition, but she also broke the record.",
       "contextHintAz": "Leyla haqqında (qadın)",
       "audioText": "Not only did she win the competition, but she also broke the record.",
@@ -479,7 +479,7 @@
     {
       "id": "pl-32",
       "difficultyUnit": 32,
-      "promptAz": "Akademik birləşmə: «Qərar verərkən bütün amilləri nəzərə almalıyıq.»",
+      "promptAz": "Akademik birləşmə: «Qərar verməzdən əvvəl bütün amilləri nəzərə almalıyıq.»",
       "sentenceContext": "We must ___ all factors ___ account before deciding.",
       "audioText": "We must take all factors into account before deciding.",
       "options": [

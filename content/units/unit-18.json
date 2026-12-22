@@ -4,7 +4,7 @@
   "cefrLevel": "B1",
   "titleAz": "Xəyallar, İkinci Şərt və Ehtimal",
   "titleEn": "Second Conditional & Deduction",
-  "descriptionAz": "İkinci Şərt Cümləsi («If + Past Simple, ... would / could + V1», «If I were you»), «unless» («if ... not»), «wish + Past Simple» və indiki ehtimal modalları («must be, might / may / could be, can't be» — «-mış olar / ola bilməz»).",
+  "descriptionAz": "İkinci Şərt Cümləsi («If + Past Simple, ... would / could + V1», «If I were you»), «unless» («if ... not»), «wish + Past Simple» və indiki ehtimal modalları («must be, might / may / could be, can't be» — «yəqin ki ...-dır / ... olmalıdır / ola bilməz»).",
   "theme": "saffron",
   "grammarTip": {
     "titleAz": "Bölmə 18 Qrammatika İpucu: İkinci Şərt, «wish» və İndiki Ehtimal",
@@ -51,11 +51,11 @@
         ]
       },
       {
-        "headingAz": "3. İndiki Ehtimal Modalları: «must be / might be / can't be» (Az. «-mış olar / ola bilməz»)",
+        "headingAz": "3. İndiki Ehtimal Modalları: «must be / might be / can't be» (Az. «yəqin ki ...-dır / ... olmalıdır / ola bilməz»)",
         "explanationAz": "Əlimizdəki sübutlara baxaraq indiki vəziyyət haqqında məntiqi nəticə çıxararkən (Azərbaycancadakı «yəqin ki ...-dır / ...-mış olar», «ola bilsin ki», «ola bilməz ki») bu modallardan istifadə edirik:",
         "contrastPairs": [
           {
-            "az": "Maşını çöldədir — o (qadın) otağında olmalıdır (evdəymiş olar). / İndicə nahar etdi — ac ola bilməz!",
+            "az": "Maşını çöldədir — yəqin ki, o (qadın) otağındadır (otağında olmalıdır).",
             "en": "Her car is outside — she must be in her room. / He just ate lunch — he can't be hungry!",
             "audioText": "Her car is outside — she must be in her room. He just ate lunch — he can't be hungry!",
             "wrongEn": "He just ate lunch — he mustn't be hungry!",
@@ -86,11 +86,14 @@
         {
           "id": "u18-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_imagine", "lex_unless"],
+          "lexemeIds": [
+            "lex_imagine",
+            "lex_unless"
+          ],
           "wordEn": "imagine / unless",
           "audioText": "imagine, unless",
           "icon": "lightbulb",
-          "phoneticHintAz": "«i-MƏ-cin» (təsəvvür etmək — ikinci hecada bizim «ə» var!) | «an-LES» (əgər ...-masa = «if ... not»)",
+          "phoneticHintAz": "«i-MƏ-cin» (ikinci hecada bizim «ə» var!) | «ın-LES»",
           "promptAz": "«imagine» və «unless» sözlərinin mənası nədir?",
           "options": [
             "təsəvvür etmək və əgər ...-masa (olmasa)",
@@ -104,11 +107,14 @@
         {
           "id": "u18-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_choice", "lex_prefer"],
+          "lexemeIds": [
+            "lex_choice",
+            "lex_prefer"
+          ],
           "wordEn": "choice / prefer",
           "audioText": "choice, prefer",
           "icon": "scale",
-          "phoneticHintAz": "«çoys» (seçim) | «pri-FÖ:R» (üstün tutmaq — «prefer A to B»)",
+          "phoneticHintAz": "«çoys» | «pri-FÖ:R» («prefer A to B»)",
           "promptAz": "«choice» və «prefer» sözləri nə deməkdir?",
           "options": [
             "seçim və üstün tutmaq",
@@ -117,16 +123,19 @@
             "xəyal və gələcək"
           ],
           "correctAnswer": "seçim və üstün tutmaq",
-          "explanationAz": "«choice» — seçim («make a choice»), «prefer» — üstün tutmaq / tərcih etmək."
+          "explanationAz": "«choice» — seçim («make a choice»), «prefer» — üstün tutmaq / üstünlük vermək."
         },
         {
           "id": "u18-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_opportunity", "lex_chance"],
+          "lexemeIds": [
+            "lex_opportunity",
+            "lex_chance"
+          ],
           "wordEn": "opportunity / chance",
           "audioText": "opportunity, chance",
           "icon": "star",
-          "phoneticHintAz": "«a-pır-TU:-nı-ti» (əlverişli fürsət) | «çəns» (şans / imkan — bizim «ə» səsi ilə!)",
+          "phoneticHintAz": "«a-pır-TU:-nı-ti» | «çəns» (bizim «ə» səsi ilə!)",
           "promptAz": "«opportunity» və «chance» sözlərinin tərcüməsi nədir?",
           "options": [
             "əlverişli fürsət və şans (imkan)",
@@ -140,52 +149,91 @@
         {
           "id": "u18-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_risk"],
+          "lexemeIds": [
+            "lex_risk"
+          ],
           "wordEn": "risk",
           "audioText": "take a risk",
           "icon": "alert",
-          "phoneticHintAz": "«risk» — «take a risk» = risk etmək",
+          "phoneticHintAz": "«risk» — «take a risk» birləşməsi ilə işlənir",
           "promptAz": "«take a risk» ifadəsi nə deməkdir?",
-          "options": ["risk etmək", "seçim etmək", "problemi həll etmək", "qərara gəlmək"],
+          "options": [
+            "risk etmək",
+            "seçim etmək",
+            "problemi həll etmək",
+            "qərara gəlmək"
+          ],
           "correctAnswer": "risk etmək",
           "explanationAz": "«risk» — risk/təhlükə; «risk etmək» üçün «take a risk» deyilir."
         },
         {
           "id": "u18-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_instead"],
+          "lexemeIds": [
+            "lex_instead"
+          ],
           "wordEn": "instead",
           "audioText": "instead of",
           "icon": "repeat",
           "phoneticHintAz": "«in-STED» — «ea» qısa «e» kimi oxunur; isim/fel önündə «instead of»",
           "promptAz": "«instead» sözünün mənası nədir?",
-          "options": ["əvəzinə / əvəzində", "baxmayaraq ki", "buna görə də", "əgər olmasa"],
+          "options": [
+            "əvəzinə / əvəzində",
+            "baxmayaraq ki",
+            "buna görə də",
+            "əgər olmasa"
+          ],
           "correctAnswer": "əvəzinə / əvəzində",
           "explanationAz": "«instead» — əvəzində; isim və ya «-ing» önündə «instead of» («instead of taking the bus») kimi işlənir."
         },
         {
           "id": "u18-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_if", "lex_i", "lex_were", "lex_you", "lex_take", "lex_this", "lex_risk"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_i",
+            "lex_were",
+            "lex_you",
+            "lex_take",
+            "lex_this",
+            "lex_risk"
+          ],
           "promptAz": "İkinci Şərt məsləhətini tamamlayın: «Sənin yerində olsaydım, bu riski etməzdim.»",
           "translationAz": "Sənin yerində olsaydım, bu riski etməzdim.",
           "sentenceBefore": "If I",
           "sentenceAfter": "you, I wouldn't take this risk.",
           "audioText": "If I were you, I wouldn't take this risk.",
-          "options": ["were", "am", "would be"],
+          "options": [
+            "were",
+            "am",
+            "would be"
+          ],
           "correctAnswer": "were",
           "explanationAz": "İkinci Şərt Cümləsində məsləhət verərkən «If I were you, I would / wouldn't...» qəlibi işlənir!"
         },
         {
           "id": "u18-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_will", "lex_miss", "lex_the", "lex_train", "lex_unless", "lex_leave", "lex_now"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_will",
+            "lex_miss",
+            "lex_the",
+            "lex_train",
+            "lex_unless",
+            "lex_leave",
+            "lex_now"
+          ],
           "promptAz": "Düzgün bağlayıcını seçin: «İndi çıxmasaq, qatara gecikəcəyik.»",
           "translationAz": "İndi çıxmasaq, qatara gecikəcəyik.",
           "sentenceBefore": "We will miss the train",
           "sentenceAfter": "we leave now.",
           "audioText": "We will miss the train unless we leave now.",
-          "options": ["unless", "if", "instead"],
+          "options": [
+            "unless",
+            "if",
+            "instead"
+          ],
           "correctAnswer": "unless",
           "explanationAz": "«unless we leave» = «if we don't leave» («əgər çıxmasaq»). «unless»dən sonra «don't» qoyulmur!"
         },
@@ -193,46 +241,151 @@
           "id": "u18-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_if", "lex_i", "lex_had", "lex_this", "lex_opportunity", "lex_make", "lex_a", "lex_new", "lex_choice"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_i",
+            "lex_had",
+            "lex_this",
+            "lex_opportunity",
+            "lex_make",
+            "lex_a",
+            "lex_new",
+            "lex_choice"
+          ],
           "prompt": "Bu fürsətim olsaydı, yeni bir seçim edərdim.",
           "audioText": "If I had this opportunity, I would make a new choice.",
           "correctSentence": "If I had this opportunity I would make a new choice",
-          "tiles": ["If", "I", "had", "this", "opportunity", "I", "would", "make", "a", "new", "choice", "have", "will"],
-          "explanationAz": "«If + Past Simple (had), ... would + V1 (would make)» — İkinci Şərt Cümləsinin əsas düsturu!"
+          "tiles": [
+            "If",
+            "I",
+            "had",
+            "this",
+            "opportunity",
+            "I",
+            "would",
+            "make",
+            "a",
+            "new",
+            "choice",
+            "have",
+            "will"
+          ],
+          "explanationAz": "«If + Past Simple (had), ... would + V1 (would make)» — İkinci Şərt Cümləsinin əsas düsturu!",
+          "acceptedAnswers": [
+            "I would make a new choice if I had this opportunity"
+          ]
         },
         {
           "id": "u18-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_prefer", "lex_to", "lex_walk", "lex_instead", "lex_take", "lex_the", "lex_bus"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_prefer",
+            "lex_to",
+            "lex_walk",
+            "lex_instead",
+            "lex_take",
+            "lex_the",
+            "lex_bus"
+          ],
           "prompt": "Avtobusa minmək əvəzinə piyada getməyi üstün tuturam.",
           "audioText": "I prefer to walk instead of taking the bus.",
           "correctSentence": "I prefer to walk instead of taking the bus",
-          "tiles": ["I", "prefer", "to", "walk", "instead", "of", "taking", "the", "bus", "than", "unless"],
-          "explanationAz": "«instead of» ifadəsindən sonra gələn fel «-ing» alır: «instead of taking the bus»."
+          "tiles": [
+            "I",
+            "prefer",
+            "to",
+            "walk",
+            "instead",
+            "of",
+            "taking",
+            "the",
+            "bus",
+            "than",
+            "unless"
+          ],
+          "explanationAz": "«instead of» ifadəsindən sonra gələn fel «-ing» alır: «instead of taking the bus».",
+          "acceptedAnswers": [
+            "Instead of taking the bus I prefer to walk"
+          ]
         },
         {
           "id": "u18-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_imagine", "lex_have", "lex_a", "lex_chance", "lex_to", "lex_travel", "lex_abroad"],
+          "lexemeIds": [
+            "lex_imagine",
+            "lex_have",
+            "lex_a",
+            "lex_chance",
+            "lex_to",
+            "lex_travel",
+            "lex_abroad"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Imagine having a chance to travel abroad.",
           "meaningAz": "Xaricə səyahət etmək şansın olduğunu təsəvvür et.",
           "correctSentence": "Imagine having a chance to travel abroad",
-          "tiles": ["Imagine", "having", "a", "chance", "to", "travel", "abroad", "risk", "choice"],
+          "tiles": [
+            "Imagine",
+            "having",
+            "a",
+            "chance",
+            "to",
+            "travel",
+            "abroad",
+            "risk",
+            "choice"
+          ],
           "explanationAz": "«imagine» felindən sonra ikinci fel «-ing» formasında işlənir: «Imagine having a chance...»"
         },
         {
           "id": "u18-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_unless", "lex_imagine", "lex_opportunity", "lex_risk", "lex_instead"],
+          "lexemeIds": [
+            "lex_unless",
+            "lex_imagine",
+            "lex_opportunity",
+            "lex_risk",
+            "lex_instead"
+          ],
           "promptAz": "Şərt və seçim sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "əgər ...-masa", "en": "unless", "audioText": "unless", "lexemeId": "lex_unless" },
-            { "id": "p2", "az": "təsəvvür etmək", "en": "imagine", "audioText": "imagine", "lexemeId": "lex_imagine" },
-            { "id": "p3", "az": "əlverişli fürsət", "en": "opportunity", "audioText": "opportunity", "lexemeId": "lex_opportunity" },
-            { "id": "p4", "az": "risk / təhlükə", "en": "risk", "audioText": "risk", "lexemeId": "lex_risk" },
-            { "id": "p5", "az": "əvəzinə", "en": "instead", "audioText": "instead", "lexemeId": "lex_instead" }
+            {
+              "id": "p1",
+              "az": "əgər ...-masa",
+              "en": "unless",
+              "audioText": "unless",
+              "lexemeId": "lex_unless"
+            },
+            {
+              "id": "p2",
+              "az": "təsəvvür etmək",
+              "en": "imagine",
+              "audioText": "imagine",
+              "lexemeId": "lex_imagine"
+            },
+            {
+              "id": "p3",
+              "az": "əlverişli fürsət",
+              "en": "opportunity",
+              "audioText": "opportunity",
+              "lexemeId": "lex_opportunity"
+            },
+            {
+              "id": "p4",
+              "az": "risk / təhlükə",
+              "en": "risk",
+              "audioText": "risk",
+              "lexemeId": "lex_risk"
+            },
+            {
+              "id": "p5",
+              "az": "əvəzinə",
+              "en": "instead",
+              "audioText": "instead",
+              "lexemeId": "lex_instead"
+            }
           ],
           "explanationAz": "İkinci Şərt və seçim sözlərini əla uyğunlaşdırdınız!"
         },
@@ -240,11 +393,23 @@
           "id": "u18-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_if", "lex_i", "lex_were", "lex_you", "lex_take", "lex_this", "lex_chance"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_i",
+            "lex_were",
+            "lex_you",
+            "lex_take",
+            "lex_this",
+            "lex_chance"
+          ],
           "prompt": "Sənin yerində olsaydım, bu şansı dəyərləndirərdim (götürərdim).",
           "audioText": "If I were you, I would take this chance.",
           "correctAnswer": "If I were you I would take this chance",
-          "acceptedAnswers": ["If I was you I would take this chance"],
+          "acceptedAnswers": [
+            "If I was you I would take this chance",
+            "I would take this chance if I were you",
+            "I would take this chance if I was you"
+          ],
           "explanationAz": "«If I were you, I would take this chance.» — məsləhət üçün «If I were you» standart formadır."
         }
       ]
@@ -262,7 +427,9 @@
         {
           "id": "u18-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_wish"],
+          "lexemeIds": [
+            "lex_wish"
+          ],
           "wordEn": "wish",
           "audioText": "I wish I had more time.",
           "icon": "sparkles",
@@ -280,11 +447,14 @@
         {
           "id": "u18-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_dream", "lex_ambition"],
+          "lexemeIds": [
+            "lex_dream",
+            "lex_ambition"
+          ],
           "wordEn": "dream / ambition",
           "audioText": "dream, ambition",
           "icon": "trophy",
-          "phoneticHintAz": "«dri:m» (xəyal / arzu) | «əm-Bİ-şın» (böyük məqsəd — ilk sait bizim «ə»dir!)",
+          "phoneticHintAz": "«dri:m» | «əm-Bİ-şın» (ilk sait bizim «ə»dir!)",
           "promptAz": "«dream» və «ambition» sözlərinin mənası nədir?",
           "options": [
             "xəyal (yuxu) və böyük məqsəd",
@@ -298,24 +468,34 @@
         {
           "id": "u18-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_future"],
+          "lexemeIds": [
+            "lex_future"
+          ],
           "wordEn": "future",
           "audioText": "in the future",
           "icon": "compass",
-          "phoneticHintAz": "«FYU:-çır» — «in the future» = gələcəkdə",
+          "phoneticHintAz": "«FYU:-çır» — «in the future» ifadəsi ilə işlənir",
           "promptAz": "«in the future» ifadəsi nə deməkdir?",
-          "options": ["gələcəkdə", "keçmişdə", "əvəzinə", "bəlkə"],
+          "options": [
+            "gələcəkdə",
+            "keçmişdə",
+            "əvəzinə",
+            "bəlkə"
+          ],
           "correctAnswer": "gələcəkdə",
           "explanationAz": "«future» — gələcək; «gələcəkdə» üçün «in the future» deyilir."
         },
         {
           "id": "u18-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_afford", "lex_own"],
+          "lexemeIds": [
+            "lex_afford",
+            "lex_own"
+          ],
           "wordEn": "afford / own",
           "audioText": "afford, my own house",
           "icon": "wallet",
-          "phoneticHintAz": "«a-FO:RD» (maddi imkanı çatmaq — «can afford») | «oun» (öz / şəxsi)",
+          "phoneticHintAz": "«ı-FO:RD» («can afford») | «oun»",
           "promptAz": "«afford» və «own» sözləri nə bildirir?",
           "options": [
             "maddi imkanı çatmaq və öz (şəxsi)",
@@ -329,39 +509,70 @@
         {
           "id": "u18-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_lucky"],
+          "lexemeIds": [
+            "lex_lucky"
+          ],
           "wordEn": "lucky",
           "audioText": "lucky",
           "icon": "sparkles",
-          "phoneticHintAz": "«LA-ki» — «u» qısa «a» kimi oxunur; şanslı",
+          "phoneticHintAz": "«LA-ki» — «u» qısa «a» kimi oxunur",
           "promptAz": "«lucky» sifətinin tərcüməsi nədir?",
-          "options": ["şanslı / bəxtəvər", "əmin / dəqiq", "sakit", "izdihamlı"],
+          "options": [
+            "şanslı / bəxtəvər",
+            "əmin / dəqiq",
+            "sakit",
+            "izdihamlı"
+          ],
           "correctAnswer": "şanslı / bəxtəvər",
           "explanationAz": "«lucky» — «şanslı / bəxtəvər» deməkdir."
         },
         {
           "id": "u18-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_wish", "lex_had", "lex_more", "lex_free", "lex_time"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_wish",
+            "lex_had",
+            "lex_more",
+            "lex_free",
+            "lex_time"
+          ],
           "promptAz": "«wish» zaman qaydasını seçin: «Kaş ki daha çox boş vaxtım olaydı.»",
           "translationAz": "Kaş ki daha çox boş vaxtım olaydı.",
           "sentenceBefore": "I wish I",
           "sentenceAfter": "more free time.",
           "audioText": "I wish I had more free time.",
-          "options": ["had", "have", "will have"],
+          "options": [
+            "had",
+            "have",
+            "will have"
+          ],
           "correctAnswer": "had",
           "explanationAz": "İndiki arzu olsa belə, «wish»dən sonra Past Simple («had») işlənir!"
         },
         {
           "id": "u18-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_cant", "lex_afford", "lex_a", "lex_new", "lex_car", "lex_now"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_cant",
+            "lex_afford",
+            "lex_a",
+            "lex_new",
+            "lex_car",
+            "lex_now",
+            "lex_right"
+          ],
           "promptAz": "Boşluğu doldurun: «İndi yeni maşına maddi imkanım çatmır.»",
           "translationAz": "İndi yeni maşına maddi imkanım çatmır.",
           "sentenceBefore": "I can't",
           "sentenceAfter": "a new car right now.",
           "audioText": "I can't afford a new car right now.",
-          "options": ["afford", "wish", "own"],
+          "options": [
+            "afford",
+            "wish",
+            "own"
+          ],
           "correctAnswer": "afford",
           "explanationAz": "«maddi imkanı çatmamaq» — «can't afford» ifadəsi ilə verilir."
         },
@@ -369,47 +580,148 @@
           "id": "u18-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_wish", "lex_had", "lex_my", "lex_own", "lex_house", "lex_in", "lex_the", "lex_future"],
-          "prompt": "Kaş ki gələcəkdə öz evim olaydı.",
-          "audioText": "I wish I had my own house in the future.",
-          "correctSentence": "I wish I had my own house in the future",
-          "tiles": ["I", "wish", "I", "had", "my", "own", "house", "in", "the", "future", "have", "dream"],
-          "explanationAz": "«I wish I had my own house in the future.» — «my own house» = öz şəxsi evim."
+          "lexemeIds": [
+            "lex_i",
+            "lex_wish",
+            "lex_had",
+            "lex_my",
+            "lex_own",
+            "lex_house",
+            "lex_in",
+            "lex_baku"
+          ],
+          "prompt": "Kaş ki Bakıda öz evim olaydı.",
+          "audioText": "I wish I had my own house in Baku.",
+          "correctSentence": "I wish I had my own house in Baku",
+          "tiles": [
+            "I",
+            "wish",
+            "I",
+            "had",
+            "my",
+            "own",
+            "house",
+            "in",
+            "Baku",
+            "have",
+            "dream"
+          ],
+          "explanationAz": "«I wish I had my own house in Baku.» — «my own house» = öz şəxsi evim."
         },
         {
           "id": "u18-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_her", "lex_ambition", "lex_is", "lex_to", "lex_open", "lex_a", "lex_company"],
-          "prompt": "Onun böyük məqsədi şirkət açmaqdır.",
+          "lexemeIds": [
+            "lex_her",
+            "lex_ambition",
+            "lex_is",
+            "lex_to",
+            "lex_open",
+            "lex_a",
+            "lex_company",
+            "lex_in",
+            "lex_the",
+            "lex_future"
+          ],
+          "prompt": "Onun böyük məqsədi gələcəkdə şirkət açmaqdır.",
           "contextHintAz": "Nigar haqqında (qadın)",
-          "audioText": "Her ambition is to open a company.",
-          "correctSentence": "Her ambition is to open a company",
-          "tiles": ["Her", "ambition", "is", "to", "open", "a", "company", "his", "dream"],
-          "explanationAz": "«Her ambition is to open a company.» — Nigar qadın olduğu üçün «Her ambition» işlənir."
+          "audioText": "Her ambition is to open a company in the future.",
+          "correctSentence": "Her ambition is to open a company in the future",
+          "tiles": [
+            "Her",
+            "ambition",
+            "is",
+            "to",
+            "open",
+            "a",
+            "company",
+            "in",
+            "the",
+            "future",
+            "his",
+            "dream"
+          ],
+          "explanationAz": "«Her ambition is to open a company in the future.» — Nigar qadın olduğu üçün «Her ambition» işlənir."
         },
         {
           "id": "u18-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_you", "lex_are", "lex_very", "lex_lucky", "lex_to", "lex_live", "lex_your", "lex_dream"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_are",
+            "lex_very",
+            "lex_lucky",
+            "lex_to",
+            "lex_live",
+            "lex_your",
+            "lex_dream"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "You are very lucky to live your dream.",
           "meaningAz": "Xəyalını yaşadığın üçün çox şanslısan.",
           "correctSentence": "You are very lucky to live your dream",
-          "tiles": ["You", "are", "very", "lucky", "to", "live", "your", "dream", "wish", "future"],
+          "tiles": [
+            "You",
+            "are",
+            "very",
+            "lucky",
+            "to",
+            "live",
+            "your",
+            "dream",
+            "wish",
+            "future"
+          ],
           "explanationAz": "«You are very lucky to live your dream.»"
         },
         {
           "id": "u18-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_wish", "lex_dream", "lex_ambition", "lex_afford", "lex_lucky"],
+          "lexemeIds": [
+            "lex_wish",
+            "lex_dream",
+            "lex_ambition",
+            "lex_afford",
+            "lex_lucky"
+          ],
           "promptAz": "Arzu və gələcək sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "kaş ki / arzulamaq", "en": "wish", "audioText": "wish", "lexemeId": "lex_wish" },
-            { "id": "p2", "az": "xəyal / yuxu", "en": "dream", "audioText": "dream", "lexemeId": "lex_dream" },
-            { "id": "p3", "az": "böyük məqsəd", "en": "ambition", "audioText": "ambition", "lexemeId": "lex_ambition" },
-            { "id": "p4", "az": "maddi imkanı çatmaq", "en": "afford", "audioText": "afford", "lexemeId": "lex_afford" },
-            { "id": "p5", "az": "şanslı / bəxtəvər", "en": "lucky", "audioText": "lucky", "lexemeId": "lex_lucky" }
+            {
+              "id": "p1",
+              "az": "kaş ki / arzulamaq",
+              "en": "wish",
+              "audioText": "wish",
+              "lexemeId": "lex_wish"
+            },
+            {
+              "id": "p2",
+              "az": "xəyal / yuxu",
+              "en": "dream",
+              "audioText": "dream",
+              "lexemeId": "lex_dream"
+            },
+            {
+              "id": "p3",
+              "az": "böyük məqsəd",
+              "en": "ambition",
+              "audioText": "ambition",
+              "lexemeId": "lex_ambition"
+            },
+            {
+              "id": "p4",
+              "az": "maddi imkanı çatmaq",
+              "en": "afford",
+              "audioText": "afford",
+              "lexemeId": "lex_afford"
+            },
+            {
+              "id": "p5",
+              "az": "şanslı / bəxtəvər",
+              "en": "lucky",
+              "audioText": "lucky",
+              "lexemeId": "lex_lucky"
+            }
           ],
           "explanationAz": "Əla! Arzu, imkan və gələcək sözlərini mənimsədiniz."
         },
@@ -417,11 +729,22 @@
           "id": "u18-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_wish", "lex_had", "lex_my", "lex_own", "lex_car"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_wish",
+            "lex_had",
+            "lex_my",
+            "lex_own",
+            "lex_car"
+          ],
           "prompt": "Kaş ki öz maşınım olaydı.",
           "audioText": "I wish I had my own car.",
           "correctAnswer": "I wish I had my own car",
-          "acceptedAnswers": ["I wish I owned my own car"],
+          "acceptedAnswers": [
+            "I wish I owned my own car",
+            "I wish that I had my own car",
+            "I wish that I owned my own car"
+          ],
           "explanationAz": "«I wish I had my own car.» — «wish»dən sonra Past Simple («had / owned») işlənir!"
         }
       ]
@@ -439,11 +762,14 @@
         {
           "id": "u18-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_might", "lex_perhaps"],
+          "lexemeIds": [
+            "lex_might",
+            "lex_perhaps"
+          ],
           "wordEn": "might / perhaps",
           "audioText": "might, perhaps",
           "icon": "question",
-          "phoneticHintAz": "«mayt» (ola bilər ki — «gh» oxunmur!) | «pır-HƏPS» (bəlkə — ikinci hecada bizim «ə» var)",
+          "phoneticHintAz": "«mayt» («gh» oxunmur!) | «pır-HƏPS» (ikinci hecada bizim «ə» var)",
           "promptAz": "«might» və «perhaps» sözləri nə bildirir?",
           "options": [
             "ola bilər ki və bəlkə (ehtimal)",
@@ -457,11 +783,14 @@
         {
           "id": "u18-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_possible", "lex_impossible"],
+          "lexemeIds": [
+            "lex_possible",
+            "lex_impossible"
+          ],
           "wordEn": "possible / impossible",
           "audioText": "possible, impossible",
           "icon": "check",
-          "phoneticHintAz": "«PA-sı-bıl» (mümkün) | «im-PA-sı-bıl» (qeyri-mümkün / imkansız)",
+          "phoneticHintAz": "«PA-sı-bıl» | «im-PA-sı-bıl»",
           "promptAz": "«possible» və «impossible» sifətləri nə deməkdir?",
           "options": [
             "mümkün və qeyri-mümkün (imkansız)",
@@ -475,11 +804,14 @@
         {
           "id": "u18-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_certain", "lex_doubt"],
+          "lexemeIds": [
+            "lex_certain",
+            "lex_doubt"
+          ],
           "wordEn": "certain / doubt",
           "audioText": "certain, doubt",
           "icon": "shield",
-          "phoneticHintAz": "«SÖ:R-tın» (əmin / dəqiq) | «daut» (şübhə etmək — «b» hərfi heç vaxt oxunmur!)",
+          "phoneticHintAz": "«SÖ:R-tın» | «daut» («b» hərfi heç vaxt oxunmur!)",
           "promptAz": "«certain» və «doubt» sözlərinin mənası nədir?",
           "options": [
             "əmin (dəqiq) və şübhə etmək",
@@ -493,54 +825,88 @@
         {
           "id": "u18-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_suppose"],
+          "lexemeIds": [
+            "lex_suppose"
+          ],
           "wordEn": "suppose",
           "audioText": "I suppose so.",
           "icon": "message",
-          "phoneticHintAz": "«sı-POUZ» — güman etmək / fərz etmək («I suppose so»)",
+          "phoneticHintAz": "«sı-POUZ» — vurğu ikinci hecadadır («I suppose so»)",
           "promptAz": "«I suppose he is right» cümləsində «suppose» nə deməkdir?",
-          "options": ["güman etmək / fərz etmək", "qadağan etmək", "şübhələnmək", "tərgitmək"],
+          "options": [
+            "güman etmək / fərz etmək",
+            "qadağan etmək",
+            "şübhələnmək",
+            "tərgitmək"
+          ],
           "correctAnswer": "güman etmək / fərz etmək",
           "explanationAz": "«suppose» — «güman etmək / fərz etmək» deməkdir («I suppose so» = məncə elədir)."
         },
         {
           "id": "u18-l3-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_situation"],
+          "lexemeIds": [
+            "lex_situation"
+          ],
           "wordEn": "situation",
           "audioText": "this situation",
           "icon": "layers",
-          "phoneticHintAz": "«si-çu-EY-şın» — vurğu üçüncü hecadadır; vəziyyət / durum",
+          "phoneticHintAz": "«si-çu-EY-şın» — vurğu üçüncü hecadadır",
           "promptAz": "«situation» sözünün tərcüməsi nədir?",
-          "options": ["vəziyyət / durum", "həll yolu", "fürsət", "xəyal"],
+          "options": [
+            "vəziyyət / durum",
+            "həll yolu",
+            "fürsət",
+            "xəyal"
+          ],
           "correctAnswer": "vəziyyət / durum",
           "explanationAz": "«situation» — «vəziyyət / durum» deməkdir."
         },
         {
           "id": "u18-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_he", "lex_just", "lex_ate", "lex_lunch", "lex_cant", "lex_hungry"],
-          "promptAz": "İndiki məntiqi inkar: «O indicə nahar etdi — ac ola bilməz!»",
-          "contextHintAz": "Murad haqqında (kişi)",
+          "lexemeIds": [
+            "lex_he",
+            "lex_just",
+            "lex_ate",
+            "lex_lunch",
+            "lex_cant",
+            "lex_hungry"
+          ],
+          "promptAz": "Güclü inkar ehtimalı seçin: «O, indicə nahar etdi — ac ola bilməz!»",
           "translationAz": "O (kişi) indicə nahar etdi — ac ola bilməz!",
           "sentenceBefore": "He just ate lunch — he",
           "sentenceAfter": "be hungry!",
           "audioText": "He just ate lunch — he can't be hungry!",
-          "options": ["can't", "mustn't", "might"],
+          "options": [
+            "can't",
+            "mustn't",
+            "might"
+          ],
           "correctAnswer": "can't",
           "explanationAz": "«ola bilməz ki, ... olsun!» məntiqi inkarı üçün «mustn't» YOX, «can't be» işlənir!"
         },
         {
           "id": "u18-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_she", "lex_work", "lex_morning", "lex_must", "lex_very", "lex_tired"],
+          "lexemeIds": [
+            "lex_she",
+            "lex_work",
+            "lex_morning",
+            "lex_must",
+            "lex_very",
+            "lex_tired"
+          ],
           "promptAz": "Məntiqi nəticə: «Bütün səhər işlədi — yəqin ki, çox yorulmuş olar!»",
-          "contextHintAz": "Leyla haqqında (qadın)",
           "translationAz": "Bütün səhər işlədi — yəqin ki, çox yorulmuş olar.",
-          "sentenceBefore": "She worked in the morning — she",
+          "sentenceBefore": "She worked all morning — she",
           "sentenceAfter": "be very tired.",
-          "audioText": "She worked in the morning — she must be very tired.",
-          "options": ["must", "can't", "shouldn't"],
+          "audioText": "She worked all morning — she must be very tired.",
+          "options": [
+            "must",
+            "can't",
+            "shouldn't"
+          ],
           "correctAnswer": "must",
           "explanationAz": "Güclü məntiqi nəticə («yəqin ki, ...-dır / ...-mış olar») üçün «must be» işlənir!"
         },
@@ -548,47 +914,153 @@
           "id": "u18-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_might", "lex_busy", "lex_at", "lex_the", "lex_office", "lex_now"],
-          "prompt": "Ola bilər ki, o indi ofisdə məşğul olsun.",
+          "lexemeIds": [
+            "lex_she",
+            "lex_might",
+            "lex_busy",
+            "lex_at",
+            "lex_the",
+            "lex_office",
+            "lex_now"
+          ],
+          "prompt": "Ola bilər ki, o, indi ofisdə məşğul olsun.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She might be busy at the office now.",
           "correctSentence": "She might be busy at the office now",
-          "tiles": ["She", "might", "be", "busy", "at", "the", "office", "now", "must", "can't"],
-          "explanationAz": "«She might be busy...» — 50/50 ehtimal bildirir («ola bilər ki...»)."
+          "tiles": [
+            "She",
+            "might",
+            "be",
+            "busy",
+            "at",
+            "the",
+            "office",
+            "now",
+            "must",
+            "can't"
+          ],
+          "explanationAz": "«She might be busy...» — 50/50 ehtimal bildirir («ola bilər ki...»).",
+          "acceptedAnswers": [
+            "Now she might be busy at the office"
+          ]
         },
         {
           "id": "u18-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_perhaps", "lex_this", "lex_situation", "lex_is", "lex_bad", "lex_but", "lex_it", "lex_not", "lex_impossible"],
+          "lexemeIds": [
+            "lex_perhaps",
+            "lex_this",
+            "lex_situation",
+            "lex_is",
+            "lex_bad",
+            "lex_but",
+            "lex_it",
+            "lex_not",
+            "lex_impossible"
+          ],
           "prompt": "Bəlkə bu vəziyyət pisdir, amma imkansız deyil.",
           "audioText": "Perhaps this situation is bad, but it is not impossible.",
           "correctSentence": "Perhaps this situation is bad but it is not impossible",
-          "tiles": ["Perhaps", "this", "situation", "is", "bad", "but", "it", "is", "not", "impossible", "possible", "certain"],
+          "tiles": [
+            "Perhaps",
+            "this",
+            "situation",
+            "is",
+            "bad",
+            "but",
+            "it",
+            "is",
+            "not",
+            "impossible",
+            "possible",
+            "certain"
+          ],
           "explanationAz": "«Perhaps this situation is bad, but it is not impossible.»"
         },
         {
           "id": "u18-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_i", "lex_am", "lex_certain", "lex_it", "lex_is", "lex_possible", "lex_and", "lex_suppose", "lex_he", "lex_agree"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_am",
+            "lex_certain",
+            "lex_it",
+            "lex_is",
+            "lex_possible",
+            "lex_and",
+            "lex_suppose",
+            "lex_he",
+            "lex_agree"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "I am certain it is possible and I suppose he agrees.",
-          "meaningAz": "Əminəm ki, bu mümkündür və güman edirəm o (kişi) razıdır.",
+          "meaningAz": "Əminəm ki, bu, mümkündür və güman edirəm ki, o (kişi) razıdır.",
           "correctSentence": "I am certain it is possible and I suppose he agrees",
-          "tiles": ["I", "am", "certain", "it", "is", "possible", "and", "I", "suppose", "he", "agrees", "impossible", "doubt"],
+          "tiles": [
+            "I",
+            "am",
+            "certain",
+            "it",
+            "is",
+            "possible",
+            "and",
+            "I",
+            "suppose",
+            "he",
+            "agrees",
+            "impossible",
+            "doubt"
+          ],
           "explanationAz": "«I am certain it is possible and I suppose he agrees.»"
         },
         {
           "id": "u18-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_might", "lex_possible", "lex_impossible", "lex_doubt", "lex_situation"],
+          "lexemeIds": [
+            "lex_might",
+            "lex_possible",
+            "lex_impossible",
+            "lex_doubt",
+            "lex_situation"
+          ],
           "promptAz": "Ehtimal və məntiq sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "ola bilər ki", "en": "might", "audioText": "might", "lexemeId": "lex_might" },
-            { "id": "p2", "az": "mümkün", "en": "possible", "audioText": "possible", "lexemeId": "lex_possible" },
-            { "id": "p3", "az": "qeyri-mümkün", "en": "impossible", "audioText": "impossible", "lexemeId": "lex_impossible" },
-            { "id": "p4", "az": "şübhə etmək", "en": "doubt", "audioText": "doubt", "lexemeId": "lex_doubt" },
-            { "id": "p5", "az": "vəziyyət / durum", "en": "situation", "audioText": "situation", "lexemeId": "lex_situation" }
+            {
+              "id": "p1",
+              "az": "ola bilər ki",
+              "en": "might",
+              "audioText": "might",
+              "lexemeId": "lex_might"
+            },
+            {
+              "id": "p2",
+              "az": "mümkün",
+              "en": "possible",
+              "audioText": "possible",
+              "lexemeId": "lex_possible"
+            },
+            {
+              "id": "p3",
+              "az": "qeyri-mümkün",
+              "en": "impossible",
+              "audioText": "impossible",
+              "lexemeId": "lex_impossible"
+            },
+            {
+              "id": "p4",
+              "az": "şübhə etmək",
+              "en": "doubt",
+              "audioText": "doubt",
+              "lexemeId": "lex_doubt"
+            },
+            {
+              "id": "p5",
+              "az": "vəziyyət / durum",
+              "en": "situation",
+              "audioText": "situation",
+              "lexemeId": "lex_situation"
+            }
           ],
           "explanationAz": "Ehtimal və məntiqi nəticə sözlərini əla uyğunlaşdırdınız!"
         },
@@ -596,11 +1068,26 @@
           "id": "u18-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_doubt", "lex_that", "lex_the", "lex_shop", "lex_is", "lex_open", "lex_now"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_doubt",
+            "lex_that",
+            "lex_the",
+            "lex_shop",
+            "lex_is",
+            "lex_open",
+            "lex_now"
+          ],
           "prompt": "Dükanın indi açıq olduğuna şübhə edirəm.",
           "audioText": "I doubt that the shop is open now.",
           "correctAnswer": "I doubt that the shop is open now",
-          "acceptedAnswers": ["I doubt the shop is open now"],
+          "acceptedAnswers": [
+            "I doubt the shop is open now",
+            "I doubt that the shop is open right now",
+            "I doubt the shop is open right now",
+            "I doubt that the store is open now",
+            "I doubt the store is open now"
+          ],
           "explanationAz": "«I doubt (that) the shop is open now.» — «that» bağlayıcısı istəyə görə düşə bilər."
         }
       ]
@@ -618,11 +1105,14 @@
         {
           "id": "u18-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_solve", "lex_solution"],
+          "lexemeIds": [
+            "lex_solve",
+            "lex_solution"
+          ],
           "wordEn": "solve / solution",
           "audioText": "solve a problem, find a solution",
           "icon": "wrench",
-          "phoneticHintAz": "«salv» (həll etmək) | «sı-LU:-şın» (həll yolu — «solution to»)",
+          "phoneticHintAz": "«salv» | «sı-LU:-şın» («solution to»)",
           "promptAz": "«solve» və «solution» sözlərinin mənası nədir?",
           "options": [
             "həll etmək və həll yolu",
@@ -636,11 +1126,14 @@
         {
           "id": "u18-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_rent", "lex_move"],
+          "lexemeIds": [
+            "lex_rent",
+            "lex_move"
+          ],
           "wordEn": "rent / move",
           "audioText": "rent a house, move to Baku",
           "icon": "key",
-          "phoneticHintAz": "«rent» (kirayələmək) | «mu:v» (köçmək / hərəkət etmək)",
+          "phoneticHintAz": "«rent» | «mu:v»",
           "promptAz": "«rent» və «move» felləri nə deməkdir?",
           "options": [
             "kirayələmək və köçmək (hərəkət etmək)",
@@ -654,65 +1147,111 @@
         {
           "id": "u18-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_neighbor"],
+          "lexemeIds": [
+            "lex_neighbor"
+          ],
           "wordEn": "neighbor",
           "audioText": "neighbor",
           "icon": "users",
-          "phoneticHintAz": "«NEY-bır» — ortadakı «gh» oxunmur! Qonşu",
+          "phoneticHintAz": "«NEY-bır» — ortadakı «gh» oxunmur!",
           "promptAz": "«neighbor» sözünün tərcüməsi nədir?",
-          "options": ["qonşu", "həmkar", "bələdçi", "menecer"],
+          "options": [
+            "qonşu",
+            "həmkar",
+            "bələdçi",
+            "menecer"
+          ],
           "correctAnswer": "qonşu",
           "explanationAz": "«neighbor» — «qonşu» deməkdir («gh» səssizdir)."
         },
         {
           "id": "u18-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_quiet"],
+          "lexemeIds": [
+            "lex_quiet"
+          ],
           "wordEn": "quiet",
           "audioText": "a quiet street",
           "icon": "moon",
           "phoneticHintAz": "«KWAY-ıt» — iki hecalıdır («quite» = «kwayt» sözü ilə qarışdırmayın!)",
           "promptAz": "«quiet» sifəti nə bildirir?",
-          "options": ["sakit / səssiz", "izdihamlı / səs-küylü", "baha", "şanslı"],
+          "options": [
+            "sakit / səssiz",
+            "izdihamlı / səs-küylü",
+            "baha",
+            "şanslı"
+          ],
           "correctAnswer": "sakit / səssiz",
           "explanationAz": "«quiet» — «sakit / səssiz» deməkdir."
         },
         {
           "id": "u18-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_crowded"],
+          "lexemeIds": [
+            "lex_crowded"
+          ],
           "wordEn": "crowded",
           "audioText": "crowded",
           "icon": "users",
-          "phoneticHintAz": "«KRAU-did» — «ow» burada «au» kimi oxunur; izdihamlı",
+          "phoneticHintAz": "«KRAU-did» — «ow» burada «au» kimi oxunur",
           "promptAz": "«The bus is crowded» cümləsində «crowded» nə deməkdir?",
-          "options": ["izdihamlı / adamla dolu", "boş / sakit", "yeni", "təhlükəsiz"],
+          "options": [
+            "izdihamlı / adamla dolu",
+            "boş / sakit",
+            "yeni",
+            "təhlükəsiz"
+          ],
           "correctAnswer": "izdihamlı / adamla dolu",
           "explanationAz": "«crowded» — «izdihamlı / adamla dolu» deməkdir («quiet» və ya «empty» sözünün əksidir)."
         },
         {
           "id": "u18-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_we", "lex_found", "lex_a", "lex_good", "lex_solution", "lex_to", "lex_this", "lex_problem"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_found",
+            "lex_a",
+            "lex_good",
+            "lex_solution",
+            "lex_to",
+            "lex_this",
+            "lex_problem"
+          ],
           "promptAz": "Düzgün sözönünü seçin: «Bu problemin yaxşı bir həll yolunu tapdıq.»",
           "translationAz": "Bu problemin yaxşı bir həll yolunu tapdıq.",
           "sentenceBefore": "We found a good solution",
           "sentenceAfter": "this problem.",
           "audioText": "We found a good solution to this problem.",
-          "options": ["to", "of", "at"],
+          "options": [
+            "to",
+            "of",
+            "at"
+          ],
           "correctAnswer": "to",
           "explanationAz": "İngiliscədə «problemin həlli» «a solution to the problem» deyilir («of» yox!)!"
         },
         {
           "id": "u18-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_street", "lex_is", "lex_very", "lex_quiet", "lex_at", "lex_night"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_street",
+            "lex_is",
+            "lex_very",
+            "lex_quiet",
+            "lex_at",
+            "lex_night"
+          ],
           "promptAz": "Boşluğu doldurun: «Küçə gecələr çox sakit olur.»",
           "translationAz": "Küçə gecələr çox sakit olur.",
           "sentenceBefore": "The street is very",
           "sentenceAfter": "at night.",
           "audioText": "The street is very quiet at night.",
-          "options": ["quiet", "crowded", "lucky"],
+          "options": [
+            "quiet",
+            "crowded",
+            "lucky"
+          ],
           "correctAnswer": "quiet",
           "explanationAz": "«sakit / səssiz» — «quiet» deməkdir."
         },
@@ -720,46 +1259,151 @@
           "id": "u18-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_if", "lex_i", "lex_move", "lex_to", "lex_a", "lex_quiet", "lex_street", "lex_rent", "lex_small", "lex_house"],
-          "prompt": "Daha sakit bir küçəyə köçsəydim, kiçik bir ev kirayələyərdim.",
+          "lexemeIds": [
+            "lex_if",
+            "lex_i",
+            "lex_move",
+            "lex_to",
+            "lex_a",
+            "lex_quiet",
+            "lex_street",
+            "lex_rent",
+            "lex_small",
+            "lex_house"
+          ],
+          "prompt": "Sakit bir küçəyə köçsəydim, kiçik bir ev kirayələyərdim.",
           "audioText": "If I moved to a quiet street, I would rent a small house.",
           "correctSentence": "If I moved to a quiet street I would rent a small house",
-          "tiles": ["If", "I", "moved", "to", "a", "quiet", "street", "I", "would", "rent", "a", "small", "house", "move", "crowded"],
-          "explanationAz": "«If I moved... (Past Simple), I would rent...» — İkinci Şərt Cümləsi!"
+          "tiles": [
+            "If",
+            "I",
+            "moved",
+            "to",
+            "a",
+            "quiet",
+            "street",
+            "I",
+            "would",
+            "rent",
+            "a",
+            "small",
+            "house",
+            "move",
+            "crowded"
+          ],
+          "explanationAz": "«If I moved... (Past Simple), I would rent...» — İkinci Şərt Cümləsi!",
+          "acceptedAnswers": [
+            "I would rent a small house if I moved to a quiet street"
+          ]
         },
         {
           "id": "u18-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_our", "lex_new", "lex_neighbor", "lex_help", "lex_us", "lex_solve", "lex_the", "lex_problem"],
+          "lexemeIds": [
+            "lex_our",
+            "lex_new",
+            "lex_neighbor",
+            "lex_help",
+            "lex_us",
+            "lex_solve",
+            "lex_the",
+            "lex_problem"
+          ],
           "prompt": "Yeni qonşumuz bizə problemi həll etməyə kömək etdi.",
           "audioText": "Our new neighbor helped us solve the problem.",
           "correctSentence": "Our new neighbor helped us solve the problem",
-          "tiles": ["Our", "new", "neighbor", "helped", "us", "solve", "the", "problem", "solution", "moved"],
+          "tiles": [
+            "Our",
+            "new",
+            "neighbor",
+            "helped",
+            "us",
+            "solve",
+            "the",
+            "problem",
+            "solution",
+            "moved"
+          ],
           "explanationAz": "«Our new neighbor helped us solve the problem.» — «solve» feli birbaşa «the problem» ilə işlənir."
         },
         {
           "id": "u18-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_the", "lex_train", "lex_is", "lex_always", "lex_crowded", "lex_in", "lex_morning"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_train",
+            "lex_is",
+            "lex_always",
+            "lex_crowded",
+            "lex_in",
+            "lex_morning"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "The train is always crowded in the morning.",
           "meaningAz": "Qatar səhərlər həmişə izdihamlı olur.",
           "correctSentence": "The train is always crowded in the morning",
-          "tiles": ["The", "train", "is", "always", "crowded", "in", "the", "morning", "quiet", "rent"],
+          "tiles": [
+            "The",
+            "train",
+            "is",
+            "always",
+            "crowded",
+            "in",
+            "the",
+            "morning",
+            "quiet",
+            "rent"
+          ],
           "explanationAz": "«The train is always crowded in the morning.»"
         },
         {
           "id": "u18-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_solve", "lex_solution", "lex_rent", "lex_move", "lex_neighbor"],
+          "lexemeIds": [
+            "lex_solve",
+            "lex_solution",
+            "lex_rent",
+            "lex_move",
+            "lex_neighbor"
+          ],
           "promptAz": "Yaşayış və həll sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "həll etmək", "en": "solve", "audioText": "solve", "lexemeId": "lex_solve" },
-            { "id": "p2", "az": "həll yolu", "en": "solution", "audioText": "solution", "lexemeId": "lex_solution" },
-            { "id": "p3", "az": "kirayələmək", "en": "rent", "audioText": "rent", "lexemeId": "lex_rent" },
-            { "id": "p4", "az": "köçmək", "en": "move", "audioText": "move", "lexemeId": "lex_move" },
-            { "id": "p5", "az": "qonşu", "en": "neighbor", "audioText": "neighbor", "lexemeId": "lex_neighbor" }
+            {
+              "id": "p1",
+              "az": "həll etmək",
+              "en": "solve",
+              "audioText": "solve",
+              "lexemeId": "lex_solve"
+            },
+            {
+              "id": "p2",
+              "az": "həll yolu",
+              "en": "solution",
+              "audioText": "solution",
+              "lexemeId": "lex_solution"
+            },
+            {
+              "id": "p3",
+              "az": "kirayələmək",
+              "en": "rent",
+              "audioText": "rent",
+              "lexemeId": "lex_rent"
+            },
+            {
+              "id": "p4",
+              "az": "köçmək",
+              "en": "move",
+              "audioText": "move",
+              "lexemeId": "lex_move"
+            },
+            {
+              "id": "p5",
+              "az": "qonşu",
+              "en": "neighbor",
+              "audioText": "neighbor",
+              "lexemeId": "lex_neighbor"
+            }
           ],
           "explanationAz": "Bölmə 18-in bütün yeni sözlərini tamamladınız!"
         },
@@ -767,11 +1411,21 @@
           "id": "u18-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_can", "lex_solve", "lex_this", "lex_big", "lex_problem", "lex_together"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_can",
+            "lex_solve",
+            "lex_this",
+            "lex_big",
+            "lex_problem",
+            "lex_together"
+          ],
           "prompt": "Biz bu böyük problemi birlikdə həll edə bilərik.",
           "audioText": "We can solve this big problem together.",
           "correctAnswer": "We can solve this big problem together",
-          "acceptedAnswers": ["Together we can solve this big problem"],
+          "acceptedAnswers": [
+            "Together we can solve this big problem"
+          ],
           "explanationAz": "«We can solve this big problem together.»"
         }
       ]
@@ -789,39 +1443,81 @@
         {
           "id": "u18-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_if", "lex_i", "lex_had", "lex_more", "lex_free", "lex_time", "lex_move", "lex_to", "lex_a", "lex_quiet", "lex_street"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_i",
+            "lex_had",
+            "lex_more",
+            "lex_free",
+            "lex_time",
+            "lex_move",
+            "lex_to",
+            "lex_a",
+            "lex_quiet",
+            "lex_street"
+          ],
           "promptAz": "İkinci Şərti tamamlayın: «Daha çox boş vaxtım olsaydı, sakit küçəyə köçərdim.»",
           "translationAz": "Daha çox boş vaxtım olsaydı, sakit küçəyə köçərdim.",
           "sentenceBefore": "If I",
           "sentenceAfter": "more free time, I would move to a quiet street.",
           "audioText": "If I had more free time, I would move to a quiet street.",
-          "options": ["had", "have", "would have"],
+          "options": [
+            "had",
+            "have",
+            "would have"
+          ],
           "correctAnswer": "had",
           "explanationAz": "İkinci Şərt Cümləsinin «If» hissəsində «Past Simple» («had») işlənir!"
         },
         {
           "id": "u18-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_our", "lex_neighbor", "lex_is", "lex_home", "lex_her", "lex_car", "lex_so", "lex_she", "lex_must", "lex_in", "lex_room"],
-          "promptAz": "Ehtimal modalını seçin: «Maşını çöldədir — yəqin ki, o (qadın) otağındadır (otağında olmalıdır).»",
-          "translationAz": "Maşını çöldədir — yəqin ki, o (qadın) otağında olmalıdır.",
-          "sentenceBefore": "Our neighbor is home — her car is outside, so she",
-          "sentenceAfter": "be in her room.",
-          "audioText": "Our neighbor is home — her car is outside, so she must be in her room.",
-          "options": ["must", "can't", "unless"],
+          "lexemeIds": [
+            "lex_her",
+            "lex_car",
+            "lex_is",
+            "lex_our",
+            "lex_neighbor",
+            "lex_must",
+            "lex_home"
+          ],
+          "promptAz": "Ehtimal modalını seçin: «Maşını çöldədir — qonşumuz evdə olmalıdır.»",
+          "translationAz": "Maşını çöldədir — qonşumuz evdə olmalıdır.",
+          "sentenceBefore": "Her car is outside — our neighbor",
+          "sentenceAfter": "be home.",
+          "audioText": "Her car is outside — our neighbor must be home.",
+          "options": [
+            "must",
+            "can't",
+            "unless"
+          ],
           "correctAnswer": "must",
           "explanationAz": "Güclü sübuta əsaslanan təsdiq ehtimalı («...-mış olar / olmalıdır») üçün «must be» işlənir!"
         },
         {
           "id": "u18-l5-e03",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_situation", "lex_will", "lex_worse", "lex_unless", "lex_we", "lex_solve", "lex_this", "lex_problem"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_situation",
+            "lex_will",
+            "lex_worse",
+            "lex_unless",
+            "lex_we",
+            "lex_solve",
+            "lex_this",
+            "lex_problem"
+          ],
           "promptAz": "«unless / if» seçimi: «Bu problemi həll etməsək, vəziyyət pisləşəcək.»",
           "translationAz": "Bu problemi həll etməsək, vəziyyət pisləşəcək.",
           "sentenceBefore": "The situation will get worse",
           "sentenceAfter": "we solve this problem.",
           "audioText": "The situation will get worse unless we solve this problem.",
-          "options": ["unless", "if", "perhaps"],
+          "options": [
+            "unless",
+            "if",
+            "perhaps"
+          ],
           "correctAnswer": "unless",
           "explanationAz": "«unless we solve» = «if we don't solve» («əgər həll etməsək»)."
         },
@@ -829,69 +1525,209 @@
           "id": "u18-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_wish", "lex_could", "lex_afford", "lex_a", "lex_big", "lex_house"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_wish",
+            "lex_could",
+            "lex_afford",
+            "lex_a",
+            "lex_big",
+            "lex_house"
+          ],
           "prompt": "Kaş ki böyük bir evə imkanım çataydı.",
           "audioText": "I wish I could afford a big house.",
           "correctSentence": "I wish I could afford a big house",
-          "tiles": ["I", "wish", "I", "could", "afford", "a", "big", "house", "can", "rent"],
+          "tiles": [
+            "I",
+            "wish",
+            "I",
+            "could",
+            "afford",
+            "a",
+            "big",
+            "house",
+            "can",
+            "rent"
+          ],
           "explanationAz": "«wish»dən sonra «can» əvəzinə «could» işlənir: «I wish I could afford...»"
         },
         {
           "id": "u18-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_cant", "lex_at", "lex_home", "lex_because", "lex_his", "lex_car", "lex_isnt", "lex_here"],
-          "prompt": "O evdə ola bilməz, çünki maşını burada deyil.",
+          "lexemeIds": [
+            "lex_he",
+            "lex_cant",
+            "lex_at",
+            "lex_home",
+            "lex_because",
+            "lex_his",
+            "lex_car",
+            "lex_isnt",
+            "lex_here"
+          ],
+          "prompt": "O, evdə ola bilməz, çünki maşını burada deyil.",
           "contextHintAz": "Kamran haqqında (kişi)",
           "audioText": "He can't be at home because his car isn't here.",
           "correctSentence": "He can't be at home because his car isn't here",
-          "tiles": ["He", "can't", "be", "at", "home", "because", "his", "car", "isn't", "here", "must", "might"],
-          "explanationAz": "«ola bilməz ki...» məntiqi inkarı «can't be» ilə verilir («mustn't be» deyil!)."
+          "tiles": [
+            "He",
+            "can't",
+            "be",
+            "at",
+            "home",
+            "because",
+            "his",
+            "car",
+            "isn't",
+            "here",
+            "must",
+            "might"
+          ],
+          "explanationAz": "«ola bilməz ki...» məntiqi inkarı «can't be» ilə verilir («mustn't be» deyil!).",
+          "acceptedAnswers": [
+            "Because his car isn't here he can't be at home"
+          ]
         },
         {
           "id": "u18-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_i", "lex_prefer", "lex_a", "lex_quiet", "lex_cafe", "lex_instead", "lex_crowded"],
-          "prompt": "I prefer a quiet cafe instead of a crowded cafe.",
-          "audioText": "I prefer a quiet cafe instead of a crowded cafe.",
-          "correctSentence": "İzdihamlı kafe əvəzinə sakit kafeyə üstünlük verirəm",
-          "tiles": ["İzdihamlı", "kafe", "əvəzinə", "sakit", "kafeyə", "üstünlük", "verirəm", "şanslı", "kirayə"],
-          "explanationAz": "«I prefer a quiet cafe instead of a crowded cafe.» — «İzdihamlı kafe əvəzinə sakit kafeyə üstünlük verirəm.»"
+          "lexemeIds": [
+            "lex_i",
+            "lex_a",
+            "lex_quiet",
+            "lex_cafe",
+            "lex_instead",
+            "lex_crowded"
+          ],
+          "prompt": "I chose a quiet cafe instead of a crowded one.",
+          "audioText": "I chose a quiet cafe instead of a crowded one.",
+          "correctSentence": "İzdihamlı kafe əvəzinə sakit bir kafe seçdim",
+          "tiles": [
+            "İzdihamlı",
+            "kafe",
+            "əvəzinə",
+            "sakit",
+            "bir",
+            "kafe",
+            "seçdim",
+            "şanslı",
+            "kirayə"
+          ],
+          "explanationAz": "«I chose a quiet cafe instead of a crowded one.» — «İzdihamlı kafe əvəzinə sakit bir kafe seçdim.»"
         },
         {
           "id": "u18-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_perhaps", "lex_he", "lex_might", "lex_find", "lex_a", "lex_better", "lex_solution", "lex_tomorrow"],
+          "lexemeIds": [
+            "lex_perhaps",
+            "lex_he",
+            "lex_might",
+            "lex_find",
+            "lex_a",
+            "lex_better",
+            "lex_solution",
+            "lex_tomorrow"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Perhaps he might find a better solution tomorrow.",
           "meaningAz": "Bəlkə də o (kişi) sabah daha yaxşı həll yolu tapar.",
           "correctSentence": "Perhaps he might find a better solution tomorrow",
-          "tiles": ["Perhaps", "he", "might", "find", "a", "better", "solution", "tomorrow", "certain", "impossible"],
+          "tiles": [
+            "Perhaps",
+            "he",
+            "might",
+            "find",
+            "a",
+            "better",
+            "solution",
+            "tomorrow",
+            "certain",
+            "impossible"
+          ],
           "explanationAz": "«Perhaps he might find a better solution tomorrow.»"
         },
         {
           "id": "u18-l5-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_if", "lex_i", "lex_had", "lex_the", "lex_chance", "lex_take", "lex_this", "lex_opportunity"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_i",
+            "lex_had",
+            "lex_the",
+            "lex_chance",
+            "lex_take",
+            "lex_this",
+            "lex_opportunity"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "If I had the chance, I would take this opportunity.",
           "meaningAz": "Şansım olsaydı, bu fürsəti dəyərləndirərdim.",
           "correctSentence": "If I had the chance I would take this opportunity",
-          "tiles": ["If", "I", "had", "the", "chance", "I", "would", "take", "this", "opportunity", "risk", "will"],
+          "tiles": [
+            "If",
+            "I",
+            "had",
+            "the",
+            "chance",
+            "I",
+            "would",
+            "take",
+            "this",
+            "opportunity",
+            "risk",
+            "will"
+          ],
           "explanationAz": "«If I had the chance, I would take this opportunity.» — İkinci Şərt Cümləsi!"
         },
         {
           "id": "u18-l5-e09",
           "type": "match_pairs",
-          "lexemeIds": ["lex_unless", "lex_wish", "lex_might", "lex_afford", "lex_quiet"],
+          "lexemeIds": [
+            "lex_unless",
+            "lex_wish",
+            "lex_might",
+            "lex_afford",
+            "lex_quiet"
+          ],
           "promptAz": "Bölmə 18-in əsas sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "əgər ...-masa", "en": "unless", "audioText": "unless", "lexemeId": "lex_unless" },
-            { "id": "p2", "az": "kaş ki / arzulamaq", "en": "wish", "audioText": "wish", "lexemeId": "lex_wish" },
-            { "id": "p3", "az": "ola bilər ki", "en": "might", "audioText": "might", "lexemeId": "lex_might" },
-            { "id": "p4", "az": "maddi imkanı çatmaq", "en": "afford", "audioText": "afford", "lexemeId": "lex_afford" },
-            { "id": "p5", "az": "sakit / səssiz", "en": "quiet", "audioText": "quiet", "lexemeId": "lex_quiet" }
+            {
+              "id": "p1",
+              "az": "əgər ...-masa",
+              "en": "unless",
+              "audioText": "unless",
+              "lexemeId": "lex_unless"
+            },
+            {
+              "id": "p2",
+              "az": "kaş ki / arzulamaq",
+              "en": "wish",
+              "audioText": "wish",
+              "lexemeId": "lex_wish"
+            },
+            {
+              "id": "p3",
+              "az": "ola bilər ki",
+              "en": "might",
+              "audioText": "might",
+              "lexemeId": "lex_might"
+            },
+            {
+              "id": "p4",
+              "az": "maddi imkanı çatmaq",
+              "en": "afford",
+              "audioText": "afford",
+              "lexemeId": "lex_afford"
+            },
+            {
+              "id": "p5",
+              "az": "sakit / səssiz",
+              "en": "quiet",
+              "audioText": "quiet",
+              "lexemeId": "lex_quiet"
+            }
           ],
           "explanationAz": "Bölmə 18 lüğətini əla təkrarladınız!"
         },
@@ -899,13 +1735,27 @@
           "id": "u18-l5-e10",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_i", "lex_suppose", "lex_this", "lex_choice", "lex_is", "lex_not", "lex_impossible"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_suppose",
+            "lex_this",
+            "lex_choice",
+            "lex_is",
+            "lex_not",
+            "lex_impossible"
+          ],
           "prompt": "I suppose this choice is not impossible.",
           "audioText": "I suppose this choice is not impossible.",
           "correctAnswer": "Güman edirəm ki bu seçim imkansız deyil",
           "acceptedAnswers": [
             "Mən güman edirəm ki bu seçim imkansız deyil",
-            "Güman edirəm bu seçim qeyri-mümkün deyil"
+            "Güman edirəm bu seçim qeyri-mümkün deyil",
+            "Güman edirəm bu seçim imkansız deyil",
+            "Mən güman edirəm bu seçim imkansız deyil",
+            "Güman edirəm ki bu seçim qeyri-mümkün deyil",
+            "Mən güman edirəm ki bu seçim qeyri-mümkün deyil",
+            "Fərz edirəm ki bu seçim imkansız deyil",
+            "Fərz edirəm bu seçim imkansız deyil"
           ],
           "explanationAz": "«I suppose this choice is not impossible.» — «Güman edirəm ki, bu seçim imkansız deyil.»"
         },
@@ -913,21 +1763,46 @@
           "id": "u18-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_if", "lex_i", "lex_were", "lex_you", "lex_take", "lex_this", "lex_risk"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_i",
+            "lex_were",
+            "lex_you",
+            "lex_take",
+            "lex_this",
+            "lex_risk"
+          ],
           "prompt": "Sənin yerində olsaydım, bu riski etməzdim.",
           "audioText": "If I were you, I wouldn't take this risk.",
           "correctAnswer": "If I were you I wouldn't take this risk",
-          "explanationAz": "«If I were you, I wouldn't take this risk.» — İkinci Şərt Cümləsi ilə məsləhət!"
+          "explanationAz": "«If I were you, I wouldn't take this risk.» — İkinci Şərt Cümləsi ilə məsləhət!",
+          "acceptedAnswers": [
+            "If I was you I wouldn't take this risk",
+            "I wouldn't take this risk if I were you",
+            "I wouldn't take this risk if I was you"
+          ]
         },
         {
           "id": "u18-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_wish", "lex_had", "lex_my", "lex_own", "lex_house"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_wish",
+            "lex_had",
+            "lex_my",
+            "lex_own",
+            "lex_house"
+          ],
           "prompt": "Kaş ki öz şəxsi evim olaydı.",
           "audioText": "I wish I had my own house.",
           "correctAnswer": "I wish I had my own house",
-          "acceptedAnswers": ["I wish I owned my own house"],
+          "acceptedAnswers": [
+            "I wish I owned my own house",
+            "I wish that I had my own house",
+            "I wish that I owned my own house",
+            "I wish I had my own home"
+          ],
           "explanationAz": "Təbriklər! Bölmə 18-i — İkinci Şərt, «wish» və indiki ehtimal modalları bölməsini uğurla başa vurdunuz!"
         }
       ]

@@ -85,7 +85,9 @@
         {
           "id": "u24-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_such"],
+          "lexemeIds": [
+            "lex_such"
+          ],
           "wordEn": "such",
           "audioText": "such a useful device",
           "icon": "sparkles",
@@ -103,11 +105,14 @@
         {
           "id": "u24-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_technology", "lex_device"],
+          "lexemeIds": [
+            "lex_technology",
+            "lex_device"
+          ],
           "wordEn": "technology / device",
           "audioText": "technology, device",
           "icon": "laptop",
-          "phoneticHintAz": "«tek-NA-lı-ci» (texnologiya — «ch» = «k») | «di-VAYS» (cihaz / qurğu)",
+          "phoneticHintAz": "«tek-NA-lı-ci» («ch» = «k») | «di-VAYS»",
           "promptAz": "«technology» və «device» sözlərinin mənası nədir?",
           "options": [
             "texnologiya və cihaz (qurğu)",
@@ -121,11 +126,14 @@
         {
           "id": "u24-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_quality", "lex_value"],
+          "lexemeIds": [
+            "lex_quality",
+            "lex_value"
+          ],
           "wordEn": "quality / value",
           "audioText": "quality, value",
           "icon": "award",
-          "phoneticHintAz": "«KWA-lı-ti» (keyfiyyət — «qu» = «kw») | «VƏL-yu:» (dəyər — bizim «ə» səsi ilə)",
+          "phoneticHintAz": "«KWA-lı-ti» («qu» = «kw») | «VƏL-yu:» (bizim «ə» səsi ilə)",
           "promptAz": "«quality» və «value» sözləri nə deməkdir?",
           "options": [
             "keyfiyyət və dəyər (qiymət)",
@@ -139,7 +147,9 @@
         {
           "id": "u24-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_necessary"],
+          "lexemeIds": [
+            "lex_necessary"
+          ],
           "wordEn": "necessary",
           "audioText": "necessary",
           "icon": "check",
@@ -157,7 +167,9 @@
         {
           "id": "u24-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_especially"],
+          "lexemeIds": [
+            "lex_especially"
+          ],
           "wordEn": "especially",
           "audioText": "especially",
           "icon": "sparkles",
@@ -175,26 +187,53 @@
         {
           "id": "u24-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_this", "lex_is", "lex_such", "lex_a", "lex_device", "lex_that", "lex_want", "lex_it"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_is",
+            "lex_such",
+            "lex_a",
+            "lex_device",
+            "lex_that",
+            "lex_want",
+            "lex_it"
+          ],
           "promptAz": "Düzgün sözü seçin: «Bu, elə faydalı bir cihazdır ki, hamı onu istəyir.»",
           "translationAz": "Bu, elə faydalı bir cihazdır ki, hamı onu istəyir.",
           "sentenceBefore": "This is",
           "sentenceAfter": "a useful device that everyone wants it.",
           "audioText": "This is such a useful device that everyone wants it.",
-          "options": ["such", "so", "too"],
+          "options": [
+            "such",
+            "so",
+            "too"
+          ],
           "correctAnswer": "such",
           "explanationAz": "«a useful device» isim birləşməsi olduğu üçün «so» yox, «such» seçilir!"
         },
         {
           "id": "u24-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_is", "lex_this", "lex_new", "lex_device", "lex_good", "lex_enough", "lex_work", "lex_fast"],
+          "lexemeIds": [
+            "lex_is",
+            "lex_this",
+            "lex_new",
+            "lex_device",
+            "lex_good",
+            "lex_enough",
+            "lex_work",
+            "lex_fast",
+            "lex_to"
+          ],
           "promptAz": "«enough» söz sırasını seçin: «Bu yeni cihaz sürətli işləmək üçün kifayət qədər yaxşıdırmı?»",
           "translationAz": "Bu yeni cihaz sürətli işləmək üçün kifayət qədər yaxşıdırmı?",
           "sentenceBefore": "Is this new device",
           "sentenceAfter": "to work fast?",
           "audioText": "Is this new device good enough to work fast?",
-          "options": ["good enough", "enough good", "too good"],
+          "options": [
+            "good enough",
+            "enough good",
+            "too good"
+          ],
           "correctAnswer": "good enough",
           "explanationAz": "«enough» həmişə sifətdən SONRA gəlir: «good enough» («enough good» səhvdir!)."
         },
@@ -202,46 +241,137 @@
           "id": "u24-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_device", "lex_is", "lex_too", "lex_expensive", "lex_to", "lex_buy"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_device",
+            "lex_is",
+            "lex_too",
+            "lex_expensive",
+            "lex_to",
+            "lex_buy"
+          ],
           "prompt": "Bu cihaz almaq üçün həddindən artıq bahalıdır.",
           "audioText": "This device is too expensive to buy.",
           "correctSentence": "This device is too expensive to buy",
-          "tiles": ["This", "device", "is", "too", "expensive", "to", "buy", "enough", "such"],
+          "tiles": [
+            "This",
+            "device",
+            "is",
+            "too",
+            "expensive",
+            "to",
+            "buy",
+            "enough",
+            "such"
+          ],
           "explanationAz": "«too + sifət + to + fel»: «too expensive to buy» (almaq üçün həddindən artıq baha)."
         },
         {
           "id": "u24-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_quality", "lex_and", "lex_value", "lex_are", "lex_necessary", "lex_especially", "lex_for", "lex_student"],
+          "lexemeIds": [
+            "lex_quality",
+            "lex_and",
+            "lex_value",
+            "lex_are",
+            "lex_necessary",
+            "lex_especially",
+            "lex_for",
+            "lex_student"
+          ],
           "prompt": "Keyfiyyət və dəyər, xüsusilə tələbələr üçün vacibdir.",
           "audioText": "Quality and value are necessary, especially for students.",
           "correctSentence": "Quality and value are necessary especially for students",
-          "tiles": ["Quality", "and", "value", "are", "necessary", "especially", "for", "students", "technology", "is"],
+          "tiles": [
+            "Quality",
+            "and",
+            "value",
+            "are",
+            "necessary",
+            "especially",
+            "for",
+            "students",
+            "technology",
+            "is"
+          ],
           "explanationAz": "«Quality and value» cəm olduğu üçün «are necessary» işlənir."
         },
         {
           "id": "u24-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_modern", "lex_technology", "lex_has", "lex_such", "lex_value", "lex_today"],
+          "lexemeIds": [
+            "lex_modern",
+            "lex_technology",
+            "lex_has",
+            "lex_such",
+            "lex_value",
+            "lex_today"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Modern technology has such high value today.",
           "meaningAz": "Müasir texnologiyanın bu gün elə yüksək dəyəri var.",
           "correctSentence": "Modern technology has such high value today",
-          "tiles": ["Modern", "technology", "has", "such", "high", "value", "today", "so", "quality"],
+          "tiles": [
+            "Modern",
+            "technology",
+            "has",
+            "such",
+            "high",
+            "value",
+            "today",
+            "so",
+            "quality"
+          ],
           "explanationAz": "«value» sayılmayan isim kimi işləndiyi üçün «such high value» ifadəsində «a» artiklı yoxdur!"
         },
         {
           "id": "u24-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_such", "lex_technology", "lex_device", "lex_quality", "lex_especially"],
+          "lexemeIds": [
+            "lex_such",
+            "lex_technology",
+            "lex_device",
+            "lex_quality",
+            "lex_especially"
+          ],
           "promptAz": "Yeni sözləri mənaları ilə uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "belə / elə (+ isim)", "en": "such", "audioText": "such", "lexemeId": "lex_such" },
-            { "id": "p2", "az": "texnologiya", "en": "technology", "audioText": "technology", "lexemeId": "lex_technology" },
-            { "id": "p3", "az": "cihaz / qurğu", "en": "device", "audioText": "device", "lexemeId": "lex_device" },
-            { "id": "p4", "az": "keyfiyyət", "en": "quality", "audioText": "quality", "lexemeId": "lex_quality" },
-            { "id": "p5", "az": "xüsusilə", "en": "especially", "audioText": "especially", "lexemeId": "lex_especially" }
+            {
+              "id": "p1",
+              "az": "belə / elə (+ isim)",
+              "en": "such",
+              "audioText": "such",
+              "lexemeId": "lex_such"
+            },
+            {
+              "id": "p2",
+              "az": "texnologiya",
+              "en": "technology",
+              "audioText": "technology",
+              "lexemeId": "lex_technology"
+            },
+            {
+              "id": "p3",
+              "az": "cihaz / qurğu",
+              "en": "device",
+              "audioText": "device",
+              "lexemeId": "lex_device"
+            },
+            {
+              "id": "p4",
+              "az": "keyfiyyət",
+              "en": "quality",
+              "audioText": "quality",
+              "lexemeId": "lex_quality"
+            },
+            {
+              "id": "p5",
+              "az": "xüsusilə",
+              "en": "especially",
+              "audioText": "especially",
+              "lexemeId": "lex_especially"
+            }
           ],
           "explanationAz": "Əla! «so / such» və «too / enough» lüğətini tam mənimsədiniz."
         },
@@ -249,13 +379,26 @@
           "id": "u24-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_new", "lex_device", "lex_is", "lex_so", "lex_good", "lex_that", "lex_like", "lex_it"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_new",
+            "lex_device",
+            "lex_is",
+            "lex_so",
+            "lex_good",
+            "lex_that",
+            "lex_like",
+            "lex_it"
+          ],
           "prompt": "Bu yeni cihaz o qədər yaxşıdır ki, hamı onu bəyənir.",
           "contextHintAz": "Cihaz haqqında (əşya)",
           "audioText": "This new device is so good that everyone likes it.",
           "correctAnswer": "This new device is so good that everyone likes it",
           "acceptedAnswers": [
-            "This new device is so good that people like it"
+            "This new device is so good that people like it",
+            "This new device is so good that everybody likes it",
+            "This new device is so good everyone likes it",
+            "This new device is so good everybody likes it"
           ],
           "explanationAz": "Yalnız sifət («good») gəldiyi üçün «so good that...» işlənir!"
         }
@@ -274,7 +417,10 @@
         {
           "id": "u24-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_despite", "lex_in_spite_of"],
+          "lexemeIds": [
+            "lex_despite",
+            "lex_in_spite_of"
+          ],
           "wordEn": "despite / in spite of",
           "audioText": "despite, in spite of",
           "icon": "link",
@@ -292,11 +438,13 @@
         {
           "id": "u24-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_on_the_other_hand"],
+          "lexemeIds": [
+            "lex_on_the_other_hand"
+          ],
           "wordEn": "on the other hand",
           "audioText": "on the other hand",
           "icon": "scale",
-          "phoneticHintAz": "«on thi A-thır hənd» — əks və ya fərqli baxış bucağını açır",
+          "phoneticHintAz": "«an thi A-thır hənd» — «th» səsləri dilin ucu dişlərin arasında cingiltili deyilir",
           "promptAz": "«on the other hand» ifadəsi nə deməkdir?",
           "options": [
             "digər tərəfdən",
@@ -310,11 +458,14 @@
         {
           "id": "u24-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_advantage", "lex_disadvantage"],
+          "lexemeIds": [
+            "lex_advantage",
+            "lex_disadvantage"
+          ],
           "wordEn": "advantage / disadvantage",
           "audioText": "advantage, disadvantage",
           "icon": "thumbs_up",
-          "phoneticHintAz": "«ıd-VƏN-tic» (üstünlük) | «dis-ıd-VƏN-tic» (çatışmazlıq / mənfi cəhət)",
+          "phoneticHintAz": "«ıd-VƏN-tic» | «dis-ıd-VƏN-tic»",
           "promptAz": "«advantage» və «disadvantage» cütlüyü nə bildirir?",
           "options": [
             "üstünlük və mənfi cəhət (çatışmazlıq)",
@@ -328,7 +479,9 @@
         {
           "id": "u24-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_compare"],
+          "lexemeIds": [
+            "lex_compare"
+          ],
           "wordEn": "compare",
           "audioText": "compare",
           "icon": "scale",
@@ -346,11 +499,14 @@
         {
           "id": "u24-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_culture", "lex_tradition"],
+          "lexemeIds": [
+            "lex_culture",
+            "lex_tradition"
+          ],
           "wordEn": "culture / tradition",
           "audioText": "culture, tradition",
           "icon": "globe",
-          "phoneticHintAz": "«KAL-çır» (mədəniyyət — «-ture» = «çır») | «trı-Dİ-şın» (ənənə — «-tion» = «şın»)",
+          "phoneticHintAz": "«KAL-çır» («-ture» = «çır») | «trı-Dİ-şın» («-tion» = «şın»)",
           "promptAz": "«culture» və «tradition» sözlərinin mənası nədir?",
           "options": [
             "mədəniyyət və ənənə",
@@ -364,26 +520,50 @@
         {
           "id": "u24-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_despite", "lex_the", "lex_rain", "lex_we", "lex_visited", "lex_museum"],
+          "lexemeIds": [
+            "lex_despite",
+            "lex_the",
+            "lex_rain",
+            "lex_we",
+            "lex_visited",
+            "lex_museum"
+          ],
           "promptAz": "Ardınca isim («the rain») gəldiyi üçün düzgün sözü seçin:",
           "translationAz": "Yağışa baxmayaraq, muzeyə baş çəkdik.",
           "sentenceBefore": "",
           "sentenceAfter": "the rain, we visited the museum.",
           "audioText": "Despite the rain, we visited the museum.",
-          "options": ["Despite", "Although", "Because"],
+          "options": [
+            "Despite",
+            "Although",
+            "Because"
+          ],
           "correctAnswer": "Despite",
           "explanationAz": "«the rain» isimdir, tam cümlə deyil — ona görə «Although» yox, «Despite» işlənir!"
         },
         {
           "id": "u24-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_although", "lex_it", "lex_was", "lex_expensive", "lex_the", "lex_phone", "lex_had", "lex_quality"],
+          "lexemeIds": [
+            "lex_although",
+            "lex_it",
+            "lex_was",
+            "lex_expensive",
+            "lex_the",
+            "lex_phone",
+            "lex_had",
+            "lex_quality"
+          ],
           "promptAz": "Ardınca tam cümlə («it was expensive») gəldiyi üçün düzgün bağlayıcını seçin:",
           "translationAz": "Baha olmasına baxmayaraq, telefonun keyfiyyəti əla idi.",
           "sentenceBefore": "",
           "sentenceAfter": "it was expensive, the phone had great quality.",
           "audioText": "Although it was expensive, the phone had great quality.",
-          "options": ["Although", "Despite", "In spite of"],
+          "options": [
+            "Although",
+            "Despite",
+            "In spite of"
+          ],
           "correctAnswer": "Although",
           "explanationAz": "«it was expensive» mübtəda + xəbərli tam cümlə olduğu üçün yalnız «Although» uyğundur!"
         },
@@ -391,46 +571,150 @@
           "id": "u24-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_in_spite_of", "lex_the", "lex_delay", "lex_they", "lex_arrive", "lex_on", "lex_time"],
+          "lexemeIds": [
+            "lex_in_spite_of",
+            "lex_the",
+            "lex_delay",
+            "lex_they",
+            "lex_arrive",
+            "lex_on",
+            "lex_time"
+          ],
           "prompt": "Gecikməyə baxmayaraq, onlar vaxtında gəldilər.",
           "audioText": "In spite of the delay, they arrived on time.",
           "correctSentence": "In spite of the delay they arrived on time",
-          "tiles": ["In", "spite", "of", "the", "delay", "they", "arrived", "on", "time", "Although", "despite"],
-          "explanationAz": "«In spite of + isim» («the delay»): «In spite of the delay, they arrived on time.»"
+          "tiles": [
+            "In",
+            "spite",
+            "of",
+            "the",
+            "delay",
+            "they",
+            "arrived",
+            "on",
+            "time",
+            "Although",
+            "Because"
+          ],
+          "explanationAz": "«In spite of + isim» («the delay»): «In spite of the delay, they arrived on time.»",
+          "acceptedAnswers": [
+            "They arrived on time in spite of the delay"
+          ]
         },
         {
           "id": "u24-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_can", "lex_compare", "lex_two", "lex_culture", "lex_and", "lex_their", "lex_tradition"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_can",
+            "lex_compare",
+            "lex_two",
+            "lex_culture",
+            "lex_and",
+            "lex_their",
+            "lex_tradition"
+          ],
           "prompt": "Biz iki mədəniyyəti və onların ənənələrini müqayisə edə bilərik.",
           "audioText": "We can compare two cultures and their traditions.",
           "correctSentence": "We can compare two cultures and their traditions",
-          "tiles": ["We", "can", "compare", "two", "cultures", "and", "their", "traditions", "advantages", "despite"],
+          "tiles": [
+            "We",
+            "can",
+            "compare",
+            "two",
+            "cultures",
+            "and",
+            "their",
+            "traditions",
+            "advantages",
+            "despite"
+          ],
           "explanationAz": "«We can compare two cultures and their traditions.» — «two»dən sonra cəm isimlər («cultures», «traditions») gəlir."
         },
         {
           "id": "u24-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_it", "lex_has", "lex_one", "lex_advantage", "lex_on_the_other_hand", "lex_i", "lex_see", "lex_a", "lex_disadvantage"],
+          "lexemeIds": [
+            "lex_it",
+            "lex_has",
+            "lex_one",
+            "lex_advantage",
+            "lex_on_the_other_hand",
+            "lex_i",
+            "lex_see",
+            "lex_a",
+            "lex_disadvantage"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "It has one advantage. On the other hand, I see a disadvantage.",
           "meaningAz": "Onun bir üstünlüyü var. Digər tərəfdən, mən bir mənfi cəhət görürəm.",
           "correctSentence": "It has one advantage On the other hand I see a disadvantage",
-          "tiles": ["It", "has", "one", "advantage", "On", "the", "other", "hand", "I", "see", "a", "disadvantage", "despite", "culture"],
+          "tiles": [
+            "It",
+            "has",
+            "one",
+            "advantage",
+            "On",
+            "the",
+            "other",
+            "hand",
+            "I",
+            "see",
+            "a",
+            "disadvantage",
+            "despite",
+            "culture"
+          ],
           "explanationAz": "«On the other hand» əks tərəfi göstərərək «advantage» və «disadvantage» fikirlərini qarşılaşdırır."
         },
         {
           "id": "u24-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_despite", "lex_in_spite_of", "lex_advantage", "lex_disadvantage", "lex_tradition"],
+          "lexemeIds": [
+            "lex_despite",
+            "lex_in_spite_of",
+            "lex_advantage",
+            "lex_disadvantage",
+            "lex_tradition"
+          ],
           "promptAz": "Ziddiyyət və mədəniyyət sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "baxmayaraq (1 söz)", "en": "despite", "audioText": "despite", "lexemeId": "lex_despite" },
-            { "id": "p2", "az": "baxmayaraq (3 söz)", "en": "in spite of", "audioText": "in spite of", "lexemeId": "lex_in_spite_of" },
-            { "id": "p3", "az": "üstünlük", "en": "advantage", "audioText": "advantage", "lexemeId": "lex_advantage" },
-            { "id": "p4", "az": "mənfi cəhət", "en": "disadvantage", "audioText": "disadvantage", "lexemeId": "lex_disadvantage" },
-            { "id": "p5", "az": "ənənə", "en": "tradition", "audioText": "tradition", "lexemeId": "lex_tradition" }
+            {
+              "id": "p1",
+              "az": "baxmayaraq (1 söz)",
+              "en": "despite",
+              "audioText": "despite",
+              "lexemeId": "lex_despite"
+            },
+            {
+              "id": "p2",
+              "az": "baxmayaraq (3 söz)",
+              "en": "in spite of",
+              "audioText": "in spite of",
+              "lexemeId": "lex_in_spite_of"
+            },
+            {
+              "id": "p3",
+              "az": "üstünlük",
+              "en": "advantage",
+              "audioText": "advantage",
+              "lexemeId": "lex_advantage"
+            },
+            {
+              "id": "p4",
+              "az": "mənfi cəhət",
+              "en": "disadvantage",
+              "audioText": "disadvantage",
+              "lexemeId": "lex_disadvantage"
+            },
+            {
+              "id": "p5",
+              "az": "ənənə",
+              "en": "tradition",
+              "audioText": "tradition",
+              "lexemeId": "lex_tradition"
+            }
           ],
           "explanationAz": "Super! Güzəşt bağlayıcıları və qarşılaşdırma lüğətini tam öyrəndiniz."
         },
@@ -438,12 +722,22 @@
           "id": "u24-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_despite", "lex_the", "lex_rain", "lex_we", "lex_visited", "lex_culture", "lex_museum"],
+          "lexemeIds": [
+            "lex_despite",
+            "lex_the",
+            "lex_rain",
+            "lex_we",
+            "lex_visited",
+            "lex_culture",
+            "lex_museum"
+          ],
           "prompt": "Yağışa baxmayaraq, biz mədəniyyət muzeyinə baş çəkdik.",
           "audioText": "Despite the rain, we visited the culture museum.",
           "correctAnswer": "Despite the rain, we visited the culture museum",
           "acceptedAnswers": [
-            "In spite of the rain, we visited the culture museum"
+            "In spite of the rain, we visited the culture museum",
+            "We visited the culture museum despite the rain",
+            "We visited the culture museum in spite of the rain"
           ],
           "explanationAz": "Həm «Despite the rain,...», həm də «In spite of the rain,...» doğrudur — «despite of» YOX!"
         }
@@ -462,11 +756,14 @@
         {
           "id": "u24-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_therefore", "lex_in_addition"],
+          "lexemeIds": [
+            "lex_therefore",
+            "lex_in_addition"
+          ],
           "wordEn": "therefore / in addition",
           "audioText": "therefore, in addition",
           "icon": "arrow",
-          "phoneticHintAz": "«THER-fo:r» (ona görə də) | «in ı-Dİ-şın» (əlavə olaraq / bundan başqa)",
+          "phoneticHintAz": "«THER-fo:r» | «in ı-Dİ-şın»",
           "promptAz": "«therefore» və «in addition» bağlayıcıları nə bildirir?",
           "options": [
             "ona görə də (nəticə) və bundan başqa (əlavə)",
@@ -480,11 +777,14 @@
         {
           "id": "u24-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_cause", "lex_effect"],
+          "lexemeIds": [
+            "lex_cause",
+            "lex_effect"
+          ],
           "wordEn": "cause / effect",
           "audioText": "cause, effect",
           "icon": "zap",
-          "phoneticHintAz": "«ko:z» (səbəb) | «i-FEKT» (təsir / effekt)",
+          "phoneticHintAz": "«ko:z» | «i-FEKT»",
           "promptAz": "«cause» və «effect» cütlüyü nə deməkdir?",
           "options": [
             "səbəb və təsir (effekt)",
@@ -498,20 +798,29 @@
         {
           "id": "u24-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_result"],
+          "lexemeIds": [
+            "lex_result"
+          ],
           "wordEn": "result",
           "audioText": "result",
           "icon": "target",
           "phoneticHintAz": "«ri-ZALT» — «u» qısa «a» kimi, vurğu ikinci hecadadır",
           "promptAz": "«result» sözünün mənası nədir?",
-          "options": ["nəticə", "səbəb", "cihaz", "fayda"],
+          "options": [
+            "nəticə",
+            "səbəb",
+            "cihaz",
+            "fayda"
+          ],
           "correctAnswer": "nəticə",
           "explanationAz": "«result» — nəticə («as a result» = nəticədə)."
         },
         {
           "id": "u24-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_influence"],
+          "lexemeIds": [
+            "lex_influence"
+          ],
           "wordEn": "influence",
           "audioText": "influence",
           "icon": "waves",
@@ -529,11 +838,14 @@
         {
           "id": "u24-l3-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_education", "lex_knowledge"],
+          "lexemeIds": [
+            "lex_education",
+            "lex_knowledge"
+          ],
           "wordEn": "education / knowledge",
           "audioText": "education, knowledge",
           "icon": "graduation",
-          "phoneticHintAz": "«e-cu-KEY-şın» (təhsil) | «NA-lic» (bilik — başdakı «k» oxunmur!)",
+          "phoneticHintAz": "«e-cu-KEY-şın» | «NA-lic» (başdakı «k» oxunmur!)",
           "promptAz": "«education» və «knowledge» nə deməkdir?",
           "options": [
             "təhsil və bilik",
@@ -547,26 +859,52 @@
         {
           "id": "u24-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_education", "lex_knowledge", "lex_therefore", "lex_it", "lex_our", "lex_country"],
-          "promptAz": "Məntiqi nəticə bağlayıcısını seçin: «Təhsil bilik yaradır; ona görə də ölkəmizə kömək edir.»",
+          "lexemeIds": [
+            "lex_education",
+            "lex_knowledge",
+            "lex_therefore",
+            "lex_it",
+            "lex_our",
+            "lex_country",
+            "lex_help"
+          ],
+          "promptAz": "Məntiqi nəticə bağlayıcısını seçin: «Təhsil bilik verir; ona görə də ölkəmizə kömək edir.»",
           "translationAz": "Təhsil bilik verir; ona görə də ölkəmizə kömək edir.",
           "sentenceBefore": "Education brings knowledge;",
           "sentenceAfter": ", it helps our country.",
           "audioText": "Education brings knowledge; therefore, it helps our country.",
-          "options": ["therefore", "although", "despite"],
+          "options": [
+            "therefore",
+            "although",
+            "despite"
+          ],
           "correctAnswer": "therefore",
           "explanationAz": "İkinci cümlə birinci fikrin məntiqi nəticəsi olduğu üçün «therefore» (ona görə də) işlənir!"
         },
         {
           "id": "u24-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_read", "lex_give", "lex_knowledge", "lex_in_addition", "lex_it", "lex_good"],
-          "promptAz": "Əlavə arqument bağlayıcısını seçin: «Oxumaq bilik verir. Bundan başqa, bu, yaxşı istirahətdir.»",
-          "translationAz": "Oxumaq bilik verir. Bundan başqa, bu, zehin üçün yaxşıdır.",
+          "lexemeIds": [
+            "lex_read",
+            "lex_give",
+            "lex_knowledge",
+            "lex_in_addition",
+            "lex_it",
+            "lex_good",
+            "lex_is",
+            "lex_for",
+            "lex_our"
+          ],
+          "promptAz": "Əlavə arqument bağlayıcısını seçin: «Oxumaq bilik verir. Bundan başqa, o, zehnimiz üçün yaxşıdır.»",
+          "translationAz": "Oxumaq bilik verir. Bundan başqa, o, zehnimiz üçün yaxşıdır.",
           "sentenceBefore": "Reading gives knowledge.",
           "sentenceAfter": ", it is good for our mind.",
           "audioText": "Reading gives knowledge. In addition, it is good for our mind.",
-          "options": ["In addition", "Despite", "Because"],
+          "options": [
+            "In addition",
+            "Despite",
+            "Because"
+          ],
           "correctAnswer": "In addition",
           "explanationAz": "Əvvəlki müsbət fikrə yeni arqument əlavə edərkən «In addition» (Bundan başqa) işlənir!"
         },
@@ -574,46 +912,135 @@
           "id": "u24-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_what", "lex_is", "lex_the", "lex_cause", "lex_this", "lex_result"],
+          "lexemeIds": [
+            "lex_what",
+            "lex_is",
+            "lex_the",
+            "lex_cause",
+            "lex_this",
+            "lex_result"
+          ],
           "prompt": "Bu nəticənin səbəbi nədir?",
           "audioText": "What is the cause of this result?",
           "correctSentence": "What is the cause of this result",
-          "tiles": ["What", "is", "the", "cause", "of", "this", "result", "effect", "therefore"],
+          "tiles": [
+            "What",
+            "is",
+            "the",
+            "cause",
+            "of",
+            "this",
+            "result",
+            "effect",
+            "therefore"
+          ],
           "explanationAz": "«What is the cause of this result?» — «cause of» (nəyinsə səbəbi)."
         },
         {
           "id": "u24-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_good", "lex_education", "lex_and", "lex_knowledge", "lex_influence", "lex_our", "lex_work"],
+          "lexemeIds": [
+            "lex_good",
+            "lex_education",
+            "lex_and",
+            "lex_knowledge",
+            "lex_influence",
+            "lex_our",
+            "lex_work"
+          ],
           "prompt": "Yaxşı təhsil və bilik işimizə təsir edir.",
           "audioText": "Good education and knowledge influence our work.",
           "correctSentence": "Good education and knowledge influence our work",
-          "tiles": ["Good", "education", "and", "knowledge", "influence", "our", "work", "result", "effect"],
+          "tiles": [
+            "Good",
+            "education",
+            "and",
+            "knowledge",
+            "influence",
+            "our",
+            "work",
+            "result",
+            "effect"
+          ],
           "explanationAz": "«influence» feli birbaşa tamamlıq alır («influence our work» — «to»suz!)."
         },
         {
           "id": "u24-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_technology", "lex_has", "lex_a", "lex_strong", "lex_effect", "lex_on", "lex_education"],
+          "lexemeIds": [
+            "lex_technology",
+            "lex_has",
+            "lex_a",
+            "lex_strong",
+            "lex_effect",
+            "lex_on",
+            "lex_education"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Technology has a strong effect on education.",
           "meaningAz": "Texnologiyanın təhsilə güclü təsiri var.",
           "correctSentence": "Technology has a strong effect on education",
-          "tiles": ["Technology", "has", "a", "strong", "effect", "on", "education", "cause", "result"],
+          "tiles": [
+            "Technology",
+            "has",
+            "a",
+            "strong",
+            "effect",
+            "on",
+            "education",
+            "cause",
+            "result"
+          ],
           "explanationAz": "«have an effect on...» — «nəyəsə təsir göstərmək» sabit birləşməsidir."
         },
         {
           "id": "u24-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_therefore", "lex_in_addition", "lex_cause", "lex_effect", "lex_result"],
+          "lexemeIds": [
+            "lex_therefore",
+            "lex_in_addition",
+            "lex_cause",
+            "lex_effect",
+            "lex_result"
+          ],
           "promptAz": "Səbəb-nəticə sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "ona görə də", "en": "therefore", "audioText": "therefore", "lexemeId": "lex_therefore" },
-            { "id": "p2", "az": "bundan başqa", "en": "in addition", "audioText": "in addition", "lexemeId": "lex_in_addition" },
-            { "id": "p3", "az": "səbəb", "en": "cause", "audioText": "cause", "lexemeId": "lex_cause" },
-            { "id": "p4", "az": "təsir / effekt", "en": "effect", "audioText": "effect", "lexemeId": "lex_effect" },
-            { "id": "p5", "az": "nəticə", "en": "result", "audioText": "result", "lexemeId": "lex_result" }
+            {
+              "id": "p1",
+              "az": "ona görə də",
+              "en": "therefore",
+              "audioText": "therefore",
+              "lexemeId": "lex_therefore"
+            },
+            {
+              "id": "p2",
+              "az": "bundan başqa",
+              "en": "in addition",
+              "audioText": "in addition",
+              "lexemeId": "lex_in_addition"
+            },
+            {
+              "id": "p3",
+              "az": "səbəb",
+              "en": "cause",
+              "audioText": "cause",
+              "lexemeId": "lex_cause"
+            },
+            {
+              "id": "p4",
+              "az": "təsir / effekt",
+              "en": "effect",
+              "audioText": "effect",
+              "lexemeId": "lex_effect"
+            },
+            {
+              "id": "p5",
+              "az": "nəticə",
+              "en": "result",
+              "audioText": "result",
+              "lexemeId": "lex_result"
+            }
           ],
           "explanationAz": "Səbəb, təsir və nəticə bağlayıcılarını əla mənimsədiniz!"
         },
@@ -621,9 +1048,16 @@
           "id": "u24-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_result", "lex_was", "lex_therefore", "lex_we", "lex_agree"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_result",
+            "lex_was",
+            "lex_therefore",
+            "lex_we",
+            "lex_agree"
+          ],
           "prompt": "Nəticə aydın idi; buna görə də biz razılaşdıq.",
-          "contextHintAz": "Rəsmi «therefore» bağlayıcısından istifadə edin",
+          "contextHintAz": "«clear» = aydın",
           "audioText": "The result was clear; therefore, we agreed.",
           "correctAnswer": "The result was clear; therefore, we agreed",
           "acceptedAnswers": [
@@ -646,11 +1080,14 @@
         {
           "id": "u24-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_for_instance", "lex_in_conclusion"],
+          "lexemeIds": [
+            "lex_for_instance",
+            "lex_in_conclusion"
+          ],
           "wordEn": "for instance / in conclusion",
           "audioText": "for instance, in conclusion",
           "icon": "lightbulb",
-          "phoneticHintAz": "«fo:r İN-stıns» (məsələn) | «in kın-KLU:-jın» (yekun olaraq)",
+          "phoneticHintAz": "«fo:r İN-stıns» | «in kın-KLU:-jın»",
           "promptAz": "«for instance» və «in conclusion» ifadələrinin mənası nədir?",
           "options": [
             "məsələn (misal üçün) və yekun olaraq (nəticə olaraq)",
@@ -664,24 +1101,34 @@
         {
           "id": "u24-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_benefit"],
+          "lexemeIds": [
+            "lex_benefit"
+          ],
           "wordEn": "benefit",
           "audioText": "benefit",
           "icon": "star",
           "phoneticHintAz": "«BE-ni-fit» — vurğu birinci hecadadır",
           "promptAz": "«benefit» sözü nə deməkdir?",
-          "options": ["fayda / xeyir", "sübut", "müzakirə", "çatışmazlıq"],
+          "options": [
+            "fayda / xeyir",
+            "sübut",
+            "müzakirə",
+            "çatışmazlıq"
+          ],
           "correctAnswer": "fayda / xeyir",
           "explanationAz": "«benefit» — fayda / xeyir («a clear benefit» = aydın fayda)."
         },
         {
           "id": "u24-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_issue", "lex_debate"],
+          "lexemeIds": [
+            "lex_issue",
+            "lex_debate"
+          ],
           "wordEn": "issue / debate",
           "audioText": "issue, debate",
           "icon": "mic",
-          "phoneticHintAz": "«İ-şu:» (məsələ / problem) | «di-BEYT» (debat / müzakirə)",
+          "phoneticHintAz": "«İ-şu:» | «di-BEYT»",
           "promptAz": "«issue» və «debate» sözləri nə bildirir?",
           "options": [
             "məsələ (problem) və müzakirə (debat)",
@@ -695,11 +1142,13 @@
         {
           "id": "u24-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_point"],
+          "lexemeIds": [
+            "lex_point"
+          ],
           "wordEn": "point",
           "audioText": "a strong point",
           "icon": "target",
-          "phoneticHintAz": "«poynt» — «good point» = yerində fikir",
+          "phoneticHintAz": "«poynt» — «good point» birləşməsində işlənir",
           "promptAz": "Arqumentdə «You made a good point» cümləsində «point» nədir?",
           "options": [
             "fikir / əsas məqam",
@@ -713,39 +1162,68 @@
         {
           "id": "u24-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_evidence"],
+          "lexemeIds": [
+            "lex_evidence"
+          ],
           "wordEn": "evidence",
           "audioText": "evidence",
           "icon": "search",
           "phoneticHintAz": "«E-vi-dıns» — sayılmayan isimdir («an evidence» və ya «evidences» olmaz)",
           "promptAz": "«evidence» sözünün mənası nədir?",
-          "options": ["sübut / dəlil", "fayda", "təsir", "dəyər"],
+          "options": [
+            "sübut / dəlil",
+            "fayda",
+            "təsir",
+            "dəyər"
+          ],
           "correctAnswer": "sübut / dəlil",
           "explanationAz": "«evidence» — bir iddianı təsdiqləyən sübut / dəlil. Sayılmayan isim olduğuna görə cəmdə işlənmir!"
         },
         {
           "id": "u24-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_many", "lex_device", "lex_help", "lex_student", "lex_for_instance", "lex_laptop", "lex_phone"],
+          "lexemeIds": [
+            "lex_many",
+            "lex_device",
+            "lex_help",
+            "lex_student",
+            "lex_for_instance",
+            "lex_laptop",
+            "lex_phone",
+            "lex_and"
+          ],
           "promptAz": "Nümunə verən ifadəni seçin: «Bir çox cihaz tələbələrə kömək edir, məsələn, noutbuklar və telefonlar.»",
           "translationAz": "Bir çox cihaz tələbələrə kömək edir, məsələn, noutbuklar və telefonlar.",
           "sentenceBefore": "Many devices help students,",
           "sentenceAfter": ", laptops and phones.",
           "audioText": "Many devices help students, for instance, laptops and phones.",
-          "options": ["for instance", "in conclusion", "despite"],
+          "options": [
+            "for instance",
+            "in conclusion",
+            "despite"
+          ],
           "correctAnswer": "for instance",
           "explanationAz": "Konkret misallar («laptops and phones») gətirərkən «for instance» (məsələn) işlənir!"
         },
         {
           "id": "u24-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_in_conclusion", "lex_need", "lex_evidence"],
+          "lexemeIds": [
+            "lex_in_conclusion",
+            "lex_need",
+            "lex_evidence",
+            "lex_strong"
+          ],
           "promptAz": "Yekun ifadəsini seçin: «Yekun olaraq, hər güclü arqumentə aydın sübut lazımdır.»",
           "translationAz": "Yekun olaraq, hər güclü arqumentə aydın sübut lazımdır.",
           "sentenceBefore": "",
           "sentenceAfter": ", every strong argument needs clear evidence.",
           "audioText": "In conclusion, every strong argument needs clear evidence.",
-          "options": ["In conclusion", "For instance", "Although"],
+          "options": [
+            "In conclusion",
+            "For instance",
+            "Although"
+          ],
           "correctAnswer": "In conclusion",
           "explanationAz": "Çıxışın və ya yazının son fikrini yekunlaşdırmaq üçün «In conclusion» işlənir."
         },
@@ -753,46 +1231,137 @@
           "id": "u24-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_had", "lex_a", "lex_debate", "lex_this", "lex_important", "lex_issue"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_had",
+            "lex_a",
+            "lex_debate",
+            "lex_this",
+            "lex_important",
+            "lex_issue"
+          ],
           "prompt": "Biz bu vacib məsələ haqqında müzakirə apardıq.",
           "audioText": "We had a debate about this important issue.",
           "correctSentence": "We had a debate about this important issue",
-          "tiles": ["We", "had", "a", "debate", "about", "this", "important", "issue", "evidence", "point"],
+          "tiles": [
+            "We",
+            "had",
+            "a",
+            "debate",
+            "about",
+            "this",
+            "important",
+            "issue",
+            "evidence",
+            "point"
+          ],
           "explanationAz": "«have a debate about...» — «... haqqında debat / müzakirə aparmaq»."
         },
         {
           "id": "u24-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_have", "lex_evidence", "lex_for", "lex_this", "lex_point"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have",
+            "lex_evidence",
+            "lex_for",
+            "lex_this",
+            "lex_point"
+          ],
           "prompt": "Bu fikir üçün aydın sübutumuz var.",
           "audioText": "We have clear evidence for this point.",
           "correctSentence": "We have clear evidence for this point",
-          "tiles": ["We", "have", "clear", "evidence", "for", "this", "point", "debate", "issue"],
+          "tiles": [
+            "We",
+            "have",
+            "clear",
+            "evidence",
+            "for",
+            "this",
+            "point",
+            "debate",
+            "issue"
+          ],
           "explanationAz": "«evidence» sayılmayan isim olduğu üçün önündə «a» işlənmir: «clear evidence»!"
         },
         {
           "id": "u24-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_education", "lex_has", "lex_a", "lex_benefit", "lex_for", "lex_our", "lex_country"],
+          "lexemeIds": [
+            "lex_education",
+            "lex_has",
+            "lex_a",
+            "lex_benefit",
+            "lex_for",
+            "lex_our",
+            "lex_country"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Education has a clear benefit for our country.",
           "meaningAz": "Təhsilin ölkəmiz üçün aydın faydası var.",
           "correctSentence": "Education has a clear benefit for our country",
-          "tiles": ["Education", "has", "a", "clear", "benefit", "for", "our", "country", "issue", "debate"],
+          "tiles": [
+            "Education",
+            "has",
+            "a",
+            "clear",
+            "benefit",
+            "for",
+            "our",
+            "country",
+            "issue",
+            "debate"
+          ],
           "explanationAz": "«Education has a clear benefit for our country.» — «benefit for...» (nəyinsə/kiminsə üçün fayda)."
         },
         {
           "id": "u24-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_for_instance", "lex_in_conclusion", "lex_benefit", "lex_issue", "lex_evidence"],
+          "lexemeIds": [
+            "lex_for_instance",
+            "lex_in_conclusion",
+            "lex_benefit",
+            "lex_issue",
+            "lex_evidence"
+          ],
           "promptAz": "Arqument sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "məsələn / misal üçün", "en": "for instance", "audioText": "for instance", "lexemeId": "lex_for_instance" },
-            { "id": "p2", "az": "yekun olaraq", "en": "in conclusion", "audioText": "in conclusion", "lexemeId": "lex_in_conclusion" },
-            { "id": "p3", "az": "fayda / xeyir", "en": "benefit", "audioText": "benefit", "lexemeId": "lex_benefit" },
-            { "id": "p4", "az": "məsələ / problem", "en": "issue", "audioText": "issue", "lexemeId": "lex_issue" },
-            { "id": "p5", "az": "sübut / dəlil", "en": "evidence", "audioText": "evidence", "lexemeId": "lex_evidence" }
+            {
+              "id": "p1",
+              "az": "məsələn / misal üçün",
+              "en": "for instance",
+              "audioText": "for instance",
+              "lexemeId": "lex_for_instance"
+            },
+            {
+              "id": "p2",
+              "az": "yekun olaraq",
+              "en": "in conclusion",
+              "audioText": "in conclusion",
+              "lexemeId": "lex_in_conclusion"
+            },
+            {
+              "id": "p3",
+              "az": "fayda / xeyir",
+              "en": "benefit",
+              "audioText": "benefit",
+              "lexemeId": "lex_benefit"
+            },
+            {
+              "id": "p4",
+              "az": "məsələ / problem",
+              "en": "issue",
+              "audioText": "issue",
+              "lexemeId": "lex_issue"
+            },
+            {
+              "id": "p5",
+              "az": "sübut / dəlil",
+              "en": "evidence",
+              "audioText": "evidence",
+              "lexemeId": "lex_evidence"
+            }
           ],
           "explanationAz": "Əla! İnandırıcı B1 arqument lüğətini tam öyrəndiniz."
         },
@@ -800,12 +1369,24 @@
           "id": "u24-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_your", "lex_point", "lex_is", "lex_very", "lex_strong", "lex_in", "lex_this", "lex_debate"],
+          "lexemeIds": [
+            "lex_your",
+            "lex_point",
+            "lex_is",
+            "lex_very",
+            "lex_strong",
+            "lex_in",
+            "lex_this",
+            "lex_debate"
+          ],
           "prompt": "Sənin fikrin bu müzakirədə çox güclüdür.",
           "audioText": "Your point is very strong in this debate.",
           "correctAnswer": "Your point is very strong in this debate",
           "acceptedAnswers": [
-            "Your point in this debate is very strong"
+            "Your point in this debate is very strong",
+            "In this debate, your point is very strong",
+            "Your idea is very strong in this debate",
+            "Your opinion is very strong in this debate"
           ],
           "explanationAz": "«Your point is very strong in this debate.» — «strong point» = güclü arqument/fikir."
         }
@@ -817,46 +1398,85 @@
       "order": 5,
       "titleAz": "B1 Zirvəsi: A1–B1 Yekun Sınağı",
       "titleEn": "Unit 24 & Complete CEFR A1–B1 Capstone",
-      "subtitleAz": "Bütün 24 bölmə, 120 dərs və tam CEFR A1–B1 proqramının yekun Bülbül sınağı!",
+      "subtitleAz": "CEFR A1–B1 proqramının bütün 24 bölməsini birləşdirən böyük yekun sınaq!",
       "xpReward": 35,
       "isReview": true,
       "exercises": [
         {
           "id": "u24-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_are", "lex_you", "lex_strong", "lex_enough", "lex_this", "lex_heavy", "lex_bag"],
+          "lexemeIds": [
+            "lex_are",
+            "lex_you",
+            "lex_strong",
+            "lex_enough",
+            "lex_this",
+            "lex_heavy",
+            "lex_bag",
+            "lex_to"
+          ],
           "promptAz": "«enough» söz sırasını seçin: «Bu ağır çantanı daşımaq üçün kifayət qədər güclüsənmi?»",
           "translationAz": "Bu ağır çantanı daşımaq üçün kifayət qədər güclüsənmi?",
           "sentenceBefore": "Are you",
           "sentenceAfter": "to carry this heavy bag?",
           "audioText": "Are you strong enough to carry this heavy bag?",
-          "options": ["strong enough", "enough strong", "too strong"],
+          "options": [
+            "strong enough",
+            "enough strong",
+            "too strong"
+          ],
           "correctAnswer": "strong enough",
           "explanationAz": "«enough» həmişə sifətdən SONRA gəlir: «strong enough» («enough strong» deyil!)."
         },
         {
           "id": "u24-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_in_spite_of", "lex_tired", "lex_finish", "lex_the", "lex_project", "lex_on", "lex_time"],
+          "lexemeIds": [
+            "lex_in_spite_of",
+            "lex_tired",
+            "lex_finish",
+            "lex_the",
+            "lex_project",
+            "lex_on",
+            "lex_time"
+          ],
           "promptAz": "Ardınca «-ing» («being tired») gəldiyi üçün düzgün ifadəni seçin:",
           "translationAz": "Yorğun olmasına baxmayaraq, Leyla layihəni vaxtında bitirdi.",
           "sentenceBefore": "",
           "sentenceAfter": "being tired, Leyla finished the project on time.",
           "audioText": "In spite of being tired, Leyla finished the project on time.",
-          "options": ["In spite of", "Although", "Therefore"],
+          "options": [
+            "In spite of",
+            "Although",
+            "Therefore"
+          ],
           "correctAnswer": "In spite of",
           "explanationAz": "«being tired» isimləşmiş «-ing» forması olduğu üçün «Although» yox, «In spite of» (və ya «Despite») işlənir!"
         },
         {
           "id": "u24-l5-e03",
           "type": "fill_blank",
-          "lexemeIds": ["lex_it", "lex_was", "lex_such", "lex_an", "lex_debate", "lex_that", "lex_want", "lex_leave"],
+          "lexemeIds": [
+            "lex_it",
+            "lex_was",
+            "lex_such",
+            "lex_an",
+            "lex_debate",
+            "lex_that",
+            "lex_want",
+            "lex_leave",
+            "lex_to"
+          ],
           "promptAz": "Düzgün sözü seçin: «O qədər maraqlı bir müzakirə idi ki, heç kim çıxmaq istəmirdi.»",
           "translationAz": "O qədər maraqlı bir müzakirə idi ki, heç kim çıxmaq istəmirdi.",
           "sentenceBefore": "It was",
           "sentenceAfter": "an interesting debate that nobody wanted to leave.",
           "audioText": "It was such an interesting debate that nobody wanted to leave.",
-          "options": ["such", "so", "too"],
+          "options": [
+            "such",
+            "so",
+            "too"
+          ],
           "correctAnswer": "such",
           "explanationAz": "«an interesting debate» isim birləşməsi olduğuna görə «such» seçilir!"
         },
@@ -864,68 +1484,202 @@
           "id": "u24-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_despite", "lex_the", "lex_cold", "lex_weather", "lex_we", "lex_enjoy", "lex_trip"],
+          "lexemeIds": [
+            "lex_despite",
+            "lex_the",
+            "lex_cold",
+            "lex_weather",
+            "lex_we",
+            "lex_enjoy",
+            "lex_trip"
+          ],
           "prompt": "Soyuq havaya baxmayaraq, biz səfərdən zövq aldıq.",
           "audioText": "Despite the cold weather, we enjoyed the trip.",
           "correctSentence": "Despite the cold weather we enjoyed the trip",
-          "tiles": ["Despite", "the", "cold", "weather", "we", "enjoyed", "the", "trip", "Although", "of"],
-          "explanationAz": "«Despite the cold weather» — «despite»dən sonra «of» işlənmir və ardınca isim birləşməsi gəlir!"
+          "tiles": [
+            "Despite",
+            "the",
+            "cold",
+            "weather",
+            "we",
+            "enjoyed",
+            "the",
+            "trip",
+            "Although",
+            "of"
+          ],
+          "explanationAz": "«Despite the cold weather» — «despite»dən sonra «of» işlənmir və ardınca isim birləşməsi gəlir!",
+          "acceptedAnswers": [
+            "We enjoyed the trip despite the cold weather"
+          ]
         },
         {
           "id": "u24-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_on_the_other_hand", "lex_quality", "lex_education", "lex_need", "lex_time"],
+          "lexemeIds": [
+            "lex_on_the_other_hand",
+            "lex_quality",
+            "lex_education",
+            "lex_need",
+            "lex_time"
+          ],
           "prompt": "Digər tərəfdən, keyfiyyətli təhsilə vaxt lazımdır.",
           "audioText": "On the other hand, quality education needs time.",
           "correctSentence": "On the other hand quality education needs time",
-          "tiles": ["On", "the", "other", "hand", "quality", "education", "needs", "time", "addition", "conclusion"],
+          "tiles": [
+            "On",
+            "the",
+            "other",
+            "hand",
+            "quality",
+            "education",
+            "needs",
+            "time",
+            "addition",
+            "conclusion"
+          ],
           "explanationAz": "«On the other hand, quality education needs time.» — «education» tək olduğu üçün «needs» işlənir."
         },
         {
           "id": "u24-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_therefore", "lex_we", "lex_must", "lex_compare", "lex_evidence", "lex_careful"],
+          "lexemeIds": [
+            "lex_therefore",
+            "lex_we",
+            "lex_must",
+            "lex_compare",
+            "lex_evidence",
+            "lex_careful"
+          ],
           "prompt": "Therefore, we must compare all evidence carefully.",
           "audioText": "Therefore, we must compare all evidence carefully.",
           "correctSentence": "Ona görə də bütün sübutları diqqətlə müqayisə etməliyik",
-          "tiles": ["Ona", "görə", "də", "bütün", "sübutları", "diqqətlə", "müqayisə", "etməliyik", "Lakin", "nəticəni"],
+          "tiles": [
+            "Ona",
+            "görə",
+            "də",
+            "bütün",
+            "sübutları",
+            "diqqətlə",
+            "müqayisə",
+            "etməliyik",
+            "Lakin",
+            "nəticəni"
+          ],
           "explanationAz": "«Therefore, we must compare all evidence carefully.» — «Ona görə də bütün sübutları diqqətlə müqayisə etməliyik.»"
         },
         {
           "id": "u24-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_in_addition", "lex_culture", "lex_and", "lex_tradition", "lex_influence", "lex_our", "lex_value"],
+          "lexemeIds": [
+            "lex_in_addition",
+            "lex_culture",
+            "lex_and",
+            "lex_tradition",
+            "lex_influence",
+            "lex_our",
+            "lex_value"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "In addition, culture and tradition influence our values.",
           "meaningAz": "Bundan başqa, mədəniyyət və ənənə dəyərlərimizə təsir edir.",
           "correctSentence": "In addition culture and tradition influence our values",
-          "tiles": ["In", "addition", "culture", "and", "tradition", "influence", "our", "values", "therefore", "knowledge"],
+          "tiles": [
+            "In",
+            "addition",
+            "culture",
+            "and",
+            "tradition",
+            "influence",
+            "our",
+            "values",
+            "therefore",
+            "knowledge"
+          ],
           "explanationAz": "«In addition, culture and tradition influence our values.» — əlavə arqument quruluşu!"
         },
         {
           "id": "u24-l5-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_this", "lex_issue", "lex_is", "lex_too", "lex_important", "lex_to", "lex_forget", "lex_especially", "lex_now"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_issue",
+            "lex_is",
+            "lex_too",
+            "lex_important",
+            "lex_to",
+            "lex_forget",
+            "lex_especially",
+            "lex_now"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "This issue is too important to forget, especially now.",
-          "meaningAz": "Bu məsələ unudulmaq üçün həddindən artıq vacibdir, xüsusilə indi.",
+          "meaningAz": "Bu məsələ unudulmayacaq qədər vacibdir, xüsusilə indi.",
           "correctSentence": "This issue is too important to forget especially now",
-          "tiles": ["This", "issue", "is", "too", "important", "to", "forget", "especially", "now", "enough", "such"],
+          "tiles": [
+            "This",
+            "issue",
+            "is",
+            "too",
+            "important",
+            "to",
+            "forget",
+            "especially",
+            "now",
+            "enough",
+            "such"
+          ],
           "explanationAz": "«too important to forget» — «unudulmaq üçün həddindən artıq vacib»."
         },
         {
           "id": "u24-l5-e09",
           "type": "match_pairs",
-          "lexemeIds": ["lex_necessary", "lex_compare", "lex_influence", "lex_knowledge", "lex_in_conclusion"],
+          "lexemeIds": [
+            "lex_necessary",
+            "lex_compare",
+            "lex_influence",
+            "lex_knowledge",
+            "lex_in_conclusion"
+          ],
           "promptAz": "Bölmə 24-ün əsas sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "zəruri / vacib", "en": "necessary", "audioText": "necessary", "lexemeId": "lex_necessary" },
-            { "id": "p2", "az": "müqayisə etmək", "en": "compare", "audioText": "compare", "lexemeId": "lex_compare" },
-            { "id": "p3", "az": "təsir etmək", "en": "influence", "audioText": "influence", "lexemeId": "lex_influence" },
-            { "id": "p4", "az": "bilik", "en": "knowledge", "audioText": "knowledge", "lexemeId": "lex_knowledge" },
-            { "id": "p5", "az": "yekun olaraq", "en": "in conclusion", "audioText": "in conclusion", "lexemeId": "lex_in_conclusion" }
+            {
+              "id": "p1",
+              "az": "zəruri / vacib",
+              "en": "necessary",
+              "audioText": "necessary",
+              "lexemeId": "lex_necessary"
+            },
+            {
+              "id": "p2",
+              "az": "müqayisə etmək",
+              "en": "compare",
+              "audioText": "compare",
+              "lexemeId": "lex_compare"
+            },
+            {
+              "id": "p3",
+              "az": "təsir etmək",
+              "en": "influence",
+              "audioText": "influence",
+              "lexemeId": "lex_influence"
+            },
+            {
+              "id": "p4",
+              "az": "bilik",
+              "en": "knowledge",
+              "audioText": "knowledge",
+              "lexemeId": "lex_knowledge"
+            },
+            {
+              "id": "p5",
+              "az": "yekun olaraq",
+              "en": "in conclusion",
+              "audioText": "in conclusion",
+              "lexemeId": "lex_in_conclusion"
+            }
           ],
           "explanationAz": "Bölmə 24 lüğətini əla təkrarladınız!"
         },
@@ -933,13 +1687,27 @@
           "id": "u24-l5-e10",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_for_instance", "lex_modern", "lex_device", "lex_help", "lex_us", "lex_learn", "lex_english", "lex_quickly"],
+          "lexemeIds": [
+            "lex_for_instance",
+            "lex_modern",
+            "lex_device",
+            "lex_help",
+            "lex_us",
+            "lex_learn",
+            "lex_english",
+            "lex_quickly"
+          ],
           "prompt": "For instance, modern devices help us learn English quickly.",
           "audioText": "For instance, modern devices help us learn English quickly.",
           "correctAnswer": "Məsələn müasir cihazlar bizə ingilis dilini tez öyrənməyə kömək edir",
           "acceptedAnswers": [
             "Misal üçün müasir cihazlar bizə ingilis dilini tez öyrənməyə kömək edir",
-            "Məsələn müasir cihazlar ingilis dilini tez öyrənməyə kömək edir"
+            "Məsələn müasir cihazlar ingilis dilini tez öyrənməyə kömək edir",
+            "Məsələn müasir qurğular bizə ingilis dilini tez öyrənməyə kömək edir",
+            "Məsələn müasir cihazlar bizə ingilis dilini cəld öyrənməyə kömək edir",
+            "Məsələn müasir cihazlar bizə ingilis dilini sürətlə öyrənməyə kömək edir",
+            "Məsələn müasir cihazlar bizə ingiliscəni tez öyrənməyə kömək edir",
+            "Misal üçün müasir cihazlar ingilis dilini tez öyrənməyə kömək edir"
           ],
           "explanationAz": "«For instance, modern devices help us learn English quickly.»"
         },
@@ -947,12 +1715,24 @@
           "id": "u24-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_in_conclusion", "lex_quality", "lex_education", "lex_is", "lex_necessary", "lex_for", "lex_country"],
+          "lexemeIds": [
+            "lex_in_conclusion",
+            "lex_quality",
+            "lex_education",
+            "lex_is",
+            "lex_necessary",
+            "lex_for",
+            "lex_country"
+          ],
           "prompt": "Yekun olaraq, keyfiyyətli təhsil hər ölkə üçün zəruridir.",
           "audioText": "In conclusion, quality education is necessary for every country.",
           "correctAnswer": "In conclusion, quality education is necessary for every country",
           "acceptedAnswers": [
-            "In conclusion, quality education is necessary for each country"
+            "In conclusion, quality education is necessary for each country",
+            "In conclusion, good quality education is necessary for every country",
+            "In conclusion, good quality education is necessary for each country",
+            "In conclusion, high quality education is necessary for every country",
+            "In conclusion, quality education is necessary for all countries"
           ],
           "explanationAz": "«In conclusion, quality education is necessary for every country.»"
         },
@@ -960,7 +1740,21 @@
           "id": "u24-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_despite", "lex_mistake", "lex_i", "lex_already", "lex_understand", "lex_english", "lex_can", "lex_explain", "lex_my", "lex_point", "lex_with", "lex_evidence"],
+          "lexemeIds": [
+            "lex_despite",
+            "lex_mistake",
+            "lex_i",
+            "lex_already",
+            "lex_understand",
+            "lex_english",
+            "lex_can",
+            "lex_explain",
+            "lex_my",
+            "lex_point",
+            "lex_with",
+            "lex_evidence",
+            "lex_and"
+          ],
           "prompt": "Səhvlərə baxmayaraq, mən artıq ingilis dilini başa düşürəm və fikrimi sübutlarla izah edə bilirəm.",
           "audioText": "Despite mistakes, I already understand English and can explain my point with evidence.",
           "correctAnswer": "Despite mistakes, I already understand English and can explain my point with evidence",
@@ -970,9 +1764,14 @@
             "In spite of the mistakes, I already understand English and can explain my point with evidence",
             "Despite mistakes, I already understand English and I can explain my point with evidence",
             "In spite of mistakes, I already understand English and I can explain my point with evidence",
-            "Despite the mistakes, I already understand English and I can explain my point with evidence"
+            "Despite the mistakes, I already understand English and I can explain my point with evidence",
+            "In spite of the mistakes, I already understand English and I can explain my point with evidence",
+            "Despite my mistakes, I already understand English and can explain my point with evidence",
+            "In spite of my mistakes, I already understand English and can explain my point with evidence",
+            "Despite mistakes, I already understand English and can explain my idea with evidence",
+            "Despite mistakes, I already understand English and can explain my opinion with evidence"
           ],
-          "explanationAz": "Təbriklər! Bülbülün tam 24 bölməsini (120 dərsi — bütün CEFR A1, A2 və B1 proqramını) uğurla başa vurdunuz!"
+          "explanationAz": "Təbriklər! CEFR A1–B1 proqramının bütün 24 bölməsini (120 dərsi) uğurla başa vurdunuz — indi B2 səviyyəsinə hazırsınız!"
         }
       ]
     }

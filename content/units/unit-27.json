@@ -22,7 +22,7 @@
             "noteAz": "«will»dən sonra «be» heç vaxt düşmür: «will be working»!"
           },
           {
-            "az": "Gələn ilin bu vaxtı bu şəhər bərpa olunan enerjidən istifadə etməkdə olacaq.",
+            "az": "Gələn ilin bu vaxtına qədər yeni bərpa olunan enerji sistemini işə salmış olacağıq.",
             "en": "By this time next year, this city will be using renewable energy.",
             "audioText": "By this time next year, this city will be using renewable energy.",
             "wrongEn": "This time next year, this city will using renewable energy.",
@@ -86,7 +86,9 @@
         {
           "id": "u27-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_by_next_year"],
+          "lexemeIds": [
+            "lex_by_next_year"
+          ],
           "wordEn": "by next year",
           "audioText": "by next year",
           "icon": "calendar",
@@ -104,7 +106,9 @@
         {
           "id": "u27-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_in_advance"],
+          "lexemeIds": [
+            "lex_in_advance"
+          ],
           "wordEn": "in advance",
           "audioText": "in advance",
           "icon": "clock",
@@ -122,11 +126,14 @@
         {
           "id": "u27-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_eventually", "lex_gradually"],
+          "lexemeIds": [
+            "lex_eventually",
+            "lex_gradually"
+          ],
           "wordEn": "eventually / gradually",
           "audioText": "eventually, gradually",
           "icon": "waves",
-          "phoneticHintAz": "«i-VEN-çu-ı-li» (nəhayət) | «QRƏ-cu-ı-li» (tədricən)",
+          "phoneticHintAz": "«i-VEN-çu-ı-li» | «QRƏ-cu-ı-li»",
           "promptAz": "«eventually» və «gradually» zərfləri nə deməkdir?",
           "options": [
             "nəhayət (sonda) və tədricən (yavaş-yavaş)",
@@ -140,11 +147,14 @@
         {
           "id": "u27-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_rapidly", "lex_constantly"],
+          "lexemeIds": [
+            "lex_rapidly",
+            "lex_constantly"
+          ],
           "wordEn": "rapidly / constantly",
           "audioText": "rapidly, constantly",
           "icon": "zap",
-          "phoneticHintAz": "«RƏ-pid-li» (sürətlə) | «KAN-stınt-li» (daim)",
+          "phoneticHintAz": "«RƏ-pid-li» | «KAN-stınt-li»",
           "promptAz": "«rapidly» və «constantly» zərflərinin mənası nədir?",
           "options": [
             "sürətlə və daim (fasiləsiz)",
@@ -158,7 +168,9 @@
         {
           "id": "u27-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_decade"],
+          "lexemeIds": [
+            "lex_decade"
+          ],
           "wordEn": "decade",
           "audioText": "decade",
           "icon": "calendar",
@@ -176,26 +188,51 @@
         {
           "id": "u27-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_this", "lex_time", "lex_tomorrow", "lex_we", "lex_will", "lex_work", "lex_on", "lex_project"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_time",
+            "lex_tomorrow",
+            "lex_we",
+            "lex_will",
+            "lex_work",
+            "lex_on",
+            "lex_project"
+          ],
           "promptAz": "Gələcəkdə davamlı zamanı seçin: «Sabah bu vaxt biz layihə üzərində işləməkdə olacağıq.»",
           "translationAz": "Sabah bu vaxt biz layihə üzərində işləməkdə olacağıq.",
           "sentenceBefore": "This time tomorrow, we",
           "sentenceAfter": "on the project.",
           "audioText": "This time tomorrow, we will be working on the project.",
-          "options": ["will be working", "will working", "will worked"],
+          "options": [
+            "will be working",
+            "will working",
+            "will worked"
+          ],
           "correctAnswer": "will be working",
           "explanationAz": "Konkret gələcək anda davam edən iş üçün «will be + V-ing» işlənir — «be» düşmür!"
         },
         {
           "id": "u27-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_by_next_year", "lex_we", "lex_will", "lex_have", "lex_finish", "lex_new", "lex_plan"],
+          "lexemeIds": [
+            "lex_by_next_year",
+            "lex_we",
+            "lex_will",
+            "lex_have",
+            "lex_finish",
+            "lex_new",
+            "lex_plan"
+          ],
           "promptAz": "Son hədd bildirən ifadəni seçin: «Gələn ilə qədər biz yeni planı bitirmiş olacağıq.»",
           "translationAz": "Gələn ilə qədər biz yeni planı bitirmiş olacağıq.",
           "sentenceBefore": "",
           "sentenceAfter": ", we will have finished the new plan.",
           "audioText": "By next year, we will have finished the new plan.",
-          "options": ["By next year", "Until next year", "In advance"],
+          "options": [
+            "By next year",
+            "Until next year",
+            "In advance"
+          ],
           "correctAnswer": "By next year",
           "explanationAz": "«will have finished» (bitmiş gələcək) son hədd bildirən «By next year» ifadəsi ilə işlənir!"
         },
@@ -203,46 +240,139 @@
           "id": "u27-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_please", "lex_check", "lex_the", "lex_plan", "lex_in_advance"],
+          "lexemeIds": [
+            "lex_please",
+            "lex_check",
+            "lex_the",
+            "lex_plan",
+            "lex_in_advance"
+          ],
           "prompt": "Zəhmət olmasa planı əvvəlcədən yoxlayın.",
           "audioText": "Please check the plan in advance.",
           "correctSentence": "Please check the plan in advance",
-          "tiles": ["Please", "check", "the", "plan", "in", "advance", "eventually", "by"],
+          "tiles": [
+            "Please",
+            "check",
+            "the",
+            "plan",
+            "in",
+            "advance",
+            "eventually",
+            "by"
+          ],
           "explanationAz": "«in advance» = əvvəlcədən. «Please check the plan in advance.»"
         },
         {
           "id": "u27-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_technology", "lex_will", "lex_change", "lex_constantly", "lex_and", "lex_rapidly", "lex_this", "lex_decade"],
+          "lexemeIds": [
+            "lex_technology",
+            "lex_will",
+            "lex_change",
+            "lex_constantly",
+            "lex_and",
+            "lex_rapidly",
+            "lex_this",
+            "lex_decade"
+          ],
           "prompt": "Texnologiya bu onillikdə daim və sürətlə dəyişməkdə olacaq.",
           "audioText": "Technology will be changing constantly and rapidly this decade.",
           "correctSentence": "Technology will be changing constantly and rapidly this decade",
-          "tiles": ["Technology", "will", "be", "changing", "constantly", "and", "rapidly", "this", "decade", "gradually", "in"],
-          "explanationAz": "«will be changing» gələcəkdə davam edən prosesi vurğulayır; «constantly and rapidly» = daim və sürətlə."
+          "tiles": [
+            "Technology",
+            "will",
+            "be",
+            "changing",
+            "constantly",
+            "and",
+            "rapidly",
+            "this",
+            "decade",
+            "gradually",
+            "in"
+          ],
+          "explanationAz": "«will be changing» gələcəkdə davam edən prosesi vurğulayır; «constantly and rapidly» = daim və sürətlə.",
+          "acceptedAnswers": [
+            "This decade technology will be changing constantly and rapidly",
+            "Technology will be constantly and rapidly changing this decade"
+          ]
         },
         {
           "id": "u27-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_eventually", "lex_the", "lex_city", "lex_will", "lex_gradually", "lex_clean"],
+          "lexemeIds": [
+            "lex_eventually",
+            "lex_the",
+            "lex_city",
+            "lex_will",
+            "lex_gradually",
+            "lex_clean"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Eventually, the city will gradually become cleaner.",
           "meaningAz": "Nəhayət, şəhər tədricən daha təmiz olacaq.",
           "correctSentence": "Eventually the city will gradually become cleaner",
-          "tiles": ["Eventually", "the", "city", "will", "gradually", "become", "cleaner", "rapidly", "decade"],
+          "tiles": [
+            "Eventually",
+            "the",
+            "city",
+            "will",
+            "gradually",
+            "become",
+            "cleaner",
+            "rapidly",
+            "decade"
+          ],
           "explanationAz": "«eventually» (nəhayət) cümlənin başında vergüllə, «gradually» (tədricən) isə «will» ilə «become» arasında işlənir."
         },
         {
           "id": "u27-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_by_next_year", "lex_in_advance", "lex_eventually", "lex_gradually", "lex_decade"],
+          "lexemeIds": [
+            "lex_by_next_year",
+            "lex_in_advance",
+            "lex_eventually",
+            "lex_gradually",
+            "lex_decade"
+          ],
           "promptAz": "Zaman ifadələrini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "gələn ilə qədər", "en": "by next year", "audioText": "by next year", "lexemeId": "lex_by_next_year" },
-            { "id": "p2", "az": "əvvəlcədən", "en": "in advance", "audioText": "in advance", "lexemeId": "lex_in_advance" },
-            { "id": "p3", "az": "nəhayət / sonda", "en": "eventually", "audioText": "eventually", "lexemeId": "lex_eventually" },
-            { "id": "p4", "az": "tədricən", "en": "gradually", "audioText": "gradually", "lexemeId": "lex_gradually" },
-            { "id": "p5", "az": "onillik", "en": "decade", "audioText": "decade", "lexemeId": "lex_decade" }
+            {
+              "id": "p1",
+              "az": "gələn ilə qədər",
+              "en": "by next year",
+              "audioText": "by next year",
+              "lexemeId": "lex_by_next_year"
+            },
+            {
+              "id": "p2",
+              "az": "əvvəlcədən",
+              "en": "in advance",
+              "audioText": "in advance",
+              "lexemeId": "lex_in_advance"
+            },
+            {
+              "id": "p3",
+              "az": "nəhayət / sonda",
+              "en": "eventually",
+              "audioText": "eventually",
+              "lexemeId": "lex_eventually"
+            },
+            {
+              "id": "p4",
+              "az": "tədricən",
+              "en": "gradually",
+              "audioText": "gradually",
+              "lexemeId": "lex_gradually"
+            },
+            {
+              "id": "p5",
+              "az": "onillik",
+              "en": "decade",
+              "audioText": "decade",
+              "lexemeId": "lex_decade"
+            }
           ],
           "explanationAz": "Əla! Gələcək zaman ifadələrini tam mənimsədiniz."
         },
@@ -250,12 +380,26 @@
           "id": "u27-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_by_next_year", "lex_she", "lex_will", "lex_have", "lex_finish", "lex_the", "lex_new", "lex_book"],
+          "lexemeIds": [
+            "lex_by_next_year",
+            "lex_she",
+            "lex_will",
+            "lex_have",
+            "lex_finish",
+            "lex_the",
+            "lex_new",
+            "lex_book"
+          ],
           "prompt": "Gələn ilə qədər o (qadın) yeni kitabı bitirmiş olacaq.",
           "contextHintAz": "Qadın haqqında — «will have + V3» işlədin",
           "audioText": "By next year, she will have finished the new book.",
           "correctAnswer": "By next year, she will have finished the new book",
-          "explanationAz": "«By next year» + «she will have finished» — gələcəkdə müəyyən tarixə qədər bitəcək nəticə."
+          "explanationAz": "«By next year» + «she will have finished» — gələcəkdə müəyyən tarixə qədər bitəcək nəticə.",
+          "acceptedAnswers": [
+            "She will have finished the new book by next year",
+            "By next year, she will have completed the new book",
+            "She will have completed the new book by next year"
+          ]
         }
       ]
     },
@@ -272,11 +416,14 @@
         {
           "id": "u27-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_century", "lex_generation"],
+          "lexemeIds": [
+            "lex_century",
+            "lex_generation"
+          ],
           "wordEn": "century / generation",
           "audioText": "century, generation",
           "icon": "users",
-          "phoneticHintAz": "«SEN-çı-ri» (əsr) | «ce-nı-REY-şın» (nəsil)",
+          "phoneticHintAz": "«SEN-çı-ri» | «ce-nı-REY-şın»",
           "promptAz": "«century» və «generation» sözlərinin mənası nədir?",
           "options": [
             "əsr (100 il) və nəsil",
@@ -290,24 +437,34 @@
         {
           "id": "u27-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_population"],
+          "lexemeIds": [
+            "lex_population"
+          ],
           "wordEn": "population",
           "audioText": "population",
           "icon": "city",
           "phoneticHintAz": "«pap-yı-LEY-şın» — vurğu üçüncü hecadadır",
           "promptAz": "«population» sözü nə deməkdir?",
-          "options": ["əhali", "tələbat", "qıtlıq", "bölüm"],
+          "options": [
+            "əhali",
+            "tələbat",
+            "qıtlıq",
+            "bölüm"
+          ],
           "correctAnswer": "əhali",
           "explanationAz": "«population» — bir şəhərdə, ölkədə və ya dünyada yaşayan insanların sayı (əhali)."
         },
         {
           "id": "u27-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_trend", "lex_forecast"],
+          "lexemeIds": [
+            "lex_trend",
+            "lex_forecast"
+          ],
           "wordEn": "trend / forecast",
           "audioText": "trend, forecast",
           "icon": "activity",
-          "phoneticHintAz": "«trend» (trend / meyil) | «FOR-kəst» (proqnoz — «a» bizim «ə» kimi)",
+          "phoneticHintAz": "«trend» | «FOR-kəst» («a» bizim «ə» kimi)",
           "promptAz": "«trend» və «forecast» sözləri nə bildirir?",
           "options": [
             "trend (meyil) və proqnoz",
@@ -321,7 +478,9 @@
         {
           "id": "u27-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_predict"],
+          "lexemeIds": [
+            "lex_predict"
+          ],
           "wordEn": "predict",
           "audioText": "predict",
           "icon": "lightbulb",
@@ -339,11 +498,14 @@
         {
           "id": "u27-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_transform", "lex_launch"],
+          "lexemeIds": [
+            "lex_transform",
+            "lex_launch"
+          ],
           "wordEn": "transform / launch",
           "audioText": "transform, launch",
           "icon": "play",
-          "phoneticHintAz": "«trəns-FORM» (tamamilə dəyişdirmək) | «lo:nç» (işə salmaq)",
+          "phoneticHintAz": "«trəns-FORM» | «lo:nç»",
           "promptAz": "«transform» və «launch» felləri nə bildirir?",
           "options": [
             "tamamilə dəyişdirmək və işə salmaq (buraxmaq)",
@@ -357,26 +519,51 @@
         {
           "id": "u27-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_by_next_year", "lex_the", "lex_company", "lex_will", "lex_have", "lex_launch", "lex_new", "lex_service"],
+          "lexemeIds": [
+            "lex_by_next_year",
+            "lex_the",
+            "lex_company",
+            "lex_will",
+            "lex_have",
+            "lex_launch",
+            "lex_new",
+            "lex_service"
+          ],
           "promptAz": "Gələcəkdə bitmiş zaman formasını seçin: «Gələn ilə qədər şirkət yeni xidmətini işə salmış olacaq.»",
           "translationAz": "Gələn ilə qədər şirkət yeni xidmətini işə salmış olacaq.",
           "sentenceBefore": "By next year, the company",
           "sentenceAfter": "its new service.",
           "audioText": "By next year, the company will have launched its new service.",
-          "options": ["will have launched", "will launched", "will launching"],
+          "options": [
+            "will have launched",
+            "will launched",
+            "will launching"
+          ],
           "correctAnswer": "will have launched",
           "explanationAz": "«By next year» ilə bitmiş nəticə bildirərkən «will have + V3» («will have launched») işlənir."
         },
         {
           "id": "u27-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_weather", "lex_forecast", "lex_it", "lex_will", "lex_sunny", "lex_tomorrow"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_weather",
+            "lex_forecast",
+            "lex_it",
+            "lex_will",
+            "lex_sunny",
+            "lex_tomorrow"
+          ],
           "promptAz": "Düzgün sözü seçin: «Hava proqnozuna görə, sabah günəşli olacaq.»",
           "translationAz": "Hava proqnozuna görə, sabah günəşli olacaq.",
           "sentenceBefore": "According to the weather",
           "sentenceAfter": ", it will be sunny tomorrow.",
           "audioText": "According to the weather forecast, it will be sunny tomorrow.",
-          "options": ["forecast", "century", "population"],
+          "options": [
+            "forecast",
+            "century",
+            "population"
+          ],
           "correctAnswer": "forecast",
           "explanationAz": "«weather forecast» = hava proqnozu sabit ifadəsidir."
         },
@@ -384,46 +571,145 @@
           "id": "u27-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_try", "lex_to", "lex_predict", "lex_the", "lex_population", "lex_this", "lex_century"],
+          "lexemeIds": [
+            "lex_try",
+            "lex_to",
+            "lex_predict",
+            "lex_the",
+            "lex_population",
+            "lex_this",
+            "lex_century"
+          ],
           "prompt": "Ekspertlər bu əsrdə əhalini proqnozlaşdırmağa çalışırlar.",
           "audioText": "Experts try to predict the population this century.",
           "correctSentence": "Experts try to predict the population this century",
-          "tiles": ["Experts", "try", "to", "predict", "the", "population", "this", "century", "decade", "forecast"],
+          "tiles": [
+            "Experts",
+            "try",
+            "to",
+            "predict",
+            "the",
+            "population",
+            "this",
+            "century",
+            "decade",
+            "forecast"
+          ],
           "explanationAz": "«predict the population this century» — «predict» birbaşa tamamlıq alır."
         },
         {
           "id": "u27-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_next", "lex_generation", "lex_will", "lex_create", "lex_new", "lex_trend", "lex_and", "lex_transform", "lex_education"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_next",
+            "lex_generation",
+            "lex_will",
+            "lex_create",
+            "lex_new",
+            "lex_trend",
+            "lex_and",
+            "lex_transform",
+            "lex_education"
+          ],
           "prompt": "Növbəti nəsil yeni trendlər yaradacaq və təhsili dəyişdirəcək.",
           "audioText": "The next generation will create new trends and transform education.",
           "correctSentence": "The next generation will create new trends and transform education",
-          "tiles": ["The", "next", "generation", "will", "create", "new", "trends", "and", "transform", "education", "launch", "population"],
+          "tiles": [
+            "The",
+            "next",
+            "generation",
+            "will",
+            "create",
+            "new",
+            "trends",
+            "and",
+            "transform",
+            "education",
+            "launch",
+            "population"
+          ],
           "explanationAz": "«will create ... and transform» — eyni «will» hər iki əsas felə aiddir."
         },
         {
           "id": "u27-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_our", "lex_company", "lex_will", "lex_have", "lex_launch", "lex_this", "lex_project"],
+          "lexemeIds": [
+            "lex_our",
+            "lex_company",
+            "lex_will",
+            "lex_have",
+            "lex_launch",
+            "lex_this",
+            "lex_project"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "By 2030, our company will have launched this project.",
           "meaningAz": "2030-cu ilə qədər şirkətimiz bu layihəni işə salmış olacaq.",
           "correctSentence": "By 2030 our company will have launched this project",
-          "tiles": ["By", "2030", "our", "company", "will", "have", "launched", "this", "project", "Until", "launch"],
+          "tiles": [
+            "By",
+            "2030",
+            "our",
+            "company",
+            "will",
+            "have",
+            "launched",
+            "this",
+            "project",
+            "Until",
+            "launch"
+          ],
           "explanationAz": "«By 2030» + «will have launched» — 2030-dan əvvəl tamamlanacaq hadisə."
         },
         {
           "id": "u27-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_century", "lex_generation", "lex_population", "lex_forecast", "lex_transform"],
+          "lexemeIds": [
+            "lex_century",
+            "lex_generation",
+            "lex_population",
+            "lex_forecast",
+            "lex_transform"
+          ],
           "promptAz": "Demoqrafiya və proqnoz sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "əsr (100 il)", "en": "century", "audioText": "century", "lexemeId": "lex_century" },
-            { "id": "p2", "az": "nəsil", "en": "generation", "audioText": "generation", "lexemeId": "lex_generation" },
-            { "id": "p3", "az": "əhali", "en": "population", "audioText": "population", "lexemeId": "lex_population" },
-            { "id": "p4", "az": "proqnoz", "en": "forecast", "audioText": "forecast", "lexemeId": "lex_forecast" },
-            { "id": "p5", "az": "tamamilə dəyişdirmək", "en": "transform", "audioText": "transform", "lexemeId": "lex_transform" }
+            {
+              "id": "p1",
+              "az": "əsr (100 il)",
+              "en": "century",
+              "audioText": "century",
+              "lexemeId": "lex_century"
+            },
+            {
+              "id": "p2",
+              "az": "nəsil",
+              "en": "generation",
+              "audioText": "generation",
+              "lexemeId": "lex_generation"
+            },
+            {
+              "id": "p3",
+              "az": "əhali",
+              "en": "population",
+              "audioText": "population",
+              "lexemeId": "lex_population"
+            },
+            {
+              "id": "p4",
+              "az": "proqnoz",
+              "en": "forecast",
+              "audioText": "forecast",
+              "lexemeId": "lex_forecast"
+            },
+            {
+              "id": "p5",
+              "az": "tamamilə dəyişdirmək",
+              "en": "transform",
+              "audioText": "transform",
+              "lexemeId": "lex_transform"
+            }
           ],
           "explanationAz": "Əla! Bu lüğət IELTS və B2 mətnlərində çox işlənir."
         },
@@ -431,13 +717,23 @@
           "id": "u27-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_could", "lex_not", "lex_predict", "lex_this", "lex_trend", "lex_in_advance"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_could",
+            "lex_not",
+            "lex_predict",
+            "lex_this",
+            "lex_trend",
+            "lex_in_advance"
+          ],
           "prompt": "O (kişi) bu trendi əvvəlcədən proqnozlaşdıra bilmədi.",
           "contextHintAz": "Kişi haqqında",
           "audioText": "He could not predict this trend in advance.",
           "correctAnswer": "He could not predict this trend in advance",
           "acceptedAnswers": [
-            "He was not able to predict this trend in advance"
+            "He was not able to predict this trend in advance",
+            "He could not forecast this trend in advance",
+            "He was unable to predict this trend in advance"
           ],
           "explanationAz": "«predict this trend in advance» — «bu trendi əvvəlcədən proqnozlaşdırmaq»."
         }
@@ -456,11 +752,14 @@
         {
           "id": "u27-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_increase", "lex_decrease"],
+          "lexemeIds": [
+            "lex_increase",
+            "lex_decrease"
+          ],
           "wordEn": "increase / decrease",
           "audioText": "increase, decrease",
           "icon": "arrow",
-          "phoneticHintAz": "«in-KRİ:S» (artmaq) | «di-KRİ:S» (azalmaq) — fel kimi vurğu ikinci hecadadır",
+          "phoneticHintAz": "«in-KRİ:S» | «di-KRİ:S» — fel kimi vurğu ikinci hecadadır",
           "promptAz": "«increase» və «decrease» cütlüyü nə deməkdir?",
           "options": [
             "artmaq və azalmaq",
@@ -474,11 +773,14 @@
         {
           "id": "u27-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_expand", "lex_decline"],
+          "lexemeIds": [
+            "lex_expand",
+            "lex_decline"
+          ],
           "wordEn": "expand / decline",
           "audioText": "expand, decline",
           "icon": "maximize",
-          "phoneticHintAz": "«ik-SPƏND» (genişlənmək) | «di-KLAYN» (enmək / tənəzzül etmək)",
+          "phoneticHintAz": "«ik-SPƏND» | «di-KLAYN»",
           "promptAz": "«expand» və «decline» felləri nə bildirir?",
           "options": [
             "genişlənmək və enmək (tənəzzül etmək)",
@@ -492,20 +794,29 @@
         {
           "id": "u27-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_replace"],
+          "lexemeIds": [
+            "lex_replace"
+          ],
           "wordEn": "replace",
           "audioText": "replace",
           "icon": "repeat",
           "phoneticHintAz": "«ri-PLEYS» — vurğu ikinci hecadadır",
           "promptAz": "«replace» feli nə deməkdir?",
-          "options": ["əvəz etmək", "qorumaq", "təmir etmək", "genişlənmək"],
+          "options": [
+            "əvəz etmək",
+            "qorumaq",
+            "təmir etmək",
+            "genişlənmək"
+          ],
           "correctAnswer": "əvəz etmək",
           "explanationAz": "«replace A with B» — köhnə bir şeyi yenisi ilə əvəz etmək."
         },
         {
           "id": "u27-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_shortage"],
+          "lexemeIds": [
+            "lex_shortage"
+          ],
           "wordEn": "shortage",
           "audioText": "shortage",
           "icon": "battery_low",
@@ -523,11 +834,14 @@
         {
           "id": "u27-l3-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_demand", "lex_supply"],
+          "lexemeIds": [
+            "lex_demand",
+            "lex_supply"
+          ],
           "wordEn": "demand / supply",
           "audioText": "demand, supply",
           "icon": "layers",
-          "phoneticHintAz": "«di-MƏND» (tələbat) | «sı-PLAY» (təklif / təchizat)",
+          "phoneticHintAz": "«di-MƏND» | «sı-PLAY»",
           "promptAz": "«demand» və «supply» cütlüyü nə deməkdir?",
           "options": [
             "tələbat və təklif (təchizat)",
@@ -541,26 +855,51 @@
         {
           "id": "u27-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_population", "lex_continue", "lex_to", "lex_increase", "lex_rapidly", "lex_year"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_population",
+            "lex_continue",
+            "lex_to",
+            "lex_increase",
+            "lex_rapidly",
+            "lex_year"
+          ],
           "promptAz": "Düzgün trend felini seçin: «Əhali hər il sürətlə artmağa davam edir.»",
           "translationAz": "Əhali hər il sürətlə artmağa davam edir.",
           "sentenceBefore": "The population continues to",
           "sentenceAfter": "rapidly every year.",
           "audioText": "The population continues to increase rapidly every year.",
-          "options": ["increase", "decline", "replace"],
+          "options": [
+            "increase",
+            "decline",
+            "replace"
+          ],
           "correctAnswer": "increase",
           "explanationAz": "Sürətlə «artmaq» üçün «increase» seçilir."
         },
         {
           "id": "u27-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_because", "lex_water", "lex_shortage", "lex_the", "lex_city", "lex_must", "lex_save", "lex_energy"],
-          "promptAz": "Düzgün sözü seçin: «Ciddi su qıtlığına görə şəhər enerjiyə qənaət etməlidir.»",
-          "translationAz": "Ciddi su qıtlığına görə şəhər enerjiyə qənaət etməlidir.",
+          "lexemeIds": [
+            "lex_because",
+            "lex_water",
+            "lex_shortage",
+            "lex_the",
+            "lex_city",
+            "lex_must",
+            "lex_save",
+            "lex_energy"
+          ],
+          "promptAz": "Boşluğu doldurun: «Ciddi su qıtlığına görə şəhər suya qənaət etməlidir.»",
+          "translationAz": "Ciddi su qıtlığına görə şəhər suya qənaət etməlidir.",
           "sentenceBefore": "Because of a serious water",
-          "sentenceAfter": ", the city must save energy.",
-          "audioText": "Because of a serious water shortage, the city must save energy.",
-          "options": ["shortage", "supply", "trend"],
+          "sentenceAfter": ", the city must save water.",
+          "audioText": "Because of a serious water shortage, the city must save water.",
+          "options": [
+            "shortage",
+            "supply",
+            "trend"
+          ],
           "correctAnswer": "shortage",
           "explanationAz": "«water shortage» = su qıtlığı / su çatışmazlığı."
         },
@@ -568,46 +907,148 @@
           "id": "u27-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_company", "lex_will", "lex_expand", "lex_new", "lex_next", "lex_year"],
-          "prompt": "Şirkət gələn il yeni bazara genişlənəcək.",
+          "lexemeIds": [
+            "lex_the",
+            "lex_company",
+            "lex_will",
+            "lex_expand",
+            "lex_new",
+            "lex_next",
+            "lex_year"
+          ],
+          "prompt": "Şirkət gələn il yeni bazara doğru genişlənəcək.",
           "audioText": "The company will expand into a new market next year.",
           "correctSentence": "The company will expand into a new market next year",
-          "tiles": ["The", "company", "will", "expand", "into", "a", "new", "market", "next", "year", "decline", "replace"],
-          "explanationAz": "«expand into a new market» — yeni bazara doğru genişlənmək."
+          "tiles": [
+            "The",
+            "company",
+            "will",
+            "expand",
+            "into",
+            "a",
+            "new",
+            "market",
+            "next",
+            "year",
+            "decline",
+            "replace"
+          ],
+          "explanationAz": "«expand into a new market» — yeni bazara doğru genişlənmək.",
+          "acceptedAnswers": [
+            "Next year the company will expand into a new market"
+          ]
         },
         {
           "id": "u27-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_when", "lex_demand", "lex_increase", "lex_supply", "lex_can", "lex_decrease"],
+          "lexemeIds": [
+            "lex_when",
+            "lex_demand",
+            "lex_increase",
+            "lex_supply",
+            "lex_can",
+            "lex_decrease"
+          ],
           "prompt": "Tələbat artanda təklif azala bilər.",
           "audioText": "When demand increases, supply can decrease.",
           "correctSentence": "When demand increases supply can decrease",
-          "tiles": ["When", "demand", "increases", "supply", "can", "decrease", "shortage", "expand"],
-          "explanationAz": "«demand» tək olduğuna görə «increases», «can» modal felindən sonra isə sadə forma «decrease» işlənir."
+          "tiles": [
+            "When",
+            "demand",
+            "increases",
+            "supply",
+            "can",
+            "decrease",
+            "shortage",
+            "expand"
+          ],
+          "explanationAz": "«demand» tək olduğuna görə «increases», «can» modal felindən sonra isə sadə forma «decrease» işlənir.",
+          "acceptedAnswers": [
+            "Supply can decrease when demand increases"
+          ]
         },
         {
           "id": "u27-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_old", "lex_machine", "lex_will", "lex_gradually", "lex_decline", "lex_new", "lex_device", "lex_replace", "lex_them"],
+          "lexemeIds": [
+            "lex_old",
+            "lex_machine",
+            "lex_will",
+            "lex_gradually",
+            "lex_decline",
+            "lex_new",
+            "lex_device",
+            "lex_replace",
+            "lex_them"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Old machines will gradually decline as new devices replace them.",
           "meaningAz": "Yeni cihazlar onları əvəz etdikcə köhnə maşınlar tədricən azalacaq.",
           "correctSentence": "Old machines will gradually decline as new devices replace them",
-          "tiles": ["Old", "machines", "will", "gradually", "decline", "as", "new", "devices", "replace", "them", "expand", "supply"],
+          "tiles": [
+            "Old",
+            "machines",
+            "will",
+            "gradually",
+            "decline",
+            "as",
+            "new",
+            "devices",
+            "replace",
+            "them",
+            "expand",
+            "supply"
+          ],
           "explanationAz": "«will gradually decline» (tədricən azalacaq) + «as new devices replace them» (yeni cihazlar onları əvəz etdikcə)."
         },
         {
           "id": "u27-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_increase", "lex_decrease", "lex_expand", "lex_shortage", "lex_supply"],
+          "lexemeIds": [
+            "lex_increase",
+            "lex_decrease",
+            "lex_expand",
+            "lex_shortage",
+            "lex_supply"
+          ],
           "promptAz": "Trend və təchizat sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "artmaq", "en": "increase", "audioText": "increase", "lexemeId": "lex_increase" },
-            { "id": "p2", "az": "azalmaq", "en": "decrease", "audioText": "decrease", "lexemeId": "lex_decrease" },
-            { "id": "p3", "az": "genişlənmək", "en": "expand", "audioText": "expand", "lexemeId": "lex_expand" },
-            { "id": "p4", "az": "qıtlıq", "en": "shortage", "audioText": "shortage", "lexemeId": "lex_shortage" },
-            { "id": "p5", "az": "təklif / təchizat", "en": "supply", "audioText": "supply", "lexemeId": "lex_supply" }
+            {
+              "id": "p1",
+              "az": "artmaq",
+              "en": "increase",
+              "audioText": "increase",
+              "lexemeId": "lex_increase"
+            },
+            {
+              "id": "p2",
+              "az": "azalmaq",
+              "en": "decrease",
+              "audioText": "decrease",
+              "lexemeId": "lex_decrease"
+            },
+            {
+              "id": "p3",
+              "az": "genişlənmək",
+              "en": "expand",
+              "audioText": "expand",
+              "lexemeId": "lex_expand"
+            },
+            {
+              "id": "p4",
+              "az": "qıtlıq",
+              "en": "shortage",
+              "audioText": "shortage",
+              "lexemeId": "lex_shortage"
+            },
+            {
+              "id": "p5",
+              "az": "təklif / təchizat",
+              "en": "supply",
+              "audioText": "supply",
+              "lexemeId": "lex_supply"
+            }
           ],
           "explanationAz": "Mükəmməl! Trend felləri və tələb–təklif lüğəti möhkəmləndi."
         },
@@ -615,12 +1056,25 @@
           "id": "u27-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_will", "lex_the", "lex_water", "lex_shortage", "lex_decrease", "lex_this", "lex_decade"],
+          "lexemeIds": [
+            "lex_will",
+            "lex_the",
+            "lex_water",
+            "lex_shortage",
+            "lex_decrease",
+            "lex_this",
+            "lex_decade"
+          ],
           "prompt": "Bu onillikdə su qıtlığı azalacaqmı?",
           "audioText": "Will the water shortage decrease this decade?",
           "correctAnswer": "Will the water shortage decrease this decade",
           "acceptedAnswers": [
-            "Will water shortage decrease this decade"
+            "Will water shortage decrease this decade",
+            "Will the water shortage decline this decade",
+            "Will water shortage decline this decade",
+            "Will the water shortage decrease in this decade",
+            "Will water shortage decrease in this decade",
+            "Will the water shortage decline in this decade"
           ],
           "explanationAz": "Sualda «Will + mübtəda + V1» söz sırası saxlanır: «Will the water shortage decrease this decade?»"
         }
@@ -639,11 +1093,14 @@
         {
           "id": "u27-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_artificial", "lex_automated"],
+          "lexemeIds": [
+            "lex_artificial",
+            "lex_automated"
+          ],
           "wordEn": "artificial / automated",
           "audioText": "artificial, automated",
           "icon": "laptop",
-          "phoneticHintAz": "«ar-ti-Fİ-şıl» (süni) | «O:-tı-mey-tid» (avtomatlaşdırılmış)",
+          "phoneticHintAz": "«ar-ti-Fİ-şıl» | «O:-tı-mey-tid»",
           "promptAz": "«artificial» və «automated» sifətləri nə deməkdir?",
           "options": [
             "süni və avtomatlaşdırılmış",
@@ -657,11 +1114,14 @@
         {
           "id": "u27-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_renewable", "lex_sustainable"],
+          "lexemeIds": [
+            "lex_renewable",
+            "lex_sustainable"
+          ],
           "wordEn": "renewable / sustainable",
           "audioText": "renewable, sustainable",
           "icon": "leaf",
-          "phoneticHintAz": "«ri-NU:-ı-bıl» (bərpa olunan) | «sı-STEY-nı-bıl» (davamlı)",
+          "phoneticHintAz": "«ri-NU:-ı-bıl» | «sı-STEY-nı-bıl»",
           "promptAz": "«renewable» və «sustainable» sifətlərinin mənası nədir?",
           "options": [
             "bərpa olunan və davamlı (dayanıqlı)",
@@ -675,7 +1135,9 @@
         {
           "id": "u27-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_global"],
+          "lexemeIds": [
+            "lex_global"
+          ],
           "wordEn": "global",
           "audioText": "global",
           "icon": "globe",
@@ -693,7 +1155,9 @@
         {
           "id": "u27-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_urban"],
+          "lexemeIds": [
+            "lex_urban"
+          ],
           "wordEn": "urban",
           "audioText": "urban",
           "icon": "building",
@@ -711,7 +1175,9 @@
         {
           "id": "u27-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_rural"],
+          "lexemeIds": [
+            "lex_rural"
+          ],
           "wordEn": "rural",
           "audioText": "rural",
           "icon": "trees",
@@ -729,26 +1195,50 @@
         {
           "id": "u27-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_is", "lex_a", "lex_clean", "lex_and", "lex_renewable", "lex_energy"],
+          "lexemeIds": [
+            "lex_is",
+            "lex_a",
+            "lex_clean",
+            "lex_and",
+            "lex_renewable",
+            "lex_energy"
+          ],
           "promptAz": "Düzgün sifəti seçin: «Günəş enerjisi təmiz və bərpa olunan enerji mənbəyidir.»",
           "translationAz": "Günəş enerjisi təmiz və bərpa olunan enerji mənbəyidir.",
           "sentenceBefore": "Solar power is a clean and",
           "sentenceAfter": "energy source.",
           "audioText": "Solar power is a clean and renewable energy source.",
-          "options": ["renewable", "artificial", "rural"],
+          "options": [
+            "renewable",
+            "artificial",
+            "rural"
+          ],
           "correctAnswer": "renewable",
           "explanationAz": "Günəş enerjisi təbii şəkildə yeniləndiyi üçün «renewable energy» adlanır."
         },
         {
           "id": "u27-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_in", "lex_rural", "lex_people", "lex_live", "lex_from", "lex_big", "lex_crowded", "lex_city"],
+          "lexemeIds": [
+            "lex_in",
+            "lex_rural",
+            "lex_people",
+            "lex_live",
+            "lex_from",
+            "lex_big",
+            "lex_crowded",
+            "lex_city"
+          ],
           "promptAz": "Düzgün sözü seçin: «Kənd ərazilərində insanlar böyük sıx şəhərlərdən uzaqda yaşayırlar.»",
           "translationAz": "Kənd ərazilərində insanlar böyük sıx şəhərlərdən uzaqda yaşayırlar.",
           "sentenceBefore": "In",
           "sentenceAfter": "areas, people live far from big crowded cities.",
           "audioText": "In rural areas, people live far from big crowded cities.",
-          "options": ["rural", "urban", "global"],
+          "options": [
+            "rural",
+            "urban",
+            "global"
+          ],
           "correctAnswer": "rural",
           "explanationAz": "Böyük şəhərlərdən kənarda yerləşən yerlər «rural areas» (kənd əraziləri) adlanır."
         },
@@ -756,46 +1246,140 @@
           "id": "u27-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_automated", "lex_will", "lex_replace", "lex_many", "lex_job", "lex_in", "lex_factory"],
+          "lexemeIds": [
+            "lex_automated",
+            "lex_will",
+            "lex_replace",
+            "lex_many",
+            "lex_job",
+            "lex_in",
+            "lex_factory"
+          ],
           "prompt": "Avtomatlaşdırılmış sistemlər zavodlarda bir çox işi əvəz edəcək.",
           "audioText": "Automated systems will replace many jobs in factories.",
           "correctSentence": "Automated systems will replace many jobs in factories",
-          "tiles": ["Automated", "systems", "will", "replace", "many", "jobs", "in", "factories", "rural", "artificial"],
+          "tiles": [
+            "Automated",
+            "systems",
+            "will",
+            "replace",
+            "many",
+            "jobs",
+            "in",
+            "factories",
+            "rural",
+            "artificial"
+          ],
           "explanationAz": "«automated systems» = avtomatlaşdırılmış sistemlər; «will replace» = əvəz edəcək."
         },
         {
           "id": "u27-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_artificial", "lex_technology", "lex_is", "lex_rapidly", "lex_change", "lex_global", "lex_education"],
-          "prompt": "Süni texnologiya qlobal təhsili sürətlə dəyişir.",
-          "audioText": "Artificial technology is rapidly changing global education.",
-          "correctSentence": "Artificial technology is rapidly changing global education",
-          "tiles": ["Artificial", "technology", "is", "rapidly", "changing", "global", "education", "urban", "renewable"],
-          "explanationAz": "«is rapidly changing» = sürətlə dəyişməkdədir; «global education» = qlobal təhsil."
+          "lexemeIds": [
+            "lex_artificial",
+            "lex_technology",
+            "lex_is",
+            "lex_rapidly",
+            "lex_change",
+            "lex_global",
+            "lex_education"
+          ],
+          "prompt": "Süni intellekt qlobal təhsili sürətlə dəyişdirir.",
+          "audioText": "Artificial intelligence is rapidly changing global education.",
+          "correctSentence": "Artificial intelligence is rapidly changing global education",
+          "tiles": [
+            "Artificial",
+            "intelligence",
+            "is",
+            "rapidly",
+            "changing",
+            "global",
+            "education",
+            "urban",
+            "renewable"
+          ],
+          "explanationAz": "«is rapidly changing» = sürətlə dəyişməkdədir; «global education» = qlobal təhsil.",
+          "acceptedAnswers": [
+            "Artificial intelligence is changing global education rapidly"
+          ]
         },
         {
           "id": "u27-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_sustainable", "lex_help", "lex_urban", "lex_and", "lex_rural", "lex_community"],
+          "lexemeIds": [
+            "lex_sustainable",
+            "lex_help",
+            "lex_urban",
+            "lex_and",
+            "lex_rural",
+            "lex_community"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Sustainable growth helps both urban and rural communities.",
           "meaningAz": "Davamlı inkişaf həm şəhər, həm də kənd icmalarına kömək edir.",
           "correctSentence": "Sustainable growth helps both urban and rural communities",
-          "tiles": ["Sustainable", "growth", "helps", "both", "urban", "and", "rural", "communities", "global", "automated"],
+          "tiles": [
+            "Sustainable",
+            "growth",
+            "helps",
+            "both",
+            "urban",
+            "and",
+            "rural",
+            "communities",
+            "global",
+            "automated"
+          ],
           "explanationAz": "«both urban and rural communities» = həm şəhər, həm də kənd icmaları."
         },
         {
           "id": "u27-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_artificial", "lex_automated", "lex_renewable", "lex_sustainable", "lex_global"],
+          "lexemeIds": [
+            "lex_artificial",
+            "lex_automated",
+            "lex_renewable",
+            "lex_sustainable",
+            "lex_global"
+          ],
           "promptAz": "Müasir texnologiya və ekologiya sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "süni", "en": "artificial", "audioText": "artificial", "lexemeId": "lex_artificial" },
-            { "id": "p2", "az": "avtomatlaşdırılmış", "en": "automated", "audioText": "automated", "lexemeId": "lex_automated" },
-            { "id": "p3", "az": "bərpa olunan", "en": "renewable", "audioText": "renewable", "lexemeId": "lex_renewable" },
-            { "id": "p4", "az": "davamlı / dayanıqlı", "en": "sustainable", "audioText": "sustainable", "lexemeId": "lex_sustainable" },
-            { "id": "p5", "az": "qlobal", "en": "global", "audioText": "global", "lexemeId": "lex_global" }
+            {
+              "id": "p1",
+              "az": "süni",
+              "en": "artificial",
+              "audioText": "artificial",
+              "lexemeId": "lex_artificial"
+            },
+            {
+              "id": "p2",
+              "az": "avtomatlaşdırılmış",
+              "en": "automated",
+              "audioText": "automated",
+              "lexemeId": "lex_automated"
+            },
+            {
+              "id": "p3",
+              "az": "bərpa olunan",
+              "en": "renewable",
+              "audioText": "renewable",
+              "lexemeId": "lex_renewable"
+            },
+            {
+              "id": "p4",
+              "az": "davamlı / dayanıqlı",
+              "en": "sustainable",
+              "audioText": "sustainable",
+              "lexemeId": "lex_sustainable"
+            },
+            {
+              "id": "p5",
+              "az": "qlobal",
+              "en": "global",
+              "audioText": "global",
+              "lexemeId": "lex_global"
+            }
           ],
           "explanationAz": "Əla! Bütün 30 yeni Bölmə 27 sözünü öyrəndiniz!"
         },
@@ -803,14 +1387,24 @@
           "id": "u27-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_by_next_year", "lex_this", "lex_city", "lex_will", "lex_renewable", "lex_energy"],
+          "lexemeIds": [
+            "lex_by_next_year",
+            "lex_this",
+            "lex_city",
+            "lex_will",
+            "lex_renewable",
+            "lex_energy"
+          ],
           "prompt": "Gələn ilə qədər bu şəhər bərpa olunan enerjidən istifadə etməkdə olacaq.",
           "contextHintAz": "«will be using» davamlı gələcək formasından istifadə edin",
           "audioText": "By next year, this city will be using renewable energy.",
           "correctAnswer": "By next year, this city will be using renewable energy",
           "acceptedAnswers": [
             "By next year, this city will use renewable energy",
-            "By next year, this city will have used renewable energy"
+            "By next year, this city will have used renewable energy",
+            "This city will be using renewable energy by next year",
+            "This city will use renewable energy by next year",
+            "This city will have used renewable energy by next year"
           ],
           "explanationAz": "«will be using» gələn il davam edən prosesi, «renewable energy» isə bərpa olunan enerjini bildirir."
         }
@@ -829,39 +1423,79 @@
         {
           "id": "u27-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_this", "lex_decade", "lex_technology", "lex_will", "lex_have", "lex_transform", "lex_our", "lex_routine"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_decade",
+            "lex_technology",
+            "lex_will",
+            "lex_have",
+            "lex_transform",
+            "lex_our",
+            "lex_routine"
+          ],
           "promptAz": "Düzgün zaman formasını seçin: «Bu onilliyin sonuna qədər texnologiya gündəlik rejimimizi tamamilə dəyişdirmiş olacaq.»",
           "translationAz": "Bu onilliyin sonuna qədər texnologiya gündəlik rejimimizi tamamilə dəyişdirmiş olacaq.",
           "sentenceBefore": "By the end of this decade, technology",
           "sentenceAfter": "our daily routine.",
           "audioText": "By the end of this decade, technology will have transformed our daily routine.",
-          "options": ["will have transformed", "will transformed", "will be transform"],
+          "options": [
+            "will have transformed",
+            "will transformed",
+            "will be transform"
+          ],
           "correctAnswer": "will have transformed",
           "explanationAz": "«By the end of this decade» son tarix olduğu üçün «will have + V3» («will have transformed») işlənir!"
         },
         {
           "id": "u27-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_tomorrow", "lex_at", "lex_nine", "lex_oclock", "lex_i", "lex_will", "lex_wait", "lex_for", "lex_you", "lex_airport"],
+          "lexemeIds": [
+            "lex_tomorrow",
+            "lex_at",
+            "lex_nine",
+            "lex_oclock",
+            "lex_i",
+            "lex_will",
+            "lex_wait",
+            "lex_for",
+            "lex_you",
+            "lex_airport"
+          ],
           "promptAz": "Gələcəkdə davamlı zamanı seçin: «Sabah saat doqquzda mən hava limanında səni gözləməkdə olacağam.»",
           "translationAz": "Sabah saat doqquzda mən hava limanında səni gözləməkdə olacağam.",
           "sentenceBefore": "Tomorrow at nine o'clock, I",
           "sentenceAfter": "for you at the airport.",
           "audioText": "Tomorrow at nine o'clock, I will be waiting for you at the airport.",
-          "options": ["will be waiting", "will waited", "will have wait"],
+          "options": [
+            "will be waiting",
+            "will waited",
+            "will have wait"
+          ],
           "correctAnswer": "will be waiting",
           "explanationAz": "Konkret gələcək saatda davam edən proses üçün «will be waiting» seçilir."
         },
         {
           "id": "u27-l5-e03",
           "type": "fill_blank",
-          "lexemeIds": ["lex_global", "lex_demand", "lex_for", "lex_sustainable", "lex_energy", "lex_is", "lex_year"],
+          "lexemeIds": [
+            "lex_global",
+            "lex_demand",
+            "lex_for",
+            "lex_sustainable",
+            "lex_energy",
+            "lex_is",
+            "lex_year"
+          ],
           "promptAz": "Düzgün sözü seçin: «Davamlı enerjiyə qlobal tələbat hər il artır.»",
           "translationAz": "Davamlı enerjiyə qlobal tələbat hər il artır.",
           "sentenceBefore": "Global",
           "sentenceAfter": "for sustainable energy is growing every year.",
           "audioText": "Global demand for sustainable energy is growing every year.",
-          "options": ["demand", "shortage", "decade"],
+          "options": [
+            "demand",
+            "shortage",
+            "decade"
+          ],
           "correctAnswer": "demand",
           "explanationAz": "«demand for sustainable energy» = davamlı enerjiyə tələbat."
         },
@@ -869,68 +1503,212 @@
           "id": "u27-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_urban", "lex_population", "lex_will", "lex_increase", "lex_rapidly", "lex_this", "lex_century"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_urban",
+            "lex_population",
+            "lex_will",
+            "lex_increase",
+            "lex_rapidly",
+            "lex_this",
+            "lex_century"
+          ],
           "prompt": "Bu əsrdə şəhər əhalisi sürətlə artacaq.",
           "audioText": "The urban population will increase rapidly this century.",
           "correctSentence": "The urban population will increase rapidly this century",
-          "tiles": ["The", "urban", "population", "will", "increase", "rapidly", "this", "century", "rural", "decrease"],
-          "explanationAz": "«The urban population will increase rapidly this century.»"
+          "tiles": [
+            "The",
+            "urban",
+            "population",
+            "will",
+            "increase",
+            "rapidly",
+            "this",
+            "century",
+            "rural",
+            "decrease"
+          ],
+          "explanationAz": "«The urban population will increase rapidly this century.»",
+          "acceptedAnswers": [
+            "This century the urban population will increase rapidly",
+            "The urban population will rapidly increase this century",
+            "This century the urban population will rapidly increase"
+          ]
         },
         {
           "id": "u27-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_automated", "lex_device", "lex_will", "lex_gradually", "lex_replace", "lex_old", "lex_machine"],
+          "lexemeIds": [
+            "lex_automated",
+            "lex_device",
+            "lex_will",
+            "lex_gradually",
+            "lex_replace",
+            "lex_old",
+            "lex_machine"
+          ],
           "prompt": "Avtomatlaşdırılmış cihazlar köhnə maşınları tədricən əvəz edəcək.",
           "audioText": "Automated devices will gradually replace old machines.",
           "correctSentence": "Automated devices will gradually replace old machines",
-          "tiles": ["Automated", "devices", "will", "gradually", "replace", "old", "machines", "rapidly", "decline"],
-          "explanationAz": "«will gradually replace» — zərf «will» ilə «replace» arasında yerləşir."
+          "tiles": [
+            "Automated",
+            "devices",
+            "will",
+            "gradually",
+            "replace",
+            "old",
+            "machines",
+            "rapidly",
+            "decline"
+          ],
+          "explanationAz": "«will gradually replace» — zərf «will» ilə «replace» arasında yerləşir.",
+          "acceptedAnswers": [
+            "Automated devices will replace old machines gradually"
+          ]
         },
         {
           "id": "u27-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_the", "lex_forecast", "lex_predict", "lex_decline", "lex_in", "lex_global", "lex_demand"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_forecast",
+            "lex_predict",
+            "lex_decline",
+            "lex_in",
+            "lex_global",
+            "lex_demand"
+          ],
           "prompt": "The forecast predicts a decline in global oil demand.",
           "audioText": "The forecast predicts a decline in global oil demand.",
           "correctSentence": "Proqnoz qlobal neft tələbatında azalma olacağını göstərir",
-          "tiles": ["Proqnoz", "qlobal", "neft", "tələbatında", "azalma", "olacağını", "göstərir", "artım", "kənd"],
+          "tiles": [
+            "Proqnoz",
+            "qlobal",
+            "neft",
+            "tələbatında",
+            "azalma",
+            "olacağını",
+            "göstərir",
+            "artım",
+            "kənd"
+          ],
           "explanationAz": "«The forecast predicts a decline in global oil demand.» — «a decline in» = nədəsə azalma."
         },
         {
           "id": "u27-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_by_next_year", "lex_we", "lex_will", "lex_have", "lex_expand", "lex_our", "lex_renewable", "lex_energy", "lex_supply"],
+          "lexemeIds": [
+            "lex_by_next_year",
+            "lex_we",
+            "lex_will",
+            "lex_have",
+            "lex_expand",
+            "lex_our",
+            "lex_renewable",
+            "lex_energy",
+            "lex_supply"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "By next year, we will have expanded our renewable energy supply.",
           "meaningAz": "Gələn ilə qədər bərpa olunan enerji təchizatımızı genişləndirmiş olacağıq.",
           "correctSentence": "By next year we will have expanded our renewable energy supply",
-          "tiles": ["By", "next", "year", "we", "will", "have", "expanded", "our", "renewable", "energy", "supply", "shortage", "declined"],
+          "tiles": [
+            "By",
+            "next",
+            "year",
+            "we",
+            "will",
+            "have",
+            "expanded",
+            "our",
+            "renewable",
+            "energy",
+            "supply",
+            "shortage",
+            "declined"
+          ],
           "explanationAz": "«By next year» + «will have expanded» — gələcəkdə tamamlanmış genişlənmə."
         },
         {
           "id": "u27-l5-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_eventually", "lex_sustainable", "lex_trend", "lex_will", "lex_constantly", "lex_generation"],
+          "lexemeIds": [
+            "lex_eventually",
+            "lex_sustainable",
+            "lex_trend",
+            "lex_will",
+            "lex_constantly",
+            "lex_generation",
+            "lex_new"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Eventually, sustainable trends will constantly shape every new generation.",
           "meaningAz": "Nəhayət, davamlı trendlər hər yeni nəsli daim formalaşdıracaq.",
           "correctSentence": "Eventually sustainable trends will constantly shape every new generation",
-          "tiles": ["Eventually", "sustainable", "trends", "will", "constantly", "shape", "every", "new", "generation", "century", "rapidly"],
+          "tiles": [
+            "Eventually",
+            "sustainable",
+            "trends",
+            "will",
+            "constantly",
+            "shape",
+            "every",
+            "new",
+            "generation",
+            "century",
+            "rapidly"
+          ],
           "explanationAz": "«Eventually, sustainable trends will constantly shape every new generation.»"
         },
         {
           "id": "u27-l5-e09",
           "type": "match_pairs",
-          "lexemeIds": ["lex_launch", "lex_predict", "lex_decline", "lex_urban", "lex_rural"],
+          "lexemeIds": [
+            "lex_launch",
+            "lex_predict",
+            "lex_decline",
+            "lex_urban",
+            "lex_rural"
+          ],
           "promptAz": "Bölmə 27-nin əsas sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "işə salmaq", "en": "launch", "audioText": "launch", "lexemeId": "lex_launch" },
-            { "id": "p2", "az": "proqnozlaşdırmaq", "en": "predict", "audioText": "predict", "lexemeId": "lex_predict" },
-            { "id": "p3", "az": "enmək / azalmaq", "en": "decline", "audioText": "decline", "lexemeId": "lex_decline" },
-            { "id": "p4", "az": "şəhərə aid", "en": "urban", "audioText": "urban", "lexemeId": "lex_urban" },
-            { "id": "p5", "az": "kəndə aid", "en": "rural", "audioText": "rural", "lexemeId": "lex_rural" }
+            {
+              "id": "p1",
+              "az": "işə salmaq",
+              "en": "launch",
+              "audioText": "launch",
+              "lexemeId": "lex_launch"
+            },
+            {
+              "id": "p2",
+              "az": "proqnozlaşdırmaq",
+              "en": "predict",
+              "audioText": "predict",
+              "lexemeId": "lex_predict"
+            },
+            {
+              "id": "p3",
+              "az": "enmək / azalmaq",
+              "en": "decline",
+              "audioText": "decline",
+              "lexemeId": "lex_decline"
+            },
+            {
+              "id": "p4",
+              "az": "şəhərə aid",
+              "en": "urban",
+              "audioText": "urban",
+              "lexemeId": "lex_urban"
+            },
+            {
+              "id": "p5",
+              "az": "kəndə aid",
+              "en": "rural",
+              "audioText": "rural",
+              "lexemeId": "lex_rural"
+            }
           ],
           "explanationAz": "Bölmə 27 lüğətini əla təkrarladınız!"
         },
@@ -938,13 +1716,24 @@
           "id": "u27-l5-e10",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_artificial", "lex_will", "lex_have", "lex_transform", "lex_urban"],
+          "lexemeIds": [
+            "lex_artificial",
+            "lex_will",
+            "lex_have",
+            "lex_transform",
+            "lex_urban"
+          ],
           "prompt": "By 2030, artificial intelligence will have transformed urban transport.",
           "audioText": "By 2030, artificial intelligence will have transformed urban transport.",
           "correctAnswer": "2030-cu ilə qədər süni intellekt şəhər nəqliyyatını dəyişdirmiş olacaq",
           "acceptedAnswers": [
             "2030-cu ilə kimi süni intellekt şəhər nəqliyyatını dəyişdirmiş olacaq",
-            "2030-cu ilə qədər süni intellekt şəhər nəqliyyatını dəyişmiş olacaq"
+            "2030-cu ilə qədər süni intellekt şəhər nəqliyyatını dəyişmiş olacaq",
+            "2030-cu ilə qədər süni intellekt şəhər nəqliyyatını tamamilə dəyişdirmiş olacaq",
+            "2030-cu ilə kimi süni intellekt şəhər nəqliyyatını tamamilə dəyişdirmiş olacaq",
+            "2030-cu ilə kimi süni intellekt şəhər nəqliyyatını dəyişmiş olacaq",
+            "2030-a qədər süni intellekt şəhər nəqliyyatını dəyişdirmiş olacaq",
+            "Süni intellekt 2030-cu ilə qədər şəhər nəqliyyatını dəyişdirmiş olacaq"
           ],
           "explanationAz": "«will have transformed» = dəyişdirmiş olacaq; «artificial intelligence» = süni intellekt."
         },
@@ -952,13 +1741,28 @@
           "id": "u27-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_should", "lex_new", "lex_forecast", "lex_in_advance", "lex_and", "lex_launch", "lex_the", "lex_service"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_should",
+            "lex_new",
+            "lex_forecast",
+            "lex_in_advance",
+            "lex_and",
+            "lex_launch",
+            "lex_the",
+            "lex_service"
+          ],
           "prompt": "Biz əvvəlcədən yeni bir proqnoz hazırlamalı və xidməti işə salmalıyıq.",
           "audioText": "We should prepare a new forecast in advance and launch the service.",
           "correctAnswer": "We should prepare a new forecast in advance and launch the service",
           "acceptedAnswers": [
             "We must prepare a new forecast in advance and launch the service",
-            "We should make a new forecast in advance and launch the service"
+            "We should make a new forecast in advance and launch the service",
+            "We must make a new forecast in advance and launch the service",
+            "We have to prepare a new forecast in advance and launch the service",
+            "We have to make a new forecast in advance and launch the service",
+            "We need to prepare a new forecast in advance and launch the service",
+            "We need to make a new forecast in advance and launch the service"
           ],
           "explanationAz": "«prepare a new forecast in advance» + «launch the service» — əvvəlcədən proqnoz hazırlayıb xidməti işə salmaq."
         },
@@ -966,13 +1770,35 @@
           "id": "u27-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_if", "lex_the", "lex_water", "lex_shortage", "lex_in", "lex_rural", "lex_does", "lex_not", "lex_decrease", "lex_demand", "lex_will", "lex_increase", "lex_rapidly"],
+          "lexemeIds": [
+            "lex_if",
+            "lex_the",
+            "lex_water",
+            "lex_shortage",
+            "lex_in",
+            "lex_rural",
+            "lex_does",
+            "lex_not",
+            "lex_decrease",
+            "lex_demand",
+            "lex_will",
+            "lex_increase",
+            "lex_rapidly"
+          ],
           "prompt": "Kənd ərazilərində su qıtlığı azalmasa, tələbat sürətlə artacaq.",
           "audioText": "If the water shortage in rural areas does not decrease, demand will increase rapidly.",
           "correctAnswer": "If the water shortage in rural areas does not decrease, demand will increase rapidly",
           "acceptedAnswers": [
             "If water shortage in rural areas does not decrease, demand will increase rapidly",
-            "Unless the water shortage in rural areas decreases, demand will increase rapidly"
+            "Unless the water shortage in rural areas decreases, demand will increase rapidly",
+            "Demand will increase rapidly if the water shortage in rural areas does not decrease",
+            "Demand will increase rapidly if water shortage in rural areas does not decrease",
+            "Demand will increase rapidly unless the water shortage in rural areas decreases",
+            "Demand will increase rapidly unless water shortage in rural areas decreases",
+            "Unless water shortage in rural areas decreases, demand will increase rapidly",
+            "If the water shortage in rural areas does not decline, demand will increase rapidly",
+            "If the water shortage in rural areas does not decrease, demand will rapidly increase",
+            "If the water shortage in rural areas does not decrease, the demand will increase rapidly"
           ],
           "explanationAz": "Təbriklər! Bölmə 27-ni (Gələcəkdə davamlı/bitmiş zaman və qlobal trendləri) uğurla tamamladınız!"
         }

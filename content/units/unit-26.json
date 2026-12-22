@@ -15,14 +15,14 @@
         "explanationAz": "Dəlilə baxaraq bir şeyin mütləq baş verdiyini düşünəndə «must have + V3» («-mış olmalı»), tam mümkünsüz olduğunu düşünəndə isə «can't have + V3» («-mış ola bilməz») işlənir. Ən böyük B2 səhvi keçmiş inkar ehtimalı üçün «mustn't have» yazmaqdır — «mustn't have» yanlışdır, əvəzinə həmişə «can't have» (və ya «couldn't have») işlədin!",
         "contrastPairs": [
           {
-            "az": "O (kişi) telefonunu evdə unutmuş olmalıdır.",
+            "az": "O (kişi), telefonunu evdə unutmuş olmalıdır.",
             "en": "He must have forgotten his phone at home.",
             "audioText": "He must have forgotten his phone at home.",
             "wrongEn": "He must forget his phone yesterday.",
             "noteAz": "Keçmişdə güclü ehtimal («-mış olmalı») = «must have + V3»!"
           },
           {
-            "az": "O (qadın) qatarla getmiş ola bilməz; bileti yoxdur.",
+            "az": "O (qadın), qatarla getmiş ola bilməz; bileti yoxdur.",
             "en": "She can't have taken the train; she has no ticket.",
             "audioText": "She can't have taken the train; she has no ticket.",
             "wrongEn": "She mustn't have taken the train; she has no ticket.",
@@ -61,7 +61,7 @@
             "noteAz": "«must have told» = «demiş olmalısan» (ehtimal); «should have told» = «deməli idin» (tənqid)!"
           },
           {
-            "az": "O (kişi) dəlil olmadan günahı fərz etməməli idi.",
+            "az": "O (kişi), dəlil olmadan günahkar olduğunu fərz etməməli idi.",
             "en": "He should not have assumed guilt without proof.",
             "audioText": "He should not have assumed guilt without proof.",
             "noteAz": "Keçmişdə səhv qərarın tənqidi: «shouldn't have + V3»."
@@ -92,7 +92,7 @@
           "wordEn": "must have / can't have",
           "audioText": "must have, can't have",
           "icon": "lightbulb",
-          "phoneticHintAz": "«MAST hıv» (-mış olmalı) | «KƏNT hıv» (-mış ola bilməz — «mustn't have» deyil!)",
+          "phoneticHintAz": "«MAST hıv» | «KƏNT hıv» («mustn't have» deyil!)",
           "promptAz": "Keçmişdə məntiqi nəticə çıxararkən «must have» və «can't have» nə bildirir?",
           "options": [
             "-mış olmalı (güclü ehtimal) və -mış ola bilməz (mümkünsüzlük)",
@@ -113,7 +113,7 @@
           "wordEn": "obvious / unlikely",
           "audioText": "obvious, unlikely",
           "icon": "question",
-          "phoneticHintAz": "«AB-vi-ıs» (aşkar / açıq-aydın) | «an-LAYK-li» (az ehtimal olunan)",
+          "phoneticHintAz": "«AB-vi-ıs» | «an-LAYK-li»",
           "promptAz": "«obvious» və «unlikely» sifətləri nə deməkdir?",
           "options": [
             "aşkar (açıq-aydın) və az ehtimal olunan",
@@ -134,7 +134,7 @@
           "wordEn": "definitely / apparently",
           "audioText": "definitely, apparently",
           "icon": "check",
-          "phoneticHintAz": "«DE-fi-nıt-li» (mütləq / şübhəsiz — «i» ilə!) | «ı-PE-rınt-li» (görünür / deyilənə görə)",
+          "phoneticHintAz": "«DE-fi-nıt-li» («i» ilə!) | «ı-PE-rınt-li»",
           "promptAz": "«definitely» və «apparently» zərflərinin mənası nədir?",
           "options": [
             "mütləq (şübhəsiz) və görünür (deyilənə görə)",
@@ -266,7 +266,10 @@
             "unlikely",
             "apparently"
           ],
-          "explanationAz": "«obvious» (aşkar) və «definitely» (şübhəsiz / mütləq) yüksək əminlik ifadə edir."
+          "explanationAz": "«obvious» (aşkar) və «definitely» (şübhəsiz / mütləq) yüksək əminlik ifadə edir.",
+          "acceptedAnswers": [
+            "It is obvious she definitely saw the message"
+          ]
         },
         {
           "id": "u26-l1-e09",
@@ -279,11 +282,11 @@
             "lex_logical",
             "lex_and",
             "lex_reasonable",
-            "lex_reason"
+            "lex_idea"
           ],
-          "prompt": "Bu, məntiqli və ağlabatan bir səbəbdir.",
-          "audioText": "That is a logical and reasonable reason.",
-          "correctSentence": "That is a logical and reasonable reason",
+          "prompt": "Bu, məntiqli və ağlabatan bir fikirdir.",
+          "audioText": "That is a logical and reasonable idea.",
+          "correctSentence": "That is a logical and reasonable idea",
           "tiles": [
             "That",
             "is",
@@ -291,9 +294,9 @@
             "logical",
             "and",
             "reasonable",
-            "reason",
-            "unlikely",
-            "obvious"
+            "idea",
+            "obvious",
+            "false"
           ],
           "explanationAz": "«logical» (məntiqli) və «reasonable» (ağlabatan / əsaslı) güclü arqument sifətləridir."
         },
@@ -391,7 +394,7 @@
             "lex_at",
             "lex_home"
           ],
-          "prompt": "O (kişi) telefonunu evdə qoymuş olmalıdır.",
+          "prompt": "O (kişi), telefonunu evdə qoymuş olmalıdır.",
           "contextHintAz": "Güclü keçmiş ehtimal: must have + V3",
           "audioText": "He must have left his phone at home.",
           "correctAnswer": "He must have left his phone at home",
@@ -482,7 +485,7 @@
           "wordEn": "assume / suspect",
           "audioText": "assume, suspect",
           "icon": "search",
-          "phoneticHintAz": "«ı-SU:M» (fərz etmək) | «sı-SPEKT» (şübhələnmək — fel vurğusu ikinci hecadadır)",
+          "phoneticHintAz": "«ı-SU:M» | «sı-SPEKT» (fel vurğusu ikinci hecadadır)",
           "promptAz": "«assume» və «suspect» felləri nə deməkdir?",
           "options": [
             "fərz etmək və şübhələnmək",
@@ -503,7 +506,7 @@
           "wordEn": "misunderstand / overlook",
           "audioText": "misunderstand, overlook",
           "icon": "question",
-          "phoneticHintAz": "«mis-an-dır-STƏND» (səhv başa düşmək) | «o-vır-LUK» (gözündən qaçırmaq)",
+          "phoneticHintAz": "«mis-an-dır-STƏND» | «ou-vır-LUK»",
           "promptAz": "«misunderstand» və «overlook» fellərinin mənası nədir?",
           "options": [
             "səhv başa düşmək və gözündən qaçırmaq",
@@ -618,7 +621,10 @@
             "assumed",
             "overlooked"
           ],
-          "explanationAz": "«misunderstand» felinin keçmiş və V3 forması «misunderstood»dur."
+          "explanationAz": "«misunderstand» felinin keçmiş və V3 forması «misunderstood»dur.",
+          "acceptedAnswers": [
+            "I suspect she misunderstood the rule"
+          ]
         },
         {
           "id": "u26-l2-e10",
@@ -716,7 +722,9 @@
           "audioText": "You should have checked the report earlier.",
           "correctAnswer": "You should have checked the report earlier",
           "acceptedAnswers": [
-            "You should have checked the report sooner"
+            "You should have checked the report sooner",
+            "You ought to have checked the report earlier",
+            "You ought to have checked the report sooner"
           ],
           "explanationAz": "«should have checked» = «yoxlamalı idin» («should've» də qəbul olunur!)."
         }
@@ -742,7 +750,7 @@
           "wordEn": "investigate / confirm a fact",
           "audioText": "investigate, confirm a fact",
           "icon": "search",
-          "phoneticHintAz": "«in-VES-ti-geyt» (about-suz!) | «kın-FÖRM ı FƏKT» (faktı təsdiqləmək)",
+          "phoneticHintAz": "«in-VES-ti-geyt» (about-suz!) | «kın-FÖRM ı FƏKT»",
           "promptAz": "«investigate» və «confirm a fact» nə deməkdir?",
           "options": [
             "araşdırmaq və faktı təsdiqləmək",
@@ -763,7 +771,7 @@
           "wordEn": "prove / proof",
           "audioText": "prove, proof",
           "icon": "scale",
-          "phoneticHintAz": "«pru:v» (fel — sübut etmək) | «pru:f» (isim — sübut / dəlil)",
+          "phoneticHintAz": "«pru:v» | «pru:f»",
           "promptAz": "«prove» və «proof» cütlüyü nə ilə fərqlənir?",
           "options": [
             "«prove» feldir (sübut etmək), «proof» isimdir (sübut / dəlil)",
@@ -783,7 +791,7 @@
           "wordEn": "witness",
           "audioText": "witness",
           "icon": "users",
-          "phoneticHintAz": "«VİT-nıs» — vurğu birinci hecadadır; hadisəni görən şəxs",
+          "phoneticHintAz": "«WİT-nıs» — vurğu birinci hecadadır; hadisəni görən şəxs",
           "promptAz": "«witness» sözünün mənası nədir?",
           "options": [
             "şahid",
@@ -804,7 +812,7 @@
           "wordEn": "guilty / innocent",
           "audioText": "guilty, innocent",
           "icon": "shield",
-          "phoneticHintAz": "«GİL-ti» («u» oxunmur!) | «İ-nı-sınt» (günahsız)",
+          "phoneticHintAz": "«GİL-ti» («u» oxunmur!) | «İ-nı-sınt»",
           "promptAz": "«guilty» və «innocent» sifətləri nə bildirir?",
           "options": [
             "günahkar və günahsız",
@@ -925,7 +933,7 @@
             "lex_to",
             "lex_confirm_fact"
           ],
-          "prompt": "Faktı təsdiqləmək üçün bizə sübut lazımdır.",
+          "prompt": "Bir faktı təsdiqləmək üçün bizə sübut lazımdır.",
           "audioText": "We need evidence to confirm a fact.",
           "correctSentence": "We need evidence to confirm a fact",
           "tiles": [
@@ -1084,7 +1092,7 @@
           "wordEn": "accurate / false",
           "audioText": "accurate, false",
           "icon": "target",
-          "phoneticHintAz": "«ƏK-yu-rıt» (dəqiq) | «fo:ls» (yalan / saxta / yanlış)",
+          "phoneticHintAz": "«ƏK-yı-rıt» | «fo:ls»",
           "promptAz": "«accurate» və «false» cütlüyü nə bildirir?",
           "options": [
             "dəqiq (düzgün) və yalan (saxta)",
@@ -1105,7 +1113,7 @@
           "wordEn": "claim / deny",
           "audioText": "claim, deny",
           "icon": "mic",
-          "phoneticHintAz": "«kleym» (iddia etmək) | «di-NAY» (inkar etmək — ardınca «-ing» gəlir)",
+          "phoneticHintAz": "«kleym» | «di-NAY» (ardınca «-ing» gəlir)",
           "promptAz": "«claim» və «deny» felləri nə deməkdir?",
           "options": [
             "iddia etmək və inkar etmək",
@@ -1145,7 +1153,7 @@
           "wordEn": "confess",
           "audioText": "confess",
           "icon": "message",
-          "phoneticHintAz": "«kın-FES» — «admit»dən daha güclüdür; ciddi günahı boynuna almaq",
+          "phoneticHintAz": "«kın-FES» — vurğu ikinci hecadadır; «admit»dən daha rəsmi və təsirli feildir",
           "promptAz": "«confess» feli «admit»dən nə ilə fərqlənir?",
           "options": [
             "Daha güclüdür — adətən ciddi səhv və ya günahı etiraf etməkdir",
@@ -1160,7 +1168,6 @@
           "id": "u26-l4-e06",
           "type": "fill_blank",
           "lexemeIds": [
-            "lex_she",
             "lex_deny",
             "lex_send",
             "lex_that",
@@ -1216,11 +1223,10 @@
             "lex_false",
             "lex_so",
             "lex_he",
-            "lex_didnt",
             "lex_convince",
             "lex_us"
           ],
-          "prompt": "Onun (kişi) iddiası yalan idi, ona görə bizi inandıra bilmədi.",
+          "prompt": "Onun (kişi) iddiası yalan idi, ona görə də bizi inandırmadı.",
           "contextHintAz": "onun = kişi (his / he)",
           "audioText": "His claim was false, so he did not convince us.",
           "correctSentence": "His claim was false so he did not convince us",
@@ -1361,14 +1367,19 @@
             "lex_was",
             "lex_at",
             "lex_home",
-            "lex_night"
+            "lex_night",
+            "lex_last"
           ],
-          "prompt": "O (kişi) gecə evdə olduğunu iddia etdi.",
+          "prompt": "O (kişi), dünən gecə evdə olduğunu iddia etdi.",
           "contextHintAz": "o = kişi (he); claim = iddia etmək",
           "audioText": "He claimed that he was at home last night.",
           "correctAnswer": "He claimed that he was at home last night",
           "acceptedAnswers": [
-            "He claimed he was at home last night"
+            "He claimed he was at home last night",
+            "He claimed that he was home last night",
+            "He claimed he was home last night",
+            "He claimed that he had been at home last night",
+            "He claimed he had been at home last night"
           ],
           "explanationAz": "«claimed that he was...» — «that» istəyə bağlıdır (hər iki forma düzgündür)."
         }
@@ -1396,7 +1407,8 @@
             "lex_he",
             "lex_was",
             "lex_with",
-            "lex_us"
+            "lex_us",
+            "lex_yesterday"
           ],
           "promptAz": "Dəlilə görə mümkünsüzlüyü («oğurlamış ola bilməz») seçin:",
           "translationAz": "Murad maşını oğurlamış ola bilməz; dünən bizimlə idi.",
@@ -1419,7 +1431,7 @@
             "lex_should_have",
             "lex_confirm_fact"
           ],
-          "promptAz": "Tənqid («yoxlamalı idin») üçün düzgün modalı seçin:",
+          "promptAz": "Tənqid («təsdiqləməli idin») üçün düzgün modalı seçin:",
           "translationAz": "Əvvəlcə faktı təsdiqləməli idin.",
           "sentenceBefore": "You",
           "sentenceAfter": "confirmed the fact first.",
@@ -1485,7 +1497,10 @@
             "must",
             "should"
           ],
-          "explanationAz": "«might have left» — zəif keçmiş ehtimal."
+          "explanationAz": "«might have left» — zəif keçmiş ehtimal.",
+          "acceptedAnswers": [
+            "Because of the rain they might have left early"
+          ]
         },
         {
           "id": "u26-l5-e05",
@@ -1553,7 +1568,8 @@
             "lex_that",
             "lex_she",
             "lex_is",
-            "lex_innocent"
+            "lex_innocent",
+            "lex_completely"
           ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "It is obvious that she is completely innocent.",
@@ -1661,7 +1677,6 @@
           "type": "type_answer",
           "direction": "en_to_az",
           "lexemeIds": [
-            "lex_she",
             "lex_definitely",
             "lex_overlook",
             "lex_an",
@@ -1673,7 +1688,13 @@
           "correctAnswer": "Leyla mütləq vacib bir ipucunu gözündən qaçırdı",
           "acceptedAnswers": [
             "Leyla şübhəsiz vacib bir ipucunu gözündən qaçırdı",
-            "Leyla qətiyyən vacib bir ipucunu gözündən qaçırdı"
+            "Leyla dəqiq vacib bir ipucunu gözündən qaçırdı",
+            "Leyla vacib bir ipucunu mütləq gözündən qaçırdı",
+            "Leyla vacib bir ipucunu şübhəsiz gözündən qaçırdı",
+            "Leyla mütləq vacib ipucunu gözündən qaçırdı",
+            "Leyla şübhəsiz vacib ipucunu gözündən qaçırdı",
+            "Leyla mütləq vacib bir ipucunu gözündən qaçırıb",
+            "Leyla şübhəsiz vacib bir ipucunu gözündən qaçırıb"
           ],
           "explanationAz": "«definitely» = «mütləq / şübhəsiz»; «overlooked» = «gözündən qaçırdı»."
         },
@@ -1692,7 +1713,11 @@
           "audioText": "Kamran denied sending the false message.",
           "correctAnswer": "Kamran denied sending the false message",
           "acceptedAnswers": [
-            "Kamran denied that he sent the false message"
+            "Kamran denied that he sent the false message",
+            "Kamran denied he sent the false message",
+            "Kamran denied having sent the false message",
+            "Kamran denied that he had sent the false message",
+            "Kamran denied he had sent the false message"
           ],
           "explanationAz": "«denied sending» = «göndərdiyini inkar etdi»."
         },
@@ -1710,12 +1735,13 @@
             "lex_finally",
             "lex_confess"
           ],
-          "prompt": "O (kişi) günahkar olmuş olmalıdır, çünki nəhayət etiraf etdi.",
+          "prompt": "O (kişi), günahkar olmuş olmalıdır, çünki nəhayət etiraf etdi.",
           "contextHintAz": "o = kişi (he); must have been guilty",
           "audioText": "He must have been guilty because he finally confessed.",
           "correctAnswer": "He must have been guilty because he finally confessed",
           "acceptedAnswers": [
-            "He must have been guilty, since he finally confessed"
+            "He must have been guilty, since he finally confessed",
+            "He must have been guilty as he finally confessed"
           ],
           "explanationAz": "Təbriklər! Keçmiş modallar, məntiqi nəticə və araşdırma lüğətini tam mənimsədiniz!"
         }

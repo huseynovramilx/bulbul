@@ -85,7 +85,9 @@
         {
           "id": "u28-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_have_something_done"],
+          "lexemeIds": [
+            "lex_have_something_done"
+          ],
           "wordEn": "have something done",
           "audioText": "have something done",
           "icon": "wrench",
@@ -103,11 +105,14 @@
         {
           "id": "u28-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_install", "lex_upgrade"],
+          "lexemeIds": [
+            "lex_install",
+            "lex_upgrade"
+          ],
           "wordEn": "install / upgrade",
           "audioText": "install, upgrade",
           "icon": "zap",
-          "phoneticHintAz": "«in-STO:L» (quraşdırmaq) | «ap-QREYD» (yeniləmək / təkmilləşdirmək)",
+          "phoneticHintAz": "«in-STO:L» | «ap-QREYD»",
           "promptAz": "«install» və «upgrade» fellərinin mənası nədir?",
           "options": [
             "quraşdırmaq və yeniləmək (təkmilləşdirmək)",
@@ -121,11 +126,14 @@
         {
           "id": "u28-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_renovate", "lex_decorate"],
+          "lexemeIds": [
+            "lex_renovate",
+            "lex_decorate"
+          ],
           "wordEn": "renovate / decorate",
           "audioText": "renovate, decorate",
           "icon": "home",
-          "phoneticHintAz": "«RE-nı-veyt» (təmir etmək) | «DE-kı-reyt» (bəzəmək)",
+          "phoneticHintAz": "«RE-nı-veyt» | «DE-kı-reyt»",
           "promptAz": "«renovate» və «decorate» felləri nə bildirir?",
           "options": [
             "təmir etmək (bina/ev) və bəzəmək (tərtib etmək)",
@@ -139,7 +147,9 @@
         {
           "id": "u28-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_maintain"],
+          "lexemeIds": [
+            "lex_maintain"
+          ],
           "wordEn": "maintain",
           "audioText": "maintain",
           "icon": "shield",
@@ -157,11 +167,14 @@
         {
           "id": "u28-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_inspect", "lex_approve"],
+          "lexemeIds": [
+            "lex_inspect",
+            "lex_approve"
+          ],
           "wordEn": "inspect / approve",
           "audioText": "inspect, approve",
           "icon": "search",
-          "phoneticHintAz": "«in-SPEKT» (baxış keçirmək / yoxlamaq) | «ı-PRU:V» (təsdiqləmək)",
+          "phoneticHintAz": "«in-SPEKT» | «ı-PRU:V»",
           "promptAz": "«inspect» və «approve» felləri nə bildirir?",
           "options": [
             "baxış keçirmək (yoxlamaq) və təsdiqləmək",
@@ -175,26 +188,51 @@
         {
           "id": "u28-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_yesterday", "lex_have_something_done", "lex_his", "lex_phone", "lex_repair", "lex_at", "lex_shop"],
+          "lexemeIds": [
+            "lex_yesterday",
+            "lex_have_something_done",
+            "lex_his",
+            "lex_phone",
+            "lex_repair",
+            "lex_at",
+            "lex_shop"
+          ],
           "promptAz": "Səbəbkar növ söz sırasını seçin: «Dünən Murad telefonunu mağazada təmir etdirdi.»",
           "translationAz": "Dünən Murad telefonunu mağazada təmir etdirdi.",
           "sentenceBefore": "Yesterday, Murad had",
           "sentenceAfter": "at the shop.",
           "audioText": "Yesterday, Murad had his phone repaired at the shop.",
-          "options": ["his phone repaired", "repaired his phone", "repair his phone"],
+          "options": [
+            "his phone repaired",
+            "repaired his phone",
+            "repair his phone"
+          ],
           "correctAnswer": "his phone repaired",
           "explanationAz": "DİQQƏT: «had + tamamlıq + V3» = «had his phone repaired»! «had repaired his phone» başqa zamandır."
         },
         {
           "id": "u28-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_manager", "lex_must", "lex_approve", "lex_plan", "lex_before", "lex_work", "lex_start"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_manager",
+            "lex_must",
+            "lex_approve",
+            "lex_plan",
+            "lex_before",
+            "lex_work",
+            "lex_start"
+          ],
           "promptAz": "Düzgün feli seçin: «İş başlamazdan əvvəl menecer planı təsdiqləməlidir.»",
           "translationAz": "İş başlamazdan əvvəl menecer planı təsdiqləməlidir.",
           "sentenceBefore": "The manager must",
           "sentenceAfter": "the renovation plan before work starts.",
           "audioText": "The manager must approve the renovation plan before work starts.",
-          "options": ["approve", "decorate", "install"],
+          "options": [
+            "approve",
+            "decorate",
+            "install"
+          ],
           "correctAnswer": "approve",
           "explanationAz": "«approve the plan» = planı rəsmi təsdiqləmək."
         },
@@ -202,46 +240,148 @@
           "id": "u28-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_have_something_done", "lex_our", "lex_house", "lex_renovate", "lex_last", "lex_summer"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_have_something_done",
+            "lex_our",
+            "lex_house",
+            "lex_renovate",
+            "lex_last",
+            "lex_summer"
+          ],
           "prompt": "Biz evimizi keçən yay təmir etdirdik.",
           "audioText": "We had our house renovated last summer.",
           "correctSentence": "We had our house renovated last summer",
-          "tiles": ["We", "had", "our", "house", "renovated", "last", "summer", "decorated", "install"],
-          "explanationAz": "«had our house renovated» — evi özümüz yox, ustalara təmir etdirdik!"
+          "tiles": [
+            "We",
+            "had",
+            "our",
+            "house",
+            "renovated",
+            "last",
+            "summer",
+            "decorated",
+            "install"
+          ],
+          "explanationAz": "«had our house renovated» — evi özümüz yox, ustalara təmir etdirdik!",
+          "acceptedAnswers": [
+            "Last summer we had our house renovated"
+          ]
         },
         {
           "id": "u28-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_they", "lex_must", "lex_install", "lex_a", "lex_new", "lex_and", "lex_maintain", "lex_the"],
+          "lexemeIds": [
+            "lex_they",
+            "lex_must",
+            "lex_install",
+            "lex_a",
+            "lex_new",
+            "lex_and",
+            "lex_maintain",
+            "lex_the"
+          ],
           "prompt": "Onlar yeni sistem quraşdırmalı və binanı qoruyub saxlamalıdırlar.",
           "audioText": "They must install a new system and maintain the building.",
           "correctSentence": "They must install a new system and maintain the building",
-          "tiles": ["They", "must", "install", "a", "new", "system", "and", "maintain", "the", "building", "approve", "inspect"],
+          "tiles": [
+            "They",
+            "must",
+            "install",
+            "a",
+            "new",
+            "system",
+            "and",
+            "maintain",
+            "the",
+            "building",
+            "approve",
+            "inspect"
+          ],
           "explanationAz": "«must install ... and maintain» — «must» modal felindən sonra hər iki fel sadə formada gəlir."
         },
         {
           "id": "u28-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_before", "lex_we", "lex_decorate", "lex_the", "lex_room", "lex_will", "lex_have_something_done", "lex_inspect"],
+          "lexemeIds": [
+            "lex_before",
+            "lex_we",
+            "lex_decorate",
+            "lex_the",
+            "lex_room",
+            "lex_will",
+            "lex_have_something_done",
+            "lex_inspect"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Before we decorate the room, we will have the walls inspected.",
           "meaningAz": "Otağı bəzəməzdən əvvəl divarları yoxlatdıracağıq.",
           "correctSentence": "Before we decorate the room we will have the walls inspected",
-          "tiles": ["Before", "we", "decorate", "the", "room", "we", "will", "have", "the", "walls", "inspected", "approved", "install"],
+          "tiles": [
+            "Before",
+            "we",
+            "decorate",
+            "the",
+            "room",
+            "we",
+            "will",
+            "have",
+            "the",
+            "walls",
+            "inspected",
+            "approved",
+            "install"
+          ],
           "explanationAz": "«will have the walls inspected» = gələcəkdə səbəbkar növ (divarlara baxış keçirtdirəcəyik)."
         },
         {
           "id": "u28-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_install", "lex_renovate", "lex_decorate", "lex_upgrade", "lex_approve"],
+          "lexemeIds": [
+            "lex_install",
+            "lex_renovate",
+            "lex_decorate",
+            "lex_upgrade",
+            "lex_approve"
+          ],
           "promptAz": "Təmir və xidmət fellərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "quraşdırmaq", "en": "install", "audioText": "install", "lexemeId": "lex_install" },
-            { "id": "p2", "az": "təmir etmək (ev)", "en": "renovate", "audioText": "renovate", "lexemeId": "lex_renovate" },
-            { "id": "p3", "az": "bəzəmək", "en": "decorate", "audioText": "decorate", "lexemeId": "lex_decorate" },
-            { "id": "p4", "az": "yeniləmək", "en": "upgrade", "audioText": "upgrade", "lexemeId": "lex_upgrade" },
-            { "id": "p5", "az": "təsdiqləmək", "en": "approve", "audioText": "approve", "lexemeId": "lex_approve" }
+            {
+              "id": "p1",
+              "az": "quraşdırmaq",
+              "en": "install",
+              "audioText": "install",
+              "lexemeId": "lex_install"
+            },
+            {
+              "id": "p2",
+              "az": "təmir etmək (ev)",
+              "en": "renovate",
+              "audioText": "renovate",
+              "lexemeId": "lex_renovate"
+            },
+            {
+              "id": "p3",
+              "az": "bəzəmək",
+              "en": "decorate",
+              "audioText": "decorate",
+              "lexemeId": "lex_decorate"
+            },
+            {
+              "id": "p4",
+              "az": "yeniləmək",
+              "en": "upgrade",
+              "audioText": "upgrade",
+              "lexemeId": "lex_upgrade"
+            },
+            {
+              "id": "p5",
+              "az": "təsdiqləmək",
+              "en": "approve",
+              "audioText": "approve",
+              "lexemeId": "lex_approve"
+            }
           ],
           "explanationAz": "Əla! Səbəbkar növ və təmir lüğətini tam mənimsədiniz."
         },
@@ -249,13 +389,22 @@
           "id": "u28-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_have_something_done", "lex_her", "lex_phone", "lex_upgrade", "lex_last", "lex_week"],
+          "lexemeIds": [
+            "lex_have_something_done",
+            "lex_her",
+            "lex_phone",
+            "lex_upgrade",
+            "lex_last",
+            "lex_week"
+          ],
           "prompt": "Leyla keçən həftə telefonunu yenilətdirdi.",
           "contextHintAz": "Səbəbkar növ («had/got + tamamlıq + V3») işlədin",
           "audioText": "Leyla had her phone upgraded last week.",
           "correctAnswer": "Leyla had her phone upgraded last week",
           "acceptedAnswers": [
-            "Leyla got her phone upgraded last week"
+            "Leyla got her phone upgraded last week",
+            "Last week, Leyla had her phone upgraded",
+            "Last week, Leyla got her phone upgraded"
           ],
           "explanationAz": "Həm «had her phone upgraded», həm də danışıqda «got her phone upgraded» doğrudur!"
         }
@@ -274,11 +423,14 @@
         {
           "id": "u28-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_estimate", "lex_budget"],
+          "lexemeIds": [
+            "lex_estimate",
+            "lex_budget"
+          ],
           "wordEn": "estimate / budget",
           "audioText": "estimate, budget",
           "icon": "scale",
-          "phoneticHintAz": "«ES-ti-mıt» (smeta) | «BA-cit» (büdcə)",
+          "phoneticHintAz": "«ES-ti-mıt» | «BA-cit»",
           "promptAz": "«estimate» və «budget» sözlərinin mənası nədir?",
           "options": [
             "təxmini smeta və büdcə",
@@ -292,11 +444,14 @@
         {
           "id": "u28-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_fee", "lex_charge"],
+          "lexemeIds": [
+            "lex_fee",
+            "lex_charge"
+          ],
           "wordEn": "fee / charge",
           "audioText": "fee, charge",
           "icon": "coin",
-          "phoneticHintAz": "«fi:» (xidmət haqqı) | «çarc» (pul almaq / haqq tələb etmək)",
+          "phoneticHintAz": "«fi:» | «çarc»",
           "promptAz": "«fee» və «charge» sözləri nə bildirir?",
           "options": [
             "xidmət haqqı (rüsum) və pul almaq (haqq tələb etmək)",
@@ -310,24 +465,34 @@
         {
           "id": "u28-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_contract"],
+          "lexemeIds": [
+            "lex_contract"
+          ],
           "wordEn": "contract",
           "audioText": "contract",
           "icon": "pen",
           "phoneticHintAz": "«KAN-trəkt» — isim kimi vurğu ilk hecadadır; fel kimi «kın-TRƏKT»",
           "promptAz": "«contract» ismi nə deməkdir?",
-          "options": ["müqavilə", "qəbz", "büdcə", "zəmanət"],
+          "options": [
+            "müqavilə",
+            "qəbz",
+            "büdcə",
+            "zəmanət"
+          ],
           "correctAnswer": "müqavilə",
           "explanationAz": "«sign a contract» = müqavilə imzalamaq."
         },
         {
           "id": "u28-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_warranty", "lex_receipt"],
+          "lexemeIds": [
+            "lex_warranty",
+            "lex_receipt"
+          ],
           "wordEn": "warranty / receipt",
           "audioText": "warranty, receipt",
           "icon": "tag",
-          "phoneticHintAz": "«WO-rın-ti» (zəmanət) | «ri-Sİ:T» (qəbz — «p» oxunmur!)",
+          "phoneticHintAz": "«WO-rın-ti» | «ri-Sİ:T» («p» oxunmur!)",
           "promptAz": "«warranty» və «receipt» sözlərinin mənası nədir?",
           "options": [
             "zəmanət və qəbz (çek)",
@@ -341,7 +506,9 @@
         {
           "id": "u28-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_refund"],
+          "lexemeIds": [
+            "lex_refund"
+          ],
           "wordEn": "refund",
           "audioText": "refund",
           "icon": "coin",
@@ -359,26 +526,53 @@
         {
           "id": "u28-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_please", "lex_receipt", "lex_if", "lex_you", "lex_want", "lex_to", "lex_return", "lex_the", "lex_shoes"],
+          "lexemeIds": [
+            "lex_please",
+            "lex_receipt",
+            "lex_if",
+            "lex_you",
+            "lex_want",
+            "lex_to",
+            "lex_return",
+            "lex_the",
+            "lex_shoes"
+          ],
           "promptAz": "Düzgün sözü seçin: «Ayaqqabıları qaytarmaq istəyirsinizsə, zəhmət olmasa qəbzinizi saxlayın.»",
           "translationAz": "Ayaqqabıları qaytarmaq istəyirsinizsə, zəhmət olmasa qəbzinizi saxlayın.",
           "sentenceBefore": "Please keep your",
           "sentenceAfter": "if you want to return the shoes.",
           "audioText": "Please keep your receipt if you want to return the shoes.",
-          "options": ["receipt", "budget", "contract"],
+          "options": [
+            "receipt",
+            "budget",
+            "contract"
+          ],
           "correctAnswer": "receipt",
           "explanationAz": "Məhsulu mağazaya qaytarmaq üçün ödəniş qəbzi («receipt») lazımdır."
         },
         {
           "id": "u28-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_do", "lex_you", "lex_charge", "lex_for", "lex_this", "lex_repair", "lex_service"],
+          "lexemeIds": [
+            "lex_do",
+            "lex_you",
+            "lex_charge",
+            "lex_for",
+            "lex_this",
+            "lex_repair",
+            "lex_service",
+            "lex_much"
+          ],
           "promptAz": "Düzgün feli seçin: «Bu təmir xidməti üçün nə qədər pul alırsınız?»",
           "translationAz": "Bu təmir xidməti üçün nə qədər pul alırsınız?",
           "sentenceBefore": "How much do you",
           "sentenceAfter": "for this repair service?",
           "audioText": "How much do you charge for this repair service?",
-          "options": ["charge", "approve", "renovate"],
+          "options": [
+            "charge",
+            "approve",
+            "renovate"
+          ],
           "correctAnswer": "charge",
           "explanationAz": "«How much do you charge for...?» = «... üçün nə qədər pul alırsınız?»."
         },
@@ -386,46 +580,153 @@
           "id": "u28-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_need", "lex_an", "lex_estimate", "lex_before", "lex_plan", "lex_our", "lex_budget"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_need",
+            "lex_an",
+            "lex_estimate",
+            "lex_before",
+            "lex_plan",
+            "lex_our",
+            "lex_budget"
+          ],
           "prompt": "Büdcəmizi planlaşdırmazdan əvvəl bizə smeta lazımdır.",
           "audioText": "We need an estimate before we plan our budget.",
           "correctSentence": "We need an estimate before we plan our budget",
-          "tiles": ["We", "need", "an", "estimate", "before", "we", "plan", "our", "budget", "fee", "receipt"],
-          "explanationAz": "«estimate» saitlə başladığı üçün «an estimate» işlənir!"
+          "tiles": [
+            "We",
+            "need",
+            "an",
+            "estimate",
+            "before",
+            "we",
+            "plan",
+            "our",
+            "budget",
+            "fee",
+            "receipt"
+          ],
+          "explanationAz": "«estimate» saitlə başladığı üçün «an estimate» işlənir!",
+          "acceptedAnswers": [
+            "Before we plan our budget we need an estimate"
+          ]
         },
         {
           "id": "u28-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_read", "lex_the", "lex_contract", "lex_before", "lex_you", "lex_pay", "lex_fee"],
+          "lexemeIds": [
+            "lex_read",
+            "lex_the",
+            "lex_contract",
+            "lex_before",
+            "lex_you",
+            "lex_pay",
+            "lex_fee"
+          ],
           "prompt": "Xidmət haqqını ödəməzdən əvvəl müqaviləni oxuyun.",
           "audioText": "Read the contract before you pay the fee.",
           "correctSentence": "Read the contract before you pay the fee",
-          "tiles": ["Read", "the", "contract", "before", "you", "pay", "the", "fee", "warranty", "refund"],
-          "explanationAz": "«before you pay the fee» — müqaviləni («contract») ödənişdən əvvəl oxumaq."
+          "tiles": [
+            "Read",
+            "the",
+            "contract",
+            "before",
+            "you",
+            "pay",
+            "the",
+            "fee",
+            "warranty",
+            "refund"
+          ],
+          "explanationAz": "«before you pay the fee» — müqaviləni («contract») ödənişdən əvvəl oxumaq.",
+          "acceptedAnswers": [
+            "Before you pay the fee read the contract"
+          ]
         },
         {
           "id": "u28-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_because", "lex_the", "lex_phone", "lex_is", "lex_warranty", "lex_i", "lex_ask", "lex_for", "lex_a", "lex_refund"],
+          "lexemeIds": [
+            "lex_because",
+            "lex_the",
+            "lex_phone",
+            "lex_is",
+            "lex_warranty",
+            "lex_i",
+            "lex_ask",
+            "lex_for",
+            "lex_a",
+            "lex_refund"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Because the phone is under warranty, I asked for a refund.",
           "meaningAz": "Telefon zəmanət müddətində olduğu üçün geri ödəniş istədim.",
           "correctSentence": "Because the phone is under warranty I asked for a refund",
-          "tiles": ["Because", "the", "phone", "is", "under", "warranty", "I", "asked", "for", "a", "refund", "receipt", "budget"],
+          "tiles": [
+            "Because",
+            "the",
+            "phone",
+            "is",
+            "under",
+            "warranty",
+            "I",
+            "asked",
+            "for",
+            "a",
+            "refund",
+            "receipt",
+            "budget"
+          ],
           "explanationAz": "«under warranty» = zəmanət altında / zəmanət müddətində; «asked for a refund» = geri ödəniş istədim."
         },
         {
           "id": "u28-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_estimate", "lex_fee", "lex_contract", "lex_warranty", "lex_receipt"],
+          "lexemeIds": [
+            "lex_estimate",
+            "lex_fee",
+            "lex_contract",
+            "lex_warranty",
+            "lex_receipt"
+          ],
           "promptAz": "Sənəd və ödəniş sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "təxmini smeta", "en": "estimate", "audioText": "estimate", "lexemeId": "lex_estimate" },
-            { "id": "p2", "az": "xidmət haqqı", "en": "fee", "audioText": "fee", "lexemeId": "lex_fee" },
-            { "id": "p3", "az": "müqavilə", "en": "contract", "audioText": "contract", "lexemeId": "lex_contract" },
-            { "id": "p4", "az": "zəmanət", "en": "warranty", "audioText": "warranty", "lexemeId": "lex_warranty" },
-            { "id": "p5", "az": "qəbz / çek", "en": "receipt", "audioText": "receipt", "lexemeId": "lex_receipt" }
+            {
+              "id": "p1",
+              "az": "təxmini smeta",
+              "en": "estimate",
+              "audioText": "estimate",
+              "lexemeId": "lex_estimate"
+            },
+            {
+              "id": "p2",
+              "az": "xidmət haqqı",
+              "en": "fee",
+              "audioText": "fee",
+              "lexemeId": "lex_fee"
+            },
+            {
+              "id": "p3",
+              "az": "müqavilə",
+              "en": "contract",
+              "audioText": "contract",
+              "lexemeId": "lex_contract"
+            },
+            {
+              "id": "p4",
+              "az": "zəmanət",
+              "en": "warranty",
+              "audioText": "warranty",
+              "lexemeId": "lex_warranty"
+            },
+            {
+              "id": "p5",
+              "az": "qəbz / çek",
+              "en": "receipt",
+              "audioText": "receipt",
+              "lexemeId": "lex_receipt"
+            }
           ],
           "explanationAz": "Əla! Müqavilə və istehlakçı hüquqları lüğəti möhkəmləndi."
         },
@@ -433,13 +734,25 @@
           "id": "u28-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_shop", "lex_gave", "lex_me", "lex_receipt", "lex_and", "lex_promise", "lex_a", "lex_refund"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_shop",
+            "lex_gave",
+            "lex_me",
+            "lex_receipt",
+            "lex_and",
+            "lex_promise",
+            "lex_a",
+            "lex_refund"
+          ],
           "prompt": "Mağaza mənə qəbzi verdi və geri ödəniş vəd etdi.",
           "audioText": "The shop gave me the receipt and promised a refund.",
           "correctAnswer": "The shop gave me the receipt and promised a refund",
           "acceptedAnswers": [
             "The store gave me the receipt and promised a refund",
-            "The shop gave me a receipt and promised a refund"
+            "The shop gave me a receipt and promised a refund",
+            "The store gave me a receipt and promised a refund",
+            "The shop gave the receipt to me and promised a refund"
           ],
           "explanationAz": "«gave me the receipt» və «promised a refund» — Keçmiş Sadə zamanda dəqiq ardıcıllıq."
         }
@@ -458,11 +771,14 @@
         {
           "id": "u28-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_insurance", "lex_property"],
+          "lexemeIds": [
+            "lex_insurance",
+            "lex_property"
+          ],
           "wordEn": "insurance / property",
           "audioText": "insurance, property",
           "icon": "shield",
-          "phoneticHintAz": "«in-ŞU-rıns» (sığorta) | «PRA-pır-ti» (əmlak)",
+          "phoneticHintAz": "«in-ŞU-rıns» | «PRA-pır-ti»",
           "promptAz": "«insurance» və «property» sözlərinin mənası nədir?",
           "options": [
             "sığorta və əmlak (mülkiyyət)",
@@ -476,11 +792,14 @@
         {
           "id": "u28-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_tenant", "lex_landlord"],
+          "lexemeIds": [
+            "lex_tenant",
+            "lex_landlord"
+          ],
           "wordEn": "tenant / landlord",
           "audioText": "tenant, landlord",
           "icon": "key",
-          "phoneticHintAz": "«TE-nınt» (kirayəçi) | «LƏND-lo:rd» (ev sahibi)",
+          "phoneticHintAz": "«TE-nınt» | «LƏND-lo:rd»",
           "promptAz": "«tenant» və «landlord» cütlüyü nə bildirir?",
           "options": [
             "kirayəçi və ev sahibi",
@@ -494,37 +813,54 @@
         {
           "id": "u28-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_plumber"],
+          "lexemeIds": [
+            "lex_plumber"
+          ],
           "wordEn": "plumber",
           "audioText": "plumber",
           "icon": "droplet",
           "phoneticHintAz": "«PLA-mır» — diqqət: ortadakı «b» oxunmur!",
           "promptAz": "«plumber» hansı peşə sahibidir?",
-          "options": ["santexnik", "elektrik", "dərzi", "mexanik"],
+          "options": [
+            "santexnik",
+            "elektrik",
+            "dərzi",
+            "mexanik"
+          ],
           "correctAnswer": "santexnik",
           "explanationAz": "«plumber» — su və boru problemlərini həll edən santexnik («b» səssizdir!)."
         },
         {
           "id": "u28-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_electrician"],
+          "lexemeIds": [
+            "lex_electrician"
+          ],
           "wordEn": "electrician",
           "audioText": "electrician",
           "icon": "zap",
           "phoneticHintAz": "«i-lek-TRİ-şın» — sondakı «-cian» = «şın»",
           "promptAz": "«electrician» kimdir?",
-          "options": ["elektrik ustası", "santexnik", "mexanik", "dərzi"],
+          "options": [
+            "elektrik ustası",
+            "santexnik",
+            "mexanik",
+            "dərzi"
+          ],
           "correctAnswer": "elektrik ustası",
           "explanationAz": "«electrician» — elektrik xətlərini və cihazlarını quran/təmir edən mütəxəssis."
         },
         {
           "id": "u28-l3-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_mechanic", "lex_tailor"],
+          "lexemeIds": [
+            "lex_mechanic",
+            "lex_tailor"
+          ],
           "wordEn": "mechanic / tailor",
           "audioText": "mechanic, tailor",
           "icon": "car",
-          "phoneticHintAz": "«mı-KƏ-nik» (mexanik — «ch» = «k») | «TEY-lır» (dərzi)",
+          "phoneticHintAz": "«mı-KƏ-nik» («ch» = «k») | «TEY-lır»",
           "promptAz": "«mechanic» və «tailor» peşələri nədir?",
           "options": [
             "mexanik (avtomobil ustası) və dərzi",
@@ -538,26 +874,51 @@
         {
           "id": "u28-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_water", "lex_is", "lex_in", "lex_the", "lex_so", "lex_we", "lex_call", "lex_a", "lex_plumber"],
+          "lexemeIds": [
+            "lex_water",
+            "lex_is",
+            "lex_in",
+            "lex_the",
+            "lex_so",
+            "lex_we",
+            "lex_call",
+            "lex_a",
+            "lex_plumber"
+          ],
           "promptAz": "Düzgün ustanı seçin: «Mətbəxdə su axır, ona görə də santexnik çağırdıq.»",
           "translationAz": "Mətbəxdə su axır, ona görə də santexnik çağırdıq.",
           "sentenceBefore": "Water is leaking in the kitchen, so we called a",
           "sentenceAfter": ".",
           "audioText": "Water is leaking in the kitchen, so we called a plumber.",
-          "options": ["plumber", "tailor", "mechanic"],
+          "options": [
+            "plumber",
+            "tailor",
+            "mechanic"
+          ],
           "correctAnswer": "plumber",
           "explanationAz": "Su borusu və sızma problemi üçün santexnik («plumber») çağırılır."
         },
         {
           "id": "u28-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_landlord", "lex_own", "lex_and", "lex_rent", "lex_month"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_landlord",
+            "lex_own",
+            "lex_and",
+            "lex_rent",
+            "lex_month"
+          ],
           "promptAz": "Düzgün sözü seçin: «Ev sahibi binanın sahibidir və hər ay kirayə haqqı yığır.»",
           "translationAz": "Ev sahibi binanın sahibidir və hər ay kirayə haqqı yığır.",
           "sentenceBefore": "The",
           "sentenceAfter": "owns the building and collects rent every month.",
           "audioText": "The landlord owns the building and collects rent every month.",
-          "options": ["landlord", "tenant", "property"],
+          "options": [
+            "landlord",
+            "tenant",
+            "property"
+          ],
           "correctAnswer": "landlord",
           "explanationAz": "Evin/binanın sahibi olan və kirayə yığan şəxs «landlord» adlanır."
         },
@@ -565,46 +926,148 @@
           "id": "u28-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_tenant", "lex_and", "lex_landlord", "lex_property", "lex_insurance"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_tenant",
+            "lex_and",
+            "lex_landlord",
+            "lex_property",
+            "lex_insurance"
+          ],
           "prompt": "Kirayəçi və ev sahibi əmlak sığortasını müzakirə etdilər.",
           "audioText": "The tenant and the landlord discussed property insurance.",
           "correctSentence": "The tenant and the landlord discussed property insurance",
-          "tiles": ["The", "tenant", "and", "the", "landlord", "discussed", "property", "insurance", "plumber", "receipt"],
+          "tiles": [
+            "The",
+            "tenant",
+            "and",
+            "the",
+            "landlord",
+            "discussed",
+            "property",
+            "insurance",
+            "plumber",
+            "receipt"
+          ],
           "explanationAz": "«property insurance» = əmlak sığortası; «discussed» birbaşa tamamlıq alır («about»suz!)."
         },
         {
           "id": "u28-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_will", "lex_have_something_done", "lex_my", "lex_jacket", "lex_a", "lex_tailor", "lex_and", "lex_call", "lex_an", "lex_electrician"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_will",
+            "lex_have_something_done",
+            "lex_my",
+            "lex_jacket",
+            "lex_a",
+            "lex_tailor",
+            "lex_and",
+            "lex_call",
+            "lex_an",
+            "lex_electrician"
+          ],
           "prompt": "Mən gödəkçəmi dərziyə düzəltdirəcəyəm və elektrik çağıracağam.",
           "audioText": "I will have my jacket fixed by a tailor and call an electrician.",
           "correctSentence": "I will have my jacket fixed by a tailor and call an electrician",
-          "tiles": ["I", "will", "have", "my", "jacket", "fixed", "by", "a", "tailor", "and", "call", "an", "electrician", "mechanic", "plumber"],
+          "tiles": [
+            "I",
+            "will",
+            "have",
+            "my",
+            "jacket",
+            "fixed",
+            "by",
+            "a",
+            "tailor",
+            "and",
+            "call",
+            "an",
+            "electrician",
+            "mechanic",
+            "plumber"
+          ],
           "explanationAz": "«will have my jacket fixed by a tailor» — gələcəkdə səbəbkar növ!"
         },
         {
           "id": "u28-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_have_something_done", "lex_his", "lex_car", "lex_inspect", "lex_a", "lex_mechanic", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_have_something_done",
+            "lex_his",
+            "lex_car",
+            "lex_inspect",
+            "lex_a",
+            "lex_mechanic",
+            "lex_yesterday"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Kamran had his car inspected by a mechanic yesterday.",
           "meaningAz": "Kamran dünən maşınını mexanikə yoxlatdırdı.",
           "correctSentence": "Kamran had his car inspected by a mechanic yesterday",
-          "tiles": ["Kamran", "had", "his", "car", "inspected", "by", "a", "mechanic", "yesterday", "tailor", "plumber"],
+          "tiles": [
+            "Kamran",
+            "had",
+            "his",
+            "car",
+            "inspected",
+            "by",
+            "a",
+            "mechanic",
+            "yesterday",
+            "tailor",
+            "plumber"
+          ],
           "explanationAz": "«had his car inspected by a mechanic» — maşını özü yox, mexanikə yoxlatdırdı."
         },
         {
           "id": "u28-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_insurance", "lex_property", "lex_tenant", "lex_plumber", "lex_tailor"],
+          "lexemeIds": [
+            "lex_insurance",
+            "lex_property",
+            "lex_tenant",
+            "lex_plumber",
+            "lex_tailor"
+          ],
           "promptAz": "Əmlak və peşəkar sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "sığorta", "en": "insurance", "audioText": "insurance", "lexemeId": "lex_insurance" },
-            { "id": "p2", "az": "əmlak", "en": "property", "audioText": "property", "lexemeId": "lex_property" },
-            { "id": "p3", "az": "kirayəçi", "en": "tenant", "audioText": "tenant", "lexemeId": "lex_tenant" },
-            { "id": "p4", "az": "santexnik", "en": "plumber", "audioText": "plumber", "lexemeId": "lex_plumber" },
-            { "id": "p5", "az": "dərzi", "en": "tailor", "audioText": "tailor", "lexemeId": "lex_tailor" }
+            {
+              "id": "p1",
+              "az": "sığorta",
+              "en": "insurance",
+              "audioText": "insurance",
+              "lexemeId": "lex_insurance"
+            },
+            {
+              "id": "p2",
+              "az": "əmlak",
+              "en": "property",
+              "audioText": "property",
+              "lexemeId": "lex_property"
+            },
+            {
+              "id": "p3",
+              "az": "kirayəçi",
+              "en": "tenant",
+              "audioText": "tenant",
+              "lexemeId": "lex_tenant"
+            },
+            {
+              "id": "p4",
+              "az": "santexnik",
+              "en": "plumber",
+              "audioText": "plumber",
+              "lexemeId": "lex_plumber"
+            },
+            {
+              "id": "p5",
+              "az": "dərzi",
+              "en": "tailor",
+              "audioText": "tailor",
+              "lexemeId": "lex_tailor"
+            }
           ],
           "explanationAz": "Əla! Kirayə və usta xidmətləri lüğətini tam öyrəndiniz."
         },
@@ -612,13 +1075,26 @@
           "id": "u28-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_call", "lex_the", "lex_landlord", "lex_and", "lex_ask", "lex_for", "lex_an", "lex_electrician"],
-          "prompt": "O (kişi) ev sahibinə zəng etdi və elektrik çağırmağı xahiş etdi.",
+          "lexemeIds": [
+            "lex_he",
+            "lex_call",
+            "lex_the",
+            "lex_landlord",
+            "lex_and",
+            "lex_ask",
+            "lex_for",
+            "lex_an",
+            "lex_electrician"
+          ],
+          "prompt": "O (kişi), ev sahibinə zəng etdi və elektrik ustası istədi.",
           "contextHintAz": "Kişi haqqında",
           "audioText": "He called the landlord and asked for an electrician.",
           "correctAnswer": "He called the landlord and asked for an electrician",
           "acceptedAnswers": [
-            "He called his landlord and asked for an electrician"
+            "He called his landlord and asked for an electrician",
+            "He called the landlord and asked him to call an electrician",
+            "He called his landlord and asked him to call an electrician",
+            "He called the landlord and asked to call an electrician"
           ],
           "explanationAz": "«electrician» saitlə başladığı üçün «an electrician» yazılır!"
         }
@@ -637,20 +1113,29 @@
         {
           "id": "u28-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_rumor"],
+          "lexemeIds": [
+            "lex_rumor"
+          ],
           "wordEn": "rumor",
           "audioText": "rumor",
           "icon": "message",
           "phoneticHintAz": "«RU:-mır» — vurğu birinci hecadadır",
           "promptAz": "«rumor» ismi nə deməkdir?",
-          "options": ["şayiə / söz-söhbət", "müqavilə", "sığorta", "qəbz"],
+          "options": [
+            "şayiə / söz-söhbət",
+            "müqavilə",
+            "sığorta",
+            "qəbz"
+          ],
           "correctAnswer": "şayiə / söz-söhbət",
           "explanationAz": "«rumor» — hələ rəsmi təsdiqlənməmiş xəbər, şayiə."
         },
         {
           "id": "u28-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_allegedly"],
+          "lexemeIds": [
+            "lex_allegedly"
+          ],
           "wordEn": "allegedly",
           "audioText": "allegedly",
           "icon": "alert",
@@ -668,7 +1153,9 @@
         {
           "id": "u28-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_expected_to"],
+          "lexemeIds": [
+            "lex_expected_to"
+          ],
           "wordEn": "expected to",
           "audioText": "is expected to",
           "icon": "clock",
@@ -686,7 +1173,9 @@
         {
           "id": "u28-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_supposed_to"],
+          "lexemeIds": [
+            "lex_supposed_to"
+          ],
           "wordEn": "supposed to",
           "audioText": "are supposed to",
           "icon": "target",
@@ -704,11 +1193,14 @@
         {
           "id": "u28-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_urgent", "lex_professional"],
+          "lexemeIds": [
+            "lex_urgent",
+            "lex_professional"
+          ],
           "wordEn": "urgent / professional",
           "audioText": "urgent, professional",
           "icon": "flame",
-          "phoneticHintAz": "«ÖR-cınt» (təcili) | «prı-FE-şı-nıl» (peşəkar)",
+          "phoneticHintAz": "«ÖR-cınt» | «prı-FE-şı-nıl»",
           "promptAz": "«urgent» və «professional» sifətləri nə deməkdir?",
           "options": [
             "təcili və peşəkar",
@@ -722,26 +1214,52 @@
         {
           "id": "u28-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_you", "lex_are", "lex_supposed_to", "lex_the", "lex_contract", "lex_before", "lex_start", "lex_job"],
+          "lexemeIds": [
+            "lex_you",
+            "lex_are",
+            "lex_supposed_to",
+            "lex_the",
+            "lex_contract",
+            "lex_before",
+            "lex_start",
+            "lex_job"
+          ],
           "promptAz": "Düzgün ifadəni seçin: «İşə başlamazdan əvvəl müqaviləni imzalamalısınız.»",
           "translationAz": "İşə başlamazdan əvvəl müqaviləni imzalamalısınız.",
           "sentenceBefore": "You are",
           "sentenceAfter": "sign the contract before starting the job.",
           "audioText": "You are supposed to sign the contract before starting the job.",
-          "options": ["supposed to", "allegedly", "urgent"],
+          "options": [
+            "supposed to",
+            "allegedly",
+            "urgent"
+          ],
           "correctAnswer": "supposed to",
           "explanationAz": "Qaydaya görə öhdəlik bildirəndə «are supposed to + V1» işlənir."
         },
         {
           "id": "u28-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_new", "lex_office", "lex_is", "lex_expected_to", "lex_open", "lex_next", "lex_monday"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_new",
+            "lex_office",
+            "lex_is",
+            "lex_expected_to",
+            "lex_open",
+            "lex_next",
+            "lex_monday"
+          ],
           "promptAz": "Şəxssiz məchul ifadəni seçin: «Yeni ofisin gələn bazar ertəsi açılması gözlənilir.»",
           "translationAz": "Yeni ofisin gələn bazar ertəsi açılması gözlənilir.",
           "sentenceBefore": "The new office is",
           "sentenceAfter": "open next Monday.",
           "audioText": "The new office is expected to open next Monday.",
-          "options": ["expected to", "supposed", "expect"],
+          "options": [
+            "expected to",
+            "supposed",
+            "expect"
+          ],
           "correctAnswer": "expected to",
           "explanationAz": "«is expected to open» — «açılması gözlənilir» («to» mütləq saxlanılır!)."
         },
@@ -749,46 +1267,153 @@
           "id": "u28-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_we", "lex_need", "lex_a", "lex_professional", "lex_for", "lex_this", "lex_urgent", "lex_work"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_need",
+            "lex_a",
+            "lex_professional",
+            "lex_for",
+            "lex_this",
+            "lex_urgent",
+            "lex_work"
+          ],
           "prompt": "Bu təcili iş üçün bizə peşəkar bir komanda lazımdır.",
           "audioText": "We need a professional team for this urgent work.",
           "correctSentence": "We need a professional team for this urgent work",
-          "tiles": ["We", "need", "a", "professional", "team", "for", "this", "urgent", "work", "rumor", "allegedly"],
-          "explanationAz": "«a professional team» = peşəkar komanda; «this urgent work» = bu təcili iş."
+          "tiles": [
+            "We",
+            "need",
+            "a",
+            "professional",
+            "team",
+            "for",
+            "this",
+            "urgent",
+            "work",
+            "rumor",
+            "allegedly"
+          ],
+          "explanationAz": "«a professional team» = peşəkar komanda; «this urgent work» = bu təcili iş.",
+          "acceptedAnswers": [
+            "For this urgent work we need a professional team"
+          ]
         },
         {
           "id": "u28-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_allegedly", "lex_the", "lex_rumor", "lex_quickly", "lex_in", "lex_company"],
+          "lexemeIds": [
+            "lex_allegedly",
+            "lex_the",
+            "lex_rumor",
+            "lex_quickly",
+            "lex_in",
+            "lex_company"
+          ],
           "prompt": "İddiaya görə, şayiə şirkətdə tez yayıldı.",
           "audioText": "Allegedly, the rumor spread quickly in the company.",
           "correctSentence": "Allegedly the rumor spread quickly in the company",
-          "tiles": ["Allegedly", "the", "rumor", "spread", "quickly", "in", "the", "company", "urgent", "professional"],
-          "explanationAz": "«Allegedly» cümlə başında vergüllə ayrılaraq təsdiqlənməmiş iddianı bildirir."
+          "tiles": [
+            "Allegedly",
+            "the",
+            "rumor",
+            "spread",
+            "quickly",
+            "in",
+            "the",
+            "company",
+            "urgent",
+            "professional"
+          ],
+          "explanationAz": "«Allegedly» cümlə başında vergüllə ayrılaraq təsdiqlənməmiş iddianı bildirir.",
+          "acceptedAnswers": [
+            "The rumor allegedly spread quickly in the company",
+            "The rumor spread quickly in the company allegedly",
+            "Allegedly the rumor quickly spread in the company"
+          ]
         },
         {
           "id": "u28-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_the", "lex_electrician", "lex_is", "lex_expected_to", "lex_arrive", "lex_early", "lex_for", "lex_urgent", "lex_repair"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_electrician",
+            "lex_is",
+            "lex_expected_to",
+            "lex_arrive",
+            "lex_early",
+            "lex_for",
+            "lex_urgent",
+            "lex_repair"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "The electrician is expected to arrive early for the urgent repair.",
           "meaningAz": "Elektrikin təcili təmir üçün erkən gəlməsi gözlənilir.",
           "correctSentence": "The electrician is expected to arrive early for the urgent repair",
-          "tiles": ["The", "electrician", "is", "expected", "to", "arrive", "early", "for", "the", "urgent", "repair", "supposed", "allegedly"],
+          "tiles": [
+            "The",
+            "electrician",
+            "is",
+            "expected",
+            "to",
+            "arrive",
+            "early",
+            "for",
+            "the",
+            "urgent",
+            "repair",
+            "supposed",
+            "allegedly"
+          ],
           "explanationAz": "«is expected to arrive early» — məchul gözlənti quruluşu!"
         },
         {
           "id": "u28-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_rumor", "lex_allegedly", "lex_expected_to", "lex_supposed_to", "lex_professional"],
+          "lexemeIds": [
+            "lex_rumor",
+            "lex_allegedly",
+            "lex_expected_to",
+            "lex_supposed_to",
+            "lex_professional"
+          ],
           "promptAz": "Məlumat məchulu və xidmət sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "şayiə", "en": "rumor", "audioText": "rumor", "lexemeId": "lex_rumor" },
-            { "id": "p2", "az": "iddiaya görə", "en": "allegedly", "audioText": "allegedly", "lexemeId": "lex_allegedly" },
-            { "id": "p3", "az": "etməsi gözlənilir", "en": "expected to", "audioText": "expected to", "lexemeId": "lex_expected_to" },
-            { "id": "p4", "az": "etməlidir / nəzərdə tutulub", "en": "supposed to", "audioText": "supposed to", "lexemeId": "lex_supposed_to" },
-            { "id": "p5", "az": "peşəkar", "en": "professional", "audioText": "professional", "lexemeId": "lex_professional" }
+            {
+              "id": "p1",
+              "az": "şayiə",
+              "en": "rumor",
+              "audioText": "rumor",
+              "lexemeId": "lex_rumor"
+            },
+            {
+              "id": "p2",
+              "az": "iddiaya görə",
+              "en": "allegedly",
+              "audioText": "allegedly",
+              "lexemeId": "lex_allegedly"
+            },
+            {
+              "id": "p3",
+              "az": "etməsi gözlənilir",
+              "en": "expected to",
+              "audioText": "expected to",
+              "lexemeId": "lex_expected_to"
+            },
+            {
+              "id": "p4",
+              "az": "etməlidir / nəzərdə tutulub",
+              "en": "supposed to",
+              "audioText": "supposed to",
+              "lexemeId": "lex_supposed_to"
+            },
+            {
+              "id": "p5",
+              "az": "peşəkar",
+              "en": "professional",
+              "audioText": "professional",
+              "lexemeId": "lex_professional"
+            }
           ],
           "explanationAz": "Əla! Bütün 30 yeni Bölmə 28 sözünü öyrəndiniz!"
         },
@@ -796,14 +1421,21 @@
           "id": "u28-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_tenant", "lex_are", "lex_supposed_to", "lex_the", "lex_rule"],
+          "lexemeIds": [
+            "lex_tenant",
+            "lex_are",
+            "lex_supposed_to",
+            "lex_the",
+            "lex_rule"
+          ],
           "prompt": "Kirayəçilər qaydalara əməl etməlidirlər.",
           "audioText": "Tenants are supposed to follow the rules.",
           "correctAnswer": "Tenants are supposed to follow the rules",
           "acceptedAnswers": [
             "The tenants are supposed to follow the rules"
           ],
-          "explanationAz": "«are supposed to follow the rules» = qaydalara əməl etməlidirlər."
+          "explanationAz": "«are supposed to follow the rules» = qaydalara əməl etməlidirlər.",
+          "contextHintAz": "Qayda və öhdəlik üçün «are supposed to» quruluşundan istifadə edin"
         }
       ]
     },
@@ -820,39 +1452,78 @@
         {
           "id": "u28-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_have_something_done", "lex_her", "lex_laptop", "lex_repair", "lex_professional", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_have_something_done",
+            "lex_her",
+            "lex_laptop",
+            "lex_repair",
+            "lex_professional",
+            "lex_yesterday"
+          ],
           "promptAz": "Səbəbkar növ formasını seçin: «Nigar dünən noutbukunu peşəkar bir mütəxəssisə təmir etdirdi.»",
           "translationAz": "Nigar dünən noutbukunu peşəkar bir mütəxəssisə təmir etdirdi.",
           "sentenceBefore": "Nigar had her laptop",
           "sentenceAfter": "by a professional technician yesterday.",
           "audioText": "Nigar had her laptop repaired by a professional technician yesterday.",
-          "options": ["repaired", "repair", "repairing"],
+          "options": [
+            "repaired",
+            "repair",
+            "repairing"
+          ],
           "correctAnswer": "repaired",
           "explanationAz": "«have/get + tamamlıq + V3» quruluşunda həmişə felin 3-cü forması («repaired») işlənir!"
         },
         {
           "id": "u28-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_mechanic", "lex_is", "lex_supposed_to", "lex_give", "lex_us", "lex_an", "lex_estimate", "lex_before", "lex_repair", "lex_car"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_mechanic",
+            "lex_is",
+            "lex_supposed_to",
+            "lex_give",
+            "lex_us",
+            "lex_an",
+            "lex_estimate",
+            "lex_before",
+            "lex_repair",
+            "lex_car"
+          ],
           "promptAz": "Düzgün ifadəni seçin: «Mexanik maşını təmir etməzdən əvvəl bizə smeta verməlidir.»",
           "translationAz": "Mexanik maşını təmir etməzdən əvvəl bizə smeta verməlidir.",
           "sentenceBefore": "The mechanic is",
           "sentenceAfter": "give us an estimate before repairing the car.",
           "audioText": "The mechanic is supposed to give us an estimate before repairing the car.",
-          "options": ["supposed to", "allegedly", "warranty"],
+          "options": [
+            "supposed to",
+            "allegedly",
+            "warranty"
+          ],
           "correctAnswer": "supposed to",
           "explanationAz": "«is supposed to give» = qayda/razılaşmaya görə verməlidir."
         },
         {
           "id": "u28-l5-e03",
           "type": "fill_blank",
-          "lexemeIds": ["lex_a", "lex_receipt", "lex_the", "lex_shop", "lex_approve", "lex_your", "lex_refund"],
+          "lexemeIds": [
+            "lex_a",
+            "lex_receipt",
+            "lex_the",
+            "lex_shop",
+            "lex_approve",
+            "lex_your",
+            "lex_refund"
+          ],
           "promptAz": "Düzgün sözü seçin: «Qəbz olmadan mağaza geri ödəniş müraciətinizi təsdiqləyə bilməz.»",
           "translationAz": "Qəbz olmadan mağaza geri ödəniş müraciətinizi təsdiqləyə bilməz.",
           "sentenceBefore": "Without a",
           "sentenceAfter": ", the shop cannot approve your refund request.",
           "audioText": "Without a receipt, the shop cannot approve your refund request.",
-          "options": ["receipt", "rumor", "tenant"],
+          "options": [
+            "receipt",
+            "rumor",
+            "tenant"
+          ],
           "correctAnswer": "receipt",
           "explanationAz": "Geri ödənişin («refund») təsdiqi üçün ödəniş qəbzi («receipt») tələb olunur."
         },
@@ -860,68 +1531,221 @@
           "id": "u28-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_landlord", "lex_have_something_done", "lex_room", "lex_and", "lex_install", "lex_a", "lex_new"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_landlord",
+            "lex_have_something_done",
+            "lex_room",
+            "lex_and",
+            "lex_install",
+            "lex_a",
+            "lex_new"
+          ],
           "prompt": "Ev sahibi otağı rənglətdirdi və yeni qapı quraşdırdı.",
           "audioText": "The landlord had the room painted and installed a new door.",
           "correctSentence": "The landlord had the room painted and installed a new door",
-          "tiles": ["The", "landlord", "had", "the", "room", "painted", "and", "installed", "a", "new", "door", "tenant", "decorated"],
+          "tiles": [
+            "The",
+            "landlord",
+            "had",
+            "the",
+            "room",
+            "painted",
+            "and",
+            "installed",
+            "a",
+            "new",
+            "door",
+            "tenant",
+            "decorated"
+          ],
           "explanationAz": "«had the room painted» = rənglətdirdi (səbəbkar növ); «installed» = quraşdırdı."
         },
         {
           "id": "u28-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_this", "lex_service", "lex_professional", "lex_insurance", "lex_and", "lex_a", "lex_two", "lex_year", "lex_warranty"],
+          "lexemeIds": [
+            "lex_this",
+            "lex_service",
+            "lex_professional",
+            "lex_insurance",
+            "lex_and",
+            "lex_a",
+            "lex_two",
+            "lex_year",
+            "lex_warranty"
+          ],
           "prompt": "Bu xidmətə peşəkar sığorta və iki illik zəmanət daxildir.",
-          "audioText": "This service includes professional insurance and a two year warranty.",
+          "audioText": "This service includes professional insurance and a two-year warranty.",
           "correctSentence": "This service includes professional insurance and a two year warranty",
-          "tiles": ["This", "service", "includes", "professional", "insurance", "and", "a", "two", "year", "warranty", "refund", "receipt"],
+          "tiles": [
+            "This",
+            "service",
+            "includes",
+            "professional",
+            "insurance",
+            "and",
+            "a",
+            "two",
+            "year",
+            "warranty",
+            "refund",
+            "receipt"
+          ],
           "explanationAz": "«a two year warranty» — təyin rolunda «year» tək formada işlənir!"
         },
         {
           "id": "u28-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_he", "lex_is", "lex_expected_to", "lex_inspect", "lex_the", "lex_property", "lex_and", "lex_approve", "lex_our", "lex_budget"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_is",
+            "lex_expected_to",
+            "lex_inspect",
+            "lex_the",
+            "lex_property",
+            "lex_and",
+            "lex_approve",
+            "lex_our",
+            "lex_budget"
+          ],
           "prompt": "He is expected to inspect the property and approve our budget.",
           "audioText": "He is expected to inspect the property and approve our budget.",
           "correctSentence": "Onun əmlaka baxış keçirməsi və büdcəmizi təsdiqləməsi gözlənilir",
-          "tiles": ["Onun", "əmlaka", "baxış", "keçirməsi", "və", "büdcəmizi", "təsdiqləməsi", "gözlənilir", "kirayəçinin", "ləğv"],
+          "tiles": [
+            "Onun",
+            "əmlaka",
+            "baxış",
+            "keçirməsi",
+            "və",
+            "büdcəmizi",
+            "təsdiqləməsi",
+            "gözlənilir",
+            "kirayəçinin",
+            "ləğv"
+          ],
           "explanationAz": "«is expected to inspect ... and approve» — məchul gözlənti quruluşu!"
         },
         {
           "id": "u28-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_please", "lex_call", "lex_a", "lex_plumber", "lex_because", "lex_this", "lex_is", "lex_an", "lex_urgent", "lex_problem"],
+          "lexemeIds": [
+            "lex_please",
+            "lex_call",
+            "lex_a",
+            "lex_plumber",
+            "lex_because",
+            "lex_this",
+            "lex_is",
+            "lex_an",
+            "lex_urgent",
+            "lex_problem"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Please call a plumber immediately because this is an urgent problem.",
-          "meaningAz": "Zəhmət olmasa dərhal santexnik çağırın, çünki bu təcili problemdir.",
+          "meaningAz": "Zəhmət olmasa dərhal santexnik çağırın, çünki bu, təcili problemdir.",
           "correctSentence": "Please call a plumber immediately because this is an urgent problem",
-          "tiles": ["Please", "call", "a", "plumber", "immediately", "because", "this", "is", "an", "urgent", "problem", "electrician", "tailor"],
+          "tiles": [
+            "Please",
+            "call",
+            "a",
+            "plumber",
+            "immediately",
+            "because",
+            "this",
+            "is",
+            "an",
+            "urgent",
+            "problem",
+            "electrician",
+            "tailor"
+          ],
           "explanationAz": "«urgent» saitlə başladığı üçün «an urgent problem» işlənir!"
         },
         {
           "id": "u28-l5-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_we", "lex_the", "lex_contract", "lex_after", "lex_check", "lex_fee", "lex_and", "lex_estimate"],
+          "lexemeIds": [
+            "lex_we",
+            "lex_the",
+            "lex_contract",
+            "lex_after",
+            "lex_check",
+            "lex_fee",
+            "lex_and",
+            "lex_estimate"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "We signed the contract after checking the fee and the final estimate.",
           "meaningAz": "Xidmət haqqını və son smetanı yoxladıqdan sonra müqaviləni imzaladıq.",
           "correctSentence": "We signed the contract after checking the fee and the final estimate",
-          "tiles": ["We", "signed", "the", "contract", "after", "checking", "the", "fee", "and", "the", "final", "estimate", "warranty", "refund"],
+          "tiles": [
+            "We",
+            "signed",
+            "the",
+            "contract",
+            "after",
+            "checking",
+            "the",
+            "fee",
+            "and",
+            "the",
+            "final",
+            "estimate",
+            "warranty",
+            "refund"
+          ],
           "explanationAz": "«after checking» — sözönündən («after») sonra fel «-ing» formasında gəlir."
         },
         {
           "id": "u28-l5-e09",
           "type": "match_pairs",
-          "lexemeIds": ["lex_charge", "lex_refund", "lex_mechanic", "lex_renovate", "lex_maintain"],
+          "lexemeIds": [
+            "lex_charge",
+            "lex_refund",
+            "lex_mechanic",
+            "lex_renovate",
+            "lex_maintain"
+          ],
           "promptAz": "Bölmə 28-in əsas sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "pul almaq / haqq tələb etmək", "en": "charge", "audioText": "charge", "lexemeId": "lex_charge" },
-            { "id": "p2", "az": "geri ödəniş", "en": "refund", "audioText": "refund", "lexemeId": "lex_refund" },
-            { "id": "p3", "az": "mexanik", "en": "mechanic", "audioText": "mechanic", "lexemeId": "lex_mechanic" },
-            { "id": "p4", "az": "təmir etmək (ev)", "en": "renovate", "audioText": "renovate", "lexemeId": "lex_renovate" },
-            { "id": "p5", "az": "qoruyub saxlamaq", "en": "maintain", "audioText": "maintain", "lexemeId": "lex_maintain" }
+            {
+              "id": "p1",
+              "az": "pul almaq / haqq tələb etmək",
+              "en": "charge",
+              "audioText": "charge",
+              "lexemeId": "lex_charge"
+            },
+            {
+              "id": "p2",
+              "az": "geri ödəniş",
+              "en": "refund",
+              "audioText": "refund",
+              "lexemeId": "lex_refund"
+            },
+            {
+              "id": "p3",
+              "az": "mexanik",
+              "en": "mechanic",
+              "audioText": "mechanic",
+              "lexemeId": "lex_mechanic"
+            },
+            {
+              "id": "p4",
+              "az": "təmir etmək (ev)",
+              "en": "renovate",
+              "audioText": "renovate",
+              "lexemeId": "lex_renovate"
+            },
+            {
+              "id": "p5",
+              "az": "qoruyub saxlamaq",
+              "en": "maintain",
+              "audioText": "maintain",
+              "lexemeId": "lex_maintain"
+            }
           ],
           "explanationAz": "Bölmə 28 lüğətini əla təkrarladınız!"
         },
@@ -929,13 +1753,32 @@
           "id": "u28-l5-e10",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_allegedly", "lex_the", "lex_company", "lex_charge", "lex_tenant", "lex_an", "lex_fee", "lex_a", "lex_receipt"],
+          "lexemeIds": [
+            "lex_allegedly",
+            "lex_the",
+            "lex_company",
+            "lex_charge",
+            "lex_tenant",
+            "lex_an",
+            "lex_fee",
+            "lex_a",
+            "lex_receipt"
+          ],
           "prompt": "Allegedly, the company charged tenants an extra fee without a receipt.",
           "audioText": "Allegedly, the company charged tenants an extra fee without a receipt.",
           "correctAnswer": "İddiaya görə şirkət kirayəçilərdən qəbzsiz əlavə haqq tutdu",
           "acceptedAnswers": [
             "İddiaya görə şirkət kirayəçilərdən qəbz olmadan əlavə ödəniş aldı",
-            "İddiaya görə şirkət kirayəçilərdən qəbzsiz əlavə ödəniş aldı"
+            "İddiaya görə şirkət kirayəçilərdən qəbzsiz əlavə ödəniş aldı",
+            "İddiaya görə şirkət kirayəçilərdən qəbzsiz əlavə haqq aldı",
+            "İddiaya görə şirkət kirayəçilərdən qəbz olmadan əlavə haqq aldı",
+            "İddiaya görə şirkət kirayəçilərdən qəbz olmadan əlavə haqq tutdu",
+            "İddiaya görə şirkət kirayəçilərdən qəbzsiz əlavə haqq tutub",
+            "İddiaya görə şirkət kirayəçilərdən qəbzsiz əlavə haqq alıb",
+            "İddiaya görə şirkət kirayəçilərdən qəbzsiz əlavə ödəniş alıb",
+            "İddiaya görə şirkət kirayəçilərdən qəbz olmadan əlavə ödəniş alıb",
+            "Guya şirkət kirayəçilərdən qəbzsiz əlavə haqq tutdu",
+            "Guya şirkət kirayəçilərdən qəbzsiz əlavə haqq alıb"
           ],
           "explanationAz": "«allegedly» = iddiaya görə; «charged tenants an extra fee» = kirayəçilərdən əlavə haqq aldı."
         },
@@ -943,15 +1786,31 @@
           "id": "u28-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_have_something_done", "lex_her", "lex_jacket", "lex_repair", "lex_a", "lex_tailor", "lex_and", "lex_ask", "lex_for", "lex_receipt"],
-          "prompt": "O (qadın) gödəkçəsini dərziyə təmir etdirdi və qəbz istədi.",
+          "lexemeIds": [
+            "lex_she",
+            "lex_have_something_done",
+            "lex_her",
+            "lex_jacket",
+            "lex_repair",
+            "lex_a",
+            "lex_tailor",
+            "lex_and",
+            "lex_ask",
+            "lex_for",
+            "lex_receipt"
+          ],
+          "prompt": "O (qadın), gödəkçəsini dərziyə təmir etdirdi və qəbz istədi.",
           "contextHintAz": "Qadın haqqında — səbəbkar növ işlədin",
           "audioText": "She had her jacket repaired by a tailor and asked for a receipt.",
           "correctAnswer": "She had her jacket repaired by a tailor and asked for a receipt",
           "acceptedAnswers": [
             "She got her jacket repaired by a tailor and asked for a receipt",
             "She had her jacket fixed by a tailor and asked for a receipt",
-            "She got her jacket fixed by a tailor and asked for a receipt"
+            "She got her jacket fixed by a tailor and asked for a receipt",
+            "She had her coat repaired by the tailor yesterday",
+            "She got her coat repaired by the tailor yesterday",
+            "She had her coat fixed by the tailor yesterday",
+            "She got her coat fixed by the tailor yesterday"
           ],
           "explanationAz": "«had/got her jacket repaired by a tailor» — səbəbkar növ quruluşu!"
         },
@@ -959,15 +1818,30 @@
           "id": "u28-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_rumor", "lex_they", "lex_are", "lex_have_something_done", "lex_office", "lex_renovate", "lex_and", "lex_upgrade"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_rumor",
+            "lex_they",
+            "lex_are",
+            "lex_have_something_done",
+            "lex_office",
+            "lex_renovate",
+            "lex_and",
+            "lex_upgrade"
+          ],
           "prompt": "Şayiəyə görə, onlar ofisi təmir etdirirlər və mebeli yeniləyirlər.",
           "audioText": "According to the rumor, they are having the office renovated and upgrading the furniture.",
           "correctAnswer": "According to the rumor, they are having the office renovated and upgrading the furniture",
           "acceptedAnswers": [
             "According to a rumor, they are having the office renovated and upgrading the furniture",
-            "According to the rumor, they are renovating the office and upgrading the furniture"
+            "According to the rumor, they are getting the office renovated and upgrading the furniture",
+            "According to the rumour, they are having the office renovated and upgrading the furniture",
+            "According to the rumour, they are getting the office renovated and upgrading the furniture",
+            "According to the rumor, they are having the office renovated and having the furniture upgraded",
+            "According to the rumor, they are having the office renovated and they are upgrading the furniture"
           ],
-          "explanationAz": "Təbriklər! Bölmə 28-i (Səbəbkar növ, Məlumat məchulu və Xidmətlər) uğurla tamamladınız!"
+          "explanationAz": "Təbriklər! Bölmə 28-i (Səbəbkar növ, Məlumat məchulu və Xidmətlər) uğurla tamamladınız!",
+          "contextHintAz": "«according to» = görə, «furniture» = mebel; xidmət üçün «have/get + tamamlıq + V3» işlədin"
         }
       ]
     }

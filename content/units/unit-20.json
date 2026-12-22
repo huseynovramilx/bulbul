@@ -25,7 +25,7 @@
             "az": "Sən danışana qədər mən bunu fərq etməmişdim. / Açarı unutduğumu anladım.",
             "en": "I hadn't noticed this until you spoke. / I realized I had forgotten my key.",
             "audioText": "I hadn't noticed this until you spoke. I realized I had forgotten my key.",
-            "wrongEn": "I didn't noticed until you spoke. / I realized I forgot my key.",
+            "wrongEn": "I had realized I forgot my key.",
             "noteAz": "«realize / notice» fellərindən sonra keçmiş səbəbi deyəndə «had + V3» («had forgotten») işlətmək çox təbiidir!"
           }
         ]
@@ -87,11 +87,14 @@
         {
           "id": "u20-l1-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_by_the_time", "lex_until"],
+          "lexemeIds": [
+            "lex_by_the_time",
+            "lex_until"
+          ],
           "wordEn": "by the time / until",
           "audioText": "by the time, until",
           "icon": "clock",
-          "phoneticHintAz": "«bay thı TAYM» (... çatana qədər) | «ın-TİL» (-a qədər — tək «l» ilə!)",
+          "phoneticHintAz": "«bay thı TAYM» — «th» dilin ucu dişlərin arasında cingiltili; ardınca Past Simple gəlir",
           "promptAz": "«by the time» və «until» ifadələri nə bildirir?",
           "options": [
             "«... çatana qədər (o vaxta qədər ki)» və «-a / -ə qədər»",
@@ -105,11 +108,14 @@
         {
           "id": "u20-l1-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_realize", "lex_notice"],
+          "lexemeIds": [
+            "lex_realize",
+            "lex_notice"
+          ],
           "wordEn": "realize / notice",
           "audioText": "realize, notice",
           "icon": "lightbulb",
-          "phoneticHintAz": "«Rİ:-ı-layz» (anlamaq / fərqinə varmaq) | «NOU-tis» (fərq etmək / görmək)",
+          "phoneticHintAz": "«Rİ:-ı-layz» | «NOU-tis»",
           "promptAz": "«realize» və «notice» felləri nə deməkdir?",
           "options": [
             "anlamaq (fərqinə varmaq) və fərq etmək (gözünə dəymək)",
@@ -123,7 +129,9 @@
         {
           "id": "u20-l1-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_recognize"],
+          "lexemeIds": [
+            "lex_recognize"
+          ],
           "wordEn": "recognize",
           "audioText": "She recognized him immediately.",
           "icon": "user",
@@ -141,7 +149,9 @@
         {
           "id": "u20-l1-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_expect"],
+          "lexemeIds": [
+            "lex_expect"
+          ],
           "wordEn": "expect",
           "audioText": "We hadn't expected this.",
           "icon": "calendar",
@@ -159,7 +169,9 @@
         {
           "id": "u20-l1-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_disappointed"],
+          "lexemeIds": [
+            "lex_disappointed"
+          ],
           "wordEn": "disappointed",
           "audioText": "He was disappointed.",
           "icon": "frown",
@@ -177,26 +189,51 @@
         {
           "id": "u20-l1-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_by_the_time", "lex_we", "lex_arrive", "lex_the", "lex_train", "lex_already", "lex_left_past"],
+          "lexemeIds": [
+            "lex_by_the_time",
+            "lex_we",
+            "lex_arrive",
+            "lex_the",
+            "lex_train",
+            "lex_already",
+            "lex_left_past",
+            "lex_had"
+          ],
           "promptAz": "Past Perfect zamanını seçin: «Biz çatana qədər qatar artıq yola düşmüşdü.»",
           "translationAz": "Biz çatana qədər qatar artıq yola düşmüşdü.",
           "sentenceBefore": "By the time we arrived, the train",
           "sentenceAfter": "already left.",
           "audioText": "By the time we arrived, the train had already left.",
-          "options": ["had", "has", "was"],
+          "options": [
+            "had",
+            "has",
+            "was"
+          ],
           "correctAnswer": "had",
           "explanationAz": "«arrived» keçmiş zamandır, ondan ƏVVƏL baş vermiş hərəkət «had + V3» («had already left») olur!"
         },
         {
           "id": "u20-l1-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_i", "lex_notice", "lex_the", "lex_problem", "lex_until", "lex_you", "lex_call"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_notice",
+            "lex_the",
+            "lex_problem",
+            "lex_until",
+            "lex_you",
+            "lex_call"
+          ],
           "promptAz": "Düzgün bağlayıcını seçin: «Sən zəng edənə qədər problemi fərq etməmişdim.»",
           "translationAz": "Sən zəng edənə qədər problemi fərq etməmişdim.",
           "sentenceBefore": "I hadn't noticed the problem",
           "sentenceAfter": "you called.",
           "audioText": "I hadn't noticed the problem until you called.",
-          "options": ["until", "by the time", "during"],
+          "options": [
+            "until",
+            "since",
+            "during"
+          ],
           "correctAnswer": "until",
           "explanationAz": "«... edənə qədər etməmişdim» mənasında «hadn't + V3 ... until + Past Simple» işlənir!"
         },
@@ -204,47 +241,143 @@
           "id": "u20-l1-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_realize", "lex_that", "lex_had", "lex_forgotten", "lex_my", "lex_key"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_realize",
+            "lex_that",
+            "lex_had",
+            "lex_forgotten",
+            "lex_my",
+            "lex_key"
+          ],
           "prompt": "Mən açarımı unutduğumu anladım.",
           "audioText": "I realized that I had forgotten my key.",
           "correctSentence": "I realized that I had forgotten my key",
-          "tiles": ["I", "realized", "that", "I", "had", "forgotten", "my", "key", "have", "noticed"],
-          "explanationAz": "«I realized that I had forgotten my key.» — açarı anlamaqdan ƏVVƏL unutmuşdum («had forgotten»)."
+          "tiles": [
+            "I",
+            "realized",
+            "that",
+            "I",
+            "had",
+            "forgotten",
+            "my",
+            "key",
+            "have",
+            "noticed"
+          ],
+          "explanationAz": "«I realized that I had forgotten my key.» — açarı anlamaqdan ƏVVƏL unutmuşdum («had forgotten»).",
+          "acceptedAnswers": [
+            "I realized I had forgotten my key"
+          ]
         },
         {
           "id": "u20-l1-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_she", "lex_was", "lex_disappointed", "lex_because", "lex_expect", "lex_this"],
-          "prompt": "O məyus idi, çünki bunu gözləməmişdi.",
+          "lexemeIds": [
+            "lex_she",
+            "lex_was",
+            "lex_disappointed",
+            "lex_because",
+            "lex_expect",
+            "lex_this"
+          ],
+          "prompt": "O, məyus idi, çünki bunu gözləməmişdi.",
           "contextHintAz": "Leyla haqqında (qadın)",
           "audioText": "She was disappointed because she hadn't expected this.",
           "correctSentence": "She was disappointed because she hadn't expected this",
-          "tiles": ["She", "was", "disappointed", "because", "she", "hadn't", "expected", "this", "recognized", "hasn't"],
-          "explanationAz": "«She was disappointed because she hadn't expected this.» — keçmiş məyusluğun səbəbi «hadn't expected»!"
+          "tiles": [
+            "She",
+            "was",
+            "disappointed",
+            "because",
+            "she",
+            "hadn't",
+            "expected",
+            "this",
+            "recognized",
+            "hasn't"
+          ],
+          "explanationAz": "«She was disappointed because she hadn't expected this.» — keçmiş məyusluğun səbəbi «hadn't expected»!",
+          "acceptedAnswers": [
+            "Because she hadn't expected this she was disappointed"
+          ]
         },
         {
           "id": "u20-l1-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_i", "lex_recognize", "lex_him", "lex_until", "lex_he", "lex_call"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_recognize",
+            "lex_him",
+            "lex_until",
+            "lex_he",
+            "lex_call"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "I hadn't recognized him until he called.",
           "meaningAz": "O (kişi) zəng edənə qədər onu tanımamışdım.",
           "correctSentence": "I hadn't recognized him until he called",
-          "tiles": ["I", "hadn't", "recognized", "him", "until", "he", "called", "realized", "expected"],
+          "tiles": [
+            "I",
+            "hadn't",
+            "recognized",
+            "him",
+            "until",
+            "he",
+            "called",
+            "realized",
+            "expected"
+          ],
           "explanationAz": "«I hadn't recognized him until he called.»"
         },
         {
           "id": "u20-l1-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_by_the_time", "lex_until", "lex_realize", "lex_notice", "lex_recognize"],
+          "lexemeIds": [
+            "lex_by_the_time",
+            "lex_until",
+            "lex_realize",
+            "lex_notice",
+            "lex_recognize"
+          ],
           "promptAz": "Sözləri uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "... çatana qədər", "en": "by the time", "audioText": "by the time", "lexemeId": "lex_by_the_time" },
-            { "id": "p2", "az": "-a / -ə qədər", "en": "until", "audioText": "until", "lexemeId": "lex_until" },
-            { "id": "p3", "az": "anlamaq / dərk etmək", "en": "realize", "audioText": "realize", "lexemeId": "lex_realize" },
-            { "id": "p4", "az": "fərq etmək", "en": "notice", "audioText": "notice", "lexemeId": "lex_notice" },
-            { "id": "p5", "az": "tanımaq", "en": "recognize", "audioText": "recognize", "lexemeId": "lex_recognize" }
+            {
+              "id": "p1",
+              "az": "... çatana qədər",
+              "en": "by the time",
+              "audioText": "by the time",
+              "lexemeId": "lex_by_the_time"
+            },
+            {
+              "id": "p2",
+              "az": "-a / -ə qədər",
+              "en": "until",
+              "audioText": "until",
+              "lexemeId": "lex_until"
+            },
+            {
+              "id": "p3",
+              "az": "anlamaq / dərk etmək",
+              "en": "realize",
+              "audioText": "realize",
+              "lexemeId": "lex_realize"
+            },
+            {
+              "id": "p4",
+              "az": "fərq etmək",
+              "en": "notice",
+              "audioText": "notice",
+              "lexemeId": "lex_notice"
+            },
+            {
+              "id": "p5",
+              "az": "tanımaq",
+              "en": "recognize",
+              "audioText": "recognize",
+              "lexemeId": "lex_recognize"
+            }
           ],
           "explanationAz": "Past Perfect zaman bağlayıcılarını və fellərini əla uyğunlaşdırdınız!"
         },
@@ -252,14 +385,28 @@
           "id": "u20-l1-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_by_the_time", "lex_we", "lex_arrive", "lex_the", "lex_museum", "lex_had", "lex_already"],
+          "lexemeIds": [
+            "lex_by_the_time",
+            "lex_we",
+            "lex_arrive",
+            "lex_the",
+            "lex_museum",
+            "lex_had",
+            "lex_already"
+          ],
           "prompt": "Biz çatana qədər muzey artıq bağlanmışdı.",
           "audioText": "By the time we arrived, the museum had already closed.",
           "correctAnswer": "By the time we arrived the museum had already closed",
           "acceptedAnswers": [
-            "The museum had already closed by the time we arrived"
+            "The museum had already closed by the time we arrived",
+            "By the time we arrived the museum had closed already",
+            "The museum had closed already by the time we arrived",
+            "Before we arrived the museum had already closed",
+            "The museum had already closed before we arrived",
+            "By the time we arrived the museum was already closed"
           ],
-          "explanationAz": "«By the time we arrived, the museum had already closed.» — birinci baş verən iş («had already closed») Past Perfect-də olur!"
+          "explanationAz": "«By the time we arrived, the museum had already closed.» — birinci baş verən iş («had already closed») Past Perfect-də olur!",
+          "contextHintAz": "«closed» = bağlanmışdı"
         }
       ]
     },
@@ -276,7 +423,9 @@
         {
           "id": "u20-l2-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_exhausted"],
+          "lexemeIds": [
+            "lex_exhausted"
+          ],
           "wordEn": "exhausted",
           "audioText": "I was completely exhausted.",
           "icon": "battery_low",
@@ -294,11 +443,14 @@
         {
           "id": "u20-l2-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_freezing", "lex_boiling"],
+          "lexemeIds": [
+            "lex_freezing",
+            "lex_boiling"
+          ],
           "wordEn": "freezing / boiling",
           "audioText": "freezing, boiling",
           "icon": "snowflake",
-          "phoneticHintAz": "«FRİ:-zinq» (dondurucu) | «BOY-linq» (qaynar / dözülməz isti)",
+          "phoneticHintAz": "«FRİ:-zinq» | «BOY-linq»",
           "promptAz": "«freezing» və «boiling» güclü sifətlərinin mənası nədir?",
           "options": [
             "dondurucu (buz kimi soyuq) və qaynar (dözülməz isti)",
@@ -312,11 +464,14 @@
         {
           "id": "u20-l2-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_huge", "lex_tiny"],
+          "lexemeIds": [
+            "lex_huge",
+            "lex_tiny"
+          ],
           "wordEn": "huge / tiny",
           "audioText": "huge, tiny",
           "icon": "maximize",
-          "phoneticHintAz": "«hyu:c» (nəhəng / çox böyük) | «TAY-ni» (xırdaca / çox kiçik)",
+          "phoneticHintAz": "«hyu:c» | «TAY-ni»",
           "promptAz": "«huge» və «tiny» hansı ölçüləri bildirir?",
           "options": [
             "nəhəng (çox böyük) və xırdaca (çox kiçik)",
@@ -330,11 +485,14 @@
         {
           "id": "u20-l2-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_terrible", "lex_amazing"],
+          "lexemeIds": [
+            "lex_terrible",
+            "lex_amazing"
+          ],
           "wordEn": "terrible / amazing",
           "audioText": "terrible, amazing",
           "icon": "sparkles",
-          "phoneticHintAz": "«TE-rı-bıl» (dəhşətli / çox pis) | «ı-MEY-zinq» (heyranedici / möhtəşəm)",
+          "phoneticHintAz": "«TE-rı-bıl» | «ı-MEY-zinq»",
           "promptAz": "«terrible» və «amazing» sifətləri nə deməkdir?",
           "options": [
             "dəhşətli (çox pis) və heyranedici (möhtəşəm)",
@@ -348,7 +506,10 @@
         {
           "id": "u20-l2-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_absolutely", "lex_completely"],
+          "lexemeIds": [
+            "lex_absolutely",
+            "lex_completely"
+          ],
           "wordEn": "absolutely / completely",
           "audioText": "absolutely amazing, completely exhausted",
           "icon": "zap",
@@ -366,26 +527,50 @@
         {
           "id": "u20-l2-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_after", "lex_the", "lex_flight", "lex_i", "lex_was", "lex_completely", "lex_exhausted"],
-          "promptAz": "Güclü sifətlə düzgün zərfi seçin: «Uzun uçuşdan sonra tamamilə əldən düşmüşdüm.»",
-          "translationAz": "Uzun uçuşdan sonra tamamilə əldən düşmüşdüm.",
+          "lexemeIds": [
+            "lex_after",
+            "lex_the",
+            "lex_flight",
+            "lex_i",
+            "lex_was",
+            "lex_completely",
+            "lex_exhausted"
+          ],
+          "promptAz": "Güclü sifətlə düzgün zərfi seçin: «Uçuşdan sonra tamamilə əldən düşmüşdüm.»",
+          "translationAz": "Uçuşdan sonra tamamilə əldən düşmüşdüm.",
           "sentenceBefore": "After the flight, I was",
           "sentenceAfter": "exhausted.",
           "audioText": "After the flight, I was completely exhausted.",
-          "options": ["completely", "very", "too"],
+          "options": [
+            "completely",
+            "very",
+            "too"
+          ],
           "correctAnswer": "completely",
           "explanationAz": "«exhausted» güclü sifətdir — qarşısında «very» deyil, «completely» (və ya «absolutely») işlənir!"
         },
         {
           "id": "u20-l2-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_in", "lex_winter", "lex_the", "lex_water", "lex_was", "lex_absolutely", "lex_freezing"],
+          "lexemeIds": [
+            "lex_in",
+            "lex_winter",
+            "lex_the",
+            "lex_water",
+            "lex_was",
+            "lex_absolutely",
+            "lex_freezing"
+          ],
           "promptAz": "Boşluğu doldurun: «Qışda su buz kimi dondurucu idi!»",
           "translationAz": "Qışda su buz kimi dondurucu idi!",
           "sentenceBefore": "In winter, the water was",
           "sentenceAfter": "freezing!",
           "audioText": "In winter, the water was absolutely freezing!",
-          "options": ["absolutely", "very", "much"],
+          "options": [
+            "absolutely",
+            "very",
+            "much"
+          ],
           "correctAnswer": "absolutely",
           "explanationAz": "«freezing» ilə «very» işlənmir — «absolutely freezing»!"
         },
@@ -393,46 +578,137 @@
           "id": "u20-l2-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_room", "lex_was", "lex_boiling", "lex_and", "lex_weather", "lex_terrible"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_room",
+            "lex_was",
+            "lex_boiling",
+            "lex_and",
+            "lex_weather",
+            "lex_terrible"
+          ],
           "prompt": "Otaq qaynar idi və hava dəhşətli idi.",
           "audioText": "The room was boiling and the weather was terrible.",
           "correctSentence": "The room was boiling and the weather was terrible",
-          "tiles": ["The", "room", "was", "boiling", "and", "the", "weather", "was", "terrible", "freezing", "very"],
+          "tiles": [
+            "The",
+            "room",
+            "was",
+            "boiling",
+            "and",
+            "the",
+            "weather",
+            "was",
+            "terrible",
+            "freezing",
+            "very"
+          ],
           "explanationAz": "«The room was boiling and the weather was terrible.» — iki güclü sifət!"
         },
         {
           "id": "u20-l2-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_they", "lex_saw", "lex_a", "lex_tiny", "lex_cafe", "lex_near", "lex_huge", "lex_bridge"],
+          "lexemeIds": [
+            "lex_they",
+            "lex_saw",
+            "lex_a",
+            "lex_tiny",
+            "lex_cafe",
+            "lex_near",
+            "lex_huge",
+            "lex_bridge"
+          ],
           "prompt": "Onlar nəhəng körpünün yanında xırdaca kafe gördülər.",
           "audioText": "They saw a tiny cafe near a huge bridge.",
           "correctSentence": "They saw a tiny cafe near a huge bridge",
-          "tiles": ["They", "saw", "a", "tiny", "cafe", "near", "a", "huge", "bridge", "small", "big"],
+          "tiles": [
+            "They",
+            "saw",
+            "a",
+            "tiny",
+            "cafe",
+            "near",
+            "a",
+            "huge",
+            "bridge",
+            "small",
+            "big"
+          ],
           "explanationAz": "«tiny» (xırdaca) və «huge» (nəhəng) — əks mənalı güclü sifətlər!"
         },
         {
           "id": "u20-l2-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_the", "lex_museum", "lex_was", "lex_absolutely", "lex_amazing"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_museum",
+            "lex_was",
+            "lex_absolutely",
+            "lex_amazing"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "The museum was absolutely amazing!",
           "meaningAz": "Muzey tamamilə möhtəşəm idi!",
           "correctSentence": "The museum was absolutely amazing",
-          "tiles": ["The", "museum", "was", "absolutely", "amazing", "very", "terrible"],
+          "tiles": [
+            "The",
+            "museum",
+            "was",
+            "absolutely",
+            "amazing",
+            "very",
+            "terrible"
+          ],
           "explanationAz": "«The museum was absolutely amazing!»"
         },
         {
           "id": "u20-l2-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_exhausted", "lex_freezing", "lex_boiling", "lex_huge", "lex_tiny"],
+          "lexemeIds": [
+            "lex_exhausted",
+            "lex_freezing",
+            "lex_boiling",
+            "lex_huge",
+            "lex_tiny"
+          ],
           "promptAz": "Güclü sifətləri uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "əldən düşmüş", "en": "exhausted", "audioText": "exhausted", "lexemeId": "lex_exhausted" },
-            { "id": "p2", "az": "dondurucu", "en": "freezing", "audioText": "freezing", "lexemeId": "lex_freezing" },
-            { "id": "p3", "az": "qaynar", "en": "boiling", "audioText": "boiling", "lexemeId": "lex_boiling" },
-            { "id": "p4", "az": "nəhəng", "en": "huge", "audioText": "huge", "lexemeId": "lex_huge" },
-            { "id": "p5", "az": "xırdaca", "en": "tiny", "audioText": "tiny", "lexemeId": "lex_tiny" }
+            {
+              "id": "p1",
+              "az": "əldən düşmüş",
+              "en": "exhausted",
+              "audioText": "exhausted",
+              "lexemeId": "lex_exhausted"
+            },
+            {
+              "id": "p2",
+              "az": "dondurucu",
+              "en": "freezing",
+              "audioText": "freezing",
+              "lexemeId": "lex_freezing"
+            },
+            {
+              "id": "p3",
+              "az": "qaynar",
+              "en": "boiling",
+              "audioText": "boiling",
+              "lexemeId": "lex_boiling"
+            },
+            {
+              "id": "p4",
+              "az": "nəhəng",
+              "en": "huge",
+              "audioText": "huge",
+              "lexemeId": "lex_huge"
+            },
+            {
+              "id": "p5",
+              "az": "xırdaca",
+              "en": "tiny",
+              "audioText": "tiny",
+              "lexemeId": "lex_tiny"
+            }
           ],
           "explanationAz": "Əla! Güclü sifətlərlə nitqiniz daha təsirli olur."
         },
@@ -440,11 +716,18 @@
           "id": "u20-l2-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_was", "lex_completely", "lex_exhausted"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_was",
+            "lex_completely",
+            "lex_exhausted"
+          ],
           "prompt": "Mən tamamilə əldən düşmüşdüm.",
           "audioText": "I was completely exhausted.",
           "correctAnswer": "I was completely exhausted",
-          "acceptedAnswers": ["I was absolutely exhausted"],
+          "acceptedAnswers": [
+            "I was absolutely exhausted"
+          ],
           "explanationAz": "«I was completely exhausted.» — «very exhausted» işlətmədən güclü sifət!"
         }
       ]
@@ -462,11 +745,14 @@
         {
           "id": "u20-l3-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_accident", "lex_damage"],
+          "lexemeIds": [
+            "lex_accident",
+            "lex_damage"
+          ],
           "wordEn": "accident / damage",
           "audioText": "accident, damage",
           "icon": "alert",
-          "phoneticHintAz": "«ƏK-si-dınt» (qəza) | «DƏ-mic» (zərər — sayılmayan isimdir!)",
+          "phoneticHintAz": "«ƏK-si-dınt» | «DƏ-mic» (sayılmayan isimdir!)",
           "promptAz": "«accident» və «damage» sözlərinin mənası nədir?",
           "options": [
             "qəza və zərər (zədə)",
@@ -480,11 +766,14 @@
         {
           "id": "u20-l3-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_emergency", "lex_ambulance"],
+          "lexemeIds": [
+            "lex_emergency",
+            "lex_ambulance"
+          ],
           "wordEn": "emergency / ambulance",
           "audioText": "emergency, ambulance",
           "icon": "hospital",
-          "phoneticHintAz": "«i-MÖR-cın-si» (təcili hal) | «ƏM-byu-lıns» (təcili yardım maşını)",
+          "phoneticHintAz": "«i-MÖ:R-cın-si» | «ƏM-byu-lıns»",
           "promptAz": "«emergency» və «ambulance» nə deməkdir?",
           "options": [
             "təcili hal və təcili yardım maşını",
@@ -498,7 +787,9 @@
         {
           "id": "u20-l3-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_police"],
+          "lexemeIds": [
+            "lex_police"
+          ],
           "wordEn": "police",
           "audioText": "The police are here.",
           "icon": "shield",
@@ -516,7 +807,9 @@
         {
           "id": "u20-l3-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_escape"],
+          "lexemeIds": [
+            "lex_escape"
+          ],
           "wordEn": "escape",
           "audioText": "He had escaped before they arrived.",
           "icon": "footprints",
@@ -534,11 +827,13 @@
         {
           "id": "u20-l3-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_disappear"],
+          "lexemeIds": [
+            "lex_disappear"
+          ],
           "wordEn": "disappear",
           "audioText": "My bag had disappeared.",
           "icon": "moon",
-          "phoneticHintAz": "«dis-ı-PİR» — vurğu son hecadadır; gözdən itmək / yoxa çıxmaq",
+          "phoneticHintAz": "«dis-ı-PİR» — vurğu son hecadadır",
           "promptAz": "«disappear» felinin mənası nədir?",
           "options": [
             "yoxa çıxmaq / gözdən itmək",
@@ -552,26 +847,54 @@
         {
           "id": "u20-l3-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_the", "lex_police", "lex_already", "lex_arrive", "lex_before", "lex_ambulance", "lex_come"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_police",
+            "lex_already",
+            "lex_arrive",
+            "lex_before",
+            "lex_ambulance",
+            "lex_come",
+            "lex_had"
+          ],
           "promptAz": "Boşluğu doldurun: «Təcili yardım gəlməmişdən əvvəl polis artıq çatmışdı.»",
           "translationAz": "Təcili yardım gəlməmişdən əvvəl polis artıq çatmışdı.",
           "sentenceBefore": "The police",
           "sentenceAfter": "already arrived before the ambulance came.",
           "audioText": "The police had already arrived before the ambulance came.",
-          "options": ["had", "has", "was"],
+          "options": [
+            "had",
+            "has",
+            "was"
+          ],
           "correctAnswer": "had",
           "explanationAz": "Birinci hadisə («already arrived») Past Perfect olur: «had already arrived»!"
         },
         {
           "id": "u20-l3-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_there", "lex_was", "lex_terrible", "lex_damage", "lex_to", "lex_our", "lex_car", "lex_after", "lex_accident"],
+          "lexemeIds": [
+            "lex_there",
+            "lex_was",
+            "lex_terrible",
+            "lex_damage",
+            "lex_to",
+            "lex_our",
+            "lex_car",
+            "lex_after",
+            "lex_accident",
+            "lex_the"
+          ],
           "promptAz": "Düzgün sözü seçin: «Qəzadan sonra maşınımıza dəhşətli zərər dəymişdi.»",
           "translationAz": "Qəzadan sonra maşınımıza dəhşətli zərər dəymişdi.",
           "sentenceBefore": "There was terrible",
           "sentenceAfter": "to our car after the accident.",
           "audioText": "There was terrible damage to our car after the accident.",
-          "options": ["damage", "damages", "emergency"],
+          "options": [
+            "damage",
+            "damages",
+            "emergency"
+          ],
           "correctAnswer": "damage",
           "explanationAz": "«damage» sayılmayan isimdir — heç vaxt «damages» şəklində cəmlənmir və «was» alır!"
         },
@@ -579,47 +902,140 @@
           "id": "u20-l3-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_call", "lex_an", "lex_ambulance", "lex_in", "lex_emergency"],
+          "lexemeIds": [
+            "lex_call",
+            "lex_an",
+            "lex_ambulance",
+            "lex_in",
+            "lex_emergency"
+          ],
           "prompt": "Təcili halda təcili yardım çağırın.",
           "audioText": "Call an ambulance in an emergency.",
           "correctSentence": "Call an ambulance in an emergency",
-          "tiles": ["Call", "an", "ambulance", "in", "an", "emergency", "police", "accident"],
-          "explanationAz": "«Call an ambulance in an emergency.» — sait səslə başlandığı üçün «an ambulance» və «an emergency»!"
+          "tiles": [
+            "Call",
+            "an",
+            "ambulance",
+            "in",
+            "an",
+            "emergency",
+            "police",
+            "accident"
+          ],
+          "explanationAz": "«Call an ambulance in an emergency.» — sait səslə başlandığı üçün «an ambulance» və «an emergency»!",
+          "acceptedAnswers": [
+            "In an emergency call an ambulance"
+          ]
         },
         {
           "id": "u20-l3-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_he", "lex_had", "lex_escape", "lex_before", "lex_the", "lex_police", "lex_arrive"],
+          "lexemeIds": [
+            "lex_he",
+            "lex_had",
+            "lex_escape",
+            "lex_before",
+            "lex_the",
+            "lex_police",
+            "lex_arrive"
+          ],
           "prompt": "Polis gəlməmişdən əvvəl o qaçmışdı.",
           "contextHintAz": "Murad haqqında (kişi)",
           "audioText": "He had escaped before the police arrived.",
           "correctSentence": "He had escaped before the police arrived",
-          "tiles": ["He", "had", "escaped", "before", "the", "police", "arrived", "has", "disappeared"],
-          "explanationAz": "«He had escaped before the police arrived.» — əvvəl qaçıb («had escaped»), sonra polis gəlib («arrived»)."
+          "tiles": [
+            "He",
+            "had",
+            "escaped",
+            "before",
+            "the",
+            "police",
+            "arrived",
+            "has",
+            "disappeared"
+          ],
+          "explanationAz": "«He had escaped before the police arrived.» — əvvəl qaçıb («had escaped»), sonra polis gəlib («arrived»).",
+          "acceptedAnswers": [
+            "Before the police arrived he had escaped"
+          ]
         },
         {
           "id": "u20-l3-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_my", "lex_bag", "lex_had", "lex_disappear", "lex_from", "lex_the", "lex_room"],
+          "lexemeIds": [
+            "lex_my",
+            "lex_bag",
+            "lex_had",
+            "lex_disappear",
+            "lex_from",
+            "lex_the",
+            "lex_room"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "My bag had disappeared from the room.",
           "meaningAz": "Çantam otaqdan yoxa çıxmışdı.",
           "correctSentence": "My bag had disappeared from the room",
-          "tiles": ["My", "bag", "had", "disappeared", "from", "the", "room", "has", "escaped"],
+          "tiles": [
+            "My",
+            "bag",
+            "had",
+            "disappeared",
+            "from",
+            "the",
+            "room",
+            "has",
+            "escaped"
+          ],
           "explanationAz": "«My bag had disappeared from the room.»"
         },
         {
           "id": "u20-l3-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_accident", "lex_emergency", "lex_ambulance", "lex_damage", "lex_disappear"],
+          "lexemeIds": [
+            "lex_accident",
+            "lex_emergency",
+            "lex_ambulance",
+            "lex_damage",
+            "lex_disappear"
+          ],
           "promptAz": "Hadisə sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "qəza", "en": "accident", "audioText": "accident", "lexemeId": "lex_accident" },
-            { "id": "p2", "az": "təcili hal", "en": "emergency", "audioText": "emergency", "lexemeId": "lex_emergency" },
-            { "id": "p3", "az": "təcili yardım", "en": "ambulance", "audioText": "ambulance", "lexemeId": "lex_ambulance" },
-            { "id": "p4", "az": "zərər / zədə", "en": "damage", "audioText": "damage", "lexemeId": "lex_damage" },
-            { "id": "p5", "az": "yoxa çıxmaq", "en": "disappear", "audioText": "disappear", "lexemeId": "lex_disappear" }
+            {
+              "id": "p1",
+              "az": "qəza",
+              "en": "accident",
+              "audioText": "accident",
+              "lexemeId": "lex_accident"
+            },
+            {
+              "id": "p2",
+              "az": "təcili hal",
+              "en": "emergency",
+              "audioText": "emergency",
+              "lexemeId": "lex_emergency"
+            },
+            {
+              "id": "p3",
+              "az": "təcili yardım",
+              "en": "ambulance",
+              "audioText": "ambulance",
+              "lexemeId": "lex_ambulance"
+            },
+            {
+              "id": "p4",
+              "az": "zərər / zədə",
+              "en": "damage",
+              "audioText": "damage",
+              "lexemeId": "lex_damage"
+            },
+            {
+              "id": "p5",
+              "az": "yoxa çıxmaq",
+              "en": "disappear",
+              "audioText": "disappear",
+              "lexemeId": "lex_disappear"
+            }
           ],
           "explanationAz": "Fövqəladə hal lüğətini əla uyğunlaşdırdınız!"
         },
@@ -627,7 +1043,15 @@
           "id": "u20-l3-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_by_the_time", "lex_the", "lex_police", "lex_arrive", "lex_he", "lex_had", "lex_escape"],
+          "lexemeIds": [
+            "lex_by_the_time",
+            "lex_the",
+            "lex_police",
+            "lex_arrive",
+            "lex_he",
+            "lex_had",
+            "lex_escape"
+          ],
           "prompt": "Polis çatana qədər o qaçmışdı.",
           "contextHintAz": "Murad haqqında (kişi)",
           "audioText": "By the time the police arrived, he had escaped.",
@@ -654,11 +1078,14 @@
         {
           "id": "u20-l4-e01",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_mystery", "lex_clue"],
+          "lexemeIds": [
+            "lex_mystery",
+            "lex_clue"
+          ],
           "wordEn": "mystery / clue",
           "audioText": "mystery, clue",
           "icon": "question",
-          "phoneticHintAz": "«MİS-tı-ri» (müəmma / sirr) | «klu:» (ipucu — «no clue» = heç fikrim yoxdur)",
+          "phoneticHintAz": "«MİS-tı-ri» | «klu:» («no clue» = heç fikrim yoxdur)",
           "promptAz": "«mystery» və «clue» sözləri nə deməkdir?",
           "options": [
             "müəmma (sirr) və ipucu",
@@ -672,20 +1099,29 @@
         {
           "id": "u20-l4-e02",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_secret"],
+          "lexemeIds": [
+            "lex_secret"
+          ],
           "wordEn": "secret",
           "audioText": "It had been a secret.",
           "icon": "key",
-          "phoneticHintAz": "«Sİ:-krıt» — vurğu birinci hecadadır; «keep a secret» = sirr saxlamaq",
+          "phoneticHintAz": "«Sİ:-krıt» — vurğu birinci hecadadır; «keep a secret»",
           "promptAz": "«secret» sözünün tərcüməsi nədir?",
-          "options": ["sirr / gizli", "ipucu", "həqiqət", "nümunə"],
+          "options": [
+            "sirr / gizli",
+            "ipucu",
+            "həqiqət",
+            "nümunə"
+          ],
           "correctAnswer": "sirr / gizli",
           "explanationAz": "«secret» — başqalarından gizli saxlanılan sirr və ya «gizli» sifəti."
         },
         {
           "id": "u20-l4-e03",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_finally"],
+          "lexemeIds": [
+            "lex_finally"
+          ],
           "wordEn": "finally",
           "audioText": "Finally, we arrived at the hotel.",
           "icon": "check",
@@ -703,7 +1139,9 @@
         {
           "id": "u20-l4-e04",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_meanwhile"],
+          "lexemeIds": [
+            "lex_meanwhile"
+          ],
           "wordEn": "meanwhile",
           "audioText": "Meanwhile, the police had found the car.",
           "icon": "clock",
@@ -721,11 +1159,14 @@
         {
           "id": "u20-l4-e05",
           "type": "multiple_choice_intro",
-          "lexemeIds": ["lex_luckily", "lex_unfortunately"],
+          "lexemeIds": [
+            "lex_luckily",
+            "lex_unfortunately"
+          ],
           "wordEn": "luckily / unfortunately",
           "audioText": "luckily, unfortunately",
           "icon": "thumbs_up",
-          "phoneticHintAz": "«LA-ki-li» (xoşbəxtlikdən) | «an-FOR-çı-nıt-li» (təəssüf ki)",
+          "phoneticHintAz": "«LA-ki-li» | «an-FO:R-çı-nıt-li»",
           "promptAz": "«luckily» və «unfortunately» hansı mənaları verir?",
           "options": [
             "xoşbəxtlikdən və təəssüf ki",
@@ -739,26 +1180,53 @@
         {
           "id": "u20-l4-e06",
           "type": "fill_blank",
-          "lexemeIds": ["lex_unfortunately", "lex_the", "lex_train", "lex_already", "lex_left_past", "lex_when", "lex_we", "lex_arrive"],
+          "lexemeIds": [
+            "lex_unfortunately",
+            "lex_the",
+            "lex_train",
+            "lex_already",
+            "lex_left_past",
+            "lex_when",
+            "lex_we",
+            "lex_arrive",
+            "lex_had"
+          ],
           "promptAz": "Düzgün zərfi seçin: «Təəssüf ki, biz çatanda qatar artıq yola düşmüşdü.»",
           "translationAz": "Təəssüf ki, biz çatanda qatar artıq yola düşmüşdü.",
           "sentenceBefore": "",
           "sentenceAfter": ", the train had already left when we arrived.",
           "audioText": "Unfortunately, the train had already left when we arrived.",
-          "options": ["Unfortunately", "Luckily", "Meanwhile"],
+          "options": [
+            "Unfortunately",
+            "Luckily",
+            "Meanwhile"
+          ],
           "correctAnswer": "Unfortunately",
           "explanationAz": "Qatarı qaçırmaq pis xəbərdir — ona görə cümlə başında «Unfortunately» işlənir!"
         },
         {
           "id": "u20-l4-e07",
           "type": "fill_blank",
-          "lexemeIds": ["lex_luckily", "lex_we", "lex_catch", "lex_last", "lex_bus", "lex_and", "lex_home"],
+          "lexemeIds": [
+            "lex_luckily",
+            "lex_we",
+            "lex_catch",
+            "lex_last",
+            "lex_bus",
+            "lex_and",
+            "lex_home",
+            "lex_the"
+          ],
           "promptAz": "Boşluğu doldurun: «Xoşbəxtlikdən, sonuncu avtobusa çatdıq və evə gəldik.»",
           "translationAz": "Xoşbəxtlikdən, sonuncu avtobusa çatdıq və evə gəldik.",
           "sentenceBefore": "",
           "sentenceAfter": ", we caught the last bus and got home.",
           "audioText": "Luckily, we caught the last bus and got home.",
-          "options": ["Luckily", "Unfortunately", "Until"],
+          "options": [
+            "Luckily",
+            "Unfortunately",
+            "Until"
+          ],
           "correctAnswer": "Luckily",
           "explanationAz": "Avtobusa çatmaq yaxşı nəticədir — «Luckily» («xoşbəxtlikdən»)."
         },
@@ -766,47 +1234,147 @@
           "id": "u20-l4-e08",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_meanwhile", "lex_they", "lex_had", "lex_found", "lex_a", "lex_tiny", "lex_clue", "lex_near", "lex_the"],
+          "lexemeIds": [
+            "lex_meanwhile",
+            "lex_they",
+            "lex_had",
+            "lex_found",
+            "lex_a",
+            "lex_tiny",
+            "lex_clue",
+            "lex_near",
+            "lex_the"
+          ],
           "prompt": "Bu arada, onlar qapının yanında xırdaca bir ipucu tapmışdılar.",
           "audioText": "Meanwhile, they had found a tiny clue near the door.",
           "correctSentence": "Meanwhile they had found a tiny clue near the door",
-          "tiles": ["Meanwhile", "they", "had", "found", "a", "tiny", "clue", "near", "the", "door", "Finally", "secret"],
+          "tiles": [
+            "Meanwhile",
+            "they",
+            "had",
+            "found",
+            "a",
+            "tiny",
+            "clue",
+            "near",
+            "the",
+            "door",
+            "Finally",
+            "secret"
+          ],
           "explanationAz": "«Meanwhile, they had found a tiny clue near the door.»"
         },
         {
           "id": "u20-l4-e09",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_it", "lex_had", "lex_been", "lex_a", "lex_secret", "lex_until", "lex_yesterday"],
+          "lexemeIds": [
+            "lex_it",
+            "lex_had",
+            "lex_been",
+            "lex_a",
+            "lex_secret",
+            "lex_until",
+            "lex_yesterday"
+          ],
           "prompt": "Dünənə qədər bu, sirr idi.",
           "contextHintAz": "Məsələ haqqında (əşya)",
           "audioText": "It had been a secret until yesterday.",
           "correctSentence": "It had been a secret until yesterday",
-          "tiles": ["It", "had", "been", "a", "secret", "until", "yesterday", "clue", "has"],
-          "explanationAz": "«It had been a secret until yesterday.» — «until» = «dünənə qədər»."
+          "tiles": [
+            "It",
+            "had",
+            "been",
+            "a",
+            "secret",
+            "until",
+            "yesterday",
+            "clue",
+            "has"
+          ],
+          "explanationAz": "«It had been a secret until yesterday.» — «until» = «dünənə qədər».",
+          "acceptedAnswers": [
+            "Until yesterday it had been a secret"
+          ]
         },
         {
           "id": "u20-l4-e10",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_why", "lex_the", "lex_key", "lex_disappear", "lex_is", "lex_still", "lex_a", "lex_mystery"],
+          "lexemeIds": [
+            "lex_why",
+            "lex_the",
+            "lex_key",
+            "lex_disappear",
+            "lex_is",
+            "lex_still",
+            "lex_a",
+            "lex_mystery"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Why the key disappeared is still a mystery.",
           "meaningAz": "Açarın niyə yoxa çıxması hələ də bir müəmmadır.",
           "correctSentence": "Why the key disappeared is still a mystery",
-          "tiles": ["Why", "the", "key", "disappeared", "is", "still", "a", "mystery", "secret", "clue"],
+          "tiles": [
+            "Why",
+            "the",
+            "key",
+            "disappeared",
+            "is",
+            "still",
+            "a",
+            "mystery",
+            "secret",
+            "clue"
+          ],
           "explanationAz": "«Why the key disappeared is still a mystery.»"
         },
         {
           "id": "u20-l4-e11",
           "type": "match_pairs",
-          "lexemeIds": ["lex_mystery", "lex_clue", "lex_secret", "lex_meanwhile", "lex_unfortunately"],
+          "lexemeIds": [
+            "lex_mystery",
+            "lex_clue",
+            "lex_secret",
+            "lex_meanwhile",
+            "lex_unfortunately"
+          ],
           "promptAz": "Hekayə sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "müəmma / sirr", "en": "mystery", "audioText": "mystery", "lexemeId": "lex_mystery" },
-            { "id": "p2", "az": "ipucu", "en": "clue", "audioText": "clue", "lexemeId": "lex_clue" },
-            { "id": "p3", "az": "sirr / gizli", "en": "secret", "audioText": "secret", "lexemeId": "lex_secret" },
-            { "id": "p4", "az": "bu arada", "en": "meanwhile", "audioText": "meanwhile", "lexemeId": "lex_meanwhile" },
-            { "id": "p5", "az": "təəssüf ki", "en": "unfortunately", "audioText": "unfortunately", "lexemeId": "lex_unfortunately" }
+            {
+              "id": "p1",
+              "az": "müəmma / naməlum hadisə",
+              "en": "mystery",
+              "audioText": "mystery",
+              "lexemeId": "lex_mystery"
+            },
+            {
+              "id": "p2",
+              "az": "ipucu",
+              "en": "clue",
+              "audioText": "clue",
+              "lexemeId": "lex_clue"
+            },
+            {
+              "id": "p3",
+              "az": "sirr / gizli",
+              "en": "secret",
+              "audioText": "secret",
+              "lexemeId": "lex_secret"
+            },
+            {
+              "id": "p4",
+              "az": "bu arada",
+              "en": "meanwhile",
+              "audioText": "meanwhile",
+              "lexemeId": "lex_meanwhile"
+            },
+            {
+              "id": "p5",
+              "az": "təəssüf ki",
+              "en": "unfortunately",
+              "audioText": "unfortunately",
+              "lexemeId": "lex_unfortunately"
+            }
           ],
           "explanationAz": "Hekayə bağlayıcıları və sirr lüğətini tamamladınız!"
         },
@@ -814,11 +1382,20 @@
           "id": "u20-l4-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_finally", "lex_we", "lex_found", "lex_a", "lex_tiny", "lex_clue"],
+          "lexemeIds": [
+            "lex_finally",
+            "lex_we",
+            "lex_found",
+            "lex_a",
+            "lex_tiny",
+            "lex_clue"
+          ],
           "prompt": "Nəhayət, biz xırdaca bir ipucu tapdıq.",
           "audioText": "Finally, we found a tiny clue.",
           "correctAnswer": "Finally we found a tiny clue",
-          "acceptedAnswers": ["We finally found a tiny clue"],
+          "acceptedAnswers": [
+            "We finally found a tiny clue"
+          ],
           "explanationAz": "«Finally, we found a tiny clue.» — «finally» = nəhayət."
         }
       ]
@@ -836,39 +1413,74 @@
         {
           "id": "u20-l5-e01",
           "type": "fill_blank",
-          "lexemeIds": ["lex_after", "lex_the", "lex_flight", "lex_she", "lex_was", "lex_completely", "lex_exhausted"],
+          "lexemeIds": [
+            "lex_after",
+            "lex_the",
+            "lex_flight",
+            "lex_she",
+            "lex_was",
+            "lex_completely",
+            "lex_exhausted"
+          ],
           "promptAz": "Düzgün zərfi seçin: «Uçuşdan sonra o (qadın) tamamilə əldən düşmüşdü.»",
           "translationAz": "Uçuşdan sonra o (qadın) tamamilə əldən düşmüşdü.",
           "sentenceBefore": "After the flight, she was",
           "sentenceAfter": "exhausted.",
           "audioText": "After the flight, she was completely exhausted.",
-          "options": ["completely", "very", "too"],
+          "options": [
+            "completely",
+            "very",
+            "too"
+          ],
           "correctAnswer": "completely",
           "explanationAz": "«exhausted» güclü sifət olduğu üçün qarşısında «completely» (və ya «absolutely») işlənir!"
         },
         {
           "id": "u20-l5-e02",
           "type": "fill_blank",
-          "lexemeIds": ["lex_by_the_time", "lex_we", "lex_home", "lex_already", "lex_start"],
+          "lexemeIds": [
+            "lex_by_the_time",
+            "lex_we",
+            "lex_home",
+            "lex_already",
+            "lex_start",
+            "lex_had"
+          ],
           "promptAz": "Past Perfect köməkçisini seçin: «Biz evə çatana qədər film artıq başlamışdı.»",
           "translationAz": "Biz evə çatana qədər film artıq başlamışdı.",
           "sentenceBefore": "By the time we got home, the film",
           "sentenceAfter": "already started.",
           "audioText": "By the time we got home, the film had already started.",
-          "options": ["had", "has", "was"],
+          "options": [
+            "had",
+            "has",
+            "was"
+          ],
           "correctAnswer": "had",
           "explanationAz": "İkinci hadisə keçmişdə («got home») olduğu üçün ondan əvvəlki hadisə «had already started» olur!"
         },
         {
           "id": "u20-l5-e03",
           "type": "fill_blank",
-          "lexemeIds": ["lex_they", "lex_notice", "lex_the", "lex_tiny", "lex_clue", "lex_on", "lex_table"],
+          "lexemeIds": [
+            "lex_they",
+            "lex_notice",
+            "lex_the",
+            "lex_tiny",
+            "lex_clue",
+            "lex_on",
+            "lex_table"
+          ],
           "promptAz": "Boşluğu doldurun: «Onlar masanın üstündəki xırdaca ipucunu fərq etməmişdilər.»",
           "translationAz": "Onlar masanın üstündəki xırdaca ipucunu fərq etməmişdilər.",
           "sentenceBefore": "They hadn't noticed the tiny",
           "sentenceAfter": "on the table.",
           "audioText": "They hadn't noticed the tiny clue on the table.",
-          "options": ["clue", "police", "until"],
+          "options": [
+            "clue",
+            "police",
+            "until"
+          ],
           "correctAnswer": "clue",
           "explanationAz": "«tiny clue» — «xırdaca ipucu»."
         },
@@ -876,69 +1488,214 @@
           "id": "u20-l5-e04",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_the", "lex_weather", "lex_was", "lex_freezing", "lex_but", "lex_our", "lex_hotel", "lex_room", "lex_boiling"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_weather",
+            "lex_was",
+            "lex_freezing",
+            "lex_but",
+            "lex_our",
+            "lex_hotel",
+            "lex_room",
+            "lex_boiling"
+          ],
           "prompt": "Hava dondurucu idi, amma otel otağımız qaynar idi.",
           "audioText": "The weather was freezing, but our hotel room was boiling.",
           "correctSentence": "The weather was freezing but our hotel room was boiling",
-          "tiles": ["The", "weather", "was", "freezing", "but", "our", "hotel", "room", "was", "boiling", "very", "cold"],
+          "tiles": [
+            "The",
+            "weather",
+            "was",
+            "freezing",
+            "but",
+            "our",
+            "hotel",
+            "room",
+            "was",
+            "boiling",
+            "very",
+            "cold"
+          ],
           "explanationAz": "«freezing» (dondurucu) və «boiling» (qaynar) güclü sifətləri!"
         },
         {
           "id": "u20-l5-e05",
           "type": "word_bank",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_by_the_time", "lex_we", "lex_arrive", "lex_he", "lex_had", "lex_already", "lex_disappear"],
-          "prompt": "Biz çatana qədər o artıq yoxa çıxmışdı.",
+          "lexemeIds": [
+            "lex_by_the_time",
+            "lex_we",
+            "lex_arrive",
+            "lex_he",
+            "lex_had",
+            "lex_already",
+            "lex_disappear"
+          ],
+          "prompt": "Biz çatana qədər o, artıq yoxa çıxmışdı.",
           "contextHintAz": "Murad haqqında (kişi)",
           "audioText": "By the time we arrived, he had already disappeared.",
           "correctSentence": "By the time we arrived he had already disappeared",
-          "tiles": ["By", "the", "time", "we", "arrived", "he", "had", "already", "disappeared", "escaped", "has"],
-          "explanationAz": "«By the time we arrived, he had already disappeared.»"
+          "tiles": [
+            "By",
+            "the",
+            "time",
+            "we",
+            "arrived",
+            "he",
+            "had",
+            "already",
+            "disappeared",
+            "escaped",
+            "has"
+          ],
+          "explanationAz": "«By the time we arrived, he had already disappeared.»",
+          "acceptedAnswers": [
+            "He had already disappeared by the time we arrived",
+            "By the time we arrived he had disappeared already",
+            "He had disappeared already by the time we arrived"
+          ]
         },
         {
           "id": "u20-l5-e06",
           "type": "word_bank",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_unfortunately", "lex_there", "lex_was", "lex_terrible", "lex_damage", "lex_after", "lex_accident"],
+          "lexemeIds": [
+            "lex_unfortunately",
+            "lex_there",
+            "lex_was",
+            "lex_terrible",
+            "lex_damage",
+            "lex_after",
+            "lex_accident",
+            "lex_the"
+          ],
           "prompt": "Unfortunately, there was terrible damage after the accident.",
           "audioText": "Unfortunately, there was terrible damage after the accident.",
           "correctSentence": "Təəssüf ki qəzadan sonra dəhşətli zərər var idi",
-          "tiles": ["Təəssüf", "ki", "qəzadan", "sonra", "dəhşətli", "zərər", "var", "idi", "Xoşbəxtlikdən", "ipucu"],
+          "tiles": [
+            "Təəssüf",
+            "ki",
+            "qəzadan",
+            "sonra",
+            "dəhşətli",
+            "zərər",
+            "var",
+            "idi",
+            "Xoşbəxtlikdən",
+            "ipucu"
+          ],
           "explanationAz": "«Unfortunately, there was terrible damage after the accident.» — «damage» sayılmadığı üçün «was» işlənir!"
         },
         {
           "id": "u20-l5-e07",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_luckily", "lex_the", "lex_ambulance", "lex_had", "lex_arrive", "lex_before", "lex_police", "lex_come"],
+          "lexemeIds": [
+            "lex_luckily",
+            "lex_the",
+            "lex_ambulance",
+            "lex_had",
+            "lex_arrive",
+            "lex_before",
+            "lex_police",
+            "lex_come"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "Luckily, the ambulance had arrived before the police came.",
           "meaningAz": "Xoşbəxtlikdən, polis gəlməmişdən əvvəl təcili yardım çatmışdı.",
           "correctSentence": "Luckily the ambulance had arrived before the police came",
-          "tiles": ["Luckily", "the", "ambulance", "had", "arrived", "before", "the", "police", "came", "has", "Finally"],
+          "tiles": [
+            "Luckily",
+            "the",
+            "ambulance",
+            "had",
+            "arrived",
+            "before",
+            "the",
+            "police",
+            "came",
+            "has",
+            "Finally"
+          ],
           "explanationAz": "«Luckily, the ambulance had arrived before the police came.»"
         },
         {
           "id": "u20-l5-e08",
           "type": "listen_and_build",
-          "lexemeIds": ["lex_the", "lex_old", "lex_museum", "lex_was", "lex_huge", "lex_and", "lex_absolutely", "lex_amazing"],
+          "lexemeIds": [
+            "lex_the",
+            "lex_old",
+            "lex_museum",
+            "lex_was",
+            "lex_huge",
+            "lex_and",
+            "lex_absolutely",
+            "lex_amazing"
+          ],
           "promptAz": "Dinləyin və cümləni qurun:",
           "audioText": "The old museum was huge and absolutely amazing!",
           "meaningAz": "Köhnə muzey nəhəng və tamamilə möhtəşəm idi!",
           "correctSentence": "The old museum was huge and absolutely amazing",
-          "tiles": ["The", "old", "museum", "was", "huge", "and", "absolutely", "amazing", "tiny", "very"],
+          "tiles": [
+            "The",
+            "old",
+            "museum",
+            "was",
+            "huge",
+            "and",
+            "absolutely",
+            "amazing",
+            "tiny",
+            "very"
+          ],
           "explanationAz": "«The old museum was huge and absolutely amazing!»"
         },
         {
           "id": "u20-l5-e09",
           "type": "match_pairs",
-          "lexemeIds": ["lex_realize", "lex_recognize", "lex_expect", "lex_disappointed", "lex_escape"],
+          "lexemeIds": [
+            "lex_realize",
+            "lex_recognize",
+            "lex_expect",
+            "lex_disappointed",
+            "lex_escape"
+          ],
           "promptAz": "Bölmə 20 sözlərini uyğunlaşdırın:",
           "pairs": [
-            { "id": "p1", "az": "anlamaq / dərk etmək", "en": "realize", "audioText": "realize", "lexemeId": "lex_realize" },
-            { "id": "p2", "az": "tanımaq", "en": "recognize", "audioText": "recognize", "lexemeId": "lex_recognize" },
-            { "id": "p3", "az": "gözləmək (təxmin etmək)", "en": "expect", "audioText": "expect", "lexemeId": "lex_expect" },
-            { "id": "p4", "az": "məyus", "en": "disappointed", "audioText": "disappointed", "lexemeId": "lex_disappointed" },
-            { "id": "p5", "az": "qaçmaq / xilas olmaq", "en": "escape", "audioText": "escape", "lexemeId": "lex_escape" }
+            {
+              "id": "p1",
+              "az": "anlamaq / dərk etmək",
+              "en": "realize",
+              "audioText": "realize",
+              "lexemeId": "lex_realize"
+            },
+            {
+              "id": "p2",
+              "az": "tanımaq",
+              "en": "recognize",
+              "audioText": "recognize",
+              "lexemeId": "lex_recognize"
+            },
+            {
+              "id": "p3",
+              "az": "gözləmək (təxmin etmək)",
+              "en": "expect",
+              "audioText": "expect",
+              "lexemeId": "lex_expect"
+            },
+            {
+              "id": "p4",
+              "az": "məyus",
+              "en": "disappointed",
+              "audioText": "disappointed",
+              "lexemeId": "lex_disappointed"
+            },
+            {
+              "id": "p5",
+              "az": "qaçmaq / xilas olmaq",
+              "en": "escape",
+              "audioText": "escape",
+              "lexemeId": "lex_escape"
+            }
           ],
           "explanationAz": "Əla! Bölmə 20-nin əsas sözlərini təkrarladınız."
         },
@@ -946,14 +1703,28 @@
           "id": "u20-l5-e10",
           "type": "type_answer",
           "direction": "en_to_az",
-          "lexemeIds": ["lex_meanwhile", "lex_i", "lex_realize", "lex_had", "lex_forgotten", "lex_my", "lex_passport"],
+          "lexemeIds": [
+            "lex_meanwhile",
+            "lex_i",
+            "lex_realize",
+            "lex_had",
+            "lex_forgotten",
+            "lex_my",
+            "lex_passport"
+          ],
           "prompt": "Meanwhile, I realized I had forgotten my passport.",
           "audioText": "Meanwhile, I realized I had forgotten my passport.",
           "correctAnswer": "Bu arada mən pasportumu unutduğumu anladım",
           "acceptedAnswers": [
             "Bu arada pasportumu unutduğumu anladım",
             "Bu arada mən anladım ki pasportumu unutmuşam",
-            "Bu arada anladım ki pasportumu unutmuşdum"
+            "Bu arada anladım ki pasportumu unutmuşdum",
+            "Bu arada mən anladım ki pasportumu unutmuşdum",
+            "Bu arada anladım ki pasportumu unutmuşam",
+            "Bu arada pasportumu unutduğumu dərk etdim",
+            "Bu arada mən pasportumu unutduğumu dərk etdim",
+            "Bu arada pasportumu unutduğumu başa düşdüm",
+            "Bu arada mən pasportumu unutduğumu başa düşdüm"
           ],
           "explanationAz": "«Meanwhile, I realized I had forgotten my passport.» — «Bu arada, mən pasportumu unutduğumu anladım.»"
         },
@@ -961,13 +1732,23 @@
           "id": "u20-l5-e11",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_i", "lex_notice", "lex_this", "lex_until", "lex_you", "lex_speak"],
+          "lexemeIds": [
+            "lex_i",
+            "lex_notice",
+            "lex_this",
+            "lex_until",
+            "lex_you",
+            "lex_speak"
+          ],
           "prompt": "Sən danışana qədər mən bunu fərq etməmişdim.",
           "audioText": "I hadn't noticed this until you spoke.",
           "correctAnswer": "I hadn't noticed this until you spoke",
           "acceptedAnswers": [
             "I hadn't noticed it until you spoke",
-            "Until you spoke I hadn't noticed this"
+            "Until you spoke I hadn't noticed this",
+            "Until you spoke I hadn't noticed it",
+            "I hadn't noticed that until you spoke",
+            "Until you spoke I hadn't noticed that"
           ],
           "explanationAz": "«I hadn't noticed this until you spoke.» — «until» zaman bağlayıcısı ilə Past Perfect!"
         },
@@ -975,14 +1756,26 @@
           "id": "u20-l5-e12",
           "type": "type_answer",
           "direction": "az_to_en",
-          "lexemeIds": ["lex_finally", "lex_the", "lex_police", "lex_found", "lex_a", "lex_tiny", "lex_clue", "lex_near"],
+          "lexemeIds": [
+            "lex_finally",
+            "lex_the",
+            "lex_police",
+            "lex_found",
+            "lex_a",
+            "lex_tiny",
+            "lex_clue",
+            "lex_near"
+          ],
           "prompt": "Nəhayət, polis qapının yanında xırdaca bir ipucu tapdı.",
           "audioText": "Finally, the police found a tiny clue near the door.",
           "correctAnswer": "Finally the police found a tiny clue near the door",
           "acceptedAnswers": [
-            "Finally the police found a tiny clue by the door"
+            "Finally the police found a tiny clue by the door",
+            "The police finally found a tiny clue near the door",
+            "The police finally found a tiny clue by the door"
           ],
-          "explanationAz": "Təbriklər! B1 Bölmə 20 — Past Perfect («had + V3»), Güclü Sifətlər və Hekayə Ardıcıllığını uğurla tamamladınız!"
+          "explanationAz": "Təbriklər! B1 Bölmə 20 — Past Perfect («had + V3»), Güclü Sifətlər və Hekayə Ardıcıllığını uğurla tamamladınız!",
+          "contextHintAz": "«door» = qapı"
         }
       ]
     }
