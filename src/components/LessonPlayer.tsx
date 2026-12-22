@@ -56,6 +56,7 @@ interface LessonPlayerProps {
   titleAz: string;
   xpReward: number;
   exercises: Exercise[];
+  onExit?: () => void;
 }
 
 const AZ_CHARS = ["ə", "ı", "ö", "ü", "ğ", "ş", "ç"] as const;
@@ -85,8 +86,11 @@ export function LessonPlayer({
   titleAz,
   xpReward,
   exercises,
+  onExit,
 }: LessonPlayerProps) {
   const router = useRouter();
+  const isPracticeOrPack =
+    lessonId === "practice" || lessonId.startsWith("pack:");
   const hasHydrated = useLearnerStore((s) => s.hasHydrated);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
   const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
@@ -106,10 +110,10 @@ export function LessonPlayer({
   const completedLessonsCount = completedIds.length;
 
   const isLockedRoute = useMemo(() => {
-    if (lessonId === "practice") return false;
+    if (isPracticeOrPack) return false;
     if (!hasHydrated) return false;
     return !isLessonUnlocked(lessonId, completedIds, unlockedUnit);
-  }, [lessonId, hasHydrated, completedIds, unlockedUnit]);
+  }, [lessonId, isPracticeOrPack, hasHydrated, completedIds, unlockedUnit]);
 
   const initialCount = exercises.length;
 
@@ -212,7 +216,7 @@ export function LessonPlayer({
 
   // Auto-play English audio when entering a new unlocked exercise
   useEffect(() => {
-    if (!currentEx || (lessonId !== "practice" && !hasHydrated) || isLockedRoute) {
+    if (!currentEx || (!isPracticeOrPack && !hasHydrated) || isLockedRoute) {
       return;
     }
 
@@ -227,7 +231,13 @@ export function LessonPlayer({
     ) {
       playEnglishAudio(currentEx.audioText);
     }
-  }, [currentItem?.itemKey, currentEx, lessonId, hasHydrated, isLockedRoute]);
+  }, [
+    currentItem?.itemKey,
+    currentEx,
+    isPracticeOrPack,
+    hasHydrated,
+    isLockedRoute,
+  ]);
 
   const handlePairSelect = (
     side: "az" | "en",
@@ -550,7 +560,7 @@ export function LessonPlayer({
   };
 
   // Wait for IndexedDB hydration on curriculum lessons before checking lock status
-  if (lessonId !== "practice" && !hasHydrated) {
+  if (!isPracticeOrPack && !hasHydrated) {
     return (
       <main
         style={{
@@ -846,7 +856,7 @@ export function LessonPlayer({
             type="button"
             id="celebration-continue-btn"
             className="btn btn-primary"
-            onClick={() => router.push("/learn")}
+            onClick={() => (onExit ? onExit() : router.push("/learn"))}
           >
             Davam et
           </button>
@@ -897,7 +907,7 @@ export function LessonPlayer({
         <button
           type="button"
           id="exit-lesson-btn"
-          onClick={() => router.push("/learn")}
+          onClick={() => (onExit ? onExit() : router.push("/learn"))}
           aria-label="Dərsdən çıx"
           style={{
             width: 36,

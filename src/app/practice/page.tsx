@@ -1,12 +1,17 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, RefreshCw } from "lucide-react";
 import {
   buildGeneralReviewExercises,
   buildSrsPracticeExercises,
 } from "@/lib/curriculum";
+import {
+  buildCombinedSrsExercises,
+  isPackLexemeId,
+  loadPacksForLexemeIds,
+} from "@/lib/packs";
 import type { Exercise } from "@/lib/schema";
 import { selectWeakLexemeIds } from "@/lib/srs";
 import { useLearnerStore } from "@/lib/store";
@@ -14,22 +19,95 @@ import { LessonPlayer } from "@/components/LessonPlayer";
 import { BulbulMascot } from "@/components/BulbulMascot";
 import { BottomNav } from "@/components/BottomNav";
 
+interface PracticeSnapshot {
+  weakIds: string[];
+  completedLessons: string[];
+  unlockedUnit: number;
+  hasWeakPackIds: boolean;
+}
+
 function HydratedPracticeSession() {
-  // Snapshot weak exercises once on mount (after IndexedDB hydration is guaranteed)
+  // Snapshot weak IDs once on mount (after IndexedDB hydration is guaranteed)
   // so mid-session SRS updates do not mutate the active exercise list.
-  const [initialWeakExercises] = useState<Exercise[]>(() => {
+  const [snapshot] = useState<PracticeSnapshot>(() => {
     const state = useLearnerStore.getState();
-    const weakIds = selectWeakLexemeIds(state.srs, new Date(), 10);
-    return buildSrsPracticeExercises(weakIds, {
+    const weakIds = selectWeakLexemeIds(state.srs, new Date(), 12);
+    return {
+      weakIds,
       completedLessons: Object.keys(state.completedLessons),
       unlockedUnit: state.unlockedUnit,
+      hasWeakPackIds: weakIds.some(isPackLexemeId),
+    };
+  });
+
+  const [initialWeakExercises, setInitialWeakExercises] = useState<
+    Exercise[] | null
+  >(() => {
+    if (snapshot.hasWeakPackIds) return null;
+    return buildSrsPracticeExercises(snapshot.weakIds, {
+      completedLessons: snapshot.completedLessons,
+      unlockedUnit: snapshot.unlockedUnit,
       maxCount: 8,
     });
   });
 
+  useEffect(() => {
+    if (!snapshot.hasWeakPackIds) return;
+    let cancelled = false;
+    const packWeakIds = snapshot.weakIds.filter(isPackLexemeId);
+
+    loadPacksForLexemeIds(packWeakIds)
+      .then((loadedPacks) => {
+        if (cancelled) return;
+        const combined = buildCombinedSrsExercises({
+          weakIds: snapshot.weakIds,
+          loadedPacks,
+          completedLessons: snapshot.completedLessons,
+          unlockedUnit: snapshot.unlockedUnit,
+          maxCount: 8,
+        });
+        setInitialWeakExercises(combined);
+      })
+      .catch(() => {
+        if (cancelled) return;
+        setInitialWeakExercises(
+          buildSrsPracticeExercises(
+            snapshot.weakIds.filter((id) => !isPackLexemeId(id)),
+            {
+              completedLessons: snapshot.completedLessons,
+              unlockedUnit: snapshot.unlockedUnit,
+              maxCount: 8,
+            }
+          )
+        );
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [snapshot]);
+
   const [generalExercises, setGeneralExercises] = useState<Exercise[] | null>(
     null
   );
+
+  if (initialWeakExercises === null) {
+    return (
+      <main
+        style={{
+          flex: 1,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          padding: 24,
+          color: "var(--ink-secondary)",
+          fontWeight: 800,
+        }}
+      >
+        Təkrar hazırlanır...
+      </main>
+    );
+  }
 
   if (initialWeakExercises.length > 0) {
     return (

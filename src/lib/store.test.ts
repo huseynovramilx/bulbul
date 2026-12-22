@@ -186,4 +186,25 @@ describe("Learner Store: Placement Reward Guard & Streak Expiration (store.ts)",
     useLearnerStore.getState().resetGuestProgress();
     expect(useLearnerStore.getState().levelScale).toBe("cefr");
   });
+
+  it("awards XP, gems, and streak for pack:* sessions without adding them to completedLessons", () => {
+    const beforeXp = useLearnerStore.getState().totalXp;
+    const beforeGems = useLearnerStore.getState().gems;
+
+    const result = useLearnerStore.getState().completeLessonSession({
+      lessonId: "pack:a2-home-everyday",
+      baseXp: 15,
+      comboBonusXp: 3,
+      accuracy: 95,
+      todayOverride: "2026-12-21",
+    });
+
+    const after = useLearnerStore.getState();
+    expect(result.totalEarnedXp).toBe(18);
+    expect(after.totalXp).toBe(beforeXp + 18);
+    expect(after.gems).toBe(beforeGems + 10);
+    expect(after.currentStreak).toBeGreaterThanOrEqual(1);
+    expect(after.completedLessons["pack:a2-home-everyday"]).toBeUndefined();
+    expect(Object.keys(after.completedLessons)).toHaveLength(0);
+  });
 });

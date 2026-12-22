@@ -147,8 +147,11 @@ export function resolveLexemeIdsForPairs(
   ex.pairs.forEach((pair, idx) => {
     if (!pairIds.has(pair.id)) return;
 
-    // 1. Prefer explicit per-pair lexemeId when defined in curriculum JSON
-    if (pair.lexemeId && LEXEME_MAP[pair.lexemeId]) {
+    // 1. Prefer explicit per-pair lexemeId when defined in curriculum JSON or pack exercises
+    if (
+      pair.lexemeId &&
+      (LEXEME_MAP[pair.lexemeId] || ex.lexemeIds.includes(pair.lexemeId))
+    ) {
       matchedLexemes.add(pair.lexemeId);
       return;
     }

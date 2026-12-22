@@ -1,0 +1,959 @@
+{
+  "id": "b2-ielts-environment",
+  "cefrLevel": "B2",
+  "titleAz": "Ətraf Mühit, İqlim və Davamlılıq",
+  "titleEn": "Environment, Climate & Sustainability",
+  "descriptionAz": "IELTS Writing və Speaking üçün yüksək ballı 50 ekoloji və akademik B2 termini.",
+  "theme": "caspian",
+  "icon": "leaf",
+  "ieltsBandHintAz": "IELTS 6.0 → 7.5 • Akademik",
+  "words": [
+    {
+      "id": "vlex_env_emissions",
+      "en": "emissions",
+      "az": "tullantı qazlar",
+      "ipa": "/ɪˈmɪʃənz/",
+      "phoneticHintAz": "«i-MİŞ-ınz» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "cloud_rain",
+      "collocationEn": "reduce carbon emissions",
+      "collocationAz": "karbon emissiyalarını azaltmaq",
+      "exampleEn": "Strict laws aim to cut industrial emissions by half.",
+      "exampleAz": "Sərt qanunlar sənaye tullantılarını yarıya endirməyi hədəfləyir.",
+      "clozeBlankEn": "emissions",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_env_carbon_footprint",
+      "en": "carbon footprint",
+      "az": "karbon izi",
+      "ipa": "/ˈkɑːbən ˈfʊtprɪnt/",
+      "phoneticHintAz": "«KAA-bın FUT-print» — iki sözdən ibarət termin",
+      "partOfSpeech": "noun",
+      "icon": "footprints",
+      "collocationEn": "shrink your carbon footprint",
+      "collocationAz": "karbon izini kiçiltmək",
+      "exampleEn": "Using public transport lowers your daily carbon footprint.",
+      "exampleAz": "İctimai nəqliyyatdan istifadə gündəlik karbon izini azaldır.",
+      "clozeBlankEn": "carbon footprint",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_env_greenhouse_effect",
+      "en": "greenhouse effect",
+      "az": "istixana effekti",
+      "ipa": "/ˈɡriːnhaʊs ɪˈfekt/",
+      "phoneticHintAz": "«GRİİN-haus i-FEKT» — əsas vurğu «fekt»dədir",
+      "partOfSpeech": "noun",
+      "icon": "thermometer",
+      "collocationEn": "accelerate the greenhouse effect",
+      "collocationAz": "istixana effektini sürətləndirmək",
+      "exampleEn": "Trapped gases intensify the natural greenhouse effect.",
+      "exampleAz": "Toplanan qazlar təbii istixana effektini gücləndirir.",
+      "clozeBlankEn": "greenhouse effect",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_env_fossil_fuel",
+      "en": "fossil fuel",
+      "az": "qazıntı yanacağı",
+      "acceptedEn": [
+        "fossil fuels"
+      ],
+      "ipa": "/ˈfɒsl ˈfjuːəl/",
+      "phoneticHintAz": "«FOS-ıl FYUU-ıl» — kömür, neft və təbii qaz",
+      "partOfSpeech": "noun",
+      "icon": "flame",
+      "collocationEn": "burn fossil fuel",
+      "collocationAz": "qazıntı yanacağı yandırmaq",
+      "exampleEn": "Shifting away from fossil fuel is essential for clean air.",
+      "exampleAz": "Təmiz hava üçün qazıntı yanacağından uzaqlaşmaq vacibdir.",
+      "clozeBlankEn": "fossil fuel",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_env_solar_power",
+      "en": "solar power",
+      "az": "günəş enerjisi",
+      "ipa": "/ˈsəʊlə ˈpaʊə/",
+      "phoneticHintAz": "«SOU-lı PAU-ı» — ilk söz yumşaq «ou» ilə",
+      "partOfSpeech": "noun",
+      "icon": "sun",
+      "collocationEn": "invest in solar power",
+      "collocationAz": "günəş enerjisinə sərmayə qoymaq",
+      "exampleEn": "Many villages now rely on solar power for electricity.",
+      "exampleAz": "Bir çox kənd artıq elektrik üçün günəş enerjisinə güvənir.",
+      "clozeBlankEn": "solar power",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_env_wind_turbine",
+      "en": "wind turbine",
+      "az": "külək turbini",
+      "ipa": "/wɪnd ˈtɜːbaɪn/",
+      "phoneticHintAz": "«WİND TÖR-bayn» — sonu «bayn» kimi oxunur",
+      "partOfSpeech": "noun",
+      "icon": "waves",
+      "collocationEn": "build a wind turbine",
+      "collocationAz": "külək turbini tikmək",
+      "exampleEn": "Engineers placed each wind turbine along the windy coast.",
+      "exampleAz": "Mühəndislər hər külək turbinini küləkli sahil boyu yerləşdirdilər.",
+      "clozeBlankEn": "wind turbine",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_env_biodiversity",
+      "en": "biodiversity",
+      "az": "bioloji müxtəliflik",
+      "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+      "phoneticHintAz": "«bay-ou-day-VÖR-sı-ti» — vurğu «VÖR» hecasındadır",
+      "partOfSpeech": "noun",
+      "icon": "trees",
+      "collocationEn": "protect biodiversity",
+      "collocationAz": "bioloji müxtəlifliyi qorumaq",
+      "exampleEn": "Healthy wetlands support remarkable regional biodiversity.",
+      "exampleAz": "Sağlam bataqlıqlar zəngin regional canlı müxtəlifliyini dəstəkləyir.",
+      "clozeBlankEn": "biodiversity",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "nature"
+      ]
+    },
+    {
+      "id": "vlex_env_ecosystem",
+      "en": "ecosystem",
+      "az": "ekosistem",
+      "ipa": "/ˈiːkəʊsɪstəm/",
+      "phoneticHintAz": "«İİ-kou-sis-tım» — başlanğıc uzun «ii» səsidir",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "a fragile ecosystem",
+      "collocationAz": "həssas ekosistem",
+      "exampleEn": "Even minor pollution can damage a fragile marine ecosystem.",
+      "exampleAz": "Hətta kiçik çirklənmə belə həssas dəniz ekosisteminə zərər verə bilər.",
+      "clozeBlankEn": "ecosystem",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_env_habitat",
+      "en": "habitat",
+      "az": "yaşayış mühiti",
+      "ipa": "/ˈhæbɪtæt/",
+      "phoneticHintAz": "«HƏB-i-tət» — hər iki «a» açıq «ə» kimi oxunur",
+      "partOfSpeech": "noun",
+      "icon": "trees",
+      "collocationEn": "loss of natural habitat",
+      "collocationAz": "təbii mühitin itirilməsi",
+      "exampleEn": "Illegal logging destroys the natural habitat of rare birds.",
+      "exampleAz": "Qanunsuz ağac kəsimi nadir quşların təbii mühitini məhv edir.",
+      "clozeBlankEn": "habitat",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "animals"
+      ]
+    },
+    {
+      "id": "vlex_env_deforestation",
+      "en": "deforestation",
+      "az": "meşələrin qırılması",
+      "ipa": "/ˌdiːfɒrɪˈsteɪʃən/",
+      "phoneticHintAz": "«dii-fo-ris-TEY-şın» — vurğu «TEY» hecasındadır",
+      "partOfSpeech": "noun",
+      "icon": "trees",
+      "collocationEn": "halt deforestation",
+      "collocationAz": "meşə qırımını dayandırmaq",
+      "exampleEn": "Rapid deforestation reduces rainfall and harms local soil.",
+      "exampleAz": "Sürətli meşə qırımı yağışı azaldır və yerli torpağa zərər vurur.",
+      "clozeBlankEn": "deforestation",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_env_reforestation",
+      "en": "reforestation",
+      "az": "meşəbərpa",
+      "ipa": "/ˌriːfɒrɪˈsteɪʃən/",
+      "phoneticHintAz": "«rii-fo-ris-TEY-şın» — «re-» yenidən mənasını verir",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "fund reforestation",
+      "collocationAz": "meşəbərpanı maliyyələşdirmək",
+      "exampleEn": "National reforestation drives have restored thousands of acres.",
+      "exampleAz": "Milli meşəbərpa kampaniyaları minlərlə hektar ərazini bərpa edib.",
+      "clozeBlankEn": "reforestation",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_env_endangered",
+      "en": "endangered",
+      "az": "nəsli kəsilməkdə olan",
+      "ipa": "/ɪnˈdeɪndʒəd/",
+      "phoneticHintAz": "«in-DEYN-cırd» — vurğu ikinci hecadadır",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "endangered species",
+      "collocationAz": "nəsli kəsilən növlər",
+      "exampleEn": "Zoos play a role in breeding endangered animals safely.",
+      "exampleAz": "Zooparklar nəsli kəsilməkdə olan heyvanların qorunmasında rol oynayır.",
+      "clozeBlankEn": "endangered",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "animals"
+      ]
+    },
+    {
+      "id": "vlex_env_extinction",
+      "en": "extinction",
+      "az": "yox olma",
+      "ipa": "/ɪkˈstɪŋkʃən/",
+      "phoneticHintAz": "«ik-STİNK-şın» — növlərin tam silinməsi mənasındadır",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "face extinction",
+      "collocationAz": "yox olmaq təhlükəsi ilə üzləşmək",
+      "exampleEn": "Without conservation, many sea turtles face extinction.",
+      "exampleAz": "Qoruma tədbirləri olmasa, bir çox dəniz tısbağası yox olma təhlükəsi ilə üzləşir.",
+      "clozeBlankEn": "extinction",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_env_drought",
+      "en": "drought",
+      "az": "quraqlıq",
+      "ipa": "/draʊt/",
+      "phoneticHintAz": "«DRAUT» — «gh» yazılır, lakin tələffüz edilmir",
+      "partOfSpeech": "noun",
+      "icon": "sun",
+      "collocationEn": "a severe drought",
+      "collocationAz": "kəskin quraqlıq",
+      "exampleEn": "A prolonged drought forced farmers to change their crops.",
+      "exampleAz": "Uzun sürən quraqlıq fermerləri əkinlərini dəyişməyə məcbur etdi.",
+      "clozeBlankEn": "drought",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "weather"
+      ]
+    },
+    {
+      "id": "vlex_env_flood",
+      "en": "flood",
+      "az": "daşqın",
+      "ipa": "/flʌd/",
+      "phoneticHintAz": "«FLAD» — «oo» yazılsa da qısa «a» kimi oxunur",
+      "partOfSpeech": "noun",
+      "icon": "waves",
+      "collocationEn": "prevent a flash flood",
+      "collocationAz": "qəfil daşqının qarşısını almaq",
+      "exampleEn": "Heavy spring rain triggered a major flood near the river.",
+      "exampleAz": "Güclü yaz yağışı çay yaxınlığında böyük daşqına səbəb oldu.",
+      "clozeBlankEn": "flood",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "weather"
+      ]
+    },
+    {
+      "id": "vlex_env_wildfire",
+      "en": "wildfire",
+      "az": "meşə yanğını",
+      "ipa": "/ˈwaɪldfaɪə/",
+      "phoneticHintAz": "«WAYLD-fay-ır» — «wild» + «fire» birləşməsidir",
+      "partOfSpeech": "noun",
+      "icon": "flame",
+      "collocationEn": "spread like a wildfire",
+      "collocationAz": "yanğın kimi yayılmaq",
+      "exampleEn": "Extreme heat and dry winds fueled a dangerous wildfire.",
+      "exampleAz": "Həddindən artıq isti və quru küləklər təhlükəli meşə yanğınını gücləndirdi.",
+      "clozeBlankEn": "wildfire",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_env_glacier",
+      "en": "glacier",
+      "az": "buzlaq",
+      "ipa": "/ˈɡlæsiə/",
+      "phoneticHintAz": "«QLƏS-i-ır» — Britaniya variantında açıq «ə» var",
+      "partOfSpeech": "noun",
+      "icon": "snowflake",
+      "collocationEn": "a melting glacier",
+      "collocationAz": "əriyən buzlaq",
+      "exampleEn": "Satellite photos show how fast the mountain glacier shrinks.",
+      "exampleAz": "Peyk şəkilləri dağ buzlağının nə qədər tez kiçildiyini göstərir.",
+      "clozeBlankEn": "glacier",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_env_landfill",
+      "en": "landfill",
+      "az": "zibil poliqonu",
+      "ipa": "/ˈlændfɪl/",
+      "phoneticHintAz": "«LƏND-fil» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "sent to a landfill",
+      "collocationAz": "poliqona göndərilmək",
+      "exampleEn": "Composting food scraps keeps organic waste out of a landfill.",
+      "exampleAz": "Qida qalıqlarının kompostlanması üzvi tullantıları poliqondan uzaq saxlayır.",
+      "clozeBlankEn": "landfill",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_env_compost",
+      "en": "compost",
+      "az": "üzvi gübrə",
+      "ipa": "/ˈkɒmpɒst/",
+      "phoneticHintAz": "«KOM-post» — bitki qalıqlarından hazırlanan gübrə",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "make garden compost",
+      "collocationAz": "bağ gübrəsi hazırlamaq",
+      "exampleEn": "We turn dry leaves and kitchen scraps into rich compost.",
+      "exampleAz": "Biz quru yarpaqları və mətbəx qalıqlarını zəngin üzvi gübrəyə çeviririk.",
+      "clozeBlankEn": "compost",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_env_biodegradable",
+      "en": "biodegradable",
+      "az": "təbii parçalanan",
+      "ipa": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+      "phoneticHintAz": "«bay-ou-di-QREY-dı-bıl» — vurğu «QREY»dədir",
+      "partOfSpeech": "adjective",
+      "icon": "recycle",
+      "collocationEn": "biodegradable packaging",
+      "collocationAz": "təbiətdə parçalanan qablaşdırma",
+      "exampleEn": "Many cafes now replace plastic cups with biodegradable ones.",
+      "exampleAz": "Bir çox kafe artıq plastik stəkanları təbiətdə parçalananlarla əvəz edir.",
+      "clozeBlankEn": "biodegradable",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_env_contaminate",
+      "en": "contaminate",
+      "az": "çirkləndirmək",
+      "ipa": "/kənˈtæmɪneɪt/",
+      "phoneticHintAz": "«kın-TƏM-i-neyt» — su və ya torpağı zəhərləmək",
+      "partOfSpeech": "verb",
+      "icon": "alert",
+      "collocationEn": "contaminate groundwater",
+      "collocationAz": "yeraltı suları çirkləndirmək",
+      "exampleEn": "Leaking oil can contaminate drinking water for miles.",
+      "exampleAz": "Sızan neft kilometrlərlə içməli suyu çirkləndirə bilər.",
+      "clozeBlankEn": "contaminate",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_env_toxic",
+      "en": "toxic",
+      "az": "zəhərli",
+      "ipa": "/ˈtɒksɪk/",
+      "phoneticHintAz": "«TOK-sik» — «x» səsi «ks» kimi aydın oxunur",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "toxic chemicals",
+      "collocationAz": "zəhərli kimyəvi maddələr",
+      "exampleEn": "Factories must filter toxic fumes before releasing them.",
+      "exampleAz": "Zavodlar buraxmazdan əvvəl zəhərli tüstüləri süzməlidirlər.",
+      "clozeBlankEn": "toxic",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_env_ozone_layer",
+      "en": "ozone layer",
+      "az": "ozon qatı",
+      "ipa": "/ˈəʊzəʊn ˈleɪə/",
+      "phoneticHintAz": "«OU-zoun LEY-ır» — hər iki söz yumşaq uzanır",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "protect the ozone layer",
+      "collocationAz": "ozon qatını qorumaq",
+      "exampleEn": "Global treaties helped the damaged ozone layer recover.",
+      "exampleAz": "Qlobal müqavilələr zədələnmiş ozon qatının bərpasına kömək etdi.",
+      "clozeBlankEn": "ozone layer",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_env_smog",
+      "en": "smog",
+      "az": "tüstü-duman",
+      "ipa": "/smɒɡ/",
+      "phoneticHintAz": "«SMOQ» — «smoke» + «fog» sözlərinin birləşməsidir",
+      "partOfSpeech": "noun",
+      "icon": "cloud_rain",
+      "collocationEn": "thick urban smog",
+      "collocationAz": "qalın şəhər dumanı",
+      "exampleEn": "Electric buses have helped clear thick smog from the center.",
+      "exampleAz": "Elektrikli avtobuslar mərkəzdəki qalın tüstü-dumanı təmizləməyə kömək edib.",
+      "clozeBlankEn": "smog",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_env_conservation",
+      "en": "conservation",
+      "az": "təbiətin mühafizəsi",
+      "ipa": "/ˌkɒnsəˈveɪʃən/",
+      "phoneticHintAz": "«kon-sır-VEY-şın» — vurğu «VEY» hecasındadır",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "wildlife conservation",
+      "collocationAz": "vəhşi təbiətin mühafizəsi",
+      "exampleEn": "Local groups lead water conservation projects in dry regions.",
+      "exampleAz": "Yerli qruplar quraq bölgələrdə su mühafizəsi layihələrinə rəhbərlik edirlər.",
+      "clozeBlankEn": "conservation",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_env_sustainability",
+      "en": "sustainability",
+      "az": "davamlılıq",
+      "ipa": "/səˌsteɪnəˈbɪləti/",
+      "phoneticHintAz": "«sıs-tey-nı-BİL-ı-ti» — vurğu «BİL» hecasındadır",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "long-term sustainability",
+      "collocationAz": "uzunmüddətli davamlılıq",
+      "exampleEn": "Companies are judged increasingly on their sustainability goals.",
+      "exampleAz": "Şirkətlər getdikcə daha çox davamlılıq hədəflərinə görə qiymətləndirilir.",
+      "clozeBlankEn": "sustainability",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_env_mitigate",
+      "en": "mitigate",
+      "az": "yumşaltmaq",
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "phoneticHintAz": "«MİT-i-qeyt» — mənfi təsiri azaltmaq deməkdir",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "mitigate climate risks",
+      "collocationAz": "iqlim risklərini yumşaltmaq",
+      "exampleEn": "Urban trees help mitigate extreme heat during July.",
+      "exampleAz": "Şəhər ağacları iyul ayında kəskin istini yumşaltmağa kömək edir.",
+      "clozeBlankEn": "mitigate",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_env_deplete",
+      "en": "deplete",
+      "az": "tükəndirmək",
+      "ipa": "/dɪˈpliːt/",
+      "phoneticHintAz": "«di-PLİİT» — vurğu ikinci uzun hecadadır",
+      "partOfSpeech": "verb",
+      "icon": "battery_low",
+      "collocationEn": "deplete natural reserves",
+      "collocationAz": "təbii ehtiyatları tükəndirmək",
+      "exampleEn": "Overfishing can quickly deplete vital ocean fish stocks.",
+      "exampleAz": "Həddindən artıq balıq ovu okeanın həyati balıq ehtiyatlarını tez tükəndirə bilər.",
+      "clozeBlankEn": "deplete",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_env_scarce",
+      "en": "scarce",
+      "az": "qıt",
+      "ipa": "/skeəs/",
+      "phoneticHintAz": "«SKEYS» — vurğu qısa deyil, yumşaq uzanan səslidir",
+      "partOfSpeech": "adjective",
+      "icon": "droplet",
+      "collocationEn": "scarce resources",
+      "collocationAz": "qıt resurslar",
+      "exampleEn": "Clean drinking water is becoming scarce in arid zones.",
+      "exampleAz": "Təmiz içməli su quraq ərazilərdə qıtlaşmağa başlayır.",
+      "clozeBlankEn": "scarce",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_env_erosion",
+      "en": "erosion",
+      "az": "eroziya",
+      "ipa": "/ɪˈrəʊʒən/",
+      "phoneticHintAz": "«i-ROU-jın» — torpağın külək və su ilə aşınması",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "prevent soil erosion",
+      "collocationAz": "torpaq aşınmasının qarşısını almaq",
+      "exampleEn": "Planting deep roots is the best defense against erosion.",
+      "exampleAz": "Dərin köklü bitkilər əkmək aşınmaya qarşı ən yaxşı müdafiədir.",
+      "clozeBlankEn": "erosion",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_env_pesticide",
+      "en": "pesticide",
+      "az": "pestisid",
+      "ipa": "/ˈpestɪsaɪd/",
+      "phoneticHintAz": "«PES-ti-sayd» — sonu «sayd» kimi oxunur",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "chemical pesticide",
+      "collocationAz": "kimyəvi zərərverici dərmanı",
+      "exampleEn": "Organic farms grow vegetables without any synthetic pesticide.",
+      "exampleAz": "Üzvi təsərrüfatlar tərəvəzləri sintetik dərmansız yetişdirirlər.",
+      "clozeBlankEn": "pesticide",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_env_fertilizer",
+      "en": "fertilizer",
+      "az": "gübrə",
+      "acceptedEn": [
+        "fertiliser"
+      ],
+      "ipa": "/ˈfɜːtəlaɪzə/",
+      "phoneticHintAz": "«FÖR-tı-lay-zır» — Britaniyada «s» ilə də yazılır",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "excess fertilizer",
+      "collocationAz": "artıq gübrə",
+      "exampleEn": "Too much fertilizer washes into rivers after heavy storms.",
+      "exampleAz": "Güclü tufanlardan sonra artıq gübrə çaylara qarışır.",
+      "clozeBlankEn": "fertilizer",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_env_irrigation",
+      "en": "irrigation",
+      "az": "suvarma",
+      "ipa": "/ˌɪrɪˈɡeɪʃən/",
+      "phoneticHintAz": "«ir-i-QEY-şın» — vurğu «QEY» hecasındadır",
+      "partOfSpeech": "noun",
+      "icon": "droplet",
+      "collocationEn": "drip irrigation",
+      "collocationAz": "damcı suvarma",
+      "exampleEn": "Modern irrigation saves water on dry summer farms.",
+      "exampleAz": "Müasir suvarma sistemi quraq yay təsərrüfatlarında suya qənaət edir.",
+      "clozeBlankEn": "irrigation",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_env_organic",
+      "en": "organic",
+      "az": "üzvi",
+      "ipa": "/ɔːˈɡænɪk/",
+      "phoneticHintAz": "«or-QƏN-ik» — ortada açıq «ə» səsi var",
+      "partOfSpeech": "adjective",
+      "icon": "salad",
+      "collocationEn": "organic produce",
+      "collocationAz": "üzvi məhsullar",
+      "exampleEn": "Demand for organic food continues to rise every year.",
+      "exampleAz": "Üzvi qidaya olan tələbat hər il artmağa davam edir.",
+      "clozeBlankEn": "organic",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_env_coral_reef",
+      "en": "coral reef",
+      "az": "mərcan rifi",
+      "ipa": "/ˈkɒrəl riːf/",
+      "phoneticHintAz": "«KO-rıl riif» — ikinci söz uzun «ii» ilə",
+      "partOfSpeech": "noun",
+      "icon": "fish",
+      "collocationEn": "bleaching of a coral reef",
+      "collocationAz": "mərcan rifinin ağarması",
+      "exampleEn": "Warming seas threaten every tropical coral reef worldwide.",
+      "exampleAz": "İsinən dənizlər dünyada bütün tropik mərcan riflərini təhdid edir.",
+      "clozeBlankEn": "coral reef",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "nature"
+      ]
+    },
+    {
+      "id": "vlex_env_marine",
+      "en": "marine",
+      "az": "dənizə aid",
+      "ipa": "/məˈriːn/",
+      "phoneticHintAz": "«mı-RİİN» — vurğu ikinci uzun hecadadır",
+      "partOfSpeech": "adjective",
+      "icon": "waves",
+      "collocationEn": "marine life",
+      "collocationAz": "dəniz canlıları",
+      "exampleEn": "Oil spills devastate fragile marine life along the coast.",
+      "exampleAz": "Neft sızmaları sahil boyu həssas dəniz canlılarına ağır zərbə vurur.",
+      "clozeBlankEn": "marine",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "nature"
+      ]
+    },
+    {
+      "id": "vlex_env_sewage",
+      "en": "sewage",
+      "az": "çirkab sular",
+      "ipa": "/ˈsuːɪdʒ/",
+      "phoneticHintAz": "«SUU-ic» — «ew» uzun «u» kimi oxunur",
+      "partOfSpeech": "noun",
+      "icon": "droplet",
+      "collocationEn": "untreated sewage",
+      "collocationAz": "təmizlənməmiş çirkab sular",
+      "exampleEn": "Cities must treat sewage properly before releasing it offshore.",
+      "exampleAz": "Şəhərlər çirkab suları dənizə buraxmazdan əvvəl təmizləməlidirlər.",
+      "clozeBlankEn": "sewage",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_env_packaging",
+      "en": "packaging",
+      "az": "qablaşdırma",
+      "ipa": "/ˈpækɪdʒɪŋ/",
+      "phoneticHintAz": "«PƏK-ic-in» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "bag",
+      "collocationEn": "minimal packaging",
+      "collocationAz": "minimum qablaşdırma",
+      "exampleEn": "Supermarkets are testing paper packaging to cut waste.",
+      "exampleAz": "Supermarketlər tullantını azaltmaq üçün kağız qablaşdırmanı sınayırlar.",
+      "clozeBlankEn": "packaging",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_env_disposable",
+      "en": "disposable",
+      "az": "birdəfəlik",
+      "ipa": "/dɪˈspəʊzəbl/",
+      "phoneticHintAz": "«di-SPOU-zı-bıl» — bir dəfə işlənib atılan",
+      "partOfSpeech": "adjective",
+      "icon": "cup",
+      "collocationEn": "disposable items",
+      "collocationAz": "birdəfəlik əşyalar",
+      "exampleEn": "Replacing disposable cups with mugs saves thousands annually.",
+      "exampleAz": "Birdəfəlik stəkanları fincanla əvəz etmək ildə minlərlə ədədə qənaət edir.",
+      "clozeBlankEn": "disposable",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_env_insulation",
+      "en": "insulation",
+      "az": "istilik izolyasiyası",
+      "ipa": "/ˌɪnsjʊˈleɪʃən/",
+      "phoneticHintAz": "«in-syu-LEY-şın» — vurğu «LEY» hecasındadır",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "thermal insulation",
+      "collocationAz": "istilik qoruyucu örtük",
+      "exampleEn": "Good wall insulation keeps winter heating bills much lower.",
+      "exampleAz": "Yaxşı divar izolyasiyası qış istilik xərclərini xeyli azaldır.",
+      "clozeBlankEn": "insulation",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_env_subsidy",
+      "en": "subsidy",
+      "az": "subsidiya",
+      "ipa": "/ˈsʌbsədi/",
+      "phoneticHintAz": "«SAB-sı-di» — ilk «u» qısa «a» kimi oxunur",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "a government subsidy",
+      "collocationAz": "dövlət dəstək vəsaiti",
+      "exampleEn": "A clean-energy subsidy encourages families to install panels.",
+      "exampleAz": "Təmiz enerji dəstəyi ailələri günəş paneli quraşdırmağa təşviq edir.",
+      "clozeBlankEn": "subsidy",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "policy",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_env_incentive",
+      "en": "incentive",
+      "az": "təşviq",
+      "ipa": "/ɪnˈsentɪv/",
+      "phoneticHintAz": "«in-SEN-tiv» — vurğu ortadakı hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "a financial incentive",
+      "collocationAz": "maliyyə stimulu",
+      "exampleEn": "Tax breaks act as a strong incentive for green innovation.",
+      "exampleAz": "Vergi güzəştləri yaşıl innovasiya üçün güclü stimul yaradır.",
+      "clozeBlankEn": "incentive",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_env_legislation",
+      "en": "legislation",
+      "az": "qanunvericilik",
+      "ipa": "/ˌledʒɪˈsleɪʃən/",
+      "phoneticHintAz": "«lec-is-LEY-şın» — vurğu «LEY» hecasındadır",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "environmental legislation",
+      "collocationAz": "ekoloji qanunvericilik",
+      "exampleEn": "New legislation forces builders to follow strict green codes.",
+      "exampleAz": "Yeni qanunvericilik tikinti şirkətlərini sərt ekoloji qaydalara əməl etməyə məcbur edir.",
+      "clozeBlankEn": "legislation",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_env_treaty",
+      "en": "treaty",
+      "az": "beynəlxalq müqavilə",
+      "ipa": "/ˈtriːti/",
+      "phoneticHintAz": "«TRİİ-ti» — «ea» uzun «ii» kimi oxunur",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "sign a treaty",
+      "collocationAz": "müqavilə imzalamaq",
+      "exampleEn": "Over a hundred nations signed the historic climate treaty.",
+      "exampleAz": "Yüzdən çox ölkə tarixi iqlim müqaviləsini imzaladı.",
+      "clozeBlankEn": "treaty",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_env_consumption",
+      "en": "consumption",
+      "az": "istehlak",
+      "ipa": "/kənˈsʌmpʃən/",
+      "phoneticHintAz": "«kın-SAMP-şın» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "shopping",
+      "collocationEn": "reduce consumption",
+      "collocationAz": "istehlakı azaltmaq",
+      "exampleEn": "Smart thermostats lower household electricity consumption.",
+      "exampleAz": "Ağıllı termostatlar ev təsərrüfatlarının elektrik istehlakını azaldır.",
+      "clozeBlankEn": "consumption",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_env_phase_out",
+      "en": "phase out",
+      "az": "mərhələli ləğv etmək",
+      "ipa": "/feɪz aʊt/",
+      "phoneticHintAz": "«FEYZ aut» — «ph» hərfləri «f» səsi verir",
+      "partOfSpeech": "verb",
+      "icon": "calendar",
+      "collocationEn": "phase out coal",
+      "collocationAz": "kömürü mərhələli dayandırmaq",
+      "exampleEn": "Several countries plan to phase out old diesel cars by 2035.",
+      "exampleAz": "Bir neçə ölkə köhnə dizel maşınları 2035-ə qədər mərhələli dayandırmağı planlaşdırır.",
+      "clozeBlankEn": "phase out",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_env_curb",
+      "en": "curb",
+      "az": "məhdudlaşdırmaq",
+      "ipa": "/kɜːb/",
+      "phoneticHintAz": "«KÖRB» — «ur» səsi qısa «ö» kimi oxunur",
+      "partOfSpeech": "verb",
+      "icon": "shield",
+      "collocationEn": "curb pollution",
+      "collocationAz": "çirklənməni cilovlamaq",
+      "exampleEn": "Higher parking fees may curb unnecessary city traffic.",
+      "exampleAz": "Yüksək parkinq haqları lazımsız şəhər sıxlığını məhdudlaşdıra bilər.",
+      "clozeBlankEn": "curb",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_env_offset",
+      "en": "offset",
+      "az": "kompensasiya etmək",
+      "ipa": "/ˈɒfset/",
+      "phoneticHintAz": "«OF-set» — vurğu isimdə əvvəldə, feldə sonda ola bilər",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "offset carbon use",
+      "collocationAz": "karbon təsirini tarazlamaq",
+      "exampleEn": "The airline plants trees to offset emissions from long flights.",
+      "exampleAz": "Aviaşirkət uzun uçuşların təsirini kompensasiya etmək üçün ağac əkir.",
+      "clozeBlankEn": "offset",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_env_deteriorate",
+      "en": "deteriorate",
+      "az": "pisləşmək",
+      "ipa": "/dɪˈtɪəriəreɪt/",
+      "phoneticHintAz": "«di-TİR-i-ı-reyt» — vəziyyətin tədricən korlanması",
+      "partOfSpeech": "verb",
+      "icon": "thumbs_down",
+      "collocationEn": "air quality deteriorates",
+      "collocationAz": "hava keyfiyyəti pisləşir",
+      "exampleEn": "Soil fertility will deteriorate without sustainable farming.",
+      "exampleAz": "Davamlı əkinçilik olmadan torpaq münbitliyi pisləşəcək.",
+      "clozeBlankEn": "deteriorate",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_env_transition",
+      "en": "transition",
+      "az": "keçid",
+      "ipa": "/trænˈzɪʃən/",
+      "phoneticHintAz": "«trən-Zİ-şın» — bir mərhələdən digərinə keçmə",
+      "partOfSpeech": "noun",
+      "icon": "arrow",
+      "collocationEn": "a smooth transition",
+      "collocationAz": "rahat keçid",
+      "exampleEn": "A fair energy transition creates jobs in solar engineering.",
+      "exampleAz": "Ədalətli enerji keçidi günəş mühəndisliyi sahəsində iş yerləri yaradır.",
+      "clozeBlankEn": "transition",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    }
+  ]
+}

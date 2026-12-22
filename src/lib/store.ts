@@ -371,7 +371,7 @@ export const useLearnerStore = create<LearnerStore>()(
         };
 
         const nextCompletedLessons = { ...state.completedLessons };
-        if (lessonId !== "practice") {
+        if (lessonId !== "practice" && !lessonId.startsWith("pack:")) {
           const prevRec = nextCompletedLessons[lessonId];
           nextCompletedLessons[lessonId] = {
             lessonId,

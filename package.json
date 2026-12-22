@@ -14,6 +14,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "validate:curriculum": "tsx scripts/validate-curriculum.ts",
+    "validate:packs": "tsx scripts/validate-packs.ts",
     "generate:tts": "tsx --env-file-if-exists=.env.local scripts/generate-tts.ts"
   },
   "dependencies": {

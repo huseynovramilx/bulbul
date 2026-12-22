@@ -104,4 +104,31 @@ describe("Lesson Helpers: Chip Casing & Match-Pairs SRS Mapping", () => {
       "lex_does",
     ]);
   });
+
+  it("preserves explicit vlex_* pack lexemeIds in match_pairs SRS resolution", () => {
+    const packMatchEx: MatchPairsExercise = {
+      id: "pack-mp-test",
+      type: "match_pairs",
+      lexemeIds: [
+        "vlex_home_kitchen",
+        "vlex_home_bedroom",
+        "vlex_home_fridge",
+        "vlex_home_oven",
+        "vlex_home_kettle",
+      ],
+      promptAz: "Uyğunlaşdırın:",
+      explanationAz: "Paket yoxlama testi",
+      pairs: [
+        { id: "p0", az: "mətbəx", en: "kitchen", lexemeId: "vlex_home_kitchen" },
+        { id: "p1", az: "yataq otağı", en: "bedroom", lexemeId: "vlex_home_bedroom" },
+        { id: "p2", az: "soyuducu", en: "fridge", lexemeId: "vlex_home_fridge" },
+        { id: "p3", az: "soba", en: "oven", lexemeId: "vlex_home_oven" },
+        { id: "p4", az: "çaydan", en: "kettle", lexemeId: "vlex_home_kettle" },
+      ],
+    };
+
+    expect(resolveLexemeIdsForPairs(packMatchEx, new Set(["p0", "p4"]))).toEqual(
+      ["vlex_home_kitchen", "vlex_home_kettle"]
+    );
+  });
 });
