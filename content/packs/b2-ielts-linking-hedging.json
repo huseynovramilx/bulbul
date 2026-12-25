@@ -1,0 +1,933 @@
+{
+  "id": "b2-ielts-linking-hedging",
+  "cefrLevel": "B2",
+  "titleAz": "IELTS Bağlayıcılar, Ehtiyatlı İfadələr və Parafraz",
+  "titleEn": "IELTS Discourse Markers & Hedging",
+  "descriptionAz": "Band 7.0+ yazı axıcılığı, müqayisə, ziddiyyət və balanslı rəy üçün 50 seçmə ifadə.",
+  "theme": "lapis",
+  "icon": "link",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.5 • Cohesion",
+  "words": [
+    {
+      "id": "vlex_lnk_nonetheless",
+      "en": "nonetheless",
+      "az": "buna baxmayaraq",
+      "ipa": "/ˌnʌnðəˈles/",
+      "phoneticHintAz": "«nan-zı-LES» — «however» ifadəsinin akademik alternativi",
+      "partOfSpeech": "adverb",
+      "icon": "arrow",
+      "collocationEn": "nonetheless, it works",
+      "collocationAz": "yenə də işləyir",
+      "exampleEn": "The project was expensive; nonetheless, its long-term savings were huge.",
+      "exampleAz": "Layihə baha idi; buna baxmayaraq, uzunmüddətli qənaəti böyük oldu.",
+      "clozeBlankEn": "nonetheless",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_conversely",
+      "en": "conversely",
+      "az": "əksinə",
+      "ipa": "/ˈkɒnvɜːsli/",
+      "phoneticHintAz": "«KON-vörs-li» — tam əks vəziyyəti göstərən bağlayıcı",
+      "partOfSpeech": "adverb",
+      "icon": "arrow_left",
+      "collocationEn": "conversely, rural areas",
+      "collocationAz": "digər tərəfdən",
+      "exampleEn": "City apartments are pricey; conversely, rural homes offer wider gardens.",
+      "exampleAz": "Şəhər mənzilləri bahadır; əksinə, kənd evləri daha geniş bağlar təklif edir.",
+      "clozeBlankEn": "conversely",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_notwithstanding",
+      "en": "notwithstanding",
+      "az": "baxmayaraq ki (rəsmi)",
+      "ipa": "/ˌnɒtwɪθˈstændɪŋ/",
+      "phoneticHintAz": "«not-wiz-STƏN-din» — çox rəsmi IELTS Band 8 bağlayıcısı",
+      "partOfSpeech": "preposition",
+      "icon": "scale",
+      "collocationEn": "notwithstanding the cost",
+      "collocationAz": "xərcə baxmayaraq",
+      "exampleEn": "The bridge opened on schedule, notwithstanding early winter storms.",
+      "exampleAz": "Erkən qış tufanlarına baxmayaraq, körpü qrafikə uyğun açıldı.",
+      "clozeBlankEn": "notwithstanding",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_lnk_likewise",
+      "en": "likewise",
+      "az": "eynilə (həmçinin)",
+      "ipa": "/ˈlaɪkwaɪz/",
+      "phoneticHintAz": "«LAYK-wayz» — bənzər fikri davam etdirən bağlayıcı",
+      "partOfSpeech": "adverb",
+      "icon": "link",
+      "collocationEn": "likewise, teachers agree",
+      "collocationAz": "eyni şəkildə",
+      "exampleEn": "Parents value safe schools; likewise, students thrive in calm rooms.",
+      "exampleAz": "Valideynlər təhlükəsiz məktəblərə dəyər verirlər; eynilə, şagirdlər sakit siniflərdə inkişaf edirlər.",
+      "clozeBlankEn": "likewise",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_similarly",
+      "en": "similarly",
+      "az": "oxşar şəkildə",
+      "ipa": "/ˈsɪmələli/",
+      "phoneticHintAz": "«SİM-ı-lı-li» — iki paralel faktı müqayisə etmək üçün",
+      "partOfSpeech": "adverb",
+      "icon": "link",
+      "collocationEn": "similarly, solar costs fell",
+      "collocationAz": "bənzər olaraq",
+      "exampleEn": "Wind costs dropped sharply; similarly, battery prices fell by half.",
+      "exampleAz": "Külək enerjisi xərci kəskin düşdü; oxşar şəkildə, batareya qiymətləri yarıya endi.",
+      "clozeBlankEn": "similarly",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_lnk_accordingly",
+      "en": "accordingly",
+      "az": "müvafiq olaraq",
+      "ipa": "/əˈkɔːdɪŋli/",
+      "phoneticHintAz": "«ı-KOR-din-li» — əvvəlki məlumata uyğun nəticə göstərir",
+      "partOfSpeech": "adverb",
+      "icon": "check",
+      "collocationEn": "plan accordingly",
+      "collocationAz": "uyğun planlamaq",
+      "exampleEn": "Demand doubled in summer, and bakeries adjusted staffing accordingly.",
+      "exampleAz": "Yayda tələbat ikiqat artdı və çörəkxanalar heyəti müvafiq olaraq tənzimlədilər.",
+      "clozeBlankEn": "accordingly",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_lnk_subsequently",
+      "en": "subsequently",
+      "az": "daha sonra (ardınca)",
+      "ipa": "/ˈsʌbsɪkwəntli/",
+      "phoneticHintAz": "«SAB-si-kwınt-li» — ardıcıl hadisəni rəsmi bildirmək üçün",
+      "partOfSpeech": "adverb",
+      "icon": "clock",
+      "collocationEn": "subsequently expanded",
+      "collocationAz": "sonradan genişləndi",
+      "exampleEn": "The pilot started in three schools and subsequently expanded nationwide.",
+      "exampleAz": "Pilot üç məktəbdə başladı və daha sonra ölkə üzrə genişləndi.",
+      "clozeBlankEn": "subsequently",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_hence",
+      "en": "hence",
+      "az": "buradan da (ona görə)",
+      "ipa": "/hens/",
+      "phoneticHintAz": "«HENS» — qısa və zərif akademik nəticə bağlayıcısı",
+      "partOfSpeech": "adverb",
+      "icon": "arrow",
+      "collocationEn": "hence the need",
+      "collocationAz": "bu səbəbdən ehtiyac",
+      "exampleEn": "Water is scarce in July; hence, drip irrigation is essential.",
+      "exampleAz": "İyulda su qıtdır; ona görə də damcı suvarma vacibdir.",
+      "clozeBlankEn": "hence",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_lnk_thus",
+      "en": "thus",
+      "az": "beləliklə",
+      "ipa": "/ðʌs/",
+      "phoneticHintAz": "«ZAS» — başlanğıcda yumşaq dişarası «th» var",
+      "partOfSpeech": "adverb",
+      "icon": "arrow",
+      "collocationEn": "thus reducing waste",
+      "collocationAz": "nəticədə israfı azaldaraq",
+      "exampleEn": "Shorter commutes save fuel and thus lower city air pollution.",
+      "exampleAz": "Qısa iş yolları yanacağa qənaət edir və beləliklə şəhər çirklənməsini azaldır.",
+      "clozeBlankEn": "thus",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_thereby",
+      "en": "thereby",
+      "az": "bununla da",
+      "ipa": "/ˌðeəˈbaɪ/",
+      "phoneticHintAz": "«zeyr-BAY» — çox vaxt «-ing» feli ilə nəticəni bağlayır",
+      "partOfSpeech": "adverb",
+      "icon": "link",
+      "collocationEn": "thereby saving time",
+      "collocationAz": "bununla vaxt qazanaraq",
+      "exampleEn": "Automated ticketing speeds up boarding, thereby reducing platform queues.",
+      "exampleAz": "Avtomatik bilet sistemi miniyi sürətləndirir, bununla da perron növbələrini azaldır.",
+      "clozeBlankEn": "thereby",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_albeit",
+      "en": "albeit",
+      "az": "hərçənd (olsa da)",
+      "ipa": "/ɔːlˈbiːɪt/",
+      "phoneticHintAz": "«ol-Bİİ-it» — qısa istisna və ya yumşaltma əlavə edir",
+      "partOfSpeech": "conjunction",
+      "icon": "scale",
+      "collocationEn": "albeit slowly",
+      "collocationAz": "yavaş da olsa",
+      "exampleEn": "The economy recovered steadily, albeit at a modest pace.",
+      "exampleAz": "İqtisadiyyat təvazökar templə olsa da, sabit şəkildə bərpa olundu.",
+      "clozeBlankEn": "albeit",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_lnk_irrespective_of",
+      "en": "irrespective of",
+      "az": "asılı olmayaraq",
+      "ipa": "/ˌɪrɪˈspektɪv ɒv/",
+      "phoneticHintAz": "«i-ri-SPEK-tiv ov» — «regardless of» ifadəsinin formal forması",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "irrespective of age",
+      "collocationAz": "yaşdan asılı olmayaraq",
+      "exampleEn": "Public parks welcome every visitor, irrespective of background.",
+      "exampleAz": "İctimai parklar mənşəyindən asılı olmayaraq hər ziyarətçini qarşılayır.",
+      "clozeBlankEn": "irrespective of",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_lnk_with_regard_to",
+      "en": "with regard to",
+      "az": "barəsində (baxımından)",
+      "ipa": "/wɪð rɪˈɡɑːd tuː/",
+      "phoneticHintAz": "«wiz ri-QAAD tu» — yeni alt-mövzuya rəsmi keçid",
+      "partOfSpeech": "phrase",
+      "icon": "message",
+      "collocationEn": "with regard to costs",
+      "collocationAz": "xərclər baxımından",
+      "exampleEn": "Clearly, with regard to safety, modern trains outperform private cars.",
+      "exampleAz": "Təhlükəsizlik baxımından müasir qatarlar şəxsi maşınları üstələyir.",
+      "clozeBlankEn": "with regard to",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_in_terms_of",
+      "en": "in terms of",
+      "az": "baxımından (nöqteyi-nəzərindən)",
+      "ipa": "/ɪn tɜːmz ɒv/",
+      "phoneticHintAz": "«in TÖRMZ ov» — konkret meyara görə müqayisə",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "in terms of quality",
+      "collocationAz": "keyfiyyət cəhətdən",
+      "exampleEn": "This town ranks high in terms of clean air and walkability.",
+      "exampleAz": "Bu şəhər təmiz hava və piyada rahatlığı baxımından yüksək yer tutur.",
+      "clozeBlankEn": "in terms of",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_by_contrast",
+      "en": "by contrast",
+      "az": "əksinə (müqayisədə)",
+      "ipa": "/baɪ ˈkɒntrɑːst/",
+      "phoneticHintAz": "«bay KON-traast» — IELTS Task 1 və 2-də ziddiyyət göstəricisi",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "by contrast, exports rose",
+      "collocationAz": "müqayisədə ixrac artdı",
+      "exampleEn": "Coal use fell sharply; by contrast, wind power doubled.",
+      "exampleAz": "Kömür istifadəsi kəskin azaldı; müqayisədə külək enerjisi ikiqat artdı.",
+      "clozeBlankEn": "by contrast",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_on_the_contrary",
+      "en": "on the contrary",
+      "az": "tam əksinə",
+      "ipa": "/ɒn ðə ˈkɒntrəri/",
+      "phoneticHintAz": "«on zı KON-trı-ri» — əvvəlki mənfi fikri qəti təkzib edir",
+      "partOfSpeech": "phrase",
+      "icon": "arrow_left",
+      "collocationEn": "on the contrary, it helps",
+      "collocationAz": "əksinə, fayda verir",
+      "exampleEn": "Reading fiction is not wasted time; on the contrary, it builds empathy.",
+      "exampleAz": "Bədii ədəbiyyat oxumaq boş vaxt deyil; tam əksinə, empatiya yaradır.",
+      "clozeBlankEn": "on the contrary",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_in_essence",
+      "en": "in essence",
+      "az": "mahiyyət etibarilə",
+      "ipa": "/ɪn ˈesəns/",
+      "phoneticHintAz": "«in ES-ıns» — mürəkkəb fikri qısa özəklə izah etmək",
+      "partOfSpeech": "phrase",
+      "icon": "lightbulb",
+      "collocationEn": "in essence, it means",
+      "collocationAz": "mahiyyətcə deməkdir",
+      "exampleEn": "Simply put, in essence, good urban design puts people ahead of cars.",
+      "exampleAz": "Mahiyyət etibarilə, yaxşı şəhər dizaynı insanları maşınlardan önə qoyur.",
+      "clozeBlankEn": "in essence",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_broadly_speaking",
+      "en": "broadly speaking",
+      "az": "ümumi danışsaq",
+      "ipa": "/ˈbrɔːdli ˈspiːkɪŋ/",
+      "phoneticHintAz": "«BROOD-li SPİİ-kin» — ümumiləşdirmə üçün yumşaq giriş",
+      "partOfSpeech": "phrase",
+      "icon": "message",
+      "collocationEn": "broadly speaking, trends match",
+      "collocationAz": "ümumilikdə trendlər uyğundur",
+      "exampleEn": "Overall, broadly speaking, bilingual speakers switch between tasks more smoothly.",
+      "exampleAz": "Ümumi danışsaq, iki dilli insanlar tapşırıqlar arasında daha rahat keçid edirlər.",
+      "clozeBlankEn": "broadly speaking",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_predominantly",
+      "en": "predominantly",
+      "az": "əsasən (üstünlük təşkil edərək)",
+      "ipa": "/prɪˈdɒmɪnəntli/",
+      "phoneticHintAz": "«pri-DOM-i-nınt-li» — «mostly» sözünün Band 7+ sinonimi",
+      "partOfSpeech": "adverb",
+      "icon": "layers",
+      "collocationEn": "predominantly urban",
+      "collocationAz": "əsas hissəsi şəhərli",
+      "exampleEn": "The island's economy relies predominantly on sustainable tourism.",
+      "exampleAz": "Adanın iqtisadiyyatı əsasən davamlı turizmə söykənir.",
+      "clozeBlankEn": "predominantly",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_lnk_primarily",
+      "en": "primarily",
+      "az": "ilk növbədə",
+      "ipa": "/praɪˈmerəli/",
+      "phoneticHintAz": "«pray-ME-rı-li» — başlıca səbəbi vurğulamaq üçün",
+      "partOfSpeech": "adverb",
+      "icon": "target",
+      "collocationEn": "driven primarily by",
+      "collocationAz": "başlıca olaraq qaynaqlanan",
+      "exampleEn": "Air quality improved primarily because factories installed modern filters.",
+      "exampleAz": "Hava keyfiyyəti ilk növbədə zavodların müasir filtrlər quraşdırması ilə yaxşılaşdı.",
+      "clozeBlankEn": "primarily",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_ostensibly",
+      "en": "ostensibly",
+      "az": "zahirən (sözdə)",
+      "ipa": "/ɒˈstensəbli/",
+      "phoneticHintAz": "«o-STEN-sı-bli» — görünüşdə elə olan, əslində fərqli ola bilən",
+      "partOfSpeech": "adverb",
+      "icon": "search",
+      "collocationEn": "ostensibly free",
+      "collocationAz": "görünüşdə pulsuz",
+      "exampleEn": "The app is ostensibly free, yet core features require paid tiers.",
+      "exampleAz": "Tətbiq zahirən pulsuzdur, lakin əsas funksiyalar ödənişli plan tələb edir.",
+      "clozeBlankEn": "ostensibly",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_lnk_seemingly",
+      "en": "seemingly",
+      "az": "görünür ki (ilk baxışdan)",
+      "ipa": "/ˈsiːmɪŋli/",
+      "phoneticHintAz": "«Sİİ-min-li» — səthi təəssüratı yumşaq ifadə edir",
+      "partOfSpeech": "adverb",
+      "icon": "search",
+      "collocationEn": "seemingly simple",
+      "collocationAz": "ilk baxışdan sadə",
+      "exampleEn": "A seemingly minor leak wasted thousands of liters over winter.",
+      "exampleAz": "İlk baxışdan kiçik görünən sızma qış boyu minlərlə litr su israf etdi.",
+      "clozeBlankEn": "seemingly",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_arguably",
+      "en": "arguably",
+      "az": "iddia etmək olar ki",
+      "ipa": "/ˈɑːɡjuəbli/",
+      "phoneticHintAz": "«AA-qyu-ı-bli» — qəti hökm vermədən güclü rəy bildirmək",
+      "partOfSpeech": "adverb",
+      "icon": "scale",
+      "collocationEn": "arguably the best",
+      "collocationAz": "bəlkə də ən yaxşısı",
+      "exampleEn": "Clean tap water is arguably the greatest public health achievement.",
+      "exampleAz": "Təmiz içməli su bəlkə də ictimai səhiyyənin ən böyük nailiyyətidir.",
+      "clozeBlankEn": "arguably",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_plausibly",
+      "en": "plausibly",
+      "az": "inandırıcı şəkildə",
+      "ipa": "/ˈplɔːzəbli/",
+      "phoneticHintAz": "«PLOO-zı-bli» — məntiqli və ehtimal olunan formada",
+      "partOfSpeech": "adverb",
+      "icon": "check",
+      "collocationEn": "plausibly explain",
+      "collocationAz": "məntiqli izah etmək",
+      "exampleEn": "Historians can plausibly trace this trade route back eight centuries.",
+      "exampleAz": "Tarixçilər bu ticarət yolunu inandırıcı şəkildə səkkiz əsr əvvələ aparırlar.",
+      "clozeBlankEn": "plausibly",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_lnk_presumably",
+      "en": "presumably",
+      "az": "ehtimal ki",
+      "ipa": "/prɪˈzjuːməbli/",
+      "phoneticHintAz": "«pri-ZYUU-mı-bli» — mövcud məlumata görə ehtimal etmə",
+      "partOfSpeech": "adverb",
+      "icon": "question",
+      "collocationEn": "presumably due to",
+      "collocationAz": "güman ki səbəbilə",
+      "exampleEn": "The cafe closed early today, presumably because of the snowstorm.",
+      "exampleAz": "Kafe bu gün tez bağlandı, ehtimal ki, qar fırtınasına görə.",
+      "clozeBlankEn": "presumably",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_inevitably",
+      "en": "inevitably",
+      "az": "qaçılmaz olaraq",
+      "ipa": "/ɪnˈevɪtəbli/",
+      "phoneticHintAz": "«in-EV-i-tı-bli» — qarşısı alınmaz nəticəni bildirir",
+      "partOfSpeech": "adverb",
+      "icon": "arrow",
+      "collocationEn": "inevitably lead to",
+      "collocationAz": "mütləq nəticələnmək",
+      "exampleEn": "Rapid car growth inevitably increases pressure on city streets.",
+      "exampleAz": "Avtomobillərin sürətli artımı qaçılmaz olaraq şəhər küçələrinə təzyiqi artırır.",
+      "clozeBlankEn": "inevitably",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_lnk_invariably",
+      "en": "invariably",
+      "az": "istisnasız olaraq",
+      "ipa": "/ɪnˈveəriəbli/",
+      "phoneticHintAz": "«in-VEY-ri-ı-bli» — demək olar ki, hər zaman eyni şəkildə",
+      "partOfSpeech": "adverb",
+      "icon": "repeat",
+      "collocationEn": "invariably results in",
+      "collocationAz": "həmişə gətirib çıxarır",
+      "exampleEn": "Skipping revision invariably lowers recall on exam day.",
+      "exampleAz": "Təkrarı buraxmaq istisnasız olaraq imtahan günü yaddaşı zəiflədir.",
+      "clozeBlankEn": "invariably",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_disproportionately",
+      "en": "disproportionately",
+      "az": "qeyri-mütənasib şəkildə",
+      "ipa": "/ˌdɪsprəˈpɔːʃənətli/",
+      "phoneticHintAz": "«dis-prı-POR-şı-nıt-li» — bir qrupa normadan qat-qat artıq təsir",
+      "partOfSpeech": "adverb",
+      "icon": "scale",
+      "collocationEn": "affect disproportionately",
+      "collocationAz": "qeyri-bərabər təsir etmək",
+      "exampleEn": "Rising food prices disproportionately affect low-income households.",
+      "exampleAz": "Artan ərzaq qiymətləri azgəlirli ailələrə qeyri-mütənasib təsir göstərir.",
+      "clozeBlankEn": "disproportionately",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_lnk_marginally",
+      "en": "marginally",
+      "az": "cüzi dərəcədə",
+      "ipa": "/ˈmɑːdʒɪnəli/",
+      "phoneticHintAz": "«MAA-ci-nı-li» — IELTS Task 1-də kiçik dəyişimi göstərir",
+      "partOfSpeech": "adverb",
+      "icon": "minimize",
+      "collocationEn": "rise marginally",
+      "collocationAz": "azacıq artmaq",
+      "exampleEn": "Average rainfall increased only marginally between 2010 and 2020.",
+      "exampleAz": "Orta yağış miqdarı 2010–2020 arasında yalnız cüzi dərəcədə artdı.",
+      "clozeBlankEn": "marginally",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_lnk_substantially",
+      "en": "substantially",
+      "az": "əhəmiyyətli dərəcədə",
+      "ipa": "/səbˈstænʃəli/",
+      "phoneticHintAz": "«sıb-STƏN-şı-li» — böyük və nəzərəçarpan dəyişimi ifadə edir",
+      "partOfSpeech": "adverb",
+      "icon": "maximize",
+      "collocationEn": "drop substantially",
+      "collocationAz": "xeyli azalmaq",
+      "exampleEn": "Insulation upgrades lowered heating bills substantially last winter.",
+      "exampleAz": "İzolyasiya yenilənməsi ötən qış istilik xərclərini əhəmiyyətli dərəcədə azaltdı.",
+      "clozeBlankEn": "substantially",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_lnk_considerably",
+      "en": "considerably",
+      "az": "xeyli dərəcədə",
+      "ipa": "/kənˈsɪdərəbli/",
+      "phoneticHintAz": "«kın-SİD-ı-rı-bli» — vurğu ikinci hecadadır",
+      "partOfSpeech": "adverb",
+      "icon": "maximize",
+      "collocationEn": "improve considerably",
+      "collocationAz": "çox yaxşılaşmaq",
+      "exampleEn": "Her writing clarity improved considerably after learning hedging phrases.",
+      "exampleAz": "Ehtiyatlı akademik ifadələri öyrəndikdən sonra yazı aydınlığı xeyli yaxşılaşdı.",
+      "clozeBlankEn": "considerably",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_to_a_large_extent",
+      "en": "to a large extent",
+      "az": "böyük ölçüdə",
+      "ipa": "/tuː ə lɑːdʒ ɪkˈstent/",
+      "phoneticHintAz": "«tu ı LAAC ik-STENT» — IELTS Agree/Disagree sualları üçün qızıl ifadə",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "agree to a large extent",
+      "collocationAz": "böyük dərəcədə razılaşmaq",
+      "exampleEn": "Student motivation depends to a large extent on supportive feedback.",
+      "exampleAz": "Tələbə motivasiyası böyük ölçüdə dəstəkləyici rəydən asılıdır.",
+      "clozeBlankEn": "to a large extent",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_to_a_certain_degree",
+      "en": "to a certain degree",
+      "az": "müəyyən dərəcədə",
+      "ipa": "/tuː ə ˈsɜːtn dɪˈɡriː/",
+      "phoneticHintAz": "«tu ı SÖR-tın di-QRİİ» — balanslı akademik rəy bildirmək",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "valid to a certain degree",
+      "collocationAz": "qismən əsaslı",
+      "exampleEn": "Online courses can replace lectures to a certain degree.",
+      "exampleAz": "Onlayn kurslar mühazirələri müəyyən dərəcədə əvəz edə bilər.",
+      "clozeBlankEn": "to a certain degree",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_it_is_worth_noting",
+      "en": "it is worth noting",
+      "az": "qeyd etməyə dəyər ki",
+      "ipa": "/ɪt ɪz wɜːθ ˈnəʊtɪŋ/",
+      "phoneticHintAz": "«it iz WÖRZ NOU-tin» — vacib detalı önə çıxarmaq üçün",
+      "partOfSpeech": "phrase",
+      "icon": "star",
+      "collocationEn": "it is worth noting that",
+      "collocationAz": "diqqətə layiqdir ki",
+      "exampleEn": "In summary, it is worth noting that rural internet grew fastest.",
+      "exampleAz": "Xülasə, qeyd etməyə dəyər ki, kənd interneti ən sürətlə böyüdü.",
+      "clozeBlankEn": "it is worth noting",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_it_could_be_argued",
+      "en": "it could be argued",
+      "az": "belə arqument irəli sürmək olar",
+      "ipa": "/ɪt kʊd biː ˈɑːɡjuːd/",
+      "phoneticHintAz": "«it kud bi AA-qyuud» — neytral akademik mövqe təqdimatı",
+      "partOfSpeech": "phrase",
+      "icon": "message",
+      "collocationEn": "it could be argued that",
+      "collocationAz": "iddia oluna bilər ki",
+      "exampleEn": "Indeed, it could be argued that free museums enrich tourism.",
+      "exampleAz": "Həqiqətən də, pulsuz muzeylərin turizmi zənginləşdirdiyi arqumentini irəli sürmək olar.",
+      "clozeBlankEn": "it could be argued",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_compelling_case",
+      "en": "a compelling case",
+      "az": "inandırıcı arqument",
+      "ipa": "/ə kəmˈpelɪŋ keɪs/",
+      "phoneticHintAz": "«ı kım-PEL-in keys» — güclü və əsaslı dəlillər toplusu",
+      "partOfSpeech": "phrase",
+      "icon": "award",
+      "collocationEn": "make a compelling case",
+      "collocationAz": "güclü əsas göstərmək",
+      "exampleEn": "Researchers built a compelling case for expanding night trains.",
+      "exampleAz": "Tədqiqatçılar gecə qatarlarını genişləndirmək üçün inandırıcı arqument təqdim etdilər.",
+      "clozeBlankEn": "a compelling case",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_double_edged_sword",
+      "en": "a double-edged sword",
+      "az": "ikitərəfli silah (həm xeyri, həm ziyanı olan)",
+      "ipa": "/ə ˌdʌbl edʒd sɔːd/",
+      "phoneticHintAz": "«ı DAB-ıl ecd SORD» — «w» oxunmur; üstünlük və riski bir arada göstərir",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "prove a double-edged sword",
+      "collocationAz": "həm fayda, həm risk daşımaq",
+      "exampleEn": "Constant connectivity can be a double-edged sword for remote staff.",
+      "exampleAz": "Daimi əlaqədə olmaq uzaqdan işçilər üçün ikitərəfli silah ola bilər.",
+      "clozeBlankEn": "a double-edged sword",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_lnk_viable_alternative",
+      "en": "a viable alternative",
+      "az": "real alternativ",
+      "ipa": "/ə ˈvaɪəbl ɔːlˈtɜːnətɪv/",
+      "phoneticHintAz": "«ı VAY-ı-bıl ol-TÖR-nı-tiv» — həyata keçirilə bilən əvəzedici seçim",
+      "partOfSpeech": "phrase",
+      "icon": "compass",
+      "collocationEn": "offer a viable alternative",
+      "collocationAz": "praktik çıxış yolu vermək",
+      "exampleEn": "Electric ferries now provide a viable alternative to diesel boats.",
+      "exampleAz": "Elektrikli bərələr artıq dizel gəmilərinə real alternativ təqdim edir.",
+      "clozeBlankEn": "a viable alternative",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_in_tandem_with",
+      "en": "in tandem with",
+      "az": "ilə yanaşı (paralel olaraq)",
+      "ipa": "/ɪn ˈtændəm wɪð/",
+      "phoneticHintAz": "«in TƏN-dım wiz» — iki tədbirin birlikdə işləməsini göstərir",
+      "partOfSpeech": "phrase",
+      "icon": "link",
+      "collocationEn": "work in tandem with",
+      "collocationAz": "paralel işləmək",
+      "exampleEn": "Tax incentives work best in tandem with clear public education.",
+      "exampleAz": "Vergi təşviqləri aydın ictimai maarifləndirmə ilə yanaşı ən yaxşı işləyir.",
+      "clozeBlankEn": "in tandem with",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_at_the_expense_of",
+      "en": "at the expense of",
+      "az": "hesabına (zərərinə olaraq)",
+      "ipa": "/æt ði ɪkˈspens ɒv/",
+      "phoneticHintAz": "«ət zi ik-SPENS ov» — bir şeyin başqasının ziyanına əldə edilməsi",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "growth at the expense of nature",
+      "collocationAz": "təbiətin zərərinə artım",
+      "exampleEn": "Short-term profits should never come at the expense of worker safety.",
+      "exampleAz": "Qısamüddətli mənfəət heç vaxt işçi təhlükəsizliyi hesabına gəlməməlidir.",
+      "clozeBlankEn": "at the expense of",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_lnk_as_a_consequence",
+      "en": "as a consequence",
+      "az": "nəticə etibarilə",
+      "ipa": "/æz ə ˈkɒnsɪkwəns/",
+      "phoneticHintAz": "«əz ı KON-si-kwıns» — səbəb-nəticə bağlayıcısı",
+      "partOfSpeech": "phrase",
+      "icon": "arrow",
+      "collocationEn": "as a consequence, prices fell",
+      "collocationAz": "bunun nəticəsində",
+      "exampleEn": "Two factories closed; as a consequence, local unemployment rose briefly.",
+      "exampleAz": "İki zavod bağlandı; nəticə etibarilə, yerli işsizlik qısa müddətə artdı.",
+      "clozeBlankEn": "as a consequence",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_lnk_in_light_of",
+      "en": "in light of",
+      "az": "nəzərə alaraq (işığında)",
+      "ipa": "/ɪn laɪt ɒv/",
+      "phoneticHintAz": "«in LAYT ov» — yeni fakta əsaslanaraq qərar göstərir",
+      "partOfSpeech": "phrase",
+      "icon": "lightbulb",
+      "collocationEn": "in light of new data",
+      "collocationAz": "yeni faktlara əsasən",
+      "exampleEn": "The board revised its forecast in light of rising exports.",
+      "exampleAz": "İdarə heyəti artan ixracı nəzərə alaraq proqnozunu yenilədi.",
+      "clozeBlankEn": "in light of",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_lnk_by_virtue_of",
+      "en": "by virtue of",
+      "az": "sayəsində (səbəbinə görə)",
+      "ipa": "/baɪ ˈvɜːtʃuː ɒv/",
+      "phoneticHintAz": "«bay VÖR-çuu ov» — müəyyən üstünlüyə görə əldə edilən hal",
+      "partOfSpeech": "phrase",
+      "icon": "star",
+      "collocationEn": "by virtue of location",
+      "collocationAz": "mövqeyi sayəsində",
+      "exampleEn": "Baku thrives as a trade link by virtue of its Caspian port.",
+      "exampleAz": "Bakı Xəzər limanı sayəsində ticarət körpüsü kimi inkişaf edir.",
+      "clozeBlankEn": "by virtue of",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_lnk_for_the_sake_of",
+      "en": "for the sake of",
+      "az": "naminə (xatirinə)",
+      "ipa": "/fɔː ðə seɪk ɒv/",
+      "phoneticHintAz": "«for zı SEYK ov» — ali məqsəd və ya fayda uğrunda",
+      "partOfSpeech": "phrase",
+      "icon": "heart",
+      "collocationEn": "for the sake of clarity",
+      "collocationAz": "aydınlıq naminə",
+      "exampleEn": "We cut two long paragraphs for the sake of clarity.",
+      "exampleAz": "Aydınlıq naminə iki uzun abzası qısaltdıq.",
+      "clozeBlankEn": "for the sake of",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_on_balance",
+      "en": "on balance",
+      "az": "ümumi götürdükdə",
+      "ipa": "/ɒn ˈbæləns/",
+      "phoneticHintAz": "«on BƏL-ıns» — müsbət və mənfini çəkib yekun qərara gəlmək",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "on balance, benefits outweigh",
+      "collocationAz": "tərəzidə fayda üstündür",
+      "exampleEn": "Clearly, on balance, flexible work brings more advantages than drawbacks.",
+      "exampleAz": "Aydındır ki, ümumi götürdükdə çevik iş mənfidən çox üstünlük gətirir.",
+      "clozeBlankEn": "on balance",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_all_things_considered",
+      "en": "all things considered",
+      "az": "hər şeyi nəzərə alsaq",
+      "ipa": "/ɔːl θɪŋz kənˈsɪdəd/",
+      "phoneticHintAz": "«ol SİNZ kın-SİD-ırd» — yekun abzas üçün təbii IELTS girişi",
+      "partOfSpeech": "phrase",
+      "icon": "check",
+      "collocationEn": "all things considered, it succeeded",
+      "collocationAz": "yekunda uğurlu oldu",
+      "exampleEn": "Indeed, all things considered, the new subway line proved worthwhile.",
+      "exampleAz": "Həqiqətən, hər şeyi nəzərə alsaq, yeni metro xətti özünü doğrultdu.",
+      "clozeBlankEn": "all things considered",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_in_retrospect",
+      "en": "in retrospect",
+      "az": "geriyə baxdıqda",
+      "ipa": "/ɪn ˈretrəspekt/",
+      "phoneticHintAz": "«in RET-rı-spekt» — keçmiş qərarı indiki biliklə dəyərləndirmək",
+      "partOfSpeech": "phrase",
+      "icon": "clock",
+      "collocationEn": "in retrospect, it was wise",
+      "collocationAz": "sonradan baxanda doğru idi",
+      "exampleEn": "Quietly, in retrospect, investing in solar panels early was wise.",
+      "exampleAz": "Geriyə baxdıqda, günəş panellərinə erkən sərmayə qoymaq ağıllı addım idi.",
+      "clozeBlankEn": "in retrospect",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_first_and_foremost",
+      "en": "first and foremost",
+      "az": "hər şeydən əvvəl",
+      "ipa": "/fɜːst ənd ˈfɔːməʊst/",
+      "phoneticHintAz": "«först ınd FOR-moust» — ən birinci və vacib arqumenti açmaq",
+      "partOfSpeech": "phrase",
+      "icon": "target",
+      "collocationEn": "first and foremost, safety",
+      "collocationAz": "ən önəmlisi təhlükəsizlikdir",
+      "exampleEn": "Above all, first and foremost, schools must guarantee safe buildings.",
+      "exampleAz": "Hər şeydən əvvəl, məktəblər təhlükəsiz binaları təmin etməlidirlər.",
+      "clozeBlankEn": "first and foremost",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_ultimately",
+      "en": "ultimately",
+      "az": "son nəticədə",
+      "ipa": "/ˈʌltɪmətli/",
+      "phoneticHintAz": "«AL-ti-mıt-li» — uzun prosesin yekun nöqtəsini göstərir",
+      "partOfSpeech": "adverb",
+      "icon": "target",
+      "collocationEn": "ultimately decide",
+      "collocationAz": "yekunda qərar vermək",
+      "exampleEn": "Consistent daily habits ultimately matter more than brief bursts of effort.",
+      "exampleAz": "Davamlı gündəlik vərdişlər son nəticədə qısa səy dalğalarından daha vacibdir.",
+      "clozeBlankEn": "ultimately",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_lnk_conceivably",
+      "en": "conceivably",
+      "az": "nəzəri cəhətdən mümkün olaraq",
+      "ipa": "/kənˈsiːvəbli/",
+      "phoneticHintAz": "«kın-Sİİ-vı-bli» — ehtiyatlı akademik proqnoz üçün",
+      "partOfSpeech": "adverb",
+      "icon": "lightbulb",
+      "collocationEn": "could conceivably double",
+      "collocationAz": "mümkündür ki, ikiqat artsın",
+      "exampleEn": "Faster batteries could conceivably replace short-haul jet fuel within decades.",
+      "exampleAz": "Daha sürətli batareyalar onilliklər ərzində qısa məsafəli təyyarə yanacağını əvəz edə bilər.",
+      "clozeBlankEn": "conceivably",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "science"
+      ]
+    }
+  ]
+}

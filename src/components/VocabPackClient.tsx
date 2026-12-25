@@ -8,6 +8,7 @@ import {
   Play,
   RefreshCw,
   Search,
+  Shuffle,
   Sparkles,
   Turtle,
   Volume2,
@@ -42,6 +43,35 @@ const REGISTER_LABELS: Record<PackRegister, string> = {
   informal: "Danışıq",
   formal: "Rəsmi",
   academic: "Akademik",
+};
+
+const IELTS_TOPIC_LABELS_AZ: Record<string, string> = {
+  agriculture: "Kənd təsərrüfatı",
+  animals: "Canlı aləm",
+  business: "Biznes",
+  cities: "Şəhərlər",
+  crime: "Cinayətkarlıq",
+  culture: "Mədəniyyət",
+  economy: "İqtisadiyyat",
+  education: "Təhsil",
+  energy: "Enerji",
+  environment: "Ətraf mühit",
+  family: "Ailə",
+  geography: "Coğrafiya",
+  government: "Dövlət",
+  health: "Səhiyyə",
+  housing: "Mənzil",
+  law: "Hüquq",
+  media: "Media",
+  nature: "Təbiət",
+  people: "İnsanlar",
+  policy: "Siyasət",
+  science: "Elm",
+  society: "Cəmiyyət",
+  technology: "Texnologiya",
+  travel: "Səyahət",
+  weather: "Hava",
+  work: "İş",
 };
 
 function getThemeColors(theme: VocabPack["theme"]) {
@@ -381,6 +411,17 @@ export function VocabPackClient({ pack }: VocabPackClientProps) {
                   <span>Zəif sözlər ({counts.weak})</span>
                 </button>
               )}
+
+              <button
+                type="button"
+                id="pack-start-mixed-btn"
+                className="chip-pill"
+                style={{ flex: 1, justifyContent: "center", minHeight: 38 }}
+                onClick={() => startSession("mixed")}
+              >
+                <Shuffle size={14} />
+                <span>Qarışıq məşq</span>
+              </button>
             </div>
           </div>
         </section>
@@ -615,6 +656,34 @@ export function VocabPackClient({ pack }: VocabPackClientProps) {
                       >
                         «{word.exampleEn}» — {word.exampleAz}
                       </div>
+
+                      {word.ieltsTopics && word.ieltsTopics.length > 0 && (
+                        <div
+                          style={{
+                            display: "flex",
+                            flexWrap: "wrap",
+                            gap: 5,
+                            marginTop: 6,
+                          }}
+                        >
+                          {word.ieltsTopics.map((topic) => (
+                            <span
+                              key={topic}
+                              style={{
+                                fontSize: "0.66rem",
+                                fontWeight: 800,
+                                padding: "2px 7px",
+                                borderRadius: 999,
+                                backgroundColor: "var(--brand-50)",
+                                color: "var(--brand-600)",
+                                border: "1px solid var(--brand-100)",
+                              }}
+                            >
+                              IELTS · {IELTS_TOPIC_LABELS_AZ[topic] ?? topic}
+                            </span>
+                          ))}
+                        </div>
+                      )}
 
                       <div style={{ display: "flex", gap: 8, marginTop: 8 }}>
                         <button

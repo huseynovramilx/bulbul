@@ -1,0 +1,949 @@
+{
+  "id": "b2-business-leadership",
+  "cefrLevel": "B2",
+  "titleAz": "Strategiya, İdarəetmə və Sahibkarlıq",
+  "titleEn": "Strategy, Leadership & Business Operations",
+  "descriptionAz": "Korporativ idarəetmə, təchizat zənciri, startap maliyyəsi və liderlik üzrə 50 B2 sözü.",
+  "theme": "indigo",
+  "icon": "trophy",
+  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Peşəkar",
+  "words": [
+    {
+      "id": "vlex_biz_stakeholder",
+      "en": "stakeholder",
+      "az": "maraqlı tərəf",
+      "ipa": "/ˈsteɪkhəʊldə/",
+      "phoneticHintAz": "«STEYK-houl-dır» — layihədən təsirlənən bütün tərəflər",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "consult every stakeholder",
+      "collocationAz": "tərəflərlə məsləhətləşmək",
+      "exampleEn": "Managers consulted every key stakeholder before redesigning the schedule.",
+      "exampleAz": "Menecerlər qrafiki yenidən qurmazdan əvvəl bütün maraqlı tərəflərlə məsləhətləşdilər.",
+      "clozeBlankEn": "stakeholder",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_shareholder",
+      "en": "shareholder",
+      "az": "səhmdar",
+      "ipa": "/ˈʃeəhəʊldə/",
+      "phoneticHintAz": "«ŞEYR-houl-dır» — şirkətdə səhm sahibi olan şəxs",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "shareholder value",
+      "collocationAz": "səhm dəyəri",
+      "exampleEn": "Each annual report outlines clear earnings for every shareholder.",
+      "exampleAz": "Hər illik hesabat səhmdarlar üçün aydın qazanc göstəricilərini təqdim edir.",
+      "clozeBlankEn": "shareholder",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_scalability",
+      "en": "scalability",
+      "az": "miqyaslana bilmə",
+      "ipa": "/ˌskeɪləˈbɪləti/",
+      "phoneticHintAz": "«skey-lı-BİL-ı-ti» — biznesin böyüdükcə dayanıqlı qalması",
+      "partOfSpeech": "noun",
+      "icon": "maximize",
+      "collocationEn": "cloud scalability",
+      "collocationAz": "böyümə elastikliyi",
+      "exampleEn": "Investors examine software scalability before funding rapid expansion.",
+      "exampleAz": "İnvestorlar sürətli genişlənməni maliyyələşdirməzdən əvvəl proqramın miqyaslana bilməsini yoxlayırlar.",
+      "clozeBlankEn": "scalability",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_biz_acquisition",
+      "en": "acquisition",
+      "az": "satınalma (şirkət)",
+      "ipa": "/ˌækwɪˈzɪʃən/",
+      "phoneticHintAz": "«ək-wi-ZİŞ-ın» — bir şirkətin digərini alması",
+      "partOfSpeech": "noun",
+      "icon": "briefcase",
+      "collocationEn": "a strategic acquisition",
+      "collocationAz": "strateji birləşmə",
+      "exampleEn": "The telecom acquisition expanded fiber internet into smaller regions.",
+      "exampleAz": "Telekom satınalması fiber interneti kiçik bölgələrə qədər genişləndirdi.",
+      "clozeBlankEn": "acquisition",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_merger",
+      "en": "merger",
+      "az": "birləşmə (şirkətlərin)",
+      "ipa": "/ˈmɜːdʒə/",
+      "phoneticHintAz": "«MÖR-cır» — iki firmanın bir şirkətdə birləşməsi",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "approve a merger",
+      "collocationAz": "birləşməni təsdiqləmək",
+      "exampleEn": "Regulators reviewed the airline merger to protect fair ticket prices.",
+      "exampleAz": "Nəzarət orqanları ədalətli bilet qiymətlərini qorumaq üçün aviaşirkət birləşməsini yoxladılar.",
+      "clozeBlankEn": "merger",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_monopoly",
+      "en": "monopoly",
+      "az": "inhisar",
+      "ipa": "/məˈnɒpəli/",
+      "phoneticHintAz": "«mı-NOP-ı-li» — bazarda tək satıcının hakimiyyəti",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "break a monopoly",
+      "collocationAz": "tək hakimiyyəti qırmaq",
+      "exampleEn": "Competition laws prevent any single telecom firm from forming a monopoly.",
+      "exampleAz": "Rəqabət qanunları heç bir rabitə şirkətinin inhisar yaratmasına imkan vermir.",
+      "clozeBlankEn": "monopoly",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_outsourcing",
+      "en": "outsourcing",
+      "az": "autsorinq (kənar icra)",
+      "ipa": "/ˈaʊtsɔːsɪŋ/",
+      "phoneticHintAz": "«AUT-sor-sin» — bəzi xidmətlərin kənar şirkətə verilməsi",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "IT outsourcing",
+      "collocationAz": "kənar İT xidməti",
+      "exampleEn": "Careful outsourcing of payroll lets small founders focus on product quality.",
+      "exampleAz": "Əməkhaqqı hesabının diqqətli autsorinqi kiçik təsisçilərə məhsul keyfiyyətinə fokuslanmağa imkan verir.",
+      "clozeBlankEn": "outsourcing",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_biz_supply_chain",
+      "en": "supply chain",
+      "az": "təchizat zənciri",
+      "ipa": "/səˈplaɪ tʃeɪn/",
+      "phoneticHintAz": "«sı-PLAY çeyn» — xammaldan müştəriyə qədər bütün mərhələlər",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "a resilient supply chain",
+      "collocationAz": "dayanıqlı daşıma şəbəkəsi",
+      "exampleEn": "Local suppliers helped the bakery build a shorter supply chain.",
+      "exampleAz": "Yerli təchizatçılar çörəkxanaya daha qısa təchizat zənciri qurmağa kömək etdilər.",
+      "clozeBlankEn": "supply chain",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_logistics",
+      "en": "logistics",
+      "az": "logistika",
+      "ipa": "/ləˈdʒɪstɪks/",
+      "phoneticHintAz": "«lı-CİS-tiks» — yüklərin daşınma və anbar təşkili",
+      "partOfSpeech": "noun",
+      "icon": "car",
+      "collocationEn": "regional logistics",
+      "collocationAz": "nəqliyyat-anbar sistemi",
+      "exampleEn": "Efficient cold-chain logistics keeps fresh fruit crisp during export.",
+      "exampleAz": "Səmərəli soyuq logistika ixrac zamanı təzə meyvələri diri saxlayır.",
+      "clozeBlankEn": "logistics",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_inventory",
+      "en": "inventory",
+      "az": "anbar ehtiyatı",
+      "ipa": "/ˈɪnvəntri/",
+      "phoneticHintAz": "«İN-vın-tri» — satış üçün saxlanılan malların siyahısı",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "track inventory",
+      "collocationAz": "mal qalığını izləmək",
+      "exampleEn": "Barcode scanners update store inventory automatically after every sale.",
+      "exampleAz": "Ştrix-kod skanerləri hər satışdan sonra mağaza anbar ehtiyatını avtomatik yeniləyir.",
+      "clozeBlankEn": "inventory",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_procurement",
+      "en": "procurement",
+      "az": "satınalma prosesi",
+      "ipa": "/prəˈkjʊəmənt/",
+      "phoneticHintAz": "«prı-KYUR-mınt» — şirkət üçün avadanlıq və xidmət tədarükü",
+      "partOfSpeech": "noun",
+      "icon": "shopping",
+      "collocationEn": "transparent procurement",
+      "collocationAz": "şəffaf tədarük",
+      "exampleEn": "Digital tenders made hospital equipment procurement faster and fairer.",
+      "exampleAz": "Rəqəmsal tenderlər xəstəxana avadanlığı satınalmasını daha sürətli və ədalətli etdi.",
+      "clozeBlankEn": "procurement",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_biz_distribution",
+      "en": "distribution",
+      "az": "paylama (distribusiya)",
+      "ipa": "/ˌdɪstrɪˈbjuːʃən/",
+      "phoneticHintAz": "«dis-tri-BYUU-şın» — məhsulun satış nöqtələrinə çatdırılması",
+      "partOfSpeech": "noun",
+      "icon": "map",
+      "collocationEn": "a distribution center",
+      "collocationAz": "paylama mərkəzi",
+      "exampleEn": "A central warehouse simplified book distribution to all regional shops.",
+      "exampleAz": "Mərkəzi anbar kitabların bütün bölgə dükanlarına paylanmasını sadələşdirdi.",
+      "clozeBlankEn": "distribution",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_retail",
+      "en": "retail",
+      "az": "pərakəndə satış",
+      "ipa": "/ˈriːteɪl/",
+      "phoneticHintAz": "«Rİİ-teyl» — məhsulların birbaşa istehlakçıya satışı",
+      "partOfSpeech": "noun",
+      "icon": "store",
+      "collocationEn": "online retail",
+      "collocationAz": "onlayn mağaza satışı",
+      "exampleEn": "Mobile payments accelerated growth across neighborhood retail stores.",
+      "exampleAz": "Mobil ödənişlər məhəllə pərakəndə mağazalarında artımı sürətləndirdi.",
+      "clozeBlankEn": "retail",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_wholesale",
+      "en": "wholesale",
+      "az": "topdansatış",
+      "ipa": "/ˈhəʊlseɪl/",
+      "phoneticHintAz": "«HOUL-seyl» — malların böyük partiyalarla bizneslərə satışı",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "wholesale prices",
+      "collocationAz": "böyük partiya qiyməti",
+      "exampleEn": "Cafes save thirty percent by ordering roasted beans at wholesale.",
+      "exampleAz": "Kafelər qovrulmuş qəhvəni topdansatışla sifariş etməklə otuz faiz qənaət edirlər.",
+      "clozeBlankEn": "wholesale",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_franchise",
+      "en": "franchise",
+      "az": "franşiza",
+      "ipa": "/ˈfræntʃaɪz/",
+      "phoneticHintAz": "«FRƏN-çayz» — tanınmış brend adı ilə işləmə lisenziyası",
+      "partOfSpeech": "noun",
+      "icon": "store",
+      "collocationEn": "open a franchise",
+      "collocationAz": "brend filialı açmaq",
+      "exampleEn": "Each coffee franchise follows identical brewing standards worldwide.",
+      "exampleAz": "Hər qəhvə franşizası dünya üzrə eyni dəmləmə standartlarına əməl edir.",
+      "clozeBlankEn": "franchise",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_branding",
+      "en": "branding",
+      "az": "brendinq",
+      "ipa": "/ˈbrændɪŋ/",
+      "phoneticHintAz": "«BRƏN-din» — şirkətin tanınan obrazının qurulması",
+      "partOfSpeech": "noun",
+      "icon": "star",
+      "collocationEn": "consistent branding",
+      "collocationAz": "ardıcıl marka obrazı",
+      "exampleEn": "Warm visual branding helps learners recognize Bülbül immediately.",
+      "exampleAz": "İsti vizual brendinq öyrəncilərin Bülbülü dərhal tanımasına kömək edir.",
+      "clozeBlankEn": "branding",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_biz_market_share",
+      "en": "market share",
+      "az": "bazar payı",
+      "ipa": "/ˈmɑːkɪt ʃeə/",
+      "phoneticHintAz": "«MAA-kit şeyr» — şirkətin ümumi sahə satışındakı faizi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "grow market share",
+      "collocationAz": "satış payını artırmaq",
+      "exampleEn": "Better customer support helped the young airline gain market share.",
+      "exampleAz": "Daha yaxşı müştəri dəstəyi gənc aviaşirkətə bazar payı qazanmağa kömək etdi.",
+      "clozeBlankEn": "market share",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_niche",
+      "en": "niche",
+      "az": "dar ixtisaslaşmış bazar (nişa)",
+      "ipa": "/niːʃ/",
+      "phoneticHintAz": "«NİİŞ» — xüsusi ehtiyaca yönəlmiş kiçik bazar seqmenti",
+      "partOfSpeech": "noun",
+      "icon": "target",
+      "collocationEn": "find a niche",
+      "collocationAz": "özəl seqment tapmaq",
+      "exampleEn": "The studio carved out a profitable niche in eco-friendly packaging.",
+      "exampleAz": "Studiya ekoloji qablaşdırma sahəsində gəlirli nişa formalaşdırdı.",
+      "clozeBlankEn": "niche",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_competitor",
+      "en": "competitor",
+      "az": "rəqib (şirkət)",
+      "ipa": "/kəmˈpetɪtə/",
+      "phoneticHintAz": "«kım-PET-i-tır» — eyni bazarda yarışan başqa firma",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "a strong competitor",
+      "collocationAz": "güclü qarşı tərəf",
+      "exampleEn": "Studying each competitor reveals gaps where your product can shine.",
+      "exampleAz": "Hər rəqibi öyrənmək məhsulunun parlayacağı boşluqları üzə çıxarır.",
+      "clozeBlankEn": "competitor",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_benchmark",
+      "en": "benchmark",
+      "az": "etalon meyar (ölçü standartı)",
+      "ipa": "/ˈbentʃmɑːk/",
+      "phoneticHintAz": "«BENÇ-maak» — performansı müqayisə etmək üçün nümunə səviyyə",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "set a benchmark",
+      "collocationAz": "yüksək standart qoymaq",
+      "exampleEn": "Punctual trains in Japan serve as an international rail benchmark.",
+      "exampleAz": "Yaponiyadakı dəqiq qatarlar beynəlxalq dəmir yolu etalonu sayılır.",
+      "clozeBlankEn": "benchmark",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_biz_metric",
+      "en": "metric",
+      "az": "ölçü göstəricisi (metrika)",
+      "ipa": "/ˈmetrɪk/",
+      "phoneticHintAz": "«MET-rik» — nəticəni izləmək üçün konkret rəqəm meyarı",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "a key metric",
+      "collocationAz": "əsas göstərici",
+      "exampleEn": "Daily retention is our most informative product metric.",
+      "exampleAz": "Gündəlik qayıdış nisbəti ən məlumatverici məhsul göstəricimizdir.",
+      "clozeBlankEn": "metric",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_biz_cash_flow",
+      "en": "cash flow",
+      "az": "pul axını",
+      "ipa": "/kæʃ fləʊ/",
+      "phoneticHintAz": "«KƏŞ flou» — şirkətə daxil olan və çıxan nağd dövriyyə",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "steady cash flow",
+      "collocationAz": "sabit nağd dövriyyə",
+      "exampleEn": "Prompt client invoices protect a small studio's monthly cash flow.",
+      "exampleAz": "Vaxtında ödənilən hesablar kiçik studiyanın aylıq pul axınını qoruyur.",
+      "clozeBlankEn": "cash flow",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_overhead",
+      "en": "overhead",
+      "az": "sabit əməliyyat xərci",
+      "ipa": "/ˌəʊvəˈhed/",
+      "phoneticHintAz": "«ou-vır-HED» — kirayə, işıq və inzibati sabit xərclər",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "lower overhead",
+      "collocationAz": "sabit xərcləri azaltmaq",
+      "exampleEn": "Sharing a coworking hub keeps monthly overhead low for startups.",
+      "exampleAz": "Ortaq iş məkanı startaplar üçün aylıq əməliyyat xərcini aşağı saxlayır.",
+      "clozeBlankEn": "overhead",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_break_even",
+      "en": "break-even",
+      "az": "zərərsizlik nöqtəsi",
+      "ipa": "/ˌbreɪkˈiːvn/",
+      "phoneticHintAz": "«breyk-İİ-vın» — gəlirin tam olaraq xərclərə bərabərləşməsi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "reach break-even",
+      "collocationAz": "xərci çıxarmaq",
+      "exampleEn": "The neighborhood cafe reached break-even within fourteen months.",
+      "exampleAz": "Məhəllə kafesi on dörd ay ərzində zərərsizlik nöqtəsinə çatdı.",
+      "clozeBlankEn": "break-even",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_margin",
+      "en": "margin",
+      "az": "marja (mənfəət fərqi)",
+      "ipa": "/ˈmɑːdʒɪn/",
+      "phoneticHintAz": "«MAA-cin» — satış qiyməti ilə maya dəyəri arasındakı pay",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "a healthy margin",
+      "collocationAz": "yaxşı gəlir payı",
+      "exampleEn": "Direct online sales gave craft makers a fairer profit margin.",
+      "exampleAz": "Birbaşa onlayn satış sənətkarlara daha ədalətli mənfəət marjası verdi.",
+      "clozeBlankEn": "margin",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_valuation",
+      "en": "valuation",
+      "az": "şirkət dəyərləndirməsi",
+      "ipa": "/ˌvæljuˈeɪʃən/",
+      "phoneticHintAz": "«vəl-yu-EY-şın» — biznesin bazar qiymətinin hesablanması",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "a fair valuation",
+      "collocationAz": "obyektiv qiymət",
+      "exampleEn": "Steady annual revenue lifted the software firm's valuation.",
+      "exampleAz": "Sabit illik gəlir proqram şirkətinin bazar dəyərləndirməsini yüksəltdi.",
+      "clozeBlankEn": "valuation",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_venture_capital",
+      "en": "venture capital",
+      "az": "vençur kapitalı",
+      "ipa": "/ˈventʃə ˈkæpɪtl/",
+      "phoneticHintAz": "«VEN-çır KƏP-i-tıl» — sürətli böyüyən startaplara riskli yatırım",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "raise venture capital",
+      "collocationAz": "startap yatırımı cəlb etmək",
+      "exampleEn": "Clean-tech startups attracted record venture capital this quarter.",
+      "exampleAz": "Yaşıl texnologiya startapları bu rüb rekord vençur kapitalı cəlb etdilər.",
+      "clozeBlankEn": "venture capital",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_crowdfunding",
+      "en": "crowdfunding",
+      "az": "kütləvi maliyyələşdirmə",
+      "ipa": "/ˈkraʊdfʌndɪŋ/",
+      "phoneticHintAz": "«KRAUD-fan-din» — layihə üçün çox sayda insandan kiçik dəstək toplama",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "launch crowdfunding",
+      "collocationAz": "ictimai dəstək toplamaq",
+      "exampleEn": "An indie board game raised its printing budget via crowdfunding.",
+      "exampleAz": "Müstəqil stolüstü oyun çap büdcəsini kütləvi maliyyələşdirmə ilə topladı.",
+      "clozeBlankEn": "crowdfunding",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_biz_pitch",
+      "en": "pitch",
+      "az": "qısa layihə təqdimatı",
+      "ipa": "/pɪtʃ/",
+      "phoneticHintAz": "«PİÇ» — investor və ya müştərini inandırmaq üçün yığcam çıxış",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "deliver a pitch",
+      "collocationAz": "təsirli çıxış etmək",
+      "exampleEn": "Practice your three-minute startup pitch until every slide flows.",
+      "exampleAz": "Hər slayd axıcı olana qədər üçdəqiqəlik startap təqdimatını məşq et.",
+      "clozeBlankEn": "pitch",
+      "register": "neutral",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_onboarding",
+      "en": "onboarding",
+      "az": "işə uyğunlaşdırma",
+      "ipa": "/ˈɒnbɔːdɪŋ/",
+      "phoneticHintAz": "«ON-bor-din» — yeni işçinin komandaya və qaydalara alışması",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "smooth onboarding",
+      "collocationAz": "rahat adaptasiya",
+      "exampleEn": "Structured onboarding helps new hires feel productive in week one.",
+      "exampleAz": "Sistemli işə uyğunlaşdırma yeni əməkdaşlara elə ilk həftədən səmərəli olmağa kömək edir.",
+      "clozeBlankEn": "onboarding",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_biz_retention",
+      "en": "retention",
+      "az": "saxlama nisbəti (müştəri/işçi)",
+      "ipa": "/rɪˈtenʃən/",
+      "phoneticHintAz": "«ri-TEN-şın» — əməkdaş və ya istifadəçilərin qalma göstəricisi",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "staff retention",
+      "collocationAz": "heyətin qalıcılığı",
+      "exampleEn": "Clear growth paths dramatically improve employee retention.",
+      "exampleAz": "Aydın inkişaf yolları əməkdaşların işdə qalma nisbətini kəskin artırır.",
+      "clozeBlankEn": "retention",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_biz_turnover",
+      "en": "turnover",
+      "az": "kadr axını (və ya dövriyyə)",
+      "ipa": "/ˈtɜːnəʊvə/",
+      "phoneticHintAz": "«TÖRN-ou-vır» — işçilərin dəyişmə sürəti və ya ümumi satış dövriyyəsi",
+      "partOfSpeech": "noun",
+      "icon": "repeat",
+      "collocationEn": "high staff turnover",
+      "collocationAz": "tez-tez işçi dəyişməsi",
+      "exampleEn": "Supportive leadership helps clinics reduce costly nurse turnover.",
+      "exampleAz": "Dəstəkləyici rəhbərlik klinikalara baha başa gələn tibb bacısı axınını azaltmağa kömək edir.",
+      "clozeBlankEn": "turnover",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_biz_downsizing",
+      "en": "downsizing",
+      "az": "ştat ixtisarı (kiçilmə)",
+      "ipa": "/ˈdaʊnsaɪzɪŋ/",
+      "phoneticHintAz": "«DAUN-say-zin» — xərci azaltmaq üçün işçi sayını azaltma",
+      "partOfSpeech": "noun",
+      "icon": "minimize",
+      "collocationEn": "avoid downsizing",
+      "collocationAz": "ixtisardan yayınmaq",
+      "exampleEn": "Retraining workers for digital roles helped avoid downsizing.",
+      "exampleAz": "İşçilərin rəqəmsal rollar üçün yenidən hazırlanması ştat ixtisarından yayınmağa kömək etdi.",
+      "clozeBlankEn": "downsizing",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_biz_restructuring",
+      "en": "restructuring",
+      "az": "yenidən strukturlaşdırma",
+      "ipa": "/ˌriːˈstrʌktʃərɪŋ/",
+      "phoneticHintAz": "«rii-STRAK-çı-rin» — şirkətin bölmə və iş modelini yeniləmə",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "corporate restructuring",
+      "collocationAz": "təşkilati yenilənmə",
+      "exampleEn": "Thoughtful restructuring unified two overlapping regional teams.",
+      "exampleAz": "Düşünülmüş yenidən strukturlaşdırma iki təkrarlanan regional komandanı birləşdirdi.",
+      "clozeBlankEn": "restructuring",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_synergy",
+      "en": "synergy",
+      "az": "sinerji (birgə güclənmə)",
+      "ipa": "/ˈsɪnədʒi/",
+      "phoneticHintAz": "«SİN-ır-ci» — birlikdə çalışmanın ayrı-ayrılıqdan böyük effekt verməsi",
+      "partOfSpeech": "noun",
+      "icon": "sparkles",
+      "collocationEn": "create synergy",
+      "collocationAz": "ortaq güc yaratmaq",
+      "exampleEn": "Pairing designers with engineers created instant creative synergy.",
+      "exampleAz": "Dizaynerləri mühəndislərlə birləşdirmək dərhal yaradıcı sinerji yaratdı.",
+      "clozeBlankEn": "synergy",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_alignment",
+      "en": "alignment",
+      "az": "hədəf uyğunluğu",
+      "ipa": "/əˈlaɪnmənt/",
+      "phoneticHintAz": "«ı-LAYN-mınt» — «g» yazılır, lakin oxunmur",
+      "partOfSpeech": "noun",
+      "icon": "target",
+      "collocationEn": "strategic alignment",
+      "collocationAz": "vahid istiqamət",
+      "exampleEn": "Weekly goal reviews keep product and marketing in close alignment.",
+      "exampleAz": "Həftəlik hədəf icmalları məhsul və marketinqi sıx uyğunluqda saxlayır.",
+      "clozeBlankEn": "alignment",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_biz_accountable",
+      "en": "accountable",
+      "az": "cavabdeh (hesabatlı)",
+      "ipa": "/əˈkaʊntəbl/",
+      "phoneticHintAz": "«ı-KAUN-tı-bıl» — qərar və nəticələrə görə məsul olan",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "hold accountable",
+      "collocationAz": "cavabdeh tutmaq",
+      "exampleEn": "Clear roles make every team leader accountable for quality.",
+      "exampleAz": "Aydın rollar hər komanda rəhbərini keyfiyyətə görə cavabdeh edir.",
+      "clozeBlankEn": "accountable",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_biz_autonomy",
+      "en": "autonomy",
+      "az": "müstəqillik (qərar azadlığı)",
+      "ipa": "/ɔːˈtɒnəmi/",
+      "phoneticHintAz": "«o-TON-ı-mi» — öz işini sərbəst idarə etmə imkanı",
+      "partOfSpeech": "noun",
+      "icon": "compass",
+      "collocationEn": "workplace autonomy",
+      "collocationAz": "qərar sərbəstliyi",
+      "exampleEn": "Giving skilled teachers classroom autonomy boosts student curiosity.",
+      "exampleAz": "Təcrübəli müəllimlərə sinif müstəqilliyi vermək şagird marağını artırır.",
+      "clozeBlankEn": "autonomy",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_biz_empowerment",
+      "en": "empowerment",
+      "az": "səlahiyyətləndirmə",
+      "ipa": "/ɪmˈpaʊəmənt/",
+      "phoneticHintAz": "«im-PAU-ır-mınt» — insanlara təşəbbüs və qərar gücü vermə",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "employee empowerment",
+      "collocationAz": "komandaya güvən vermə",
+      "exampleEn": "Frontline empowerment lets support agents solve issues on the first call.",
+      "exampleAz": "Səlahiyyətləndirmə dəstək əməkdaşlarına məsələləri elə ilk zəngdə həll etməyə imkan verir.",
+      "clozeBlankEn": "empowerment",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_biz_visionary",
+      "en": "visionary",
+      "az": "uzaqgörən",
+      "ipa": "/ˈvɪʒənri/",
+      "phoneticHintAz": "«VİJ-ın-ri» — gələcək trendləri öncədən görən lider",
+      "partOfSpeech": "adjective",
+      "icon": "lightbulb",
+      "collocationEn": "a visionary founder",
+      "collocationAz": "gələcəyi görən rəhbər",
+      "exampleEn": "A visionary architect designed the library to run purely on daylight.",
+      "exampleAz": "Uzaqgörən memar kitabxananı tamamilə gün işığı ilə işləyəcək şəkildə layihələndirdi.",
+      "clozeBlankEn": "visionary",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_decisive",
+      "en": "decisive",
+      "az": "qətiyyətli",
+      "ipa": "/dɪˈsaɪsɪv/",
+      "phoneticHintAz": "«di-SAY-siv» — vacib anda tərəddüdsüz qərar verən",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "decisive action",
+      "collocationAz": "cəld və dəqiq addım",
+      "exampleEn": "Calm and decisive leadership comforted passengers during the unexpected delay.",
+      "exampleAz": "Sakit və qətiyyətli liderlik gözlənilməz gecikmə zamanı sərnişinləri rahatlatdı.",
+      "clozeBlankEn": "decisive",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_pragmatic",
+      "en": "pragmatic",
+      "az": "praqmatik (praktik düşüncəli)",
+      "ipa": "/præɡˈmætɪk/",
+      "phoneticHintAz": "«prəq-MƏT-ik» — nəzəriyyədən çox real nəticəyə üstünlük verən",
+      "partOfSpeech": "adjective",
+      "icon": "wrench",
+      "collocationEn": "a pragmatic approach",
+      "collocationAz": "realist yanaşma",
+      "exampleEn": "We adopted a pragmatic step-by-step roadmap for expanding content.",
+      "exampleAz": "Məzmunu genişləndirmək üçün praqmatik mərhələli yol xəritəsi seçdik.",
+      "clozeBlankEn": "pragmatic",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_biz_agile",
+      "en": "agile",
+      "az": "çevik (uyğunlaşan)",
+      "ipa": "/ˈædʒaɪl/",
+      "phoneticHintAz": "«ƏC-ayl» — dəyişən şərtlərə sürətlə reaksiya verən",
+      "partOfSpeech": "adjective",
+      "icon": "zap",
+      "collocationEn": "an agile team",
+      "collocationAz": "sürətli uyğunlaşan komanda",
+      "exampleEn": "An agile software team releases small tested improvements every week.",
+      "exampleAz": "Çevik proqram komandası hər həftə sınaqdan keçmiş kiçik yeniliklər buraxır.",
+      "clozeBlankEn": "agile",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_biz_crisis_management",
+      "en": "crisis management",
+      "az": "böhran idarəetməsi",
+      "ipa": "/ˈkraɪsɪs ˈmænɪdʒmənt/",
+      "phoneticHintAz": "«KRAY-sis MƏN-ic-mınt» — fövqəladə vəziyyətdə koordinasiyalı cavab",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "effective crisis management",
+      "collocationAz": "çətin anda doğru idarəçilik",
+      "exampleEn": "Calm communication lies at the heart of effective crisis management.",
+      "exampleAz": "Sakit ünsiyyət səmərəli böhran idarəetməsinin mərkəzində dayanır.",
+      "clozeBlankEn": "crisis management",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_biz_corporate_culture",
+      "en": "corporate culture",
+      "az": "korporativ mədəniyyət",
+      "ipa": "/ˈkɔːpərət ˈkʌltʃə/",
+      "phoneticHintAz": "«KOR-pı-rıt KAL-çır» — şirkətdaxili dəyərlər və davranış mühiti",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "a healthy corporate culture",
+      "collocationAz": "sağlam iş mühiti",
+      "exampleEn": "Respectful feedback builds a welcoming corporate culture.",
+      "exampleAz": "Hörmətli rəy mübadiləsi səmimi korporativ mədəniyyət formalaşdırır.",
+      "clozeBlankEn": "corporate culture",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_biz_succession",
+      "en": "succession",
+      "az": "varislik (rəhbərlik ötürülməsi)",
+      "ipa": "/səkˈseʃən/",
+      "phoneticHintAz": "«sık-SEŞ-ın» — yeni rəhbər nəslin planlı hazırlanması",
+      "partOfSpeech": "noun",
+      "icon": "arrow",
+      "collocationEn": "succession planning",
+      "collocationAz": "rəhbər hazırlıq planı",
+      "exampleEn": "Thoughtful succession planning keeps family businesses strong across generations.",
+      "exampleAz": "Düşünülmüş varislik planlaması ailə bizneslərini nəsillər boyu güclü saxlayır.",
+      "clozeBlankEn": "succession",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_return_on_investment",
+      "en": "return on investment",
+      "az": "investisiya gəlirliliyi (ROI)",
+      "acceptedEn": [
+        "roi"
+      ],
+      "ipa": "/rɪˈtɜːn ɒn ɪnˈvestmənt/",
+      "phoneticHintAz": "«ri-TÖRN on in-VEST-mınt» — qoyulan sərmayədən əldə edilən fayda",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "high return on investment",
+      "collocationAz": "yüksək sərmayə faydası",
+      "exampleEn": "Solar water heaters deliver a fast return on investment for hotels.",
+      "exampleAz": "Günəş su qızdırıcıları otellər üçün sürətli investisiya gəlirliliyi gətirir.",
+      "clozeBlankEn": "return on investment",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_biz_competitive_edge",
+      "en": "competitive edge",
+      "az": "rəqabət üstünlüyü",
+      "ipa": "/kəmˈpetətɪv edʒ/",
+      "phoneticHintAz": "«kım-PET-ı-tiv ec» — şirkəti rəqiblərdən fərqləndirən güc",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "gain a competitive edge",
+      "collocationAz": "üstünlük qazanmaq",
+      "exampleEn": "Bilingual audio quality gives our learning app a clear competitive edge.",
+      "exampleAz": "İkidilli səs keyfiyyəti öyrənmə tətbiqimizə aydın rəqabət üstünlüyü verir.",
+      "clozeBlankEn": "competitive edge",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_positioning",
+      "en": "positioning",
+      "az": "bazarda mövqeləndirmə",
+      "ipa": "/pəˈzɪʃənɪŋ/",
+      "phoneticHintAz": "«pı-ZİŞ-ı-nin» — brendin alıcı zehnindəki yerini müəyyənləşdirmə",
+      "partOfSpeech": "noun",
+      "icon": "compass",
+      "collocationEn": "brand positioning",
+      "collocationAz": "marka mövqeyi",
+      "exampleEn": "Clear market positioning explains why learners pick your platform.",
+      "exampleAz": "Aydın bazar mövqeləndirməsi öyrəncilərin niyə sizin platformanı seçdiyini izah edir.",
+      "clozeBlankEn": "positioning",
+      "register": "academic",
+      "ieltsTopics": [
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_biz_attrition",
+      "en": "attrition",
+      "az": "təbii heyət azalması",
+      "ipa": "/əˈtrɪʃən/",
+      "phoneticHintAz": "«ı-TRİŞ-ın» — işçilərin tədricən ayrılıb əvəz olunmaması",
+      "partOfSpeech": "noun",
+      "icon": "minimize",
+      "collocationEn": "reduce attrition",
+      "collocationAz": "itkini azaltmaq",
+      "exampleEn": "Flexible hybrid hours lowered annual engineering attrition by half.",
+      "exampleAz": "Çevik hibrid saatlar illik mühəndis heyəti azalmasını yarıya endirdi.",
+      "clozeBlankEn": "attrition",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "work"
+      ]
+    }
+  ]
+}

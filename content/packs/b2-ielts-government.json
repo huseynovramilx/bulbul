@@ -1,0 +1,951 @@
+{
+  "id": "b2-ielts-government",
+  "cefrLevel": "B2",
+  "titleAz": "Dövlət, Hüquq və İctimai Siyasət",
+  "titleEn": "Government, Law & Public Policy",
+  "descriptionAz": "İdarəetmə, şəffaflıq, qanunvericilik, diplomatiya və sosial siyasət üzrə 50 IELTS B2 sözü.",
+  "theme": "lapis",
+  "icon": "landmark",
+  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "words": [
+    {
+      "id": "vlex_gov_governance",
+      "en": "governance",
+      "az": "idarəetmə sistemi",
+      "ipa": "/ˈɡʌvənəns/",
+      "phoneticHintAz": "«QAV-ır-nıns» — «o» qısa «a» kimi oxunur",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "good governance",
+      "collocationAz": "səmərəli idarəçilik",
+      "exampleEn": "Transparent governance strengthens citizens' faith in institutions.",
+      "exampleAz": "Şəffaf idarəetmə sistemi vətəndaşların qurumlara inamını gücləndirir.",
+      "clozeBlankEn": "governance",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_democracy",
+      "en": "democracy",
+      "az": "demokratiya",
+      "ipa": "/dɪˈmɒkrəsi/",
+      "phoneticHintAz": "«di-MOK-rı-si» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "a stable democracy",
+      "collocationAz": "sabit xalq hakimiyyəti",
+      "exampleEn": "An informed public is the cornerstone of any healthy democracy.",
+      "exampleAz": "Məlumatlı ictimaiyyət hər sağlam demokratiyanın təməl daşıdır.",
+      "clozeBlankEn": "democracy",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_gov_parliament",
+      "en": "parliament",
+      "az": "parlament",
+      "ipa": "/ˈpɑːləmənt/",
+      "phoneticHintAz": "«PAA-lı-mınt» — ortadakı «ia» sadəcə zəif «ı» olur",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "debate in parliament",
+      "collocationAz": "qanunverici orqanda müzakirə",
+      "exampleEn": "Members of parliament voted on the new clean-air bill.",
+      "exampleAz": "Parlament üzvləri yeni təmiz hava qanun layihəsinə səs verdilər.",
+      "clozeBlankEn": "parliament",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_cabinet",
+      "en": "cabinet",
+      "az": "nazirlər kabineti",
+      "ipa": "/ˈkæbɪnət/",
+      "phoneticHintAz": "«KƏB-i-nıt» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "a cabinet meeting",
+      "collocationAz": "hökumət iclası",
+      "exampleEn": "The cabinet reviewed next year's education spending priorities.",
+      "exampleAz": "Nazirlər kabineti gələn ilin təhsil xərcləri prioritetlərini nəzərdən keçirdi.",
+      "clozeBlankEn": "cabinet",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_coalition",
+      "en": "coalition",
+      "az": "koalisiya",
+      "ipa": "/ˌkəʊəˈlɪʃən/",
+      "phoneticHintAz": "«kou-ı-LİŞ-ın» — tərəflərin siyasi birliyi",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "form a coalition",
+      "collocationAz": "ittifaq qurmaq",
+      "exampleEn": "Several civic groups formed a coalition to protect coastal parks.",
+      "exampleAz": "Bir neçə ictimai qrup sahil parklarını qorumaq üçün koalisiya qurdu.",
+      "clozeBlankEn": "coalition",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_constitution",
+      "en": "constitution",
+      "az": "konstitusiya",
+      "ipa": "/ˌkɒnstɪˈtjuːʃən/",
+      "phoneticHintAz": "«kon-sti-TYUU-şın» — dövlətin əsas qanunu",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "the national constitution",
+      "collocationAz": "əsas qanun",
+      "exampleEn": "The constitution guarantees equal access to primary schooling.",
+      "exampleAz": "Konstitusiya ibtidai təhsilə bərabər çıxışı təmin edir.",
+      "clozeBlankEn": "constitution",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_sovereignty",
+      "en": "sovereignty",
+      "az": "suverenlik",
+      "ipa": "/ˈsɒvrənti/",
+      "phoneticHintAz": "«SOV-rın-ti» — dövlətin tam müstəqilliyi",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "national sovereignty",
+      "collocationAz": "dövlət müstəqilliyi",
+      "exampleEn": "International charters emphasize respect for national sovereignty.",
+      "exampleAz": "Beynəlxalq nizamnamələr milli suverenliyə hörməti vurğulayır.",
+      "clozeBlankEn": "sovereignty",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_jurisdiction",
+      "en": "jurisdiction",
+      "az": "yurisdiksiya",
+      "ipa": "/ˌdʒʊərɪsˈdɪkʃən/",
+      "phoneticHintAz": "«cu-ris-DİK-şın» — hüquqi səlahiyyət dairəsi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "legal jurisdiction",
+      "collocationAz": "məhkəmə səlahiyyəti",
+      "exampleEn": "Cross-border cybercrime often crosses national jurisdiction lines.",
+      "exampleAz": "Sərhədlərarası kibercinayətkarlıq çox vaxt milli yurisdiksiya sərhədlərini aşır.",
+      "clozeBlankEn": "jurisdiction",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_municipality",
+      "en": "municipality",
+      "az": "bələdiyyə",
+      "ipa": "/mjuːˌnɪsɪˈpæləti/",
+      "phoneticHintAz": "«myu-ni-si-PƏL-ı-ti» — yerli özünüidarəetmə qurumu",
+      "partOfSpeech": "noun",
+      "icon": "city",
+      "collocationEn": "the local municipality",
+      "collocationAz": "yerli idarə",
+      "exampleEn": "The municipality planted three thousand trees along new boulevards.",
+      "exampleAz": "Bələdiyyə yeni bulvarlar boyunca üç min ağac əkdi.",
+      "clozeBlankEn": "municipality",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_gov_bureaucracy",
+      "en": "bureaucracy",
+      "az": "bürokratiya",
+      "ipa": "/bjʊəˈrɒkrəsi/",
+      "phoneticHintAz": "«byu-ROK-rı-si» — mürəkkəb rəsmi sənədləşmə sistemi",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "cut bureaucracy",
+      "collocationAz": "sənəd yükünü azaltmaq",
+      "exampleEn": "Digital portals have dramatically reduced unnecessary bureaucracy.",
+      "exampleAz": "Rəqəmsal portallar lazımsız bürokratiyanı kəskin şəkildə azaldıb.",
+      "clozeBlankEn": "bureaucracy",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_accountability",
+      "en": "accountability",
+      "az": "hesabatlılıq",
+      "ipa": "/əˌkaʊntəˈbɪləti/",
+      "phoneticHintAz": "«ı-kaun-tı-BİL-ı-ti» — qərarlara görə cavabdehlik",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "public accountability",
+      "collocationAz": "ictimai cavabdehlik",
+      "exampleEn": "Open budget data strengthens accountability in public projects.",
+      "exampleAz": "Açıq büdcə məlumatları dövlət layihələrində hesabatlılığı gücləndirir.",
+      "clozeBlankEn": "accountability",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_gov_transparency",
+      "en": "transparency",
+      "az": "şəffaflıq",
+      "ipa": "/trænsˈpærənsi/",
+      "phoneticHintAz": "«trəns-PƏ-rın-si» — hər iki «a» açıq «ə» səsidir",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "full transparency",
+      "collocationAz": "tam açıqlıq",
+      "exampleEn": "Digital procurement improves transparency in public contracts.",
+      "exampleAz": "Rəqəmsal satınalma dövlət müqavilələrində şəffaflığı artırır.",
+      "clozeBlankEn": "transparency",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_gov_integrity",
+      "en": "integrity",
+      "az": "dürüstlük və prinsiplilik",
+      "ipa": "/ɪnˈteɡrəti/",
+      "phoneticHintAz": "«in-TEQ-rı-ti» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "ethical integrity",
+      "collocationAz": "əxlaqi saflıq",
+      "exampleEn": "Journalists protect public trust through factual integrity.",
+      "exampleAz": "Jurnalistlər faktiki dürüstlük vasitəsilə ictimai etimadı qoruyurlar.",
+      "clozeBlankEn": "integrity",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_gov_corruption",
+      "en": "corruption",
+      "az": "korrupsiya",
+      "ipa": "/kəˈrʌpʃən/",
+      "phoneticHintAz": "«kı-RAP-şın» — vəzifədən sui-istifadə",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "combat corruption",
+      "collocationAz": "rüşvətlə mübarizə aparmaq",
+      "exampleEn": "Independent audits are vital tools to combat corruption.",
+      "exampleAz": "Müstəqil auditlər korrupsiya ilə mübarizə üçün mühüm alətdir.",
+      "clozeBlankEn": "corruption",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_bribery",
+      "en": "bribery",
+      "az": "rüşvətxorluq",
+      "ipa": "/ˈbraɪbəri/",
+      "phoneticHintAz": "«BRAY-bı-ri» — qanunsuz pul və ya hədiyyə təklifi",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "strict bribery laws",
+      "collocationAz": "rüşvətə qarşı qanunlar",
+      "exampleEn": "Strict penalties deter bribery in commercial licensing.",
+      "exampleAz": "Sərt cəzalar kommersiya lisenziyalaşdırılmasında rüşvətxorluğun qarşısını alır.",
+      "clozeBlankEn": "bribery",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_gov_lobbying",
+      "en": "lobbying",
+      "az": "lobbiçilik",
+      "ipa": "/ˈlɒbiɪŋ/",
+      "phoneticHintAz": "«LOB-i-in» — qanunvericilərə təsir göstərmə fəaliyyəti",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "corporate lobbying",
+      "collocationAz": "şirkətlərin təsir cəhdi",
+      "exampleEn": "Many nations require public disclosure of corporate lobbying.",
+      "exampleAz": "Bir çox ölkə korporativ lobbiçiliyin açıq elan edilməsini tələb edir.",
+      "clozeBlankEn": "lobbying",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_gov_referendum",
+      "en": "referendum",
+      "az": "referendum",
+      "ipa": "/ˌrefəˈrendəm/",
+      "phoneticHintAz": "«ref-ı-REN-dım» — ümumxalq səsverməsi",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "hold a referendum",
+      "collocationAz": "ümumxalq səsverməsi keçirmək",
+      "exampleEn": "Voters decided the transport tax in a regional referendum.",
+      "exampleAz": "Seçicilər regional referendumda nəqliyyat vergisinə qərar verdilər.",
+      "clozeBlankEn": "referendum",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_ballot",
+      "en": "ballot",
+      "az": "seçki bülleteni",
+      "ipa": "/ˈbælət/",
+      "phoneticHintAz": "«BƏL-ıt» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "cast a ballot",
+      "collocationAz": "səs vermək",
+      "exampleEn": "Every registered citizen cast a secret ballot on election day.",
+      "exampleAz": "Hər qeydiyyatlı vətəndaş seçki günü gizli bülletenlə səs verdi.",
+      "clozeBlankEn": "ballot",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_electorate",
+      "en": "electorate",
+      "az": "seçicilər kütləsi",
+      "ipa": "/ɪˈlektərət/",
+      "phoneticHintAz": "«i-LEK-tı-rıt» — səsvermə hüququ olan bütün vətəndaşlar",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "the young electorate",
+      "collocationAz": "gənc səsverənlər",
+      "exampleEn": "Candidates tailored climate pledges to reach the young electorate.",
+      "exampleAz": "Namizədlər gənc seçicilərə çatmaq üçün iqlim vədlərini uyğunlaşdırdılar.",
+      "clozeBlankEn": "electorate",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_mandate",
+      "en": "mandate",
+      "az": "mandat (səlahiyyət)",
+      "ipa": "/ˈmændeɪt/",
+      "phoneticHintAz": "«MƏN-deyt» — seçicilərin verdiyi rəsmi səlahiyyət",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "a clear mandate",
+      "collocationAz": "aydın etimad",
+      "exampleEn": "The landslide victory gave the mayor a clear mandate for reform.",
+      "exampleAz": "Böyük qələbə merə islahatlar üçün aydın mandat verdi.",
+      "clozeBlankEn": "mandate",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_diplomacy",
+      "en": "diplomacy",
+      "az": "diplomatiya",
+      "ipa": "/dɪˈpləʊməsi/",
+      "phoneticHintAz": "«di-PLOU-mı-si» — dövlətlərarası sülh danışıqları sənəti",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "quiet diplomacy",
+      "collocationAz": "sakit danışıqlar",
+      "exampleEn": "Patient diplomacy prevented a costly regional trade dispute.",
+      "exampleAz": "Səbirli diplomatiya baha başa gələcək ticarət mübahisəsinin qarşısını aldı.",
+      "clozeBlankEn": "diplomacy",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_sanction",
+      "en": "sanction",
+      "az": "sanksiya",
+      "ipa": "/ˈsæŋkʃən/",
+      "phoneticHintAz": "«SƏNK-şın» — iqtisadi və ya diplomatik məhdudiyyət",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "an economic sanction",
+      "collocationAz": "iqtisadi məhdudiyyət",
+      "exampleEn": "Each international sanction carries strict banking compliance rules.",
+      "exampleAz": "Hər beynəlxalq sanksiya ciddi bank uyğunluq qaydaları daşıyır.",
+      "clozeBlankEn": "sanction",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_gov_alliance",
+      "en": "alliance",
+      "az": "ittifaq",
+      "ipa": "/əˈlaɪəns/",
+      "phoneticHintAz": "«ı-LAY-ıns» — ortaq məqsədli tərəfdaşlıq birliyi",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "a strategic alliance",
+      "collocationAz": "strateji birlik",
+      "exampleEn": "Universities formed a research alliance on renewable grids.",
+      "exampleAz": "Universitetlər bərpa olunan şəbəkələr üzrə tədqiqat ittifaqı qurdular.",
+      "clozeBlankEn": "alliance",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_gov_humanitarian",
+      "en": "humanitarian",
+      "az": "humanitar",
+      "ipa": "/hjuːˌmænɪˈteəriən/",
+      "phoneticHintAz": "«hyu-mən-i-TEY-ri-ın» — insan həyatını xilas etməyə yönəlmiş",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "humanitarian aid",
+      "collocationAz": "insani yardım",
+      "exampleEn": "Volunteers delivered urgent humanitarian supplies after the quake.",
+      "exampleAz": "Könüllülər zəlzələdən sonra təcili humanitar yardım çatdırdılar.",
+      "clozeBlankEn": "humanitarian",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_gov_welfare",
+      "en": "welfare",
+      "az": "sosial təminat",
+      "ipa": "/ˈwelfeə/",
+      "phoneticHintAz": "«WEL-feyr» — dövlətin vətəndaşlara sosial dəstəyi",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "child welfare",
+      "collocationAz": "uşaq rifahı",
+      "exampleEn": "Strong welfare systems cushion families during job transitions.",
+      "exampleAz": "Güclü sosial təminat sistemləri iş dəyişikliyi zamanı ailələri qoruyur.",
+      "clozeBlankEn": "welfare",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_gov_public_sector",
+      "en": "public sector",
+      "az": "dövlət sektoru",
+      "ipa": "/ˌpʌblɪk ˈsektə/",
+      "phoneticHintAz": "«PAB-lik SEK-tır» — dövlət idarələri və müəssisələri",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "public sector jobs",
+      "collocationAz": "dövlət qurumu işləri",
+      "exampleEn": "Digital training modernized hiring across the public sector.",
+      "exampleAz": "Rəqəmsal təlim dövlət sektorunda işə qəbulu müasirləşdirdi.",
+      "clozeBlankEn": "public sector",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_gov_reform",
+      "en": "reform",
+      "az": "islahat",
+      "ipa": "/rɪˈfɔːm/",
+      "phoneticHintAz": "«ri-FORM» — sistemi yaxşılaşdırmaq üçün köklü dəyişiklik",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "education reform",
+      "collocationAz": "təhsil yeniliyi",
+      "exampleEn": "Curriculum reform focused on critical thinking over rote memory.",
+      "exampleAz": "Proqram islahatı əzbərçilikdən çox tənqidi düşüncəyə yönəldi.",
+      "clozeBlankEn": "reform",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_gov_amendment",
+      "en": "amendment",
+      "az": "düzəliş (qanun)",
+      "ipa": "/əˈmendmənt/",
+      "phoneticHintAz": "«ı-MEND-mınt» — qanuna edilən rəsmi əlavə və ya dəyişiklik",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "pass an amendment",
+      "collocationAz": "dəyişiklik qəbul etmək",
+      "exampleEn": "The privacy amendment gives users control over stored data.",
+      "exampleAz": "Məxfilik düzəlişi istifadəçilərə saxlanılan məlumatlar üzərində nəzarət verir.",
+      "clozeBlankEn": "amendment",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_statute",
+      "en": "statute",
+      "az": "qanun aktı",
+      "ipa": "/ˈstætʃuːt/",
+      "phoneticHintAz": "«STƏÇ-uut» — parlament tərəfindən qəbul edilmiş yazılı qanun",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "a consumer statute",
+      "collocationAz": "istehlakçı qanunu",
+      "exampleEn": "A new consumer statute guarantees clear product labeling.",
+      "exampleAz": "Yeni istehlakçı qanun aktı aydın məhsul etiketlənməsini təmin edir.",
+      "clozeBlankEn": "statute",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_compliance",
+      "en": "compliance",
+      "az": "qaydalara uyğunluq",
+      "ipa": "/kəmˈplaɪəns/",
+      "phoneticHintAz": "«kım-PLAY-ıns» — qanun və standartlara əməl etmə",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "regulatory compliance",
+      "collocationAz": "standartlara əməl etmə",
+      "exampleEn": "Inspectors verify food safety compliance across all markets.",
+      "exampleAz": "Müfəttişlər bütün bazarlarda qida təhlükəsizliyi uyğunluğunu yoxlayırlar.",
+      "clozeBlankEn": "compliance",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_gov_oversight",
+      "en": "oversight",
+      "az": "nəzarət mexanizmi",
+      "ipa": "/ˈəʊvəsaɪt/",
+      "phoneticHintAz": "«OU-vır-sayt» — rəsmi fəaliyyətə müstəqil nəzarət",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "independent oversight",
+      "collocationAz": "müstəqil yoxlama",
+      "exampleEn": "Strong financial oversight protects savers from risky lending.",
+      "exampleAz": "Güclü maliyyə nəzarəti əmanətçiləri riskli kreditlərdən qoruyur.",
+      "clozeBlankEn": "oversight",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_gov_civil_rights",
+      "en": "civil rights",
+      "az": "vətəndaş hüquqları",
+      "ipa": "/ˌsɪvl ˈraɪts/",
+      "phoneticHintAz": "«SİV-ıl RAYTS» — bərabərlik və azadlıq təminatları",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "protect civil rights",
+      "collocationAz": "hüquqları qorumaq",
+      "exampleEn": "Courts play a key role in defending citizens' civil rights.",
+      "exampleAz": "Məhkəmələr vətəndaşların hüquqlarını müdafiə etməkdə əsas rol oynayır.",
+      "clozeBlankEn": "civil rights",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_gov_liberty",
+      "en": "liberty",
+      "az": "azadlıq (hüquqi)",
+      "ipa": "/ˈlɪbəti/",
+      "phoneticHintAz": "«LİB-ır-ti» — fərdi sərbəstlik hüququ",
+      "partOfSpeech": "noun",
+      "icon": "sun",
+      "collocationEn": "personal liberty",
+      "collocationAz": "fərdi sərbəstlik",
+      "exampleEn": "Lawmakers seek a careful balance between security and liberty.",
+      "exampleAz": "Qanunvericilər təhlükəsizliklə azadlıq arasında ehtiyatlı tarazlıq axtarırlar.",
+      "clozeBlankEn": "liberty",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_equality",
+      "en": "equality",
+      "az": "bərabərlik",
+      "ipa": "/iˈkwɒləti/",
+      "phoneticHintAz": "«i-KWOL-ı-ti» — hamı üçün eyni hüquq və imkanlar",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "gender equality",
+      "collocationAz": "gender bərabərliyi",
+      "exampleEn": "Workplaces benefit greatly when they promote true equality.",
+      "exampleAz": "İş yerləri əsl bərabərliyi təşviq edəndə böyük fayda görürlər.",
+      "clozeBlankEn": "equality",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_gov_ideology",
+      "en": "ideology",
+      "az": "ideologiya",
+      "ipa": "/ˌaɪdiˈɒlədʒi/",
+      "phoneticHintAz": "«ay-di-OL-ı-ci» — siyasi və ya sosial baxışlar sistemi",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "political ideology",
+      "collocationAz": "siyasi baxış sistemi",
+      "exampleEn": "Practical infrastructure needs often transcend party ideology.",
+      "exampleAz": "Praktik infrastruktur ehtiyacları çox vaxt partiya ideologiyasını aşır.",
+      "clozeBlankEn": "ideology",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_gov_veto",
+      "en": "veto",
+      "az": "veto qoymaq",
+      "ipa": "/ˈviːtəʊ/",
+      "phoneticHintAz": "«Vİİ-tou» — qərarı rəsmi şəkildə dayandırmaq",
+      "partOfSpeech": "verb",
+      "icon": "close",
+      "collocationEn": "veto a bill",
+      "collocationAz": "layihəni dayandırmaq",
+      "exampleEn": "The council chair holds authority to veto rushed budget cuts.",
+      "exampleAz": "Şura sədri tələsik büdcə ixtisarlarına veto qoymaq səlahiyyətinə malikdir.",
+      "clozeBlankEn": "veto",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_ratify",
+      "en": "ratify",
+      "az": "ratifikasiya etmək",
+      "ipa": "/ˈrætɪfaɪ/",
+      "phoneticHintAz": "«RƏT-i-fay» — beynəlxalq sazişi rəsmi təsdiqləmək",
+      "partOfSpeech": "verb",
+      "icon": "check",
+      "collocationEn": "ratify a treaty",
+      "collocationAz": "müqaviləni təsdiqləmək",
+      "exampleEn": "More than ninety states voted to ratify the maritime accord.",
+      "exampleAz": "Doxsandan çox dövlət dəniz sazişini ratifikasiya etməyə səs verdi.",
+      "clozeBlankEn": "ratify",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_authority",
+      "en": "authority",
+      "az": "səlahiyyətli orqan",
+      "ipa": "/ɔːˈθɒrəti/",
+      "phoneticHintAz": "«o-SO-rı-ti» — ortada dişarası «th» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "local authority",
+      "collocationAz": "yerli qurum",
+      "exampleEn": "The transport authority announced three new electric bus lines.",
+      "exampleAz": "Nəqliyyat orqanı üç yeni elektrikli avtobus xəttini elan etdi.",
+      "clozeBlankEn": "authority",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_administration",
+      "en": "administration",
+      "az": "administrasiya",
+      "ipa": "/ədˌmɪnɪˈstreɪʃən/",
+      "phoneticHintAz": "«ıd-min-is-TREY-şın» — idarəetmə aparatı",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "public administration",
+      "collocationAz": "dövlət idarəçiliyi",
+      "exampleEn": "Online certificates simplified university administration overnight.",
+      "exampleAz": "Onlayn sertifikatlar universitet administrasiyasını bir gecədə sadələşdirdi.",
+      "clozeBlankEn": "administration",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_gov_ministry",
+      "en": "ministry",
+      "az": "nazirlik",
+      "ipa": "/ˈmɪnɪstri/",
+      "phoneticHintAz": "«MİN-is-tri» — hökumətin konkret sahə qurumu",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "the health ministry",
+      "collocationAz": "səhiyyə qurumu",
+      "exampleEn": "The education ministry launched free digital textbooks nationwide.",
+      "exampleAz": "Təhsil nazirliyi ölkə üzrə pulsuz rəqəmsal dərsliklər istifadəyə verdi.",
+      "clozeBlankEn": "ministry",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_civil_servant",
+      "en": "civil servant",
+      "az": "dövlət qulluqçusu",
+      "ipa": "/ˌsɪvl ˈsɜːvənt/",
+      "phoneticHintAz": "«SİV-ıl SÖR-vınt» — dövlət idarəsində çalışan əməkdaş",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "a dedicated civil servant",
+      "collocationAz": "məsuliyyətli məmur",
+      "exampleEn": "Every civil servant must complete ethics training annually.",
+      "exampleAz": "Hər dövlət qulluqçusu hər il etika təlimini tamamlamalıdır.",
+      "clozeBlankEn": "civil servant",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_gov_taxpayer",
+      "en": "taxpayer",
+      "az": "vergi ödəyicisi",
+      "ipa": "/ˈtækspeɪə/",
+      "phoneticHintAz": "«TƏKS-pey-ır» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "taxpayer money",
+      "collocationAz": "ictimai büdcə vəsaiti",
+      "exampleEn": "Every taxpayer expects clear value from public road repairs.",
+      "exampleAz": "Hər vergi ödəyicisi dövlət yol təmirindən aydın nəticə gözləyir.",
+      "clozeBlankEn": "taxpayer",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_gov_rule_of_law",
+      "en": "rule of law",
+      "az": "qanunun aliliyi",
+      "ipa": "/ruːl ɒv lɔː/",
+      "phoneticHintAz": "«RUUL ov LOO» — hamının qanun qarşısında bərabərliyi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "uphold the rule of law",
+      "collocationAz": "hüquq üstünlüyünü qorumaq",
+      "exampleEn": "Stable economies rely heavily on courts and the rule of law.",
+      "exampleAz": "Sabit iqtisadiyyatlar məhkəmələrə və qanunun aliliyinə güclü şəkildə söykənir.",
+      "clozeBlankEn": "rule of law",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_checks_and_balances",
+      "en": "checks and balances",
+      "az": "tarazlıq və nəzarət sistemi",
+      "ipa": "/tʃeks ənd ˈbælənsɪz/",
+      "phoneticHintAz": "«ÇEKS ınd BƏL-ın-siz» — hakimiyyət qollarının qarşılıqlı nəzarəti",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "constitutional checks and balances",
+      "collocationAz": "hakimiyyət tarazlığı",
+      "exampleEn": "Effective checks and balances prevent any branch from overreaching.",
+      "exampleAz": "Səmərəli tarazlıq və nəzarət sistemi heç bir qolun həddini aşmasına imkan vermir.",
+      "clozeBlankEn": "checks and balances",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_civic_duty",
+      "en": "civic duty",
+      "az": "vətəndaşlıq borcu",
+      "ipa": "/ˈsɪvɪk ˈdjuːti/",
+      "phoneticHintAz": "«SİV-ik DYUU-ti» — cəmiyyət qarşısında məsuliyyət",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "fulfill a civic duty",
+      "collocationAz": "ictimai borcu yerinə yetirmək",
+      "exampleEn": "Voting and keeping parks clean reflect everyday civic duty.",
+      "exampleAz": "Səsvermə və parkları təmiz saxlamaq gündəlik vətəndaşlıq borcunu əks etdirir.",
+      "clozeBlankEn": "civic duty",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_gov_decree",
+      "en": "decree",
+      "az": "fərman",
+      "ipa": "/dɪˈkriː/",
+      "phoneticHintAz": "«di-KRİİ» — dövlət başçısının rəsmi qərarı",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "an official decree",
+      "collocationAz": "rəsmi sərəncam",
+      "exampleEn": "A presidential decree established two new national nature parks.",
+      "exampleAz": "Prezident fərmanı iki yeni milli təbiət parkı təsis etdi.",
+      "clozeBlankEn": "decree",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_gov_geopolitics",
+      "en": "geopolitics",
+      "az": "geosiyasət",
+      "ipa": "/ˌdʒiːəʊˈpɒlətɪks/",
+      "phoneticHintAz": "«cii-ou-POL-ı-tiks» — coğrafiya və beynəlxalq siyasətin əlaqəsi",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "energy geopolitics",
+      "collocationAz": "enerji siyasəti",
+      "exampleEn": "Trade corridors across the Caspian shape regional geopolitics.",
+      "exampleAz": "Xəzər üzərindən ticarət dəhlizləri regional geosiyasəti formalaşdırır.",
+      "clozeBlankEn": "geopolitics",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_gov_embargo",
+      "en": "embargo",
+      "az": "embarqo",
+      "ipa": "/ɪmˈbɑːɡəʊ/",
+      "phoneticHintAz": "«im-BAA-qou» — ticarətə qoyulan rəsmi qadağa",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "lift an embargo",
+      "collocationAz": "ticarət qadağasını qaldırmaq",
+      "exampleEn": "Lifting the trade embargo quickly lowered shipping costs.",
+      "exampleAz": "Ticarət embarqosunun qaldırılması daşıma xərclərini tez azaltdı.",
+      "clozeBlankEn": "embargo",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_gov_constituency",
+      "en": "constituency",
+      "az": "seçki dairəsi",
+      "ipa": "/kənˈstɪtʃuənsi/",
+      "phoneticHintAz": "«kın-STİÇ-u-ın-si» — nümayəndə seçən ərazi vahidi",
+      "partOfSpeech": "noun",
+      "icon": "map",
+      "collocationEn": "represent a constituency",
+      "collocationAz": "bölgəni təmsil etmək",
+      "exampleEn": "The representative held town halls across her entire constituency.",
+      "exampleAz": "Deputat bütün seçki dairəsi boyunca sakinlərlə görüşlər keçirdi.",
+      "clozeBlankEn": "constituency",
+      "register": "academic",
+      "ieltsTopics": [
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_gov_privatize",
+      "en": "privatize",
+      "az": "özəlləşdirmək",
+      "acceptedEn": [
+        "privatise"
+      ],
+      "ipa": "/ˈpraɪvətaɪz/",
+      "phoneticHintAz": "«PRAY-vı-tayz» — Britaniyada «privatise» yazılır",
+      "partOfSpeech": "verb",
+      "icon": "building",
+      "collocationEn": "privatize a utility",
+      "collocationAz": "xidməti özəl sektora vermək",
+      "exampleEn": "Voters debated whether to privatize regional rail routes.",
+      "exampleAz": "Seçicilər regional dəmir yolu xətlərini özəlləşdirib-özəlləşdirməməyi müzakirə etdilər.",
+      "clozeBlankEn": "privatize",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "economy"
+      ]
+    }
+  ]
+}

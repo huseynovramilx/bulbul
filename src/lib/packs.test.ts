@@ -16,10 +16,10 @@ import { gradeAnswer } from "./grader";
 import { createInitialSrsState, type LexemeSrsState, updateSm2 } from "./srs";
 
 describe("Thematic Vocabulary Packs (packs.ts)", () => {
-  it("loads catalog metadata for all 13 packs totaling 650 net-new words", () => {
-    expect(VOCAB_PACK_CATALOG.length).toBe(13);
-    expect(TOTAL_PACK_WORDS).toBe(650);
-    expect(Object.keys(PACK_ID_BY_LEXEME_ID).length).toBe(650);
+  it("loads catalog metadata for all 23 packs totaling 1,150 net-new words", () => {
+    expect(VOCAB_PACK_CATALOG.length).toBe(23);
+    expect(TOTAL_PACK_WORDS).toBe(1150);
+    expect(Object.keys(PACK_ID_BY_LEXEME_ID).length).toBe(1150);
     expect(VOCAB_PACK_CATALOG.map((p) => p.id)).toEqual([
       "a2-home-everyday",
       "a2-food-cooking",
@@ -34,12 +34,23 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
       "b1-tech-digital",
       "b1-feelings-people",
       "b2-ielts-environment",
+      "b2-ielts-economy",
+      "b2-ielts-government",
+      "b2-ielts-health",
+      "b2-ielts-science",
+      "b2-ielts-society",
+      "b2-ielts-crime-justice",
+      "b2-ielts-urban-housing",
+      "b2-academic-verbs",
+      "b2-ielts-linking-hedging",
+      "b2-business-leadership",
     ]);
     expect(isPackLexemeId("vlex_home_kitchen")).toBe(true);
+    expect(isPackLexemeId("vlex_acv_allocate")).toBe(true);
     expect(isPackLexemeId("lex_hello")).toBe(false);
   });
 
-  it("lazily loads and validates all 13 packs and keeps hints clean of raw IPA, spoilers, and mid-word clozes", async () => {
+  it("lazily loads and validates all 23 packs and keeps hints clean of raw IPA, spoilers, and mid-word clozes", async () => {
     const rawIpaRe = /[ðθʃʒŋæʌɔʊɪɜɑ]/;
 
     for (const meta of VOCAB_PACK_CATALOG) {
@@ -99,36 +110,36 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
 
     const b2Recs = getRecommendedPacksForCefr("B2", 3);
     expect(b2Recs).toHaveLength(3);
-    expect(b2Recs[0].cefrLevel).toBe("B2");
+    expect(b2Recs.every((p) => p.cefrLevel === "B2")).toBe(true);
 
     const now = new Date("2026-12-22T12:00:00.000Z");
-    let strongState = createInitialSrsState("vlex_food_flour", now);
-    strongState = updateSm2(strongState, "vlex_food_flour", 5, now);
-    strongState = updateSm2(strongState, "vlex_food_flour", 5, now);
-    strongState = updateSm2(strongState, "vlex_food_flour", 5, now);
+    let strongState = createInitialSrsState("vlex_eco_inflation", now);
+    strongState = updateSm2(strongState, "vlex_eco_inflation", 5, now);
+    strongState = updateSm2(strongState, "vlex_eco_inflation", 5, now);
+    strongState = updateSm2(strongState, "vlex_eco_inflation", 5, now);
 
     const weakState = updateSm2(
-      createInitialSrsState("vlex_wrk_resume", now),
-      "vlex_wrk_resume",
+      createInitialSrsState("vlex_acv_allocate", now),
+      "vlex_acv_allocate",
       1,
       now
     );
 
     const progress = computePackCatalogProgress(
       {
-        vlex_food_flour: strongState,
-        vlex_wrk_resume: weakState,
+        vlex_eco_inflation: strongState,
+        vlex_acv_allocate: weakState,
       },
       now
     );
-    expect(progress.totalPackWords).toBe(650);
+    expect(progress.totalPackWords).toBe(1150);
     expect(progress.strongPackWords).toBe(1);
     expect(progress.learnedPackWords).toBe(1);
-    expect(progress.weakPackWordIds).toEqual(["vlex_wrk_resume"]);
+    expect(progress.weakPackWordIds).toEqual(["vlex_acv_allocate"]);
   });
 
   it("builds valid Exercise objects across smart, learn_new, weak, and mixed modes", async () => {
-    const pack = (await loadVocabPack("b1-work-career"))!;
+    const pack = (await loadVocabPack("b2-academic-verbs"))!;
     const weakWord = pack.words[0];
     const srs: Record<string, LexemeSrsState> = {
       [weakWord.id]: updateSm2(
@@ -177,18 +188,18 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
 
   it("interleaves weak core lex_* and pack vlex_* words in urgency order without duplicates", async () => {
     const loadedPacks = await loadPacksForLexemeIds([
-      "vlex_env_emissions",
-      "vlex_food_garlic",
-      "vlex_tch_browser",
+      "vlex_eco_inflation",
+      "vlex_lnk_nonetheless",
+      "vlex_biz_stakeholder",
     ]);
     expect(loadedPacks.length).toBe(3);
 
     const combined = buildCombinedSrsExercises({
       weakIds: [
-        "vlex_env_emissions",
+        "vlex_eco_inflation",
         "lex_thank_you",
-        "vlex_food_garlic",
-        "vlex_tch_browser",
+        "vlex_lnk_nonetheless",
+        "vlex_biz_stakeholder",
       ],
       loadedPacks,
       completedLessons: ["1-1", "1-2"],
@@ -198,9 +209,9 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
 
     expect(combined.length).toBe(8);
     expect(new Set(combined.map((e) => e.id)).size).toBe(8);
-    expect(combined[0].lexemeIds).toContain("vlex_env_emissions");
+    expect(combined[0].lexemeIds).toContain("vlex_eco_inflation");
     expect(combined[1].lexemeIds).toContain("lex_thank_you");
-    expect(combined[2].lexemeIds).toContain("vlex_food_garlic");
-    expect(combined[3].lexemeIds).toContain("vlex_tch_browser");
+    expect(combined[2].lexemeIds).toContain("vlex_lnk_nonetheless");
+    expect(combined[3].lexemeIds).toContain("vlex_biz_stakeholder");
   });
 });

@@ -1,0 +1,947 @@
+{
+  "id": "b2-ielts-health",
+  "cefrLevel": "B2",
+  "titleAz": "Səhiyyə, Tibb və İctimai Sağlamlıq",
+  "titleEn": "Healthcare, Medicine & Public Health",
+  "descriptionAz": "Profilaktika, qidalanma, xroniki xəstəliklər və tibbi tədqiqatlar üçün 50 IELTS B2 sözü.",
+  "theme": "pomegranate",
+  "icon": "stethoscope",
+  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "words": [
+    {
+      "id": "vlex_med_epidemic",
+      "en": "epidemic",
+      "az": "epidemiya",
+      "ipa": "/ˌepɪˈdemɪk/",
+      "phoneticHintAz": "«ep-i-DEM-ik» — bir bölgədə xəstəliyin sürətli yayılması",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "contain an epidemic",
+      "collocationAz": "yayılmanı dayandırmaq",
+      "exampleEn": "Early testing helped clinics contain the winter flu epidemic.",
+      "exampleAz": "Erkən testlər klinikalara qış qripi epidemiyasının qarşısını almağa kömək etdi.",
+      "clozeBlankEn": "epidemic",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_pandemic",
+      "en": "pandemic",
+      "az": "pandemiya",
+      "ipa": "/pænˈdemɪk/",
+      "phoneticHintAz": "«pən-DEM-ik» — qitələrarası qlobal yoluxma",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "a global pandemic",
+      "collocationAz": "dünya miqyaslı yoluxma",
+      "exampleEn": "Remote learning expanded rapidly during the global pandemic.",
+      "exampleAz": "Qlobal pandemiya dövründə uzaqdan təhsil sürətlə genişləndi.",
+      "clozeBlankEn": "pandemic",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_med_outbreak",
+      "en": "outbreak",
+      "az": "xəstəlik alovlanması",
+      "ipa": "/ˈaʊtbreɪk/",
+      "phoneticHintAz": "«AUT-breyk» — yoluxmanın qəfil baş qaldırması",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "a sudden outbreak",
+      "collocationAz": "qəfil yayılma",
+      "exampleEn": "Health officials traced the food outbreak to one supplier.",
+      "exampleAz": "Səhiyyə rəsmiləri qida yoluxmasının mənbəyini bir təchizatçıda tapdılar.",
+      "clozeBlankEn": "outbreak",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_contagious",
+      "en": "contagious",
+      "az": "yoluxucu",
+      "ipa": "/kənˈteɪdʒəs/",
+      "phoneticHintAz": "«kın-TEY-cıs» — təmasla başqasına keçə bilən",
+      "partOfSpeech": "adjective",
+      "icon": "hospital",
+      "collocationEn": "highly contagious",
+      "collocationAz": "asan keçən",
+      "exampleEn": "Stay home while a respiratory cold is still contagious.",
+      "exampleAz": "Tənəffüs soyuqdəyməsi hələ yoluxucu olduğu müddətdə evdə qal.",
+      "clozeBlankEn": "contagious",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_immunity",
+      "en": "immunity",
+      "az": "immunitet",
+      "ipa": "/ɪˈmjuːnəti/",
+      "phoneticHintAz": "«i-MYUU-nı-ti» — orqanizmin xəstəliyə qarşı müdafiəsi",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "build immunity",
+      "collocationAz": "müdafiə gücü yaratmaq",
+      "exampleEn": "Balanced nutrition and sleep support strong natural immunity.",
+      "exampleAz": "Balanslı qidalanma və yuxu güclü təbii immuniteti dəstəkləyir.",
+      "clozeBlankEn": "immunity",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_diagnosis",
+      "en": "diagnosis",
+      "az": "diaqnoz",
+      "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+      "phoneticHintAz": "«day-ıq-NOU-sis» — xəstəliyin tibbi müəyyən edilməsi",
+      "partOfSpeech": "noun",
+      "icon": "stethoscope",
+      "collocationEn": "early diagnosis",
+      "collocationAz": "erkən aşkarlama",
+      "exampleEn": "Early diagnosis dramatically improves recovery rates for patients.",
+      "exampleAz": "Erkən diaqnoz xəstələrin sağalma göstəricilərini kəskin artırır.",
+      "clozeBlankEn": "diagnosis",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_symptom",
+      "en": "symptom",
+      "az": "simptom",
+      "ipa": "/ˈsɪmptəm/",
+      "phoneticHintAz": "«SİMP-tım» — xəstəliyin zahiri əlaməti",
+      "partOfSpeech": "noun",
+      "icon": "thermometer",
+      "collocationEn": "a mild symptom",
+      "collocationAz": "yüngül əlamət",
+      "exampleEn": "Do not ignore a persistent symptom lasting over two weeks.",
+      "exampleAz": "İki həftədən çox davam edən simptomu görməzdən gəlmə.",
+      "clozeBlankEn": "symptom",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_chronic",
+      "en": "chronic",
+      "az": "xroniki",
+      "ipa": "/ˈkrɒnɪk/",
+      "phoneticHintAz": "«KRON-ik» — uzunmüddətli və ya təkrarlanan",
+      "partOfSpeech": "adjective",
+      "icon": "hospital",
+      "collocationEn": "chronic pain",
+      "collocationAz": "davamlı ağrı",
+      "exampleEn": "Regular walking helps manage many chronic health conditions.",
+      "exampleAz": "Müntəzəm gəzinti bir çox xroniki sağlamlıq problemlərini idarə etməyə kömək edir.",
+      "clozeBlankEn": "chronic",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_acute",
+      "en": "acute",
+      "az": "kəskin (tibbi)",
+      "ipa": "/əˈkjuːt/",
+      "phoneticHintAz": "«ı-KYUUT» — qəfil başlayan və şiddətli",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "acute care",
+      "collocationAz": "təcili tibbi yardım",
+      "exampleEn": "Emergency wards prioritize patients experiencing acute chest pain.",
+      "exampleAz": "Təcili yardım şöbələri kəskin sinə ağrısı olan xəstələri ilk qəbul edir.",
+      "clozeBlankEn": "acute",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_hereditary",
+      "en": "hereditary",
+      "az": "irsi",
+      "ipa": "/həˈredɪtəri/",
+      "phoneticHintAz": "«hı-RED-i-tı-ri» — valideynlərdən genlə keçən",
+      "partOfSpeech": "adjective",
+      "icon": "users",
+      "collocationEn": "a hereditary trait",
+      "collocationAz": "genetik xüsusiyyət",
+      "exampleEn": "Doctors ask about family history to spot hereditary risks.",
+      "exampleAz": "Həkimlər irsi riskləri müəyyən etmək üçün ailə tarixçəsini soruşurlar.",
+      "clozeBlankEn": "hereditary",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_med_obesity",
+      "en": "obesity",
+      "az": "piylənmə",
+      "ipa": "/əʊˈbiːsəti/",
+      "phoneticHintAz": "«ou-Bİİ-sı-ti» — vurğu ikinci uzun hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "prevent obesity",
+      "collocationAz": "artıq çəkinin qarşısını almaq",
+      "exampleEn": "Sugary snacks and inactive routines contribute to childhood obesity.",
+      "exampleAz": "Şəkərli qəlyanaltılar və hərəkətsiz rejim uşaq piylənməsinə səbəb olur.",
+      "clozeBlankEn": "obesity",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_med_malnutrition",
+      "en": "malnutrition",
+      "az": "qida çatışmazlığı",
+      "ipa": "/ˌmælnjuːˈtrɪʃən/",
+      "phoneticHintAz": "«məl-nyu-TRİŞ-ın» — zəruri vitamin və qida əskikliyi",
+      "partOfSpeech": "noun",
+      "icon": "apple",
+      "collocationEn": "combat malnutrition",
+      "collocationAz": "qida əskikliyi ilə mübarizə",
+      "exampleEn": "School meal programs help eliminate early childhood malnutrition.",
+      "exampleAz": "Məktəb yemək proqramları erkən yaşlarda qida çatışmazlığını aradan qaldırmağa kömək edir.",
+      "clozeBlankEn": "malnutrition",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_med_nutrition",
+      "en": "nutrition",
+      "az": "qidalanma",
+      "ipa": "/njuːˈtrɪʃən/",
+      "phoneticHintAz": "«nyu-TRİŞ-ın» — bədənin qida maddələri ilə təmini",
+      "partOfSpeech": "noun",
+      "icon": "salad",
+      "collocationEn": "balanced nutrition",
+      "collocationAz": "düzgün qida rejimi",
+      "exampleEn": "Good nutrition improves both concentration and daily stamina.",
+      "exampleAz": "Yaxşı qidalanma həm diqqəti, həm də gündəlik dözümlülüyü artırır.",
+      "clozeBlankEn": "nutrition",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_metabolism",
+      "en": "metabolism",
+      "az": "maddələr mübadiləsi",
+      "ipa": "/məˈtæbəlɪzəm/",
+      "phoneticHintAz": "«mı-TƏB-ı-li-zım» — orqanizmin enerji çevirmə prosesi",
+      "partOfSpeech": "noun",
+      "icon": "activity",
+      "collocationEn": "boost metabolism",
+      "collocationAz": "enerji çevrimini sürətləndirmək",
+      "exampleEn": "Strength exercise and adequate protein support a healthy metabolism.",
+      "exampleAz": "Güc məşqləri və yetərli zülal sağlam maddələr mübadiləsini dəstəkləyir.",
+      "clozeBlankEn": "metabolism",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_med_hypertension",
+      "en": "hypertension",
+      "az": "yüksək təzyiq (hipertoniya)",
+      "ipa": "/ˌhaɪpəˈtenʃən/",
+      "phoneticHintAz": "«hay-pır-TEN-şın» — xroniki yüksək qan təzyiqi",
+      "partOfSpeech": "noun",
+      "icon": "hospital",
+      "collocationEn": "control hypertension",
+      "collocationAz": "qan təzyiqini nizamlamaq",
+      "exampleEn": "Cutting excess salt helps millions control hypertension naturally.",
+      "exampleAz": "Artıq duzu azaltmaq milyonlarla insana hipertoniyanı təbii yolla idarə etməyə kömək edir.",
+      "clozeBlankEn": "hypertension",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_diabetes",
+      "en": "diabetes",
+      "az": "şəkərli diabet",
+      "ipa": "/ˌdaɪəˈbiːtiːz/",
+      "phoneticHintAz": "«day-ı-Bİİ-tiiz» — qanda şəkər tarazlığının pozulması",
+      "partOfSpeech": "noun",
+      "icon": "hospital",
+      "collocationEn": "manage diabetes",
+      "collocationAz": "xəstəliyi nəzarətdə saxlamaq",
+      "exampleEn": "Routine blood screening helps detect type two diabetes early.",
+      "exampleAz": "Müntəzəm qan yoxlaması ikinci tip diabeti erkən aşkarlamağa kömək edir.",
+      "clozeBlankEn": "diabetes",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_insomnia",
+      "en": "insomnia",
+      "az": "yuxusuzluq",
+      "ipa": "/ɪnˈsɒmniə/",
+      "phoneticHintAz": "«in-SOM-ni-ı» — yuxuya gedə bilməmə halı",
+      "partOfSpeech": "noun",
+      "icon": "moon",
+      "collocationEn": "suffer from insomnia",
+      "collocationAz": "yuxu pozuntusundan əziyyət çəkmək",
+      "exampleEn": "Late-night screen glare frequently worsens chronic insomnia.",
+      "exampleAz": "Gecə gec saatlarda ekran işığı xroniki yuxusuzluğu tez-tez ağırlaşdırır.",
+      "clozeBlankEn": "insomnia",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_fatigue",
+      "en": "fatigue",
+      "az": "halsızlıq (xroniki yorğunluq)",
+      "ipa": "/fəˈtiːɡ/",
+      "phoneticHintAz": "«fı-TİİQ» — sonundakı «gue» sadəcə «q» kimi oxunur",
+      "partOfSpeech": "noun",
+      "icon": "battery_low",
+      "collocationEn": "mental fatigue",
+      "collocationAz": "zehni yorğunluq",
+      "exampleEn": "Short outdoor breaks reduce afternoon fatigue in offices.",
+      "exampleAz": "Qısa açıq hava fasilələri ofislərdə günorta halsızlığını azaldır.",
+      "clozeBlankEn": "fatigue",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_med_depression",
+      "en": "depression",
+      "az": "depressiya",
+      "ipa": "/dɪˈpreʃən/",
+      "phoneticHintAz": "«di-PREŞ-ın» — uzunmüddətli psixoloji düşkünlük",
+      "partOfSpeech": "noun",
+      "icon": "frown",
+      "collocationEn": "treat depression",
+      "collocationAz": "psixoloji dəstək almaq",
+      "exampleEn": "Open conversations reduce stigma around seeking help for depression.",
+      "exampleAz": "Açıq söhbətlər depressiya üçün kömək istəməklə bağlı qərəzi azaldır.",
+      "clozeBlankEn": "depression",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_med_trauma",
+      "en": "trauma",
+      "az": "travma",
+      "ipa": "/ˈtrɔːmə/",
+      "phoneticHintAz": "«TROO-mı» — ciddi fiziki və ya emosional zədə",
+      "partOfSpeech": "noun",
+      "icon": "hospital",
+      "collocationEn": "recover from trauma",
+      "collocationAz": "zədədən sağalmaq",
+      "exampleEn": "Trained counselors guide families recovering from emotional trauma.",
+      "exampleAz": "Peşəkar məsləhətçilər emosional travmadan sağalan ailələrə dəstək olurlar.",
+      "clozeBlankEn": "trauma",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_therapy",
+      "en": "therapy",
+      "az": "terapiya",
+      "ipa": "/ˈθerəpi/",
+      "phoneticHintAz": "«SER-ı-pi» — başlanğıcda dişarası «th» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "physical therapy",
+      "collocationAz": "bərpa müalicəsi",
+      "exampleEn": "Consistent physical therapy restored full motion to his knee.",
+      "exampleAz": "Davamlı fiziki terapiya onun dizinin tam hərəkətini bərpa etdi.",
+      "clozeBlankEn": "therapy",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_counseling",
+      "en": "counseling",
+      "az": "psixoloji məsləhət",
+      "acceptedEn": [
+        "counselling"
+      ],
+      "ipa": "/ˈkaʊnsəlɪŋ/",
+      "phoneticHintAz": "«KAUN-sı-lin» — Britaniyada «counselling» yazılır",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "student counseling",
+      "collocationAz": "tələbə dəstəyi",
+      "exampleEn": "Most campuses now provide free confidential counseling.",
+      "exampleAz": "Əksər kampuslar artıq pulsuz məxfi psixoloji məsləhət təqdim edir.",
+      "clozeBlankEn": "counseling",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_med_rehabilitation",
+      "en": "rehabilitation",
+      "az": "reabilitasiya",
+      "ipa": "/ˌriːəˌbɪlɪˈteɪʃən/",
+      "phoneticHintAz": "«rii-ı-bil-i-TEY-şın» — sağlamlığın mərhələli bərpası",
+      "partOfSpeech": "noun",
+      "icon": "activity",
+      "collocationEn": "post-surgery rehabilitation",
+      "collocationAz": "əməliyyat sonrası bərpa",
+      "exampleEn": "Guided rehabilitation helps athletes return safely after injury.",
+      "exampleAz": "Nəzarətli reabilitasiya idmançıların zədədən sonra təhlükəsiz qayıtmasına kömək edir.",
+      "clozeBlankEn": "rehabilitation",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_preventive",
+      "en": "preventive",
+      "az": "profilaktik",
+      "acceptedEn": [
+        "preventative"
+      ],
+      "ipa": "/prɪˈventɪv/",
+      "phoneticHintAz": "«pri-VEN-tiv» — xəstəliyi öncədən önləyən",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "preventive medicine",
+      "collocationAz": "önləyici tibb",
+      "exampleEn": "Investing in preventive checkups saves public hospitals billions.",
+      "exampleAz": "Profilaktik müayinələrə sərmayə qoymaq xəstəxanalara milyardlara qənaət etdirir.",
+      "clozeBlankEn": "preventive",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_med_longevity",
+      "en": "longevity",
+      "az": "uzunömürlülük",
+      "ipa": "/lɒnˈdʒevəti/",
+      "phoneticHintAz": "«lon-CEV-ı-ti» — sağlam və uzun yaşama müddəti",
+      "partOfSpeech": "noun",
+      "icon": "sun",
+      "collocationEn": "promote longevity",
+      "collocationAz": "ömrü uzatmaq",
+      "exampleEn": "Strong social ties and clean diets are linked to longevity.",
+      "exampleAz": "Güclü sosial bağlar və təmiz qidalanma uzunömürlülüklə əlaqələndirilir.",
+      "clozeBlankEn": "longevity",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_med_life_expectancy",
+      "en": "life expectancy",
+      "az": "orta ömür uzunluğu",
+      "ipa": "/ˈlaɪf ɪkˌspektənsi/",
+      "phoneticHintAz": "«LAYF ik-SPEK-tın-si» — əhalinin gözlənilən yaşama müddəti",
+      "partOfSpeech": "noun",
+      "icon": "calendar",
+      "collocationEn": "rising life expectancy",
+      "collocationAz": "artan yaş həddi",
+      "exampleEn": "Modern vaccines have dramatically increased global life expectancy.",
+      "exampleAz": "Müasir peyvəndlər qlobal orta ömür uzunluğunu kəskin artırıb.",
+      "clozeBlankEn": "life expectancy",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_med_sedentary",
+      "en": "sedentary",
+      "az": "oturaq (hərəkətsiz)",
+      "ipa": "/ˈsedntri/",
+      "phoneticHintAz": "«SED-ın-tri» — günün çoxunu oturaraq keçirən",
+      "partOfSpeech": "adjective",
+      "icon": "laptop",
+      "collocationEn": "a sedentary lifestyle",
+      "collocationAz": "hərəkətsiz həyat tərzi",
+      "exampleEn": "Desk workers should counter a sedentary routine with daily walks.",
+      "exampleAz": "Masa arxasında işləyənlər oturaq rejimi gündəlik gəzintilərlə tarazlamalıdırlar.",
+      "clozeBlankEn": "sedentary",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_med_stamina",
+      "en": "stamina",
+      "az": "dözümlülük (fiziki)",
+      "ipa": "/ˈstæmɪnə/",
+      "phoneticHintAz": "«STƏM-i-nı» — uzun müddət yorulmadan davam gücü",
+      "partOfSpeech": "noun",
+      "icon": "activity",
+      "collocationEn": "build stamina",
+      "collocationAz": "fiziki gücü artırmaq",
+      "exampleEn": "Gradual swimming sessions build remarkable cardiovascular stamina.",
+      "exampleAz": "Mərhələli üzgüçülük məşqləri yüksək ürək-damar dözümlülüyü yaradır.",
+      "clozeBlankEn": "stamina",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_hydration",
+      "en": "hydration",
+      "az": "su balansı",
+      "ipa": "/haɪˈdreɪʃən/",
+      "phoneticHintAz": "«hay-DREY-şın» — orqanizmin kifayət qədər su qəbulu",
+      "partOfSpeech": "noun",
+      "icon": "droplet",
+      "collocationEn": "proper hydration",
+      "collocationAz": "düzgün su qəbulu",
+      "exampleEn": "Proper hydration prevents headaches during hot summer hikes.",
+      "exampleAz": "Düzgün su balansı isti yay yürüşlərində baş ağrısının qarşısını alır.",
+      "clozeBlankEn": "hydration",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_dosage",
+      "en": "dosage",
+      "az": "doza",
+      "ipa": "/ˈdəʊsɪdʒ/",
+      "phoneticHintAz": "«DOU-sic» — dərmanın təyin olunan qəbul miqdarı",
+      "partOfSpeech": "noun",
+      "icon": "pill",
+      "collocationEn": "the recommended dosage",
+      "collocationAz": "tövsiyə olunan miqdar",
+      "exampleEn": "Never exceed the printed dosage without consulting a doctor.",
+      "exampleAz": "Həkimlə məsləhətləşmədən yazılan dozanı heç vaxt aşma.",
+      "clozeBlankEn": "dosage",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_side_effect",
+      "en": "side effect",
+      "az": "yan təsir",
+      "ipa": "/ˈsaɪd ɪˌfekt/",
+      "phoneticHintAz": "«SAYD i-fekt» — dərmanın arzuolunmaz əlavə təsiri",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "a rare side effect",
+      "collocationAz": "nadir əlavə reaksiya",
+      "exampleEn": "Mild drowsiness is a common side effect of allergy tablets.",
+      "exampleAz": "Yüngül yuxululuq allergiya həblərinin geniş yayılmış yan təsiridir.",
+      "clozeBlankEn": "side effect",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_clinical_trial",
+      "en": "clinical trial",
+      "az": "klinik sınaq",
+      "ipa": "/ˌklɪnɪkl ˈtraɪəl/",
+      "phoneticHintAz": "«KLİN-i-kıl TRAY-ıl» — yeni dərmanın tibbi yoxlaması",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "pass a clinical trial",
+      "collocationAz": "tibbi sınaqdan keçmək",
+      "exampleEn": "Every new medicine undergoes a strict clinical trial before approval.",
+      "exampleAz": "Hər yeni dərman təsdiqdən əvvəl sərt klinik sınaqdan keçir.",
+      "clozeBlankEn": "clinical trial",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_med_healthcare",
+      "en": "healthcare",
+      "az": "səhiyyə xidməti",
+      "acceptedEn": [
+        "health care"
+      ],
+      "ipa": "/ˈhelθkeə/",
+      "phoneticHintAz": "«HELZ-keyr» — ortada dişarası «th» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "hospital",
+      "collocationEn": "universal healthcare",
+      "collocationAz": "ümumi tibbi xidmət",
+      "exampleEn": "Affordable primary healthcare reduces overcrowded emergency rooms.",
+      "exampleAz": "Əlçatan ilkin səhiyyə xidməti təcili yardım sıxlığını azaldır.",
+      "clozeBlankEn": "healthcare",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_med_paramedic",
+      "en": "paramedic",
+      "az": "təcili yardım mütəxəssisi",
+      "ipa": "/ˌpærəˈmedɪk/",
+      "phoneticHintAz": "«pə-rı-MED-ik» — ilkin tibbi xilasetmə işçisi",
+      "partOfSpeech": "noun",
+      "icon": "hospital",
+      "collocationEn": "call a paramedic",
+      "collocationAz": "təcili yardım çağırmaq",
+      "exampleEn": "Each trained paramedic stabilizes patients on the way to hospital.",
+      "exampleAz": "Hər təlimli təcili yardım mütəxəssisi xəstəxanaya gedərkən xəstənin vəziyyətini sabitləşdirir.",
+      "clozeBlankEn": "paramedic",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_specialist",
+      "en": "specialist",
+      "az": "ixtisaslı həkim",
+      "ipa": "/ˈspeʃəlɪst/",
+      "phoneticHintAz": "«SPEŞ-ı-list» — müəyyən sahə üzrə dar mütəxəssis",
+      "partOfSpeech": "noun",
+      "icon": "stethoscope",
+      "collocationEn": "see a specialist",
+      "collocationAz": "mütəxəssisə müraciət etmək",
+      "exampleEn": "Our family doctor referred him to a heart specialist.",
+      "exampleAz": "Ailə həkimimiz onu ürək üzrə ixtisaslı həkimə yönləndirdi.",
+      "clozeBlankEn": "specialist",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_med_screening",
+      "en": "screening",
+      "az": "profilaktik müayinə",
+      "ipa": "/ˈskriːnɪŋ/",
+      "phoneticHintAz": "«SKRİİ-nin» — xəstəliyi simptomsuz aşkarlama testi",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "routine screening",
+      "collocationAz": "planlı yoxlama",
+      "exampleEn": "Annual vision screening catches eye strain early in schoolchildren.",
+      "exampleAz": "İllik görmə müayinəsi məktəblilərdə göz yorğunluğunu erkən aşkarlayır.",
+      "clozeBlankEn": "screening",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_hygiene",
+      "en": "hygiene",
+      "az": "gigiyena",
+      "ipa": "/ˈhaɪdʒiːn/",
+      "phoneticHintAz": "«HAY-ciin» — təmizlik və sağlamlıq qaydaları",
+      "partOfSpeech": "noun",
+      "icon": "sparkles",
+      "collocationEn": "hand hygiene",
+      "collocationAz": "əl təmizliyi",
+      "exampleEn": "Simple hand hygiene remains one of the best defenses against germs.",
+      "exampleAz": "Sadə əl gigiyenası mikroblara qarşı ən yaxşı müdafiələrdən biridir.",
+      "clozeBlankEn": "hygiene",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_respiratory",
+      "en": "respiratory",
+      "az": "tənəffüs sisteminə aid",
+      "ipa": "/rəˈspɪrətri/",
+      "phoneticHintAz": "«rı-SPİR-ı-tri» — ağciyər və nəfəs yolları ilə bağlı",
+      "partOfSpeech": "adjective",
+      "icon": "hospital",
+      "collocationEn": "respiratory illness",
+      "collocationAz": "nəfəs yolu xəstəliyi",
+      "exampleEn": "Clean urban air significantly lowers respiratory hospital visits.",
+      "exampleAz": "Təmiz şəhər havası tənəffüs xəstəliklərinə görə xəstəxana müraciətlərini xeyli azaldır.",
+      "clozeBlankEn": "respiratory",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_med_cardiovascular",
+      "en": "cardiovascular",
+      "az": "ürək-damar",
+      "ipa": "/ˌkɑːdiəʊˈvæskjələ/",
+      "phoneticHintAz": "«kaa-di-ou-VƏS-kyu-lır» — vurğu «VƏS» hecasındadır; tibbi termindir",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "cardiovascular health",
+      "collocationAz": "ürək sağlamlığı",
+      "exampleEn": "Brisk cycling thirty minutes a day strengthens cardiovascular fitness.",
+      "exampleAz": "Gündə otuz dəqiqə sürətli velosiped sürmək ürək-damar sağlamlığını gücləndirir.",
+      "clozeBlankEn": "cardiovascular",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_addiction",
+      "en": "addiction",
+      "az": "asılılıq",
+      "ipa": "/əˈdɪkʃən/",
+      "phoneticHintAz": "«ı-DİK-şın» — zərərli vərdişdən qopa bilməmə",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "screen addiction",
+      "collocationAz": "ekran bağlılığı",
+      "exampleEn": "Limiting notifications helps teenagers avoid social media addiction.",
+      "exampleAz": "Bildirişləri məhdudlaşdırmaq yeniyetmələrə sosial media asılılığından qorunmağa kömək edir.",
+      "clozeBlankEn": "addiction",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_med_mindfulness",
+      "en": "mindfulness",
+      "az": "şüurlu diqqət (zehn rahatlığı)",
+      "ipa": "/ˈmaɪndflnəs/",
+      "phoneticHintAz": "«MAYND-fıl-nıs» — indiki ana sakit fokuslanma təcrübəsi",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "practice mindfulness",
+      "collocationAz": "sakit fokuslanma məşq etmək",
+      "exampleEn": "Ten minutes of quiet mindfulness eases exam stress.",
+      "exampleAz": "On dəqiqəlik sakit şüurlu diqqət imtahan stressini azaldır.",
+      "clozeBlankEn": "mindfulness",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_well_being",
+      "en": "well-being",
+      "az": "ümumi rifah və sağlamlıq",
+      "acceptedEn": [
+        "wellbeing"
+      ],
+      "ipa": "/ˌwelˈbiːɪŋ/",
+      "phoneticHintAz": "«wel-Bİİ-in» — fiziki və ruhi rahatlıq halı",
+      "partOfSpeech": "noun",
+      "icon": "smile",
+      "collocationEn": "mental well-being",
+      "collocationAz": "psixoloji rahatlıq",
+      "exampleEn": "Green neighborhood parks boost residents' daily well-being.",
+      "exampleAz": "Yaşıl məhəllə parkları sakinlərin gündəlik rifahını yüksəldir.",
+      "clozeBlankEn": "well-being",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_med_mortality",
+      "en": "mortality",
+      "az": "ölüm göstəricisi",
+      "ipa": "/mɔːˈtæləti/",
+      "phoneticHintAz": "«mor-TƏL-ı-ti» — demoqrafik və tibbi statistika termini",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "lower mortality rates",
+      "collocationAz": "ölüm faizini azaltmaq",
+      "exampleEn": "Clean maternity clinics dramatically lowered infant mortality.",
+      "exampleAz": "Təmiz doğum klinikaları körpə ölüm göstəricisini kəskin azaltdı.",
+      "clozeBlankEn": "mortality",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_med_antibody",
+      "en": "antibody",
+      "az": "antitel",
+      "ipa": "/ˈæntibɒdi/",
+      "phoneticHintAz": "«ƏN-ti-bo-di» — mikroblarla mübarizə aparan zülal",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "produce an antibody",
+      "collocationAz": "qoruyucu zülal yaratmaq",
+      "exampleEn": "After vaccination, the body builds a protective antibody response.",
+      "exampleAz": "Peyvənddən sonra bədən qoruyucu antitel reaksiyası formalaşdırır.",
+      "clozeBlankEn": "antibody",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_med_pathogen",
+      "en": "pathogen",
+      "az": "xəstəliktörədici mikrob",
+      "ipa": "/ˈpæθədʒən/",
+      "phoneticHintAz": "«PƏS-ı-cın» — virus və ya bakteriya kimi mikrob",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "a harmful pathogen",
+      "collocationAz": "zərərli bakteriya",
+      "exampleEn": "Boiling untreated river water eliminates almost every pathogen.",
+      "exampleAz": "Təmizlənməmiş çay suyunu qaynatmaq demək olar ki, hər xəstəliktörədicini məhv edir.",
+      "clozeBlankEn": "pathogen",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_med_prognosis",
+      "en": "prognosis",
+      "az": "tibbi proqnoz",
+      "ipa": "/prɒɡˈnəʊsɪs/",
+      "phoneticHintAz": "«proq-NOU-sis» — xəstəliyin gedişi barədə həkim rəyi",
+      "partOfSpeech": "noun",
+      "icon": "stethoscope",
+      "collocationEn": "a positive prognosis",
+      "collocationAz": "yaxşı sağalma gözləntisi",
+      "exampleEn": "With early therapy, the doctor gave an encouraging prognosis.",
+      "exampleAz": "Erkən terapiya ilə həkim ümidverici tibbi proqnoz verdi.",
+      "clozeBlankEn": "prognosis",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_cholesterol",
+      "en": "cholesterol",
+      "az": "xolesterin",
+      "ipa": "/kəˈlestərɒl/",
+      "phoneticHintAz": "«kı-LES-tı-rol» — qandakı yağabənzər maddə",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "lower cholesterol",
+      "collocationAz": "qan yağını azaltmaq",
+      "exampleEn": "Oats, nuts, and olive oil help keep blood cholesterol healthy.",
+      "exampleAz": "Yulaf, qoz və zeytun yağı qanda xolesterini sağlam səviyyədə saxlayır.",
+      "clozeBlankEn": "cholesterol",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_placebo",
+      "en": "placebo",
+      "az": "plasebo",
+      "ipa": "/pləˈsiːbəʊ/",
+      "phoneticHintAz": "«plı-Sİİ-bou» — təsirsiz nəzarət maddəsi",
+      "partOfSpeech": "noun",
+      "icon": "pill",
+      "collocationEn": "the placebo effect",
+      "collocationAz": "psixoloji inam təsiri",
+      "exampleEn": "Researchers compared the new pill against a harmless placebo.",
+      "exampleAz": "Tədqiqatçılar yeni həbi zərərsiz plasebo ilə müqayisə etdilər.",
+      "clozeBlankEn": "placebo",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_med_ward",
+      "en": "ward",
+      "az": "xəstəxana palatası",
+      "ipa": "/wɔːd/",
+      "phoneticHintAz": "«WORD» — şöbədəki xəstə otağı",
+      "partOfSpeech": "noun",
+      "icon": "hospital",
+      "collocationEn": "a children's ward",
+      "collocationAz": "uşaq şöbəsi",
+      "exampleEn": "Bright murals made the pediatric ward feel warmer for kids.",
+      "exampleAz": "Parlaq divar rəsmləri uşaq palatasını körpələr üçün daha səmimi etdi.",
+      "clozeBlankEn": "ward",
+      "register": "academic",
+      "ieltsTopics": [
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_med_sterile",
+      "en": "sterile",
+      "az": "steril (mikrobsuz)",
+      "ipa": "/ˈsteraɪl/",
+      "phoneticHintAz": "«STER-ayl» — tam dezinfeksiya edilmiş",
+      "partOfSpeech": "adjective",
+      "icon": "sparkles",
+      "collocationEn": "sterile instruments",
+      "collocationAz": "təmizlənmiş alətlər",
+      "exampleEn": "Surgeons work strictly with sterile tools inside the operating room.",
+      "exampleAz": "Cərrahlar əməliyyat otağında yalnız steril alətlərlə işləyirlər.",
+      "clozeBlankEn": "sterile",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    }
+  ]
+}

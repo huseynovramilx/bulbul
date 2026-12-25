@@ -1,0 +1,962 @@
+{
+  "id": "b2-ielts-society",
+  "cefrLevel": "B2",
+  "titleAz": "Media, Cəmiyyət və Qloballaşma",
+  "titleEn": "Media, Society & Globalization",
+  "descriptionAz": "Media savadlılığı, demoqrafiya, miqrasiya və sosial trendlər üzrə 50 IELTS B2 sözü.",
+  "theme": "plum",
+  "icon": "globe",
+  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "words": [
+    {
+      "id": "vlex_soc_misinformation",
+      "en": "misinformation",
+      "az": "yanlış məlumat",
+      "ipa": "/ˌmɪsɪnfəˈmeɪʃən/",
+      "phoneticHintAz": "«mis-in-fır-MEY-şın» — bilmədən yayılan səhv xəbər",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "combat misinformation",
+      "collocationAz": "saxta xəbərlə mübarizə",
+      "exampleEn": "Media literacy lessons help teens recognize online misinformation.",
+      "exampleAz": "Media savadlılığı dərsləri yeniyetmələrə onlayn yanlış məlumatı tanımağa kömək edir.",
+      "clozeBlankEn": "misinformation",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_soc_disinformation",
+      "en": "disinformation",
+      "az": "dezinformasiya",
+      "ipa": "/ˌdɪsɪnfəˈmeɪʃən/",
+      "phoneticHintAz": "«dis-in-fır-MEY-şın» — bilərəkdən yayılan aldadıcı məlumat",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "spread disinformation",
+      "collocationAz": "qəsdən yalan yaymaq",
+      "exampleEn": "Fact-checking networks expose coordinated disinformation campaigns.",
+      "exampleAz": "Fakt yoxlama şəbəkələri planlı dezinformasiya kampaniyalarını ifşa edir.",
+      "clozeBlankEn": "disinformation",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_soc_journalism",
+      "en": "journalism",
+      "az": "jurnalistika",
+      "ipa": "/ˈdʒɜːnəlɪzəm/",
+      "phoneticHintAz": "«CÖR-nı-li-zım» — peşəkar xəbər və araşdırma işi",
+      "partOfSpeech": "noun",
+      "icon": "newspaper",
+      "collocationEn": "investigative journalism",
+      "collocationAz": "araşdırmaçı mətbuat",
+      "exampleEn": "Independent journalism holds powerful institutions accountable.",
+      "exampleAz": "Müstəqil jurnalistika güclü qurumları hesabatlı saxlayır.",
+      "clozeBlankEn": "journalism",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_soc_editorial",
+      "en": "editorial",
+      "az": "redaksiya məqaləsi",
+      "ipa": "/ˌedɪˈtɔːriəl/",
+      "phoneticHintAz": "«ed-i-TOR-i-ıl» — qəzetin mövqeyini əks etdirən rəy yazısı",
+      "partOfSpeech": "noun",
+      "icon": "newspaper",
+      "collocationEn": "an editorial column",
+      "collocationAz": "baş məqalə sütunu",
+      "exampleEn": "Sunday's editorial praised the city's new public bike paths.",
+      "exampleAz": "Bazar günkü redaksiya məqaləsi şəhərin yeni velosiped yollarını təriflədi.",
+      "clozeBlankEn": "editorial",
+      "register": "academic",
+      "ieltsTopics": [
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_soc_tabloid",
+      "en": "tabloid",
+      "az": "bulvar mətbuatı",
+      "ipa": "/ˈtæblɔɪd/",
+      "phoneticHintAz": "«TƏB-loyd» — sensasiyalı və yüngül xəbər qəzeti",
+      "partOfSpeech": "noun",
+      "icon": "newspaper",
+      "collocationEn": "a celebrity tabloid",
+      "collocationAz": "sensasiya qəzeti",
+      "exampleEn": "Serious readers rarely rely on a gossip tabloid for facts.",
+      "exampleAz": "Ciddi oxucular faktlar üçün nadir hallarda bulvar mətbuatına güvənirlər.",
+      "clozeBlankEn": "tabloid",
+      "register": "academic",
+      "ieltsTopics": [
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_soc_echo_chamber",
+      "en": "echo chamber",
+      "az": "əks-səda qabığı (qapalı mühit)",
+      "ipa": "/ˈekəʊ ˌtʃeɪmbə/",
+      "phoneticHintAz": "«EK-ou ÇEYM-bır» — yalnız eyni fikirlərin eşidildiyi mühit",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "an online echo chamber",
+      "collocationAz": "birtərəfli sosial lent",
+      "exampleEn": "Reading diverse viewpoints helps you escape an algorithmic echo chamber.",
+      "exampleAz": "Fərqli baxışları oxumaq alqoritmik əks-səda qabığından çıxmağa kömək edir.",
+      "clozeBlankEn": "echo chamber",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_soc_viral",
+      "en": "viral",
+      "az": "viral (sürətlə yayılan)",
+      "ipa": "/ˈvaɪrəl/",
+      "phoneticHintAz": "«VAY-rıl» — internetdə milyonlara saniyələr içində çatan",
+      "partOfSpeech": "adjective",
+      "icon": "zap",
+      "collocationEn": "go viral",
+      "collocationAz": "sürətlə məşhurlaşmaq",
+      "exampleEn": "A short video about Baku's old booksellers went viral overnight.",
+      "exampleAz": "Bakının köhnə kitab satıcıları haqqında qısa video bir gecədə viral oldu.",
+      "clozeBlankEn": "viral",
+      "register": "neutral",
+      "ieltsTopics": [
+        "media",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_soc_influencer",
+      "en": "influencer",
+      "az": "influenser (rəy lideri)",
+      "ipa": "/ˈɪnfluənsə/",
+      "phoneticHintAz": "«İN-flu-ın-sır» — sosial mediada geniş auditoriyaya təsir edən",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "a travel influencer",
+      "collocationAz": "sosial media siması",
+      "exampleEn": "Consumers expect every paid influencer to label sponsored posts.",
+      "exampleAz": "İstifadəçilər hər ödənişli influenserdən reklam paylaşımlarını işarələməyi gözləyirlər.",
+      "clozeBlankEn": "influencer",
+      "register": "neutral",
+      "ieltsTopics": [
+        "media",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_soc_privacy",
+      "en": "privacy",
+      "az": "məxfilik",
+      "ipa": "/ˈprɪvəsi/",
+      "phoneticHintAz": "«PRİV-ı-si» — ABŞ-da «PRAY-vı-si» kimi də oxunur",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "digital privacy",
+      "collocationAz": "şəxsi məlumat qoruması",
+      "exampleEn": "Strong privacy settings limit how apps track your location.",
+      "exampleAz": "Güclü məxfilik tənzimləmələri tətbiqlərin məkanını izləməsini məhdudlaşdırır.",
+      "clozeBlankEn": "privacy",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_soc_surveillance",
+      "en": "surveillance",
+      "az": "müşahidə (nəzarət)",
+      "ipa": "/sɜːˈveɪləns/",
+      "phoneticHintAz": "«sör-VEY-lıns» — kamera və ya rəqəmsal izləmə",
+      "partOfSpeech": "noun",
+      "icon": "camera",
+      "collocationEn": "mass surveillance",
+      "collocationAz": "kütləvi izləmə",
+      "exampleEn": "Citizens debate where street surveillance stops protecting privacy.",
+      "exampleAz": "Vətəndaşlar küçə müşahidəsinin harada məxfiliyi pozduğunu müzakirə edirlər.",
+      "clozeBlankEn": "surveillance",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_soc_data_breach",
+      "en": "data breach",
+      "az": "məlumat sızması",
+      "ipa": "/ˈdeɪtə briːtʃ/",
+      "phoneticHintAz": "«DEY-tı briiç» — şəxsi bazanın icazəsiz ələ keçirilməsi",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "report a data breach",
+      "collocationAz": "sızmanı bildirmək",
+      "exampleEn": "Companies must notify users promptly after any data breach.",
+      "exampleAz": "Şirkətlər hər hansı məlumat sızmasından sonra istifadəçiləri dərhal xəbərdar etməlidirlər.",
+      "clozeBlankEn": "data breach",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_soc_demographics",
+      "en": "demographics",
+      "az": "demoqrafiya göstəriciləri",
+      "ipa": "/ˌdeməˈɡræfɪks/",
+      "phoneticHintAz": "«dem-ı-QRƏF-iks» — əhalinin yaş, gəlir və bölgü quruluşu",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "shifting demographics",
+      "collocationAz": "dəyişən əhali tərkibi",
+      "exampleEn": "City planners analyze local demographics before opening new schools.",
+      "exampleAz": "Şəhər planlaşdırıcıları yeni məktəblər açmazdan əvvəl demoqrafik göstəriciləri təhlil edirlər.",
+      "clozeBlankEn": "demographics",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_soc_aging_population",
+      "en": "aging population",
+      "az": "yaşlanan əhali",
+      "acceptedEn": [
+        "ageing population"
+      ],
+      "ipa": "/ˈeɪdʒɪŋ ˌpɒpjəˈleɪʃən/",
+      "phoneticHintAz": "«EY-cin pop-yu-LEY-şın» — yaşlıların payının artması",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "support an aging population",
+      "collocationAz": "yaşlı nəslə qayğı",
+      "exampleEn": "An aging population increases demand for community health clinics.",
+      "exampleAz": "Yaşlanan əhali icma sağlamlıq klinikalarına tələbatı artırır.",
+      "clozeBlankEn": "aging population",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_soc_birth_rate",
+      "en": "birth rate",
+      "az": "doğum səviyyəsi",
+      "ipa": "/ˈbɜːθ reɪt/",
+      "phoneticHintAz": "«BÖRZ reyt» — əhali üzrə illik doğum nisbəti",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "a declining birth rate",
+      "collocationAz": "azalan doğum göstəricisi",
+      "exampleEn": "Affordable childcare can help stabilize a falling birth rate.",
+      "exampleAz": "Əlçatan uşaq baxçaları azalan doğum səviyyəsini sabitləşdirməyə kömək edə bilər.",
+      "clozeBlankEn": "birth rate",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_soc_migration",
+      "en": "migration",
+      "az": "miqrasiya",
+      "ipa": "/maɪˈɡreɪʃən/",
+      "phoneticHintAz": "«may-QREY-şın» — insanların başqa yerə köçməsi",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "rural-to-urban migration",
+      "collocationAz": "kənddən şəhərə köç",
+      "exampleEn": "Seasonal job opportunities often drive regional migration.",
+      "exampleAz": "Mövsümi iş imkanları çox vaxt regional miqrasiyanı sürətləndirir.",
+      "clozeBlankEn": "migration",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_soc_immigration",
+      "en": "immigration",
+      "az": "immiqrasiya (ölkəyə köç)",
+      "ipa": "/ˌɪmɪˈɡreɪʃən/",
+      "phoneticHintAz": "«im-i-QREY-şın» — başqa ölkədən daimi yaşamağa gəlmə",
+      "partOfSpeech": "noun",
+      "icon": "plane",
+      "collocationEn": "skilled immigration",
+      "collocationAz": "ixtisaslı kadr köçü",
+      "exampleEn": "Clear immigration pathways attract doctors and software engineers.",
+      "exampleAz": "Aydın immiqrasiya qaydaları həkimləri və proqram mühəndislərini cəlb edir.",
+      "clozeBlankEn": "immigration",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_soc_refugee",
+      "en": "refugee",
+      "az": "qaçqın",
+      "ipa": "/ˌrefjuˈdʒiː/",
+      "phoneticHintAz": "«ref-yu-Cİİ» — münaqişədən və ya fəlakətdən qaçan şəxs",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "support a refugee",
+      "collocationAz": "köçkünə dəstək olmaq",
+      "exampleEn": "Language classes help every newly arrived refugee rebuild life.",
+      "exampleAz": "Dil kursları yeni gələn hər qaçqının həyatını yenidən qurmasına kömək edir.",
+      "clozeBlankEn": "refugee",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_soc_integration",
+      "en": "integration",
+      "az": "inteqrasiya",
+      "ipa": "/ˌɪntɪˈɡreɪʃən/",
+      "phoneticHintAz": "«in-ti-QREY-şın» — cəmiyyətə uyğunlaşıb qovuşma",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "social integration",
+      "collocationAz": "cəmiyyətə qovuşma",
+      "exampleEn": "Community sports clubs foster warm integration among newcomers.",
+      "exampleAz": "İcma idman klubları yeni gələnlər arasında səmimi inteqrasiyanı gücləndirir.",
+      "clozeBlankEn": "integration",
+      "register": "academic",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_soc_inclusion",
+      "en": "inclusion",
+      "az": "inklüzivlik (cəlb edilmə)",
+      "ipa": "/ɪnˈkluːʒən/",
+      "phoneticHintAz": "«in-KLUU-jın» — hər kəsin bərabər iştirakının təmini",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "educational inclusion",
+      "collocationAz": "bərabər təhsil mühiti",
+      "exampleEn": "Accessible classrooms turn inclusion into daily reality.",
+      "exampleAz": "Əlçatan sinif otaqları inklüzivliyi gündəlik reallığa çevirir.",
+      "clozeBlankEn": "inclusion",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_soc_stereotype",
+      "en": "stereotype",
+      "az": "stereotip",
+      "ipa": "/ˈsteriətaɪp/",
+      "phoneticHintAz": "«STER-i-ı-tayp» — qrup haqqında bəsitləşdirilmiş qəlib fikir",
+      "partOfSpeech": "noun",
+      "icon": "frown",
+      "collocationEn": "challenge a stereotype",
+      "collocationAz": "qəlib fikri qırmaq",
+      "exampleEn": "Travel and reading quickly dismantle every narrow cultural stereotype.",
+      "exampleAz": "Səyahət və mütaliə hər dar mədəni stereotipi tez dağıdır.",
+      "clozeBlankEn": "stereotype",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_soc_prejudice",
+      "en": "prejudice",
+      "az": "qərəzli yanaşma",
+      "ipa": "/ˈpredʒədɪs/",
+      "phoneticHintAz": "«PREC-ı-dis» — fakt olmadan mənfi rəy",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "overcome prejudice",
+      "collocationAz": "ön mühakiməni aşmaq",
+      "exampleEn": "Open dialogue between generations reduces mutual prejudice.",
+      "exampleAz": "Nəsillər arasında açıq dialoq qarşılıqlı qərəzli yanaşmanı azaldır.",
+      "clozeBlankEn": "prejudice",
+      "register": "academic",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_soc_discrimination",
+      "en": "discrimination",
+      "az": "ayrı-seçkilik",
+      "ipa": "/dɪˌskrɪmɪˈneɪʃən/",
+      "phoneticHintAz": "«di-skrim-i-NEY-şın» — haqsız fərqli rəftar",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "prevent discrimination",
+      "collocationAz": "haqsız fərq qoymamaq",
+      "exampleEn": "Modern labor laws forbid hiring discrimination based on age.",
+      "exampleAz": "Müasir əmək qanunları yaşa görə işə qəbul ayrı-seçkiliyini qadağan edir.",
+      "clozeBlankEn": "discrimination",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_soc_social_mobility",
+      "en": "social mobility",
+      "az": "sosial yüksəliş imkanı",
+      "ipa": "/ˌsəʊʃl məʊˈbɪləti/",
+      "phoneticHintAz": "«SOU-şıl mou-BİL-ı-ti» — həyat və gəlir pilləsində irəliləmə",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "boost social mobility",
+      "collocationAz": "irəliləmə şansını artırmaq",
+      "exampleEn": "Quality rural schools are essential for upward social mobility.",
+      "exampleAz": "Keyfiyyətli kənd məktəbləri sosial yüksəliş imkanı üçün zəruridir.",
+      "clozeBlankEn": "social mobility",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_soc_consumerism",
+      "en": "consumerism",
+      "az": "istehlakçılıq",
+      "ipa": "/kənˈsjuːmərɪzəm/",
+      "phoneticHintAz": "«kın-SYUU-mı-ri-zım» — daim yeni əşya alma meyli",
+      "partOfSpeech": "noun",
+      "icon": "shopping",
+      "collocationEn": "excessive consumerism",
+      "collocationAz": "hədsiz alış-veriş meyli",
+      "exampleEn": "Fast fashion fuels impulsive consumerism and textile waste.",
+      "exampleAz": "Sürətli moda impulsiv istehlakçılığı və tekstil tullantısını artırır.",
+      "clozeBlankEn": "consumerism",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_soc_minimalism",
+      "en": "minimalism",
+      "az": "minimalizm",
+      "ipa": "/ˈmɪnɪməlɪzəm/",
+      "phoneticHintAz": "«MİN-i-mı-li-zım» — yalnız zəruri əşyalarla sadə yaşam",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "embrace minimalism",
+      "collocationAz": "sadə həyat seçmək",
+      "exampleEn": "Many young professionals choose minimalism to reduce clutter.",
+      "exampleAz": "Bir çox gənc mütəxəssis artıq əşyaları azaltmaq üçün minimalizmi seçir.",
+      "clozeBlankEn": "minimalism",
+      "register": "academic",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_soc_polarization",
+      "en": "polarization",
+      "az": "qütbləşmə",
+      "acceptedEn": [
+        "polarisation"
+      ],
+      "ipa": "/ˌpəʊləraɪˈzeɪʃən/",
+      "phoneticHintAz": "«pou-lı-ray-ZEY-şın» — cəmiyyətin kəskin əks düşərgələrə bölünməsi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "reduce polarization",
+      "collocationAz": "ayrılığı yumşaltmaq",
+      "exampleEn": "Respectful local forums help soften online political polarization.",
+      "exampleAz": "Hörmətli yerli müzakirələr onlayn siyasi qütbləşməni yumşaltmağa kömək edir.",
+      "clozeBlankEn": "polarization",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_soc_philanthropy",
+      "en": "philanthropy",
+      "az": "xeyriyyəçilik",
+      "ipa": "/fɪˈlænθrəpi/",
+      "phoneticHintAz": "«fi-LƏN-srı-pi» — ictimai rifah üçün böyük ianə və dəstək",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "corporate philanthropy",
+      "collocationAz": "şirkət xeyriyyəsi",
+      "exampleEn": "Private philanthropy funded scholarships for gifted music students.",
+      "exampleAz": "Özəl xeyriyyəçilik istedadlı musiqi tələbələri üçün təqaüdləri maliyyələşdirdi.",
+      "clozeBlankEn": "philanthropy",
+      "register": "academic",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_soc_charity",
+      "en": "charity",
+      "az": "xeyriyyə fondu",
+      "ipa": "/ˈtʃærəti/",
+      "phoneticHintAz": "«ÇƏ-rı-ti» — ehtiyacı olanlara yardım edən təşkilat",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "donate to charity",
+      "collocationAz": "yardım fonduna ianə etmək",
+      "exampleEn": "Proceeds from the marathon went to a children's literacy charity.",
+      "exampleAz": "Marafondan əldə edilən vəsait uşaqların savadlılıq fonduna yönəldildi.",
+      "clozeBlankEn": "charity",
+      "register": "neutral",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_soc_solidarity",
+      "en": "solidarity",
+      "az": "həmrəylik",
+      "ipa": "/ˌsɒlɪˈdærəti/",
+      "phoneticHintAz": "«so-li-DƏ-rı-ti» — çətin anda birlik və dəstək",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "show solidarity",
+      "collocationAz": "birlik nümayiş etdirmək",
+      "exampleEn": "Neighbors displayed remarkable solidarity during the winter storm.",
+      "exampleAz": "Qış tufanı zamanı qonşular gözəl həmrəylik nümayiş etdirdilər.",
+      "clozeBlankEn": "solidarity",
+      "register": "academic",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_soc_generation_gap",
+      "en": "generation gap",
+      "az": "nəsillərarası fərq",
+      "ipa": "/ˌdʒenəˈreɪʃən ɡæp/",
+      "phoneticHintAz": "«cen-ı-REY-şın qap» — böyüklərlə gənclərin baxış fərqi",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "bridge the generation gap",
+      "collocationAz": "nəsilləri yaxınlaşdırmaq",
+      "exampleEn": "Teaching grandparents video calls quickly narrows the generation gap.",
+      "exampleAz": "Nənə-babalara video zəng öyrətmək nəsillərarası fərqi tez azaldır.",
+      "clozeBlankEn": "generation gap",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "family"
+      ]
+    },
+    {
+      "id": "vlex_soc_nuclear_family",
+      "en": "nuclear family",
+      "az": "kiçik ailə (valideyn və uşaqlar)",
+      "ipa": "/ˌnjuːkliə ˈfæməli/",
+      "phoneticHintAz": "«NYUU-kli-ır FƏM-ı-li» — yalnız ana, ata və övladlardan ibarət ailə",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "a modern nuclear family",
+      "collocationAz": "müasir ailə modeli",
+      "exampleEn": "Urban apartments are mostly designed for a nuclear family.",
+      "exampleAz": "Şəhər mənzilləri əsasən kiçik ailə üçün layihələndirilir.",
+      "clozeBlankEn": "nuclear family",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "family"
+      ]
+    },
+    {
+      "id": "vlex_soc_extended_family",
+      "en": "extended family",
+      "az": "geniş ailə",
+      "ipa": "/ɪkˌstendɪd ˈfæməli/",
+      "phoneticHintAz": "«ik-STEN-did FƏM-ı-li» — nənə, baba və qohumları da əhatə edən",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "an extended family gathering",
+      "collocationAz": "böyük qohum məclisi",
+      "exampleEn": "Novruz dinners bring the entire extended family around one table.",
+      "exampleAz": "Novruz süfrələri bütün geniş ailəni bir masa ətrafına toplayır.",
+      "clozeBlankEn": "extended family",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "family"
+      ]
+    },
+    {
+      "id": "vlex_soc_work_life_balance",
+      "en": "work-life balance",
+      "az": "iş və şəxsi həyat tarazlığı",
+      "ipa": "/ˌwɜːklaɪf ˈbæləns/",
+      "phoneticHintAz": "«wörk-layf BƏL-ıns» — karyera ilə istirahətin düzgün nisbəti",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "healthy work-life balance",
+      "collocationAz": "sağlam rejim",
+      "exampleEn": "Flexible schedules help parents preserve a healthy work-life balance.",
+      "exampleAz": "Çevik qrafiklər valideynlərə sağlam iş-həyat tarazlığını qorumağa kömək edir.",
+      "clozeBlankEn": "work-life balance",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_soc_peer_pressure",
+      "en": "peer pressure",
+      "az": "həmyaşıd təzyiqi",
+      "ipa": "/ˈpɪə ˌpreʃə/",
+      "phoneticHintAz": "«PİR PREŞ-ır» — dost qrupunun davranışa təsiri",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "resist peer pressure",
+      "collocationAz": "qrup təsirinə uymamaq",
+      "exampleEn": "Self-confidence helps adolescents resist negative peer pressure.",
+      "exampleAz": "Özünəinam yeniyetmələrə mənfi həmyaşıd təzyiqinə qarşı durmağa kömək edir.",
+      "clozeBlankEn": "peer pressure",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_soc_social_cohesion",
+      "en": "social cohesion",
+      "az": "ictimai birlik",
+      "ipa": "/ˌsəʊʃl kəʊˈhiːʒən/",
+      "phoneticHintAz": "«SOU-şıl kou-Hİİ-jın» — cəmiyyətin ahəngdar bağlanması",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "strengthen social cohesion",
+      "collocationAz": "cəmiyyət birliyini gücləndirmək",
+      "exampleEn": "Shared public spaces like libraries strengthen social cohesion.",
+      "exampleAz": "Kitabxana kimi ortaq ictimai məkanlar ictimai birliyi gücləndirir.",
+      "clozeBlankEn": "social cohesion",
+      "register": "academic",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_soc_cultural_identity",
+      "en": "cultural identity",
+      "az": "mədəni kimlik",
+      "ipa": "/ˈkʌltʃərəl aɪˈdentəti/",
+      "phoneticHintAz": "«KAL-çı-rıl ay-DEN-tı-ti» — dil, irs və dəyərlərə bağlılıq",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "preserve cultural identity",
+      "collocationAz": "milli irsi qorumaq",
+      "exampleEn": "Folk music and literature keep our cultural identity alive.",
+      "exampleAz": "Xalq musiqisi və ədəbiyyatı mədəni kimliyimizi canlı saxlayır.",
+      "clozeBlankEn": "cultural identity",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_soc_globalization",
+      "en": "globalization",
+      "az": "qloballaşma",
+      "acceptedEn": [
+        "globalisation"
+      ],
+      "ipa": "/ˌɡləʊbəlaɪˈzeɪʃən/",
+      "phoneticHintAz": "«qlou-bı-lay-ZEY-şın» — ölkələrin iqtisadi-mədəni yaxınlaşması",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "economic globalization",
+      "collocationAz": "dünya inteqrasiyası",
+      "exampleEn": "Modern globalization connects small workshops with global buyers.",
+      "exampleAz": "Müasir qloballaşma kiçik emalatxanaları dünya alıcıları ilə birləşdirir.",
+      "clozeBlankEn": "globalization",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_soc_public_opinion",
+      "en": "public opinion",
+      "az": "ictimai rəy",
+      "ipa": "/ˌpʌblɪk əˈpɪnjən/",
+      "phoneticHintAz": "«PAB-lik ı-PİN-yın» — əhalinin ümumi mövqeyi",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "shape public opinion",
+      "collocationAz": "cəmiyyət fikrini formalaşdırmaq",
+      "exampleEn": "Open town meetings let leaders gauge genuine public opinion.",
+      "exampleAz": "Açıq şəhər görüşləri rəhbərlərə real ictimai rəyi ölçməyə imkan verir.",
+      "clozeBlankEn": "public opinion",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_soc_stigma",
+      "en": "stigma",
+      "az": "ictimai qınaq (damğa)",
+      "ipa": "/ˈstɪɡmə/",
+      "phoneticHintAz": "«STİQ-mı» — bir mövzuya qarşı haqsız mənfi münasibət",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "break the stigma",
+      "collocationAz": "qərəzi qırmaq",
+      "exampleEn": "Public awareness campaigns helped remove stigma around therapy.",
+      "exampleAz": "İctimai maarifləndirmə kampaniyaları terapiya ilə bağlı qınağı aradan qaldırmağa kömək etdi.",
+      "clozeBlankEn": "stigma",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_soc_norm",
+      "en": "norm",
+      "az": "ictimai norma",
+      "ipa": "/nɔːm/",
+      "phoneticHintAz": "«NORM» — cəmiyyətdə qəbul olunmuş adi qayda",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "a social norm",
+      "collocationAz": "qəbul olunmuş qayda",
+      "exampleEn": "Remote teamwork has quickly become the norm in tech companies.",
+      "exampleAz": "Uzaqdan komanda işi texnologiya şirkətlərində tez bir zamanda normaya çevrildi.",
+      "clozeBlankEn": "norm",
+      "register": "academic",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_soc_taboo",
+      "en": "taboo",
+      "az": "tabu (qadağan mövzu)",
+      "ipa": "/təˈbuː/",
+      "phoneticHintAz": "«tı-BUU» — danışılması uyğun sayılmayan mövzu",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "a cultural taboo",
+      "collocationAz": "toxunulmaz mövzu",
+      "exampleEn": "Discussing salaries openly used to be a workplace taboo.",
+      "exampleAz": "Maaşları açıq müzakirə etmək əvvəllər iş yerində tabu sayılırdı.",
+      "clozeBlankEn": "taboo",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_soc_altruism",
+      "en": "altruism",
+      "az": "fədakarlıq (təmənnasız qayğı)",
+      "ipa": "/ˈæltruɪzəm/",
+      "phoneticHintAz": "«ƏL-tru-i-zım» — qarşılıq gözləmədən başqasına yaxşılıq",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "genuine altruism",
+      "collocationAz": "təmənnasız yaxşılıq",
+      "exampleEn": "Blood donation is a quiet yet powerful act of altruism.",
+      "exampleAz": "Qan vermək sakit, lakin güclü fədakarlıq nümunəsidir.",
+      "clozeBlankEn": "altruism",
+      "register": "academic",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_soc_volunteerism",
+      "en": "volunteerism",
+      "az": "könüllülük hərəkatı",
+      "ipa": "/ˌvɒlənˈtɪərɪzəm/",
+      "phoneticHintAz": "«vo-lın-TİR-i-zım» — icma üçün təmənnasız çalışma mədəniyyəti",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "youth volunteerism",
+      "collocationAz": "gənclərin ictimai dəstəyi",
+      "exampleEn": "University clubs promote volunteerism at coastal cleanups.",
+      "exampleAz": "Universitet klubları sahil təmizliklərində könüllülüyü təşviq edir.",
+      "clozeBlankEn": "volunteerism",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_soc_grassroots",
+      "en": "grassroots",
+      "az": "yerli icma təşəbbüsü",
+      "ipa": "/ˌɡrɑːsˈruːts/",
+      "phoneticHintAz": "«qraas-RUUTS» — aşağıdan, sıravi insanların başlatdığı hərəkat",
+      "partOfSpeech": "adjective",
+      "icon": "leaf",
+      "collocationEn": "a grassroots movement",
+      "collocationAz": "ictimai təşəbbüs",
+      "exampleEn": "A grassroots campaign convinced the district to save the orchard.",
+      "exampleAz": "Yerli icma təşəbbüsü rayon rəhbərliyini meyvə bağını qorumağa inandırdı.",
+      "clozeBlankEn": "grassroots",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_soc_marginalized",
+      "en": "marginalized",
+      "az": "kənarda qalmış (həssas qrup)",
+      "acceptedEn": [
+        "marginalised"
+      ],
+      "ipa": "/ˈmɑːdʒɪnəlaɪzd/",
+      "phoneticHintAz": "«MAA-ci-nı-layzd» — imkanlardan kənar düşmüş qruplar",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "marginalized communities",
+      "collocationAz": "həssas təbəqələr",
+      "exampleEn": "Mobile clinics bring healthcare directly to marginalized villages.",
+      "exampleAz": "Səyyar klinikalar səhiyyəni birbaşa kənarda qalmış kəndlərə çatdırır.",
+      "clozeBlankEn": "marginalized",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_soc_class_divide",
+      "en": "class divide",
+      "az": "sosial təbəqə uçurumu",
+      "ipa": "/klɑːs dɪˈvaɪd/",
+      "phoneticHintAz": "«KLAAS di-VAYD» — gəlir qrupları arasındakı fərq",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "narrow the class divide",
+      "collocationAz": "sosial fərqi azaltmaq",
+      "exampleEn": "Free public libraries help bridge the educational class divide.",
+      "exampleAz": "Pulsuz ictimai kitabxanalar təhsildəki sosial təbəqə uçurumunu azaltmağa kömək edir.",
+      "clozeBlankEn": "class divide",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_soc_materialism",
+      "en": "materialism",
+      "az": "maddiyyatçılıq",
+      "ipa": "/məˈtɪəriəlɪzəm/",
+      "phoneticHintAz": "«mı-TİR-i-ı-li-zım» — maddi əşyalara həddən artıq dəyər vermə",
+      "partOfSpeech": "noun",
+      "icon": "shopping",
+      "collocationEn": "modern materialism",
+      "collocationAz": "əşya düşkünlüyü",
+      "exampleEn": "Studies link heavy materialism to lower long-term happiness.",
+      "exampleAz": "Araşdırmalar yüksək maddiyyatçılığı daha aşağı uzunmüddətli xoşbəxtliklə əlaqələndirir.",
+      "clozeBlankEn": "materialism",
+      "register": "academic",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_soc_asylum",
+      "en": "asylum",
+      "az": "sığınacaq (siyasi/humanitar)",
+      "ipa": "/əˈsaɪləm/",
+      "phoneticHintAz": "«ı-SAY-lım» — təhlükədən qorunma statusu",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "seek asylum",
+      "collocationAz": "qorunma istəmək",
+      "exampleEn": "International law outlines procedures for those seeking asylum.",
+      "exampleAz": "Beynəlxalq hüquq sığınacaq istəyənlər üçün prosedurları müəyyən edir.",
+      "clozeBlankEn": "asylum",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_soc_emigration",
+      "en": "emigration",
+      "az": "emiqrasiya (ölkədən köç)",
+      "ipa": "/ˌemɪˈɡreɪʃən/",
+      "phoneticHintAz": "«em-i-QREY-şın» — yaşamaq üçün ölkəni tərk etmə",
+      "partOfSpeech": "noun",
+      "icon": "plane",
+      "collocationEn": "skilled emigration",
+      "collocationAz": "beyin axını",
+      "exampleEn": "Better research grants help slow skilled emigration of scientists.",
+      "exampleAz": "Daha yaxşı tədqiqat qrantları alimlərin emiqrasiyasını ləngitməyə kömək edir.",
+      "clozeBlankEn": "emigration",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_soc_civic_engagement",
+      "en": "civic engagement",
+      "az": "ictimai fəallıq",
+      "ipa": "/ˈsɪvɪk ɪnˈɡeɪdʒmənt/",
+      "phoneticHintAz": "«SİV-ik in-QEYC-mınt» — icma həyatında fəal iştirak",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "boost civic engagement",
+      "collocationAz": "vətəndaş fəallığını artırmaq",
+      "exampleEn": "Neighborhood forums encourage lively civic engagement among youth.",
+      "exampleAz": "Məhəllə forumları gənclər arasında canlı ictimai fəallığı təşviq edir.",
+      "clozeBlankEn": "civic engagement",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ]
+    }
+  ]
+}

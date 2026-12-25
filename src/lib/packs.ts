@@ -126,6 +126,21 @@ const PACK_LOADERS: Record<string, () => Promise<{ default: unknown }>> = {
   "b1-feelings-people": () => import("@content/packs/b1-feelings-people.json"),
   "b2-ielts-environment": () =>
     import("@content/packs/b2-ielts-environment.json"),
+  "b2-ielts-economy": () => import("@content/packs/b2-ielts-economy.json"),
+  "b2-ielts-government": () =>
+    import("@content/packs/b2-ielts-government.json"),
+  "b2-ielts-health": () => import("@content/packs/b2-ielts-health.json"),
+  "b2-ielts-science": () => import("@content/packs/b2-ielts-science.json"),
+  "b2-ielts-society": () => import("@content/packs/b2-ielts-society.json"),
+  "b2-ielts-crime-justice": () =>
+    import("@content/packs/b2-ielts-crime-justice.json"),
+  "b2-ielts-urban-housing": () =>
+    import("@content/packs/b2-ielts-urban-housing.json"),
+  "b2-academic-verbs": () => import("@content/packs/b2-academic-verbs.json"),
+  "b2-ielts-linking-hedging": () =>
+    import("@content/packs/b2-ielts-linking-hedging.json"),
+  "b2-business-leadership": () =>
+    import("@content/packs/b2-business-leadership.json"),
 };
 
 const packCache = new Map<string, VocabPack>();

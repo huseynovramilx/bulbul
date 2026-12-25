@@ -1,0 +1,953 @@
+{
+  "id": "b2-ielts-science",
+  "cefrLevel": "B2",
+  "titleAz": "Elm, Süni İntellekt və İnnovasiya",
+  "titleEn": "Science, AI & Innovation",
+  "descriptionAz": "Elmi metod, avtomatlaşdırma, biotexnologiya və süni intellekt mövzuları üçün 50 B2 sözü.",
+  "theme": "indigo",
+  "icon": "lightbulb",
+  "ieltsBandHintAz": "IELTS 6.5 → 8.0 • Akademik",
+  "words": [
+    {
+      "id": "vlex_sci_automation",
+      "en": "automation",
+      "az": "avtomatlaşdırma",
+      "ipa": "/ˌɔːtəˈmeɪʃən/",
+      "phoneticHintAz": "«oo-tı-MEY-şın» — işlərin maşınlar tərəfindən icrası",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "factory automation",
+      "collocationAz": "zavod sistemləri",
+      "exampleEn": "Smart automation handles repetitive tasks while staff focus on design.",
+      "exampleAz": "Ağıllı avtomatlaşdırma təkrar işləri görür, əməkdaşlar isə dizayna fokuslanır.",
+      "clozeBlankEn": "automation",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_sci_robotics",
+      "en": "robotics",
+      "az": "robototexnika",
+      "ipa": "/rəʊˈbɒtɪks/",
+      "phoneticHintAz": "«rou-BOT-iks» — robotların layihələndirilməsi elmi",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "medical robotics",
+      "collocationAz": "tibbi robotlar",
+      "exampleEn": "Precision robotics now assists surgeons in delicate procedures.",
+      "exampleAz": "Dəqiq robototexnika artıq incə əməliyyatlarda cərrahlara kömək edir.",
+      "clozeBlankEn": "robotics",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_empirical",
+      "en": "empirical",
+      "az": "empirik (təcrübəyə əsaslanan)",
+      "ipa": "/ɪmˈpɪrɪkl/",
+      "phoneticHintAz": "«im-PİR-i-kıl» — müşahidə və faktlara söykənən",
+      "partOfSpeech": "adjective",
+      "icon": "search",
+      "collocationEn": "empirical evidence",
+      "collocationAz": "təcrübi sübut",
+      "exampleEn": "Good policy relies on solid empirical data rather than guesswork.",
+      "exampleAz": "Yaxşı siyasət təxminlərə deyil, möhkəm empirik məlumatlara əsaslanır.",
+      "clozeBlankEn": "empirical",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_sci_methodology",
+      "en": "methodology",
+      "az": "metodologiya",
+      "ipa": "/ˌmeθəˈdɒlədʒi/",
+      "phoneticHintAz": "«mes-ı-DOL-ı-ci» — tədqiqatın aparılma üsullar sistemi",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "research methodology",
+      "collocationAz": "araşdırma üsulu",
+      "exampleEn": "The paper explains its survey methodology in chapter two.",
+      "exampleAz": "Məqalə ikinci fəsildə sorğu metodologiyasını izah edir.",
+      "clozeBlankEn": "methodology",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_sci_variable",
+      "en": "variable",
+      "az": "dəyişən (amillər)",
+      "ipa": "/ˈveəriəbl/",
+      "phoneticHintAz": "«VEY-ri-ı-bıl» — təcrübədə dəyişə bilən göstərici",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "control a variable",
+      "collocationAz": "amili sabit saxlamaq",
+      "exampleEn": "Scientists change only one variable at a time to stay accurate.",
+      "exampleAz": "Alimlər dəqiq qalmaq üçün eyni anda yalnız bir dəyişəni dəyişdirirlər.",
+      "clozeBlankEn": "variable",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_correlation",
+      "en": "correlation",
+      "az": "korrelyasiya (qarşılıqlı əlaqə)",
+      "ipa": "/ˌkɒrəˈleɪʃən/",
+      "phoneticHintAz": "«ko-rı-LEY-şın» — iki göstərici arasında statistik bağ",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "a strong correlation",
+      "collocationAz": "güclü əlaqə",
+      "exampleEn": "The study found a clear correlation between sleep and memory.",
+      "exampleAz": "Araşdırma yuxu ilə yaddaş arasında aydın korrelyasiya tapdı.",
+      "clozeBlankEn": "correlation",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_causation",
+      "en": "causation",
+      "az": "səbəb-nəticə əlaqəsi",
+      "ipa": "/kɔːˈzeɪʃən/",
+      "phoneticHintAz": "«ko-ZEY-şın» — bir halın digərini birbaşa doğurması",
+      "partOfSpeech": "noun",
+      "icon": "arrow",
+      "collocationEn": "prove causation",
+      "collocationAz": "birbaşa səbəbi sübut etmək",
+      "exampleEn": "Statistics remind us that correlation alone never proves causation.",
+      "exampleAz": "Statistika xatırladır ki, təkcə əlaqə səbəb-nəticəni sübut etmir.",
+      "clozeBlankEn": "causation",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_genetics",
+      "en": "genetics",
+      "az": "genetika",
+      "ipa": "/dʒəˈnetɪks/",
+      "phoneticHintAz": "«cı-NET-iks» — irsiyyət və genlər haqqında elm",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "modern genetics",
+      "collocationAz": "müasir gen elmi",
+      "exampleEn": "Advances in genetics help crop scientists breed drought-tolerant wheat.",
+      "exampleAz": "Genetikadakı irəliləyişlər alimlərə quraqlığa davamlı buğda yetişdirməyə kömək edir.",
+      "clozeBlankEn": "genetics",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_sci_biotechnology",
+      "en": "biotechnology",
+      "az": "biotexnologiya",
+      "ipa": "/ˌbaɪəʊtekˈnɒlədʒi/",
+      "phoneticHintAz": "«bay-ou-tek-NOL-ı-ci» — canlı sistemlərlə texnoloji istehsal",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "green biotechnology",
+      "collocationAz": "ekoloji bio-elm",
+      "exampleEn": "Clean biotechnology produces plant-based alternatives to plastics.",
+      "exampleAz": "Təmiz biotexnologiya plastikin bitki mənşəli alternativlərini istehsal edir.",
+      "clozeBlankEn": "biotechnology",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_sci_nanotechnology",
+      "en": "nanotechnology",
+      "az": "nanotexnologiya",
+      "ipa": "/ˌnænəʊtekˈnɒlədʒi/",
+      "phoneticHintAz": "«nən-ou-tek-NOL-ı-ci» — atom səviyyəsində mühəndislik",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "nanotechnology filters",
+      "collocationAz": "nano süzgəclər",
+      "exampleEn": "Water filters built with nanotechnology purify brackish streams.",
+      "exampleAz": "Nanotexnologiya ilə hazırlanan su filtrləri şor suları təmizləyir.",
+      "clozeBlankEn": "nanotechnology",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_astronomy",
+      "en": "astronomy",
+      "az": "astronomiya",
+      "ipa": "/əˈstrɒnəmi/",
+      "phoneticHintAz": "«ı-STRON-ı-mi» — ulduzlar və kainat elmi",
+      "partOfSpeech": "noun",
+      "icon": "moon",
+      "collocationEn": "study astronomy",
+      "collocationAz": "kainatı öyrənmək",
+      "exampleEn": "Clear mountain skies near Shamakhi are ideal for astronomy.",
+      "exampleAz": "Şamaxı yaxınlığındakı aydın dağ səması astronomiya üçün idealdır.",
+      "clozeBlankEn": "astronomy",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_satellite",
+      "en": "satellite",
+      "az": "peyk",
+      "ipa": "/ˈsætəlaɪt/",
+      "phoneticHintAz": "«SƏT-ı-layt» — planet ətrafında fırlanan kosmik cihaz",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "a weather satellite",
+      "collocationAz": "hava müşahidə cihazı",
+      "exampleEn": "A communication satellite brings broadband to remote mountain towns.",
+      "exampleAz": "Rabitə peyki ucqar dağ qəsəbələrinə sürətli internet gətirir.",
+      "clozeBlankEn": "satellite",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_orbit",
+      "en": "orbit",
+      "az": "orbit",
+      "ipa": "/ˈɔːbɪt/",
+      "phoneticHintAz": "«OR-bit» — səma cisminin hərəkət trayektoriyası",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "enter orbit",
+      "collocationAz": "fəza yoluna çıxmaq",
+      "exampleEn": "The new earth-observation craft reached stable orbit on schedule.",
+      "exampleAz": "Yeni Yer müşahidə aparatı cədvələ uyğun sabit orbitə çıxdı.",
+      "clozeBlankEn": "orbit",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_gravity",
+      "en": "gravity",
+      "az": "cazibə qüvvəsi",
+      "ipa": "/ˈɡrævəti/",
+      "phoneticHintAz": "«QRƏV-ı-ti» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "zero gravity",
+      "collocationAz": "çəkisizlik",
+      "exampleEn": "Astronauts exercise daily to protect bones in low gravity.",
+      "exampleAz": "Kosmonavtlar zəif cazibə qüvvəsində sümükləri qorumaq üçün hər gün məşq edirlər.",
+      "clozeBlankEn": "gravity",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_radiation",
+      "en": "radiation",
+      "az": "radiasiya",
+      "ipa": "/ˌreɪdiˈeɪʃən/",
+      "phoneticHintAz": "«rey-di-EY-şın» — enerji şüalanması",
+      "partOfSpeech": "noun",
+      "icon": "sun",
+      "collocationEn": "solar radiation",
+      "collocationAz": "günəş şüalanması",
+      "exampleEn": "Earth's atmosphere shields life from harmful space radiation.",
+      "exampleAz": "Yerin atmosferi canlıları zərərli kosmik radiasiyadan qoruyur.",
+      "clozeBlankEn": "radiation",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_sci_molecule",
+      "en": "molecule",
+      "az": "molekul",
+      "ipa": "/ˈmɒlɪkjuːl/",
+      "phoneticHintAz": "«MOL-i-kyuul» — atomlardan ibarət ən kiçik maddə vahidi",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "a water molecule",
+      "collocationAz": "su zərrəciyi",
+      "exampleEn": "Every single water molecule holds two hydrogen atoms and oxygen.",
+      "exampleAz": "Hər su molekulu iki hidrogen və bir oksigen atomundan ibarətdir.",
+      "clozeBlankEn": "molecule",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_catalyst",
+      "en": "catalyst",
+      "az": "katalizator",
+      "ipa": "/ˈkætəlɪst/",
+      "phoneticHintAz": "«KƏT-ı-list» — prosesi və ya dəyişimi sürətləndirən amil",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "act as a catalyst",
+      "collocationAz": "sürətləndirici rol oynamaq",
+      "exampleEn": "Fast rail links often serve as a catalyst for regional growth.",
+      "exampleAz": "Sürətli dəmir yolu əlaqələri çox vaxt regional inkişaf üçün katalizator olur.",
+      "clozeBlankEn": "catalyst",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_sci_prototype",
+      "en": "prototype",
+      "az": "prototip",
+      "ipa": "/ˈprəʊtətaɪp/",
+      "phoneticHintAz": "«PROU-tı-tayp» — məhsulun ilk sınaq nümunəsi",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "test a prototype",
+      "collocationAz": "ilkin modeli yoxlamaq",
+      "exampleEn": "Engineers tested the electric ferry prototype on calm waters.",
+      "exampleAz": "Mühəndislər elektrikli bərə prototipini sakit sularda sınaqdan keçirdilər.",
+      "clozeBlankEn": "prototype",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_simulation",
+      "en": "simulation",
+      "az": "simulyasiya",
+      "ipa": "/ˌsɪmjəˈleɪʃən/",
+      "phoneticHintAz": "«sim-yu-LEY-şın» — real prosesin kompüterdə modellənməsi",
+      "partOfSpeech": "noun",
+      "icon": "laptop",
+      "collocationEn": "run a simulation",
+      "collocationAz": "model sınağı aparmaq",
+      "exampleEn": "Pilots train for rare storms inside a flight simulation.",
+      "exampleAz": "Pilotlar nadir tufanlar üçün uçuş simulyasiyasında təlim keçirlər.",
+      "clozeBlankEn": "simulation",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_neural_network",
+      "en": "neural network",
+      "az": "neyron şəbəkəsi",
+      "ipa": "/ˈnjʊərəl ˈnetwɜːk/",
+      "phoneticHintAz": "«NYU-rıl NET-wörk» — süni intellektin öyrənmə modeli",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "train a neural network",
+      "collocationAz": "Sİ modelini öyrətmək",
+      "exampleEn": "A trained neural network helps doctors spot tiny scan anomalies.",
+      "exampleAz": "Öyrədilmiş neyron şəbəkəsi həkimlərə skanlarda xırda fərqləri tapmağa kömək edir.",
+      "clozeBlankEn": "neural network",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_machine_learning",
+      "en": "machine learning",
+      "az": "maşın öyrənməsi",
+      "ipa": "/məˈʃiːn ˈlɜːnɪŋ/",
+      "phoneticHintAz": "«mı-ŞİİN LÖR-nin» — məlumatdan özü öyrənən proqram sahəsi",
+      "partOfSpeech": "noun",
+      "icon": "laptop",
+      "collocationEn": "apply machine learning",
+      "collocationAz": "ağıllı analiz tətbiq etmək",
+      "exampleEn": "Modern translation tools use machine learning to handle context.",
+      "exampleAz": "Müasir tərcümə alətləri konteksti anlamaq üçün maşın öyrənməsindən istifadə edir.",
+      "clozeBlankEn": "machine learning",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_biometrics",
+      "en": "biometrics",
+      "az": "biometrika",
+      "ipa": "/ˌbaɪəʊˈmetrɪks/",
+      "phoneticHintAz": "«bay-ou-MET-riks» — barmaq izi və üz tanıma texnologiyası",
+      "partOfSpeech": "noun",
+      "icon": "key",
+      "collocationEn": "use biometrics",
+      "collocationAz": "barmaq izi təsdiqi",
+      "exampleEn": "Airport gates use facial biometrics to speed up boarding.",
+      "exampleAz": "Hava limanı keçidləri miniyi sürətləndirmək üçün üz biometrikasından istifadə edir.",
+      "clozeBlankEn": "biometrics",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_virtual_reality",
+      "en": "virtual reality",
+      "az": "virtual reallıq",
+      "ipa": "/ˌvɜːtʃuəl riˈæləti/",
+      "phoneticHintAz": "«VÖR-çu-ıl ri-ƏL-ı-ti» — eynəklə yaradılan rəqəmsal mühit",
+      "partOfSpeech": "noun",
+      "icon": "tv",
+      "collocationEn": "virtual reality headset",
+      "collocationAz": "VR eynəyi",
+      "exampleEn": "Architects use virtual reality so clients can walk inside plans.",
+      "exampleAz": "Memarlar müştərilərin planların içini gəzməsi üçün virtual reallıqdan istifadə edirlər.",
+      "clozeBlankEn": "virtual reality",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_wearable",
+      "en": "wearable",
+      "az": "taxılan ağıllı cihaz",
+      "ipa": "/ˈweərəbl/",
+      "phoneticHintAz": "«WEY-rı-bıl» — ağıllı saat və ya bilərzik kimi texnologiya",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "a fitness wearable",
+      "collocationAz": "sağlamlıq bilərziyi",
+      "exampleEn": "A simple wrist wearable tracks daily steps and sleep quality.",
+      "exampleAz": "Sadə bilək cihazı gündəlik addımları və yuxu keyfiyyətini izləyir.",
+      "clozeBlankEn": "wearable",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_sci_semiconductor",
+      "en": "semiconductor",
+      "az": "yarımkeçirici",
+      "ipa": "/ˌsemikənˈdʌktə/",
+      "phoneticHintAz": "«sem-i-kın-DAK-tır» — mikroçiplərin əsas materialı",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "a semiconductor chip",
+      "collocationAz": "elektron çip",
+      "exampleEn": "Every smartphone relies on a tiny silicon semiconductor.",
+      "exampleAz": "Hər smartfon kiçik silikon yarımkeçiriciyə əsaslanır.",
+      "clozeBlankEn": "semiconductor",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_microchip",
+      "en": "microchip",
+      "az": "mikroçip",
+      "ipa": "/ˈmaɪkrəʊtʃɪp/",
+      "phoneticHintAz": "«MAY-krou-çip» — elektron sxemli miniatür lövhə",
+      "partOfSpeech": "noun",
+      "icon": "laptop",
+      "collocationEn": "a fast microchip",
+      "collocationAz": "sürətli prosessor",
+      "exampleEn": "A single modern microchip holds billions of tiny switches.",
+      "exampleAz": "Tək bir müasir mikroçip milyardlarla kiçik keçirici saxlayır.",
+      "clozeBlankEn": "microchip",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_patent",
+      "en": "patent",
+      "az": "patent",
+      "ipa": "/ˈpeɪtnt/",
+      "phoneticHintAz": "«PEY-tınt» — ixtiraya verilən rəsmi müəlliflik hüququ",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "file a patent",
+      "collocationAz": "ixtiranı qeydiyyata almaq",
+      "exampleEn": "The lab secured a patent for its recyclable battery design.",
+      "exampleAz": "Laboratoriya təkrar emal edilən batareya dizaynı üçün patent aldı.",
+      "clozeBlankEn": "patent",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_sci_copyright",
+      "en": "copyright",
+      "az": "müəllif hüququ",
+      "ipa": "/ˈkɒpiraɪt/",
+      "phoneticHintAz": "«KOP-i-rayt» — əsərin icazəsiz kopyalanmasını qoruyan hüquq",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "respect copyright",
+      "collocationAz": "müəllifliyə hörmət etmək",
+      "exampleEn": "Digital platforms must protect musicians' copyright fairly.",
+      "exampleAz": "Rəqəmsal platformalar musiqiçilərin müəllif hüququnu ədalətlə qorumalıdır.",
+      "clozeBlankEn": "copyright",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_sci_intellectual_property",
+      "en": "intellectual property",
+      "az": "əqli mülkiyyət",
+      "ipa": "/ˌɪntəlektʃuəl ˈprɒpəti/",
+      "phoneticHintAz": "«in-tı-LEK-çu-ıl PROP-ı-ti» — ideya, proqram və sənət hüquqları",
+      "partOfSpeech": "noun",
+      "icon": "lightbulb",
+      "collocationEn": "protect intellectual property",
+      "collocationAz": "yaradıcı hüquqları qorumaq",
+      "exampleEn": "Clear laws on intellectual property encourage software startups.",
+      "exampleAz": "Əqli mülkiyyət üzrə aydın qanunlar proqram startaplarını təşviq edir.",
+      "clozeBlankEn": "intellectual property",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_sci_validity",
+      "en": "validity",
+      "az": "etibarlılıq (elmi)",
+      "ipa": "/vəˈlɪdəti/",
+      "phoneticHintAz": "«vı-LİD-ı-ti» — nəticənin elmi əsaslılıq dərəcəsi",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "test validity",
+      "collocationAz": "doğruluğu yoxlamaq",
+      "exampleEn": "Independent teams repeated the trial to confirm its validity.",
+      "exampleAz": "Müstəqil qruplar nəticənin etibarlılığını təsdiqləmək üçün sınağı təkrarladılar.",
+      "clozeBlankEn": "validity",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_sci_bias",
+      "en": "bias",
+      "az": "qərəz (meyillilik)",
+      "ipa": "/ˈbaɪəs/",
+      "phoneticHintAz": "«BAY-ıs» — obyektivliyi pozan birtərəfli yanaşma",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "avoid bias",
+      "collocationAz": "birtərəflilikdən qaçmaq",
+      "exampleEn": "Diverse training datasets reduce algorithmic bias in hiring apps.",
+      "exampleAz": "Müxtəlif təlim məlumatları işə qəbul tətbiqlərində alqoritmik qərəzi azaldır.",
+      "clozeBlankEn": "bias",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_sci_specimen",
+      "en": "specimen",
+      "az": "nümunə (elmi)",
+      "ipa": "/ˈspesəmən/",
+      "phoneticHintAz": "«SPES-ı-mın» — araşdırılan bitki, daş və ya toxuma parçası",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "examine a specimen",
+      "collocationAz": "materialı yoxlamaq",
+      "exampleEn": "Botanists cataloged each rare alpine specimen carefully.",
+      "exampleAz": "Botaniklər hər nadir alp nümunəsini diqqətlə kataloqlaşdırdılar.",
+      "clozeBlankEn": "specimen",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_telescope",
+      "en": "telescope",
+      "az": "teleskop",
+      "ipa": "/ˈtelɪskəʊp/",
+      "phoneticHintAz": "«TEL-i-skoup» — uzaq səma cisimlərini göstərən cihaz",
+      "partOfSpeech": "noun",
+      "icon": "moon",
+      "collocationEn": "a space telescope",
+      "collocationAz": "kosmik müşahidə cihazı",
+      "exampleEn": "Through the observatory telescope, Saturn's rings looked crisp.",
+      "exampleAz": "Rəsədxana teleskopundan Saturnun halqaları aydın görünürdü.",
+      "clozeBlankEn": "telescope",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_sensor",
+      "en": "sensor",
+      "az": "sensor (ötürücü)",
+      "ipa": "/ˈsensə/",
+      "phoneticHintAz": "«SEN-sır» — istilik, işıq və ya hərəkəti ölçən hissə",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "a moisture sensor",
+      "collocationAz": "rütubət ölçən",
+      "exampleEn": "A soil sensor alerts farmers precisely when fields need water.",
+      "exampleAz": "Torpaq sensoru tarlaların nə vaxt suya ehtiyacı olduğunu fermerlərə dəqiq bildirir.",
+      "clozeBlankEn": "sensor",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_drone",
+      "en": "drone",
+      "az": "dron",
+      "ipa": "/drəʊn/",
+      "phoneticHintAz": "«DROUN» — pilotsuz uçan aparat",
+      "partOfSpeech": "noun",
+      "icon": "plane",
+      "collocationEn": "a mapping drone",
+      "collocationAz": "xəritəçəkmə cihazı",
+      "exampleEn": "Forest rangers fly a thermal drone to spot wildfires early.",
+      "exampleAz": "Meşə gözətçiləri yanğınları erkən görmək üçün termal dron uçururlar.",
+      "clozeBlankEn": "drone",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_autonomous",
+      "en": "autonomous",
+      "az": "avtonom (özünü idarə edən)",
+      "ipa": "/ɔːˈtɒnəməs/",
+      "phoneticHintAz": "«o-TON-ı-mıs» — insan müdaxiləsi olmadan işləyən",
+      "partOfSpeech": "adjective",
+      "icon": "car",
+      "collocationEn": "autonomous vehicles",
+      "collocationAz": "sürücüsüz nəqliyyat",
+      "exampleEn": "Engineers test autonomous shuttles on closed campus lanes.",
+      "exampleAz": "Mühəndislər qapalı kampus zolaqlarında avtonom avtobusları sınaqdan keçirirlər.",
+      "clozeBlankEn": "autonomous",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_feasibility",
+      "en": "feasibility",
+      "az": "həyata keçirilə bilmə",
+      "ipa": "/ˌfiːzəˈbɪləti/",
+      "phoneticHintAz": "«fii-zı-BİL-ı-ti» — layihənin real mümkünlüyü",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "a feasibility study",
+      "collocationAz": "mümkünlük araşdırması",
+      "exampleEn": "Planners ran a feasibility study before building the offshore wind farm.",
+      "exampleAz": "Planlaşdırıcılar dəniz külək parkını tikməzdən əvvəl mümkünlük araşdırması apardılar.",
+      "clozeBlankEn": "feasibility",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_sci_cutting_edge",
+      "en": "cutting-edge",
+      "az": "ən qabaqcıl",
+      "ipa": "/ˌkʌtɪŋˈedʒ/",
+      "phoneticHintAz": "«kat-in-EC» — texnologiyanın ən son nailiyyəti",
+      "partOfSpeech": "adjective",
+      "icon": "sparkles",
+      "collocationEn": "cutting-edge research",
+      "collocationAz": "son nəsil tədqiqat",
+      "exampleEn": "The clinic uses cutting-edge imaging to speed up scans.",
+      "exampleAz": "Klinika skanları sürətləndirmək üçün ən qabaqcıl görüntüləmədən istifadə edir.",
+      "clozeBlankEn": "cutting-edge",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_obsolete",
+      "en": "obsolete",
+      "az": "köhnəlmiş (istifadədən çıxmış)",
+      "ipa": "/ˌɒbsəˈliːt/",
+      "phoneticHintAz": "«ob-sı-LİİT» — yenisi çıxdığı üçün yararsız qalan",
+      "partOfSpeech": "adjective",
+      "icon": "close",
+      "collocationEn": "become obsolete",
+      "collocationAz": "dövrünü başa vurmaq",
+      "exampleEn": "Cloud backups made plastic floppy disks completely obsolete.",
+      "exampleAz": "Bulud ehtiyat nüsxələri plastik disketləri tamamilə köhnəlmiş etdi.",
+      "clozeBlankEn": "obsolete",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_genome",
+      "en": "genome",
+      "az": "genom",
+      "ipa": "/ˈdʒiːnəʊm/",
+      "phoneticHintAz": "«Cİİ-noum» — canlının tam genetik xəritəsi",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "map the genome",
+      "collocationAz": "gen xəritəsini çıxarmaq",
+      "exampleEn": "Mapping the plant genome helps protect heirloom crops.",
+      "exampleAz": "Bitki genomunun xəritələnməsi yerli məhsul sortlarını qorumağa kömək edir.",
+      "clozeBlankEn": "genome",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_sci_cloning",
+      "en": "cloning",
+      "az": "klonlaşdırma",
+      "ipa": "/ˈkləʊnɪŋ/",
+      "phoneticHintAz": "«KLOU-nin» — genetik cəhətdən eyni surət yaratma",
+      "partOfSpeech": "noun",
+      "icon": "repeat",
+      "collocationEn": "animal cloning",
+      "collocationAz": "genetik surətçıxarma",
+      "exampleEn": "Bioethics courses frequently debate the limits of cloning.",
+      "exampleAz": "Bioetika dərsləri tez-tez klonlaşdırmanın sərhədlərini müzakirə edir.",
+      "clozeBlankEn": "cloning",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_quantum",
+      "en": "quantum",
+      "az": "kvant",
+      "ipa": "/ˈkwɒntəm/",
+      "phoneticHintAz": "«KWON-tım» — atomaltı fizika və hesablama sahəsi",
+      "partOfSpeech": "adjective",
+      "icon": "zap",
+      "collocationEn": "quantum computing",
+      "collocationAz": "kvant hesablaması",
+      "exampleEn": "Researchers expect quantum computers to accelerate drug discovery.",
+      "exampleAz": "Tədqiqatçılar kvant kompüterlərinin dərman kəşfini sürətləndirəcəyini gözləyirlər.",
+      "clozeBlankEn": "quantum",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_physics",
+      "en": "physics",
+      "az": "fizika",
+      "ipa": "/ˈfɪzɪks/",
+      "phoneticHintAz": "«FİZ-iks» — maddə, enerji və hərəkət qanunları elmi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "applied physics",
+      "collocationAz": "tətbiqi elm",
+      "exampleEn": "Basic physics explains why bridges expand in summer heat.",
+      "exampleAz": "Əsas fizika körpülərin yay istisində niyə genişləndiyini izah edir.",
+      "clozeBlankEn": "physics",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_sci_atom",
+      "en": "atom",
+      "az": "atom",
+      "ipa": "/ˈætəm/",
+      "phoneticHintAz": "«ƏT-ım» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "sparkles",
+      "collocationEn": "split an atom",
+      "collocationAz": "zərrəciyi bölmək",
+      "exampleEn": "A single gold atom is far too small for optical lenses.",
+      "exampleAz": "Tək bir qızıl atomu optik linzalar üçün həddən artıq kiçikdir.",
+      "clozeBlankEn": "atom",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_peer_reviewed",
+      "en": "peer-reviewed",
+      "az": "elmi ekspertizadan keçmiş",
+      "ipa": "/ˌpɪərɪˈvjuːd/",
+      "phoneticHintAz": "«pir-ri-VYUUD» — başqa alimlər tərəfindən yoxlanılmış",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "a peer-reviewed journal",
+      "collocationAz": "nüfuzlu elmi jurnal",
+      "exampleEn": "Always cite peer-reviewed journals when writing academic reports.",
+      "exampleAz": "Akademik hesabat yazarkən həmişə elmi ekspertizadan keçmiş jurnallara istinad et.",
+      "clozeBlankEn": "peer-reviewed",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_sci_reproducibility",
+      "en": "reproducibility",
+      "az": "təkrarlana bilmə",
+      "ipa": "/ˌriːprəˌdjuːsəˈbɪləti/",
+      "phoneticHintAz": "«rii-prı-dyuu-sı-BİL-ı-ti» — sınağın başqa labda eyni nəticə verməsi",
+      "partOfSpeech": "noun",
+      "icon": "repeat",
+      "collocationEn": "ensure reproducibility",
+      "collocationAz": "təkrar yoxlamanı təmin etmək",
+      "exampleEn": "Sharing raw data improves reproducibility in modern science.",
+      "exampleAz": "İlkin məlumatları paylaşmaq müasir elmdə təkrarlana bilməni artırır.",
+      "clozeBlankEn": "reproducibility",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_sci_augmented_reality",
+      "en": "augmented reality",
+      "az": "artırılmış reallıq",
+      "ipa": "/ɔːɡˈmentɪd riˈæləti/",
+      "phoneticHintAz": "«oq-MEN-tid ri-ƏL-ı-ti» — real görüntü üstünə rəqəmsal qat",
+      "partOfSpeech": "noun",
+      "icon": "phone",
+      "collocationEn": "augmented reality app",
+      "collocationAz": "AR tətbiqi",
+      "exampleEn": "Museums use augmented reality to show ruined palaces intact.",
+      "exampleAz": "Muzeylər dağılmış sarayları bütöv göstərmək üçün artırılmış reallıqdan istifadə edirlər.",
+      "clozeBlankEn": "augmented reality",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_sci_open_source",
+      "en": "open-source",
+      "az": "açıq mənbəli",
+      "ipa": "/ˌəʊpənˈsɔːs/",
+      "phoneticHintAz": "«ou-pın-SORS» — kodu hamı üçün açıq olan proqram",
+      "partOfSpeech": "adjective",
+      "icon": "globe",
+      "collocationEn": "open-source software",
+      "collocationAz": "açıq kodlu proqram",
+      "exampleEn": "Universities collaborate rapidly using open-source science tools.",
+      "exampleAz": "Universitetlər açıq mənbəli elmi alətlərlə sürətlə əməkdaşlıq edirlər.",
+      "clozeBlankEn": "open-source",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_computation",
+      "en": "computation",
+      "az": "hesablama (kompüter)",
+      "ipa": "/ˌkɒmpjuˈteɪʃən/",
+      "phoneticHintAz": "«kom-pyu-TEY-şın» — böyük riyazi emal prosesi",
+      "partOfSpeech": "noun",
+      "icon": "laptop",
+      "collocationEn": "cloud computation",
+      "collocationAz": "bulud emalı",
+      "exampleEn": "Weather forecasting demands massive high-speed computation.",
+      "exampleAz": "Hava proqnozu nəhəng sürətli hesablama gücü tələb edir.",
+      "clozeBlankEn": "computation",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_sci_modeling",
+      "en": "modeling",
+      "az": "modelləşdirmə",
+      "acceptedEn": [
+        "modelling"
+      ],
+      "ipa": "/ˈmɒdəlɪŋ/",
+      "phoneticHintAz": "«MOD-ı-lin» — Britaniyada «modelling» yazılır",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "climate modeling",
+      "collocationAz": "iqlim proqnozu",
+      "exampleEn": "Accurate flood modeling helps city planners design safer drains.",
+      "exampleAz": "Dəqiq daşqın modelləşdirməsi şəhər planlaşdırıcılarına daha təhlükəsiz drenajlar qurmağa kömək edir.",
+      "clozeBlankEn": "modeling",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "environment"
+      ]
+    }
+  ]
+}

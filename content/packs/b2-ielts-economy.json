@@ -1,0 +1,951 @@
+{
+  "id": "b2-ielts-economy",
+  "cefrLevel": "B2",
+  "titleAz": "İqtisadiyyat, Maliyyə və İnflyasiya",
+  "titleEn": "Economy, Finance & Inflation",
+  "descriptionAz": "IELTS Writing və Speaking üçün inflyasiya, büdcə, sərmayə və bazar terminləri (50 B2 sözü).",
+  "theme": "saffron",
+  "icon": "coin",
+  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "words": [
+    {
+      "id": "vlex_eco_inflation",
+      "en": "inflation",
+      "az": "inflyasiya",
+      "ipa": "/ɪnˈfleɪʃən/",
+      "phoneticHintAz": "«in-FLEY-şın» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "curb inflation",
+      "collocationAz": "qiymət artımını cilovlamaq",
+      "exampleEn": "Rising food costs pushed annual inflation to six percent.",
+      "exampleAz": "Artan ərzaq xərcləri illik inflyasiyanı altı faizə qaldırdı.",
+      "clozeBlankEn": "inflation",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_recession",
+      "en": "recession",
+      "az": "iqtisadi tənəzzül",
+      "ipa": "/rɪˈseʃən/",
+      "phoneticHintAz": "«ri-SEŞ-ın» — ümumi istehsalın ardıcıl azalması",
+      "partOfSpeech": "noun",
+      "icon": "thumbs_down",
+      "collocationEn": "a deep recession",
+      "collocationAz": "dərin geriləmə",
+      "exampleEn": "Small exporters often struggle during a global recession.",
+      "exampleAz": "Kiçik ixracatçılar qlobal tənəzzül zamanı çox vaxt çətinlik çəkirlər.",
+      "clozeBlankEn": "recession",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_stagnation",
+      "en": "stagnation",
+      "az": "durğunluq",
+      "ipa": "/stæɡˈneɪʃən/",
+      "phoneticHintAz": "«stəq-NEY-şın» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "battery_low",
+      "collocationEn": "economic stagnation",
+      "collocationAz": "artımın dayanması",
+      "exampleEn": "Decades of weak investment led to prolonged stagnation.",
+      "exampleAz": "Onilliklər boyu zəif sərmayə uzunmüddətli durğunluğa gətirib çıxardı.",
+      "clozeBlankEn": "stagnation",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_prosperity",
+      "en": "prosperity",
+      "az": "rifah",
+      "ipa": "/prɒˈsperəti/",
+      "phoneticHintAz": "«pro-SPER-ı-ti» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "shared prosperity",
+      "collocationAz": "ümumi firavanlıq",
+      "exampleEn": "Education remains the strongest driver of national prosperity.",
+      "exampleAz": "Təhsil milli rifahın ən güclü hərəkətverici qüvvəsi olaraq qalır.",
+      "clozeBlankEn": "prosperity",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_eco_revenue",
+      "en": "revenue",
+      "az": "gəlir (dövlət/şirkət)",
+      "ipa": "/ˈrevənjuː/",
+      "phoneticHintAz": "«REV-ı-nyuu» — ümumi daxilolma məbləği",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "tax revenue",
+      "collocationAz": "büdcə daxilolması",
+      "exampleEn": "Tourism generated record revenue for coastal regions last year.",
+      "exampleAz": "Turizm ötən il sahil bölgələri üçün rekord gəlir yaratdı.",
+      "clozeBlankEn": "revenue",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_expenditure",
+      "en": "expenditure",
+      "az": "xərc (rəsmi)",
+      "ipa": "/ɪkˈspendɪtʃə/",
+      "phoneticHintAz": "«ik-SPEN-di-çır» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "public expenditure",
+      "collocationAz": "dövlət xərcləri",
+      "exampleEn": "Government expenditure on clean energy doubled within five years.",
+      "exampleAz": "Təmiz enerjiyə yönələn dövlət xərcləri beş ildə iki dəfə artdı.",
+      "clozeBlankEn": "expenditure",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_eco_deficit",
+      "en": "deficit",
+      "az": "kəsir (büdcə)",
+      "ipa": "/ˈdefɪsɪt/",
+      "phoneticHintAz": "«DEF-i-sit» — xərclərin gəlirləri üstələməsi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "a budget deficit",
+      "collocationAz": "büdcə çatışmazlığı",
+      "exampleEn": "Lawmakers debated how to narrow the annual trade deficit.",
+      "exampleAz": "Qanunvericilər illik ticarət kəsirini necə azaltmağı müzakirə etdilər.",
+      "clozeBlankEn": "deficit",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_eco_surplus",
+      "en": "surplus",
+      "az": "artıqlıq (profisit)",
+      "ipa": "/ˈsɜːpləs/",
+      "phoneticHintAz": "«SÖR-plıs» — gəlirin xərcdən çox olması",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "a trade surplus",
+      "collocationAz": "müsbət ticarət balansı",
+      "exampleEn": "Strong exports helped the country maintain a budget surplus.",
+      "exampleAz": "Güclü ixrac ölkənin büdcə profisitini qorumasına kömək etdi.",
+      "clozeBlankEn": "surplus",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_fiscal",
+      "en": "fiscal",
+      "az": "maliyyə-büdcə",
+      "ipa": "/ˈfɪskl/",
+      "phoneticHintAz": "«FİS-kıl» — dövlət vergisi və büdcəsinə aid",
+      "partOfSpeech": "adjective",
+      "icon": "landmark",
+      "collocationEn": "fiscal policy",
+      "collocationAz": "büdcə siyasəti",
+      "exampleEn": "Prudent fiscal management keeps public debt under control.",
+      "exampleAz": "Ehtiyatlı maliyyə-büdcə idarəetməsi dövlət borcunu nəzarətdə saxlayır.",
+      "clozeBlankEn": "fiscal",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_eco_monetary",
+      "en": "monetary",
+      "az": "pul-kredit",
+      "ipa": "/ˈmʌnətri/",
+      "phoneticHintAz": "«MAN-ı-tri» — mərkəzi bank siyasətinə aid",
+      "partOfSpeech": "adjective",
+      "icon": "coin",
+      "collocationEn": "monetary policy",
+      "collocationAz": "faiz və pul siyasəti",
+      "exampleEn": "Central banks adjust monetary rates to stabilize prices.",
+      "exampleAz": "Mərkəzi banklar qiymətləri sabitləşdirmək üçün pul-kredit dərəcələrini tənzimləyirlər.",
+      "clozeBlankEn": "monetary",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_taxation",
+      "en": "taxation",
+      "az": "vergiqoyma",
+      "ipa": "/tækˈseɪʃən/",
+      "phoneticHintAz": "«tək-SEY-şın» — ilk heca açıq «ə», vurğu «SEY»dədir",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "progressive taxation",
+      "collocationAz": "pilləli vergi sistemi",
+      "exampleEn": "Fair taxation funds public schools, roads, and hospitals.",
+      "exampleAz": "Ədalətli vergiqoyma dövlət məktəblərini, yolları və xəstəxanaları maliyyələşdirir.",
+      "clozeBlankEn": "taxation",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_eco_tariff",
+      "en": "tariff",
+      "az": "gömrük rüsumu",
+      "ipa": "/ˈtærɪf/",
+      "phoneticHintAz": "«TƏ-rif» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "an import tariff",
+      "collocationAz": "idxal vergisi",
+      "exampleEn": "A sudden tariff on steel raised costs for local builders.",
+      "exampleAz": "Polada tətbiq olunan qəfil gömrük rüsumu yerli tikinti xərclərini artırdı.",
+      "clozeBlankEn": "tariff",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_eco_quota",
+      "en": "quota",
+      "az": "kvota",
+      "ipa": "/ˈkwəʊtə/",
+      "phoneticHintAz": "«KWOU-tı» — müəyyən edilmiş maksimum say həddi",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "an export quota",
+      "collocationAz": "ixrac limiti",
+      "exampleEn": "Each fishing fleet must respect its seasonal catch quota.",
+      "exampleAz": "Hər balıqçı donanması mövsümi ov kvotasına əməl etməlidir.",
+      "clozeBlankEn": "quota",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_eco_export",
+      "en": "export",
+      "az": "ixrac etmək",
+      "ipa": "/ɪkˈspɔːt/",
+      "phoneticHintAz": "«ik-SPORT» — isimdə vurğu əvvəldə («EK-sport») olur",
+      "partOfSpeech": "verb",
+      "icon": "plane",
+      "collocationEn": "export goods",
+      "collocationAz": "xaricə mal satmaq",
+      "exampleEn": "Azerbaijan aims to export more agricultural goods to Europe.",
+      "exampleAz": "Azərbaycan Avropaya daha çox kənd təsərrüfatı məhsulu ixrac etməyi hədəfləyir.",
+      "clozeBlankEn": "export",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_import",
+      "en": "import",
+      "az": "idxal etmək",
+      "ipa": "/ɪmˈpɔːt/",
+      "phoneticHintAz": "«im-PORT» — isimdə vurğu əvvəldə («İM-port») olur",
+      "partOfSpeech": "verb",
+      "icon": "plane",
+      "collocationEn": "import raw materials",
+      "collocationAz": "xammal gətirmək",
+      "exampleEn": "Island nations often import most of their daily grain.",
+      "exampleAz": "Ada ölkələri tez-tez gündəlik taxılın böyük hissəsini idxal edirlər.",
+      "clozeBlankEn": "import",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_commodity",
+      "en": "commodity",
+      "az": "əmtəə (xammal)",
+      "ipa": "/kəˈmɒdəti/",
+      "phoneticHintAz": "«kı-MOD-ı-ti» — neft, taxıl, mis kimi bazar malı",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "a global commodity",
+      "collocationAz": "dünya bazar məhsulu",
+      "exampleEn": "Wheat remains a vital commodity for global food security.",
+      "exampleAz": "Buğda qlobal ərzaq təhlükəsizliyi üçün həyati əmtəə olaraq qalır.",
+      "clozeBlankEn": "commodity",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_asset",
+      "en": "asset",
+      "az": "aktiv (dəyərli mülk)",
+      "ipa": "/ˈæset/",
+      "phoneticHintAz": "«ƏS-et» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "a valuable asset",
+      "collocationAz": "dəyərli sərvət",
+      "exampleEn": "Bilingual staff are a major asset for international firms.",
+      "exampleAz": "İki dilli əməkdaşlar beynəlxalq şirkətlər üçün böyük aktivdir.",
+      "clozeBlankEn": "asset",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_liability",
+      "en": "liability",
+      "az": "öhdəlik (borc)",
+      "ipa": "/ˌlaɪəˈbɪləti/",
+      "phoneticHintAz": "«lay-ı-BİL-ı-ti» — maliyyə və ya hüquqi məsuliyyət",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "a financial liability",
+      "collocationAz": "maliyyə yükü",
+      "exampleEn": "Unpaid loans quickly turn into a serious business liability.",
+      "exampleAz": "Ödənilməmiş kreditlər tez bir zamanda ciddi biznes öhdəliyinə çevrilir.",
+      "clozeBlankEn": "liability",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_eco_equity",
+      "en": "equity",
+      "az": "kapital payı",
+      "ipa": "/ˈekwəti/",
+      "phoneticHintAz": "«EK-wi-ti» — şirkət səhmlərində mülkiyyət payı",
+      "partOfSpeech": "noun",
+      "icon": "briefcase",
+      "collocationEn": "private equity",
+      "collocationAz": "özəl sərmayə payı",
+      "exampleEn": "Early investors received ten percent equity in the startup.",
+      "exampleAz": "Erkən sərmayəçilər startapda on faiz kapital payı aldılar.",
+      "clozeBlankEn": "equity",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_dividend",
+      "en": "dividend",
+      "az": "dividend",
+      "ipa": "/ˈdɪvɪdend/",
+      "phoneticHintAz": "«DİV-i-dend» — səhmdarlara bölünən mənfəət payı",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "pay a dividend",
+      "collocationAz": "pay gəliri ödəmək",
+      "exampleEn": "The energy company paid a steady annual dividend to shareholders.",
+      "exampleAz": "Enerji şirkəti səhmdarlara sabit illik dividend ödədi.",
+      "clozeBlankEn": "dividend",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_mortgage",
+      "en": "mortgage",
+      "az": "ipoteka",
+      "ipa": "/ˈmɔːɡɪdʒ/",
+      "phoneticHintAz": "«MOR-qic» — ortadakı «t» yazılır, lakin oxunmur!",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "a housing mortgage",
+      "collocationAz": "ev krediti",
+      "exampleEn": "Young families often compare bank rates before taking a mortgage.",
+      "exampleAz": "Gənc ailələr ipoteka götürməzdən əvvəl tez-tez bank faizlərini müqayisə edirlər.",
+      "clozeBlankEn": "mortgage",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "housing"
+      ]
+    },
+    {
+      "id": "vlex_eco_bankruptcy",
+      "en": "bankruptcy",
+      "az": "müflisləşmə",
+      "ipa": "/ˈbæŋkrʌptsi/",
+      "phoneticHintAz": "«BƏNK-rapt-si» — borcları ödəyə bilməmə halı",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "file for bankruptcy",
+      "collocationAz": "iflas elan etmək",
+      "exampleEn": "Poor cash planning drove the retail chain into bankruptcy.",
+      "exampleAz": "Zəif nağd pul planlaması pərakəndə şəbəkəsini müflisləşməyə apardı.",
+      "clozeBlankEn": "bankruptcy",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_liquidity",
+      "en": "liquidity",
+      "az": "likvidlik",
+      "ipa": "/lɪˈkwɪdəti/",
+      "phoneticHintAz": "«li-KWİD-ı-ti» — aktivin tez nağda çevrilmə qabiliyyəti",
+      "partOfSpeech": "noun",
+      "icon": "droplet",
+      "collocationEn": "market liquidity",
+      "collocationAz": "bazarın nağd axını",
+      "exampleEn": "Healthy cash liquidity lets a firm survive sudden downturns.",
+      "exampleAz": "Sağlam likvidlik şirkətə qəfil geriləmələrdən sağ çıxmağa imkan verir.",
+      "clozeBlankEn": "liquidity",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_volatility",
+      "en": "volatility",
+      "az": "dəyişkənlik (bazar)",
+      "ipa": "/ˌvɒləˈtɪləti/",
+      "phoneticHintAz": "«vo-lı-TİL-ı-ti» — qiymətlərin kəskin enib-qalxması",
+      "partOfSpeech": "noun",
+      "icon": "activity",
+      "collocationEn": "price volatility",
+      "collocationAz": "qiymət oynaklığı",
+      "exampleEn": "High oil volatility complicates long-term national budgets.",
+      "exampleAz": "Neft qiymətlərindəki yüksək dəyişkənlik uzunmüddətli büdcələri çətinləşdirir.",
+      "clozeBlankEn": "volatility",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_purchasing_power",
+      "en": "purchasing power",
+      "az": "alıcılıq qabiliyyəti",
+      "ipa": "/ˈpɜːtʃəsɪŋ ˈpaʊə/",
+      "phoneticHintAz": "«PÖR-çı-sin PAU-ır» — pulun real dəyər gücü",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "erode purchasing power",
+      "collocationAz": "pulun dəyərini azaltmaq",
+      "exampleEn": "High inflation gradually reduces household purchasing power.",
+      "exampleAz": "Yüksək inflyasiya ev təsərrüfatlarının alıcılıq qabiliyyətini tədricən azaldır.",
+      "clozeBlankEn": "purchasing power",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_inequality",
+      "en": "inequality",
+      "az": "bərabərsizlik",
+      "ipa": "/ˌɪnɪˈkwɒləti/",
+      "phoneticHintAz": "«in-i-KWOL-ı-ti» — gəlir və ya fürsət fərqi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "income inequality",
+      "collocationAz": "gəlir fərqi",
+      "exampleEn": "Accessible higher education helps narrow economic inequality.",
+      "exampleAz": "Əlçatan ali təhsil iqtisadi bərabərsizliyi azaltmağa kömək edir.",
+      "clozeBlankEn": "inequality",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_eco_poverty",
+      "en": "poverty",
+      "az": "yoxsulluq",
+      "ipa": "/ˈpɒvəti/",
+      "phoneticHintAz": "«POV-ı-ti» — əsas ehtiyacların çatışmazlığı",
+      "partOfSpeech": "noun",
+      "icon": "frown",
+      "collocationEn": "alleviate poverty",
+      "collocationAz": "kasıblığı azaltmaq",
+      "exampleEn": "Targeted job training lifted rural communities out of poverty.",
+      "exampleAz": "Hədəfli peşə təlimi kənd icmalarını yoxsulluqdan çıxardı.",
+      "clozeBlankEn": "poverty",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_eco_affluence",
+      "en": "affluence",
+      "az": "bolluq və varlılıq",
+      "ipa": "/ˈæfluəns/",
+      "phoneticHintAz": "«ƏF-lu-ıns» — yüksək maddi təminat səviyyəsi",
+      "partOfSpeech": "noun",
+      "icon": "star",
+      "collocationEn": "growing affluence",
+      "collocationAz": "artan rifah səviyyəsi",
+      "exampleEn": "Rising urban affluence increased demand for organic groceries.",
+      "exampleAz": "Artan şəhər rifahı üzvi ərzaqlara tələbatı yüksəltdi.",
+      "clozeBlankEn": "affluence",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_eco_entrepreneur",
+      "en": "entrepreneur",
+      "az": "sahibkar",
+      "ipa": "/ˌɒntrəprəˈnɜː/",
+      "phoneticHintAz": "«on-trı-prı-NÖR» — vurğu son hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "lightbulb",
+      "collocationEn": "a young entrepreneur",
+      "collocationAz": "gənc iş adamı",
+      "exampleEn": "An ambitious entrepreneur turns local challenges into services.",
+      "exampleAz": "İddialı sahibkar yerli çətinlikləri faydalı xidmətlərə çevirir.",
+      "clozeBlankEn": "entrepreneur",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_entrepreneurship",
+      "en": "entrepreneurship",
+      "az": "sahibkarlıq",
+      "ipa": "/ˌɒntrəprəˈnɜːʃɪp/",
+      "phoneticHintAz": "«on-trı-prı-NÖR-şip» — yeni biznes qurma fəaliyyəti",
+      "partOfSpeech": "noun",
+      "icon": "briefcase",
+      "collocationEn": "encourage entrepreneurship",
+      "collocationAz": "biznes təşəbbüsünü dəstəkləmək",
+      "exampleEn": "Microgrants encourage youth entrepreneurship in regional towns.",
+      "exampleAz": "Kiçik qrantlar bölgə şəhərlərində gənclərin sahibkarlığını təşviq edir.",
+      "clozeBlankEn": "entrepreneurship",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_capital",
+      "en": "capital",
+      "az": "sərmayə (kapital)",
+      "ipa": "/ˈkæpɪtl/",
+      "phoneticHintAz": "«KƏP-i-tıl» — biznes başlatmaq üçün maliyyə resursu",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "raise capital",
+      "collocationAz": "maliyyə cəlb etmək",
+      "exampleEn": "Startups need seed capital before hiring their first engineers.",
+      "exampleAz": "Startaplara ilk mühəndislərini işə götürməzdən əvvəl başlanğıc kapitalı lazımdır.",
+      "clozeBlankEn": "capital",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_investment",
+      "en": "investment",
+      "az": "investisiya",
+      "ipa": "/ɪnˈvestmənt/",
+      "phoneticHintAz": "«in-VEST-mınt» — gələcək gəlir üçün yatırılan vəsait",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "foreign investment",
+      "collocationAz": "xarici sərmayə",
+      "exampleEn": "Long-term investment in railways boosts regional commerce.",
+      "exampleAz": "Dəmir yollarına uzunmüddətli investisiya regional ticarəti gücləndirir.",
+      "clozeBlankEn": "investment",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_investor",
+      "en": "investor",
+      "az": "investor",
+      "ipa": "/ɪnˈvestə/",
+      "phoneticHintAz": "«in-VES-tır» — layihəyə kapital qoyan şəxs və ya fond",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "an angel investor",
+      "collocationAz": "erkən mərhələ sərmayəçisi",
+      "exampleEn": "Every cautious investor examines quarterly reports closely.",
+      "exampleAz": "Hər ehtiyatlı investor rüblük hesabatları diqqətlə araşdırır.",
+      "clozeBlankEn": "investor",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_portfolio",
+      "en": "portfolio",
+      "az": "portfel (sərmayə)",
+      "ipa": "/pɔːtˈfəʊliəʊ/",
+      "phoneticHintAz": "«port-FOU-li-ou» — yatırımların və ya işlərin toplusu",
+      "partOfSpeech": "noun",
+      "icon": "briefcase",
+      "collocationEn": "a balanced portfolio",
+      "collocationAz": "tarazlaşdırılmış səbət",
+      "exampleEn": "Diversifying your portfolio reduces risk during market drops.",
+      "exampleAz": "Portfelini şaxələndirmək bazar enişlərində riski azaldır.",
+      "clozeBlankEn": "portfolio",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_scarcity",
+      "en": "scarcity",
+      "az": "qıtlıq",
+      "ipa": "/ˈskeəsəti/",
+      "phoneticHintAz": "«SKEY-sı-ti» — resursun tələbatdan az olması",
+      "partOfSpeech": "noun",
+      "icon": "droplet",
+      "collocationEn": "water scarcity",
+      "collocationAz": "su çatışmazlığı",
+      "exampleEn": "Seasonal water scarcity affects agriculture in arid valleys.",
+      "exampleAz": "Mövsümi su qıtlığı quraq dərələrdə əkinçiliyə təsir göstərir.",
+      "clozeBlankEn": "scarcity",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_eco_output",
+      "en": "output",
+      "az": "istehsal həcmi",
+      "ipa": "/ˈaʊtpʊt/",
+      "phoneticHintAz": "«AUT-put» — müəyyən dövrdə buraxılan məhsul miqdarı",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "industrial output",
+      "collocationAz": "sənaye hasilatı",
+      "exampleEn": "Modern machinery increased factory output by thirty percent.",
+      "exampleAz": "Müasir avadanlıq zavodun istehsal həcmini otuz faiz artırdı.",
+      "clozeBlankEn": "output",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_privatization",
+      "en": "privatization",
+      "az": "özəlləşdirmə",
+      "acceptedEn": [
+        "privatisation"
+      ],
+      "ipa": "/ˌpraɪvətaɪˈzeɪʃən/",
+      "phoneticHintAz": "«pray-vı-tay-ZEY-şın» — dövlət əmlakının özəl sektora keçməsi",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "telecom privatization",
+      "collocationAz": "özəl sektora verilmə",
+      "exampleEn": "Supporters argue that privatization can improve service speed.",
+      "exampleAz": "Tərəfdarlar iddia edirlər ki, özəlləşdirmə xidmət sürətini artıra bilər.",
+      "clozeBlankEn": "privatization",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_eco_deregulation",
+      "en": "deregulation",
+      "az": "tənzimləmənin yumşaldılması",
+      "ipa": "/ˌdiːreɡjəˈleɪʃən/",
+      "phoneticHintAz": "«dii-req-yu-LEY-şın» — bazar məhdudiyyətlərinin azaldılması",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "airline deregulation",
+      "collocationAz": "qaydaların sadələşdirilməsi",
+      "exampleEn": "Careful deregulation can lower barriers for small competitors.",
+      "exampleAz": "Diqqətli tənzimləmə yumşaldılması kiçik rəqiblər üçün maneələri azalda bilər.",
+      "clozeBlankEn": "deregulation",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_eco_austerity",
+      "en": "austerity",
+      "az": "sərt qənaət siyasəti",
+      "ipa": "/ɒˈsterəti/",
+      "phoneticHintAz": "«o-STER-ı-ti» — dövlət xərclərinin kəskin azaldılması",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "austerity measures",
+      "collocationAz": "büdcə sıxma tədbirləri",
+      "exampleEn": "Prolonged austerity measures often slow public infrastructure growth.",
+      "exampleAz": "Uzun sürən sərt qənaət tədbirləri çox vaxt infrastruktur artımını ləngidir.",
+      "clozeBlankEn": "austerity",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_eco_stimulus",
+      "en": "stimulus",
+      "az": "iqtisadi təkan paketi",
+      "ipa": "/ˈstɪmjələs/",
+      "phoneticHintAz": "«STİM-yu-lıs» — bazarı canlandıran dövlət dəstəyi",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "a fiscal stimulus",
+      "collocationAz": "canlandırma paketi",
+      "exampleEn": "A targeted stimulus helped small shops retain staff.",
+      "exampleAz": "Hədəfli təkan paketi kiçik dükanlara işçiləri saxlamağa kömək etdi.",
+      "clozeBlankEn": "stimulus",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_eco_boom",
+      "en": "boom",
+      "az": "sürətli yüksəliş",
+      "ipa": "/buːm/",
+      "phoneticHintAz": "«BUUM» — bazarın güclü canlanma dövrü",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "a housing boom",
+      "collocationAz": "tikinti canlanması",
+      "exampleEn": "A rapid tourism boom created thousands of hospitality jobs.",
+      "exampleAz": "Sürətli turizm yüksəlişi minlərlə xidmət iş yeri yaratdı.",
+      "clozeBlankEn": "boom",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_slump",
+      "en": "slump",
+      "az": "kəskin eniş",
+      "ipa": "/slʌmp/",
+      "phoneticHintAz": "«SLAMP» — satış və ya qiymətdə qəfil düşüş",
+      "partOfSpeech": "noun",
+      "icon": "thumbs_down",
+      "collocationEn": "a sales slump",
+      "collocationAz": "satış geriləməsi",
+      "exampleEn": "The manufacturer recovered from a winter slump by spring.",
+      "exampleAz": "İstehsalçı qışdakı kəskin enişdən yaza qədər bərpa olundu.",
+      "clozeBlankEn": "slump",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_eco_fluctuation",
+      "en": "fluctuation",
+      "az": "dalğalanma",
+      "ipa": "/ˌflʌktʃuˈeɪʃən/",
+      "phoneticHintAz": "«flak-çu-EY-şın» — göstəricilərin enib-qalxması",
+      "partOfSpeech": "noun",
+      "icon": "activity",
+      "collocationEn": "currency fluctuation",
+      "collocationAz": "məzənnə oynaklığı",
+      "exampleEn": "Exporters hedge against sudden currency fluctuation.",
+      "exampleAz": "İxracatçılar qəfil məzənnə dalğalanmasından sığortalanırlar.",
+      "clozeBlankEn": "fluctuation",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_interest_rate",
+      "en": "interest rate",
+      "az": "faiz dərəcəsi",
+      "ipa": "/ˈɪntrəst reɪt/",
+      "phoneticHintAz": "«İN-trıst reyt» — kredit və ya əmanət faizi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "raise the interest rate",
+      "collocationAz": "kredit faizini artırmaq",
+      "exampleEn": "A lower interest rate makes business borrowing more affordable.",
+      "exampleAz": "Daha aşağı faiz dərəcəsi biznes kreditlərini daha əlçatan edir.",
+      "clozeBlankEn": "interest rate",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_remittance",
+      "en": "remittance",
+      "az": "pul köçürməsi (xaricdən)",
+      "ipa": "/rɪˈmɪtəns/",
+      "phoneticHintAz": "«ri-MİT-ıns» — xaricdə işləyənlərin göndərdiyi vəsait",
+      "partOfSpeech": "noun",
+      "icon": "mail",
+      "collocationEn": "family remittance",
+      "collocationAz": "ailəyə göndərilən vəsait",
+      "exampleEn": "Each monthly remittance supports relatives in smaller towns.",
+      "exampleAz": "Hər aylıq pul köçürməsi kiçik şəhərlərdəki yaxınlara dəstək olur.",
+      "clozeBlankEn": "remittance",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_eco_microfinance",
+      "en": "microfinance",
+      "az": "mikromaliyyə",
+      "ipa": "/ˌmaɪkrəʊˈfaɪnæns/",
+      "phoneticHintAz": "«may-krou-FAY-nəns» — kiçik sahibkarlar üçün xırda kreditlər",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "access to microfinance",
+      "collocationAz": "kiçik kreditə çıxış",
+      "exampleEn": "Rural microfinance programs help artisans buy modern looms.",
+      "exampleAz": "Kənd mikromaliyyə proqramları sənətkarlara müasir dəzgahlar almağa kömək edir.",
+      "clozeBlankEn": "microfinance",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_eco_disposable_income",
+      "en": "disposable income",
+      "az": "sərbəst gəlir",
+      "ipa": "/dɪˈspəʊzəbl ˈɪnkʌm/",
+      "phoneticHintAz": "«di-SPOU-zı-bıl İN-kam» — vergilərdən sonra qalan məbləğ",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "higher disposable income",
+      "collocationAz": "artan xərclənə bilən pul",
+      "exampleEn": "Families with higher disposable income spend more on travel.",
+      "exampleAz": "Sərbəst gəliri yüksək olan ailələr səyahətə daha çox vəsait ayırırlar.",
+      "clozeBlankEn": "disposable income",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_eco_cost_of_living",
+      "en": "cost of living",
+      "az": "yaşayış xərci",
+      "ipa": "/kɒst ɒv ˈlɪvɪŋ/",
+      "phoneticHintAz": "«KOST ov LİV-in» — əsas gündəlik dolanışıq dəyəri",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "rising cost of living",
+      "collocationAz": "artan dolanışıq xərci",
+      "exampleEn": "Graduates often compare salaries against the local cost of living.",
+      "exampleAz": "Məzunlar tez-tez maaşları yerli yaşayış xərci ilə müqayisə edirlər.",
+      "clozeBlankEn": "cost of living",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_eco_standard_of_living",
+      "en": "standard of living",
+      "az": "həyat səviyyəsi",
+      "ipa": "/ˈstændəd ɒv ˈlɪvɪŋ/",
+      "phoneticHintAz": "«STƏN-dırd ov LİV-in» — rifah və rahatlıq göstəricisi",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "improve the standard of living",
+      "collocationAz": "rifahı yüksəltmək",
+      "exampleEn": "Clean water and schools rapidly raise the standard of living.",
+      "exampleAz": "Təmiz su və məktəblər həyat səviyyəsini sürətlə yüksəldir.",
+      "clozeBlankEn": "standard of living",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_eco_solvency",
+      "en": "solvency",
+      "az": "ödəmə qabiliyyəti",
+      "ipa": "/ˈsɒlvənsi/",
+      "phoneticHintAz": "«SOL-vın-si» — uzunmüddətli borcları ödəmə gücü",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "bank solvency",
+      "collocationAz": "maliyyə dayanıqlığı",
+      "exampleEn": "Regulators perform annual tests to verify bank solvency.",
+      "exampleAz": "Nəzarət orqanları bankların ödəmə qabiliyyətini yoxlamaq üçün illik testlər aparırlar.",
+      "clozeBlankEn": "solvency",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "business"
+      ]
+    }
+  ]
+}

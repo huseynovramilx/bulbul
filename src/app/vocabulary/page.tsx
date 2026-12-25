@@ -382,6 +382,9 @@ export default function VocabularyPage() {
 
               {packCefrLevels.map((lvl) => {
                 const active = packCefrFilter === lvl;
+                const count = VOCAB_PACK_CATALOG.filter(
+                  (p) => p.cefrLevel === lvl
+                ).length;
                 return (
                   <button
                     key={lvl}
@@ -392,7 +395,9 @@ export default function VocabularyPage() {
                     onClick={() => setPackCefrFilter(lvl)}
                   >
                     {active && <Check size={13} strokeWidth={3} />}
-                    <span>CEFR {lvl}</span>
+                    <span>
+                      CEFR {lvl} ({count})
+                    </span>
                   </button>
                 );
               })}

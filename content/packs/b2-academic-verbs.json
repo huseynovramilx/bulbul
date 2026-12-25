@@ -1,0 +1,970 @@
+{
+  "id": "b2-academic-verbs",
+  "cefrLevel": "B2",
+  "titleAz": "Akademik Feillər və Məntiqi Analiz (AWL)",
+  "titleEn": "Academic Verbs & Analytical Precision",
+  "descriptionAz": "IELTS Task 1 qrafik təsviri və Task 2 esseləri üçün 50 yüksək ballı akademik feil.",
+  "theme": "caspian",
+  "icon": "pen",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Writing Core",
+  "words": [
+    {
+      "id": "vlex_acv_allocate",
+      "en": "allocate",
+      "az": "ayırmaq (vəsait/resurs)",
+      "ipa": "/ˈæləkeɪt/",
+      "phoneticHintAz": "«ƏL-ı-keyt» — büdcə və ya vaxtı məqsədli bölmək",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "allocate funding",
+      "collocationAz": "büdcə ayırmaq",
+      "exampleEn": "City councils should allocate more funding to public libraries.",
+      "exampleAz": "Şəhər şuraları ictimai kitabxanalara daha çox vəsait ayırmalıdırlar.",
+      "clozeBlankEn": "allocate",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_acv_substantiate",
+      "en": "substantiate",
+      "az": "faktlarla əsaslandırmaq",
+      "ipa": "/səbˈstænʃieɪt/",
+      "phoneticHintAz": "«sıb-STƏN-şi-eyt» — iddianı dəlillərlə sübut etmək",
+      "partOfSpeech": "verb",
+      "icon": "check",
+      "collocationEn": "substantiate a claim",
+      "collocationAz": "iddianı sübut etmək",
+      "exampleEn": "Strong essays substantiate every argument with concrete examples.",
+      "exampleAz": "Güclü inşalar hər arqumenti konkret nümunələrlə əsaslandırır.",
+      "clozeBlankEn": "substantiate",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_acv_scrutinize",
+      "en": "scrutinize",
+      "az": "dərindən araşdırmaq",
+      "acceptedEn": [
+        "scrutinise"
+      ],
+      "ipa": "/ˈskruːtənaɪz/",
+      "phoneticHintAz": "«SKRUU-tı-nayz» — Britaniyada «scrutinise» yazılır",
+      "partOfSpeech": "verb",
+      "icon": "search",
+      "collocationEn": "scrutinize the data",
+      "collocationAz": "rəqəmləri incələmək",
+      "exampleEn": "Auditors carefully scrutinize public contracts for hidden fees.",
+      "exampleAz": "Auditorlar gizli ödənişləri tapmaq üçün dövlət müqavilələrini dərindən araşdırırlar.",
+      "clozeBlankEn": "scrutinize",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_acv_undermine",
+      "en": "undermine",
+      "az": "sarsıtmaq (zəiflətmək)",
+      "ipa": "/ˌʌndəˈmaɪn/",
+      "phoneticHintAz": "«an-dır-MAYN» — etibarı və ya təməli tədricən zəiflətmək",
+      "partOfSpeech": "verb",
+      "icon": "thumbs_down",
+      "collocationEn": "undermine trust",
+      "collocationAz": "inamı zəiflətmək",
+      "exampleEn": "Broken promises quickly undermine public trust in institutions.",
+      "exampleAz": "Pozulmuş vədlər qurumlara olan ictimai etimadı tez sarsıdır.",
+      "clozeBlankEn": "undermine",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_acv_facilitate",
+      "en": "facilitate",
+      "az": "asanlaşdırmaq (şərait yaratmaq)",
+      "ipa": "/fəˈsɪlɪteɪt/",
+      "phoneticHintAz": "«fı-SİL-i-teyt» — prosesin rahat getməsinə kömək etmək",
+      "partOfSpeech": "verb",
+      "icon": "arrow",
+      "collocationEn": "facilitate learning",
+      "collocationAz": "öyrənməyə şərait yaratmaq",
+      "exampleEn": "Digital glossaries facilitate faster reading for language learners.",
+      "exampleAz": "Rəqəmsal lüğətlər dil öyrənənlər üçün daha sürətli oxumağı asanlaşdırır.",
+      "clozeBlankEn": "facilitate",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_acv_corroborate",
+      "en": "corroborate",
+      "az": "təsdiqləmək (əlavə sübutla)",
+      "ipa": "/kəˈrɒbəreɪt/",
+      "phoneticHintAz": "«kı-ROB-ı-reyt» — başqa mənbənin verdiyi məlumatı gücləndirmək",
+      "partOfSpeech": "verb",
+      "icon": "check",
+      "collocationEn": "corroborate a report",
+      "collocationAz": "hesabatı gücləndirmək",
+      "exampleEn": "Satellite measurements corroborate the field team's temperature logs.",
+      "exampleAz": "Peyk ölçmələri sahə qrupunun temperatur qeydlərini təsdiqləyir.",
+      "clozeBlankEn": "corroborate",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_acv_fluctuate",
+      "en": "fluctuate",
+      "az": "dalğalanmaq",
+      "ipa": "/ˈflʌktʃueɪt/",
+      "phoneticHintAz": "«FLAK-çu-eyt» — IELTS Task 1 qrafikləri üçün əsas fel",
+      "partOfSpeech": "verb",
+      "icon": "activity",
+      "collocationEn": "fluctuate sharply",
+      "collocationAz": "kəskin enib-qalxmaq",
+      "exampleEn": "Seasonal hotel prices fluctuate widely between winter and July.",
+      "exampleAz": "Mövsümi otel qiymətləri qışla iyul arasında xeyli dalğalanır.",
+      "clozeBlankEn": "fluctuate",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_acv_plummet",
+      "en": "plummet",
+      "az": "kəskin düşmək",
+      "ipa": "/ˈplʌmɪt/",
+      "phoneticHintAz": "«PLAM-it» — rəqəmin sürətlə aşağı enməsi",
+      "partOfSpeech": "verb",
+      "icon": "thumbs_down",
+      "collocationEn": "plummet rapidly",
+      "collocationAz": "sürətlə enmək",
+      "exampleEn": "Print newspaper sales began to plummet after smartphones spread.",
+      "exampleAz": "Smartfonlar yayılandan sonra çap qəzeti satışları kəskin düşməyə başladı.",
+      "clozeBlankEn": "plummet",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_acv_surge",
+      "en": "surge",
+      "az": "sürətlə artmaq",
+      "ipa": "/sɜːdʒ/",
+      "phoneticHintAz": "«SÖRC» — tələbatın və ya rəqəmin qəfil sıçraması",
+      "partOfSpeech": "verb",
+      "icon": "zap",
+      "collocationEn": "surge dramatically",
+      "collocationAz": "kəskin yüksəlmək",
+      "exampleEn": "Electric vehicle registrations continue to surge across Europe.",
+      "exampleAz": "Elektrikli avtomobil qeydiyyatı Avropa boyu sürətlə artmağa davam edir.",
+      "clozeBlankEn": "surge",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_acv_soar",
+      "en": "soar",
+      "az": "kəskin yüksəlmək (uçmaq)",
+      "ipa": "/sɔː/",
+      "phoneticHintAz": "«SOOR» — qiymət və ya göstəricinin çox ucalması",
+      "partOfSpeech": "verb",
+      "icon": "arrow",
+      "collocationEn": "soar to a peak",
+      "collocationAz": "zirvəyə qalxmaq",
+      "exampleEn": "Summer airfares often soar during school holiday weeks.",
+      "exampleAz": "Məktəb tətili həftələrində yay aviabiletləri tez-tez kəskin yüksəlir.",
+      "clozeBlankEn": "soar",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_acv_stagnate",
+      "en": "stagnate",
+      "az": "yerində saymaq",
+      "ipa": "/stæɡˈneɪt/",
+      "phoneticHintAz": "«stəq-NEYT» — inkişaf etmədən eyni səviyyədə qalmaq",
+      "partOfSpeech": "verb",
+      "icon": "battery_low",
+      "collocationEn": "begin to stagnate",
+      "collocationAz": "durğunluğa düşmək",
+      "exampleEn": "Without fresh training, technical skills can stagnate rapidly.",
+      "exampleAz": "Yeni təlim olmadan texniki bacarıqlar tez bir zamanda yerində saya bilər.",
+      "clozeBlankEn": "stagnate",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_acv_plateau",
+      "en": "plateau",
+      "az": "sabitləşmək (yüksəlişdən sonra)",
+      "ipa": "/ˈplætəʊ/",
+      "phoneticHintAz": "«PLƏT-ou» — artımdan sonra düz xətdə qalmaq",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "plateau at a level",
+      "collocationAz": "eyni səviyyədə qalmaq",
+      "exampleEn": "Smartphone ownership began to plateau once most adults owned one.",
+      "exampleAz": "Əksər böyüklər əldə etdikdən sonra smartfon sahibliyi sabitləşməyə başladı.",
+      "clozeBlankEn": "plateau",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_acv_exacerbate",
+      "en": "exacerbate",
+      "az": "daha da ağırlaşdırmaq",
+      "ipa": "/ɪɡˈzæsəbeɪt/",
+      "phoneticHintAz": "«iq-ZƏS-ır-beyt» — mövcud problemi pisləşdirmək",
+      "partOfSpeech": "verb",
+      "icon": "alert",
+      "collocationEn": "exacerbate a crisis",
+      "collocationAz": "böhranı dərinləşdirmək",
+      "exampleEn": "Cutting public transit routes would only exacerbate road congestion.",
+      "exampleAz": "İctimai nəqliyyat xətlərini azaltmaq yol sıxlığını daha da ağırlaşdırar.",
+      "clozeBlankEn": "exacerbate",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_acv_alleviate",
+      "en": "alleviate",
+      "az": "yüngülləşdirmək",
+      "ipa": "/əˈliːvieɪt/",
+      "phoneticHintAz": "«ı-Lİİ-vi-eyt» — ağrını, yükü və ya problemi azaltmaq",
+      "partOfSpeech": "verb",
+      "icon": "heart",
+      "collocationEn": "alleviate stress",
+      "collocationAz": "gərginliyi azaltmaq",
+      "exampleEn": "Targeted food subsidies help alleviate pressure on low-income homes.",
+      "exampleAz": "Hədəfli ərzaq dəstəyi azgəlirli ailələrin yükünü yüngülləşdirməyə kömək edir.",
+      "clozeBlankEn": "alleviate",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_acv_bolster",
+      "en": "bolster",
+      "az": "möhkəmləndirmək",
+      "ipa": "/ˈbəʊlstə/",
+      "phoneticHintAz": "«BOUL-stır» — mövqeyi, iqtisadiyyatı və ya arqumenti gücləndirmək",
+      "partOfSpeech": "verb",
+      "icon": "shield",
+      "collocationEn": "bolster confidence",
+      "collocationAz": "inamı gücləndirmək",
+      "exampleEn": "Concrete statistics bolster the credibility of any IELTS essay.",
+      "exampleAz": "Konkret statistika istənilən IELTS inşasının inandırıcılığını möhkəmləndirir.",
+      "clozeBlankEn": "bolster",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_acv_foster",
+      "en": "foster",
+      "az": "təşviq edib inkişaf etdirmək",
+      "ipa": "/ˈfɒstə/",
+      "phoneticHintAz": "«FOS-tır» — yaradıcılıq, əməkdaşlıq və ya inam yetişdirmək",
+      "partOfSpeech": "verb",
+      "icon": "leaf",
+      "collocationEn": "foster creativity",
+      "collocationAz": "yaradıcılığı böyütmək",
+      "exampleEn": "Project-based classrooms foster curiosity and independent teamwork.",
+      "exampleAz": "Layihə əsaslı siniflər marağı və müstəqil komanda işini inkişaf etdirir.",
+      "clozeBlankEn": "foster",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_acv_hamper",
+      "en": "hamper",
+      "az": "mane olmaq (ləngitmək)",
+      "ipa": "/ˈhæmpə/",
+      "phoneticHintAz": "«HƏM-pır» — ilk hecada açıq «ə» səsi var",
+      "partOfSpeech": "verb",
+      "icon": "close",
+      "collocationEn": "hamper progress",
+      "collocationAz": "irəliləyişi ləngitmək",
+      "exampleEn": "Slow internet speeds still hamper remote work in remote areas.",
+      "exampleAz": "Zəif internet sürəti ucqar ərazilərdə hələ də uzaqdan işə mane olur.",
+      "clozeBlankEn": "hamper",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_acv_impede",
+      "en": "impede",
+      "az": "əngəlləmək",
+      "ipa": "/ɪmˈpiːd/",
+      "phoneticHintAz": "«im-PİİD» — hərəkəti və ya inkişafı çətinləşdirmək",
+      "partOfSpeech": "verb",
+      "icon": "close",
+      "collocationEn": "impede growth",
+      "collocationAz": "artımı yavaşıtmaq",
+      "exampleEn": "Outdated paperwork can impede small exporters from entering markets.",
+      "exampleAz": "Köhnəlmiş sənədləşmə kiçik ixracatçıların bazarlara çıxmasını əngəlləyə bilər.",
+      "clozeBlankEn": "impede",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_acv_jeopardize",
+      "en": "jeopardize",
+      "az": "təhlükəyə atmaq",
+      "acceptedEn": [
+        "jeopardise"
+      ],
+      "ipa": "/ˈdʒepədaɪz/",
+      "phoneticHintAz": "«CEP-ır-dayz» — Britaniyada «jeopardise» yazılır",
+      "partOfSpeech": "verb",
+      "icon": "alert",
+      "collocationEn": "jeopardize safety",
+      "collocationAz": "təhlükəsizliyi riskə atmaq",
+      "exampleEn": "Ignoring climate targets could jeopardize coastal fisheries.",
+      "exampleAz": "İqlim hədəflərini görməzdən gəlmək sahil balıqçılığını təhlükəyə ata bilər.",
+      "clozeBlankEn": "jeopardize",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_acv_trigger",
+      "en": "trigger",
+      "az": "səbəb olmaq (işə salmaq)",
+      "ipa": "/ˈtrɪɡə/",
+      "phoneticHintAz": "«TRİQ-ır» — qəfil reaksiya və ya hadisə başlatmaq",
+      "partOfSpeech": "verb",
+      "icon": "zap",
+      "collocationEn": "trigger a chain reaction",
+      "collocationAz": "zəncirvari təsir başlatmaq",
+      "exampleEn": "Sudden interest rate hikes can trigger a slowdown in housing sales.",
+      "exampleAz": "Qəfil faiz artımları mənzil satışlarında yavaşlamaya səbəb ola bilər.",
+      "clozeBlankEn": "trigger",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_acv_stem_from",
+      "en": "stem from",
+      "az": "qaynaqlanmaq",
+      "ipa": "/stem frɒm/",
+      "phoneticHintAz": "«STEM from» — bir problemin kök səbəbini göstərmək",
+      "partOfSpeech": "verb",
+      "icon": "leaf",
+      "collocationEn": "stem from poor planning",
+      "collocationAz": "zəif planlamadan doğmaq",
+      "exampleEn": "Many urban traffic bottlenecks stem from decades of car-only design.",
+      "exampleAz": "Bir çox şəhər tıxacı onilliklər boyu yalnız avtomobil yönümlü dizayndan qaynaqlanır.",
+      "clozeBlankEn": "stem from",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_acv_attribute",
+      "en": "attribute",
+      "az": "əlaqələndirmək (səbəb kimi)",
+      "ipa": "/əˈtrɪbjuːt/",
+      "phoneticHintAz": "«ı-TRİB-yuut» — isimdə vurğu əvvəldə («ƏT-ri-byuut») olur",
+      "partOfSpeech": "verb",
+      "icon": "link",
+      "collocationEn": "attribute success to",
+      "collocationAz": "uğuru bir amilə bağlamaq",
+      "exampleEn": "Economists attribute the region's growth to skilled tourism staff.",
+      "exampleAz": "İqtisadçılar bölgənin artımını bacarıqlı turizm heyəti ilə əlaqələndirirlər.",
+      "clozeBlankEn": "attribute",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_acv_entail",
+      "en": "entail",
+      "az": "zəruri etmək (özündə daşımaq)",
+      "ipa": "/ɪnˈteɪl/",
+      "phoneticHintAz": "«in-TEYL» — bir işin qaçılmaz nəticə və ya tələbi olmaq",
+      "partOfSpeech": "verb",
+      "icon": "layers",
+      "collocationEn": "entail major costs",
+      "collocationAz": "böyük xərc tələb etmək",
+      "exampleEn": "Switching to solar grids will entail substantial upfront investment.",
+      "exampleAz": "Günəş şəbəkələrinə keçid əhəmiyyətli ilkin sərmayəni zəruri edəcək.",
+      "clozeBlankEn": "entail",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_acv_encompass",
+      "en": "encompass",
+      "az": "əhatə etmək",
+      "ipa": "/ɪnˈkʌmpəs/",
+      "phoneticHintAz": "«in-KAM-pıs» — geniş mövzu və ya sahəni içinə almaq",
+      "partOfSpeech": "verb",
+      "icon": "globe",
+      "collocationEn": "encompass several fields",
+      "collocationAz": "bir neçə sahəni içinə almaq",
+      "exampleEn": "Public health policies encompass clean air, parks, and clinics.",
+      "exampleAz": "İctimai səhiyyə siyasətləri təmiz hava, parklar və klinikaları əhatə edir.",
+      "clozeBlankEn": "encompass",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_acv_comprise",
+      "en": "comprise",
+      "az": "ibarət olmaq",
+      "ipa": "/kəmˈpraɪz/",
+      "phoneticHintAz": "«kım-PRAYZ» — hissələrdən təşkil olunmaq",
+      "partOfSpeech": "verb",
+      "icon": "layers",
+      "collocationEn": "comprise three parts",
+      "collocationAz": "üç bölmədən təşkil olunmaq",
+      "exampleEn": "The new curriculum will comprise grammar, listening, and academic writing.",
+      "exampleAz": "Yeni proqram qrammatika, dinləmə və akademik yazıdan ibarət olacaq.",
+      "clozeBlankEn": "comprise",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_acv_constitute",
+      "en": "constitute",
+      "az": "təşkil etmək",
+      "ipa": "/ˈkɒnstɪtjuːt/",
+      "phoneticHintAz": "«KON-sti-tyuut» — ümumi bütövün müəyyən payı olmaq",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "constitute a majority",
+      "collocationAz": "çoxluğu yaratmaq",
+      "exampleEn": "Small family enterprises constitute over half of local employers.",
+      "exampleAz": "Kiçik ailə müəssisələri yerli işəgötürənlərin yarısından çoxunu təşkil edir.",
+      "clozeBlankEn": "constitute",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_acv_yield",
+      "en": "yield",
+      "az": "nəticə vermək (məhsul vermək)",
+      "ipa": "/jiːld/",
+      "phoneticHintAz": "«YİİLD» — uzun «ii» səsi ilə",
+      "partOfSpeech": "verb",
+      "icon": "leaf",
+      "collocationEn": "yield positive results",
+      "collocationAz": "müsbət bəhrə vermək",
+      "exampleEn": "Patient language practice will always yield lasting fluency.",
+      "exampleAz": "Səbirli dil məşqi həmişə davamlı səlislik nəticəsi verəcək.",
+      "clozeBlankEn": "yield",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_acv_generate",
+      "en": "generate",
+      "az": "yaratmaq (hasil etmək)",
+      "ipa": "/ˈdʒenəreɪt/",
+      "phoneticHintAz": "«CEN-ı-reyt» — enerji, gəlir və ya ideya hasil etmək",
+      "partOfSpeech": "verb",
+      "icon": "zap",
+      "collocationEn": "generate electricity",
+      "collocationAz": "elektrik hasil etmək",
+      "exampleEn": "Offshore wind farms can generate clean power for millions.",
+      "exampleAz": "Dəniz külək parkları milyonlarla insan üçün təmiz enerji yarada bilər.",
+      "clozeBlankEn": "generate",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_acv_derive",
+      "en": "derive",
+      "az": "qaynağını almaq (əldə etmək)",
+      "ipa": "/dɪˈraɪv/",
+      "phoneticHintAz": "«di-RAYV» — bir mənbədən fayda və ya məna çıxarmaq",
+      "partOfSpeech": "verb",
+      "icon": "arrow",
+      "collocationEn": "derive benefits from",
+      "collocationAz": "fayda götürmək",
+      "exampleEn": "Many modern medicines derive their active compounds from plants.",
+      "exampleAz": "Bir çox müasir dərman aktiv maddələrini bitkilərdən əldə edir.",
+      "clozeBlankEn": "derive",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_acv_infer",
+      "en": "infer",
+      "az": "məntiqi nəticə çıxarmaq",
+      "ipa": "/ɪnˈfɜː/",
+      "phoneticHintAz": "«in-FÖR» — açıq deyilməyəni ipuclarından anlamaq",
+      "partOfSpeech": "verb",
+      "icon": "lightbulb",
+      "collocationEn": "infer from context",
+      "collocationAz": "kontekstdən anlamaq",
+      "exampleEn": "Skilled IELTS readers infer unfamiliar word meanings from context.",
+      "exampleAz": "Təcrübəli IELTS oxucuları tanış olmayan sözləri kontekstdən anlayırlar.",
+      "clozeBlankEn": "infer",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_acv_deduce",
+      "en": "deduce",
+      "az": "məntiqlə müəyyən etmək",
+      "ipa": "/dɪˈdjuːs/",
+      "phoneticHintAz": "«di-DYUUS» — ümumi faktdan konkret nəticəyə gəlmək",
+      "partOfSpeech": "verb",
+      "icon": "search",
+      "collocationEn": "deduce the cause",
+      "collocationAz": "səbəbi hesablamaq",
+      "exampleEn": "From the footprints alone, rangers could deduce the animal's path.",
+      "exampleAz": "Təkcə izlərdən gözətçilər heyvanın yolunu məntiqlə müəyyən edə bildilər.",
+      "clozeBlankEn": "deduce",
+      "register": "academic",
+      "ieltsTopics": [
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_acv_synthesize",
+      "en": "synthesize",
+      "az": "sintez etmək (birləşdirmək)",
+      "acceptedEn": [
+        "synthesise"
+      ],
+      "ipa": "/ˈsɪnθəsaɪz/",
+      "phoneticHintAz": "«SİN-sı-sayz» — Britaniyada «synthesise» yazılır",
+      "partOfSpeech": "verb",
+      "icon": "layers",
+      "collocationEn": "synthesize findings",
+      "collocationAz": "məlumatları birləşdirmək",
+      "exampleEn": "Literature reviews synthesize results from dozens of separate studies.",
+      "exampleAz": "Ədəbiyyat icmalları onlarla ayrı araşdırmanın nəticələrini sintez edir.",
+      "clozeBlankEn": "synthesize",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_acv_categorize",
+      "en": "categorize",
+      "az": "kateqoriyalara bölmək",
+      "acceptedEn": [
+        "categorise"
+      ],
+      "ipa": "/ˈkætəɡəraɪz/",
+      "phoneticHintAz": "«KƏT-ı-qı-rayz» — Britaniyada «categorise» yazılır",
+      "partOfSpeech": "verb",
+      "icon": "layers",
+      "collocationEn": "categorize expenses",
+      "collocationAz": "xərcləri qruplaşdırmaq",
+      "exampleEn": "Budget apps automatically categorize groceries, bills, and transit.",
+      "exampleAz": "Büdcə tətbiqləri ərzaq, kommunal və nəqliyyatı avtomatik kateqoriyalara bölür.",
+      "clozeBlankEn": "categorize",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_acv_prioritize",
+      "en": "prioritize",
+      "az": "prioritetləşdirmək",
+      "acceptedEn": [
+        "prioritise"
+      ],
+      "ipa": "/praɪˈɒrətaɪz/",
+      "phoneticHintAz": "«pray-O-rı-tayz» — ən vacib işə ilk üstünlük vermək",
+      "partOfSpeech": "verb",
+      "icon": "target",
+      "collocationEn": "prioritize public health",
+      "collocationAz": "əsas məsələni önə çəkmək",
+      "exampleEn": "Smart study schedules prioritize weak topics before exams.",
+      "exampleAz": "Ağıllı dərs cədvəlləri imtahandan əvvəl zəif mövzuları prioritetləşdirir.",
+      "clozeBlankEn": "prioritize",
+      "register": "academic",
+      "ieltsTopics": [
+        "work",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_acv_advocate",
+      "en": "advocate",
+      "az": "müdafiə edib təşviq etmək",
+      "ipa": "/ˈædvəkeɪt/",
+      "phoneticHintAz": "«ƏD-vı-keyt» — bir fikrin və ya siyasətin tərəfdarı çıxmaq",
+      "partOfSpeech": "verb",
+      "icon": "mic",
+      "collocationEn": "advocate reform",
+      "collocationAz": "islahatı dəstəkləmək",
+      "exampleEn": "Urban cyclists advocate safer night lighting along park paths.",
+      "exampleAz": "Şəhər velosipedçiləri park yollarında daha təhlükəsiz gecə işıqlandırmasını müdafiə edirlər.",
+      "clozeBlankEn": "advocate",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_acv_endorse",
+      "en": "endorse",
+      "az": "dəstəkləmək (rəsmi)",
+      "ipa": "/ɪnˈdɔːs/",
+      "phoneticHintAz": "«in-DORS» — layihəyə və ya fikrə açıq razılıq bildirmək",
+      "partOfSpeech": "verb",
+      "icon": "thumbs_up",
+      "collocationEn": "endorse a proposal",
+      "collocationAz": "layihəni təsdiqləmək",
+      "exampleEn": "Leading nutritionists endorse drinking plain water over sweet soda.",
+      "exampleAz": "Aparıcı qidalanma mütəxəssisləri şirin qazlı içki əvəzinə adi suyu dəstəkləyirlər.",
+      "clozeBlankEn": "endorse",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_acv_oppose",
+      "en": "oppose",
+      "az": "qarşı çıxmaq",
+      "ipa": "/əˈpəʊz/",
+      "phoneticHintAz": "«ı-POUZ» — bir təkliflə razılaşmamaq",
+      "partOfSpeech": "verb",
+      "icon": "thumbs_down",
+      "collocationEn": "strongly oppose",
+      "collocationAz": "kəskin etiraz etmək",
+      "exampleEn": "Local residents united to oppose cutting down the park's oak trees.",
+      "exampleAz": "Yerli sakinlər parkdakı palıd ağaclarının kəsilməsinə qarşı çıxmaq üçün birləşdilər.",
+      "clozeBlankEn": "oppose",
+      "register": "academic",
+      "ieltsTopics": [
+        "government",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_acv_refute",
+      "en": "refute",
+      "az": "təkzib etmək (sübutla)",
+      "ipa": "/rɪˈfjuːt/",
+      "phoneticHintAz": "«ri-FYUUT» — yanlış iddianı dəlillə çürütmək",
+      "partOfSpeech": "verb",
+      "icon": "close",
+      "collocationEn": "refute a myth",
+      "collocationAz": "yanlış fikri çürütmək",
+      "exampleEn": "Long-term clinical data helped refute the outdated nutrition myth.",
+      "exampleAz": "Uzunmüddətli klinik məlumatlar köhnə qidalanma mifini təkzib etməyə kömək etdi.",
+      "clozeBlankEn": "refute",
+      "register": "academic",
+      "ieltsTopics": [
+        "science",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_acv_concede",
+      "en": "concede",
+      "az": "qəbul etmək (haqq vermək)",
+      "ipa": "/kənˈsiːd/",
+      "phoneticHintAz": "«kın-SİİD» — mübahisədə qarşı tərəfin bir məqamını tanımaq",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "concede a point",
+      "collocationAz": "bir arqumenti tanımaq",
+      "exampleEn": "Even critics concede that high-speed rail reduces regional flights.",
+      "exampleAz": "Hətta tənqidçilər də yüksək sürətli qatarın regional uçuşları azaltdığını qəbul edirlər.",
+      "clozeBlankEn": "concede",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_acv_underscore",
+      "en": "underscore",
+      "az": "xüsusi vurğulamaq",
+      "ipa": "/ˌʌndəˈskɔː/",
+      "phoneticHintAz": "«an-dır-SKOR» — məsələnin əhəmiyyətini qabartmaq",
+      "partOfSpeech": "verb",
+      "icon": "star",
+      "collocationEn": "underscore the importance",
+      "collocationAz": "vacibliyi qabartmaq",
+      "exampleEn": "Recent heatwaves underscore the urgency of urban tree planting.",
+      "exampleAz": "Son isti dalğaları şəhərdə ağac əkilməsinin təcililiyini xüsusi vurğulayır.",
+      "clozeBlankEn": "underscore",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_acv_depict",
+      "en": "depict",
+      "az": "təsvir etmək (göstərmək)",
+      "ipa": "/dɪˈpɪkt/",
+      "phoneticHintAz": "«di-PİKT» — qrafikdə, kitabda və ya filmdə əks etdirmək",
+      "partOfSpeech": "verb",
+      "icon": "camera",
+      "collocationEn": "depict a trend",
+      "collocationAz": "tendensiyanı əks etdirmək",
+      "exampleEn": "The bar charts depict energy usage across five nations in 2020.",
+      "exampleAz": "Sütun diaqramları 2020-ci ildə beş ölkədə enerji istifadəsini təsvir edir.",
+      "clozeBlankEn": "depict",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_acv_illustrate",
+      "en": "illustrate",
+      "az": "nümunə ilə aydınlaşdırmaq",
+      "ipa": "/ˈɪləstreɪt/",
+      "phoneticHintAz": "«İL-ı-streyt» — fikri misal və ya diaqramla göstərmək",
+      "partOfSpeech": "verb",
+      "icon": "lightbulb",
+      "collocationEn": "illustrate a point",
+      "collocationAz": "fikri nümunə ilə göstərmək",
+      "exampleEn": "The chart helps illustrate how solar prices dropped over a decade.",
+      "exampleAz": "Qrafik günəş enerjisi qiymətlərinin on ildə necə düşdüyünü aydınlaşdırmağa kömək edir.",
+      "clozeBlankEn": "illustrate",
+      "register": "academic",
+      "ieltsTopics": [
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_acv_exemplify",
+      "en": "exemplify",
+      "az": "parlaq nümunəsi olmaq",
+      "ipa": "/ɪɡˈzemplɪfaɪ/",
+      "phoneticHintAz": "«iq-ZEM-pli-fay» — bir keyfiyyətin tipik örnəyi olmaq",
+      "partOfSpeech": "verb",
+      "icon": "award",
+      "collocationEn": "exemplify best practice",
+      "collocationAz": "ən yaxşı örnək olmaq",
+      "exampleEn": "Baku's seafront parks exemplify thoughtful public space design.",
+      "exampleAz": "Bakının dənizkənarı parkları düşünülmüş ictimai məkan dizaynının parlaq nümunəsidir.",
+      "clozeBlankEn": "exemplify",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_acv_signify",
+      "en": "signify",
+      "az": "işarə etmək (məna daşımaq)",
+      "ipa": "/ˈsɪɡnɪfaɪ/",
+      "phoneticHintAz": "«SİQ-ni-fay» — mühüm bir dəyişimin göstəricisi olmaq",
+      "partOfSpeech": "verb",
+      "icon": "target",
+      "collocationEn": "signify a shift",
+      "collocationAz": "dəyişimi göstərmək",
+      "exampleEn": "Rising library memberships signify renewed interest in print books.",
+      "exampleAz": "Artan kitabxana üzvlükləri çap kitablarına yenilənmiş marağı göstərir.",
+      "clozeBlankEn": "signify",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_acv_prevail",
+      "en": "prevail",
+      "az": "üstün gəlmək (hökm sürmək)",
+      "ipa": "/prɪˈveɪl/",
+      "phoneticHintAz": "«pri-VEYL» — çətinliklərə baxmayaraq qalib çıxmaq",
+      "partOfSpeech": "verb",
+      "icon": "trophy",
+      "collocationEn": "common sense prevails",
+      "collocationAz": "sağlam düşüncə qalib gəlir",
+      "exampleEn": "When teams listen carefully, balanced solutions usually prevail.",
+      "exampleAz": "Komandalar diqqətlə dinləyəndə adətən tarazlı həllər üstün gəlir.",
+      "clozeBlankEn": "prevail",
+      "register": "academic",
+      "ieltsTopics": [
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_acv_persist",
+      "en": "persist",
+      "az": "davam etmək (inadla qalmaq)",
+      "ipa": "/pəˈsɪst/",
+      "phoneticHintAz": "«pır-SİST» — bir problem və ya səyin uzun müddət qalması",
+      "partOfSpeech": "verb",
+      "icon": "repeat",
+      "collocationEn": "problems persist",
+      "collocationAz": "çətinliklər qalır",
+      "exampleEn": "Although inflation eased, high housing costs still persist.",
+      "exampleAz": "İnflyasiya yumşalsa da, yüksək mənzil xərcləri hələ də davam edir.",
+      "clozeBlankEn": "persist",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_acv_diminish",
+      "en": "diminish",
+      "az": "azalmaq (zəifləmək)",
+      "ipa": "/dɪˈmɪnɪʃ/",
+      "phoneticHintAz": "«di-MİN-iş» — təsirin və ya miqdarın tədricən kiçilməsi",
+      "partOfSpeech": "verb",
+      "icon": "minimize",
+      "collocationEn": "diminish over time",
+      "collocationAz": "zamanla azalmaq",
+      "exampleEn": "Regular revision keeps new vocabulary from starting to diminish.",
+      "exampleAz": "Müntəzəm təkrar yeni söz ehtiyatının zamanla azalmasının qarşısını alır.",
+      "clozeBlankEn": "diminish",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_acv_dwindle",
+      "en": "dwindle",
+      "az": "getdikcə tükənmək",
+      "ipa": "/ˈdwɪndl/",
+      "phoneticHintAz": "«DWİN-dıl» — ehtiyatın və ya sayın yavaş-yavaş əriməsi",
+      "partOfSpeech": "verb",
+      "icon": "battery_low",
+      "collocationEn": "reserves dwindle",
+      "collocationAz": "ehtiyatlar azalır",
+      "exampleEn": "Without rainfall, mountain reservoirs can dwindle rapidly in August.",
+      "exampleAz": "Yağış olmasa, avqustda dağ su anbarları sürətlə tükənə bilər.",
+      "clozeBlankEn": "dwindle",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_acv_proliferate",
+      "en": "proliferate",
+      "az": "sürətlə çoxalmaq",
+      "ipa": "/prəˈlɪfəreɪt/",
+      "phoneticHintAz": "«prı-LİF-ı-reyt» — qısa müddətdə geniş yayılmaq",
+      "partOfSpeech": "verb",
+      "icon": "maximize",
+      "collocationEn": "proliferate rapidly",
+      "collocationAz": "sürətlə yayılmaq",
+      "exampleEn": "Mobile learning apps continue to proliferate among busy commuters.",
+      "exampleAz": "Mobil öyrənmə tətbiqləri məşğul sərnişinlər arasında sürətlə çoxalmağa davam edir.",
+      "clozeBlankEn": "proliferate",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_acv_hinder",
+      "en": "hinder",
+      "az": "çətinləşdirmək (dayandırmaq)",
+      "ipa": "/ˈhɪndə/",
+      "phoneticHintAz": "«HİN-dır» — irəliləmənin qabağını almaq",
+      "partOfSpeech": "verb",
+      "icon": "close",
+      "collocationEn": "hinder development",
+      "collocationAz": "inkişafı ləngitmək",
+      "exampleEn": "Lack of reliable sleep can hinder memory consolidation.",
+      "exampleAz": "Kifayət qədər yuxunun olmaması yaddaşın möhkəmlənməsini çətinləşdirə bilər.",
+      "clozeBlankEn": "hinder",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "education"
+      ]
+    }
+  ]
+}

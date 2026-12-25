@@ -1,0 +1,961 @@
+{
+  "id": "b2-ielts-urban-housing",
+  "cefrLevel": "B2",
+  "titleAz": "Şəhərsalma, Mənzil və İnfrastruktur",
+  "titleEn": "Urbanization, Housing & Infrastructure",
+  "descriptionAz": "Şəhər planlaşdırması, mənzil bazarı, nəqliyyat sıxlığı və kommunal sistemlər üzrə 50 B2 sözü.",
+  "theme": "copper",
+  "icon": "city",
+  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "words": [
+    {
+      "id": "vlex_urb_urbanization",
+      "en": "urbanization",
+      "az": "urbanizasiya (şəhərləşmə)",
+      "acceptedEn": [
+        "urbanisation"
+      ],
+      "ipa": "/ˌɜːbənaɪˈzeɪʃən/",
+      "phoneticHintAz": "«ör-bı-nay-ZEY-şın» — əhalinin şəhərlərə toplanma prosesi",
+      "partOfSpeech": "noun",
+      "icon": "city",
+      "collocationEn": "rapid urbanization",
+      "collocationAz": "sürətli şəhər böyüməsi",
+      "exampleEn": "Rapid urbanization requires careful planning for water and transit.",
+      "exampleAz": "Sürətli urbanizasiya su və nəqliyyat üçün diqqətli planlaşdırma tələb edir.",
+      "clozeBlankEn": "urbanization",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_urb_suburban",
+      "en": "suburban",
+      "az": "şəhərətrafı (sifət)",
+      "ipa": "/səˈbɜːbən/",
+      "phoneticHintAz": "«sı-BÖR-bın» — mərkəzdən kənar yaşayış zonalarına aid",
+      "partOfSpeech": "adjective",
+      "icon": "home",
+      "collocationEn": "suburban neighborhoods",
+      "collocationAz": "kənar yaşayış məhəllələri",
+      "exampleEn": "New express trains connect quiet suburban towns with downtown.",
+      "exampleAz": "Yeni sürətli qatarlar sakit şəhərətrafı qəsəbələri mərkəzlə birləşdirir.",
+      "clozeBlankEn": "suburban",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "housing"
+      ]
+    },
+    {
+      "id": "vlex_urb_metropolis",
+      "en": "metropolis",
+      "az": "meqapolis",
+      "ipa": "/məˈtrɒpəlɪs/",
+      "phoneticHintAz": "«mı-TROP-ı-lis» — nəhəng iqtisadi və mədəni mərkəz şəhər",
+      "partOfSpeech": "noun",
+      "icon": "city",
+      "collocationEn": "a bustling metropolis",
+      "collocationAz": "canlı böyük şəhər",
+      "exampleEn": "Istanbul has grown into a dynamic transcontinental metropolis.",
+      "exampleAz": "İstanbul dinamik qitələrarası meqapolisə çevrilib.",
+      "clozeBlankEn": "metropolis",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_sprawl",
+      "en": "sprawl",
+      "az": "nəzarətsiz şəhər genişlənməsi",
+      "ipa": "/sprɔːl/",
+      "phoneticHintAz": "«SPROOL» — şəhərin plansız ətrafa yayılması",
+      "partOfSpeech": "noun",
+      "icon": "map",
+      "collocationEn": "urban sprawl",
+      "collocationAz": "plansız yayılma",
+      "exampleEn": "Compact transit districts help limit wasteful urban sprawl.",
+      "exampleAz": "Yığcam nəqliyyat rayonları israfçı şəhər genişlənməsini məhdudlaşdırmağa kömək edir.",
+      "clozeBlankEn": "sprawl",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_urb_gentrification",
+      "en": "gentrification",
+      "az": "centrifikasiya",
+      "ipa": "/ˌdʒentrɪfɪˈkeɪʃən/",
+      "phoneticHintAz": "«cen-tri-fi-KEY-şın» — məhəllənin bahalaşıb köhnə sakinləri sıxışdırması",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "rapid gentrification",
+      "collocationAz": "sürətli bahalaşma dəyişimi",
+      "exampleEn": "Rent caps can ease the displacement caused by gentrification.",
+      "exampleAz": "Kirayə məhdudiyyətləri centrifikasiyanın yaratdığı köçü yumşalda bilər.",
+      "clozeBlankEn": "gentrification",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "housing"
+      ]
+    },
+    {
+      "id": "vlex_urb_revitalization",
+      "en": "revitalization",
+      "az": "canlandırma (şəhər)",
+      "acceptedEn": [
+        "revitalisation"
+      ],
+      "ipa": "/ˌriːvaɪtəlaɪˈzeɪʃən/",
+      "phoneticHintAz": "«rii-vay-tı-lay-ZEY-şın» — köhnə ərazinin yenidən dirçəldilməsi",
+      "partOfSpeech": "noun",
+      "icon": "sparkles",
+      "collocationEn": "waterfront revitalization",
+      "collocationAz": "sahil zonasının yenilənməsi",
+      "exampleEn": "The industrial port's revitalization created parks and cafes.",
+      "exampleAz": "Sənaye limanının canlandırılması parklar və kafelər yaratdı.",
+      "clozeBlankEn": "revitalization",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_renovation",
+      "en": "renovation",
+      "az": "əsaslı təmir",
+      "ipa": "/ˌrenəˈveɪʃən/",
+      "phoneticHintAz": "«ren-ı-VEY-şın» — köhnə binanın bərpa və yenilənməsi",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "building renovation",
+      "collocationAz": "tikili yenilənməsi",
+      "exampleEn": "Careful renovation preserved the historic stone facade.",
+      "exampleAz": "Diqqətli əsaslı təmir tarixi daş fasadı qoruyub saxladı.",
+      "clozeBlankEn": "renovation",
+      "register": "academic",
+      "ieltsTopics": [
+        "housing",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_demolition",
+      "en": "demolition",
+      "az": "söküntü",
+      "ipa": "/ˌdeməˈlɪʃən/",
+      "phoneticHintAz": "«dem-ı-LİŞ-ın» — köhnə tikilinin tam sökülməsi",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "save from demolition",
+      "collocationAz": "sökülməkdən xilas etmək",
+      "exampleEn": "Architects rallied to protect the historic theater from demolition.",
+      "exampleAz": "Memarlar tarixi teatrı söküntüdən qorumaq üçün birləşdilər.",
+      "clozeBlankEn": "demolition",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_urb_zoning",
+      "en": "zoning",
+      "az": "ərazi bölgüsü (planlama)",
+      "ipa": "/ˈzəʊnɪŋ/",
+      "phoneticHintAz": "«ZOU-nin» — yaşayış, park və ticarət sahələrinin ayrılması",
+      "partOfSpeech": "noun",
+      "icon": "map",
+      "collocationEn": "zoning regulations",
+      "collocationAz": "planlaşdırma qaydaları",
+      "exampleEn": "Smart zoning keeps noisy factories far from residential blocks.",
+      "exampleAz": "Ağıllı ərazi bölgüsü səs-küylü zavodları yaşayış binalarından uzaq saxlayır.",
+      "clozeBlankEn": "zoning",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_urb_density",
+      "en": "density",
+      "az": "sıxlıq (əhali/tikili)",
+      "ipa": "/ˈdensəti/",
+      "phoneticHintAz": "«DEN-sı-ti» — bir kvadrat kilometrə düşən say",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "population density",
+      "collocationAz": "əhali sıxlığı",
+      "exampleEn": "High-density neighborhoods make frequent subway lines affordable.",
+      "exampleAz": "Yüksək əhali sıxlığı olan məhəllələr sıx metro xətlərini sərfəli edir.",
+      "clozeBlankEn": "density",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_overcrowding",
+      "en": "overcrowding",
+      "az": "həddən artıq sıxlıq",
+      "ipa": "/ˌəʊvəˈkraʊdɪŋ/",
+      "phoneticHintAz": "«ou-vır-KRAU-din» — məkanın tutumundan artıq dolması",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "ease overcrowding",
+      "collocationAz": "izdihamı azaltmaq",
+      "exampleEn": "Adding longer train cars quickly reduced rush-hour overcrowding.",
+      "exampleAz": "Daha uzun qatar vaqonları pik saatlardakı həddən artıq sıxlığı tez azaltdı.",
+      "clozeBlankEn": "overcrowding",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_affordable_housing",
+      "en": "affordable housing",
+      "az": "əlçatan mənzil",
+      "ipa": "/əˈfɔːdəbl ˈhaʊzɪŋ/",
+      "phoneticHintAz": "«ı-FOR-dı-bıl HAU-zin» — orta gəlirli ailələrə uyğun ev",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "build affordable housing",
+      "collocationAz": "uyğun qiymətli ev tikmək",
+      "exampleEn": "Expanding affordable housing keeps teachers and nurses near schools.",
+      "exampleAz": "Əlçatan mənzillərin artırılması müəllim və tibb bacılarını mərkəzə yaxın saxlayır.",
+      "clozeBlankEn": "affordable housing",
+      "register": "academic",
+      "ieltsTopics": [
+        "housing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_urb_eviction",
+      "en": "eviction",
+      "az": "mənzildən çıxarılma",
+      "ipa": "/ɪˈvɪkʃən/",
+      "phoneticHintAz": "«i-VİK-şın» — kirayəçinin qanuni yolla köçürülməsi",
+      "partOfSpeech": "noun",
+      "icon": "door",
+      "collocationEn": "face eviction",
+      "collocationAz": "çıxarılma təhlükəsi",
+      "exampleEn": "Clear rental contracts protect fair tenants against sudden eviction.",
+      "exampleAz": "Aydın kirayə müqavilələri vicdanlı kirayəçiləri qəfil mənzildən çıxarılmadan qoruyur.",
+      "clozeBlankEn": "eviction",
+      "register": "academic",
+      "ieltsTopics": [
+        "housing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_urb_lease",
+      "en": "lease",
+      "az": "icarə müqaviləsi",
+      "ipa": "/liːs/",
+      "phoneticHintAz": "«LİİS» — mənzil və ya ofisin müddətli icarə sənədi",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "sign a lease",
+      "collocationAz": "icarə sənədi imzalamaq",
+      "exampleEn": "Read every repair clause carefully before signing an apartment lease.",
+      "exampleAz": "Mənzil icarə müqaviləsini imzalamazdan əvvəl hər təmir bəndini diqqətlə oxu.",
+      "clozeBlankEn": "lease",
+      "register": "academic",
+      "ieltsTopics": [
+        "housing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_urb_real_estate",
+      "en": "real estate",
+      "az": "daşınmaz əmlak",
+      "ipa": "/ˈrɪəl ɪˌsteɪt/",
+      "phoneticHintAz": "«Rİ-ıl i-STEYT» — torpaq və tikililər bazarı",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "the real estate market",
+      "collocationAz": "əmlak bazarı",
+      "exampleEn": "Transit upgrades quickly raise neighboring real estate values.",
+      "exampleAz": "Nəqliyyat yenilənmələri ətraf daşınmaz əmlak dəyərini tez artırır.",
+      "clozeBlankEn": "real estate",
+      "register": "academic",
+      "ieltsTopics": [
+        "housing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_urb_skyline",
+      "en": "skyline",
+      "az": "şəhər silueti",
+      "ipa": "/ˈskaɪlaɪn/",
+      "phoneticHintAz": "«SKAY-layn» — binaların səma fonundakı görünüşü",
+      "partOfSpeech": "noun",
+      "icon": "city",
+      "collocationEn": "an iconic skyline",
+      "collocationAz": "tanınmış mənzərə",
+      "exampleEn": "The Flame Towers transformed Baku's evening skyline dramatically.",
+      "exampleAz": "Alov Qüllələri Bakının axşam siluetini kəskin şəkildə dəyişdi.",
+      "clozeBlankEn": "skyline",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_skyscraper",
+      "en": "skyscraper",
+      "az": "göydələn",
+      "ipa": "/ˈskaɪskreɪpə/",
+      "phoneticHintAz": "«SKAY-skrey-pır» — çoxmərtəbəli uca bina",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "a glass skyscraper",
+      "collocationAz": "şüşə uca bina",
+      "exampleEn": "Modern engineering lets a skyscraper sway safely in high winds.",
+      "exampleAz": "Müasir mühəndislik göydələnin güclü küləkdə təhlükəsiz davam gətirməsini təmin edir.",
+      "clozeBlankEn": "skyscraper",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_high_rise",
+      "en": "high-rise",
+      "az": "çoxmərtəbəli bina",
+      "ipa": "/ˈhaɪraɪz/",
+      "phoneticHintAz": "«HAY-rayz» — hündür yaşayış və ya ofis kompleksi",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "a residential high-rise",
+      "collocationAz": "hündür yaşayış binası",
+      "exampleEn": "Every new high-rise must pass strict earthquake safety codes.",
+      "exampleAz": "Hər yeni çoxmərtəbəli bina sərt zəlzələ təhlükəsizliyi normalarından keçməlidir.",
+      "clozeBlankEn": "high-rise",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "housing"
+      ]
+    },
+    {
+      "id": "vlex_urb_green_space",
+      "en": "green space",
+      "az": "yaşıllıq ərazisi",
+      "ipa": "/ɡriːn speɪs/",
+      "phoneticHintAz": "«QRİİN speys» — park, bağ və ağaclı ictimai sahə",
+      "partOfSpeech": "noun",
+      "icon": "trees",
+      "collocationEn": "urban green space",
+      "collocationAz": "şəhər park sahəsi",
+      "exampleEn": "Accessible green space lowers summer heat and improves neighborhood mood.",
+      "exampleAz": "Əlçatan yaşıllıq ərazisi yay istisini azaldır və məhəllə əhvalını yaxşılaşdırır.",
+      "clozeBlankEn": "green space",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_urb_pedestrianize",
+      "en": "pedestrianize",
+      "az": "piyada zonasına çevirmək",
+      "acceptedEn": [
+        "pedestrianise"
+      ],
+      "ipa": "/pəˈdestriənaɪz/",
+      "phoneticHintAz": "«pı-DES-tri-ı-nayz» — küçəni maşınlara bağlayıb piyadalara açmaq",
+      "partOfSpeech": "verb",
+      "icon": "footprints",
+      "collocationEn": "pedestrianize the center",
+      "collocationAz": "mərkəzi piyadalara açmaq",
+      "exampleEn": "Many historic towns choose to pedestrianize narrow market lanes.",
+      "exampleAz": "Bir çox tarixi şəhər dar bazar küçələrini piyada zonasına çevirməyi seçir.",
+      "clozeBlankEn": "pedestrianize",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_bike_lane",
+      "en": "bike lane",
+      "az": "velosiped zolağı",
+      "acceptedEn": [
+        "cycle lane"
+      ],
+      "ipa": "/baɪk leɪn/",
+      "phoneticHintAz": "«BAYK leyn» — velosipedçilər üçün ayrılmış yol zolağı",
+      "partOfSpeech": "noun",
+      "icon": "activity",
+      "collocationEn": "a protected bike lane",
+      "collocationAz": "qorunan zolaq",
+      "exampleEn": "Adding a protected bike lane doubled daily cycling trips.",
+      "exampleAz": "Qorunan velosiped zolağının əlavə edilməsi gündəlik sürüşləri ikiqat artırdı.",
+      "clozeBlankEn": "bike lane",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_urb_congestion",
+      "en": "congestion",
+      "az": "nəqliyyat sıxlığı",
+      "ipa": "/kənˈdʒestʃən/",
+      "phoneticHintAz": "«kın-CES-çın» — yollarda ağır tıxac yığılması",
+      "partOfSpeech": "noun",
+      "icon": "car",
+      "collocationEn": "ease traffic congestion",
+      "collocationAz": "yol yüklənməsini azaltmaq",
+      "exampleEn": "Dedicated bus lanes help cut peak-hour traffic congestion.",
+      "exampleAz": "Ayrılmış avtobus zolaqları pik saatlardakı nəqliyyat sıxlığını azaltmağa kömək edir.",
+      "clozeBlankEn": "congestion",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_gridlock",
+      "en": "gridlock",
+      "az": "tam tıxac (kilidlənmə)",
+      "ipa": "/ˈɡrɪdlɒk/",
+      "phoneticHintAz": "«QRİD-lok» — kəsişmələrin tam dayanması",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "total gridlock",
+      "collocationAz": "tam yol dayanması",
+      "exampleEn": "Heavy rain and roadworks caused severe evening gridlock.",
+      "exampleAz": "Güclü yağış və yol təmiri axşam tam tıxaca səbəb oldu.",
+      "clozeBlankEn": "gridlock",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_bottleneck",
+      "en": "bottleneck",
+      "az": "dar boğaz (maneə nöqtəsi)",
+      "ipa": "/ˈbɒtlnek/",
+      "phoneticHintAz": "«BOT-ıl-nek» — axını ləngidən ən dar keçid",
+      "partOfSpeech": "noun",
+      "icon": "minimize",
+      "collocationEn": "remove a bottleneck",
+      "collocationAz": "axın maneəsini açmaq",
+      "exampleEn": "Widening the bridge ramp cleared the worst commuter bottleneck.",
+      "exampleAz": "Körpü çıxışını genişləndirmək ən pis nəqliyyat dar boğazını aradan qaldırdı.",
+      "clozeBlankEn": "bottleneck",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_urb_transit_hub",
+      "en": "transit hub",
+      "az": "nəqliyyat qovşağı",
+      "ipa": "/ˈtrænzɪt hʌb/",
+      "phoneticHintAz": "«TRƏN-zit hab» — metro, qatar və avtobusların kəsişdiyi mərkəz",
+      "partOfSpeech": "noun",
+      "icon": "train",
+      "collocationEn": "a central transit hub",
+      "collocationAz": "əsas keçid mərkəzi",
+      "exampleEn": "The renovated rail station now operates as a modern transit hub.",
+      "exampleAz": "Təmir olunmuş vağzal artıq müasir nəqliyyat qovşağı kimi fəaliyyət göstərir.",
+      "clozeBlankEn": "transit hub",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_carpooling",
+      "en": "carpooling",
+      "az": "ortaq maşın istifadəsi",
+      "ipa": "/ˈkɑːpuːlɪŋ/",
+      "phoneticHintAz": "«KAA-puu-lin» — eyni marşrutla gedənlərin bir maşını bölüşməsi",
+      "partOfSpeech": "noun",
+      "icon": "car",
+      "collocationEn": "encourage carpooling",
+      "collocationAz": "birgə gedişi təşviq etmək",
+      "exampleEn": "Office carpooling cuts both fuel bills and parking pressure.",
+      "exampleAz": "Ofis üzrə ortaq maşın istifadəsi həm yanacaq xərcini, həm də parkinq sıxlığını azaldır.",
+      "clozeBlankEn": "carpooling",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_urb_infrastructure",
+      "en": "infrastructure",
+      "az": "infrastruktur",
+      "ipa": "/ˈɪnfrəstrʌktʃə/",
+      "phoneticHintAz": "«İN-frı-strak-çır» — yollar, körpülər, elektrik və su şəbəkəsi",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "upgrade infrastructure",
+      "collocationAz": "əsas şəbəkələri yeniləmək",
+      "exampleEn": "Resilient infrastructure keeps cities running through extreme weather.",
+      "exampleAz": "Davamlı infrastruktur şəhərlərin kəskin havalarda belə işləməsini təmin edir.",
+      "clozeBlankEn": "infrastructure",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_urb_sanitation",
+      "en": "sanitation",
+      "az": "sanitariya sistemi",
+      "ipa": "/ˌsænɪˈteɪʃən/",
+      "phoneticHintAz": "«sən-i-TEY-şın» — təmiz su və gigiyena infrastrukturu",
+      "partOfSpeech": "noun",
+      "icon": "droplet",
+      "collocationEn": "public sanitation",
+      "collocationAz": "şəhər təmizliyi",
+      "exampleEn": "Reliable sanitation is the foundation of urban public health.",
+      "exampleAz": "Etibarlı sanitariya sistemi şəhər ictimai sağlamlığının təməlidir.",
+      "clozeBlankEn": "sanitation",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_urb_water_supply",
+      "en": "water supply",
+      "az": "su təchizatı",
+      "ipa": "/ˈwɔːtə səˌplaɪ/",
+      "phoneticHintAz": "«WOO-tır sı-PLAY» — içməli suyun evlərə çatdırılması",
+      "partOfSpeech": "noun",
+      "icon": "droplet",
+      "collocationEn": "clean water supply",
+      "collocationAz": "təmiz su xətti",
+      "exampleEn": "Upgrading old pipes prevented leaks in the district water supply.",
+      "exampleAz": "Köhnə boruların yenilənməsi rayonun su təchizatındakı sızmaların qarşısını aldı.",
+      "clozeBlankEn": "water supply",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_urb_power_grid",
+      "en": "power grid",
+      "az": "elektrik şəbəkəsi",
+      "ipa": "/ˈpaʊə ɡrɪd/",
+      "phoneticHintAz": "«PAU-ır qrid» — enerjini paylayan ümumi xətt sistemi",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "modernize the power grid",
+      "collocationAz": "enerji xəttini yeniləmək",
+      "exampleEn": "Solar roofs now feed surplus afternoon electricity into the power grid.",
+      "exampleAz": "Günəş damları artıq günorta artıq enerjini elektrik şəbəkəsinə ötürür.",
+      "clozeBlankEn": "power grid",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_urb_utilities",
+      "en": "utilities",
+      "az": "kommunal xidmətlər",
+      "ipa": "/juːˈtɪlətiz/",
+      "phoneticHintAz": "«yuu-TİL-ı-tiz» — qaz, su, işıq və istilik xidmətləri",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "monthly utilities",
+      "collocationAz": "aylıq ödənişlər",
+      "exampleEn": "Check whether rent includes monthly utilities before moving in.",
+      "exampleAz": "Köçməzdən əvvəl kirayəyə aylıq kommunal xidmətlərin daxil olub-olmadığını yoxla.",
+      "clozeBlankEn": "utilities",
+      "register": "academic",
+      "ieltsTopics": [
+        "housing"
+      ]
+    },
+    {
+      "id": "vlex_urb_drainage",
+      "en": "drainage",
+      "az": "drenaj sistemi",
+      "ipa": "/ˈdreɪnɪdʒ/",
+      "phoneticHintAz": "«DREY-nic» — yağış suyunu axıdan yeraltı sistem",
+      "partOfSpeech": "noun",
+      "icon": "cloud_rain",
+      "collocationEn": "storm drainage",
+      "collocationAz": "yağış suyu xətti",
+      "exampleEn": "Improved street drainage stopped heavy downpours from flooding underpasses.",
+      "exampleAz": "Təkmilləşdirilmiş küçə drenajı güclü leysanların keçidləri basmasının qarşısını aldı.",
+      "clozeBlankEn": "drainage",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_urb_waste_management",
+      "en": "waste management",
+      "az": "tullantıların idarə olunması",
+      "ipa": "/weɪst ˈmænɪdʒmənt/",
+      "phoneticHintAz": "«WEYST MƏN-ic-mınt» — zibilin toplanması, çeşidlənməsi və emalı",
+      "partOfSpeech": "noun",
+      "icon": "recycle",
+      "collocationEn": "efficient waste management",
+      "collocationAz": "səmərəli tullantı sistemi",
+      "exampleEn": "Color-coded bins improved municipal waste management dramatically.",
+      "exampleAz": "Rəngli qutular bələdiyyə tullantılarının idarə olunmasını kəskin yaxşılaşdırdı.",
+      "clozeBlankEn": "waste management",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_urb_noise_pollution",
+      "en": "noise pollution",
+      "az": "səs-küy çirklənməsi",
+      "ipa": "/nɔɪz pəˈluːʃən/",
+      "phoneticHintAz": "«NOYZ pı-LUU-şın» — ilk sözdə «oy» səsi, ikincidə uzun «uu» var",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "reduce noise pollution",
+      "collocationAz": "şəhər səsini azaltmaq",
+      "exampleEn": "Quiet electric buses significantly lower urban noise pollution.",
+      "exampleAz": "Səssiz elektrikli avtobuslar şəhərdə səs-küy çirklənməsini xeyli azaldır.",
+      "clozeBlankEn": "noise pollution",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_urb_livability",
+      "en": "livability",
+      "az": "yaşayış rahatlığı",
+      "acceptedEn": [
+        "liveability"
+      ],
+      "ipa": "/ˌlɪvəˈbɪləti/",
+      "phoneticHintAz": "«liv-ı-BİL-ı-ti» — şəhərin yaşamaq üçün nə qədər əlverişli olması",
+      "partOfSpeech": "noun",
+      "icon": "smile",
+      "collocationEn": "urban livability",
+      "collocationAz": "şəhər keyfiyyəti",
+      "exampleEn": "Shady sidewalks and safe crossings boost neighborhood livability.",
+      "exampleAz": "Kölgəli səkilər və təhlükəsiz keçidlər məhəllənin yaşayış rahatlığını artırır.",
+      "clozeBlankEn": "livability",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_blueprint",
+      "en": "blueprint",
+      "az": "memarlıq planı (layihə çertyoj)",
+      "ipa": "/ˈbluːprɪnt/",
+      "phoneticHintAz": "«BLUU-print» — tikinti və ya strategiyanın dəqiq sxemi",
+      "partOfSpeech": "noun",
+      "icon": "map",
+      "collocationEn": "a city blueprint",
+      "collocationAz": "əsas layihə planı",
+      "exampleEn": "The 2040 blueprint prioritizes parks and walkable school zones.",
+      "exampleAz": "2040 planı parkları və piyada məktəb zonalarını prioritet sayır.",
+      "clozeBlankEn": "blueprint",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_urb_accessibility",
+      "en": "accessibility",
+      "az": "əlçatanlıq",
+      "ipa": "/əkˌsesəˈbɪləti/",
+      "phoneticHintAz": "«ık-ses-ı-BİL-ı-ti» — hər kəsin, o cümlədən əlillərin rahat istifadəsi",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "improve accessibility",
+      "collocationAz": "rahat girişi artırmaq",
+      "exampleEn": "Step-free station elevators vastly improve public accessibility.",
+      "exampleAz": "Pilləsiz stansiya liftləri ictimai əlçatanlığı böyük ölçüdə artırır.",
+      "clozeBlankEn": "accessibility",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_urb_housing_shortage",
+      "en": "housing shortage",
+      "az": "mənzil çatışmazlığı",
+      "ipa": "/ˈhaʊzɪŋ ˈʃɔːtɪdʒ/",
+      "phoneticHintAz": "«HAU-zin ŞOR-tic» — ev təklifinin tələbatdan az olması",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "address a housing shortage",
+      "collocationAz": "ev qıtlığını həll etmək",
+      "exampleEn": "Fast-growing tech hubs frequently face an acute housing shortage.",
+      "exampleAz": "Sürətlə böyüyən texnologiya mərkəzləri tez-tez kəskin mənzil çatışmazlığı ilə üzləşirlər.",
+      "clozeBlankEn": "housing shortage",
+      "register": "academic",
+      "ieltsTopics": [
+        "housing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_urb_homelessness",
+      "en": "homelessness",
+      "az": "evsizlik",
+      "ipa": "/ˈhəʊmləsnəs/",
+      "phoneticHintAz": "«HOUM-lıs-nıs» — daimi yaşayış yerindən məhrum olma",
+      "partOfSpeech": "noun",
+      "icon": "frown",
+      "collocationEn": "tackle homelessness",
+      "collocationAz": "sığınacaqsızlığı aradan qaldırmaq",
+      "exampleEn": "Supportive apartments and job coaching help end chronic homelessness.",
+      "exampleAz": "Dəstəkləyici mənzillər və iş məsləhətləri xroniki evsizliyi bitirməyə kömək edir.",
+      "clozeBlankEn": "homelessness",
+      "register": "academic",
+      "ieltsTopics": [
+        "housing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_urb_redevelopment",
+      "en": "redevelopment",
+      "az": "yenidənqurma",
+      "ipa": "/ˌriːdɪˈveləpmənt/",
+      "phoneticHintAz": "«rii-di-VEL-ıp-mınt» — köhnə məhəllənin müasir layihə ilə qurulması",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "urban redevelopment",
+      "collocationAz": "şəhər yenilənməsi",
+      "exampleEn": "Thoughtful redevelopment mixes restored heritage homes with new plazas.",
+      "exampleAz": "Düşünülmüş yenidənqurma bərpa edilmiş tarixi evləri yeni meydanlarla birləşdirir.",
+      "clozeBlankEn": "redevelopment",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_metropolitan",
+      "en": "metropolitan",
+      "az": "böyük şəhər (metropoliten)",
+      "ipa": "/ˌmetrəˈpɒlɪtən/",
+      "phoneticHintAz": "«met-rı-POL-i-tın» — vurğu üçüncü hecadadır; urbanistika terminidir",
+      "partOfSpeech": "adjective",
+      "icon": "city",
+      "collocationEn": "a metropolitan area",
+      "collocationAz": "böyük şəhər aqlomerasiyası",
+      "exampleEn": "Unified transit cards work across the entire metropolitan area.",
+      "exampleAz": "Vahid nəqliyyat kartları bütün böyük şəhər ərazisində işləyir.",
+      "clozeBlankEn": "metropolitan",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_mixed_use",
+      "en": "mixed-use",
+      "az": "çoxfunksiyalı (yaşayış+ticarət)",
+      "ipa": "/ˌmɪkstˈjuːs/",
+      "phoneticHintAz": "«mikst-YUUS» — aşağısı mağaza, yuxarısı ev olan bina planı",
+      "partOfSpeech": "adjective",
+      "icon": "store",
+      "collocationEn": "mixed-use buildings",
+      "collocationAz": "qarışıq təyinatlı binalar",
+      "exampleEn": "Lively mixed-use streets let residents walk to bakeries and clinics.",
+      "exampleAz": "Canlı çoxfunksiyalı küçələr sakinlərə çörəkxana və klinikalara piyada getməyə imkan verir.",
+      "clozeBlankEn": "mixed-use",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "housing"
+      ]
+    },
+    {
+      "id": "vlex_urb_greenbelt",
+      "en": "greenbelt",
+      "az": "yaşıl qurşaq",
+      "ipa": "/ˈɡriːnbelt/",
+      "phoneticHintAz": "«QRİİN-belt» — şəhəri əhatə edən qorunan təbiət zolağı",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "protect the greenbelt",
+      "collocationAz": "təbiət zolağını qorumaq",
+      "exampleEn": "A protected greenbelt prevents construction from swallowing nearby woods.",
+      "exampleAz": "Qorunan yaşıl qurşaq tikintinin yaxın meşələri udmasının qarşısını alır.",
+      "clozeBlankEn": "greenbelt",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_urb_heat_island",
+      "en": "heat island",
+      "az": "istilik adası (şəhər)",
+      "ipa": "/hiːt ˈaɪlənd/",
+      "phoneticHintAz": "«HİİT AY-lınd» — beton səbəbilə şəhərin kənddən isti olması",
+      "partOfSpeech": "noun",
+      "icon": "thermometer",
+      "collocationEn": "the urban heat island",
+      "collocationAz": "beton istiləşmə effekti",
+      "exampleEn": "Reflective roofs and shade trees cool the summer heat island.",
+      "exampleAz": "İşığı əks etdirən damlar və kölgəli ağaclar yay istilik adasını sərinlədir.",
+      "clozeBlankEn": "heat island",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_urb_rapid_transit",
+      "en": "rapid transit",
+      "az": "sürətli ictimai nəqliyyat",
+      "ipa": "/ˌræpɪd ˈtrænzɪt/",
+      "phoneticHintAz": "«RƏP-id TRƏN-zit» — metro və sürətli avtobus sistemi",
+      "partOfSpeech": "noun",
+      "icon": "train",
+      "collocationEn": "invest in rapid transit",
+      "collocationAz": "sürətli xətlərə yatırım etmək",
+      "exampleEn": "Expanding rapid transit is the cleanest way to serve growing districts.",
+      "exampleAz": "Sürətli ictimai nəqliyyatı genişləndirmək böyüyən rayonlara xidmətin ən təmiz yoludur.",
+      "clozeBlankEn": "rapid transit",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_slum",
+      "en": "slum",
+      "az": "gecəqondu (şəraitsiz məhəllə)",
+      "ipa": "/slʌm/",
+      "phoneticHintAz": "«SLAM» — kommunal şəraiti zəif, sıx yaşayış zonası",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "upgrade a slum",
+      "collocationAz": "şəraitsiz ərazini yeniləmək",
+      "exampleEn": "Clean water lines and paved lanes transformed the former slum.",
+      "exampleAz": "Təmiz su xətləri və abad küçələr keçmiş gecəqondu məhəlləsini dəyişdirdi.",
+      "clozeBlankEn": "slum",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_urb_social_housing",
+      "en": "social housing",
+      "az": "sosial mənzil",
+      "ipa": "/ˌsəʊʃl ˈhaʊzɪŋ/",
+      "phoneticHintAz": "«SOU-şıl HAU-zin» — dövlət dəstəkli güzəştli ev fondu",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "expand social housing",
+      "collocationAz": "güzəştli evləri artırmaq",
+      "exampleEn": "Well-designed social housing integrates seamlessly into modern districts.",
+      "exampleAz": "Yaxşı layihələndirilmiş sosial mənzillər müasir rayonlara ahənglə qarışır.",
+      "clozeBlankEn": "social housing",
+      "register": "academic",
+      "ieltsTopics": [
+        "housing",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_urb_megacity",
+      "en": "megacity",
+      "az": "meqaşəhər (10 milyon+)",
+      "ipa": "/ˈmeɡəsɪti/",
+      "phoneticHintAz": "«MEQ-ı-si-ti» — on milyondan çox əhalisi olan şəhər",
+      "partOfSpeech": "noun",
+      "icon": "city",
+      "collocationEn": "a coastal megacity",
+      "collocationAz": "nəhəng sahil şəhəri",
+      "exampleEn": "Supplying fresh vegetables daily to a megacity requires smart logistics.",
+      "exampleAz": "Meqaşəhəri hər gün təzə tərəvəzlə təmin etmək ağıllı logistika tələb edir.",
+      "clozeBlankEn": "megacity",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_urb_commuter_belt",
+      "en": "commuter belt",
+      "az": "şəhərətrafı gediş-gəliş zonası",
+      "ipa": "/kəˈmjuːtə belt/",
+      "phoneticHintAz": "«kı-MYUU-tır belt» — mərkəzdə işləyənlərin yaşadığı ətraf qəsəbələr",
+      "partOfSpeech": "noun",
+      "icon": "train",
+      "collocationEn": "live in the commuter belt",
+      "collocationAz": "ətraf qəsəbədə yaşamaq",
+      "exampleEn": "Direct rail links turned quiet villages into a popular commuter belt.",
+      "exampleAz": "Birbaşa qatar xətləri sakit kəndləri populyar gediş-gəliş zonasına çevirdi.",
+      "clozeBlankEn": "commuter belt",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_urb_heritage_preservation",
+      "en": "heritage preservation",
+      "az": "mədəni irsin qorunması",
+      "ipa": "/ˈherɪtɪdʒ ˌprezəˈveɪʃən/",
+      "phoneticHintAz": "«HER-i-tic prez-ır-VEY-şın» — tarixi tikili və dəyərlərin mühafizəsi",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "fund heritage preservation",
+      "collocationAz": "tarixi bərpanı maliyyələşdirmək",
+      "exampleEn": "Thoughtful heritage preservation keeps historic old-town streets attractive to travelers.",
+      "exampleAz": "Düşünülmüş mədəni irsin qorunması tarixi qədim küçələri səyahətçilər üçün cəlbedici saxlayır.",
+      "clozeBlankEn": "heritage preservation",
+      "register": "academic",
+      "ieltsTopics": [
+        "cities",
+        "culture"
+      ]
+    }
+  ]
+}

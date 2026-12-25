@@ -1,0 +1,958 @@
+{
+  "id": "b2-ielts-crime-justice",
+  "cefrLevel": "B2",
+  "titleAz": "Cinayətkarlıq, Ədalət və Hüquq-Mühafizə",
+  "titleEn": "Crime, Justice & Law Enforcement",
+  "descriptionAz": "Məhkəmə prosesi, cəza-islah, kibercinayət və hüquq-mühafizə üzrə 50 IELTS B2 sözü.",
+  "theme": "walnut",
+  "icon": "scale",
+  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "words": [
+    {
+      "id": "vlex_crm_verdict",
+      "en": "verdict",
+      "az": "məhkəmə hökmü",
+      "ipa": "/ˈvɜːdɪkt/",
+      "phoneticHintAz": "«VÖR-dikt» — münsiflər heyətinin yekun qərarı",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "reach a verdict",
+      "collocationAz": "yekun qərar çıxarmaq",
+      "exampleEn": "After hours of deliberation, the court announced its verdict.",
+      "exampleAz": "Saatlarla müzakirədən sonra məhkəmə öz hökmünü elan etdi.",
+      "clozeBlankEn": "verdict",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_sentencing",
+      "en": "sentencing",
+      "az": "cəza təyini",
+      "ipa": "/ˈsentənsɪŋ/",
+      "phoneticHintAz": "«SEN-tın-sin» — hakimin cəza növünü müəyyənləşdirməsi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "fair sentencing",
+      "collocationAz": "ədalətli cəza ölçüsü",
+      "exampleEn": "Clear legal guidelines promote consistent sentencing across courts.",
+      "exampleAz": "Aydın hüquqi qaydalar məhkəmələrdə ardıcıl cəza təyinini təşviq edir.",
+      "clozeBlankEn": "sentencing",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_acquittal",
+      "en": "acquittal",
+      "az": "bəraət",
+      "ipa": "/əˈkwɪtl/",
+      "phoneticHintAz": "«ı-KWİT-ıl» — təqsirsiz hesab edilmə qərarı",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "an acquittal",
+      "collocationAz": "təqsirsizlik qərarı",
+      "exampleEn": "New forensic evidence resulted in an immediate acquittal.",
+      "exampleAz": "Yeni ekspertiza sübutları dərhal bəraətlə nəticələndi.",
+      "clozeBlankEn": "acquittal",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_conviction",
+      "en": "conviction",
+      "az": "məhkumluq (təqsirli bilmə)",
+      "ipa": "/kənˈvɪkʃən/",
+      "phoneticHintAz": "«kın-VİK-şın» — cinayətdə təqsirli tanınma qərarı",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "a prior conviction",
+      "collocationAz": "əvvəlki məhkumluq",
+      "exampleEn": "A wrongful conviction can be overturned through higher courts.",
+      "exampleAz": "Yanlış məhkumluq yuxarı məhkəmələr vasitəsilə ləğv edilə bilər.",
+      "clozeBlankEn": "conviction",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_appeal",
+      "en": "appeal",
+      "az": "apellyasiya (şikayət)",
+      "ipa": "/əˈpiːl/",
+      "phoneticHintAz": "«ı-PİİL» — hökmə yenidən baxılması üçün müraciət",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "file an appeal",
+      "collocationAz": "yuxarı məhkəməyə müraciət etmək",
+      "exampleEn": "The defense lawyer filed a formal appeal within ten days.",
+      "exampleAz": "Müdafiə vəkili on gün ərzində rəsmi apellyasiya şikayəti verdi.",
+      "clozeBlankEn": "appeal",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_bail",
+      "en": "bail",
+      "az": "girov (məhkəmə)",
+      "ipa": "/beɪl/",
+      "phoneticHintAz": "«BEYL» — məhkəməyədək azadlığa çıxmaq üçün zəmanət",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "release on bail",
+      "collocationAz": "zəmanətlə azad etmək",
+      "exampleEn": "The magistrate set strict travel conditions for bail.",
+      "exampleAz": "Hakim girov üçün sərt səyahət şərtləri müəyyən etdi.",
+      "clozeBlankEn": "bail",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_parole",
+      "en": "parole",
+      "az": "şərti azadlığa buraxılma",
+      "ipa": "/pəˈrəʊl/",
+      "phoneticHintAz": "«pı-ROUL» — yaxşı davranışa görə vaxtından əvvəl azadlıq",
+      "partOfSpeech": "noun",
+      "icon": "door",
+      "collocationEn": "grant parole",
+      "collocationAz": "şərti azadlıq vermək",
+      "exampleEn": "Inmates who finish job training may qualify for parole.",
+      "exampleAz": "Peşə təlimini bitirən məhkumlar şərti azadlığa buraxılmağa uyğun ola bilərlər.",
+      "clozeBlankEn": "parole",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_deterrent",
+      "en": "deterrent",
+      "az": "çəkindirici amil",
+      "ipa": "/dɪˈterənt/",
+      "phoneticHintAz": "«di-TER-ınt» — qanun pozuntusundan saxlayan təsir",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "act as a deterrent",
+      "collocationAz": "qarşısını alan təsir göstərmək",
+      "exampleEn": "Well-lit streets serve as a practical deterrent against theft.",
+      "exampleAz": "Yaxşı işıqlandırılmış küçələr oğurluğa qarşı praktik çəkindirici amildir.",
+      "clozeBlankEn": "deterrent",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_crm_recidivism",
+      "en": "recidivism",
+      "az": "təkrar cinayətkarlıq",
+      "ipa": "/rɪˈsɪdɪvɪzəm/",
+      "phoneticHintAz": "«ri-SİD-i-vi-zım» — azadlığa çıxandan sonra yenidən cinayət etmə",
+      "partOfSpeech": "noun",
+      "icon": "repeat",
+      "collocationEn": "reduce recidivism",
+      "collocationAz": "təkrar pozuntunu azaltmaq",
+      "exampleEn": "Education programs inside prisons significantly reduce recidivism.",
+      "exampleAz": "Həbsxanalardakı təhsil proqramları təkrar cinayətkarlığı xeyli azaldır.",
+      "clozeBlankEn": "recidivism",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_crm_offender",
+      "en": "offender",
+      "az": "qanun pozucusu",
+      "ipa": "/əˈfendə/",
+      "phoneticHintAz": "«ı-FEN-dır» — vurğu ikinci hecadadır",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "a first-time offender",
+      "collocationAz": "ilk dəfə qanun pozan",
+      "exampleEn": "Judges often assign community service to a young offender.",
+      "exampleAz": "Hakimlər gənc qanun pozucusuna tez-tez ictimai iş təyin edirlər.",
+      "clozeBlankEn": "offender",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_perpetrator",
+      "en": "perpetrator",
+      "az": "cinayəti törədən",
+      "ipa": "/ˈpɜːpətreɪtə/",
+      "phoneticHintAz": "«PÖR-pı-trey-tır» — qanunsuz əməli icra edən şəxs",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "identify the perpetrator",
+      "collocationAz": "törədəni müəyyən etmək",
+      "exampleEn": "Security footage helped officers identify the perpetrator quickly.",
+      "exampleAz": "Təhlükəsizlik kamerası görüntüləri əməkdaşlara törədəni tez müəyyən etməyə kömək etdi.",
+      "clozeBlankEn": "perpetrator",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_crm_accomplice",
+      "en": "accomplice",
+      "az": "cinayət ortağı",
+      "ipa": "/əˈkʌmplɪs/",
+      "phoneticHintAz": "«ı-KAMP-lis» — qanunsuz işdə kömək edən şərik",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "an unwilling accomplice",
+      "collocationAz": "məcburi şərik",
+      "exampleEn": "Investigators discovered he had worked with a silent accomplice.",
+      "exampleAz": "Müstəntiqlər onun gizli cinayət ortağı ilə işlədiyini aşkar etdilər.",
+      "clozeBlankEn": "accomplice",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_testimony",
+      "en": "testimony",
+      "az": "şahid ifadəsi",
+      "ipa": "/ˈtestɪməni/",
+      "phoneticHintAz": "«TES-ti-mı-ni» — məhkəmədə verilən rəsmi bəyanat",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "give testimony",
+      "collocationAz": "məhkəmədə danışmaq",
+      "exampleEn": "The expert's clear testimony clarified the timeline of events.",
+      "exampleAz": "Ekspertin aydın ifadəsi hadisələrin ardıcıllığını dəqiqləşdirdi.",
+      "clozeBlankEn": "testimony",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_alibi",
+      "en": "alibi",
+      "az": "alibi",
+      "ipa": "/ˈæləbaɪ/",
+      "phoneticHintAz": "«ƏL-ı-bay» — hadisə anında başqa yerdə olma sübutu",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "a solid alibi",
+      "collocationAz": "möhkəm sübut",
+      "exampleEn": "Train tickets and hotel records confirmed his alibi completely.",
+      "exampleAz": "Qatar biletləri və otel qeydləri onun alibisini tam təsdiqlədi.",
+      "clozeBlankEn": "alibi",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_forensic",
+      "en": "forensic",
+      "az": "məhkəmə-ekspertiza",
+      "ipa": "/fəˈrenzɪk/",
+      "phoneticHintAz": "«fı-REN-zik» — cinayəti açmaq üçün elmi analiz",
+      "partOfSpeech": "adjective",
+      "icon": "search",
+      "collocationEn": "forensic science",
+      "collocationAz": "kriminalistika elmi",
+      "exampleEn": "Modern forensic labs analyze DNA traces with high accuracy.",
+      "exampleAz": "Müasir məhkəmə-ekspertiza laboratoriyaları DNT izlərini yüksək dəqiqliklə təhlil edir.",
+      "clozeBlankEn": "forensic",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_crm_prosecutor",
+      "en": "prosecutor",
+      "az": "prokuror (ittihamçı)",
+      "ipa": "/ˈprɒsɪkjuːtə/",
+      "phoneticHintAz": "«PROS-i-kyuu-tır» — dövlət adından ittiham irəli sürən",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "the public prosecutor",
+      "collocationAz": "dövlət ittihamçısı",
+      "exampleEn": "The prosecutor presented financial records to the court.",
+      "exampleAz": "Prokuror məhkəməyə maliyyə sənədlərini təqdim etdi.",
+      "clozeBlankEn": "prosecutor",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_jury",
+      "en": "jury",
+      "az": "münsiflər heyəti",
+      "ipa": "/ˈdʒʊəri/",
+      "phoneticHintAz": "«CU-ri» — məhkəmədə faktlara qərar verən vətəndaşlar",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "a twelve-member jury",
+      "collocationAz": "on iki nəfərlik heyət",
+      "exampleEn": "The judge reminded the jury to evaluate only verified facts.",
+      "exampleAz": "Hakim münsiflər heyətinə yalnız təsdiqlənmiş faktları qiymətləndirməyi xatırlatdı.",
+      "clozeBlankEn": "jury",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_tribunal",
+      "en": "tribunal",
+      "az": "tribunal (xüsusi məhkəmə)",
+      "ipa": "/traɪˈbjuːnl/",
+      "phoneticHintAz": "«tray-BYUU-nıl» — mübahisələrə baxan xüsusi qurum",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "an international tribunal",
+      "collocationAz": "beynəlxalq məhkəmə",
+      "exampleEn": "An employment tribunal resolved the unpaid overtime dispute.",
+      "exampleAz": "Əmək tribunalı ödənilməmiş əlavə iş saatı mübahisəsini həll etdi.",
+      "clozeBlankEn": "tribunal",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_crm_lawsuit",
+      "en": "lawsuit",
+      "az": "məhkəmə iddiası",
+      "ipa": "/ˈlɔːsuːt/",
+      "phoneticHintAz": "«LOO-suut» — mülki mübahisədə rəsmi iddia qaldırma",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "file a lawsuit",
+      "collocationAz": "iddia qaldırmaq",
+      "exampleEn": "The consumer group filed a lawsuit over defective batteries.",
+      "exampleAz": "İstehlakçı qrupu qüsurlu batareyalara görə məhkəmə iddiası qaldırdı.",
+      "clozeBlankEn": "lawsuit",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_crm_litigation",
+      "en": "litigation",
+      "az": "məhkəmə çəkişməsi",
+      "ipa": "/ˌlɪtɪˈɡeɪʃən/",
+      "phoneticHintAz": "«lit-i-QEY-şın» — rəsmi hüquqi mübahisə prosesi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "costly litigation",
+      "collocationAz": "baha başa gələn proses",
+      "exampleEn": "Mediation often solves business disputes faster than litigation.",
+      "exampleAz": "Mediasiya biznes mübahisələrini çox vaxt məhkəmə çəkişməsindən daha tez həll edir.",
+      "clozeBlankEn": "litigation",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_crm_plaintiff",
+      "en": "plaintiff",
+      "az": "iddiaçı",
+      "ipa": "/ˈpleɪntɪf/",
+      "phoneticHintAz": "«PLEYN-tif» — mülki məhkəmədə iddia qaldıran tərəf",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "represent the plaintiff",
+      "collocationAz": "iddiaçını təmsil etmək",
+      "exampleEn": "The plaintiff requested full compensation for damaged cargo.",
+      "exampleAz": "İddiaçı zədələnmiş yükə görə tam kompensasiya tələb etdi.",
+      "clozeBlankEn": "plaintiff",
+      "register": "academic",
+      "ieltsTopics": [
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_defendant",
+      "en": "defendant",
+      "az": "təqsirləndirilən (cavabdeh)",
+      "ipa": "/dɪˈfendənt/",
+      "phoneticHintAz": "«di-FEN-dınt» — məhkəmədə özünü müdafiə edən tərəf",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "the defendant's rights",
+      "collocationAz": "müdafiə olunanın hüquqları",
+      "exampleEn": "Every defendant has the legal right to competent counsel.",
+      "exampleAz": "Hər təqsirləndirilən şəxsin səlahiyyətli vəkilə hüququ var.",
+      "clozeBlankEn": "defendant",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_juvenile",
+      "en": "juvenile",
+      "az": "yetkinlik yaşına çatmayan",
+      "ipa": "/ˈdʒuːvənaɪl/",
+      "phoneticHintAz": "«CUU-vı-nayl» — yeniyetmə hüquq sisteminə aid",
+      "partOfSpeech": "adjective",
+      "icon": "user",
+      "collocationEn": "juvenile justice",
+      "collocationAz": "yeniyetmə ədliyyəsi",
+      "exampleEn": "Mentorship centers help lower juvenile crime rates in cities.",
+      "exampleAz": "Mentorluq mərkəzləri şəhərlərdə yeniyetmə cinayətkarlığını azaltmağa kömək edir.",
+      "clozeBlankEn": "juvenile",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_crm_delinquency",
+      "en": "delinquency",
+      "az": "yeniyetmə qanunpozuntusu",
+      "ipa": "/dɪˈlɪŋkwənsi/",
+      "phoneticHintAz": "«di-LİNK-wın-si» — gənclər arasında kiçik qanunsuzluqlar",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "prevent delinquency",
+      "collocationAz": "pozuntuların qarşısını almaq",
+      "exampleEn": "After-school sports clubs significantly reduce youth delinquency.",
+      "exampleAz": "Dərsdənkənar idman klubları gənclərin qanunpozuntusunu xeyli azaldır.",
+      "clozeBlankEn": "delinquency",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_crm_vandalism",
+      "en": "vandalism",
+      "az": "vandalizm",
+      "ipa": "/ˈvændəlɪzəm/",
+      "phoneticHintAz": "«VƏN-dı-li-zım» — ictimai əmlaka bilərəkdən zərər vurma",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "stop vandalism",
+      "collocationAz": "əmlak ziyanının qarşısını almaq",
+      "exampleEn": "Community art walls helped curb vandalism in subway stations.",
+      "exampleAz": "İcma sənət divarları metro stansiyalarında vandalizmi azaltmağa kömək etdi.",
+      "clozeBlankEn": "vandalism",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_crm_burglary",
+      "en": "burglary",
+      "az": "ev qarəti (sındıraraq oğurluq)",
+      "ipa": "/ˈbɜːɡləri/",
+      "phoneticHintAz": "«BÖR-qlı-ri» — binaya gizlicə girib oğurluq etmə",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "prevent burglary",
+      "collocationAz": "mənzil təhlükəsizliyini qorumaq",
+      "exampleEn": "Strong window locks and neighbor watch lower home burglary.",
+      "exampleAz": "Möhkəm pəncərə kilidləri və qonşu diqqəti ev qarətini azaldır.",
+      "clozeBlankEn": "burglary",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_crm_robbery",
+      "en": "robbery",
+      "az": "soyğunçuluq",
+      "ipa": "/ˈrɒbəri/",
+      "phoneticHintAz": "«ROB-ı-ri» — zorakılıq və ya hədə ilə talan",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "armed robbery",
+      "collocationAz": "silahlı basqın",
+      "exampleEn": "Police responded within minutes to the reported store robbery.",
+      "exampleAz": "Polis bildirilən mağaza soyğunçuluğuna bir neçə dəqiqəyə reaksiya verdi.",
+      "clozeBlankEn": "robbery",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_crm_theft",
+      "en": "theft",
+      "az": "oğurluq",
+      "ipa": "/θeft/",
+      "phoneticHintAz": "«SEFT» — başlanğıcda dişarası «th» səsi var",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "bicycle theft",
+      "collocationAz": "velosiped oğurluğu",
+      "exampleEn": "Secure bike racks at stations greatly reduce petty theft.",
+      "exampleAz": "Stansiyalardakı etibarlı velosiped dayanacaqları xırda oğurluğu xeyli azaldır.",
+      "clozeBlankEn": "theft",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_crm_fraud",
+      "en": "fraud",
+      "az": "dələduzluq",
+      "ipa": "/frɔːd/",
+      "phoneticHintAz": "«FROD» — maliyyə qazancı üçün aldatma cinayəti",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "online fraud",
+      "collocationAz": "onlayn saxtakarlıq",
+      "exampleEn": "Banks send instant SMS alerts to stop credit card fraud.",
+      "exampleAz": "Banklar kart dələduzluğunun qarşısını almaq üçün ani SMS xəbərdarlığı göndərirlər.",
+      "clozeBlankEn": "fraud",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_crm_forgery",
+      "en": "forgery",
+      "az": "saxtalaşdırma (sənəd)",
+      "ipa": "/ˈfɔːdʒəri/",
+      "phoneticHintAz": "«FOR-cı-ri» — imza, pul və ya sənədin saxta surəti",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "document forgery",
+      "collocationAz": "sənəd saxtakarlığı",
+      "exampleEn": "Digital watermarks make passport forgery almost impossible.",
+      "exampleAz": "Rəqəmsal su nişanları pasport saxtalaşdırılmasını demək olar ki, mümkünsüz edir.",
+      "clozeBlankEn": "forgery",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_embezzlement",
+      "en": "embezzlement",
+      "az": "mənimsəmə (maliyyə)",
+      "ipa": "/ɪmˈbezlmənt/",
+      "phoneticHintAz": "«im-BEZ-ıl-mınt» — etibar edilmiş vəsaiti gizli götürmə",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "corporate embezzlement",
+      "collocationAz": "şirkət vəsaitinin mənimsənilməsi",
+      "exampleEn": "External audits detect corporate embezzlement before losses mount.",
+      "exampleAz": "Xarici auditlər itkilər böyüməzdən əvvəl maliyyə mənimsəməsini aşkarlayır.",
+      "clozeBlankEn": "embezzlement",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_crm_identity_theft",
+      "en": "identity theft",
+      "az": "şəxsiyyət oğurluğu",
+      "ipa": "/aɪˈdentəti θeft/",
+      "phoneticHintAz": "«ay-DEN-tı-ti seft» — başqasının şəxsi məlumatlarından qanunsuz istifadə",
+      "partOfSpeech": "noun",
+      "icon": "key",
+      "collocationEn": "prevent identity theft",
+      "collocationAz": "şəxsi məlumatları qorumaq",
+      "exampleEn": "Shredding old bank statements helps prevent identity theft.",
+      "exampleAz": "Köhnə bank çıxarışlarını doğramaq şəxsiyyət oğurluğunun qarşısını almağa kömək edir.",
+      "clozeBlankEn": "identity theft",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_crm_cybercrime",
+      "en": "cybercrime",
+      "az": "kibercinayətkarlıq",
+      "ipa": "/ˈsaɪbəkraɪm/",
+      "phoneticHintAz": "«SAY-bır-kraym» — kompüter şəbəkələri üzərindən cinayət",
+      "partOfSpeech": "noun",
+      "icon": "laptop",
+      "collocationEn": "fight cybercrime",
+      "collocationAz": "onlayn təhlükə ilə mübarizə",
+      "exampleEn": "International police units cooperate closely to tackle cybercrime.",
+      "exampleAz": "Beynəlxalq polis bölmələri kibercinayətkarlıqla mübarizədə sıx əməkdaşlıq edirlər.",
+      "clozeBlankEn": "cybercrime",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_crm_smuggling",
+      "en": "smuggling",
+      "az": "qaçaqmalçılıq",
+      "ipa": "/ˈsmʌɡlɪŋ/",
+      "phoneticHintAz": "«SMAQ-lin» — sərhəddən malların gizli keçirilməsi",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "wildlife smuggling",
+      "collocationAz": "qanunsuz daşıma",
+      "exampleEn": "Border scanners play a vital role in halting wildlife smuggling.",
+      "exampleAz": "Sərhəd skanerləri vəhşi təbiət qaçaqmalçılığını dayandırmaqda mühüm rol oynayır.",
+      "clozeBlankEn": "smuggling",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_arson",
+      "en": "arson",
+      "az": "qəsdən yandırma",
+      "ipa": "/ˈɑːsn/",
+      "phoneticHintAz": "«AA-sın» — əmlaka və ya meşəyə bilərəkdən od vurma",
+      "partOfSpeech": "noun",
+      "icon": "flame",
+      "collocationEn": "investigate arson",
+      "collocationAz": "yanğın cinayətini araşdırmaq",
+      "exampleEn": "Forest investigators ruled out arson and blamed dry lightning.",
+      "exampleAz": "Meşə müstəntiqləri qəsdən yandırma versiyasını rədd edib quru şimşəyi göstərdilər.",
+      "clozeBlankEn": "arson",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_crm_assault",
+      "en": "assault",
+      "az": "fiziki hücum",
+      "ipa": "/əˈsɔːlt/",
+      "phoneticHintAz": "«ı-SOLT» — başqasına zorakı hücum etmə",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "physical assault",
+      "collocationAz": "zorakılıq aktı",
+      "exampleEn": "Strict stadium security reduced incidents of assault sharply.",
+      "exampleAz": "Sərt stadion təhlükəsizliyi fiziki hücum hallarını kəskin azaltdı.",
+      "clozeBlankEn": "assault",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_community_service",
+      "en": "community service",
+      "az": "ictimai faydalı iş",
+      "ipa": "/kəˌmjuːnəti ˈsɜːvɪs/",
+      "phoneticHintAz": "«kı-MYUU-nı-ti SÖR-vis» — həbs əvəzinə icma üçün ödənişsiz əmək",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "perform community service",
+      "collocationAz": "icma işində çalışmaq",
+      "exampleEn": "Minor traffic violations sometimes carry mandatory community service.",
+      "exampleAz": "Yüngül yol pozuntuları bəzən məcburi ictimai faydalı işlə cəzalandırılır.",
+      "clozeBlankEn": "community service",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_crm_imprisonment",
+      "en": "imprisonment",
+      "az": "azadlıqdan məhrumetmə",
+      "ipa": "/ɪmˈprɪznmənt/",
+      "phoneticHintAz": "«im-PRİZ-ın-mınt» — həbs cəzası çəkmə",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "long-term imprisonment",
+      "collocationAz": "uzunmüddətli həbs",
+      "exampleEn": "Researchers debate whether short imprisonment truly reforms offenders.",
+      "exampleAz": "Tədqiqatçılar qısa həbsin qanun pozucularını həqiqətən islah edib-etmədiyini müzakirə edirlər.",
+      "clozeBlankEn": "imprisonment",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_enforcement",
+      "en": "enforcement",
+      "az": "qanunların icrası",
+      "ipa": "/ɪnˈfɔːsmənt/",
+      "phoneticHintAz": "«in-FORS-mınt» — qaydaların yerinə yetirilməsinə nəzarət",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "law enforcement",
+      "collocationAz": "hüquq-mühafizə orqanları",
+      "exampleEn": "Consistent traffic enforcement saves hundreds of lives annually.",
+      "exampleAz": "Ardıcıl yol nəzarəti hər il yüzlərlə insanın həyatını xilas edir.",
+      "clozeBlankEn": "enforcement",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_crm_patrol",
+      "en": "patrol",
+      "az": "patrul xidməti",
+      "ipa": "/pəˈtrəʊl/",
+      "phoneticHintAz": "«pı-TROUL» — ərazini müntəzəm gəzib qoruma",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "neighborhood patrol",
+      "collocationAz": "məhəllə keşikçiliyi",
+      "exampleEn": "Friendly foot patrol officers build trust with local shopkeepers.",
+      "exampleAz": "Səmimi piyada patrul əməkdaşları yerli satıcılarla etibar qururlar.",
+      "clozeBlankEn": "patrol",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_crm_warrant",
+      "en": "warrant",
+      "az": "order (məhkəmə icazəsi)",
+      "ipa": "/ˈwɒrənt/",
+      "phoneticHintAz": "«WO-rınt» — axtarış və ya saxlama üçün hakim sənədi",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "a search warrant",
+      "collocationAz": "axtarış icazəsi",
+      "exampleEn": "Officers must obtain a judicial warrant before searching a home.",
+      "exampleAz": "Əməkdaşlar mənzildə axtarış aparmazdan əvvəl məhkəmə orderi almalıdırlar.",
+      "clozeBlankEn": "warrant",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_custody",
+      "en": "custody",
+      "az": "həbsdə saxlama (nəzarət)",
+      "ipa": "/ˈkʌstədi/",
+      "phoneticHintAz": "«KAS-tı-di» — polis nəzarətində saxlanma halı",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "in police custody",
+      "collocationAz": "nəzarət altında",
+      "exampleEn": "The detained driver remained in custody pending morning court.",
+      "exampleAz": "Saxlanılan sürücü səhər məhkəməsinə qədər nəzarətdə qaldı.",
+      "clozeBlankEn": "custody",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_interrogation",
+      "en": "interrogation",
+      "az": "dindirmə",
+      "ipa": "/ɪnˌterəˈɡeɪʃən/",
+      "phoneticHintAz": "«in-te-rı-QEY-şın» — rəsmi sual-cavab prosesi",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "recorded interrogation",
+      "collocationAz": "qeydə alınan sorğu",
+      "exampleEn": "Modern rules require video recording of every formal interrogation.",
+      "exampleAz": "Müasir qaydalar hər rəsmi dindirmənin video çəkilişini tələb edir.",
+      "clozeBlankEn": "interrogation",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_confession",
+      "en": "confession",
+      "az": "etiraf (hüquqi)",
+      "ipa": "/kənˈfeʃən/",
+      "phoneticHintAz": "«kın-FEŞ-ın» — günahını rəsmi boynuna alma",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "a signed confession",
+      "collocationAz": "yazılı boynuna alma",
+      "exampleEn": "Courts verify that any confession was given freely without pressure.",
+      "exampleAz": "Məhkəmələr hər etirafın təzyiq olmadan sərbəst verildiyini yoxlayır.",
+      "clozeBlankEn": "confession",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_liable",
+      "en": "liable",
+      "az": "hüquqi məsuliyyət daşıyan",
+      "ipa": "/ˈlaɪəbl/",
+      "phoneticHintAz": "«LAY-ı-bıl» — zərəri ödəməyə qanunla borclu olan",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "legally liable",
+      "collocationAz": "qanun qarşısında cavabdeh",
+      "exampleEn": "Manufacturers are legally liable for unsafe electrical defects.",
+      "exampleAz": "İstehsalçılar təhlükəli elektrik qüsurlarına görə hüquqi məsuliyyət daşıyırlar.",
+      "clozeBlankEn": "liable",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_crm_unlawful",
+      "en": "unlawful",
+      "az": "qanunsuz",
+      "ipa": "/ʌnˈlɔːfl/",
+      "phoneticHintAz": "«an-LOO-fıl» — qanunla qadağan edilmiş",
+      "partOfSpeech": "adjective",
+      "icon": "close",
+      "collocationEn": "unlawful entry",
+      "collocationAz": "icazəsiz daxilolma",
+      "exampleEn": "Dumping industrial waste into rivers is strictly unlawful.",
+      "exampleAz": "Sənaye tullantılarını çaylara axıtmaq qəti şəkildə qanunsuzdur.",
+      "clozeBlankEn": "unlawful",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_magistrate",
+      "en": "magistrate",
+      "az": "yerli hakim",
+      "ipa": "/ˈmædʒɪstreɪt/",
+      "phoneticHintAz": "«MƏC-is-treyt» — yüngül işlərə baxan birinci instansiya hakimi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "appear before a magistrate",
+      "collocationAz": "hakim qarşısına çıxmaq",
+      "exampleEn": "The local magistrate reviewed the noise complaint fairly.",
+      "exampleAz": "Yerli hakim səs-küy şikayətinə ədalətlə baxdı.",
+      "clozeBlankEn": "magistrate",
+      "register": "academic",
+      "ieltsTopics": [
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_trafficking",
+      "en": "trafficking",
+      "az": "qanunsuz ticarət (alver)",
+      "ipa": "/ˈtræfɪkɪŋ/",
+      "phoneticHintAz": "«TRƏF-i-kin» — qadağan olunmuş daşınma və alver",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "combat trafficking",
+      "collocationAz": "qanunsuz şəbəkə ilə mübarizə",
+      "exampleEn": "Cross-border task forces coordinate closely to stop artifact trafficking.",
+      "exampleAz": "Sərhədlərarası qruplar tarixi əşyaların qanunsuz alverini dayandırmaq üçün əməkdaşlıq edirlər.",
+      "clozeBlankEn": "trafficking",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_crm_forgiveness_rehab",
+      "en": "rehabilitation program",
+      "az": "islah-bərpa proqramı",
+      "acceptedEn": [
+        "rehabilitation programme"
+      ],
+      "ipa": "/ˌriːəˌbɪlɪˈteɪʃən ˈprəʊɡræm/",
+      "phoneticHintAz": "«rii-ı-bil-i-TEY-şın PROU-qrəm» — məhkumların cəmiyyətə qayıdış dəstəyi",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "join a rehabilitation program",
+      "collocationAz": "yenidən qazandırma kursuna qoşulmaq",
+      "exampleEn": "Skills training inside a rehabilitation program helps former inmates find jobs.",
+      "exampleAz": "İslah-bərpa proqramı daxilindəki peşə təlimi keçmiş məhkumlara iş tapmağa kömək edir.",
+      "clozeBlankEn": "rehabilitation program",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_crm_evidence_based",
+      "en": "evidence-based",
+      "az": "sübuta əsaslanan",
+      "ipa": "/ˈevɪdəns beɪst/",
+      "phoneticHintAz": "«EV-i-dıns beyst» — təcrübi faktlara söykənən siyasət",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "evidence-based policy",
+      "collocationAz": "faktlara söykənən qərar",
+      "exampleEn": "Effective justice reform relies on evidence-based prevention strategies.",
+      "exampleAz": "Səmərəli ədliyyə islahatı sübuta əsaslanan önləyici strategiyalara söykənir.",
+      "clozeBlankEn": "evidence-based",
+      "register": "academic",
+      "ieltsTopics": [
+        "crime",
+        "government"
+      ]
+    }
+  ]
+}
