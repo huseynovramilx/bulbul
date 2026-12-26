@@ -1,0 +1,177 @@
+{
+  "id": "b2-cooling-megacities",
+  "cefrLevel": "B2",
+  "titleEn": "Cooling Megacities: Urban Heat Islands and Greenbelts",
+  "titleAz": "Meqaşəhərləri Sərinlətmək: İstilik Adaları və Yaşıl Qurşaqlar",
+  "summaryAz": "Şəhərləşmə, istilik adası effekti, yaşıl məkanlar və davamlı infrastruktur haqqında IELTS B2 mətni.",
+  "topic": "cities",
+  "ieltsBandHintAz": "IELTS Reading • Band 6.5 → 7.5",
+  "theme": "copper",
+  "icon": "city",
+  "estimatedMinutes": 5,
+  "paragraphs": [
+    "As rapid urbanization accelerates worldwide, more than half of humanity now lives in dense cities, and dozens of regions have expanded into vast megacity corridors. While compact metropolitan hubs foster innovation and career opportunity, vast surfaces of dark asphalt and concrete absorb daytime sunlight and release trapped heat long after sunset. Consequently, neighborhoods experience the urban heat island effect, staying up to five degrees warmer than surrounding villages.",
+    "This temperature gap is not merely uncomfortable; it can substantially exacerbate summer electricity spikes as millions of air conditioners strain the power grid simultaneously. High temperatures also disproportionately affect older residents and outdoor laborers, increasing heat-related clinic visits. Relying solely on mechanical cooling is a double-edged sword, since waste heat from cooling units warms crowded streets even further.",
+    "Forward-looking planners are therefore redesigning public infrastructure around nature-based cooling. Expanding shaded green space, preserving a protective greenbelt along city edges, and installing reflective light-colored roofs can lower street-level temperatures considerably without extra fuel. In tandem with rapid transit and protected bike lanes that curb exhaust heat and congestion, these practical measures significantly improve urban livability while making cities far more resilient to future heatwaves."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_urb_urbanization",
+      "wordEn": "urbanization",
+      "az": "urbanizasiya (şəhərləşmə)",
+      "ipa": "/ˌɜːbənaɪˈzeɪʃən/",
+      "phoneticHintAz": "«ör-bı-nay-ZEY-şın» — əhalinin şəhərlərə toplanma prosesi",
+      "collocationEn": "rapid urbanization",
+      "collocationAz": "sürətli şəhər böyüməsi"
+    },
+    {
+      "lexemeId": "vlex_urb_megacity",
+      "wordEn": "megacity",
+      "az": "meqaşəhər (10 milyon+)",
+      "ipa": "/ˈmeɡəsɪti/",
+      "phoneticHintAz": "«MEQ-ı-si-ti» — on milyondan çox əhalisi olan şəhər",
+      "collocationEn": "a coastal megacity",
+      "collocationAz": "nəhəng sahil şəhəri"
+    },
+    {
+      "lexemeId": "vlex_urb_heat_island",
+      "wordEn": "heat island",
+      "az": "istilik adası (şəhər)",
+      "ipa": "/hiːt ˈaɪlənd/",
+      "phoneticHintAz": "«HİİT AY-lınd» — beton səbəbilə şəhərin kənddən isti olması",
+      "collocationEn": "the urban heat island",
+      "collocationAz": "beton istiləşmə effekti"
+    },
+    {
+      "lexemeId": "vlex_lnk_substantially",
+      "wordEn": "substantially",
+      "az": "əhəmiyyətli dərəcədə",
+      "ipa": "/səbˈstænʃəli/",
+      "phoneticHintAz": "«sıb-STƏN-şı-li» — böyük və nəzərəçarpan dəyişimi ifadə edir",
+      "collocationEn": "drop substantially",
+      "collocationAz": "xeyli azalmaq"
+    },
+    {
+      "lexemeId": "vlex_acv_exacerbate",
+      "wordEn": "exacerbate",
+      "az": "daha da ağırlaşdırmaq",
+      "ipa": "/ɪɡˈzæsəbeɪt/",
+      "phoneticHintAz": "«iq-ZƏS-ır-beyt» — mövcud problemi pisləşdirmək",
+      "collocationEn": "exacerbate a crisis",
+      "collocationAz": "böhranı dərinləşdirmək"
+    },
+    {
+      "lexemeId": "vlex_urb_power_grid",
+      "wordEn": "power grid",
+      "az": "elektrik şəbəkəsi",
+      "ipa": "/ˈpaʊə ɡrɪd/",
+      "phoneticHintAz": "«PAU-ır qrid» — enerjini paylayan ümumi xətt sistemi",
+      "collocationEn": "modernize the power grid",
+      "collocationAz": "enerji xəttini yeniləmək"
+    },
+    {
+      "lexemeId": "vlex_lnk_disproportionately",
+      "wordEn": "disproportionately",
+      "az": "qeyri-mütənasib şəkildə",
+      "ipa": "/ˌdɪsprəˈpɔːʃənətli/",
+      "phoneticHintAz": "«dis-prı-POR-şı-nıt-li» — bir qrupa normadan qat-qat artıq təsir",
+      "collocationEn": "affect disproportionately",
+      "collocationAz": "qeyri-bərabər təsir etmək"
+    },
+    {
+      "lexemeId": "vlex_lnk_double_edged_sword",
+      "wordEn": "a double-edged sword",
+      "az": "ikitərəfli silah (həm xeyri, həm ziyanı olan)",
+      "ipa": "/ə ˌdʌbl edʒd sɔːd/",
+      "phoneticHintAz": "«ı DAB-ıl ecd SORD» — «w» oxunmur; üstünlük və riski bir arada göstərir",
+      "collocationEn": "prove a double-edged sword",
+      "collocationAz": "həm fayda, həm risk daşımaq"
+    },
+    {
+      "lexemeId": "vlex_urb_green_space",
+      "wordEn": "green space",
+      "az": "yaşıllıq ərazisi",
+      "ipa": "/ɡriːn speɪs/",
+      "phoneticHintAz": "«QRİİN speys» — park, bağ və ağaclı ictimai sahə",
+      "collocationEn": "urban green space",
+      "collocationAz": "şəhər park sahəsi"
+    },
+    {
+      "lexemeId": "vlex_urb_greenbelt",
+      "wordEn": "greenbelt",
+      "az": "yaşıl qurşaq",
+      "ipa": "/ˈɡriːnbelt/",
+      "phoneticHintAz": "«QRİİN-belt» — şəhəri əhatə edən qorunan təbiət zolağı",
+      "collocationEn": "protect the greenbelt",
+      "collocationAz": "təbiət zolağını qorumaq"
+    },
+    {
+      "lexemeId": "vlex_lnk_in_tandem_with",
+      "wordEn": "in tandem with",
+      "az": "ilə yanaşı (paralel olaraq)",
+      "ipa": "/ɪn ˈtændəm wɪð/",
+      "phoneticHintAz": "«in TƏN-dım wiz» — iki tədbirin birlikdə işləməsini göstərir",
+      "collocationEn": "work in tandem with",
+      "collocationAz": "paralel işləmək"
+    },
+    {
+      "lexemeId": "vlex_urb_livability",
+      "wordEn": "livability",
+      "az": "yaşayış rahatlığı",
+      "ipa": "/ˌlɪvəˈbɪləti/",
+      "phoneticHintAz": "«liv-ı-BİL-ı-ti» — şəhərin yaşamaq üçün nə qədər əlverişli olması",
+      "collocationEn": "urban livability",
+      "collocationAz": "şəhər keyfiyyəti"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r8-q1",
+      "type": "true_false_ng",
+      "statementEn": "Concrete and asphalt surfaces release stored heat after the sun goes down.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "True",
+      "explanationAz": "1-ci abzas: «vast surfaces of dark asphalt and concrete absorb daytime sunlight and release trapped heat long after sunset.»"
+    },
+    {
+      "id": "r8-q2",
+      "type": "true_false_ng",
+      "statementEn": "Using more air conditioners completely solves urban street heat without any negative side effects.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "2-ci abzasda kondisionerlərin elektrik şəbəkəsini yüklədiyi və çıxan isti havanın küçələri daha da qızdırdığı («double-edged sword») qeyd olunur."
+    },
+    {
+      "id": "r8-q3",
+      "type": "true_false_ng",
+      "statementEn": "Reflective white roofs cost less to install than planting street trees.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "Not Given",
+      "explanationAz": "3-cü abzasda hər iki üsulun küçə istiliyini azaltdığı deyilir, lakin onların quraşdırılma qiymətləri müqayisə edilmir."
+    },
+    {
+      "id": "r8-q4",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "Relying solely on mechanical cooling is a double-edged sword",
+      "promptAz": "Mətndəki bu akademik ifadənin ən dəqiq parafrazını seçin:",
+      "options": [
+        "Depending only on air conditioning creates new drawbacks alongside its benefits.",
+        "Mechanical cooling devices break down twice as quickly during winter.",
+        "Cities should ban every electric fan from residential apartments.",
+        "Nature-based cooling works only in small coastal villages."
+      ],
+      "correctAnswer": "Depending only on air conditioning creates new drawbacks alongside its benefits.",
+      "explanationAz": "«a double-edged sword» = həm faydası, həm də mənfi təsiri olan həll («new drawbacks alongside its benefits»)."
+    },
+    {
+      "id": "r8-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən İKİ SÖZ yazaraq xülasəni tamamlayın:",
+      "sentenceBefore": "Simultaneous air conditioner demand during heatwaves places heavy strain on the",
+      "sentenceAfter": ".",
+      "hintAz": "İpucu: elektrik şəbəkəsi (p... g...)",
+      "correctAnswer": "power grid",
+      "explanationAz": "2-ci abzas: «as millions of air conditioners strain the power grid simultaneously.»"
+    }
+  ]
+}

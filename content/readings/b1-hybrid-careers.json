@@ -1,0 +1,183 @@
+{
+  "id": "b1-hybrid-careers",
+  "cefrLevel": "B1",
+  "titleEn": "The Rise of Hybrid Careers and Modern Workplaces",
+  "titleAz": "Hibrid Karyeraların və Müasir İş Yerlərinin Yüksəlişi",
+  "summaryAz": "Müasir işə qəbul, hibrid iş axını, mentorluq və təcrübə proqramları haqqında B1 mətni.",
+  "topic": "work",
+  "ieltsBandHintAz": "B1 Oxu • IELTS 5.0 → 6.0",
+  "theme": "indigo",
+  "icon": "briefcase",
+  "estimatedMinutes": 4,
+  "paragraphs": [
+    "Over the past decade, the traditional nine-to-five office routine has changed dramatically. Today, when an employer advertises a new vacancy, every applicant looks not only at the monthly wage or annual bonus, but also at whether the workplace supports flexible hybrid schedules. Saving two hours of daily commute time gives professionals more energy for focused work and family life.",
+    "Still, hybrid teams succeed only when communication stays structured. Managers hold a short morning briefing to review the weekly agenda and clarify each project milestone. Rather than trying to multitask during endless calls, effective leaders delegate routine tasks clearly and design a calm, predictable workflow.",
+    "For university students entering this market, completing a paid internship is one of the smartest ways to stand out. A good mentor helps each intern build practical habits, refine a concise resume, and earn strong feedback during their first appraisal. Whether someone aims for an executive role or chooses to become a self-employed freelancer, continuous learning remains the surest path to a promotion."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_wrk_employer",
+      "wordEn": "employer",
+      "az": "işəgötürən",
+      "ipa": "/ɪmˈplɔɪə/",
+      "phoneticHintAz": "«im-PLOY-ır» — vurğu ikinci hecadadır",
+      "collocationEn": "a fair employer",
+      "collocationAz": "ədalətli şirkət sahibi"
+    },
+    {
+      "lexemeId": "vlex_wrk_vacancy",
+      "wordEn": "vacancy",
+      "az": "vakansiya",
+      "ipa": "/ˈveɪkənsi/",
+      "phoneticHintAz": "«VEY-kın-si» — vurğu birinci hecadadır",
+      "collocationEn": "a job vacancy",
+      "collocationAz": "boş iş yeri"
+    },
+    {
+      "lexemeId": "vlex_wrk_applicant",
+      "wordEn": "applicant",
+      "az": "namizəd",
+      "ipa": "/ˈæplɪkənt/",
+      "phoneticHintAz": "«ƏP-li-kınt» — ilk hecada açıq «ə» səsi var",
+      "collocationEn": "a strong applicant",
+      "collocationAz": "güclü müraciətçi"
+    },
+    {
+      "lexemeId": "vlex_wrk_workplace",
+      "wordEn": "workplace",
+      "az": "iş yeri",
+      "ipa": "/ˈwɜːkpleɪs/",
+      "phoneticHintAz": "«WÖRK-pleys» — «work» + «place» birləşməsidir",
+      "collocationEn": "a safe workplace",
+      "collocationAz": "təhlükəsiz mühit"
+    },
+    {
+      "lexemeId": "vlex_wrk_commute",
+      "wordEn": "commute",
+      "az": "işə gedib-gəlmək",
+      "ipa": "/kəˈmjuːt/",
+      "phoneticHintAz": "«kı-MYUUT» — vurğu ikinci uzun hecadadır",
+      "collocationEn": "commute by train",
+      "collocationAz": "qatarla gedib-gəlmək"
+    },
+    {
+      "lexemeId": "vlex_wrk_briefing",
+      "wordEn": "briefing",
+      "az": "qısa təlimat",
+      "ipa": "/ˈbriːfɪŋ/",
+      "phoneticHintAz": "«BRİİ-fin» — işə başlamazdan əvvəl sürətli məlumatlandırma",
+      "collocationEn": "a morning briefing",
+      "collocationAz": "səhər toplantısı"
+    },
+    {
+      "lexemeId": "vlex_wrk_milestone",
+      "wordEn": "milestone",
+      "az": "mühüm mərhələ",
+      "ipa": "/ˈmaɪlstəʊn/",
+      "phoneticHintAz": "«MAYL-stoun» — layihədə əsas dönüş nöqtəsi",
+      "collocationEn": "reach a milestone",
+      "collocationAz": "dönüş nöqtəsinə çatmaq"
+    },
+    {
+      "lexemeId": "vlex_wrk_delegate",
+      "wordEn": "delegate",
+      "az": "həvalə etmək",
+      "ipa": "/ˈdelɪɡeɪt/",
+      "phoneticHintAz": "«DEL-i-qeyt» — tapşırığı başqasına ötürmək",
+      "collocationEn": "delegate tasks",
+      "collocationAz": "işləri bölüşdürmək"
+    },
+    {
+      "lexemeId": "vlex_wrk_workflow",
+      "wordEn": "workflow",
+      "az": "iş axını",
+      "ipa": "/ˈwɜːkfləʊ/",
+      "phoneticHintAz": "«WÖRK-flou» — tapşırıqların ardıcıl icra qaydası",
+      "collocationEn": "improve the workflow",
+      "collocationAz": "prosesi yaxşılaşdırmaq"
+    },
+    {
+      "lexemeId": "vlex_wrk_internship",
+      "wordEn": "internship",
+      "az": "təcrübə proqramı",
+      "ipa": "/ˈɪntɜːnʃɪp/",
+      "phoneticHintAz": "«İN-törn-şip» — universitetlə iş arası mərhələ",
+      "collocationEn": "complete an internship",
+      "collocationAz": "təcrübə keçmək"
+    },
+    {
+      "lexemeId": "vlex_wrk_mentor",
+      "wordEn": "mentor",
+      "az": "mentor",
+      "ipa": "/ˈmentɔː/",
+      "phoneticHintAz": "«MEN-tor» — təcrübəsini bölüşən yolgöstərən",
+      "collocationEn": "find a mentor",
+      "collocationAz": "yolgöstərən tapmaq"
+    },
+    {
+      "lexemeId": "vlex_wrk_promotion",
+      "wordEn": "promotion",
+      "az": "vəzifə artımı",
+      "ipa": "/prəˈməʊʃən/",
+      "phoneticHintAz": "«prı-MOU-şın» — işdə daha yüksək pilləyə qalxma",
+      "collocationEn": "earn a promotion",
+      "collocationAz": "yüksəliş qazanmaq"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r4-q1",
+      "type": "true_false_ng",
+      "statementEn": "Modern job applicants care only about salary and ignore flexible work options.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "1-ci abzasda namizədlərin yalnız maaşa deyil, çevik hibrid qrafikə də baxdığı açıq bildirilir."
+    },
+    {
+      "id": "r4-q2",
+      "type": "true_false_ng",
+      "statementEn": "Multitasking during long calls is recommended by the author as a key productivity habit.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "2-ci abzasda deyilir: «Rather than trying to multitask during endless calls, effective leaders delegate routine tasks clearly...» — yəni eyni anda bir neçə iş görmək tövsiyə edilmir."
+    },
+    {
+      "id": "r4-q3",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "Saving two hours of daily commute time gives professionals more energy",
+      "promptAz": "Bu cümlənin ən yaxın parafrazını seçin:",
+      "options": [
+        "Spending less time traveling to work helps employees stay fresher.",
+        "Working two extra hours of overtime increases every annual bonus.",
+        "Public transport is always slower than driving a personal car.",
+        "Professionals prefer living inside large office buildings."
+      ],
+      "correctAnswer": "Spending less time traveling to work helps employees stay fresher.",
+      "explanationAz": "«commute time» = işə gedib-gəlmə vaxtı («traveling to work»); vaxt qazanmaq işçilərə daha çox enerji verir."
+    },
+    {
+      "id": "r4-q4",
+      "type": "multiple_choice",
+      "questionEn": "According to the final paragraph, how does an internship benefit university students?",
+      "promptAz": "Son abzasa görə təcrübə proqramı tələbələrə necə fayda verir?",
+      "options": [
+        "It helps them gain practical habits, improve their resume, and receive guidance.",
+        "It automatically guarantees an executive position after one month.",
+        "It removes the need for any future performance appraisal.",
+        "It replaces all university exams and lectures."
+      ],
+      "correctAnswer": "It helps them gain practical habits, improve their resume, and receive guidance.",
+      "explanationAz": "3-cü abzasda mentorun təcrübəçiyə praktik vərdişlər qazanmağa, CV-ni təkmilləşdirməyə və qiymətləndirmədə güclü rəy almağa kömək etdiyi deyilir."
+    },
+    {
+      "id": "r4-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq xülasəni tamamlayın:",
+      "sentenceBefore": "Effective hybrid managers hold a brief morning",
+      "sentenceAfter": "to clarify goals and milestones.",
+      "hintAz": "İpucu: qısa təlimat (b...)",
+      "correctAnswer": "briefing",
+      "explanationAz": "2-ci abzas: «Managers hold a short morning briefing to review the weekly agenda...»"
+    }
+  ]
+}

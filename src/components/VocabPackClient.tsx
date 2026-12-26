@@ -48,6 +48,7 @@ const REGISTER_LABELS: Record<PackRegister, string> = {
 const IELTS_TOPIC_LABELS_AZ: Record<string, string> = {
   agriculture: "Kənd təsərrüfatı",
   animals: "Canlı aləm",
+  arts: "İncəsənət",
   business: "Biznes",
   cities: "Şəhərlər",
   crime: "Cinayətkarlıq",
@@ -66,12 +67,16 @@ const IELTS_TOPIC_LABELS_AZ: Record<string, string> = {
   nature: "Təbiət",
   people: "İnsanlar",
   policy: "Siyasət",
+  psychology: "Psixologiya",
+  research: "Tədqiqat",
   science: "Elm",
   society: "Cəmiyyət",
+  speaking: "Danışıq",
   technology: "Texnologiya",
   travel: "Səyahət",
   weather: "Hava",
   work: "İş",
+  writing: "Yazı",
 };
 
 function getThemeColors(theme: VocabPack["theme"]) {

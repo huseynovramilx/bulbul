@@ -1,0 +1,971 @@
+{
+  "id": "b2-ielts-psychology",
+  "cefrLevel": "B2",
+  "titleAz": "Psixologiya, Davranış və Qərarvermə",
+  "titleEn": "Psychology, Behavior & Decision-Making",
+  "descriptionAz": "İdrak, koqnitiv qərəzlər, motivasiya, vərdişlər və emosional zəka üzrə 50 akademik B2 sözü.",
+  "theme": "indigo",
+  "icon": "lightbulb",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Psychology",
+  "words": [
+    {
+      "id": "vlex_psy_cognition",
+      "en": "cognition",
+      "az": "idrak (düşünmə prosesi)",
+      "ipa": "/kɒɡˈnɪʃən/",
+      "phoneticHintAz": "«koq-Nİ-şın» — bilik qazanma, yaddaş və məntiqi analiz bacarığı",
+      "partOfSpeech": "noun",
+      "icon": "lightbulb",
+      "collocationEn": "human cognition",
+      "collocationAz": "insan idrakı",
+      "exampleEn": "Chronic sleep deprivation slows reaction times and weakens everyday cognition.",
+      "exampleAz": "Xroniki yuxusuzluq reaksiya müddətini ləngidir və gündəlik idrakı zəiflədir.",
+      "clozeBlankEn": "cognition",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_psy_perception",
+      "en": "perception",
+      "az": "qavrayış",
+      "ipa": "/pəˈsepʃən/",
+      "phoneticHintAz": "«pı-SEP-şın» — ətraf mühiti və ya hadisəni şərh etmə tərzi",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "public perception",
+      "collocationAz": "ictimai qavrayış",
+      "exampleEn": "Media headlines can rapidly shift public perception of scientific risks.",
+      "exampleAz": "Media başlıqları elmi risklərə dair ictimai qavrayışı sürətlə dəyişə bilər.",
+      "clozeBlankEn": "perception",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_psy_intuition",
+      "en": "intuition",
+      "az": "intuisiya (daxili hiss)",
+      "ipa": "/ˌɪntjuˈɪʃən/",
+      "phoneticHintAz": "«in-tyu-İ-şın» — uzun hesablamadan dərhal doğru istiqaməti sezmə qabiliyyəti",
+      "partOfSpeech": "noun",
+      "icon": "sparkles",
+      "collocationEn": "trust your intuition",
+      "collocationAz": "intuisiyana güvənmək",
+      "exampleEn": "Experienced doctors combine clinical evidence with sharp professional intuition.",
+      "exampleAz": "Təcrübəli həkimlər klinik sübutları kəskin peşəkar intuisiya ilə birləşdirirlər.",
+      "clozeBlankEn": "intuition",
+      "register": "neutral",
+      "ieltsTopics": [
+        "psychology",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_psy_heuristic",
+      "en": "heuristic",
+      "az": "evristik qayda (qısa zehni yol)",
+      "ipa": "/hjʊəˈrɪstɪk/",
+      "phoneticHintAz": "«hyu-RİS-tik» — tez qərar vermək üçün beynin işlətdiyi praktik qayda",
+      "partOfSpeech": "noun",
+      "icon": "compass",
+      "collocationEn": "mental heuristic",
+      "collocationAz": "zehni evristik qayda",
+      "exampleEn": "Shoppers often use price as a quick heuristic for judging product quality.",
+      "exampleAz": "Alıcılar tez-tez məhsulun keyfiyyətini qiymətləndirmək üçün qiymətdən qısa zehni yol kimi istifadə edirlər.",
+      "clozeBlankEn": "heuristic",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_psy_confirmation_bias",
+      "en": "confirmation bias",
+      "az": "təsdiq qərəzi",
+      "ipa": "/ˌkɒnfəˈmeɪʃən ˈbaɪəs/",
+      "phoneticHintAz": "«kon-fı-MEY-şın BAY-ıs» — yalnız öz əvvəlki fikrini dəstəkləyən dəlilləri axtarma meyli",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "avoid confirmation bias",
+      "collocationAz": "təsdiq qərəzindən qaçmaq",
+      "exampleEn": "Strong confirmation bias leads readers to ignore statistics that challenge their assumptions.",
+      "exampleAz": "Güclü təsdiq qərəzi oxucuları öz fərziyyələrinə zidd olan statistikanı görməzdən gəlməyə sövq edir.",
+      "clozeBlankEn": "confirmation bias",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_psy_cognitive_dissonance",
+      "en": "cognitive dissonance",
+      "az": "koqnitiv dissonans (zehni ziddiyyət)",
+      "ipa": "/ˈkɒɡnətɪv ˈdɪsənəns/",
+      "phoneticHintAz": "«KOQ-nı-tiv DİS-ı-nıns» — iki əks inanc və ya davranış arasındakı daxili narahatlıq",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "experience cognitive dissonance",
+      "collocationAz": "koqnitiv dissonans yaşamaq",
+      "exampleEn": "People often feel cognitive dissonance when their habits clash with their stated values.",
+      "exampleAz": "İnsanlar vərdişləri bəyan etdikləri dəyərlərlə toqquşanda tez-tez koqnitiv dissonans hiss edirlər.",
+      "clozeBlankEn": "cognitive dissonance",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_psy_impulse",
+      "en": "impulse",
+      "az": "ani istək (impuls)",
+      "ipa": "/ˈɪmpʌls/",
+      "phoneticHintAz": "«İM-pals» — düşünmədən dərhal hərəkətə keçmə arzusu",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "impulse buying",
+      "collocationAz": "impulsiv alış-veriş",
+      "exampleEn": "Waiting twenty-four hours before checkout can curb online impulse purchases.",
+      "exampleAz": "Ödənişdən əvvəl iyirmi dörd saat gözləmək onlayn ani alışların qarşısını ala bilər.",
+      "clozeBlankEn": "impulse",
+      "register": "neutral",
+      "ieltsTopics": [
+        "psychology",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_psy_introspection",
+      "en": "introspection",
+      "az": "özünütəhlil (daxili müşahidə)",
+      "ipa": "/ˌɪntrəˈspekʃən/",
+      "phoneticHintAz": "«in-trı-SPEK-şın» — insanın öz düşüncə və hisslərinə dərindən baxması",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "quiet introspection",
+      "collocationAz": "sakit özünütəhlil",
+      "exampleEn": "Brief daily journaling encourages honest introspection after stressful workdays.",
+      "exampleAz": "Qısa gündəlik qeydlər gərgin iş günlərindən sonra səmimi özünütəhlili təşviq edir.",
+      "clozeBlankEn": "introspection",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_psy_subconscious",
+      "en": "subconscious",
+      "az": "şüuraltı",
+      "ipa": "/ˌsʌbˈkɒnʃəs/",
+      "phoneticHintAz": "«sab-KON-şıs» — tam fərqinə varmadan qərarlarımıza təsir edən zehni qat",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "subconscious cues",
+      "collocationAz": "şüuraltı siqnallar",
+      "exampleEn": "Background music subtly influences the shopper's subconscious sense of time.",
+      "exampleAz": "Fon musiqisi alıcının şüuraltı zaman duyğusuna incə şəkildə təsir göstərir.",
+      "clozeBlankEn": "subconscious",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_psy_resilience",
+      "en": "resilience",
+      "az": "psixoloji dözümlülük",
+      "ipa": "/rɪˈzɪljəns/",
+      "phoneticHintAz": "«ri-ZİL-yıns» — çətinlikdən və ya uğursuzluqdan sonra tez toparlanma gücü",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "emotional resilience",
+      "collocationAz": "emosional dözümlülük",
+      "exampleEn": "Supportive friendships play a vital role in building resilience during major transitions.",
+      "exampleAz": "Dəstəkləyici dostluqlar böyük dəyişikliklər zamanı dözümlülük formalaşdırmaqda mühüm rol oynayır.",
+      "clozeBlankEn": "resilience",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_psy_procrastination",
+      "en": "procrastination",
+      "az": "təxirəsalma (ləngitmə vərdişi)",
+      "ipa": "/prəˌkræstɪˈneɪʃən/",
+      "phoneticHintAz": "«prı-krəs-ti-NEY-şın» — vacib işi son ana qədər yubatma davranışı",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "overcome procrastination",
+      "collocationAz": "təxirəsalmaya qalib gəlmək",
+      "exampleEn": "Breaking essays into small milestones reduces procrastination far better than strict guilt.",
+      "exampleAz": "Esseləri kiçik mərhələlərə bölmək sərt günahkarlıq hissindən qat-qat yaxşı təxirəsalmanı azaldır.",
+      "clozeBlankEn": "procrastination",
+      "register": "neutral",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_psy_conformity",
+      "en": "conformity",
+      "az": "uyğunlaşma (çoxluğa tabeolma)",
+      "ipa": "/kənˈfɔːməti/",
+      "phoneticHintAz": "«kın-FO-mı-ti» — qrup normalarına və ətrafın gözləntisinə qoşulma",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "social conformity",
+      "collocationAz": "ictimai uyğunlaşma",
+      "exampleEn": "Excessive conformity in meetings can silence useful dissenting ideas.",
+      "exampleAz": "İclaslarda həddindən artıq uyğunlaşma faydalı fərqli fikirləri susdura bilər.",
+      "clozeBlankEn": "conformity",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_psy_persuasion",
+      "en": "persuasion",
+      "az": "inandırma (təsir etmə)",
+      "ipa": "/pəˈsweɪʒən/",
+      "phoneticHintAz": "«pı-SWEY-jın» — məntiqli arqument və ünsiyyətlə rəyi dəyişmə bacarığı",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "gentle persuasion",
+      "collocationAz": "incə inandırma",
+      "exampleEn": "Effective public health campaigns rely on clear evidence and respectful persuasion.",
+      "exampleAz": "Səmərəli ictimai səhiyyə kampaniyaları aydın sübutlara və hörmətli inandırmaya əsaslanır.",
+      "clozeBlankEn": "persuasion",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_psy_conditioning",
+      "en": "conditioning",
+      "az": "şərtləndirmə (vərdiş yaratma)",
+      "ipa": "/kənˈdɪʃənɪŋ/",
+      "phoneticHintAz": "«kın-Dİ-şın-in» — təkrarlanan siqnal və reaksiya ilə davranış formalaşdırma",
+      "partOfSpeech": "noun",
+      "icon": "repeat",
+      "collocationEn": "behavioral conditioning",
+      "collocationAz": "davranış şərtləndirməsi",
+      "exampleEn": "Frequent phone notifications act as a form of digital conditioning.",
+      "exampleAz": "Tez-tez gələn telefon bildirişləri bir növ rəqəmsal şərtləndirmə rolunu oynayır.",
+      "clozeBlankEn": "conditioning",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_psy_reinforcement",
+      "en": "reinforcement",
+      "az": "möhkəmləndirmə (təşviq)",
+      "ipa": "/ˌriːɪnˈfɔːsmənt/",
+      "phoneticHintAz": "«ri-in-FOS-mınt» — arzuolunan davranışı mükafatla gücləndirmə üsulu",
+      "partOfSpeech": "noun",
+      "icon": "thumbs_up",
+      "collocationEn": "positive reinforcement",
+      "collocationAz": "müsbət möhkəmləndirmə",
+      "exampleEn": "Positive reinforcement helps young learners stay curious after making mistakes.",
+      "exampleAz": "Müsbət möhkəmləndirmə gənc şagirdlərə səhv etdikdən sonra maraqlarını qorumağa kömək edir.",
+      "clozeBlankEn": "reinforcement",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_psy_habitual",
+      "en": "habitual",
+      "az": "vərdiş halını almış",
+      "ipa": "/həˈbɪtʃuəl/",
+      "phoneticHintAz": "«hı-BİÇ-u-ıl» — avtomatik şəkildə müntəzəm təkrarlanan davranış",
+      "partOfSpeech": "adjective",
+      "icon": "repeat",
+      "collocationEn": "habitual behavior",
+      "collocationAz": "vərdiş halını almış davranış",
+      "exampleEn": "Replacing habitual late-night scrolling with reading improves morning focus.",
+      "exampleAz": "Gecə yarısı vərdiş halını almış ekran izləməsini mütaliə ilə əvəz etmək səhər diqqətini yaxşılaşdırır.",
+      "clozeBlankEn": "habitual",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_psy_rationalize",
+      "en": "rationalize",
+      "az": "özünə bəraət qazandırmaq",
+      "ipa": "/ˈræʃənəlaɪz/",
+      "phoneticHintAz": "«RƏŞ-ı-nı-layz» — əslində zəif olan seçimi məntiqli göstərməyə çalışmaq",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "rationalize a mistake",
+      "collocationAz": "səhvə bəraət qazandırmaq",
+      "exampleEn": "Consumers often rationalize luxury spending by calling it a long-term investment.",
+      "exampleAz": "İstehlakçılar tez-tez lüks xərcləri uzunmüddətli sərmayə adlandıraraq özlərinə bəraət qazandırırlar.",
+      "clozeBlankEn": "rationalize",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "economy"
+      ],
+      "acceptedEn": [
+        "rationalise"
+      ]
+    },
+    {
+      "id": "vlex_psy_deliberate",
+      "en": "deliberate",
+      "az": "qəsdən edilən (düşünülmüş)",
+      "ipa": "/dɪˈlɪbərət/",
+      "phoneticHintAz": "«di-LİB-ı-rıt» — təsadüfi olmayan, məqsədli və planlı sifət",
+      "partOfSpeech": "adjective",
+      "icon": "target",
+      "collocationEn": "deliberate practice",
+      "collocationAz": "məqsədli məşq",
+      "exampleEn": "Mastery requires deliberate practice rather than passive repetition.",
+      "exampleAz": "Ustalıq passiv təkrardan çox düşünülmüş məqsədli məşq tələb edir.",
+      "clozeBlankEn": "deliberate",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_psy_contemplate",
+      "en": "contemplate",
+      "az": "dərindən düşünmək",
+      "ipa": "/ˈkɒntəmpleɪt/",
+      "phoneticHintAz": "«KON-tım-pleyt» — ciddi seçim barədə sakitliklə ölçüb-biçmək",
+      "partOfSpeech": "verb",
+      "icon": "lightbulb",
+      "collocationEn": "contemplate a career change",
+      "collocationAz": "karyera dəyişikliyi barədə düşünmək",
+      "exampleEn": "Many graduates contemplate studying abroad before entering the job market.",
+      "exampleAz": "Bir çox məzun əmək bazarına daxil olmazdan əvvəl xaricdə təhsil almağı dərindən düşünür.",
+      "clozeBlankEn": "contemplate",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_psy_internalize",
+      "en": "internalize",
+      "az": "mənimsəmək (daxilən qəbul etmək)",
+      "ipa": "/ɪnˈtɜːnəlaɪz/",
+      "phoneticHintAz": "«in-TÖR-nı-layz» — kənar qaydanı və ya dəyəri öz düşüncəsinin hissəsinə çevirmək",
+      "partOfSpeech": "verb",
+      "icon": "heart",
+      "collocationEn": "internalize feedback",
+      "collocationAz": "rəyi daxilən mənimsəmək",
+      "exampleEn": "Students learn faster when they internalize grammar patterns through context.",
+      "exampleAz": "Şagirdlər qrammatika qəliblərini kontekst vasitəsilə mənimsədikdə daha sürətli öyrənirlər.",
+      "clozeBlankEn": "internalize",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ],
+      "acceptedEn": [
+        "internalise"
+      ]
+    },
+    {
+      "id": "vlex_psy_suppress",
+      "en": "suppress",
+      "az": "boğmaq (hissləri gizlətmək)",
+      "ipa": "/səˈpres/",
+      "phoneticHintAz": "«sı-PRES» — emosiyanı və ya reaksiyanı zorla içində saxlamaq",
+      "partOfSpeech": "verb",
+      "icon": "shield",
+      "collocationEn": "suppress anxiety",
+      "collocationAz": "narahatlığı boğmaq",
+      "exampleEn": "Trying to suppress stress completely often intensifies fatigue over time.",
+      "exampleAz": "Stresi tamamilə boğmağa çalışmaq zamanla yorğunluğu daha da gücləndirir.",
+      "clozeBlankEn": "suppress",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_psy_stimulate",
+      "en": "stimulate",
+      "az": "stimullaşdırmaq (canlandırmaq)",
+      "ipa": "/ˈstɪmjʊleɪt/",
+      "phoneticHintAz": "«STİM-yu-leyt» — zehni fəaliyyəti və ya marağı aktivləşdirmək",
+      "partOfSpeech": "verb",
+      "icon": "zap",
+      "collocationEn": "stimulate curiosity",
+      "collocationAz": "marağı stimullaşdırmaq",
+      "exampleEn": "Open-ended classroom debates stimulate analytical thinking among adolescents.",
+      "exampleAz": "Açıq sinif müzakirələri yeniyetmələr arasında analitik düşüncəni stimullaşdırır.",
+      "clozeBlankEn": "stimulate",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_psy_reinforce",
+      "en": "reinforce",
+      "az": "gücləndirmək (möhkəmlətmək)",
+      "ipa": "/ˌriːɪnˈfɔːs/",
+      "phoneticHintAz": "«ri-in-FOS» — mövcud vərdişi, fikri və ya əlaqəni daha davamlı etmək",
+      "partOfSpeech": "verb",
+      "icon": "link",
+      "collocationEn": "reinforce a habit",
+      "collocationAz": "vərdişi gücləndirmək",
+      "exampleEn": "Spaced review sessions reinforce memory pathways far better than cramming.",
+      "exampleAz": "Aralıqlı təkrar seansları yaddaş yollarını son gecə əzbərindən qat-qat yaxşı gücləndirir.",
+      "clozeBlankEn": "reinforce",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_psy_perceive",
+      "en": "perceive",
+      "az": "qavramaq (anlamaq)",
+      "ipa": "/pəˈsiːv/",
+      "phoneticHintAz": "«pı-SİV» — hiss orqanları və ya təcrübə yolu ilə bir şeyi müəyyən tərzdə görmək",
+      "partOfSpeech": "verb",
+      "icon": "search",
+      "collocationEn": "perceive as fair",
+      "collocationAz": "ədalətli kimi qavramaq",
+      "exampleEn": "Two witnesses can perceive the exact same conversation very differently.",
+      "exampleAz": "İki şahid tamamilə eyni söhbəti çox fərqli şəkildə qavraya bilər.",
+      "clozeBlankEn": "perceive",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_psy_discern",
+      "en": "discern",
+      "az": "ayırd etmək (fərqləndirmək)",
+      "ipa": "/dɪˈsɜːn/",
+      "phoneticHintAz": "«di-SÖRN» — incə detallar və ya fərqlər arasında dəqiq seçim etmək",
+      "partOfSpeech": "verb",
+      "icon": "search",
+      "collocationEn": "discern subtle cues",
+      "collocationAz": "incə işarələri ayırd etmək",
+      "exampleEn": "Critical readers can discern reliable data from persuasive opinion.",
+      "exampleAz": "Tənqidi oxucular etibarlı məlumatı inandırıcı rəydən ayırd edə bilirlər.",
+      "clozeBlankEn": "discern",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_psy_compulsive",
+      "en": "compulsive",
+      "az": "qarşısıalınmaz (məcburi vərdişli)",
+      "ipa": "/kəmˈpʌlsɪv/",
+      "phoneticHintAz": "«kım-PAL-siv» — dayandırmaqda çətinlik çəkilən təkrarlanan davranış",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "compulsive checking",
+      "collocationAz": "qarşısıalınmaz yoxlama vərdişi",
+      "exampleEn": "App designers face criticism for encouraging compulsive screen checking.",
+      "exampleAz": "Tətbiq dizaynerləri qarşısıalınmaz ekran yoxlamasını təşviq etdikləri üçün tənqid olunurlar.",
+      "clozeBlankEn": "compulsive",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_psy_impulsive",
+      "en": "impulsive",
+      "az": "tələsik (düşünmədən hərəkət edən)",
+      "ipa": "/ɪmˈpʌlsɪv/",
+      "phoneticHintAz": "«im-PAL-siv» — nəticəni ölçüb-biçmədən ani reaksiya verən",
+      "partOfSpeech": "adjective",
+      "icon": "flame",
+      "collocationEn": "impulsive decision",
+      "collocationAz": "tələsik qərar",
+      "exampleEn": "Sleepy investors are more prone to impulsive trades during market swings.",
+      "exampleAz": "Yuxusuz investorlar bazar dalğalanmaları zamanı tələsik əməliyyatlara daha meylli olurlar.",
+      "clozeBlankEn": "impulsive",
+      "register": "neutral",
+      "ieltsTopics": [
+        "psychology",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_psy_skeptical",
+      "en": "skeptical",
+      "az": "şübhəçi (skeptik)",
+      "ipa": "/ˈskeptɪkəl/",
+      "phoneticHintAz": "«SKEP-ti-kıl» — sübut görmədən iddialara dərhal inanmayan",
+      "partOfSpeech": "adjective",
+      "icon": "question",
+      "collocationEn": "remain skeptical",
+      "collocationAz": "şübhəçi qalmaq",
+      "exampleEn": "Scientists remained skeptical until independent labs replicated the findings.",
+      "exampleAz": "Müstəqil laboratoriyalar nəticələri təkrarlayana qədər alimlər şübhəçi qaldılar.",
+      "clozeBlankEn": "skeptical",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "science"
+      ],
+      "acceptedEn": [
+        "sceptical"
+      ]
+    },
+    {
+      "id": "vlex_psy_cynical",
+      "en": "cynical",
+      "az": "kinli (inamsız)",
+      "ipa": "/ˈsɪnɪkəl/",
+      "phoneticHintAz": "«SİN-i-kıl» — başqalarının niyyətinin həmişə mənfəət güddüyünə inanan",
+      "partOfSpeech": "adjective",
+      "icon": "frown",
+      "collocationEn": "cynical attitude",
+      "collocationAz": "inamsız münasibət",
+      "exampleEn": "Repeated broken promises can leave voters cynical about local elections.",
+      "exampleAz": "Təkrarlanan yerinə yetirilməmiş vədlər seçiciləri yerli seçkilərə qarşı inamsız edə bilər.",
+      "clozeBlankEn": "cynical",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_psy_assertive",
+      "en": "assertive",
+      "az": "özünəinamlı (qətiyyətli)",
+      "ipa": "/əˈsɜːtɪv/",
+      "phoneticHintAz": "«ı-SÖ-tiv» — başqalarına hörmət edərək öz hüquq və fikrini aydın müdafiə edən",
+      "partOfSpeech": "adjective",
+      "icon": "thumbs_up",
+      "collocationEn": "assertive communication",
+      "collocationAz": "qətiyyətli ünsiyyət",
+      "exampleEn": "Clear, assertive communication helps employees set realistic boundaries without conflict.",
+      "exampleAz": "Aydın və qətiyyətli ünsiyyət işçilərə münaqişə yaratmadan real sərhədlər qoymağa kömək edir.",
+      "clozeBlankEn": "assertive",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_psy_susceptible",
+      "en": "susceptible",
+      "az": "həssas (tez təsirlənən)",
+      "ipa": "/səˈseptəbəl/",
+      "phoneticHintAz": "«sı-SEP-tı-bıl» — xarici təsirə, təzyiqə və ya xəstəliyə açıq olan",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "susceptible to pressure",
+      "collocationAz": "təzyiqə həssas",
+      "exampleEn": "Adolescents are particularly susceptible to peer pressure on social platforms.",
+      "exampleAz": "Yeniyetmələr sosial platformalarda həmyaşıd təzyiqinə xüsusilə həssasdırlar.",
+      "clozeBlankEn": "susceptible",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_psy_attentive",
+      "en": "attentive",
+      "az": "diqqətli (həssas dinləyən)",
+      "ipa": "/əˈtentɪv/",
+      "phoneticHintAz": "«ı-TEN-tiv» — qarşısındakı insana və ya detala tam fokuslanan",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "attentive listener",
+      "collocationAz": "diqqətli dinləyici",
+      "exampleEn": "An attentive mediator notices unspoken frustration before talks break down.",
+      "exampleAz": "Diqqətli vasitəçi danışıqlar pozulmazdan əvvəl deyilməmiş narazılığı sezər.",
+      "clozeBlankEn": "attentive",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_psy_distracted",
+      "en": "distracted",
+      "az": "fikri dağılmış",
+      "ipa": "/dɪˈstræktɪd/",
+      "phoneticHintAz": "«di-STRƏK-tid» — diqqəti əsas məqsəddən kənara yayınmış",
+      "partOfSpeech": "adjective",
+      "icon": "battery_low",
+      "collocationEn": "easily distracted",
+      "collocationAz": "tez fikri dağılan",
+      "exampleEn": "Even a silent phone on the desk can leave students subtly distracted.",
+      "exampleAz": "Masadakı səssiz telefon belə tələbələrin fikrini hiss olunmadan dağıda bilər.",
+      "clozeBlankEn": "distracted",
+      "register": "neutral",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_psy_intrinsic",
+      "en": "intrinsic",
+      "az": "daxili (özündən gələn)",
+      "ipa": "/ɪnˈtrɪnzɪk/",
+      "phoneticHintAz": "«in-TRİN-zik» — kənar mükafat olmadan marağın özündən doğan motivasiya",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "intrinsic motivation",
+      "collocationAz": "daxili motivasiya",
+      "exampleEn": "Learners with strong intrinsic motivation persist even without exam pressure.",
+      "exampleAz": "Güclü daxili motivasiyaya malik öyrənənlər imtahan təzyiqi olmadan da davam edirlər.",
+      "clozeBlankEn": "intrinsic",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_psy_extrinsic",
+      "en": "extrinsic",
+      "az": "xarici (kənar stimullu)",
+      "ipa": "/ɪkˈstrɪnzɪk/",
+      "phoneticHintAz": "«ik-STRİN-zik» — bonus, qiymət və ya tərif kimi kənar amildən gələn",
+      "partOfSpeech": "adjective",
+      "icon": "coin",
+      "collocationEn": "extrinsic reward",
+      "collocationAz": "xarici mükafat",
+      "exampleEn": "Cash bonuses provide extrinsic motivation, yet rarely sustain long-term creativity.",
+      "exampleAz": "Pul mükafatları xarici motivasiya verir, lakin uzunmüddətli yaradıcılığı nadir hallarda qoruyur.",
+      "clozeBlankEn": "extrinsic",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_psy_temperament",
+      "en": "temperament",
+      "az": "temperament (xasiyyət tipi)",
+      "ipa": "/ˈtemprəmənt/",
+      "phoneticHintAz": "«TEM-prı-mınt» — insanın anadangəlmə emosional reaksiya və enerji tərzi",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "calm temperament",
+      "collocationAz": "sakit temperament",
+      "exampleEn": "Her steady temperament kept the surgical team focused during emergencies.",
+      "exampleAz": "Onun sabit temperamenti təcili hallarda cərrahiyyə komandasını diqqətli saxladı.",
+      "clozeBlankEn": "temperament",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_psy_self_efficacy",
+      "en": "self-efficacy",
+      "az": "öz bacarığına inam",
+      "ipa": "/ˌself ˈefɪkəsi/",
+      "phoneticHintAz": "«self EF-i-kı-si» — çətin tapşırığın öhdəsindən gələ biləcəyinə dair daxili əminlik",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "boost self-efficacy",
+      "collocationAz": "öz bacarığına inamı artırmaq",
+      "exampleEn": "Small early wins build self-efficacy when adults learn a new language.",
+      "exampleAz": "Kiçik erkən uğurlar böyüklər yeni dil öyrənərkən öz bacarıqlarına inamı artırır.",
+      "clozeBlankEn": "self-efficacy",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_psy_neuroplasticity",
+      "en": "neuroplasticity",
+      "az": "neyroplastiklik (beyin uyğunlaşması)",
+      "ipa": "/ˌnjʊərəʊplæˈstɪsəti/",
+      "phoneticHintAz": "«nyu-rou-pləs-TİS-ı-ti» — beynin ömür boyu yeni sinir əlaqələri qurma bacarığı",
+      "partOfSpeech": "noun",
+      "icon": "sparkles",
+      "collocationEn": "support neuroplasticity",
+      "collocationAz": "neyroplastikliyi dəstəkləmək",
+      "exampleEn": "Research on neuroplasticity proves that adult brains remain capable of deep learning.",
+      "exampleAz": "Neyroplastiklik üzrə tədqiqatlar sübut edir ki, yetkin beyinlər dərin öyrənməyə qadir qalır.",
+      "clozeBlankEn": "neuroplasticity",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_psy_catharsis",
+      "en": "catharsis",
+      "az": "emosional rahatlama (katarsis)",
+      "ipa": "/kəˈθɑːsɪs/",
+      "phoneticHintAz": "«kı-SA-sis» — yığılmış gərginliyi sənət və ya söhbət yolu ilə boşaltma hissi",
+      "partOfSpeech": "noun",
+      "icon": "waves",
+      "collocationEn": "emotional catharsis",
+      "collocationAz": "emosional katarsis",
+      "exampleEn": "Writing letters about grief offered her a quiet sense of catharsis.",
+      "exampleAz": "Kədər barədə məktublar yazmaq ona sakit bir emosional rahatlama hissi verdi.",
+      "clozeBlankEn": "catharsis",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "arts"
+      ]
+    },
+    {
+      "id": "vlex_psy_phobia",
+      "en": "phobia",
+      "az": "fobiya (güclü qorxu)",
+      "ipa": "/ˈfəʊbiə/",
+      "phoneticHintAz": "«FOU-bi-ı» — konkret obyekt və ya vəziyyət qarşısında irrasional həyəcan",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "overcome a phobia",
+      "collocationAz": "fobiyaya qalib gəlmək",
+      "exampleEn": "Gradual exposure therapy helps many patients overcome a fear of flying phobia.",
+      "exampleAz": "Tədrici məruzqalma terapiyası bir çox pasiyentə uçuş fobiyasına qalib gəlməyə kömək edir.",
+      "clozeBlankEn": "phobia",
+      "register": "neutral",
+      "ieltsTopics": [
+        "psychology",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_psy_apathy",
+      "en": "apathy",
+      "az": "biganəlik (həvəssizlik)",
+      "ipa": "/ˈæpəθi/",
+      "phoneticHintAz": "«ƏP-ı-si» — ətrafda baş verənlərə qarşı maraq və enerji yoxluğu",
+      "partOfSpeech": "noun",
+      "icon": "battery_low",
+      "collocationEn": "voter apathy",
+      "collocationAz": "seçici biganəliyi",
+      "exampleEn": "Civic workshops aim to counter youth apathy toward municipal planning.",
+      "exampleAz": "Vətəndaş seminarları gənclərin bələdiyyə planlaşdırmasına biganəliyini azaltmağı hədəfləyir.",
+      "clozeBlankEn": "apathy",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_psy_euphoria",
+      "en": "euphoria",
+      "az": "eyforiya (coşğun sevinc)",
+      "ipa": "/juːˈfɔːriə/",
+      "phoneticHintAz": "«yu-FO-ri-ı» — böyük qələbə anında yaşanan güclü xoşbəxtlik dalğası",
+      "partOfSpeech": "noun",
+      "icon": "smile",
+      "collocationEn": "moment of euphoria",
+      "collocationAz": "eyforiya anı",
+      "exampleEn": "A wave of euphoria swept through the stadium after the final whistle.",
+      "exampleAz": "Son fitdən sonra stadionu güclü eyforiya dalğası bürüdü.",
+      "clozeBlankEn": "euphoria",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_psy_ambivalent",
+      "en": "ambivalent",
+      "az": "ikili hisslər keçirən (qərarsız)",
+      "ipa": "/æmˈbɪvələnt/",
+      "phoneticHintAz": "«əm-BİV-ı-lınt» — eyni şey haqqında həm müsbət, həm mənfi rəy daşıyan",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "feel ambivalent",
+      "collocationAz": "ikili hisslər keçirmək",
+      "exampleEn": "Residents feel ambivalent about tourism because it boosts income yet raises rents.",
+      "exampleAz": "Sakinlər turizm barədə ikili hisslər keçirirlər, çünki gəliri artırsa da kirayələri bahalaşdırır.",
+      "clozeBlankEn": "ambivalent",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_psy_fallacy",
+      "en": "fallacy",
+      "az": "məntiqi səhv (yanlış mühakimə)",
+      "ipa": "/ˈfæləsi/",
+      "phoneticHintAz": "«FƏL-ı-si» — zahirən inandırıcı görünsə də əsası qüsurlu olan arqument",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "logical fallacy",
+      "collocationAz": "məntiqi səhv",
+      "exampleEn": "Assuming that popularity guarantees truth is a classic logical fallacy.",
+      "exampleAz": "Populyarlığın həqiqətə zəmanət verdiyini düşünmək klassik məntiqi səhvdir.",
+      "clozeBlankEn": "fallacy",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_psy_self_awareness",
+      "en": "self-awareness",
+      "az": "özünüdərk",
+      "ipa": "/ˌself əˈweənəs/",
+      "phoneticHintAz": "«self ı-WE-nıs» — öz güclü tərəflərini, vərdişlərini və reaksiyalarını aydın tanıma",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "develop self-awareness",
+      "collocationAz": "özünüdərki inkişaf etdirmək",
+      "exampleEn": "High self-awareness allows leaders to recognize blind spots before making policy.",
+      "exampleAz": "Yüksək özünüdərk rəhbərlərə qərar verməzdən əvvəl zəif nöqtələrini görməyə imkan verir.",
+      "clozeBlankEn": "self-awareness",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_psy_emotional_intelligence",
+      "en": "emotional intelligence",
+      "az": "emosional zəka",
+      "ipa": "/ɪˈməʊʃənəl ɪnˈtelɪdʒəns/",
+      "phoneticHintAz": "«i-MOU-şın-ıl in-TEL-i-cıns» — özünün və başqalarının duyğularını anlamaq və idarə etmək bacarığı",
+      "partOfSpeech": "phrase",
+      "icon": "heart",
+      "collocationEn": "strong emotional intelligence",
+      "collocationAz": "güclü emosional zəka",
+      "exampleEn": "Employers increasingly value emotional intelligence alongside technical credentials.",
+      "exampleAz": "İşəgötürənlər texniki diplomlarla yanaşı emosional zəkanı getdikcə daha çox qiymətləndirirlər.",
+      "clozeBlankEn": "emotional intelligence",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_psy_metacognition",
+      "en": "metacognition",
+      "az": "metaidrak (düşüncəni idarəetmə)",
+      "ipa": "/ˌmetəkɒɡˈnɪʃən/",
+      "phoneticHintAz": "«me-tı-koq-Nİ-şın» — necə öyrəndiyini izləyib strategiyanı təkmilləşdirmə qabiliyyəti",
+      "partOfSpeech": "noun",
+      "icon": "lightbulb",
+      "collocationEn": "foster metacognition",
+      "collocationAz": "metaidrakı inkişaf etdirmək",
+      "exampleEn": "Teaching metacognition helps exam candidates monitor their pacing and accuracy.",
+      "exampleAz": "Metaidrakın öyrədilməsi imtahan namizədlərinə sürət və dəqiqliklərini izləməyə kömək edir.",
+      "clozeBlankEn": "metacognition",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_psy_cognitive_load",
+      "en": "cognitive load",
+      "az": "zehni yük",
+      "ipa": "/ˈkɒɡnətɪv ləʊd/",
+      "phoneticHintAz": "«KOQ-nı-tiv loud» — işçi yaddaşın eyni anda emal etdiyi məlumat miqdarı",
+      "partOfSpeech": "phrase",
+      "icon": "layers",
+      "collocationEn": "reduce cognitive load",
+      "collocationAz": "zehni yükü azaltmaq",
+      "exampleEn": "Clean slide layouts reduce cognitive load during complex university lectures.",
+      "exampleAz": "Səliqəli slayd tərtibatı mürəkkəb universitet mühazirələrində zehni yükü azaldır.",
+      "clozeBlankEn": "cognitive load",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_psy_herd_mentality",
+      "en": "herd mentality",
+      "az": "kütlə psixologiyası",
+      "ipa": "/hɜːd menˈtæləti/",
+      "phoneticHintAz": "«hörd men-TƏL-ı-ti» — müstəqil araşdırma aparmadan əksəriyyətin ardınca getmə",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "resist herd mentality",
+      "collocationAz": "kütlə psixologiyasına müqavimət göstərmək",
+      "exampleEn": "Unchecked herd mentality frequently inflates speculative bubbles in financial markets.",
+      "exampleAz": "Nəzarətsiz kütlə psixologiyası tez-tez maliyyə bazarlarında spekulyativ köpükləri şişirdir.",
+      "clozeBlankEn": "herd mentality",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_psy_perseverance",
+      "en": "perseverance",
+      "az": "əzmkarlıq (inadkar davamlılıq)",
+      "ipa": "/ˌpɜːsɪˈvɪərəns/",
+      "phoneticHintAz": "«pö-si-Vİ-rıns» — maneələrə baxmayaraq məqsədə doğru dayanmadan irəliləmə",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "quiet perseverance",
+      "collocationAz": "sakit əzmkarlıq",
+      "exampleEn": "Long-term fluency depends more on daily perseverance than rare bursts of talent.",
+      "exampleAz": "Uzunmüddətli səlislik nadir istedad partlayışlarından çox gündəlik əzmkarlıqdan asılıdır.",
+      "clozeBlankEn": "perseverance",
+      "register": "formal",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    }
+  ]
+}

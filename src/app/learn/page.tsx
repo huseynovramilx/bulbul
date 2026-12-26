@@ -8,11 +8,13 @@ import {
   Award,
   BookOpen,
   Check,
+  CheckCircle2,
   ChevronRight,
   Dumbbell,
   Flame,
   Gem,
   GraduationCap,
+  Headphones,
   Lock,
   Share2,
   Shield,
@@ -25,6 +27,10 @@ import {
   TOTAL_PACK_WORDS,
   VOCAB_PACK_CATALOG,
 } from "@/lib/packs";
+import {
+  getRecommendedReadingsForCefr,
+  READING_CATALOG,
+} from "@/lib/readings";
 import type { CefrLevel, GrammarTip } from "@/lib/schema";
 import {
   computeLiveStreak,
@@ -96,6 +102,7 @@ export default function LearnPage() {
   const levelScale = useLearnerStore((s) => s.levelScale);
   const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
+  const completedReadings = useLearnerStore((s) => s.completedReadings);
   const srs = useLearnerStore((s) => s.srs);
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const setLevelScale = useLearnerStore((s) => s.setLevelScale);
@@ -150,6 +157,16 @@ export default function LearnPage() {
   const recommendedPacks = useMemo(
     () => getRecommendedPacksForCefr(levelInfo.cefrLevel, 3),
     [levelInfo.cefrLevel]
+  );
+
+  const recommendedReadings = useMemo(
+    () => getRecommendedReadingsForCefr(levelInfo.cefrLevel, 2),
+    [levelInfo.cefrLevel]
+  );
+
+  const completedReadingsCount = useMemo(
+    () => Object.keys(completedReadings).length,
+    [completedReadings]
   );
 
   const nextActiveLessonId = useMemo(() => {
@@ -626,6 +643,169 @@ export default function LearnPage() {
                           backgroundColor: "var(--brand-500)",
                         }}
                       />
+                    </div>
+                  </div>
+                  <ChevronRight
+                    size={16}
+                    color="var(--ink-muted)"
+                    style={{ flexShrink: 0 }}
+                  />
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* Recommended IELTS Reading & Listening Passages */}
+        <section
+          className="card"
+          style={{
+            padding: 14,
+            display: "flex",
+            flexDirection: "column",
+            gap: 10,
+          }}
+        >
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              gap: 8,
+            }}
+          >
+            <div>
+              <h2 style={{ fontSize: "0.96rem", fontWeight: 900 }}>
+                Oxu və Dinləmə Mətnləri (IELTS)
+              </h2>
+              <div
+                style={{
+                  fontSize: "0.75rem",
+                  fontWeight: 700,
+                  color: "var(--ink-secondary)",
+                }}
+              >
+                {READING_CATALOG.length} mətn • {completedReadingsCount}{" "}
+                tamamlanıb
+              </div>
+            </div>
+
+            <Link
+              href="/reading"
+              id="learn-all-readings-link"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 4,
+                fontSize: "0.78rem",
+                fontWeight: 900,
+                color: "var(--brand-600)",
+                flexShrink: 0,
+              }}
+            >
+              Hamısı <ArrowRight size={14} />
+            </Link>
+          </div>
+
+          <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+            {recommendedReadings.map((passage) => {
+              const record = completedReadings[passage.id];
+              return (
+                <Link
+                  key={passage.id}
+                  href={`/reading/${passage.id}`}
+                  id={`learn-rec-reading-${passage.id}`}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 10,
+                    padding: "10px 11px",
+                    borderRadius: 12,
+                    backgroundColor: "var(--bg-subtle)",
+                    border: "1px solid var(--border-card)",
+                  }}
+                >
+                  <VocabIllustration icon={passage.icon} />
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 6,
+                        flexWrap: "wrap",
+                        marginBottom: 2,
+                      }}
+                    >
+                      <span
+                        style={{
+                          fontSize: "0.66rem",
+                          fontWeight: 900,
+                          padding: "1px 6px",
+                          borderRadius: 999,
+                          backgroundColor: "var(--lapis-50)",
+                          color: "var(--lapis-600)",
+                          border: "1px solid var(--border-card)",
+                        }}
+                      >
+                        CEFR {passage.cefrLevel}
+                      </span>
+                      <span
+                        style={{
+                          fontSize: "0.7rem",
+                          fontWeight: 700,
+                          color: "var(--ink-muted)",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: 3,
+                        }}
+                      >
+                        <Headphones size={11} />
+                        {passage.estimatedMinutes} dəq • {passage.questionCount}{" "}
+                        sual
+                      </span>
+                      {record && (
+                        <span
+                          style={{
+                            fontSize: "0.66rem",
+                            fontWeight: 900,
+                            padding: "1px 6px",
+                            borderRadius: 999,
+                            backgroundColor: "var(--brand-50)",
+                            color: "var(--brand-600)",
+                            border: "1px solid var(--brand-100)",
+                            display: "inline-flex",
+                            alignItems: "center",
+                            gap: 3,
+                          }}
+                        >
+                          <CheckCircle2 size={10} />
+                          {record.bestAccuracy}%
+                        </span>
+                      )}
+                    </div>
+                    <div
+                      style={{
+                        fontSize: "0.88rem",
+                        fontWeight: 900,
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      {passage.titleAz}
+                    </div>
+                    <div
+                      style={{
+                        fontSize: "0.74rem",
+                        fontWeight: 700,
+                        color: "var(--ink-secondary)",
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                        whiteSpace: "nowrap",
+                        marginTop: 1,
+                      }}
+                    >
+                      {passage.ieltsBandHintAz} • {passage.summaryAz}
                     </div>
                   </div>
                   <ChevronRight

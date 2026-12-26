@@ -1,0 +1,183 @@
+{
+  "id": "b1-university-study-habits",
+  "cefrLevel": "B1",
+  "titleEn": "Smart Study Strategies for University Success",
+  "titleAz": "Universitet Uğuru üçün Ağıllı Öyrənmə Strategiyaları",
+  "summaryAz": "Fəal təkrar, parafraz, istinad mədəniyyəti və plagiatdan qorunma yolları barədə B1 akademik mətni.",
+  "topic": "education",
+  "ieltsBandHintAz": "B1 Oxu • IELTS 5.0 → 6.5",
+  "theme": "lapis",
+  "icon": "graduation",
+  "estimatedMinutes": 4,
+  "paragraphs": [
+    "Starting university can feel exciting yet demanding for every first-year undergraduate. Unlike high school, professors expect learners to read the course syllabus independently, attend each lecture prepared, and manage every written assignment well before exam week. Waiting until the night before a midterm rarely produces a strong grade.",
+    "Cognitive studies show that passive rereading is far less effective than active recall. Students who test themselves with a daily flashcard set and revise difficult chapters in short spaced sessions remember twice as much material. Speaking aloud and summarizing a reading passage in your own words also builds real English fluency and sharpens pronunciation.",
+    "Academic writing demands equal care. Whenever you borrow an idea from a textbook or research article, you must paraphrase accurately and cite the original author to avoid plagiarism. Joining a small peer review group on campus allows classmates to spot unclear arguments early and help one another earn higher marks—and even win a merit scholarship."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_edu_undergraduate",
+      "wordEn": "undergraduate",
+      "az": "bakalavr tələbəsi",
+      "ipa": "/ˌʌndəˈɡrædʒuət/",
+      "phoneticHintAz": "«an-dır-QRƏC-u-ıt» — ilk ali təhsil pilləsi",
+      "collocationEn": "an undergraduate degree",
+      "collocationAz": "bakalavr dərəcəsi"
+    },
+    {
+      "lexemeId": "vlex_edu_syllabus",
+      "wordEn": "syllabus",
+      "az": "tədris proqramı",
+      "ipa": "/ˈsɪləbəs/",
+      "phoneticHintAz": "«SİL-ı-bıs» — fənnin mövzu və qiymətləndirmə planı",
+      "collocationEn": "course syllabus",
+      "collocationAz": "fənn planı"
+    },
+    {
+      "lexemeId": "vlex_edu_lecture",
+      "wordEn": "lecture",
+      "az": "mühazirə",
+      "ipa": "/ˈlektʃə/",
+      "phoneticHintAz": "«LEK-çır» — auditoriyada akademik dərs",
+      "collocationEn": "attend a lecture",
+      "collocationAz": "dərsdə iştirak etmək"
+    },
+    {
+      "lexemeId": "vlex_edu_assignment",
+      "wordEn": "assignment",
+      "az": "tapşırıq",
+      "ipa": "/əˈsaɪnmənt/",
+      "phoneticHintAz": "«ı-SAYN-mınt» — «g» yazılır, lakin oxunmur",
+      "collocationEn": "hand in an assignment",
+      "collocationAz": "işi təhvil vermək"
+    },
+    {
+      "lexemeId": "vlex_edu_midterm",
+      "wordEn": "midterm",
+      "az": "aralıq imtahanı",
+      "ipa": "/ˈmɪdtɜːm/",
+      "phoneticHintAz": "«MİD-törm» — semestrin ortasındakı yoxlama",
+      "collocationEn": "study for a midterm",
+      "collocationAz": "imtahanına hazırlaşmaq"
+    },
+    {
+      "lexemeId": "vlex_edu_flashcard",
+      "wordEn": "flashcard",
+      "az": "yaddaş kartı",
+      "ipa": "/ˈflæʃkɑːd/",
+      "phoneticHintAz": "«FLƏŞ-kaad» — önü sual, arxası cavab olan kart",
+      "collocationEn": "review a flashcard",
+      "collocationAz": "kartı təkrarlamaq"
+    },
+    {
+      "lexemeId": "vlex_edu_revise",
+      "wordEn": "revise",
+      "az": "təkrarlamaq",
+      "ipa": "/rɪˈvaɪz/",
+      "phoneticHintAz": "«ri-VAYZ» — imtahandan əvvəl mövzuları gözdən keçirmək",
+      "collocationEn": "revise for exams",
+      "collocationAz": "imtahanlara hazırlaşmaq"
+    },
+    {
+      "lexemeId": "vlex_edu_fluency",
+      "wordEn": "fluency",
+      "az": "səlis danışıq",
+      "ipa": "/ˈfluːənsi/",
+      "phoneticHintAz": "«FLUU-ın-si» — tərəddüdsüz və təbii danışma qabiliyyəti",
+      "collocationEn": "speaking fluency",
+      "collocationAz": "danışıq axıcılığı"
+    },
+    {
+      "lexemeId": "vlex_edu_paraphrase",
+      "wordEn": "paraphrase",
+      "az": "öz sözləri ilə ifadə etmək",
+      "ipa": "/ˈpærəfreɪz/",
+      "phoneticHintAz": "«PƏR-ı-freyz» — IELTS yazısı üçün əsas bacarıq",
+      "collocationEn": "paraphrase a question",
+      "collocationAz": "sualı başqa sözlə yazmaq"
+    },
+    {
+      "lexemeId": "vlex_edu_cite",
+      "wordEn": "cite",
+      "az": "istinad etmək",
+      "ipa": "/saɪt/",
+      "phoneticHintAz": "«SAYT» — «site» sözü ilə eyni oxunur",
+      "collocationEn": "cite a source",
+      "collocationAz": "mənbə göstərmək"
+    },
+    {
+      "lexemeId": "vlex_edu_plagiarism",
+      "wordEn": "plagiarism",
+      "az": "plagiat",
+      "ipa": "/ˈpleɪdʒərɪzəm/",
+      "phoneticHintAz": "«PLEY-cı-ri-zım» — başqasının mətnini icazəsiz köçürmə",
+      "collocationEn": "avoid plagiarism",
+      "collocationAz": "köçürmədən qaçmaq"
+    },
+    {
+      "lexemeId": "vlex_edu_scholarship",
+      "wordEn": "scholarship",
+      "az": "təqaüd (təhsil)",
+      "ipa": "/ˈskɒləʃɪp/",
+      "phoneticHintAz": "«SKOL-ır-şip» — təhsil xərclərini qarşılayan dəstək",
+      "collocationEn": "win a scholarship",
+      "collocationAz": "qrant qazanmaq"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r5-q1",
+      "type": "true_false_ng",
+      "statementEn": "Passive rereading is more effective for memory than active recall with flashcards.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "2-ci abzasda passiv təkrar oxumanın fəal yaddaşdan (active recall) qat-qat az təsirli olduğu qeyd edilir."
+    },
+    {
+      "id": "r5-q2",
+      "type": "true_false_ng",
+      "statementEn": "Most universities charge extra tuition fees for joining a peer review group.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "Not Given",
+      "explanationAz": "Mətndə həmkar rəyi qruplarına görə əlavə ödəniş alınıb-alınmadığı barədə heç nə deyilmir."
+    },
+    {
+      "id": "r5-q3",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "revise difficult chapters in short spaced sessions",
+      "promptAz": "Bu ifadənin ən uyğun parafrazını seçin:",
+      "options": [
+        "Review challenging topics repeatedly across separated study intervals.",
+        "Skip the hardest chapters until after the final exam.",
+        "Memorize an entire textbook in one continuous overnight session.",
+        "Ask a private tutor to rewrite every assignment."
+      ],
+      "correctAnswer": "Review challenging topics repeatedly across separated study intervals.",
+      "explanationAz": "«revise» = təkrarlamaq («review»), «difficult chapters» = çətin mövzular, «short spaced sessions» = fasiləli qısa sessiyalar."
+    },
+    {
+      "id": "r5-q4",
+      "type": "multiple_choice",
+      "questionEn": "How can students avoid plagiarism when writing university essays?",
+      "promptAz": "Tələbələr universitet inşalarında plagiatdan necə yayına bilərlər?",
+      "options": [
+        "By putting borrowed ideas in their own words and citing the original source.",
+        "By copying sentences directly from textbooks without quotation marks.",
+        "By avoiding all academic articles and using only lecture notes.",
+        "By asking for a two-week extension on every essay."
+      ],
+      "correctAnswer": "By putting borrowed ideas in their own words and citing the original source.",
+      "explanationAz": "3-cü abzas: «you must paraphrase accurately and cite the original author to avoid plagiarism.»"
+    },
+    {
+      "id": "r5-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
+      "sentenceBefore": "Speaking aloud and summarizing passages helps build natural English",
+      "sentenceAfter": ".",
+      "hintAz": "İpucu: səlis danışıq (f...)",
+      "correctAnswer": "fluency",
+      "explanationAz": "2-ci abzas: «...also builds real English fluency and sharpens pronunciation.»"
+    }
+  ]
+}

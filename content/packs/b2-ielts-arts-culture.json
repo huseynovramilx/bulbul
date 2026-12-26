@@ -1,0 +1,968 @@
+{
+  "id": "b2-ielts-arts-culture",
+  "cefrLevel": "B2",
+  "titleAz": "İncəsənət, Ədəbiyyat və Mədəni İrs",
+  "titleEn": "Arts, Literature & Cultural Heritage",
+  "descriptionAz": "Bədii yaradıcılıq, ədəbi tənqid, memarlıq və mədəni irsin qorunması üzrə 50 yüksək səviyyəli B2 sözü.",
+  "theme": "plum",
+  "icon": "landmark",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Arts & Heritage",
+  "words": [
+    {
+      "id": "vlex_art_aesthetic",
+      "en": "aesthetic",
+      "az": "estetik (zövqə xitab edən)",
+      "ipa": "/iːsˈθetɪk/",
+      "phoneticHintAz": "«is-SET-ik» — bədii gözəllik və dizayn dəyəri ilə bağlı sifət",
+      "partOfSpeech": "adjective",
+      "icon": "sparkles",
+      "collocationEn": "aesthetic appeal",
+      "collocationAz": "estetik cazibə",
+      "exampleEn": "Public plazas should combine practical shelter with lasting aesthetic appeal.",
+      "exampleAz": "İctimai meydanlar praktik sığınacağı davamlı estetik cazibə ilə birləşdirməlidir.",
+      "clozeBlankEn": "aesthetic",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_curation",
+      "en": "curation",
+      "az": "kuratorluq (sərgi tərtibatı)",
+      "ipa": "/kjʊəˈreɪʃən/",
+      "phoneticHintAz": "«kyu-REY-şın» — muzey və ya arxiv kolleksiyasını seçib təqdim etmə işi",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "thoughtful curation",
+      "collocationAz": "düşünülmüş sərgi tərtibatı",
+      "exampleEn": "Careful curation helps visitors connect historical objects with modern life.",
+      "exampleAz": "Diqqətli sərgi tərtibatı ziyarətçilərə tarixi əşyaları müasir həyatla əlaqələndirməyə kömək edir.",
+      "clozeBlankEn": "curation",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_patronage",
+      "en": "patronage",
+      "az": "himayədarlıq (sənət dəstəyi)",
+      "ipa": "/ˈpætrənɪdʒ/",
+      "phoneticHintAz": "«PƏT-rı-nic» — sənətkarlara göstərilən maliyyə və mənəvi dəstək",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "royal patronage",
+      "collocationAz": "saray himayədarlığı",
+      "exampleEn": "Historically, wealthy patronage enabled painters to spend years on major works.",
+      "exampleAz": "Tarixən zəngin himayədarlıq rəssamlara böyük əsərlərə illər ayırmağa imkan verirdi.",
+      "clozeBlankEn": "patronage",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_avant_garde",
+      "en": "avant-garde",
+      "az": "avanqard (yenilikçi sənət)",
+      "ipa": "/ˌævɒ̃ˈɡɑːd/",
+      "phoneticHintAz": "«ə-von-QARD» — ənənəvi qaydaları qıran cəsarətli yaradıcılıq üslubu",
+      "partOfSpeech": "adjective",
+      "icon": "star",
+      "collocationEn": "avant-garde cinema",
+      "collocationAz": "avanqard kino",
+      "exampleEn": "The festival showcases avant-garde filmmakers who experiment with visual storytelling.",
+      "exampleAz": "Festival vizual hekayəçiliklə təcrübə aparan avanqard rejissorları təqdim edir.",
+      "clozeBlankEn": "avant-garde",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_renaissance",
+      "en": "renaissance",
+      "az": "intibah (mədəni dirçəliş)",
+      "ipa": "/rɪˈneɪsəns/",
+      "phoneticHintAz": "«ri-NEY-sıns» — sənət və elmdə güclü canlanma dövrü",
+      "partOfSpeech": "noun",
+      "icon": "sunrise",
+      "collocationEn": "cultural renaissance",
+      "collocationAz": "mədəni intibah",
+      "exampleEn": "Local craft workshops are experiencing a remarkable renaissance among young designers.",
+      "exampleAz": "Yerli sənətkarlıq emalatxanaları gənc dizaynerlər arasında nəzərəçarpan intibah yaşayır.",
+      "clozeBlankEn": "renaissance",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_calligraphy",
+      "en": "calligraphy",
+      "az": "xəttatlıq",
+      "ipa": "/kəˈlɪɡrəfi/",
+      "phoneticHintAz": "«kə-LİQ-rə-fi» — incə qələm və mürəkkəblə bədii yazı sənəti",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "classical calligraphy",
+      "collocationAz": "klassik xəttatlıq",
+      "exampleEn": "Medieval Islamic calligraphy adorned both stone portals and delicate paper folios.",
+      "exampleAz": "Orta əsr İslam xəttatlığı həm daş tağları, həm də zərif kağız vərəqləri bəzəyirdi.",
+      "clozeBlankEn": "calligraphy",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_fresco",
+      "en": "fresco",
+      "az": "freska (suvaq üstü rəsm)",
+      "ipa": "/ˈfreskəʊ/",
+      "phoneticHintAz": "«FRES-kou» — yaş divar suvağı üzərində çəkilən qədim boya əsəri",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "ancient fresco",
+      "collocationAz": "qədim freska",
+      "exampleEn": "Specialists spent months cleaning soot from the sixteenth-century fresco.",
+      "exampleAz": "Mütəxəssislər on altıncı əsr freskasından hisi təmizləmək üçün aylar sərf etdilər.",
+      "clozeBlankEn": "fresco",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_mural",
+      "en": "mural",
+      "az": "divar pannosu (mural)",
+      "ipa": "/ˈmjʊərəl/",
+      "phoneticHintAz": "«MYU-rıl» — bina fasadında çəkilən iri həcmli rəsm əsəri",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "street mural",
+      "collocationAz": "küçə muralı",
+      "exampleEn": "A colorful mural transformed the bare concrete wall into a neighborhood landmark.",
+      "exampleAz": "Rəngarəng mural boş beton divarı məhəllənin tanınan simvoluna çevirdi.",
+      "clozeBlankEn": "mural",
+      "register": "neutral",
+      "ieltsTopics": [
+        "arts",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_art_anthology",
+      "en": "anthology",
+      "az": "antologiya (seçmə toplu)",
+      "ipa": "/ænˈθɒlədʒi/",
+      "phoneticHintAz": "«ən-SO-lı-ci» — müxtəlif müəlliflərin şeir və ya hekayə məcmuəsi",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "poetry anthology",
+      "collocationAz": "şeir antologiyası",
+      "exampleEn": "The new anthology gathers translated short stories from twelve regional writers.",
+      "exampleAz": "Yeni antologiya on iki regional yazıçının tərcümə olunmuş hekayələrini toplayır.",
+      "clozeBlankEn": "anthology",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_art_protagonist",
+      "en": "protagonist",
+      "az": "baş qəhrəman",
+      "ipa": "/prəˈtæɡənɪst/",
+      "phoneticHintAz": "«prı-TƏQ-ı-nist» — roman və ya pyesin mərkəzi obrazı",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "complex protagonist",
+      "collocationAz": "mürəkkəb baş qəhrəman",
+      "exampleEn": "Readers sympathize with the protagonist despite her flawed choices.",
+      "exampleAz": "Oxucular qüsurlu seçimlərinə baxmayaraq baş qəhrəmana rəğbət bəsləyirlər.",
+      "clozeBlankEn": "protagonist",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_allegory",
+      "en": "allegory",
+      "az": "alleqoriya (rəmzi hekayə)",
+      "ipa": "/ˈælɪɡəri/",
+      "phoneticHintAz": "«ƏL-i-qı-ri» — alt qatda fəlsəfi və ya ictimai məna daşıyan bədii əsər",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "political allegory",
+      "collocationAz": "siyasi alleqoriya",
+      "exampleEn": "Critics interpreted the fairy tale as a sharp allegory about unchecked ambition.",
+      "exampleAz": "Tənqidçilər nağılı nəzarətsiz ambisiya haqqında kəskin alleqoriya kimi şərh etdilər.",
+      "clozeBlankEn": "allegory",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_satire",
+      "en": "satire",
+      "az": "satira (tənqidi yumor)",
+      "ipa": "/ˈsætaɪə/",
+      "phoneticHintAz": "«SƏT-ay-ı» — cəmiyyətin qüsurlarını kinayə ilə ifşa edən ədəbi üsul",
+      "partOfSpeech": "noun",
+      "icon": "smile",
+      "collocationEn": "biting satire",
+      "collocationAz": "kəskin satira",
+      "exampleEn": "Nineteenth-century journals relied on satire to question outdated social customs.",
+      "exampleAz": "On doqquzuncu əsr jurnalları köhnəlmiş ictimai adətləri sual altına almaq üçün satiraya güvənirdi.",
+      "clozeBlankEn": "satire",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_art_memoir",
+      "en": "memoir",
+      "az": "xatirə əsəri (memuar)",
+      "ipa": "/ˈmemwɑː/",
+      "phoneticHintAz": "«MEM-wa» — müəllifin öz həyat təcrübələrindən bəhs edən kitab",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "bestselling memoir",
+      "collocationAz": "çox satılan memuar",
+      "exampleEn": "Her memoir vividly recalls growing up in a bustling seaside district.",
+      "exampleAz": "Onun xatirə əsəri qaynayan dənizkənarı məhəllədə böyüməsini canlı şəkildə yada salır.",
+      "clozeBlankEn": "memoir",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_chronicle",
+      "en": "chronicle",
+      "az": "salnamə (tarixi qeyd)",
+      "ipa": "/ˈkrɒnɪkəl/",
+      "phoneticHintAz": "«KRO-ni-kıl» — hadisələrin xronoloji ardıcıllıqla yazılmış dastanı",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "historical chronicle",
+      "collocationAz": "tarixi salnamə",
+      "exampleEn": "The medieval chronicle records trade caravans crossing mountain passes.",
+      "exampleAz": "Orta əsr salnaməsi dağ aşırımlarından keçən ticarət karvanlarını qeydə alır.",
+      "clozeBlankEn": "chronicle",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_manuscript",
+      "en": "manuscript",
+      "az": "əlyazma",
+      "ipa": "/ˈmænjʊskrɪpt/",
+      "phoneticHintAz": "«MƏN-yu-skript» — çapdan əvvəl əllə yazılmış qədim mətn nümunəsi",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "illuminated manuscript",
+      "collocationAz": "miniatürlü əlyazma",
+      "exampleEn": "Archivists digitized the fragile manuscript so scholars worldwide could study it.",
+      "exampleAz": "Arxivçilər kövrək əlyazmanı rəqəmsallaşdırdılar ki, dünya alimləri onu araşdıra bilsin.",
+      "clozeBlankEn": "manuscript",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_motif",
+      "en": "motif",
+      "az": "motiv (təkrarlanan naxış)",
+      "ipa": "/məʊˈtiːf/",
+      "phoneticHintAz": "«mou-TİF» — xalça, musiqi və ya romanda davamlı qayıdan element",
+      "partOfSpeech": "noun",
+      "icon": "repeat",
+      "collocationEn": "recurring motif",
+      "collocationAz": "təkrarlanan motiv",
+      "exampleEn": "The pomegranate motif appears frequently in traditional carpets and ceramic tiles.",
+      "exampleAz": "Nar motivi ənənəvi xalçalarda və keramika kaşılarda tez-tez rast gəlinir.",
+      "clozeBlankEn": "motif",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_symbolism",
+      "en": "symbolism",
+      "az": "simvolizm (rəmzləşdirmə)",
+      "ipa": "/ˈsɪmbəlɪzəm/",
+      "phoneticHintAz": "«SİM-bı-li-zım» — dərin ideyaları işarə və obrazlarla ifadə etmə",
+      "partOfSpeech": "noun",
+      "icon": "sparkles",
+      "collocationEn": "rich symbolism",
+      "collocationAz": "zəngin simvolizm",
+      "exampleEn": "Without understanding local symbolism, viewers may miss the painting's deeper message.",
+      "exampleAz": "Yerli simvolizmi anlamadan tamaşaçılar rəsm əsərinin dərin mesajını qaçıra bilərlər.",
+      "clozeBlankEn": "symbolism",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_orchestra",
+      "en": "orchestra",
+      "az": "orkestr",
+      "ipa": "/ˈɔːkɪstrə/",
+      "phoneticHintAz": "«O-ki-strə» — simli, nəfəsli və zərb alətlərindən ibarət iri musiqi kollektivi",
+      "partOfSpeech": "noun",
+      "icon": "headphones",
+      "collocationEn": "philharmonic orchestra",
+      "collocationAz": "filarmoniya orkestri",
+      "exampleEn": "The youth orchestra rehearsed every evening ahead of the autumn concert.",
+      "exampleAz": "Gənclər orkestri payız konserti ərəfəsində hər axşam məşq edirdi.",
+      "clozeBlankEn": "orchestra",
+      "register": "neutral",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_symphony",
+      "en": "symphony",
+      "az": "simfoniya",
+      "ipa": "/ˈsɪmfəni/",
+      "phoneticHintAz": "«SİM-fı-ni» — orkestr üçün yazılmış böyük çoxhissəli musiqi əsəri",
+      "partOfSpeech": "noun",
+      "icon": "headphones",
+      "collocationEn": "compose a symphony",
+      "collocationAz": "simfoniya bəstələmək",
+      "exampleEn": "The composer blended folk melodies into a bold modern symphony.",
+      "exampleAz": "Bəstəkar xalq melodiyalarını cəsarətli müasir simfoniya ilə birləşdirdi.",
+      "clozeBlankEn": "symphony",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_choreography",
+      "en": "choreography",
+      "az": "xoreoqrafiya (rəqs quruluşu)",
+      "ipa": "/ˌkɒriˈɒɡrəfi/",
+      "phoneticHintAz": "«ko-ri-OQ-rə-fi» — səhnə hərəkətlərinin və rəqs ardıcıllığının tərtibi",
+      "partOfSpeech": "noun",
+      "icon": "footprints",
+      "collocationEn": "intricate choreography",
+      "collocationAz": "incə xoreoqrafiya",
+      "exampleEn": "The ballet won praise for its fluid choreography and dramatic lighting.",
+      "exampleAz": "Balet axıcı xoreoqrafiyası və dramatik işıqlandırması ilə tərif qazandı.",
+      "clozeBlankEn": "choreography",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_repertoire",
+      "en": "repertoire",
+      "az": "repertuar",
+      "ipa": "/ˈrepətwɑː/",
+      "phoneticHintAz": "«REP-ı-twa» — teatrın və ya ifaçının hazırladığı əsərlər toplusu",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "expand the repertoire",
+      "collocationAz": "repertuarı genişləndirmək",
+      "exampleEn": "The opera company expanded its repertoire to attract younger audiences.",
+      "exampleAz": "Opera teatrı daha gənc tamaşaçıları cəlb etmək üçün repertuarını genişləndirdi.",
+      "clozeBlankEn": "repertoire",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_ovation",
+      "en": "ovation",
+      "az": "sürəkli alqış (ovasiya)",
+      "ipa": "/əʊˈveɪʃən/",
+      "phoneticHintAz": "«ou-VEY-şın» — ifadan sonra zalın ayağa qalxaraq göstərdiyi coşğun təqdir",
+      "partOfSpeech": "noun",
+      "icon": "thumbs_up",
+      "collocationEn": "standing ovation",
+      "collocationAz": "ayaq üstə alqış",
+      "exampleEn": "The violinist received a five-minute standing ovation after the final encore.",
+      "exampleAz": "Skripkaçı son bisdən sonra beş dəqiqəlik ayaq üstə sürəkli alqış aldı.",
+      "clozeBlankEn": "ovation",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_playwright",
+      "en": "playwright",
+      "az": "dramaturq",
+      "ipa": "/ˈpleɪraɪt/",
+      "phoneticHintAz": "«PLEY-rayt» — teatr tamaşaları üçün pyeslər qələmə alan müəllif",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "acclaimed playwright",
+      "collocationAz": "tanınmış dramaturq",
+      "exampleEn": "The playwright explored generational tension through sharp, witty dialogue.",
+      "exampleAz": "Dramaturq nəsillər arasındakı gərginliyi kəskin və hazırcavab dialoqla araşdırdı.",
+      "clozeBlankEn": "playwright",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_soliloquy",
+      "en": "soliloquy",
+      "az": "səhnə təkdanışığı",
+      "ipa": "/səˈlɪləkwi/",
+      "phoneticHintAz": "«sı-LİL-ı-kwi» — aktyorun səhnədə tək qalaraq daxili fikirlərini səsləndirməsi",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "famous soliloquy",
+      "collocationAz": "məşhur səhnə təkdanışığı",
+      "exampleEn": "In a quiet soliloquy, the ruler confesses his fear of losing public trust.",
+      "exampleAz": "Sakit səhnə təkdanışığında hökmdar ictimai etimadı itirmək qorxusunu etiraf edir.",
+      "clozeBlankEn": "soliloquy",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_tragedy",
+      "en": "tragedy",
+      "az": "faciə (dram janrı)",
+      "ipa": "/ˈtrædʒədi/",
+      "phoneticHintAz": "«TRƏC-ı-di» — qəhrəmanın ağır sınaq və itki ilə üzləşdiyi klassik pyes növü",
+      "partOfSpeech": "noun",
+      "icon": "frown",
+      "collocationEn": "classical tragedy",
+      "collocationAz": "klassik faciə",
+      "exampleEn": "Ancient Greek tragedy taught citizens how pride can bring downfall.",
+      "exampleAz": "Qədim yunan faciəsi vətəndaşlara təkəbbürün necə süqut gətirə biləcəyini öyrədirdi.",
+      "clozeBlankEn": "tragedy",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_monologue",
+      "en": "monologue",
+      "az": "monoloq (tək çıxış)",
+      "ipa": "/ˈmɒnəlɒɡ/",
+      "phoneticHintAz": "«MO-nı-loq» — bir nəfərin fasiləsiz uzun nitqi",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "dramatic monologue",
+      "collocationAz": "dramatik monoloq",
+      "exampleEn": "She delivered an unforgettable opening monologue that silenced the entire hall.",
+      "exampleAz": "O, bütün zalı susduran unudulmaz açılış monoloqu söylədi.",
+      "clozeBlankEn": "monologue",
+      "register": "neutral",
+      "ieltsTopics": [
+        "arts",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_art_engrave",
+      "en": "engrave",
+      "az": "həkk etmək (oymaq)",
+      "ipa": "/ɪnˈɡreɪv/",
+      "phoneticHintAz": "«in-QREYV» — metal, mis və ya daş üzərində incə naxış açmaq",
+      "partOfSpeech": "verb",
+      "icon": "wrench",
+      "collocationEn": "engrave intricate patterns",
+      "collocationAz": "incə naxışlar həkk etmək",
+      "exampleEn": "Lahij coppersmiths still engrave traditional geometric borders onto trays by hand.",
+      "exampleAz": "Lahıc misgərləri hələ də sini üzərinə ənənəvi həndəsi haşiyələri əllə həkk edirlər.",
+      "clozeBlankEn": "engrave",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_conserve",
+      "en": "conserve",
+      "az": "mühafizə etmək (qorumaq)",
+      "ipa": "/kənˈsɜːv/",
+      "phoneticHintAz": "«kın-SÖRV» — tarixi abidəni və ya təbii sərvəti dağılmadan saxlamaq",
+      "partOfSpeech": "verb",
+      "icon": "shield",
+      "collocationEn": "conserve cultural heritage",
+      "collocationAz": "mədəni irsi mühafizə etmək",
+      "exampleEn": "Municipal budgets should allocate funds to conserve historic stone mansions.",
+      "exampleAz": "Şəhər büdcələri tarixi daş malikanələri mühafizə etmək üçün vəsait ayırmalıdır.",
+      "clozeBlankEn": "conserve",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_art_evoke",
+      "en": "evoke",
+      "az": "oyatmaq (hiss yaratmaq)",
+      "ipa": "/ɪˈvəʊk/",
+      "phoneticHintAz": "«i-VOUK» — güclü xatirə, obraz və ya əhval-ruhiyyə doğurmaq",
+      "partOfSpeech": "verb",
+      "icon": "sparkles",
+      "collocationEn": "evoke nostalgia",
+      "collocationAz": "nostalgiya oyatmaq",
+      "exampleEn": "The sound of the tar can instantly evoke memories of family celebrations.",
+      "exampleAz": "Tarın səsi dərhal ailə bayramlarının xatirələrini oyada bilər.",
+      "clozeBlankEn": "evoke",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_portray",
+      "en": "portray",
+      "az": "canlandırmaq (təsvir etmək)",
+      "ipa": "/pɔːˈtreɪ/",
+      "phoneticHintAz": "«po-TREY» — filmdə, ədəbiyyatda və ya rəsmdə bir obrazı göstərmək",
+      "partOfSpeech": "verb",
+      "icon": "camera",
+      "collocationEn": "portray accurately",
+      "collocationAz": "dəqiq canlandırmaq",
+      "exampleEn": "Documentaries aim to portray everyday rural life without exaggeration.",
+      "exampleAz": "Sənədli filmlər gündəlik kənd həyatını şişirtmədən canlandırmağı hədəfləyir.",
+      "clozeBlankEn": "portray",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_art_immortalize",
+      "en": "immortalize",
+      "az": "əbədiləşdirmək",
+      "ipa": "/ɪˈmɔːtəlaɪz/",
+      "phoneticHintAz": "«i-MO-tı-layz» — şəxsi və ya hadisəni sənətdə unudulmaz etmək",
+      "partOfSpeech": "verb",
+      "icon": "star",
+      "collocationEn": "immortalize in verse",
+      "collocationAz": "şeirdə əbədiləşdirmək",
+      "exampleEn": "Classic poets managed to immortalize local legends for future generations.",
+      "exampleAz": "Klassik şairlər yerli əfsanələri gələcək nəsillər üçün əbədiləşdirməyi bacardılar.",
+      "clozeBlankEn": "immortalize",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ],
+      "acceptedEn": [
+        "immortalise"
+      ]
+    },
+    {
+      "id": "vlex_art_craftsmanship",
+      "en": "craftsmanship",
+      "az": "sənətkarlıq (ustalıq)",
+      "ipa": "/ˈkrɑːftsmənʃɪp/",
+      "phoneticHintAz": "«KRAFTS-mın-şip» — əl işində yüksək peşəkarlıq və diqqət səviyyəsi",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "fine craftsmanship",
+      "collocationAz": "incə sənətkarlıq",
+      "exampleEn": "Visitors admire the fine craftsmanship visible in every hand-woven silk scarf.",
+      "exampleAz": "Ziyarətçilər əllə toxunmuş hər ipək yaylıqda görünən incə sənətkarlığa heyran qalırlar.",
+      "clozeBlankEn": "craftsmanship",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_artisan",
+      "en": "artisan",
+      "az": "sənətkar (əl ustası)",
+      "ipa": "/ˌɑːtɪˈzæn/",
+      "phoneticHintAz": "«a-ti-ZƏN» — ənənəvi üsullarla keyfiyyətli məhsul hazırlayan peşəkar",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "skilled artisan",
+      "collocationAz": "mahir sənətkar",
+      "exampleEn": "Online marketplaces now help a rural artisan sell pottery directly to buyers.",
+      "exampleAz": "Onlayn bazarlar indi kənd sənətkarına saxsı məmulatlarını birbaşa alıcılara satmağa kömək edir.",
+      "clozeBlankEn": "artisan",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_art_artifact",
+      "en": "artifact",
+      "az": "qədim tapıntı (artefakt)",
+      "ipa": "/ˈɑːtɪfækt/",
+      "phoneticHintAz": "«A-ti-fəkt» — arxeoloji qazıntıda aşkar edilən tarixi insan əşyası",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "priceless artifact",
+      "collocationAz": "qiymətsiz artefakt",
+      "exampleEn": "Every bronze artifact found at the site was cataloged before exhibition.",
+      "exampleAz": "Ərazidə tapılan hər tunc artefakt sərgidən əvvəl kataloqa salındı.",
+      "clozeBlankEn": "artifact",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ],
+      "acceptedEn": [
+        "artefact"
+      ]
+    },
+    {
+      "id": "vlex_art_curator",
+      "en": "curator",
+      "az": "kurator (muzey təşkilatçısı)",
+      "ipa": "/kjʊəˈreɪtə/",
+      "phoneticHintAz": "«kyu-REY-tı» — sərgi və kolleksiyaya cavabdeh mütəxəssis",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "museum curator",
+      "collocationAz": "muzey kuratoru",
+      "exampleEn": "The museum curator arranged the paintings chronologically to clarify artistic shifts.",
+      "exampleAz": "Muzey kuratoru bədii dəyişiklikləri aydın göstərmək üçün rəsmləri xronoloji düzdü.",
+      "clozeBlankEn": "curator",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_art_exhibit",
+      "en": "exhibit",
+      "az": "eksponat (sərgi nümunəsi)",
+      "ipa": "/ɪɡˈzɪbɪt/",
+      "phoneticHintAz": "«iq-ZİB-it» — muzeydə ictimaiyyətə nümayiş etdirilən obyekt",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "interactive exhibit",
+      "collocationAz": "interaktiv eksponat",
+      "exampleEn": "Children stayed longest beside the interactive exhibit about ancient astronomy.",
+      "exampleAz": "Uşaqlar ən çox qədim astronomiya haqqında interaktiv eksponatın yanında qaldılar.",
+      "clozeBlankEn": "exhibit",
+      "register": "neutral",
+      "ieltsTopics": [
+        "arts",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_art_acoustics",
+      "en": "acoustics",
+      "az": "akustika (səs keyfiyyəti)",
+      "ipa": "/əˈkuːstɪks/",
+      "phoneticHintAz": "«ı-KU-stiks» — konsert zalında səsin yayılma və aydınlıq xüsusiyyəti",
+      "partOfSpeech": "noun",
+      "icon": "headphones",
+      "collocationEn": "superb acoustics",
+      "collocationAz": "əla akustika",
+      "exampleEn": "Timber paneling gives the historic concert hall remarkably clear acoustics.",
+      "exampleAz": "Ağac panellər tarixi konsert zalına olduqca aydın akustika verir.",
+      "clozeBlankEn": "acoustics",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_art_timeless",
+      "en": "timeless",
+      "az": "zamansız (həmişə aktual)",
+      "ipa": "/ˈtaɪmləs/",
+      "phoneticHintAz": "«TAYM-lıs» — illər keçsə də dəbdən düşməyən və dəyərini itirməyən",
+      "partOfSpeech": "adjective",
+      "icon": "clock",
+      "collocationEn": "timeless classic",
+      "collocationAz": "zamansız klassika",
+      "exampleEn": "Simple stone arches give the courtyard a calm, timeless beauty.",
+      "exampleAz": "Sadə daş tağlar həyətə sakit və zamansız gözəllik bəxş edir.",
+      "clozeBlankEn": "timeless",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_expressive",
+      "en": "expressive",
+      "az": "ifadəli (təsirli)",
+      "ipa": "/ɪkˈspresɪv/",
+      "phoneticHintAz": "«ik-SPRES-iv» — duyğunu və mənanı aydın, canlı şəkildə ötürən",
+      "partOfSpeech": "adjective",
+      "icon": "sparkles",
+      "collocationEn": "expressive brushwork",
+      "collocationAz": "ifadəli fırça toxunuşu",
+      "exampleEn": "Her expressive brushwork captures the sudden energy of a Caspian wind.",
+      "exampleAz": "Onun ifadəli fırça toxunuşu Xəzər küləyinin ani enerjisini əks etdirir.",
+      "clozeBlankEn": "expressive",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_art_evocative",
+      "en": "evocative",
+      "az": "duyğulandırıcı (xatirə oyadan)",
+      "ipa": "/ɪˈvɒkətɪv/",
+      "phoneticHintAz": "«i-VOK-ı-tiv» — dinləyicidə dərhal canlı obrazlar canlandıran",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "evocative description",
+      "collocationAz": "duyğulandırıcı təsvir",
+      "exampleEn": "The novel opens with an evocative passage describing autumn mist in the valleys.",
+      "exampleAz": "Roman vadilərdəki payız dumanını göstərən duyğulandırıcı abzasla açılır.",
+      "clozeBlankEn": "evocative",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_art_ornate",
+      "en": "ornate",
+      "az": "bəzəkli (zəngin naxışlı)",
+      "ipa": "/ɔːˈneɪt/",
+      "phoneticHintAz": "«o-NEYT» — incə detallarla və naxışlarla zəngin işlənmiş",
+      "partOfSpeech": "adjective",
+      "icon": "star",
+      "collocationEn": "ornate facade",
+      "collocationAz": "bəzəkli fasad",
+      "exampleEn": "Tourists photographed the ornate wooden balconies along the narrow old street.",
+      "exampleAz": "Turistlər dar qədim küçə boyu uzanan bəzəkli taxta eyvanların şəklini çəkdilər.",
+      "clozeBlankEn": "ornate",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_art_minimalist",
+      "en": "minimalist",
+      "az": "minimalist (sadə üslublu)",
+      "ipa": "/ˈmɪnɪməlɪst/",
+      "phoneticHintAz": "«MİN-i-mı-list» — artıq detalsız, təmiz və funksional estetika",
+      "partOfSpeech": "adjective",
+      "icon": "minimize",
+      "collocationEn": "minimalist architecture",
+      "collocationAz": "minimalist memarlıq",
+      "exampleEn": "The new art center adopts a minimalist design flooded with natural daylight.",
+      "exampleAz": "Yeni incəsənət mərkəzi təbii gün işığı ilə dolu minimalist dizayn tətbiq edir.",
+      "clozeBlankEn": "minimalist",
+      "register": "neutral",
+      "ieltsTopics": [
+        "arts",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_art_figurative",
+      "en": "figurative",
+      "az": "məcazi (təsviri)",
+      "ipa": "/ˈfɪɡərətɪv/",
+      "phoneticHintAz": "«FİQ-ı-rı-tiv» — birbaşa deyil, bədii obrazla ifadə olunan dil və ya rəsm",
+      "partOfSpeech": "adjective",
+      "icon": "book",
+      "collocationEn": "figurative language",
+      "collocationAz": "məcazi dil",
+      "exampleEn": "Using figurative language naturally can raise your score in academic essays.",
+      "exampleAz": "Məcazi dildən təbii istifadə akademik esselərdə balınızı yüksəldə bilər.",
+      "clozeBlankEn": "figurative",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_art_vernacular",
+      "en": "vernacular",
+      "az": "yerli üslub (xalq dili)",
+      "ipa": "/vəˈnækjʊlə/",
+      "phoneticHintAz": "«vı-NƏK-yu-lı» — müəyyən bölgəyə məxsus ənənəvi memarlıq və ya danışıq dili",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "local vernacular",
+      "collocationAz": "yerli danışıq dili",
+      "exampleEn": "Writing novels in the local vernacular made literature accessible to ordinary citizens.",
+      "exampleAz": "Romanları yerli xalq dilində yazmaq ədəbiyyatı sadə vətəndaşlar üçün əlçatan etdi.",
+      "clozeBlankEn": "vernacular",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_poignant",
+      "en": "poignant",
+      "az": "ürəyətoxunan (təsirli)",
+      "ipa": "/ˈpɔɪnjənt/",
+      "phoneticHintAz": "«POY-nyınt» — həzin və dərin emosional iz buraxan (səssiz «g» ilə)",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "poignant ending",
+      "collocationAz": "ürəyətoxunan sonluq",
+      "exampleEn": "The documentary concludes with a poignant interview of an elderly weaver.",
+      "exampleAz": "Sənədli film yaşlı xalçaçının ürəyətoxunan müsahibəsi ilə yekunlaşır.",
+      "clozeBlankEn": "poignant",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_art_iconic",
+      "en": "iconic",
+      "az": "simvolik (əfsanəvi)",
+      "ipa": "/aɪˈkɒnɪk/",
+      "phoneticHintAz": "«ay-KON-ik» — bir şəhər və ya dövrün hamı tərəfindən tanınan rəmzi",
+      "partOfSpeech": "adjective",
+      "icon": "landmark",
+      "collocationEn": "iconic skyline",
+      "collocationAz": "simvolik şəhər silueti",
+      "exampleEn": "The Maiden Tower remains the most iconic monument in central Baku.",
+      "exampleAz": "Qız Qalası Bakının mərkəzində ən simvolik abidə olaraq qalır.",
+      "clozeBlankEn": "iconic",
+      "register": "neutral",
+      "ieltsTopics": [
+        "arts",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_art_prolific",
+      "en": "prolific",
+      "az": "məhsuldar (çox əsər yaradan)",
+      "ipa": "/prəˈlɪfɪk/",
+      "phoneticHintAz": "«prı-LİF-ik» — qısa müddətdə çoxlu dəyərli əsər ortaya qoyan",
+      "partOfSpeech": "adjective",
+      "icon": "zap",
+      "collocationEn": "prolific novelist",
+      "collocationAz": "məhsuldar romançı",
+      "exampleEn": "She was a prolific illustrator who published forty children's books in twenty years.",
+      "exampleAz": "O, iyirmi ildə qırx uşaq kitabı nəşr etdirən məhsuldar illüstrator idi.",
+      "clozeBlankEn": "prolific",
+      "register": "academic",
+      "ieltsTopics": [
+        "arts",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_art_virtuoso",
+      "en": "virtuoso",
+      "az": "virtuoz (mahir ifaçı)",
+      "ipa": "/ˌvɜːtʃuˈəʊsəʊ/",
+      "phoneticHintAz": "«vör-çu-OU-sou» — musiqi alətində fövqəladə texniki ustalıq göstərən sənətçi",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "piano virtuoso",
+      "collocationAz": "fortepiano virtuozu",
+      "exampleEn": "Audiences traveled from neighboring cities to hear the teenage cello virtuoso.",
+      "exampleAz": "Tamaşaçılar yeniyetmə violonçel virtuozunu dinləmək üçün qonşu şəhərlərdən gəldilər.",
+      "clozeBlankEn": "virtuoso",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_libretto",
+      "en": "libretto",
+      "az": "libretto (opera mətni)",
+      "ipa": "/lɪˈbretəʊ/",
+      "phoneticHintAz": "«li-BRET-ou» — opera və ya musiqili tamaşanın tam sözlü ssenarisi",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "write a libretto",
+      "collocationAz": "libretto yazmaq",
+      "exampleEn": "The composer adapted a classical poem to craft a clear, poetic libretto.",
+      "exampleAz": "Bəstəkar aydın və poetik libretto hazırlamaq üçün klassik poemanı uyğunlaşdırdı.",
+      "clozeBlankEn": "libretto",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_art_epilogue",
+      "en": "epilogue",
+      "az": "epiloq (yekun bölmə)",
+      "ipa": "/ˈepɪlɒɡ/",
+      "phoneticHintAz": "«EP-i-loq» — əsas süjet bitdikdən sonra gələn son tamamlayıcı hissə",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "brief epilogue",
+      "collocationAz": "qısa epiloq",
+      "exampleEn": "A brief epilogue reveals how the characters rebuilt their town ten years later.",
+      "exampleAz": "Qısa epiloq qəhrəmanların on il sonra şəhərlərini necə yenidən qurduğunu açır.",
+      "clozeBlankEn": "epilogue",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "culture"
+      ]
+    }
+  ]
+}

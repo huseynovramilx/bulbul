@@ -1,0 +1,183 @@
+{
+  "id": "b2-renewable-grid-transition",
+  "cefrLevel": "B2",
+  "titleEn": "Renewable Power Grids and the Economics of Transition",
+  "titleAz": "Bərpa Olunan Enerji Şəbəkələri və Keçid İqtisadiyyatı",
+  "summaryAz": "Günəş və külək enerjisi, fiskal təşviqlər, karbon emissiyaları və enerji keçidi haqqında IELTS B2 mətni.",
+  "topic": "environment",
+  "ieltsBandHintAz": "IELTS Reading • Band 6.5 → 8.0",
+  "theme": "caspian",
+  "icon": "leaf",
+  "estimatedMinutes": 5,
+  "paragraphs": [
+    "For over a century, industrial economies depended predominantly on coal, oil, and natural gas. Yet burning fossil fuel releases heat-trapping emissions that intensify climate risks and harm urban air quality. In light of plummeting panel prices, many nations now view a clean energy transition not merely as an environmental obligation, but as a practical economic opportunity.",
+    "Modern solar power farms and coastal wind turbine arrays already generate electricity more cheaply than newly built coal plants in dozens of markets. Nonetheless, shifting an entire national grid will inevitably entail substantial upfront capital investment. Because sunshine and wind output fluctuate with seasonal weather, engineers must build large-scale battery storage and smart transmission lines so factories never lose power on calm cloudy evenings.",
+    "Smart fiscal policy helps bridge that initial gap. When governments allocate a well-designed subsidy or tax incentive toward grid upgrades and building insulation, private investors gain the confidence to fund domestic manufacturing. On balance, while phasing out older fuel plants requires careful retraining for energy workers, clean grids ultimately lower household utility bills, curb air pollution, and create resilient skilled jobs for decades."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_lnk_predominantly",
+      "wordEn": "predominantly",
+      "az": "əsasən (üstünlük təşkil edərək)",
+      "ipa": "/prɪˈdɒmɪnəntli/",
+      "phoneticHintAz": "«pri-DOM-i-nınt-li» — «mostly» sözünün Band 7+ sinonimi",
+      "collocationEn": "predominantly urban",
+      "collocationAz": "əsas hissəsi şəhərli"
+    },
+    {
+      "lexemeId": "vlex_env_fossil_fuel",
+      "wordEn": "fossil fuel",
+      "az": "qazıntı yanacağı",
+      "ipa": "/ˈfɒsl ˈfjuːəl/",
+      "phoneticHintAz": "«FOS-ıl FYUU-ıl» — kömür, neft və təbii qaz",
+      "collocationEn": "burn fossil fuel",
+      "collocationAz": "qazıntı yanacağı yandırmaq"
+    },
+    {
+      "lexemeId": "vlex_env_emissions",
+      "wordEn": "emissions",
+      "az": "tullantı qazlar",
+      "ipa": "/ɪˈmɪʃənz/",
+      "phoneticHintAz": "«i-MİŞ-ınz» — vurğu ikinci hecadadır",
+      "collocationEn": "reduce carbon emissions",
+      "collocationAz": "karbon emissiyalarını azaltmaq"
+    },
+    {
+      "lexemeId": "vlex_lnk_in_light_of",
+      "wordEn": "in light of",
+      "az": "nəzərə alaraq (işığında)",
+      "ipa": "/ɪn laɪt ɒv/",
+      "phoneticHintAz": "«in LAYT ov» — yeni fakta əsaslanaraq qərar göstərir",
+      "collocationEn": "in light of new data",
+      "collocationAz": "yeni faktlara əsasən"
+    },
+    {
+      "lexemeId": "vlex_env_transition",
+      "wordEn": "transition",
+      "az": "keçid",
+      "ipa": "/trænˈzɪʃən/",
+      "phoneticHintAz": "«trən-Zİ-şın» — bir mərhələdən digərinə keçmə",
+      "collocationEn": "a smooth transition",
+      "collocationAz": "rahat keçid"
+    },
+    {
+      "lexemeId": "vlex_env_solar_power",
+      "wordEn": "solar power",
+      "az": "günəş enerjisi",
+      "ipa": "/ˈsəʊlə ˈpaʊə/",
+      "phoneticHintAz": "«SOU-lı PAU-ı» — ilk söz yumşaq «ou» ilə",
+      "collocationEn": "invest in solar power",
+      "collocationAz": "günəş enerjisinə sərmayə qoymaq"
+    },
+    {
+      "lexemeId": "vlex_env_wind_turbine",
+      "wordEn": "wind turbine",
+      "az": "külək turbini",
+      "ipa": "/wɪnd ˈtɜːbaɪn/",
+      "phoneticHintAz": "«WİND TÖR-bayn» — sonu «bayn» kimi oxunur",
+      "collocationEn": "build a wind turbine",
+      "collocationAz": "külək turbini tikmək"
+    },
+    {
+      "lexemeId": "vlex_lnk_nonetheless",
+      "wordEn": "nonetheless",
+      "az": "buna baxmayaraq",
+      "ipa": "/ˌnʌnðəˈles/",
+      "phoneticHintAz": "«nan-zı-LES» — «however» ifadəsinin akademik alternativi",
+      "collocationEn": "nonetheless, it works",
+      "collocationAz": "yenə də işləyir"
+    },
+    {
+      "lexemeId": "vlex_acv_entail",
+      "wordEn": "entail",
+      "az": "zəruri etmək (özündə daşımaq)",
+      "ipa": "/ɪnˈteɪl/",
+      "phoneticHintAz": "«in-TEYL» — bir işin qaçılmaz nəticə və ya tələbi olmaq",
+      "collocationEn": "entail major costs",
+      "collocationAz": "böyük xərc tələb etmək"
+    },
+    {
+      "lexemeId": "vlex_acv_fluctuate",
+      "wordEn": "fluctuate",
+      "az": "dalğalanmaq",
+      "ipa": "/ˈflʌktʃueɪt/",
+      "phoneticHintAz": "«FLAK-çu-eyt» — IELTS Task 1 qrafikləri üçün əsas fel",
+      "collocationEn": "fluctuate sharply",
+      "collocationAz": "kəskin enib-qalxmaq"
+    },
+    {
+      "lexemeId": "vlex_acv_allocate",
+      "wordEn": "allocate",
+      "az": "ayırmaq (vəsait/resurs)",
+      "ipa": "/ˈæləkeɪt/",
+      "phoneticHintAz": "«ƏL-ı-keyt» — büdcə və ya vaxtı məqsədli bölmək",
+      "collocationEn": "allocate funding",
+      "collocationAz": "büdcə ayırmaq"
+    },
+    {
+      "lexemeId": "vlex_lnk_on_balance",
+      "wordEn": "on balance",
+      "az": "ümumi götürdükdə",
+      "ipa": "/ɒn ˈbæləns/",
+      "phoneticHintAz": "«on BƏL-ıns» — müsbət və mənfini çəkib yekun qərara gəlmək",
+      "collocationEn": "on balance, benefits outweigh",
+      "collocationAz": "tərəzidə fayda üstündür"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r9-q1",
+      "type": "true_false_ng",
+      "statementEn": "In many markets, solar and wind farms can now produce electricity at lower cost than new coal plants.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "True",
+      "explanationAz": "2-ci abzas: «Modern solar power farms and coastal wind turbine arrays already generate electricity more cheaply than newly built coal plants in dozens of markets.»"
+    },
+    {
+      "id": "r9-q2",
+      "type": "true_false_ng",
+      "statementEn": "Battery storage is unnecessary because wind and sunshine stay completely steady all year.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "2-ci abzasda günəş və külək hasilatının mövsümi hava ilə dalğalandığı («fluctuate»), ona görə batareya saxlama sistemlərinin lazım olduğu bildirilir."
+    },
+    {
+      "id": "r9-q3",
+      "type": "multiple_choice",
+      "questionEn": "What role does fiscal policy play in the energy transition according to paragraph 3?",
+      "promptAz": "3-cü abzasa görə maliyyə-büdcə siyasəti enerji keçidində hansı rolu oynayır?",
+      "options": [
+        "Targeted subsidies and incentives encourage private investors to fund upgrades.",
+        "It bans private companies from manufacturing solar panels domestically.",
+        "It eliminates the need to retrain workers from older power stations.",
+        "It increases household utility bills permanently."
+      ],
+      "correctAnswer": "Targeted subsidies and incentives encourage private investors to fund upgrades.",
+      "explanationAz": "3-cü abzas: düzgün subsidiya və vergi təşviqləri özəl investorların yerli istehsala və şəbəkə yenilənməsinə inamını artırır."
+    },
+    {
+      "id": "r9-q4",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "will inevitably entail substantial upfront capital investment",
+      "promptAz": "Mətndəki bu akademik ifadənin ən dəqiq parafrazını seçin:",
+      "options": [
+        "Will unavoidably require large initial financial spending.",
+        "Will completely remove all construction expenses right away.",
+        "May marginally reduce bank interest rates within one week.",
+        "Prevents coastal regions from exporting surplus electricity."
+      ],
+      "correctAnswer": "Will unavoidably require large initial financial spending.",
+      "explanationAz": "«inevitably» = qaçılmaz olaraq («unavoidably»), «entail» = zəruri etmək («require»), «substantial upfront capital investment» = böyük ilkin maliyyə xərci."
+    },
+    {
+      "id": "r9-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
+      "sentenceBefore": "Because sunshine and wind output",
+      "sentenceAfter": "with seasonal weather, storage batteries are essential.",
+      "hintAz": "İpucu: dalğalanmaq (f...)",
+      "correctAnswer": "fluctuate",
+      "explanationAz": "2-ci abzas: «Because sunshine and wind output fluctuate with seasonal weather...»"
+    }
+  ]
+}

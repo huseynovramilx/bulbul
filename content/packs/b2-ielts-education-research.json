@@ -1,0 +1,965 @@
+{
+  "id": "b2-ielts-education-research",
+  "cefrLevel": "B2",
+  "titleAz": "Ali Təhsil, Tədqiqat və Təhsil Siyasəti",
+  "titleEn": "Higher Education, Research & Policy",
+  "descriptionAz": "Universitet təhsili, akademik metodologiya, elmi nəşrlər və təhsil islahatları üçün 50 B2–C1 sözü.",
+  "theme": "caspian",
+  "icon": "graduation",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Higher Ed",
+  "words": [
+    {
+      "id": "vlex_res_pedagogy",
+      "en": "pedagogy",
+      "az": "pedaqogika (tədris elmi)",
+      "ipa": "/ˈpedəɡɒdʒi/",
+      "phoneticHintAz": "«PED-ı-qo-ci» — öyrətmə üsulları və təlim nəzəriyyəsi",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "modern pedagogy",
+      "collocationAz": "müasir pedaqogika",
+      "exampleEn": "Modern pedagogy prioritizes active inquiry over passive lecture memorization.",
+      "exampleAz": "Müasir pedaqogika passiv mühazirə əzbərindən çox fəal araşdırmanı önə çıxarır.",
+      "clozeBlankEn": "pedagogy",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_res_accreditation",
+      "en": "accreditation",
+      "az": "akkreditasiya (rəsmi təsdiq)",
+      "ipa": "/əˌkredɪˈteɪʃən/",
+      "phoneticHintAz": "«ı-kre-di-TEY-şın» — universitet proqramının keyfiyyət standartlarına uyğunluğunun təsdiqi",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "international accreditation",
+      "collocationAz": "beynəlxalq akkreditasiya",
+      "exampleEn": "Applicants should verify a degree program's accreditation before paying fees.",
+      "exampleAz": "Namizədlər ödəniş etməzdən əvvəl diplom proqramının akkreditasiyasını yoxlamalıdırlar.",
+      "clozeBlankEn": "accreditation",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_res_bursary",
+      "en": "bursary",
+      "az": "maddi tələbə yardımı",
+      "ipa": "/ˈbɜːsəri/",
+      "phoneticHintAz": "«BÖ-sı-ri» — maddi ehtiyacı olan tələbələrə verilən geri qaytarılmayan maliyyə dəstəyi",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "award a bursary",
+      "collocationAz": "maddi yardım ayırmaq",
+      "exampleEn": "The university expanded its bursary fund for first-generation rural students.",
+      "exampleAz": "Universitet kənddən gələn ilk nəsil tələbələr üçün maddi yardım fondunu genişləndirdi.",
+      "clozeBlankEn": "bursary",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_res_endowment",
+      "en": "endowment",
+      "az": "ianə fondu (universitet vəqfi)",
+      "ipa": "/ɪnˈdaʊmənt/",
+      "phoneticHintAz": "«in-DAU-mınt» — uzunmüddətli tədqiqatları maliyyələşdirən əsas kapital fondu",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "university endowment",
+      "collocationAz": "universitet ianə fondu",
+      "exampleEn": "Returns from the endowment pay for laboratory equipment and visiting lecturers.",
+      "exampleAz": "İanə fondundan gələn gəlirlər laboratoriya avadanlığı və qonaq müəllimlərin xərclərini ödəyir.",
+      "clozeBlankEn": "endowment",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_res_fellowship",
+      "en": "fellowship",
+      "az": "elmi təqaüd proqramı",
+      "ipa": "/ˈfeləʊʃɪp/",
+      "phoneticHintAz": "«FEL-ou-şip» — tədqiqatçı və doktorantlara ayrılan nüfuzlu maliyyə və araşdırma yeri",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "research fellowship",
+      "collocationAz": "tədqiqat təqaüdü",
+      "exampleEn": "She won a two-year fellowship to study renewable storage in Copenhagen.",
+      "exampleAz": "O, Kopenhagendə bərpaolunan enerji saxlanmasını araşdırmaq üçün ikiillik elmi təqaüd qazandı.",
+      "clozeBlankEn": "fellowship",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_res_monograph",
+      "en": "monograph",
+      "az": "monoqrafiya (elmi kitab)",
+      "ipa": "/ˈmɒnəɡrɑːf/",
+      "phoneticHintAz": "«MO-nı-qraf» — konkret elmi mövzuya həsr olunmuş əhatəli tədqiqat əsəri",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "publish a monograph",
+      "collocationAz": "monoqrafiya nəşr etdirmək",
+      "exampleEn": "His monograph on Silk Road textiles became standard reading for historians.",
+      "exampleAz": "Onun İpək Yolu parçaları haqqında monoqrafiyası tarixçilər üçün əsas mənbəyə çevrildi.",
+      "clozeBlankEn": "monograph",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_res_citation",
+      "en": "citation",
+      "az": "istinad (mənbə göstərmə)",
+      "ipa": "/saɪˈteɪʃən/",
+      "phoneticHintAz": "«say-TEY-şın» — elmi məqalədə başqa müəllifin əsərinə verilən rəsmi arayış",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "accurate citation",
+      "collocationAz": "dəqiq istinad",
+      "exampleEn": "Every factual claim in an academic paper requires an accurate citation.",
+      "exampleAz": "Akademik məqalədəki hər faktiki iddia dəqiq istinad tələb edir.",
+      "clozeBlankEn": "citation",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_res_longitudinal",
+      "en": "longitudinal",
+      "az": "uzunmüddətli (təkrarlanan tədqiqat)",
+      "ipa": "/ˌlɒndʒɪˈtjuːdɪnəl/",
+      "phoneticHintAz": "«lon-ci-TYU-di-nıl» — eyni qrupu illər boyu izləyən elmi araşdırma növü",
+      "partOfSpeech": "adjective",
+      "icon": "calendar",
+      "collocationEn": "longitudinal study",
+      "collocationAz": "uzunmüddətli tədqiqat",
+      "exampleEn": "A ten-year longitudinal study tracked how preschool reading affected high school grades.",
+      "exampleAz": "Onillik uzunmüddətli tədqiqat məktəbəqədər mütaliənin lisey qiymətlərinə təsirini izlədi.",
+      "clozeBlankEn": "longitudinal",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_res_qualitative",
+      "en": "qualitative",
+      "az": "keyfiyyət əsaslı (təhlil)",
+      "ipa": "/ˈkwɒlɪtətɪv/",
+      "phoneticHintAz": "«KWOL-i-tı-tiv» — rəqəmlərdən çox müsahibə, müşahidə və məna dərinliyinə baxan",
+      "partOfSpeech": "adjective",
+      "icon": "message",
+      "collocationEn": "qualitative interviews",
+      "collocationAz": "keyfiyyət əsaslı müsahibələr",
+      "exampleEn": "In-depth qualitative interviews revealed why parents preferred neighborhood schools.",
+      "exampleAz": "Dərin keyfiyyət əsaslı müsahibələr valideynlərin niyə məhəllə məktəblərinə üstünlük verdiyini üzə çıxardı.",
+      "clozeBlankEn": "qualitative",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_res_quantitative",
+      "en": "quantitative",
+      "az": "kəmiyyət əsaslı (rəqəmsal)",
+      "ipa": "/ˈkwɒntɪtətɪv/",
+      "phoneticHintAz": "«KWON-ti-tı-tiv» — statistik ölçmə və ədədi göstəricilərə dayanan",
+      "partOfSpeech": "adjective",
+      "icon": "hash",
+      "collocationEn": "quantitative data",
+      "collocationAz": "kəmiyyət məlumatları",
+      "exampleEn": "Combining quantitative scores with teacher feedback gives a fuller picture.",
+      "exampleAz": "Kəmiyyət göstəricilərini müəllim rəyi ilə birləşdirmək daha dolğun mənzərə yaradır.",
+      "clozeBlankEn": "quantitative",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_res_sampling",
+      "en": "sampling",
+      "az": "seçmə üsulu (nümunə götürmə)",
+      "ipa": "/ˈsɑːmplɪŋ/",
+      "phoneticHintAz": "«SAM-plin» — böyük populyasiyanı təmsil edən qrupu seçmə metodikası",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "random sampling",
+      "collocationAz": "təsadüfi seçmə",
+      "exampleEn": "Random sampling minimizes selection bias in nationwide education surveys.",
+      "exampleAz": "Təsadüfi seçmə ümummilli təhsil sorğularında seçim qərəzini minimuma endirir.",
+      "clozeBlankEn": "sampling",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_res_cohort",
+      "en": "cohort",
+      "az": "həmyaşıd qrup (tədqiqat qrupu)",
+      "ipa": "/ˈkəʊhɔːt/",
+      "phoneticHintAz": "«KOU-hot» — eyni ildə qəbul olmuş və ya ortaq xüsusiyyətli qrup",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "incoming cohort",
+      "collocationAz": "yeni qəbul qrupu",
+      "exampleEn": "This year's engineering cohort includes a record share of female students.",
+      "exampleAz": "Bu ilki mühəndislik qrupunda qız tələbələrin payı rekord səviyyədədir.",
+      "clozeBlankEn": "cohort",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_res_interdisciplinary",
+      "en": "interdisciplinary",
+      "az": "fənlərarası",
+      "ipa": "/ˌɪntədɪsəˈplɪnəri/",
+      "phoneticHintAz": "«in-tı-di-sı-PLİN-ı-ri» — iki və ya daha çox elm sahəsini birləşdirən yanaşma",
+      "partOfSpeech": "adjective",
+      "icon": "link",
+      "collocationEn": "interdisciplinary team",
+      "collocationAz": "fənlərarası komanda",
+      "exampleEn": "Climate adaptation requires interdisciplinary collaboration between engineers and economists.",
+      "exampleAz": "İqlimə uyğunlaşma mühəndislər və iqtisadçılar arasında fənlərarası əməkdaşlıq tələb edir.",
+      "clozeBlankEn": "interdisciplinary",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_res_vocational",
+      "en": "vocational",
+      "az": "peşə yönümlü",
+      "ipa": "/vəʊˈkeɪʃənəl/",
+      "phoneticHintAz": "«vou-KEY-şın-ıl» — konkret praktiki sənət və iş bacarığı öyrədən təlim",
+      "partOfSpeech": "adjective",
+      "icon": "wrench",
+      "collocationEn": "vocational training",
+      "collocationAz": "peşə təhsili",
+      "exampleEn": "Strong vocational colleges help young adults enter skilled technical trades quickly.",
+      "exampleAz": "Güclü peşə kollecləri gənclərə ixtisaslı texniki sahələrə tez daxil olmağa kömək edir.",
+      "clozeBlankEn": "vocational",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_res_apprenticeship",
+      "en": "apprenticeship",
+      "az": "peşə təcrübəsi (şagirdlik)",
+      "ipa": "/əˈprentɪsʃɪp/",
+      "phoneticHintAz": "«ı-PREN-tis-şip» — təcrübəli ustanın yanında işləyərək sənət öyrənmə dövrü",
+      "partOfSpeech": "noun",
+      "icon": "briefcase",
+      "collocationEn": "paid apprenticeship",
+      "collocationAz": "ödənişli peşə təcrübəsi",
+      "exampleEn": "A paid apprenticeship lets trainees earn wages while mastering precision manufacturing.",
+      "exampleAz": "Ödənişli peşə təcrübəsi təlimçilərə dəqiq istehsalatı öyrənərkən maaş qazanmağa imkan verir.",
+      "clozeBlankEn": "apprenticeship",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_res_mentorship",
+      "en": "mentorship",
+      "az": "mentorluq (rəhbərlik dəstəyi)",
+      "ipa": "/ˈmentɔːʃɪp/",
+      "phoneticHintAz": "«MEN-to-şip» — təcrübəli mütəxəssisin gəncə yönləndirici yol göstərməsi",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "structured mentorship",
+      "collocationAz": "sistemli mentorluq",
+      "exampleEn": "Structured mentorship improves retention rates among junior laboratory researchers.",
+      "exampleAz": "Sistemli mentorluq gənc laboratoriya tədqiqatçılarının sahədə qalma faizini artırır.",
+      "clozeBlankEn": "mentorship",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_res_lifelong_learning",
+      "en": "lifelong learning",
+      "az": "ömürboyu öyrənmə",
+      "ipa": "/ˈlaɪflɒŋ ˈlɜːnɪŋ/",
+      "phoneticHintAz": "«LAYF-lon LÖ-nin» — məktəbdən sonra da daim yeni bacarıqlar qazanma yanaşması",
+      "partOfSpeech": "phrase",
+      "icon": "book",
+      "collocationEn": "promote lifelong learning",
+      "collocationAz": "ömürboyu öyrənməni təşviq etmək",
+      "exampleEn": "Rapid automation has turned lifelong learning into an economic necessity.",
+      "exampleAz": "Sürətli avtomatlaşdırma ömürboyu öyrənməni iqtisadi zərurətə çevirib.",
+      "clozeBlankEn": "lifelong learning",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_res_numeracy",
+      "en": "numeracy",
+      "az": "riyazi savadlılıq",
+      "ipa": "/ˈnjuːmərəsi/",
+      "phoneticHintAz": "«NYU-mı-rı-si» — gündəlik həyatda rəqəm, faiz və statistika ilə işləmə bacarığı",
+      "partOfSpeech": "noun",
+      "icon": "hash",
+      "collocationEn": "basic numeracy",
+      "collocationAz": "əsas riyazi savadlılıq",
+      "exampleEn": "Solid numeracy helps citizens compare loan rates and household budgets wisely.",
+      "exampleAz": "Möhkəm riyazi savadlılıq vətəndaşlara kredit faizlərini və ailə büdcəsini ağılla müqayisə etməyə kömək edir.",
+      "clozeBlankEn": "numeracy",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_res_proficiency",
+      "en": "proficiency",
+      "az": "yüksək səriştə (dil səviyyəsi)",
+      "ipa": "/prəˈfɪʃənsi/",
+      "phoneticHintAz": "«prı-Fİ-şın-si» — bir dildə və ya sahədə əldə olunmuş yüksək bacarıq dərəcəsi",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "language proficiency",
+      "collocationAz": "dil səriştəsi",
+      "exampleEn": "Graduate programs typically require documented English proficiency before admission.",
+      "exampleAz": "Magistratura proqramları adətən qəbuldan əvvəl təsdiqlənmiş ingilis dili səriştəsi tələb edir.",
+      "clozeBlankEn": "proficiency",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_res_aptitude",
+      "en": "aptitude",
+      "az": "təbii qabiliyyət (istedad)",
+      "ipa": "/ˈæptɪtjuːd/",
+      "phoneticHintAz": "«ƏP-ti-tyud» — müəyyən fənni və ya peşəni sürətlə qavrama potensialı",
+      "partOfSpeech": "noun",
+      "icon": "star",
+      "collocationEn": "aptitude test",
+      "collocationAz": "qabiliyyət testi",
+      "exampleEn": "She showed an early aptitude for spatial geometry and structural engineering.",
+      "exampleAz": "O, fəza həndəsəsi və inşaat mühəndisliyi üçün erkən qabiliyyət nümayiş etdirdi.",
+      "clozeBlankEn": "aptitude",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_res_assessment",
+      "en": "assessment",
+      "az": "qiymətləndirmə",
+      "ipa": "/əˈsesmənt/",
+      "phoneticHintAz": "«ı-SES-mınt» — bilik və ya nəticənin meyarlar əsasında yoxlanılması",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "continuous assessment",
+      "collocationAz": "davamlı qiymətləndirmə",
+      "exampleEn": "Continuous assessment lowers exam anxiety compared with a single final test.",
+      "exampleAz": "Davamlı qiymətləndirmə tək yekun imtahanla müqayisədə imtahan həyəcanını azaldır.",
+      "clozeBlankEn": "assessment",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_res_rubric",
+      "en": "rubric",
+      "az": "qiymətləndirmə meyarı (rubrika)",
+      "ipa": "/ˈruːbrɪk/",
+      "phoneticHintAz": "«RU-brik» — balların hansı şərtlərə görə verildiyini göstərən cədvəl",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "grading rubric",
+      "collocationAz": "bal cədvəli",
+      "exampleEn": "Sharing the grading rubric in advance clarifies how essays will be judged.",
+      "exampleAz": "Qiymətləndirmə meyarını əvvəlcədən paylaşmaq esselərin necə dəyərləndiriləcəyini aydınlaşdırır.",
+      "clozeBlankEn": "rubric",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_res_remedial",
+      "en": "remedial",
+      "az": "bərpaedici (əlavə dəstək)",
+      "ipa": "/rɪˈmiːdiəl/",
+      "phoneticHintAz": "«ri-Mİ-di-ıl» — geridə qalan şagirdlərin boşluqlarını dolduran dərs",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "remedial classes",
+      "collocationAz": "əlavə dəstək dərsləri",
+      "exampleEn": "Free remedial tutoring helped struggling pupils catch up before national exams.",
+      "exampleAz": "Ödənişsiz bərpaedici fərdi dərslər çətinlik çəkən şagirdlərə milli imtahanlara qədər çatmağa kömək etdi.",
+      "clozeBlankEn": "remedial",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_res_enrolment",
+      "en": "enrolment",
+      "az": "qeydiyyat (tələbə qəbulu)",
+      "ipa": "/ɪnˈrəʊlmənt/",
+      "phoneticHintAz": "«in-ROUL-mınt» — kursa və ya ali məktəbə rəsmən yazılma prosesi",
+      "partOfSpeech": "noun",
+      "icon": "calendar",
+      "collocationEn": "university enrolment",
+      "collocationAz": "universitet qəbulu",
+      "exampleEn": "Evening computer science enrolment doubled after flexible hybrid classes launched.",
+      "exampleAz": "Çevik hibrid dərslər başladıqdan sonra axşam informatika qeydiyyatı ikiqat artdı.",
+      "clozeBlankEn": "enrolment",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "policy"
+      ],
+      "acceptedEn": [
+        "enrollment"
+      ]
+    },
+    {
+      "id": "vlex_res_dropout",
+      "en": "dropout",
+      "az": "təhsili yarımçıq qoyan",
+      "ipa": "/ˈdrɒpaʊt/",
+      "phoneticHintAz": "«DROP-aut» — diplomu tamamlamadan məktəbi və ya universiteti tərk edən şəxs",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "reduce dropout rates",
+      "collocationAz": "təhsildən yayınma faizini azaltmaq",
+      "exampleEn": "Targeted scholarships sharply reduced the college dropout rate in low-income districts.",
+      "exampleAz": "Hədəfli təqaüdlər aztəminatlı rayonlarda təhsili yarımçıq qoyma faizini kəskin azaltdı.",
+      "clozeBlankEn": "dropout",
+      "register": "neutral",
+      "ieltsTopics": [
+        "education",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_res_meritocracy",
+      "en": "meritocracy",
+      "az": "meritokratiya (ləyaqət sistemi)",
+      "ipa": "/ˌmerɪˈtɒkrəsi/",
+      "phoneticHintAz": "«me-ri-TOK-rı-si» — irəliləyişin tanışlıqla yox, bilik və nailiyyətlə verildiyi quruluş",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "true meritocracy",
+      "collocationAz": "əsl meritokratiya",
+      "exampleEn": "Debates continue over whether competitive entrance exams truly guarantee a meritocracy.",
+      "exampleAz": "Rəqabətli qəbul imtahanlarının həqiqətən meritokratiyaya zəmanət verib-verməməsi barədə mübahisələr davam edir.",
+      "clozeBlankEn": "meritocracy",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_res_tenure",
+      "en": "tenure",
+      "az": "daimi professorluq statusu",
+      "ipa": "/ˈtenjə/",
+      "phoneticHintAz": "«TEN-yı» — universitet müəlliminə akademik azadlıq verən uzunmüddətli vəzifə təminatı",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "earn academic tenure",
+      "collocationAz": "daimi professorluq qazanmaq",
+      "exampleEn": "Securing tenure allows professors to pursue ambitious multi-year research projects.",
+      "exampleAz": "Daimi professorluq statusu qazanmaq müəllimlərə iddialı çoxillik elmi layihələr aparmağa imkan verir.",
+      "clozeBlankEn": "tenure",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_res_dean",
+      "en": "dean",
+      "az": "dekan",
+      "ipa": "/diːn/",
+      "phoneticHintAz": "«din» — universitetdə bir fakültəyə rəhbərlik edən yüksək akademik vəzifəli",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "faculty dean",
+      "collocationAz": "fakültə dekanı",
+      "exampleEn": "The dean announced new travel grants for students presenting papers overseas.",
+      "exampleAz": "Dekan xaricdə məqalə təqdim edən tələbələr üçün yeni səyahət qrantları elan etdi.",
+      "clozeBlankEn": "dean",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_res_colloquium",
+      "en": "colloquium",
+      "az": "elmi kollokvium (müzakirə məclisi)",
+      "ipa": "/kəˈləʊkwiəm/",
+      "phoneticHintAz": "«kı-LOU-kwi-ım» — mütəxəssislərin yeni araşdırmaları müzakirə etdiyi akademik görüş",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "weekly colloquium",
+      "collocationAz": "həftəlik kollokvium",
+      "exampleEn": "Doctoral candidates test early drafts at the department's Friday colloquium.",
+      "exampleAz": "Doktorantlar ilkin qaralamaları kafedranın cümə kollokviumunda sınaqdan keçirirlər.",
+      "clozeBlankEn": "colloquium",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_res_symposium",
+      "en": "symposium",
+      "az": "simpozium (elmi konfrans)",
+      "ipa": "/sɪmˈpəʊziəm/",
+      "phoneticHintAz": "«sim-POU-zi-ım» — konkret mövzu üzrə məruzələrin dinlənildiyi mötəbər toplantı",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "annual symposium",
+      "collocationAz": "illik simpozium",
+      "exampleEn": "Delegates from thirty universities attended the Baku symposium on water security.",
+      "exampleAz": "Otuz universitetdən nümayəndələr su təhlükəsizliyi üzrə Bakı simpoziumunda iştirak etdilər.",
+      "clozeBlankEn": "symposium",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_res_postulate",
+      "en": "postulate",
+      "az": "fərziyyə irəli sürmək",
+      "ipa": "/ˈpɒstjʊleɪt/",
+      "phoneticHintAz": "«POS-tyu-leyt» — elmi arqument üçün əsas ehtimal təklif etmək",
+      "partOfSpeech": "verb",
+      "icon": "lightbulb",
+      "collocationEn": "postulate a link",
+      "collocationAz": "əlaqə fərziyyəsi irəli sürmək",
+      "exampleEn": "Early linguists began to postulate common roots across distant language families.",
+      "exampleAz": "Erkən dilçilər uzaq dil ailələri arasında ortaq köklər barədə fərziyyə irəli sürməyə başladılar.",
+      "clozeBlankEn": "postulate",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_res_extrapolate",
+      "en": "extrapolate",
+      "az": "ümumiləşdirib proqnoz vermək",
+      "ipa": "/ɪkˈstræpəleɪt/",
+      "phoneticHintAz": "«ik-STRƏP-ı-leyt» — mövcud məlumatlara əsaslanaraq gələcək meyli hesablamaq",
+      "partOfSpeech": "verb",
+      "icon": "arrow",
+      "collocationEn": "extrapolate from trends",
+      "collocationAz": "meyllərdən proqnoz çıxarmaq",
+      "exampleEn": "Analysts warn against trying to extrapolate national policy from a tiny pilot study.",
+      "exampleAz": "Analitiklər kiçik sınaq tədqiqatından milli siyasətə dair proqnoz çıxarmaqdan çəkindirirlər.",
+      "clozeBlankEn": "extrapolate",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_res_disseminate",
+      "en": "disseminate",
+      "az": "yaymaq (bilik paylaşmaq)",
+      "ipa": "/dɪˈsemɪneɪt/",
+      "phoneticHintAz": "«di-SEM-i-neyt» — elmi nəticələri və faydalı məlumatı geniş auditoriyaya çatdırmaq",
+      "partOfSpeech": "verb",
+      "icon": "globe",
+      "collocationEn": "disseminate findings",
+      "collocationAz": "nəticələri yaymaq",
+      "exampleEn": "Open-access journals help universities disseminate medical findings quickly.",
+      "exampleAz": "Açıq girişli jurnallar universitetlərə tibbi nəticələri sürətlə yaymağa kömək edir.",
+      "clozeBlankEn": "disseminate",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_res_recalibrate",
+      "en": "recalibrate",
+      "az": "yenidən tənzimləmək",
+      "ipa": "/ˌriːˈkælɪbreɪt/",
+      "phoneticHintAz": "«ri-KƏL-i-breyt» — cihazı və ya strategiyanı yeni məlumatlara görə dəqiqləşdirmək",
+      "partOfSpeech": "verb",
+      "icon": "wrench",
+      "collocationEn": "recalibrate standards",
+      "collocationAz": "standartları yenidən tənzimləmək",
+      "exampleEn": "Universities had to recalibrate writing assignments after generative tools appeared.",
+      "exampleAz": "Generativ alətlər yarandıqdan sonra universitetlər yazı tapşırıqlarını yenidən tənzimləməli oldular.",
+      "clozeBlankEn": "recalibrate",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_res_formulate",
+      "en": "formulate",
+      "az": "formalaşdırmaq (dəqiq qurmaq)",
+      "ipa": "/ˈfɔːmjʊleɪt/",
+      "phoneticHintAz": "«FO-myu-leyt» — elmi sualı, planı və ya siyasəti sistemli şəkildə hazırlamaq",
+      "partOfSpeech": "verb",
+      "icon": "pen",
+      "collocationEn": "formulate a hypothesis",
+      "collocationAz": "fərziyyə formalaşdırmaq",
+      "exampleEn": "Before collecting surveys, researchers must formulate a clear research question.",
+      "exampleAz": "Sorğu toplamazdan əvvəl tədqiqatçılar aydın tədqiqat sualı formalaşdırmalıdırlar.",
+      "clozeBlankEn": "formulate",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_res_elucidate",
+      "en": "elucidate",
+      "az": "aydınlaşdırmaq (izah etmək)",
+      "ipa": "/ɪˈluːsɪdeɪt/",
+      "phoneticHintAz": "«i-LU-si-deyt» — mürəkkəb elmi mexanizmi anlaşıqlı şəkildə açmaq",
+      "partOfSpeech": "verb",
+      "icon": "lightbulb",
+      "collocationEn": "elucidate the mechanism",
+      "collocationAz": "mexanizmi aydınlaşdırmaq",
+      "exampleEn": "Clear diagrams can elucidate statistical concepts that confuse first-year students.",
+      "exampleAz": "Aydın diaqramlar birinci kurs tələbələrini çaşdıran statistik anlayışları aydınlaşdıra bilər.",
+      "clozeBlankEn": "elucidate",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_res_curriculum_design",
+      "en": "curriculum design",
+      "az": "tədris proqramının hazırlanması",
+      "ipa": "/kəˈrɪkjʊləm dɪˈzaɪn/",
+      "phoneticHintAz": "«kı-RİK-yu-lım di-ZAYN» — fənlərin məzmun və ardıcıllığının elmi planlaşdırılması",
+      "partOfSpeech": "phrase",
+      "icon": "layers",
+      "collocationEn": "inclusive curriculum design",
+      "collocationAz": "inklüziv proqram hazırlanması",
+      "exampleEn": "Thoughtful curriculum design balances foundational theory with hands-on projects.",
+      "exampleAz": "Düşünülmüş tədris proqramının hazırlanması əsas nəzəriyyəni praktiki layihələrlə tarazlayır.",
+      "clozeBlankEn": "curriculum design",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_res_academic_integrity",
+      "en": "academic integrity",
+      "az": "akademik dürüstlük",
+      "ipa": "/ˌækəˈdemɪk ɪnˈteɡrəti/",
+      "phoneticHintAz": "«ə-kı-DEM-ik in-TEQ-rı-ti» — köçürmədən uzaq, ədalətli elmi iş etikası",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "uphold academic integrity",
+      "collocationAz": "akademik dürüstlüyü qorumaq",
+      "exampleEn": "Clear citation workshops encourage academic integrity far better than threats alone.",
+      "exampleAz": "Aydın istinad seminarları təkcə xəbərdarlıqlardan daha yaxşı akademik dürüstlüyü təşviq edir.",
+      "clozeBlankEn": "academic integrity",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_res_tertiary_education",
+      "en": "tertiary education",
+      "az": "ali təhsil (məktəb sonrası)",
+      "ipa": "/ˈtɜːʃəri ˌedʒʊˈkeɪʃən/",
+      "phoneticHintAz": "«TÖ-şı-ri e-cu-KEY-şın» — orta məktəbdən sonrakı universitet və kollec pilləsi",
+      "partOfSpeech": "phrase",
+      "icon": "graduation",
+      "collocationEn": "access to tertiary education",
+      "collocationAz": "ali təhsilə çıxış",
+      "exampleEn": "Expanding access to tertiary education strengthens a nation's knowledge economy.",
+      "exampleAz": "Ali təhsilə çıxışın genişləndirilməsi ölkənin bilik iqtisadiyyatını gücləndirir.",
+      "clozeBlankEn": "tertiary education",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_res_rote_learning",
+      "en": "rote learning",
+      "az": "əzbərçilik",
+      "ipa": "/rəʊt ˈlɜːnɪŋ/",
+      "phoneticHintAz": "«rout LÖ-nin» — mahiyyəti anlamadan mexaniki təkrar yolu ilə yadda saxlama",
+      "partOfSpeech": "phrase",
+      "icon": "repeat",
+      "collocationEn": "move beyond rote learning",
+      "collocationAz": "əzbərçilikdən uzaqlaşmaq",
+      "exampleEn": "Critics argue that rote learning fails to prepare graduates for complex problem-solving.",
+      "exampleAz": "Tənqidçilər bildirirlər ki, əzbərçilik məzunları mürəkkəb problem həllinə hazırlamır.",
+      "clozeBlankEn": "rote learning",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_res_distance_learning",
+      "en": "distance learning",
+      "az": "distant (məsafədən) təhsil",
+      "ipa": "/ˈdɪstəns ˈlɜːnɪŋ/",
+      "phoneticHintAz": "«DİS-tıns LÖ-nin» — kampusa gəlmədən onlayn platformalarla təhsil alma",
+      "partOfSpeech": "phrase",
+      "icon": "laptop",
+      "collocationEn": "accredited distance learning",
+      "collocationAz": "akkreditə olunmuş distant təhsil",
+      "exampleEn": "Flexible distance learning allows working parents to complete degrees from remote towns.",
+      "exampleAz": "Çevik distant təhsil işləyən valideynlərə uzaq şəhərlərdən diplom tamamlamağa imkan verir.",
+      "clozeBlankEn": "distance learning",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_res_critical_inquiry",
+      "en": "critical inquiry",
+      "az": "tənqidi araşdırma",
+      "ipa": "/ˈkrɪtɪkəl ɪnˈkwaɪəri/",
+      "phoneticHintAz": "«KRİT-i-kıl in-KWAY-ı-ri» — sübutları sorğulayaraq müstəqil nəticəyə gəlmə prosesi",
+      "partOfSpeech": "phrase",
+      "icon": "search",
+      "collocationEn": "encourage critical inquiry",
+      "collocationAz": "tənqidi araşdırmanı təşviq etmək",
+      "exampleEn": "Seminars thrive when instructors reward curiosity and independent critical inquiry.",
+      "exampleAz": "Seminarlar müəllimlər marağı və müstəqil tənqidi araşdırmanı dəyərləndirdikdə səmərəli olur.",
+      "clozeBlankEn": "critical inquiry",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_res_blind_review",
+      "en": "blind review",
+      "az": "anonim rəy (gizli qiymətləndirmə)",
+      "ipa": "/blaɪnd rɪˈvjuː/",
+      "phoneticHintAz": "«blaynd ri-VYU» — müəllifin adı gizli saxlanılaraq məqalənin obyektiv yoxlanması",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "double-blind review",
+      "collocationAz": "ikiqat anonim rəy",
+      "exampleEn": "Journals rely on blind review so junior scholars are judged fairly on merit.",
+      "exampleAz": "Jurnallar gənc alimlərin ədalətli qiymətləndirilməsi üçün anonim rəyə əsaslanır.",
+      "clozeBlankEn": "blind review",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_res_control_group",
+      "en": "control group",
+      "az": "nəzarət qrupu",
+      "ipa": "/kənˈtrəʊl ɡruːp/",
+      "phoneticHintAz": "«kın-TROUL qrup» — təcrübədə yeni üsul tətbiq olunmayan müqayisə dəstəsi",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "compare with a control group",
+      "collocationAz": "nəzarət qrupu ilə müqayisə etmək",
+      "exampleEn": "Without a control group, researchers cannot tell whether the new app drove gains.",
+      "exampleAz": "Nəzarət qrupu olmadan tədqiqatçılar irəliləyişin yeni tətbiqdən qaynaqlandığını deyə bilməzlər.",
+      "clozeBlankEn": "control group",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_res_sample_size",
+      "en": "sample size",
+      "az": "nümunə həcmi",
+      "ipa": "/ˈsɑːmpəl saɪz/",
+      "phoneticHintAz": "«SAM-pıl sayz» — sorğu və ya eksperimentə cəlb edilmiş iştirakçıların ümumi sayı",
+      "partOfSpeech": "phrase",
+      "icon": "hash",
+      "collocationEn": "small sample size",
+      "collocationAz": "kiçik nümunə həcmi",
+      "exampleEn": "The study's small sample size limited how confidently its results could generalize.",
+      "exampleAz": "Tədqiqatın kiçik nümunə həcmi nəticələrin ümumiləşdirilmə etibarlılığını məhdudlaşdırdı.",
+      "clozeBlankEn": "sample size",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_res_literature_review",
+      "en": "literature review",
+      "az": "ədəbiyyat icmalı",
+      "ipa": "/ˈlɪtrətʃə rɪˈvjuː/",
+      "phoneticHintAz": "«LİT-rı-çı ri-VYU» — mövzu üzrə əvvəlki elmi mənbələrin sistemli təhlili",
+      "partOfSpeech": "phrase",
+      "icon": "book",
+      "collocationEn": "thorough literature review",
+      "collocationAz": "ətraflı ədəbiyyat icmalı",
+      "exampleEn": "A thorough literature review prevents researchers from repeating settled experiments.",
+      "exampleAz": "Ətraflı ədəbiyyat icmalı tədqiqatçıları artıq aydınlaşmış təcrübələri təkrarlamaqdan qoruyur.",
+      "clozeBlankEn": "literature review",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_res_fieldwork",
+      "en": "fieldwork",
+      "az": "sahə tədqiqatı",
+      "ipa": "/ˈfiːldwɜːk/",
+      "phoneticHintAz": "«FİLD-wök» — kitabxana xaricində, real mühitdə aparılan müşahidə və məlumat toplama",
+      "partOfSpeech": "noun",
+      "icon": "compass",
+      "collocationEn": "conduct fieldwork",
+      "collocationAz": "sahə tədqiqatı aparmaq",
+      "exampleEn": "Geology undergraduates spend three summer weeks conducting fieldwork in the Caucasus.",
+      "exampleAz": "Geologiya bakalavrları yayda üç həftə Qafqazda sahə tədqiqatı aparırlar.",
+      "clozeBlankEn": "fieldwork",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_res_case_study",
+      "en": "case study",
+      "az": "konkret nümunə təhlili",
+      "ipa": "/keɪs ˈstʌdi/",
+      "phoneticHintAz": "«keys STAD-i» — bir təşkilat, şəhər və ya hadisənin dərindən araşdırılması",
+      "partOfSpeech": "phrase",
+      "icon": "search",
+      "collocationEn": "detailed case study",
+      "collocationAz": "ətraflı nümunə təhlili",
+      "exampleEn": "Estonia's digital classrooms served as a compelling case study for education ministers.",
+      "exampleAz": "Estoniyanın rəqəmsal sinifləri təhsil nazirləri üçün inandırıcı konkret nümunə təhlili oldu.",
+      "clozeBlankEn": "case study",
+      "register": "academic",
+      "ieltsTopics": [
+        "research",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_res_grant_proposal",
+      "en": "grant proposal",
+      "az": "qrant layihə təklifi",
+      "ipa": "/ɡrɑːnt prəˈpəʊzəl/",
+      "phoneticHintAz": "«qrant prı-POU-zıl» — elmi maliyyə dəstəyi almaq üçün təqdim olunan rəsmi müraciət",
+      "partOfSpeech": "phrase",
+      "icon": "pen",
+      "collocationEn": "submit a grant proposal",
+      "collocationAz": "qrant təklifi təqdim etmək",
+      "exampleEn": "Their grant proposal secured funding for solar sensors across five agricultural regions.",
+      "exampleAz": "Onların qrant layihə təklifi beş aqrar bölgədə günəş sensorları üçün maliyyə təmin etdi.",
+      "clozeBlankEn": "grant proposal",
+      "register": "formal",
+      "ieltsTopics": [
+        "research",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_res_doctoral",
+      "en": "doctoral",
+      "az": "doktorantura səviyyəli",
+      "ipa": "/ˈdɒktərəl/",
+      "phoneticHintAz": "«DOK-tı-rıl» — PhD dərəcəsi və müstəqil dissertasiya pilləsinə aid",
+      "partOfSpeech": "adjective",
+      "icon": "graduation",
+      "collocationEn": "doctoral candidate",
+      "collocationAz": "doktorant",
+      "exampleEn": "Each doctoral candidate defends original research before an external committee.",
+      "exampleAz": "Hər doktorant orijinal tədqiqatını kənar komissiya qarşısında müdafiə edir.",
+      "clozeBlankEn": "doctoral",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "research"
+      ]
+    }
+  ]
+}

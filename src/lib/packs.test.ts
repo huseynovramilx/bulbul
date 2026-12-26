@@ -16,10 +16,10 @@ import { gradeAnswer } from "./grader";
 import { createInitialSrsState, type LexemeSrsState, updateSm2 } from "./srs";
 
 describe("Thematic Vocabulary Packs (packs.ts)", () => {
-  it("loads catalog metadata for all 23 packs totaling 1,150 net-new words", () => {
-    expect(VOCAB_PACK_CATALOG.length).toBe(23);
-    expect(TOTAL_PACK_WORDS).toBe(1150);
-    expect(Object.keys(PACK_ID_BY_LEXEME_ID).length).toBe(1150);
+  it("loads catalog metadata for all 28 packs totaling 1,400 net-new words", () => {
+    expect(VOCAB_PACK_CATALOG.length).toBe(28);
+    expect(TOTAL_PACK_WORDS).toBe(1400);
+    expect(Object.keys(PACK_ID_BY_LEXEME_ID).length).toBe(1400);
     expect(VOCAB_PACK_CATALOG.map((p) => p.id)).toEqual([
       "a2-home-everyday",
       "a2-food-cooking",
@@ -44,13 +44,19 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
       "b2-academic-verbs",
       "b2-ielts-linking-hedging",
       "b2-business-leadership",
+      "b2-ielts-arts-culture",
+      "b2-ielts-psychology",
+      "b2-ielts-education-research",
+      "b2-idioms-speaking",
+      "b2-collocations-writing",
     ]);
     expect(isPackLexemeId("vlex_home_kitchen")).toBe(true);
     expect(isPackLexemeId("vlex_acv_allocate")).toBe(true);
+    expect(isPackLexemeId("vlex_col_pose_a_threat")).toBe(true);
     expect(isPackLexemeId("lex_hello")).toBe(false);
   });
 
-  it("lazily loads and validates all 23 packs and keeps hints clean of raw IPA, spoilers, and mid-word clozes", async () => {
+  it("lazily loads and validates all 28 packs and keeps hints clean of raw IPA, spoilers, and mid-word clozes", async () => {
     const rawIpaRe = /[ðθʃʒŋæʌɔʊɪɜɑ]/;
 
     for (const meta of VOCAB_PACK_CATALOG) {
@@ -132,7 +138,7 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
       },
       now
     );
-    expect(progress.totalPackWords).toBe(1150);
+    expect(progress.totalPackWords).toBe(1400);
     expect(progress.strongPackWords).toBe(1);
     expect(progress.learnedPackWords).toBe(1);
     expect(progress.weakPackWordIds).toEqual(["vlex_acv_allocate"]);

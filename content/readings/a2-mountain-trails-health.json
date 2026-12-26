@@ -1,0 +1,177 @@
+{
+  "id": "a2-mountain-trails-health",
+  "cefrLevel": "A2",
+  "titleEn": "Fresh Air, Hiking, and Everyday Health",
+  "titleAz": "Təmiz Hava, Dağ Gəzintisi və Gündəlik Sağlamlıq",
+  "summaryAz": "Təbiətdə yürüş, düzgün qızınma hərəkətləri və gündəlik sağlamlıq vərdişləri haqqında A2 mətni.",
+  "topic": "health",
+  "ieltsBandHintAz": "A2 Oxu • IELTS 3.5 → 4.5",
+  "theme": "caspian",
+  "icon": "trees",
+  "estimatedMinutes": 3,
+  "paragraphs": [
+    "Spending hours in front of a screen can give anyone a stiff neck or a dull backache. That is why Nigar and her friends love going hiking in the green hills of Quba every spring. Walking through a quiet forest beside a clear waterfall quickly clears the mind.",
+    "Before starting any steep trail, Nigar stretches every leg muscle gently so she does not twist an ankle on a wet rock. She packs a light raincoat, a bottle of water, and a small bandage inside her backpack just in case. Wearing sturdy hiking shoes also protects each heel during long walks.",
+    "Doctors agree that simple outdoor hobbies like jogging, cycling, and gardening keep both the heart and every lung strong. Even a gentle breeze in a nearby city park can improve your sleep and lift your mood."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_hlth_neck",
+      "wordEn": "neck",
+      "az": "boyun",
+      "ipa": "/nek/",
+      "phoneticHintAz": "«NEK» — qısa aydın «e» səsi ilə",
+      "collocationEn": "a stiff neck",
+      "collocationAz": "tutulmuş boyun"
+    },
+    {
+      "lexemeId": "vlex_hlth_backache",
+      "wordEn": "backache",
+      "az": "bel ağrısı",
+      "ipa": "/ˈbækeɪk/",
+      "phoneticHintAz": "«BƏK-eyk» — ilk hecada açıq «ə» səsi var",
+      "collocationEn": "suffer from backache",
+      "collocationAz": "bel ağrısından əziyyət çəkmək"
+    },
+    {
+      "lexemeId": "vlex_nat_hiking",
+      "wordEn": "hiking",
+      "az": "dağ gəzintisi",
+      "ipa": "/ˈhaɪkɪŋ/",
+      "phoneticHintAz": "«HAY-kin» — təbiətdə uzun piyada yürüşü",
+      "collocationEn": "go hiking",
+      "collocationAz": "piyada yürüşə çıxmaq"
+    },
+    {
+      "lexemeId": "vlex_nat_forest",
+      "wordEn": "forest",
+      "az": "meşə",
+      "ipa": "/ˈfɒrɪst/",
+      "phoneticHintAz": "«FO-rist» — vurğu birinci hecadadır",
+      "collocationEn": "a dense forest",
+      "collocationAz": "sıx meşə"
+    },
+    {
+      "lexemeId": "vlex_nat_waterfall",
+      "wordEn": "waterfall",
+      "az": "şəlalə",
+      "ipa": "/ˈwɔːtəfɔːl/",
+      "phoneticHintAz": "«WOO-tır-fol» — «water» + «fall» birləşməsidir",
+      "collocationEn": "a tall waterfall",
+      "collocationAz": "hündür şəlalə"
+    },
+    {
+      "lexemeId": "vlex_hlth_muscle",
+      "wordEn": "muscle",
+      "az": "əzələ",
+      "ipa": "/ˈmʌsl/",
+      "phoneticHintAz": "«MAS-ıl» — ortadakı «c» oxunmur",
+      "collocationEn": "stretch a muscle",
+      "collocationAz": "əzələni dartmaq"
+    },
+    {
+      "lexemeId": "vlex_hlth_ankle",
+      "wordEn": "ankle",
+      "az": "topuq",
+      "ipa": "/ˈæŋkl/",
+      "phoneticHintAz": "«ƏN-kıl» — ilk hecada açıq «ə» səsi var",
+      "collocationEn": "twist an ankle",
+      "collocationAz": "topuğu burxmaq"
+    },
+    {
+      "lexemeId": "vlex_clth_raincoat",
+      "wordEn": "raincoat",
+      "az": "yağmurluq",
+      "ipa": "/ˈreɪnkəʊt/",
+      "phoneticHintAz": "«REYN-kout» — «rain» + «coat» birləşməsidir",
+      "collocationEn": "a yellow raincoat",
+      "collocationAz": "sarı yağmurluq"
+    },
+    {
+      "lexemeId": "vlex_hlth_bandage",
+      "wordEn": "bandage",
+      "az": "sarğı",
+      "ipa": "/ˈbændɪdʒ/",
+      "phoneticHintAz": "«BƏN-dic» — ilk hecada açıq «ə» səsi var",
+      "collocationEn": "wrap a bandage",
+      "collocationAz": "sarğı bağlamaq"
+    },
+    {
+      "lexemeId": "vlex_clth_backpack",
+      "wordEn": "backpack",
+      "az": "bel çantası",
+      "ipa": "/ˈbækpæk/",
+      "phoneticHintAz": "«BƏK-pək» — hər iki hecada açıq «ə» səsi var",
+      "collocationEn": "pack a backpack",
+      "collocationAz": "çantanı yığmaq"
+    },
+    {
+      "lexemeId": "vlex_nat_jogging",
+      "wordEn": "jogging",
+      "az": "yüngül qaçış",
+      "ipa": "/ˈdʒɒɡɪŋ/",
+      "phoneticHintAz": "«COQ-in» — sakit templə idman qaçışı",
+      "collocationEn": "morning jogging",
+      "collocationAz": "səhər qaçışı"
+    },
+    {
+      "lexemeId": "vlex_nat_breeze",
+      "wordEn": "breeze",
+      "az": "sərin meh",
+      "ipa": "/briːz/",
+      "phoneticHintAz": "«BRİİZ» — yüngül xoş külək",
+      "collocationEn": "a sea breeze",
+      "collocationAz": "dəniz mehi"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r3-q1",
+      "type": "true_false_ng",
+      "statementEn": "Nigar stretches before hiking to reduce the risk of injuring her ankle.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "True",
+      "explanationAz": "2-ci abzas: «Nigar stretches every leg muscle gently so she does not twist an ankle on a wet rock.»"
+    },
+    {
+      "id": "r3-q2",
+      "type": "true_false_ng",
+      "statementEn": "Nigar goes hiking in Quba during the snowy winter months.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "1-ci abzasda hər yaz (every spring) Qubaya dağ gəzintisinə getdikləri qeyd olunur."
+    },
+    {
+      "id": "r3-q3",
+      "type": "true_false_ng",
+      "statementEn": "Nigar's friends own a small guesthouse in Quba.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "Not Given",
+      "explanationAz": "Mətndə dostlarının Qubada qonaq evinə sahib olub-olmadığı barədə heç bir məlumat yoxdur."
+    },
+    {
+      "id": "r3-q4",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "quickly clears the mind",
+      "promptAz": "Bu ifadənin ən yaxın məna qarşılığını seçin:",
+      "options": [
+        "Helps you feel mentally refreshed and less stressed.",
+        "Makes you forget where you parked your car.",
+        "Cures a sudden toothache without visiting a clinic.",
+        "Teaches you how to climb steeper cliffs faster."
+      ],
+      "correctAnswer": "Helps you feel mentally refreshed and less stressed.",
+      "explanationAz": "«clears the mind» = zehni təravətləndirir və stressi azaldır."
+    },
+    {
+      "id": "r3-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
+      "sentenceBefore": "Nigar carries water, a raincoat, and a small bandage in her",
+      "sentenceAfter": ".",
+      "hintAz": "İpucu: bel çantası (b...)",
+      "correctAnswer": "backpack",
+      "explanationAz": "2-ci abzas: «...and a small bandage inside her backpack just in case.»"
+    }
+  ]
+}

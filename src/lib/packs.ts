@@ -141,6 +141,15 @@ const PACK_LOADERS: Record<string, () => Promise<{ default: unknown }>> = {
     import("@content/packs/b2-ielts-linking-hedging.json"),
   "b2-business-leadership": () =>
     import("@content/packs/b2-business-leadership.json"),
+  "b2-ielts-arts-culture": () =>
+    import("@content/packs/b2-ielts-arts-culture.json"),
+  "b2-ielts-psychology": () =>
+    import("@content/packs/b2-ielts-psychology.json"),
+  "b2-ielts-education-research": () =>
+    import("@content/packs/b2-ielts-education-research.json"),
+  "b2-idioms-speaking": () => import("@content/packs/b2-idioms-speaking.json"),
+  "b2-collocations-writing": () =>
+    import("@content/packs/b2-collocations-writing.json"),
 };
 
 const packCache = new Map<string, VocabPack>();

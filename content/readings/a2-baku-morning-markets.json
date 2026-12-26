@@ -1,0 +1,183 @@
+{
+  "id": "a2-baku-morning-markets",
+  "cefrLevel": "A2",
+  "titleEn": "Baku Morning Markets and Family Cooking",
+  "titleAz": "Bakının Səhər Bazarları və Ailə Mətbəxi",
+  "summaryAz": "Səhər bazarında təzə tərəvəz seçimi və evdə birlikdə şam yeməyi hazırlamaq haqqında A2 oxu mətni.",
+  "topic": "food",
+  "ieltsBandHintAz": "A2 Oxu • IELTS 3.5 → 4.5",
+  "theme": "copper",
+  "icon": "utensils",
+  "estimatedMinutes": 3,
+  "paragraphs": [
+    "Every Saturday morning, Leyla walks to the lively neighborhood market before nine o'clock. The tables are colorful with fresh tomato, crisp cucumber, sweet grape, and fragrant herbs from nearby farms. She always chats with the local sellers and chooses ripe fruit carefully because good meals start with every fresh ingredient.",
+    "Back in her bright kitchen, Leyla washes the vegetables in the sink and heats a spoon of olive oil in a large pan. First, she likes to chop garlic and onion finely while a pot of chicken soup begins to boil on the stove. She follows her grandmother's handwritten recipe and adds a pinch of spice before tasting the warm sauce.",
+    "At two o'clock, the whole family sits together around the dining table. Everyone pours hot black tea from the kettle and spreads homemade fig jam on warm bread. For Leyla, cooking is never a boring chore; it is the happiest moment of the weekend."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_food_tomato",
+      "wordEn": "tomato",
+      "az": "pomidor",
+      "ipa": "/təˈmɑːtəʊ/",
+      "phoneticHintAz": "«tı-MAA-tou» — Britaniyada uzun «aa», ABŞ-da «ey» səsi",
+      "collocationEn": "fresh tomato",
+      "collocationAz": "təzə pomidor"
+    },
+    {
+      "lexemeId": "vlex_food_cucumber",
+      "wordEn": "cucumber",
+      "az": "xiyar",
+      "ipa": "/ˈkjuːkʌmbə/",
+      "phoneticHintAz": "«KYUU-kam-bır» — başlanğıc «kyuu» kimi oxunur",
+      "collocationEn": "crisp cucumber",
+      "collocationAz": "xırtıldayan xiyar"
+    },
+    {
+      "lexemeId": "vlex_food_grape",
+      "wordEn": "grape",
+      "az": "üzüm",
+      "ipa": "/ɡreɪp/",
+      "phoneticHintAz": "«QREYP» — «a» hərfi «ey» kimi oxunur",
+      "collocationEn": "sweet grape",
+      "collocationAz": "şirin üzüm"
+    },
+    {
+      "lexemeId": "vlex_food_ingredient",
+      "wordEn": "ingredient",
+      "az": "tərkib hissəsi",
+      "ipa": "/ɪnˈɡriːdiənt/",
+      "phoneticHintAz": "«in-QRİİ-di-ınt» — vurğu ikinci hecadadır",
+      "collocationEn": "key ingredient",
+      "collocationAz": "əsas ərzaq"
+    },
+    {
+      "lexemeId": "vlex_home_kitchen",
+      "wordEn": "kitchen",
+      "az": "mətbəx",
+      "ipa": "/ˈkɪtʃɪn/",
+      "phoneticHintAz": "«KİÇ-ın» — vurğu ilk hecadadır; «t» səsi yumşaqdır",
+      "collocationEn": "a modern kitchen",
+      "collocationAz": "müasir mətbəx"
+    },
+    {
+      "lexemeId": "vlex_food_oil",
+      "wordEn": "oil",
+      "az": "yağ",
+      "ipa": "/ɔɪl/",
+      "phoneticHintAz": "«OYL» — «oi» səsi aydın «oy» kimi oxunur",
+      "collocationEn": "olive oil",
+      "collocationAz": "zeytun yağı"
+    },
+    {
+      "lexemeId": "vlex_home_pan",
+      "wordEn": "pan",
+      "az": "tava",
+      "ipa": "/pæn/",
+      "phoneticHintAz": "«PƏN» — açıq «ə» səsi ilə «pen» (qələm) sözündən fərqlənir",
+      "collocationEn": "fry in a pan",
+      "collocationAz": "tavada qızartmaq"
+    },
+    {
+      "lexemeId": "vlex_food_chop",
+      "wordEn": "chop",
+      "az": "doğramaq",
+      "ipa": "/tʃɒp/",
+      "phoneticHintAz": "«ÇOP» — kiçik parçalara kəsmək",
+      "collocationEn": "chop onions",
+      "collocationAz": "soğan doğramaq"
+    },
+    {
+      "lexemeId": "vlex_food_garlic",
+      "wordEn": "garlic",
+      "az": "sarımsaq",
+      "ipa": "/ˈɡɑːlɪk/",
+      "phoneticHintAz": "«QAA-lik» — birinci heca uzanır",
+      "collocationEn": "crushed garlic",
+      "collocationAz": "əzilmiş sarımsaq"
+    },
+    {
+      "lexemeId": "vlex_food_boil",
+      "wordEn": "boil",
+      "az": "qaynatmaq",
+      "ipa": "/bɔɪl/",
+      "phoneticHintAz": "«BOYL» — «oi» səsi «oy» kimi oxunur",
+      "collocationEn": "boil water",
+      "collocationAz": "su qaynatmaq"
+    },
+    {
+      "lexemeId": "vlex_food_recipe",
+      "wordEn": "recipe",
+      "az": "resept",
+      "ipa": "/ˈresəpi/",
+      "phoneticHintAz": "«RES-ı-pi» — sonundakı «e» də «i» kimi oxunur",
+      "collocationEn": "follow a recipe",
+      "collocationAz": "reseptə əməl etmək"
+    },
+    {
+      "lexemeId": "vlex_home_kettle",
+      "wordEn": "kettle",
+      "az": "çaydan",
+      "ipa": "/ˈketl/",
+      "phoneticHintAz": "«KET-ıl» — iki «t» bir tək səs kimi qısa deyilir",
+      "collocationEn": "boil the kettle",
+      "collocationAz": "çaydanı qaynatmaq"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r1-q1",
+      "type": "true_false_ng",
+      "statementEn": "Leyla visits the neighborhood market on Saturday afternoons.",
+      "promptAz": "Mətnə əsasən bu fikir Doğru (True), Yanlış (False), yoxsa Mətndə Yoxdur (Not Given)?",
+      "correctAnswer": "False",
+      "explanationAz": "Mətnin ilk cümləsində deyilir: «Every Saturday morning, Leyla walks to the lively neighborhood market before nine o'clock» — yəni günorta deyil, şənbə səhəri gedir."
+    },
+    {
+      "id": "r1-q2",
+      "type": "true_false_ng",
+      "statementEn": "Leyla pays for her groceries using a credit card.",
+      "promptAz": "Mətnə əsasən bu fikir Doğru (True), Yanlış (False), yoxsa Mətndə Yoxdur (Not Given)?",
+      "correctAnswer": "Not Given",
+      "explanationAz": "Mətndə Leylanın bazarda nağd, yoxsa kartla ödəniş etdiyi barədə heç bir məlumat verilməyib."
+    },
+    {
+      "id": "r1-q3",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "good meals start with every fresh ingredient",
+      "promptAz": "Mətndəki bu ifadənin ən yaxın məna qarşılığını (parafrazını) seçin:",
+      "options": [
+        "Tasty dishes depend on using high-quality raw food items.",
+        "Cooking always takes several hours on weekends.",
+        "Restaurants serve fresher vegetables than home kitchens.",
+        "Expensive pans make every soup taste better."
+      ],
+      "correctAnswer": "Tasty dishes depend on using high-quality raw food items.",
+      "explanationAz": "«fresh ingredient» = keyfiyyətli təzə ərzaq («high-quality raw food items»); cümlə dadlı yeməyin təzə ərzaqdan başladığını bildirir."
+    },
+    {
+      "id": "r1-q4",
+      "type": "multiple_choice",
+      "questionEn": "Why does Leyla enjoy cooking on Saturdays?",
+      "promptAz": "Mətnə görə Leyla şənbə günləri bişirməyi niyə sevir?",
+      "options": [
+        "It brings her family together and is her favorite part of the weekend.",
+        "She sells homemade jam at the neighborhood market.",
+        "She wants to become a professional restaurant chef.",
+        "Her grandmother visits only when she makes chicken soup."
+      ],
+      "correctAnswer": "It brings her family together and is her favorite part of the weekend.",
+      "explanationAz": "Son abzasda bütün ailənin süfrə başına yığışdığı və bişirməyin Leyla üçün həftəsonunun ən xoş anı olduğu vurğulanır."
+    },
+    {
+      "id": "r1-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq xülasəni tamamlayın:",
+      "sentenceBefore": "Leyla follows her grandmother's handwritten",
+      "sentenceAfter": "while preparing the soup and sauce.",
+      "hintAz": "İpucu: yemək hazırlanma qaydası (r...)",
+      "correctAnswer": "recipe",
+      "explanationAz": "2-ci abzas: «She follows her grandmother's handwritten recipe» — nənəsinin əlyazma reseptinə əməl edir."
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+{
+  "id": "b2-collocations-writing",
+  "cefrLevel": "B2",
+  "titleAz": "IELTS Writing Band 7.5+ Sabit Birləşmələr",
+  "titleEn": "IELTS Writing Band 7.5+ Collocations",
+  "descriptionAz": "Task 2 esselərində dəqiq leksik ehtiyat və təbii akademik üslub üçün 50 güclü sabit söz birləşməsi.",
+  "theme": "walnut",
+  "icon": "pen",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Writing",
+  "words": [
+    {
+      "id": "vlex_col_pose_a_threat",
+      "en": "pose a threat",
+      "az": "təhlükə yaratmaq",
+      "ipa": "/pəʊz ə θret/",
+      "phoneticHintAz": "«pouz ı sret» — IELTS esselərində ciddi riski ifadə edən əsas feil-isim birləşməsi",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "pose a serious threat to ecosystems",
+      "collocationAz": "ekosistemlərə ciddi təhlükə yaratmaq",
+      "exampleEn": "Unchecked industrial runoff can pose a threat to coastal fisheries.",
+      "exampleAz": "Nəzarətsiz sənaye axıntıları sahil balıqçılığı üçün təhlükə yarada bilər.",
+      "clozeBlankEn": "pose a threat",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_col_alleviate_poverty",
+      "en": "alleviate poverty",
+      "az": "yoxsulluğu azaltmaq (yüngülləşdirmək)",
+      "ipa": "/əˈliːvieɪt ˈpɒvəti/",
+      "phoneticHintAz": "«ı-Lİ-vi-eyt POV-ı-ti» — sosial rifah mövzularında Band 8 akademik ifadə",
+      "partOfSpeech": "phrase",
+      "icon": "heart",
+      "collocationEn": "policies that alleviate poverty",
+      "collocationAz": "yoxsulluğu azaldan siyasətlər",
+      "exampleEn": "Accessible vocational training can alleviate poverty more sustainably than one-off grants.",
+      "exampleAz": "Əlçatan peşə təhsili birdəfəlik yardımlardan daha davamlı şəkildə yoxsulluğu azalda bilər.",
+      "clozeBlankEn": "alleviate poverty",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_col_bridge_the_gap",
+      "en": "bridge the gap",
+      "az": "boşluğu aradan qaldırmaq (fərqi azaltmaq)",
+      "ipa": "/brɪdʒ ðə ɡæp/",
+      "phoneticHintAz": "«bric zı qəp» — iki qrup, bölgə və ya səviyyə arasındakı məsafəni kiçiltmək",
+      "partOfSpeech": "phrase",
+      "icon": "link",
+      "collocationEn": "bridge the digital gap",
+      "collocationAz": "rəqəmsal boşluğu azaltmaq",
+      "exampleEn": "Rural broadband investment helps bridge the gap between city and village classrooms.",
+      "exampleAz": "Kəndlərdə sürətli internet sərmayəsi şəhər və kənd sinifləri arasındakı boşluğu aradan qaldırmağa kömək edir.",
+      "clozeBlankEn": "bridge the gap",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_col_exacerbate_the_problem",
+      "en": "exacerbate the problem",
+      "az": "problemi daha da dərinləşdirmək",
+      "ipa": "/ɪɡˈzæsəbeɪt ðə ˈprɒbləm/",
+      "phoneticHintAz": "«iq-ZƏS-ı-beyt zı PROB-lım» — mövcud çətinliyi pisləşdirmək mənasında yüksək bal ifadəsi",
+      "partOfSpeech": "phrase",
+      "icon": "flame",
+      "collocationEn": "further exacerbate the problem",
+      "collocationAz": "vəziyyəti daha da ağırlaşdırmaq",
+      "exampleEn": "Building wider urban highways often tends to exacerbate the problem of traffic congestion.",
+      "exampleAz": "Daha geniş şəhər magistral yolları tikmək tez-tez tıxac problemini daha da dərinləşdirir.",
+      "clozeBlankEn": "exacerbate the problem",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_col_curb_emissions",
+      "en": "curb emissions",
+      "az": "emissiyaları məhdudlaşdırmaq",
+      "ipa": "/kɜːb ɪˈmɪʃənz/",
+      "phoneticHintAz": "«köb i-Mİ-şınz» — karbon və zərərli qaz buraxılışını nəzarət altına almaq",
+      "partOfSpeech": "phrase",
+      "icon": "leaf",
+      "collocationEn": "curb carbon emissions",
+      "collocationAz": "karbon emissiyalarını azaltmaq",
+      "exampleEn": "Electrifying municipal bus fleets is a practical step to curb emissions quickly.",
+      "exampleAz": "Şəhər avtobus parkının elektrikləşdirilməsi emissiyaları sürətlə məhdudlaşdırmaq üçün praktik addımdır.",
+      "clozeBlankEn": "curb emissions",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_col_foster_innovation",
+      "en": "foster innovation",
+      "az": "innovasiyanı təşviq etmək",
+      "ipa": "/ˈfɒstər ˌɪnəˈveɪʃən/",
+      "phoneticHintAz": "«FOS-tır i-nı-VEY-şın» — yeni texnologiya və yaradıcı həllər üçün əlverişli mühit qurmaq",
+      "partOfSpeech": "phrase",
+      "icon": "lightbulb",
+      "collocationEn": "foster technological innovation",
+      "collocationAz": "texnoloji yeniliyi təşviq etmək",
+      "exampleEn": "University incubators foster innovation by connecting researchers with local startups.",
+      "exampleAz": "Universitet inkubatorları tədqiqatçıları yerli startaplarla birləşdirərək innovasiyanı təşviq edir.",
+      "clozeBlankEn": "foster innovation",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_col_strike_a_balance",
+      "en": "strike a balance",
+      "az": "tarazlıq yaratmaq",
+      "ipa": "/straɪk ə ˈbæləns/",
+      "phoneticHintAz": "«strayk ı BƏL-ıns» — iki rəqib prioritet arasında ədalətli orta yol tapmaq",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "strike a delicate balance",
+      "collocationAz": "həssas tarazlıq qurmaq",
+      "exampleEn": "Regulators must strike a balance between data privacy and rapid digital services.",
+      "exampleAz": "Tənzimləyicilər məlumat məxfiliyi ilə sürətli rəqəmsal xidmətlər arasında tarazlıq yaratmalıdırlar.",
+      "clozeBlankEn": "strike a balance",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_col_yield_results",
+      "en": "yield results",
+      "az": "nəticə vermək (bəhrə gətirmək)",
+      "ipa": "/jiːld rɪˈzʌlts/",
+      "phoneticHintAz": "«yild ri-ZALTS» — yatırılan səyin və ya siyasətin ölçülə bilən səmərə verməsi",
+      "partOfSpeech": "phrase",
+      "icon": "check",
+      "collocationEn": "yield measurable results",
+      "collocationAz": "ölçülə bilən nəticə vermək",
+      "exampleEn": "Preventive nutrition programs take years to yield results, yet they save billions.",
+      "exampleAz": "Profilaktik qidalanma proqramlarının nəticə verməsi illər çəkir, amma milyardlarla qənaət edir.",
+      "clozeBlankEn": "yield results",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_col_allocate_funding",
+      "en": "allocate funding",
+      "az": "maliyyə vəsaiti ayırmaq",
+      "ipa": "/ˈæləkeɪt ˈfʌndɪŋ/",
+      "phoneticHintAz": "«ƏL-ı-keyt FAN-din» — büdcədən konkret sahə üçün məqsədli pul bölmək",
+      "partOfSpeech": "phrase",
+      "icon": "coin",
+      "collocationEn": "allocate funding equitably",
+      "collocationAz": "maliyyəni ədalətli bölmək",
+      "exampleEn": "Governments should allocate funding toward primary schools in underserved regions.",
+      "exampleAz": "Hökumətlər az təminatlı bölgələrdə ibtidai məktəblərə maliyyə vəsaiti ayırmalıdırlar.",
+      "clozeBlankEn": "allocate funding",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_col_impose_restrictions",
+      "en": "impose restrictions",
+      "az": "məhdudiyyətlər tətbiq etmək",
+      "ipa": "/ɪmˈpəʊz rɪˈstrɪkʃənz/",
+      "phoneticHintAz": "«im-POUZ ri-STRİK-şınz» — rəsmi qaydalarla müəyyən fəaliyyəti çərçivəyə salmaq",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "impose strict restrictions",
+      "collocationAz": "sərt məhdudiyyətlər qoymaq",
+      "exampleEn": "Many historic cities impose restrictions on heavy trucks entering narrow streets.",
+      "exampleAz": "Bir çox tarixi şəhər dar küçələrə ağır yük maşınlarının girişinə məhdudiyyətlər tətbiq edir.",
+      "clozeBlankEn": "impose restrictions",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_col_trigger_a_crisis",
+      "en": "trigger a crisis",
+      "az": "böhrana səbəb olmaq",
+      "ipa": "/ˈtrɪɡər ə ˈkraɪsɪs/",
+      "phoneticHintAz": "«TRİQ-ır ı KRAY-sis» — ani iqtisadi, ekoloji və ya sosial gərginlik başlatmaq",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "trigger a housing crisis",
+      "collocationAz": "mənzil böhranı başlatmaq",
+      "exampleEn": "Sudden energy price spikes can trigger a crisis for small manufacturing firms.",
+      "exampleAz": "Enerji qiymətlərinin qəfil sıçrayışı kiçik istehsal müəssisələri üçün böhrana səbəb ola bilər.",
+      "clozeBlankEn": "trigger a crisis",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_col_mitigate_risks",
+      "en": "mitigate risks",
+      "az": "riskləri yumşaltmaq (azaltmaq)",
+      "ipa": "/ˈmɪtɪɡeɪt rɪsks/",
+      "phoneticHintAz": "«MİT-i-qeyt risks» — potensial zərərin təsirini əvvəlcədən yüngülləşdirmək",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "mitigate financial risks",
+      "collocationAz": "maliyyə risklərini azaltmaq",
+      "exampleEn": "Diversifying export partners helps developing nations mitigate risks during global downturns.",
+      "exampleAz": "İxrac tərəfdaşlarını şaxələndirmək inkişaf etməkdə olan ölkələrə qlobal enişlərdə riskləri yumşaltmağa kömək edir.",
+      "clozeBlankEn": "mitigate risks",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_col_widen_the_divide",
+      "en": "widen the divide",
+      "az": "uçurumu dərinləşdirmək",
+      "ipa": "/ˈwaɪdən ðə dɪˈvaɪd/",
+      "phoneticHintAz": "«WAY-dın zı di-VAYD» — iki sosial qrup arasındakı bərabərsizliyi daha da artırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "maximize",
+      "collocationEn": "widen the wealth divide",
+      "collocationAz": "sərvət uçurumunu böyütmək",
+      "exampleEn": "Unequal access to private tutoring can widen the divide between income groups.",
+      "exampleAz": "Özəl hazırlıq dərslərinə qeyri-bərabər çıxış gəlir qrupları arasındakı uçurumu dərinləşdirə bilər.",
+      "clozeBlankEn": "widen the divide",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_col_erode_public_trust",
+      "en": "erode public trust",
+      "az": "ictimai etimadı sarsıtmaq",
+      "ipa": "/ɪˈrəʊd ˈpʌblɪk trʌst/",
+      "phoneticHintAz": "«i-ROUD PAB-lik trast» — vətəndaşların qurumlara inamını tədricən zəiflətmək",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "gradually erode public trust",
+      "collocationAz": "ictimai inamı tədricən aşındırmaq",
+      "exampleEn": "Misleading health advertisements can quickly erode public trust in medical advice.",
+      "exampleAz": "Yanıltıcı sağlamlıq reklamları tibbi məsləhətlərə ictimai etimadı sürətlə sarsıda bilər.",
+      "clozeBlankEn": "erode public trust",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_col_spark_controversy",
+      "en": "spark controversy",
+      "az": "mübahisə doğurmaq",
+      "ipa": "/spɑːk ˈkɒntrəvɜːsi/",
+      "phoneticHintAz": "«spak KON-trı-vö-si» — cəmiyyətdə qızğın fikir ayrılığı alovlandırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "flame",
+      "collocationEn": "spark fierce controversy",
+      "collocationAz": "kəskin mübahisə yaratmaq",
+      "exampleEn": "Proposals to replace human examiners with automated software immediately spark controversy.",
+      "exampleAz": "İnsan imtahan götürənlərini avtomatlaşdırılmış proqramla əvəz etmək təklifləri dərhal mübahisə doğurur.",
+      "clozeBlankEn": "spark controversy",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_col_garner_support",
+      "en": "garner support",
+      "az": "dəstək toplamaq",
+      "ipa": "/ˈɡɑːnə səˈpɔːt/",
+      "phoneticHintAz": "«QA-nı sı-POT» — bir təşəbbüs ətrafında geniş razılıq və tərəfdar qazanmaq",
+      "partOfSpeech": "phrase",
+      "icon": "thumbs_up",
+      "collocationEn": "garner widespread support",
+      "collocationAz": "geniş dəstək qazanmaq",
+      "exampleEn": "Pedestrian-only streets often garner support once local shopkeepers see higher foot traffic.",
+      "exampleAz": "Yerli mağaza sahibləri piyada axınının artdığını gördükdən sonra piyada küçələri tez-tez dəstək toplayır.",
+      "clozeBlankEn": "garner support",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_col_exert_pressure",
+      "en": "exert pressure",
+      "az": "təzyiq göstərmək",
+      "ipa": "/ɪɡˈzɜːt ˈpreʃə/",
+      "phoneticHintAz": "«iq-ZÖT PRE-şı» — dəyişikliyə nail olmaq üçün təsir mexanizmindən istifadə etmək",
+      "partOfSpeech": "phrase",
+      "icon": "zap",
+      "collocationEn": "exert pressure on manufacturers",
+      "collocationAz": "istehsalçılara təzyiq göstərmək",
+      "exampleEn": "Informed consumers can exert pressure on fashion brands to publish factory wages.",
+      "exampleAz": "Məlumatlı istehlakçılar moda brendlərinə fabrik əməkhaqlarını açıqlamaları üçün təzyiq göstərə bilərlər.",
+      "clozeBlankEn": "exert pressure",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_col_implement_reforms",
+      "en": "implement reforms",
+      "az": "islahatlar həyata keçirmək",
+      "ipa": "/ˈɪmplɪment rɪˈfɔːmz/",
+      "phoneticHintAz": "«İM-pli-ment ri-FOMZ» — planlaşdırılmış sistem dəyişikliklərini praktikada icra etmək",
+      "partOfSpeech": "phrase",
+      "icon": "wrench",
+      "collocationEn": "implement structural reforms",
+      "collocationAz": "struktur islahatları icra etmək",
+      "exampleEn": "Ministries need teacher input before they attempt to implement reforms nationwide.",
+      "exampleAz": "Nazirliklər ölkə üzrə islahatlar həyata keçirməzdən əvvəl müəllimlərin rəyinə ehtiyac duyurlar.",
+      "clozeBlankEn": "implement reforms",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_col_uphold_standards",
+      "en": "uphold standards",
+      "az": "standartları qoruyub saxlamaq",
+      "ipa": "/ʌpˈhəʊld ˈstændədz/",
+      "phoneticHintAz": "«ap-HOULD STƏN-dıdz» — keyfiyyət, təhlükəsizlik və ya etika normalarını yüksək tutmaq",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "uphold ethical standards",
+      "collocationAz": "etik standartları qorumaq",
+      "exampleEn": "Independent newsrooms must uphold standards of verification even during breaking news.",
+      "exampleAz": "Müstəqil redaksiyalar təcili xəbərlər zamanı belə yoxlama standartlarını qoruyub saxlamalıdırlar.",
+      "clozeBlankEn": "uphold standards",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_col_undermine_stability",
+      "en": "undermine stability",
+      "az": "sabitliyi zəiflətmək",
+      "ipa": "/ˌʌndəˈmaɪn stəˈbɪləti/",
+      "phoneticHintAz": "«an-dı-MAYN stı-BİL-ı-ti» — iqtisadi və ya ictimai tarazlığın dayaqlarını sarsıtmaq",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "undermine economic stability",
+      "collocationAz": "iqtisadi sabitliyi sarsıtmaq",
+      "exampleEn": "Persistent inflation can undermine stability by shrinking household purchasing power.",
+      "exampleAz": "Davamlı inflyasiya ailələrin alıcılıq qabiliyyətini kiçildərək sabitliyi zəiflədə bilər.",
+      "clozeBlankEn": "undermine stability",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_col_boost_productivity",
+      "en": "boost productivity",
+      "az": "məhsuldarlığı artırmaq",
+      "ipa": "/buːst ˌprɒdʌkˈtɪvəti/",
+      "phoneticHintAz": "«bust pro-dak-TİV-ı-ti» — eyni vaxt və resursla daha çox dəyər yaratmaq",
+      "partOfSpeech": "phrase",
+      "icon": "zap",
+      "collocationEn": "boost workplace productivity",
+      "collocationAz": "iş yerində məhsuldarlığı yüksəltmək",
+      "exampleEn": "Shorter, focused meetings often boost productivity more effectively than overtime hours.",
+      "exampleAz": "Qısa və məqsədli iclaslar çox vaxt əlavə iş saatlarından daha səmərəli şəkildə məhsuldarlığı artırır.",
+      "clozeBlankEn": "boost productivity",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_col_curtail_spending",
+      "en": "curtail spending",
+      "az": "xərcləri ixtisar etmək",
+      "ipa": "/kɜːˈteɪl ˈspendɪŋ/",
+      "phoneticHintAz": "«kö-TEYL SPEN-din» — büdcə kəsirini önləmək üçün xərcləmələri azaltmaq",
+      "partOfSpeech": "phrase",
+      "icon": "minimize",
+      "collocationEn": "curtail public spending",
+      "collocationAz": "dövlət xərclərini azaltmaq",
+      "exampleEn": "Cities sometimes curtail spending on libraries during recessions, hurting low-income families.",
+      "exampleAz": "Şəhərlər tənəzzül dövründə bəzən kitabxana xərclərini ixtisar edir, bu da aztəminatlı ailələrə zərər vurur.",
+      "clozeBlankEn": "curtail spending",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_col_harness_technology",
+      "en": "harness technology",
+      "az": "texnologiyadan səmərəli yararlanmaq",
+      "ipa": "/ˈhɑːnəs tekˈnɒlədʒi/",
+      "phoneticHintAz": "«HA-nıs tek-NOL-ı-ci» — müasir alətlərin gücünü faydalı məqsədə yönəltmək",
+      "partOfSpeech": "phrase",
+      "icon": "laptop",
+      "collocationEn": "harness clean technology",
+      "collocationAz": "təmiz texnologiyanı işə salmaq",
+      "exampleEn": "Small farms can harness technology such as soil sensors to cut water waste.",
+      "exampleAz": "Kiçik təsərrüfatlar su itkisini azaltmaq üçün torpaq sensorları kimi texnologiyadan səmərəli yararlana bilərlər.",
+      "clozeBlankEn": "harness technology",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_col_bolster_the_economy",
+      "en": "bolster the economy",
+      "az": "iqtisadiyyatı möhkəmləndirmək",
+      "ipa": "/ˈbəʊlstə ði ɪˈkɒnəmi/",
+      "phoneticHintAz": "«BOUL-stı zi i-KON-ı-mi» — iqtisadi artıma və davamlılığa təkan vermək",
+      "partOfSpeech": "phrase",
+      "icon": "coin",
+      "collocationEn": "bolster the local economy",
+      "collocationAz": "yerli iqtisadiyyatı gücləndirmək",
+      "exampleEn": "Year-round cultural tourism can bolster the economy of regional towns.",
+      "exampleAz": "İlboyu mədəni turizm regional şəhərlərin iqtisadiyyatını möhkəmləndirə bilər.",
+      "clozeBlankEn": "bolster the economy",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_col_stem_the_tide",
+      "en": "stem the tide",
+      "az": "axının qarşısını almaq",
+      "ipa": "/stem ðə taɪd/",
+      "phoneticHintAz": "«stem zı tayd» — sürətlə artan mənfi tendensiyanı dayandırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "waves",
+      "collocationEn": "stem the tide of misinformation",
+      "collocationAz": "dezinformasiya dalğasının qarşısını almaq",
+      "exampleEn": "Rural clinics and remote jobs may help stem the tide of youth migration.",
+      "exampleAz": "Kənd klinikaları və uzaqdan iş yerləri gənclərin miqrasiya axınının qarşısını almağa kömək edə bilər.",
+      "clozeBlankEn": "stem the tide",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_col_reap_the_benefits",
+      "en": "reap the benefits",
+      "az": "bəhrəsini görmək (faydalanmaq)",
+      "ipa": "/riːp ðə ˈbenɪfɪts/",
+      "phoneticHintAz": "«rip zı BEN-i-fits» — əvvəllər edilmiş düzgün sərmayənin müsbət nəticələrini toplamaq",
+      "partOfSpeech": "phrase",
+      "icon": "trophy",
+      "collocationEn": "reap the long-term benefits",
+      "collocationAz": "uzunmüddətli bəhrəsini görmək",
+      "exampleEn": "Countries that invest in early childhood nutrition reap the benefits for decades.",
+      "exampleAz": "Erkən uşaqlıq qidalanmasına sərmayə qoyan ölkələr onilliklər boyu bunun bəhrəsini görürlər.",
+      "clozeBlankEn": "reap the benefits",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_col_bear_the_brunt",
+      "en": "bear the brunt",
+      "az": "əsas yükü daşımaq (ən ağır zərbəni almaq)",
+      "ipa": "/beə ðə brʌnt/",
+      "phoneticHintAz": "«beə zı brant» — böhranın və ya dəyişikliyin ən ağır nəticələrinə məruz qalmaq",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "bear the brunt of climate change",
+      "collocationAz": "iqlim dəyişikliyinin əsas yükünü daşımaq",
+      "exampleEn": "Coastal farming communities often bear the brunt of extreme summer droughts.",
+      "exampleAz": "Sahil kənd təsərrüfatı icmaları tez-tez kəskin yay quraqlıqlarının əsas yükünü daşıyırlar.",
+      "clozeBlankEn": "bear the brunt",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_col_pave_the_way",
+      "en": "pave the way",
+      "az": "zəmin yaratmaq (yol açmaq)",
+      "ipa": "/peɪv ðə weɪ/",
+      "phoneticHintAz": "«peyv zı wey» — gələcək irəliləyiş və ya islahat üçün şərait hazırlamaq",
+      "partOfSpeech": "phrase",
+      "icon": "arrow",
+      "collocationEn": "pave the way for reform",
+      "collocationAz": "islahat üçün zəmin yaratmaq",
+      "exampleEn": "Open digital IDs helped pave the way for paperless municipal services.",
+      "exampleAz": "Açıq rəqəmsal şəxsiyyət sistemləri kağızsız bələdiyyə xidmətləri üçün zəmin yaratmağa kömək etdi.",
+      "clozeBlankEn": "pave the way",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_col_tackle_inequality",
+      "en": "tackle inequality",
+      "az": "bərabərsizliklə mübarizə aparmaq",
+      "ipa": "/ˈtækəl ˌɪnɪˈkwɒləti/",
+      "phoneticHintAz": "«TƏK-ıl i-ni-KWOL-ı-ti» — sosial-iqtisadi fərqləri aradan qaldırmaq üçün tədbir görmək",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "effectively tackle inequality",
+      "collocationAz": "bərabərsizliyə qarşı səmərəli mübarizə aparmaq",
+      "exampleEn": "Progressive taxation alone cannot tackle inequality without quality public education.",
+      "exampleAz": "Keyfiyyətli dövlət təhsili olmadan təkcə proqressiv vergiqoyma bərabərsizliklə mübarizə apara bilməz.",
+      "clozeBlankEn": "tackle inequality",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_col_address_the_root_cause",
+      "en": "address the root cause",
+      "az": "kök səbəbi aradan qaldırmaq",
+      "ipa": "/əˈdres ðə ruːt kɔːz/",
+      "phoneticHintAz": "«ı-DRES zı rut koz» — zahiri əlamətləri deyil, problemin əsas mənbəyini həll etmək",
+      "partOfSpeech": "phrase",
+      "icon": "target",
+      "collocationEn": "address the root cause of crime",
+      "collocationAz": "cinayətkarlığın kök səbəbini həll etmək",
+      "exampleEn": "Fines deter littering briefly, yet education is needed to address the root cause.",
+      "exampleAz": "Cərimələr zibilləməni qısamüddətli dayandırır, lakin kök səbəbi aradan qaldırmaq üçün maarifləndirmə lazımdır.",
+      "clozeBlankEn": "address the root cause",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_col_adopt_a_holistic_approach",
+      "en": "adopt a holistic approach",
+      "az": "kompleks yanaşma tətbiq etmək",
+      "ipa": "/əˈdɒpt ə həʊˈlɪstɪk əˈprəʊtʃ/",
+      "phoneticHintAz": "«ı-DOPT ı hou-LİS-tik ı-PROUÇ» — məsələyə tək tərəfdən yox, bütün amillərlə birlikdə baxmaq",
+      "partOfSpeech": "phrase",
+      "icon": "globe",
+      "collocationEn": "adopt a holistic approach to health",
+      "collocationAz": "sağlamlığa kompleks yanaşmaq",
+      "exampleEn": "Hospitals should adopt a holistic approach combining diet, exercise, and mental care.",
+      "exampleAz": "Xəstəxanalar qidalanma, hərəkət və psixoloji qayğını birləşdirən kompleks yanaşma tətbiq etməlidirlər.",
+      "clozeBlankEn": "adopt a holistic approach",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_col_exert_a_profound_influence",
+      "en": "exert a profound influence",
+      "az": "dərin təsir göstərmək",
+      "ipa": "/ɪɡˈzɜːt ə prəˈfaʊnd ˈɪnfluəns/",
+      "phoneticHintAz": "«iq-ZÖT ı prı-FAUND İN-flu-ıns» — uzunmüddətli və köklü dəyişiklik yaratmaq",
+      "partOfSpeech": "phrase",
+      "icon": "sparkles",
+      "collocationEn": "exert a profound influence on youth",
+      "collocationAz": "gənclərə dərin təsir etmək",
+      "exampleEn": "Early mentors often exert a profound influence on a student's academic confidence.",
+      "exampleAz": "Erkən mentorlar tez-tez tələbənin akademik özünəinamına dərin təsir göstərirlər.",
+      "clozeBlankEn": "exert a profound influence",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_col_reach_a_consensus",
+      "en": "reach a consensus",
+      "az": "ortaq razılığa gəlmək",
+      "ipa": "/riːtʃ ə kənˈsensəs/",
+      "phoneticHintAz": "«riç ı kın-SEN-sıs» — bütün tərəflərin qəbul etdiyi yekdil qərara çatmaq",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "reach a global consensus",
+      "collocationAz": "qlobal razılığa gəlmək",
+      "exampleEn": "International panels rarely reach a consensus on carbon pricing overnight.",
+      "exampleAz": "Beynəlxalq komissiyalar karbon qiymətləndirməsi barədə bir gecədə nadir hallarda ortaq razılığa gəlirlər.",
+      "clozeBlankEn": "reach a consensus",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_col_draw_a_distinction",
+      "en": "draw a distinction",
+      "az": "aydın fərq qoymaq",
+      "ipa": "/drɔː ə dɪˈstɪŋkʃən/",
+      "phoneticHintAz": "«dro ı di-STİNK-şın» — bir-birinə bənzəyən iki anlayışı dəqiq ayırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "draw a clear distinction",
+      "collocationAz": "dəqiq sərhəd çəkmək",
+      "exampleEn": "Lawmakers must draw a distinction between harmless satire and deliberate fraud.",
+      "exampleAz": "Qanunvericilər zərərsiz satira ilə qəsdən edilən dələduzluq arasında aydın fərq qoymalıdırlar.",
+      "clozeBlankEn": "draw a distinction",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_col_shed_light_on",
+      "en": "shed light on",
+      "az": "işıq salmaq (aydınlıq gətirmək)",
+      "ipa": "/ʃed laɪt ɒn/",
+      "phoneticHintAz": "«şed layt on» — əvvəllər qaranlıq qalan mövzunu yeni faktlarla izah etmək",
+      "partOfSpeech": "phrase",
+      "icon": "lightbulb",
+      "collocationEn": "shed light on hidden causes",
+      "collocationAz": "gizli səbəblərə aydınlıq gətirmək",
+      "exampleEn": "Recent satellite surveys shed light on how fast mountain glaciers are retreating.",
+      "exampleAz": "Son peyk müşahidələri dağ buzlaqlarının nə qədər sürətlə geri çəkildiyinə işıq salır.",
+      "clozeBlankEn": "shed light on",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_col_set_a_precedent",
+      "en": "set a precedent",
+      "az": "presedent yaratmaq (nümunə qoymaq)",
+      "ipa": "/set ə ˈpresɪdənt/",
+      "phoneticHintAz": "«set ı PRES-i-dınt» — gələcək oxşar hallar üçün istinad olunan ilk qərarı vermək",
+      "partOfSpeech": "phrase",
+      "icon": "landmark",
+      "collocationEn": "set a dangerous precedent",
+      "collocationAz": "təhlükəli presedent yaratmaq",
+      "exampleEn": "The court's ruling on data ownership could set a precedent across the entire region.",
+      "exampleAz": "Məhkəmənin məlumat mülkiyyəti barədə qərarı bütün bölgədə presedent yarada bilər.",
+      "clozeBlankEn": "set a precedent",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_col_place_a_strain_on",
+      "en": "place a strain on",
+      "az": "ağır yük salmaq (gərginləşdirmək)",
+      "ipa": "/pleɪs ə streɪn ɒn/",
+      "phoneticHintAz": "«pleys ı streyn on» — infrastrukturun və ya büdcənin imkanlarını həddindən artıq yükləmək",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "place a heavy strain on hospitals",
+      "collocationAz": "xəstəxanalara ağır yük salmaq",
+      "exampleEn": "Rapid population growth can place a strain on aging water pipes and transit lines.",
+      "exampleAz": "Sürətli əhali artımı köhnəlmiş su borularına və nəqliyyat xətlərinə ağır yük sala bilər.",
+      "clozeBlankEn": "place a strain on",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_col_play_a_pivotal_role",
+      "en": "play a pivotal role",
+      "az": "həlledici rol oynamaq",
+      "ipa": "/pleɪ ə ˈpɪvətəl rəʊl/",
+      "phoneticHintAz": "«pley ı PİV-ı-tıl roul» — nəticənin formalaşmasında mərkəzi əhəmiyyət daşımaq",
+      "partOfSpeech": "phrase",
+      "icon": "key",
+      "collocationEn": "play a pivotal role in recovery",
+      "collocationAz": "bərpada həlledici rol oynamaq",
+      "exampleEn": "Public libraries play a pivotal role in giving teenagers quiet spaces to study.",
+      "exampleAz": "İctimai kitabxanalar yeniyetmələrə sakit dərs mühiti verməkdə həlledici rol oynayırlar.",
+      "clozeBlankEn": "play a pivotal role",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_col_pose_a_dilemma",
+      "en": "pose a dilemma",
+      "az": "çətin seçim qarşısında qoymaq",
+      "ipa": "/pəʊz ə dɪˈlemə/",
+      "phoneticHintAz": "«pouz ı di-LEM-ı» — iki mürəkkəb variant arasında dilemma yaratmaq",
+      "partOfSpeech": "phrase",
+      "icon": "question",
+      "collocationEn": "pose an ethical dilemma",
+      "collocationAz": "etik dilemma yaratmaq",
+      "exampleEn": "Automated hiring tools pose a dilemma between recruitment speed and fairness.",
+      "exampleAz": "Avtomatlaşdırılmış işə qəbul alətləri sürət və ədalətlilik arasında çətin seçim qarşısında qoyur.",
+      "clozeBlankEn": "pose a dilemma",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_col_reconcile_differences",
+      "en": "reconcile differences",
+      "az": "fikir ayrılıqlarını barışdırmaq",
+      "ipa": "/ˈrekənsaɪl ˈdɪfrənsɪz/",
+      "phoneticHintAz": "«REK-ın-sayl DİF-rın-siz» — ziddiyyətli maraqları və mövqeləri uzlaşdırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "link",
+      "collocationEn": "reconcile competing differences",
+      "collocationAz": "ziddiyyətli mövqeləri uzlaşdırmaq",
+      "exampleEn": "Urban planners must reconcile differences between historic preservation and new housing.",
+      "exampleAz": "Şəhər planlaşdırıcıları tarixi irsin qorunması ilə yeni mənzil tikintisi arasındakı fikir ayrılıqlarını barışdırmalıdırlar.",
+      "clozeBlankEn": "reconcile differences",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_col_promote_social_cohesion",
+      "en": "promote social cohesion",
+      "az": "ictimai həmrəyliyi gücləndirmək",
+      "ipa": "/prəˈməʊt ˈsəʊʃəl kəʊˈhiːʒən/",
+      "phoneticHintAz": "«prı-MOUT SOU-şıl kou-Hİ-jın» — fərqli icmalar arasında qarşılıqlı etimad və birliyi artırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "spaces that promote social cohesion",
+      "collocationAz": "ictimai birliyi gücləndirən məkanlar",
+      "exampleEn": "Shared community gardens and sports clubs help promote social cohesion in diverse cities.",
+      "exampleAz": "Ortaq məhəllə bağları və idman klubları müxtəlif tərkibli şəhərlərdə ictimai həmrəyliyi gücləndirməyə kömək edir.",
+      "clozeBlankEn": "promote social cohesion",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_col_safeguard_privacy",
+      "en": "safeguard privacy",
+      "az": "məxfiliyi qorumaq",
+      "ipa": "/ˈseɪfɡɑːd ˈprɪvəsi/",
+      "phoneticHintAz": "«SEYF-qad PRİV-ı-si» — fərdi rəqəmsal məlumatların sui-istifadəsini önləmək",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "laws to safeguard privacy",
+      "collocationAz": "məxfiliyi qoruyan qanunlar",
+      "exampleEn": "Strong encryption standards are essential to safeguard privacy in digital banking.",
+      "exampleAz": "Güclü şifrələmə standartları rəqəmsal bankçılıqda məxfiliyi qorumaq üçün zəruridir.",
+      "clozeBlankEn": "safeguard privacy",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_col_stifle_creativity",
+      "en": "stifle creativity",
+      "az": "yaradıcılığı boğmaq",
+      "ipa": "/ˈstaɪfəl ˌkriːeɪˈtɪvəti/",
+      "phoneticHintAz": "«STAY-fıl kri-ey-TİV-ı-ti» — həddən artıq sərt qaydalarla yeni ideyaların qarşısını kəsmək",
+      "partOfSpeech": "phrase",
+      "icon": "close",
+      "collocationEn": "rigid exams stifle creativity",
+      "collocationAz": "sərt imtahanlar yaradıcılığı boğur",
+      "exampleEn": "Overly standardized testing can stifle creativity in primary school classrooms.",
+      "exampleAz": "Həddən artıq standartlaşdırılmış testlər ibtidai siniflərdə yaradıcılığı boğa bilər.",
+      "clozeBlankEn": "stifle creativity",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_col_deter_crime",
+      "en": "deter crime",
+      "az": "cinayətkarlığın qarşısını almaq",
+      "ipa": "/dɪˈtɜː kraɪm/",
+      "phoneticHintAz": "«di-TÖ kraym» — profilaktika və ədalətli nəzarətlə qanun pozuntularını önləmək",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "lighting helps deter crime",
+      "collocationAz": "işıqlandırma cinayəti önləyir",
+      "exampleEn": "Well-lit streets and active youth centers deter crime more effectively than harsh fines alone.",
+      "exampleAz": "Yaxşı işıqlandırılmış küçələr və fəal gənclər mərkəzləri təkcə sərt cərimələrdən daha yaxşı cinayətkarlığın qarşısını alır.",
+      "clozeBlankEn": "deter crime",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_col_reshape_the_landscape",
+      "en": "reshape the landscape",
+      "az": "mənzərəni köklü dəyişdirmək",
+      "ipa": "/ˌriːˈʃeɪp ðə ˈlændskeɪp/",
+      "phoneticHintAz": "«ri-ŞEYP zı LƏND-skeyp» — bir sənayeni və ya sahəni tamamilə yenidən formalaşdırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "globe",
+      "collocationEn": "reshape the media landscape",
+      "collocationAz": "media sahəsini köklü dəyişmək",
+      "exampleEn": "Affordable solar panels continue to reshape the landscape of global electricity markets.",
+      "exampleAz": "Əlçatan günəş panelləri qlobal elektrik bazarlarının mənzərəsini köklü dəyişdirməyə davam edir.",
+      "clozeBlankEn": "reshape the landscape",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_col_spur_economic_growth",
+      "en": "spur economic growth",
+      "az": "iqtisadi artıma təkan vermək",
+      "ipa": "/spɜːr ˌiːkəˈnɒmɪk ɡrəʊθ/",
+      "phoneticHintAz": "«spör i-kı-NOM-ik qrous» — biznes fəallığını və yeni iş yerlərini sürətləndirmək",
+      "partOfSpeech": "phrase",
+      "icon": "zap",
+      "collocationEn": "infrastructure to spur economic growth",
+      "collocationAz": "iqtisadi artımı sürətləndirən infrastruktur",
+      "exampleEn": "Modern rail links between ports and inland factories can spur economic growth.",
+      "exampleAz": "Limanlarla daxili fabriklər arasındakı müasir dəmir yolu xətləri iqtisadi artıma təkan verə bilər.",
+      "clozeBlankEn": "spur economic growth",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_col_alleviate_congestion",
+      "en": "alleviate congestion",
+      "az": "tıxacı azaltmaq (nəqliyyatı rahatlatmaq)",
+      "ipa": "/əˈliːvieɪt kənˈdʒestʃən/",
+      "phoneticHintAz": "«ı-Lİ-vi-eyt kın-CES-çın» — şəhər yollarındakı sıxlığı yüngülləşdirmək",
+      "partOfSpeech": "phrase",
+      "icon": "bus",
+      "collocationEn": "bus lanes alleviate congestion",
+      "collocationAz": "avtobus zolaqları tıxacı azaldır",
+      "exampleEn": "Dedicated metro extensions alleviate congestion far more reliably than extra parking garages.",
+      "exampleAz": "Xüsusi metro genişlənmələri əlavə dayanacaqlardan qat-qat etibarlı şəkildə tıxacı azaldır.",
+      "clozeBlankEn": "alleviate congestion",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_col_reverse_the_trend",
+      "en": "reverse the trend",
+      "az": "meyli tərsinə çevirmək",
+      "ipa": "/rɪˈvɜːs ðə trend/",
+      "phoneticHintAz": "«ri-VÖS zı trend» — davam edən mənfi gedişatı dayandırıb əks istiqamətə yönəltmək",
+      "partOfSpeech": "phrase",
+      "icon": "arrow_left",
+      "collocationEn": "policies to reverse the trend",
+      "collocationAz": "gedişatı dəyişən tədbirlər",
+      "exampleEn": "School meal reforms are essential to reverse the trend of rising childhood obesity.",
+      "exampleAz": "Məktəb qidalanması islahatları artan uşaq piylənməsi meylini tərsinə çevirmək üçün vacibdir.",
+      "clozeBlankEn": "reverse the trend",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_col_shoulder_responsibility",
+      "en": "shoulder responsibility",
+      "az": "məsuliyyəti çiyinlərinə götürmək",
+      "ipa": "/ˈʃəʊldə rɪˌspɒnsəˈbɪləti/",
+      "phoneticHintAz": "«ŞOUL-dı ri-spon-sı-BİL-ı-ti» — böyük ictimai və ya maliyyə öhdəliyi qəbul etmək",
+      "partOfSpeech": "phrase",
+      "icon": "briefcase",
+      "collocationEn": "shoulder greater responsibility",
+      "collocationAz": "daha böyük məsuliyyət daşımaq",
+      "exampleEn": "Large packaging corporations should shoulder responsibility for recycling their plastic waste.",
+      "exampleAz": "İri qablaşdırma korporasiyaları plastik tullantılarının təkrar emalı məsuliyyətini çiyinlərinə götürməlidirlər.",
+      "clozeBlankEn": "shoulder responsibility",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_col_withstand_scrutiny",
+      "en": "withstand scrutiny",
+      "az": "ciddi yoxlamaya tab gətirmək",
+      "ipa": "/wɪðˈstænd ˈskruːtəni/",
+      "phoneticHintAz": "«wiz-STƏND SKRU-tı-ni» — tənqidi araşdırma qarşısında əsaslı və etibarlı qalmaq",
+      "partOfSpeech": "phrase",
+      "icon": "check",
+      "collocationEn": "claims fail to withstand scrutiny",
+      "collocationAz": "iddiaların yoxlamaya davam gətirməməsi",
+      "exampleEn": "Only arguments backed by transparent data can withstand scrutiny in academic debates.",
+      "exampleAz": "Yalnız şəffaf məlumatlarla dəstəklənən arqumentlər akademik mübahisələrdə ciddi yoxlamaya tab gətirə bilər.",
+      "clozeBlankEn": "withstand scrutiny",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,962 @@
+{
+  "id": "b2-idioms-speaking",
+  "cefrLevel": "B2",
+  "titleAz": "IELTS Speaking İdiomları və Təbii İfadələr",
+  "titleEn": "IELTS Speaking Idioms & Natural Expressions",
+  "descriptionAz": "IELTS Speaking Part 2 və 3-də təbii, səlis və yüksək ballı cavablar üçün 50 seçmə idiom və danışıq ifadəsi.",
+  "theme": "saffron",
+  "icon": "mic",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.5 • Speaking",
+  "words": [
+    {
+      "id": "vlex_idm_once_in_a_blue_moon",
+      "en": "once in a blue moon",
+      "az": "çox nadir hallarda",
+      "ipa": "/wʌns ɪn ə bluː muːn/",
+      "phoneticHintAz": "«wans in ı blu mun» — demək olar ki, ildə bir dəfə baş verən hadisə üçün idiom",
+      "partOfSpeech": "phrase",
+      "icon": "moon",
+      "collocationEn": "visit once in a blue moon",
+      "collocationAz": "çox nadir hallarda baş çəkmək",
+      "exampleEn": "I eat fast food only once in a blue moon, usually while traveling.",
+      "exampleAz": "Mən yalnız çox nadir hallarda, adətən səyahətdə olarkən fast-fud yeyirəm.",
+      "clozeBlankEn": "once in a blue moon",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_blessing_in_disguise",
+      "en": "a blessing in disguise",
+      "az": "gizli xeyir (sonradan yaxşı nəticələnən)",
+      "ipa": "/ə ˈblesɪŋ ɪn dɪsˈɡaɪz/",
+      "phoneticHintAz": "«ı BLES-in in dis-QAYZ» — əvvəl pis görünsə də sonradan fayda gətirən vəziyyət",
+      "partOfSpeech": "phrase",
+      "icon": "sparkles",
+      "collocationEn": "turn out to be a blessing in disguise",
+      "collocationAz": "sonradan xeyirə çevrilmək",
+      "exampleEn": "Missing that flight was a blessing in disguise because I met my future business partner at the gate.",
+      "exampleAz": "Həmin reysi qaçırmaq gizli xeyir oldu, çünki qapıda gələcək biznes tərəfdaşımla tanış oldum.",
+      "clozeBlankEn": "a blessing in disguise",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_break_the_ice",
+      "en": "break the ice",
+      "az": "buzları əritmək (söhbət açmaq)",
+      "ipa": "/breɪk ði aɪs/",
+      "phoneticHintAz": "«breyk zi ays» — ilk görüşdə gərginliyi aradan qaldıraraq səmimi mühit yaratmaq",
+      "partOfSpeech": "phrase",
+      "icon": "smile",
+      "collocationEn": "tell a joke to break the ice",
+      "collocationAz": "buzları əritmək üçün zarafat etmək",
+      "exampleEn": "Our trainer used a quick team game to break the ice on the first morning.",
+      "exampleAz": "Təlimçimiz ilk səhər buzları əritmək üçün qısa komanda oyunu keçirdi.",
+      "clozeBlankEn": "break the ice",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_hit_the_nail_on_the_head",
+      "en": "hit the nail on the head",
+      "az": "düz hədəfə vurmaq (tam doğru demək)",
+      "ipa": "/hɪt ðə neɪl ɒn ðə hed/",
+      "phoneticHintAz": "«hit zı neyl on zı hed» — problemin əsl səbəbini dəqiqliklə ifadə etmək",
+      "partOfSpeech": "phrase",
+      "icon": "target",
+      "collocationEn": "really hit the nail on the head",
+      "collocationAz": "lap yerində vurğulamaq",
+      "exampleEn": "You hit the nail on the head when you pointed out how rent shapes career choices.",
+      "exampleAz": "Kirayənin karyera seçimlərini necə formalaşdırdığını qeyd edəndə düz hədəfə vurdun.",
+      "clozeBlankEn": "hit the nail on the head",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_best_of_both_worlds",
+      "en": "the best of both worlds",
+      "az": "hər iki tərəfin üstünlüyü",
+      "ipa": "/ðə best əv bəʊθ wɜːldz/",
+      "phoneticHintAz": "«zı best ıv bous wöldz» — iki fərqli seçimin ən yaxşı cəhətlərini eyni anda əldə etmək",
+      "partOfSpeech": "phrase",
+      "icon": "star",
+      "collocationEn": "enjoy the best of both worlds",
+      "collocationAz": "hər iki imkanın faydasından yararlanmaq",
+      "exampleEn": "Hybrid work gives parents the best of both worlds: office teamwork and family time.",
+      "exampleAz": "Hibrid iş valideynlərə hər iki tərəfin üstünlüyünü verir: ofis əməkdaşlığı və ailə vaxtı.",
+      "clozeBlankEn": "the best of both worlds",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_idm_cut_corners",
+      "en": "cut corners",
+      "az": "keyfiyyətdən kəsmək (asan yola qaçmaq)",
+      "ipa": "/kʌt ˈkɔːnəz/",
+      "phoneticHintAz": "«kat KO-nız» — vaxt və ya pul qazanmaq naminə işi səhlənkar görmək",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "never cut corners on safety",
+      "collocationAz": "təhlükəsizlikdə güzəştə getməmək",
+      "exampleEn": "Contractors who cut corners during construction create costly repairs later.",
+      "exampleAz": "Tikinti zamanı keyfiyyətdən kəsən podratçılar sonradan bahalı təmirlərə səbəb olurlar.",
+      "clozeBlankEn": "cut corners",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_idm_cost_an_arm_and_a_leg",
+      "en": "cost an arm and a leg",
+      "az": "od qiymətinə olmaq (çox baha)",
+      "ipa": "/kɒst ən ɑːm ənd ə leɡ/",
+      "phoneticHintAz": "«kost ın am ınd ı leq» — gündəlik danışıqda həddən artıq yüksək qiyməti bildirir",
+      "partOfSpeech": "phrase",
+      "icon": "wallet",
+      "collocationEn": "flights cost an arm and a leg",
+      "collocationAz": "biletlərin od qiymətinə olması",
+      "exampleEn": "Renting a flat near the central campus can cost an arm and a leg.",
+      "exampleAz": "Mərkəzi kampusun yaxınlığında mənzil kirayələmək od qiymətinə başa gələ bilər.",
+      "clozeBlankEn": "cost an arm and a leg",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_idm_get_out_of_hand",
+      "en": "get out of hand",
+      "az": "nəzarətdən çıxmaq",
+      "ipa": "/ɡet aʊt əv hænd/",
+      "phoneticHintAz": "«qet aut ıv hənd» — vəziyyətin idarəedilməz həddə çatması",
+      "partOfSpeech": "phrase",
+      "icon": "flame",
+      "collocationEn": "costs get out of hand",
+      "collocationAz": "xərclərin nəzarətdən çıxması",
+      "exampleEn": "Online debates can quickly get out of hand when moderators step away.",
+      "exampleAz": "Moderatorlar uzaqlaşdıqda onlayn mübahisələr tez nəzarətdən çıxa bilər.",
+      "clozeBlankEn": "get out of hand",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_idm_go_the_extra_mile",
+      "en": "go the extra mile",
+      "az": "əlavə səy göstərmək",
+      "ipa": "/ɡəʊ ði ˈekstrə maɪl/",
+      "phoneticHintAz": "«qou zi EK-strı mayl» — tələb olunandan artığını edərək seçilmək",
+      "partOfSpeech": "phrase",
+      "icon": "trophy",
+      "collocationEn": "willing to go the extra mile",
+      "collocationAz": "əlavə səy göstərməyə hazır",
+      "exampleEn": "Our hotel host decided to go the extra mile by drawing a map of local bakeries.",
+      "exampleAz": "Otel ev sahibimiz yerli çörəkxanaların xəritəsini çəkməklə əlavə səy göstərməyə qərar verdi.",
+      "clozeBlankEn": "go the extra mile",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_idm_on_the_same_page",
+      "en": "on the same page",
+      "az": "eyni fikirdə (ortaq anlayışda)",
+      "ipa": "/ɒn ðə seɪm peɪdʒ/",
+      "phoneticHintAz": "«on zı seym peyc» — komandada hamının eyni məqsəd və planı paylaşması",
+      "partOfSpeech": "phrase",
+      "icon": "check",
+      "collocationEn": "get everyone on the same page",
+      "collocationAz": "hamını ortaq anlayışa gətirmək",
+      "exampleEn": "A ten-minute Monday check-in keeps the whole design team on the same page.",
+      "exampleAz": "Bazar ertəsi on dəqiqəlik qısa görüş bütün dizayn komandasını eyni fikirdə saxlayır.",
+      "clozeBlankEn": "on the same page",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_idm_piece_of_cake",
+      "en": "piece of cake",
+      "az": "su içmək kimi asan",
+      "ipa": "/piːs əv keɪk/",
+      "phoneticHintAz": "«pis ıv keyk» — çox rahatlıqla yerinə yetirilən tapşırıq üçün ifadə",
+      "partOfSpeech": "phrase",
+      "icon": "smile",
+      "collocationEn": "be a piece of cake",
+      "collocationAz": "çox asan olmaq",
+      "exampleEn": "After practicing for three months, the driving theory test felt like a piece of cake.",
+      "exampleAz": "Üç ay məşq etdikdən sonra sürücülük nəzəriyyəsi imtahanı su içmək kimi asan gəldi.",
+      "clozeBlankEn": "piece of cake",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_idm_burn_the_midnight_oil",
+      "en": "burn the midnight oil",
+      "az": "gecə yarısınadək çalışmaq",
+      "ipa": "/bɜːn ðə ˈmɪdnaɪt ɔɪl/",
+      "phoneticHintAz": "«bön zı MİD-nayt oyl» — imtahan və ya layihə üçün gec saatlara qədər oyaq qalmaq",
+      "partOfSpeech": "phrase",
+      "icon": "flame",
+      "collocationEn": "burn the midnight oil before finals",
+      "collocationAz": "finaldan əvvəl gecə yarısınadək oxumaq",
+      "exampleEn": "During finals week, many architecture students burn the midnight oil finishing models.",
+      "exampleAz": "Final həftəsində bir çox memarlıq tələbəsi maketləri bitirmək üçün gecə yarısınadək çalışır.",
+      "clozeBlankEn": "burn the midnight oil",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_idm_think_outside_the_box",
+      "en": "think outside the box",
+      "az": "qəlibdən kənar düşünmək",
+      "ipa": "/θɪŋk ˌaʊtˈsaɪd ðə bɒks/",
+      "phoneticHintAz": "«sink aut-SAYD zı boks» — yaradıcı və qeyri-standart həll yolları tapmaq",
+      "partOfSpeech": "phrase",
+      "icon": "lightbulb",
+      "collocationEn": "encourage teams to think outside the box",
+      "collocationAz": "komandaları yaradıcı düşünməyə həvəsləndirmək",
+      "exampleEn": "Small startups survive by forcing founders to think outside the box.",
+      "exampleAz": "Kiçik startaplar qurucuları qəlibdən kənar düşünməyə məcbur edərək ayaqda qalırlar.",
+      "clozeBlankEn": "think outside the box",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_idm_breath_of_fresh_air",
+      "en": "a breath of fresh air",
+      "az": "təzə nəfəs (yenilik gətirən)",
+      "ipa": "/ə breθ əv freʃ eə/",
+      "phoneticHintAz": "«ı bres ıv freş eə» — darıxdırıcı rutinə canlılıq və müsbət fərq qatan şəxs və ya ideya",
+      "partOfSpeech": "phrase",
+      "icon": "leaf",
+      "collocationEn": "be a breath of fresh air",
+      "collocationAz": "təzə nəfəs olmaq",
+      "exampleEn": "Our new literature teacher was a breath of fresh air after years of dry lectures.",
+      "exampleAz": "Yeni ədəbiyyat müəllimimiz illərlə davam edən quru mühazirələrdən sonra təzə nəfəs oldu.",
+      "clozeBlankEn": "a breath of fresh air",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_bite_off_more_than_you_can_chew",
+      "en": "bite off more than you can chew",
+      "az": "gücündən artıq yük götürmək",
+      "ipa": "/baɪt ɒf mɔː ðən juː kæn tʃuː/",
+      "phoneticHintAz": "«bayt of mo zın yu kən çu» — eyni anda öhdəsindən gələ bilməyəcəyi qədər işə girişmək",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "careful not to bite off more than you can chew",
+      "collocationAz": "artıq yük götürməməyə diqqət etmək",
+      "exampleEn": "By joining three clubs while working part-time, I realized I might bite off more than I can chew.",
+      "exampleAz": "Yarımştat işləyərkən üç kluba qoşulmaqla gücündən artıq yük götürə biləcəyimi anladım.",
+      "clozeBlankEn": "bite off more than I can chew",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_idm_call_it_a_day",
+      "en": "call it a day",
+      "az": "günü yekunlaşdırmaq (işi bitirmək)",
+      "ipa": "/kɔːl ɪt ə deɪ/",
+      "phoneticHintAz": "«kol it ı dey» — kifayət qədər çalışdıqdan sonra fasilə verməyə qərar vermək",
+      "partOfSpeech": "phrase",
+      "icon": "sunset",
+      "collocationEn": "decide to call it a day",
+      "collocationAz": "işi bitirməyə qərar vermək",
+      "exampleEn": "We revised four chapters this afternoon, so let's call it a day and get some tea.",
+      "exampleAz": "Bu günortadan sonra dörd fəsli təkrarladıq, gəl günü yekunlaşdırıb çay içək.",
+      "clozeBlankEn": "call it a day",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_idm_come_rain_or_shine",
+      "en": "come rain or shine",
+      "az": "hər nə olursa olsun (hava necə olsa da)",
+      "ipa": "/kʌm reɪn ɔː ʃaɪn/",
+      "phoneticHintAz": "«kam reyn o şayn» — şəraitdən asılı olmayaraq mütəmadi davam etmək",
+      "partOfSpeech": "phrase",
+      "icon": "umbrella",
+      "collocationEn": "jog every morning come rain or shine",
+      "collocationAz": "hava necə olsa da hər səhər qaçmaq",
+      "exampleEn": "My grandfather walks along the boulevard at seven every morning, come rain or shine.",
+      "exampleAz": "Babam hər səhər saat yeddidə, hava necə olursa olsun, bulvar boyu gəzir.",
+      "clozeBlankEn": "come rain or shine",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_down_to_earth",
+      "en": "down to earth",
+      "az": "səmimi və təvazökar (realist)",
+      "ipa": "/daʊn tuː ɜːθ/",
+      "phoneticHintAz": "«daun tu ös» — özündənrazı olmayan, sadə və praktik düşüncəli insan",
+      "partOfSpeech": "phrase",
+      "icon": "smile",
+      "collocationEn": "genuinely down to earth",
+      "collocationAz": "həqiqətən təvazökar",
+      "exampleEn": "Despite winning international prizes, the director stayed remarkably down to earth.",
+      "exampleAz": "Beynəlxalq mükafatlar qazanmasına baxmayaraq, rejissor son dərəcə səmimi və təvazökar qaldı.",
+      "clozeBlankEn": "down to earth",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_every_cloud_has_a_silver_lining",
+      "en": "every cloud has a silver lining",
+      "az": "hər şər işdə bir xeyir var",
+      "ipa": "/ˈevri klaʊd hæz ə ˈsɪlvə ˈlaɪnɪŋ/",
+      "phoneticHintAz": "«EV-ri klaud həz ı SİL-vı LAY-nin» — çətin dövrün belə gizli müsbət tərəfi olduğunu bildirir",
+      "partOfSpeech": "phrase",
+      "icon": "sunrise",
+      "collocationEn": "remember that every cloud has a silver lining",
+      "collocationAz": "hər çətinliyin yaxşı tərəfini xatırlamaq",
+      "exampleEn": "Losing my summer internship hurt, yet every cloud has a silver lining: I built my own portfolio.",
+      "exampleAz": "Yay təcrübəmi itirmək məni üzdü, amma hər şər işdə bir xeyir var: öz portfoliomu qurdum.",
+      "clozeBlankEn": "every cloud has a silver lining",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_face_the_music",
+      "en": "face the music",
+      "az": "nəticəyə qatlanmaq (cavab vermək)",
+      "ipa": "/feɪs ðə ˈmjuːzɪk/",
+      "phoneticHintAz": "«feys zı MYU-zik» — etdiyi səhvin xoşagəlməz məsuliyyətini qəbul etmək",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "step up and face the music",
+      "collocationAz": "məsuliyyəti üzərinə götürmək",
+      "exampleEn": "Instead of hiding the budget error, the manager chose to face the music immediately.",
+      "exampleAz": "Büdcə səhvini gizlətmək əvəzinə, menecer dərhal nəticəyə qatlanmağı seçdi.",
+      "clozeBlankEn": "face the music",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_idm_get_cold_feet",
+      "en": "get cold feet",
+      "az": "son anda tərəddüd etmək (qorxmaq)",
+      "ipa": "/ɡet kəʊld fiːt/",
+      "phoneticHintAz": "«qet kould fit» — vacib addım ərəfəsində qəfildən cəsarətini itirmək",
+      "partOfSpeech": "phrase",
+      "icon": "snowflake",
+      "collocationEn": "get cold feet before presenting",
+      "collocationAz": "təqdimatdan əvvəl tərəddüd etmək",
+      "exampleEn": "Many entrepreneurs get cold feet right before signing their first office lease.",
+      "exampleAz": "Bir çox sahibkar ilk ofis icarəsini imzalamazdan dərhal əvvəl son anda tərəddüd edir.",
+      "clozeBlankEn": "get cold feet",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_idm_in_hot_water",
+      "en": "in hot water",
+      "az": "çətin vəziyyətdə (başı bəlada)",
+      "ipa": "/ɪn hɒt ˈwɔːtə/",
+      "phoneticHintAz": "«in hot WO-tı» — qayda pozuntusu və ya səhvə görə problemlə üzləşmək",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "land in hot water",
+      "collocationAz": "çətin vəziyyətə düşmək",
+      "exampleEn": "The company landed in hot water after leaking customer email addresses.",
+      "exampleAz": "Şirkət müştəri elektron poçt ünvanlarını sızdırdıqdan sonra çətin vəziyyətə düşdü.",
+      "clozeBlankEn": "in hot water",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_idm_keep_an_eye_on",
+      "en": "keep an eye on",
+      "az": "göz qoymaq (nəzarət etmək)",
+      "ipa": "/kiːp ən aɪ ɒn/",
+      "phoneticHintAz": "«kip ın ay on» — bir şeyi və ya şəxsi diqqətlə izləmək",
+      "partOfSpeech": "phrase",
+      "icon": "search",
+      "collocationEn": "keep an eye on expenses",
+      "collocationAz": "xərclərə nəzarət etmək",
+      "exampleEn": "Could you keep an eye on my suitcase while I buy two train tickets?",
+      "exampleAz": "Mən iki qatar bileti alarkən çamadanıma göz qoya bilərsən?",
+      "clozeBlankEn": "keep an eye on",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_idm_learn_the_ropes",
+      "en": "learn the ropes",
+      "az": "işin incəliklərini öyrənmək",
+      "ipa": "/lɜːn ðə rəʊps/",
+      "phoneticHintAz": "«lön zı roups» — yeni iş yerində və ya sahədə əsas qaydaları mənimsəmək",
+      "partOfSpeech": "phrase",
+      "icon": "compass",
+      "collocationEn": "take a month to learn the ropes",
+      "collocationAz": "qaydalara öyrəşmək üçün bir ay çəkmək",
+      "exampleEn": "It took me about three weeks to learn the ropes at the hospital pharmacy.",
+      "exampleAz": "Xəstəxana aptekində işin incəliklərini öyrənməyim təxminən üç həftə çəkdi.",
+      "clozeBlankEn": "learn the ropes",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_idm_make_ends_meet",
+      "en": "make ends meet",
+      "az": "dolanışığı güclə çıxarmaq",
+      "ipa": "/meɪk endz miːt/",
+      "phoneticHintAz": "«meyk endz mit» — qazancını əsas aylıq xərclərə çatdırmağa çalışmaq",
+      "partOfSpeech": "phrase",
+      "icon": "wallet",
+      "collocationEn": "struggle to make ends meet",
+      "collocationAz": "dolanışığı güclə təmin etmək",
+      "exampleEn": "Rising grocery bills make it harder for retired couples to make ends meet.",
+      "exampleAz": "Artan ərzaq xərcləri təqaüdçü cütlüklər üçün dolanışığı çıxarmağı çətinləşdirir.",
+      "clozeBlankEn": "make ends meet",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_idm_miss_the_boat",
+      "en": "miss the boat",
+      "az": "fürsəti əldən vermək",
+      "ipa": "/mɪs ðə bəʊt/",
+      "phoneticHintAz": "«mis zı bout» — gecikdiyinə görə yaxşı imkanı qaçırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "waves",
+      "collocationEn": "wait too long and miss the boat",
+      "collocationAz": "çox gözləyib fürsəti qaçırmaq",
+      "exampleEn": "If you wait until Friday to apply for the scholarship, you might miss the boat.",
+      "exampleAz": "Təqaüdə müraciət etmək üçün cümə gününə qədər gözləsən, fürsəti əldən verə bilərsən.",
+      "clozeBlankEn": "miss the boat",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_idm_no_pain_no_gain",
+      "en": "no pain no gain",
+      "az": "zəhmətsiz nəticə olmaz",
+      "ipa": "/nəʊ peɪn nəʊ ɡeɪn/",
+      "phoneticHintAz": "«nou peyn nou qeyn» — uğur qazanmaq üçün əziyyət çəkməyin vacibliyini bildirir",
+      "partOfSpeech": "phrase",
+      "icon": "trophy",
+      "collocationEn": "believe in no pain no gain",
+      "collocationAz": "zəhmətsiz uğur olmadığına inanmaq",
+      "exampleEn": "Training for a marathon at dawn is tough, yet as coaches say, no pain no gain.",
+      "exampleAz": "Sübh tezdən marafona hazırlaşmaq çətindir, amma məşqçilərin dediyi kimi, zəhmətsiz nəticə olmaz.",
+      "clozeBlankEn": "no pain no gain",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_idm_off_the_beaten_track",
+      "en": "off the beaten track",
+      "az": "turistlərdən uzaq (gizli guşə)",
+      "ipa": "/ɒf ðə ˈbiːtən træk/",
+      "phoneticHintAz": "«of zı Bİ-tın trək» — kütləvi marşrutlardan kənarda qalan sakit, kəşf olunmamış yer",
+      "partOfSpeech": "phrase",
+      "icon": "map",
+      "collocationEn": "villages off the beaten track",
+      "collocationAz": "kənar sakit kəndlər",
+      "exampleEn": "We rented a small car to explore mountain villages far off the beaten track.",
+      "exampleAz": "Turistlərdən uzaq dağ kəndlərini kəşf etmək üçün kiçik maşın icarəyə götürdük.",
+      "clozeBlankEn": "off the beaten track",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_idm_on_cloud_nine",
+      "en": "on cloud nine",
+      "az": "xoşbəxtlikdən göylərdə uçmaq",
+      "ipa": "/ɒn klaʊd naɪn/",
+      "phoneticHintAz": "«on klaud nayn» — son dərəcə sevincli və qürurlu əhvalda olmaq",
+      "partOfSpeech": "phrase",
+      "icon": "smile",
+      "collocationEn": "feel on cloud nine",
+      "collocationAz": "hədsiz xoşbəxt hiss etmək",
+      "exampleEn": "When the IELTS Band 8 score arrived, Layla was completely on cloud nine.",
+      "exampleAz": "IELTS 8 bal nəticəsi gələndə Leyla xoşbəxtlikdən göylərdə uçurdu.",
+      "clozeBlankEn": "on cloud nine",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_out_of_the_blue",
+      "en": "out of the blue",
+      "az": "gözlənilmədən (qəfildən)",
+      "ipa": "/aʊt əv ðə bluː/",
+      "phoneticHintAz": "«aut ıv zı blu» — heç bir əlamət olmadan anidən baş verən hadisə",
+      "partOfSpeech": "phrase",
+      "icon": "zap",
+      "collocationEn": "call out of the blue",
+      "collocationAz": "qəfildən zəng etmək",
+      "exampleEn": "An old university roommate messaged me completely out of the blue yesterday.",
+      "exampleAz": "Köhnə universitet otaq yoldaşım dünən mənə tamamilə gözlənilmədən mesaj yazdı.",
+      "clozeBlankEn": "out of the blue",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_pull_someones_leg",
+      "en": "pull someone's leg",
+      "az": "biri ilə zarafat etmək (sataşmaq)",
+      "ipa": "/pʊl ˈsʌmwʌnz leɡ/",
+      "phoneticHintAz": "«pul SAM-wanz leq» — yüngülcə aldatmağa çalışaraq zarafatlaşmaq",
+      "partOfSpeech": "phrase",
+      "icon": "smile",
+      "collocationEn": "just pulling your leg",
+      "collocationAz": "sadəcə zarafat etmək",
+      "exampleEn": "Relax, I was only pulling your leg when I said the flight left without us.",
+      "exampleAz": "Rahat ol, təyyarənin bizsiz uçduğunu deyəndə sadəcə səninlə zarafat edirdim.",
+      "clozeBlankEn": "pulling your leg",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_put_all_your_eggs_in_one_basket",
+      "en": "put all your eggs in one basket",
+      "az": "bütün şansı bir yerə bağlamaq",
+      "ipa": "/pʊt ɔːl jɔːr eɡz ɪn wʌn ˈbɑːskɪt/",
+      "phoneticHintAz": "«put ol yor eqz in wan BAS-kit» — bütün resurs və ümidi tək bir plana yatırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "egg",
+      "collocationEn": "avoid putting all your eggs in one basket",
+      "collocationAz": "tək varianta güvənməmək",
+      "exampleEn": "Applying to five universities ensures you do not put all your eggs in one basket.",
+      "exampleAz": "Beş universitetə müraciət etmək bütün şansını bir yerə bağlamamağını təmin edir.",
+      "clozeBlankEn": "put all your eggs in one basket",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_idm_ring_a_bell",
+      "en": "ring a bell",
+      "az": "tanış gəlmək (yada düşmək)",
+      "ipa": "/rɪŋ ə bel/",
+      "phoneticHintAz": "«rin ı bel» — adı və ya üzü haradansa xatırlamaq, amma tam dəqiq bilməmək",
+      "partOfSpeech": "phrase",
+      "icon": "question",
+      "collocationEn": "name rings a bell",
+      "collocationAz": "adın tanış gəlməsi",
+      "exampleEn": "That author's surname definitely rings a bell, though I have not read her latest book.",
+      "exampleAz": "Həmin müəllifin soyadı mütləq tanış gəlir, amma son kitabını oxumamışam.",
+      "clozeBlankEn": "rings a bell",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_see_eye_to_eye",
+      "en": "see eye to eye",
+      "az": "ortaq məxrəcə gəlmək (həmfikir olmaq)",
+      "ipa": "/siː aɪ tuː aɪ/",
+      "phoneticHintAz": "«si ay tu ay» — bir məsələdə tam eyni mövqedə olmaq",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "rarely see eye to eye",
+      "collocationAz": "nadir hallarda həmfikir olmaq",
+      "exampleEn": "Siblings do not always see eye to eye on how to divide family chores.",
+      "exampleAz": "Bacı-qardaşlar ev işlərini bölmək məsələsində həmişə həmfikir olmurlar.",
+      "clozeBlankEn": "see eye to eye",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "family"
+      ]
+    },
+    {
+      "id": "vlex_idm_speak_of_the_devil",
+      "en": "speak of the devil",
+      "az": "adını çək qulağını bur",
+      "ipa": "/spiːk əv ðə ˈdevəl/",
+      "phoneticHintAz": "«spik ıv zı DEV-ıl» — haqqında danışdığın şəxs elə həmin an görünəndə işlənir",
+      "partOfSpeech": "phrase",
+      "icon": "message",
+      "collocationEn": "well, speak of the devil",
+      "collocationAz": "elə sözünün üstünə gəldi",
+      "exampleEn": "Well, speak of the devil! We were just talking about your new café, and here you are.",
+      "exampleAz": "Vay, adını çək qulağını bur! Elə indicə sənin yeni kafen barədə danışırdıq, sən də gəldin.",
+      "clozeBlankEn": "speak of the devil",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_take_with_a_pinch_of_salt",
+      "en": "take it with a pinch of salt",
+      "az": "şübhə ilə yanaşmaq (tam inanmamaq)",
+      "ipa": "/teɪk ɪt wɪð ə pɪntʃ əv sɒlt/",
+      "phoneticHintAz": "«teyk it wiz ı pinç ıv solt» — eşitdiyin iddianı şişirdilmiş ola bilər deyə ehtiyatla qəbul etmək",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "take online reviews with a pinch of salt",
+      "collocationAz": "onlayn rəylərə ehtiyatla yanaşmaq",
+      "exampleEn": "I always take viral health claims with a pinch of salt until I see real research.",
+      "exampleAz": "Mən həqiqi tədqiqat görməyincə viral sağlamlıq iddialarına həmişə şübhə ilə yanaşıram.",
+      "clozeBlankEn": "with a pinch of salt",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_idm_tip_of_the_iceberg",
+      "en": "the tip of the iceberg",
+      "az": "aysberqin görünən tərəfi",
+      "ipa": "/ðə tɪp əv ði ˈaɪsbɜːɡ/",
+      "phoneticHintAz": "«zı tip ıv zi AYS-bög» — çox böyük problemin yalnız kiçik, görünən hissəsi",
+      "partOfSpeech": "phrase",
+      "icon": "snowflake",
+      "collocationEn": "only the tip of the iceberg",
+      "collocationAz": "yalnız kiçik görünən hissə",
+      "exampleEn": "Plastic bottles on beaches are merely the tip of the iceberg of ocean pollution.",
+      "exampleAz": "Çimərliklərdəki plastik şüşələr okean çirklənməsinin sadəcə aysberqin görünən tərəfidir.",
+      "clozeBlankEn": "the tip of the iceberg",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_idm_time_flies",
+      "en": "time flies",
+      "az": "vaxt su kimi axır (tez keçir)",
+      "ipa": "/taɪm flaɪz/",
+      "phoneticHintAz": "«taym flayz» — maraqlı işlə məşğul olanda saatların necə ötdüyünü hiss etməmək",
+      "partOfSpeech": "phrase",
+      "icon": "clock",
+      "collocationEn": "time flies when you enjoy learning",
+      "collocationAz": "öyrənməkdən zövq alanda vaxt tez keçir",
+      "exampleEn": "It feels like we started this course last week; time flies when lessons stay engaging.",
+      "exampleAz": "Elə bil bu kursa keçən həftə başlamışıq; dərslər maraqlı olanda vaxt su kimi axır.",
+      "clozeBlankEn": "time flies",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_under_the_weather",
+      "en": "under the weather",
+      "az": "özünü halsız hiss etmək (nasaz)",
+      "ipa": "/ˈʌndə ðə ˈweðə/",
+      "phoneticHintAz": "«AN-dı zı WE-zı» — yüngül soyuqdəymə və ya yorğunluq səbəbindən yaxşı olmamaq",
+      "partOfSpeech": "phrase",
+      "icon": "thermometer",
+      "collocationEn": "feel slightly under the weather",
+      "collocationAz": "bir az nasaz hiss etmək",
+      "exampleEn": "I stayed home with lemon tea yesterday because I felt slightly under the weather.",
+      "exampleAz": "Dünən özümü bir az halsız hiss etdiyim üçün limonlu çayla evdə qaldım.",
+      "clozeBlankEn": "under the weather",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_idm_up_in_the_air",
+      "en": "up in the air",
+      "az": "qeyri-müəyyən (hələ qərarlaşdırılmamış)",
+      "ipa": "/ʌp ɪn ði eə/",
+      "phoneticHintAz": "«ap in zi eə» — son tarix və ya planın hələ dəqiqləşmədiyi vəziyyət",
+      "partOfSpeech": "phrase",
+      "icon": "question",
+      "collocationEn": "plans are still up in the air",
+      "collocationAz": "planların hələ qeyri-müəyyən olması",
+      "exampleEn": "Our August holiday plans are still up in the air until my sister gets her leave dates.",
+      "exampleAz": "Bacım məzuniyyət tarixlərini alana qədər avqust tətili planlarımız hələ qeyri-müəyyəndir.",
+      "clozeBlankEn": "up in the air",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_idm_worth_its_weight_in_gold",
+      "en": "worth its weight in gold",
+      "az": "qızıl qiymətində (son dərəcə dəyərli)",
+      "ipa": "/wɜːθ ɪts weɪt ɪn ɡəʊld/",
+      "phoneticHintAz": "«wös its weyt in qould» — misilsiz fayda verən insan, məsləhət və ya alət",
+      "partOfSpeech": "phrase",
+      "icon": "award",
+      "collocationEn": "advice worth its weight in gold",
+      "collocationAz": "qızıl qiymətində məsləhət",
+      "exampleEn": "A patient driving instructor is worth its weight in gold for nervous beginners.",
+      "exampleAz": "Səbirli sürücülük təlimatçısı həyəcanlı yeni başlayanlar üçün qızıl qiymətindədir.",
+      "clozeBlankEn": "worth its weight in gold",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_at_the_drop_of_a_hat",
+      "en": "at the drop of a hat",
+      "az": "bir göz qırpımında (dərhal)",
+      "ipa": "/æt ðə drɒp əv ə hæt/",
+      "phoneticHintAz": "«ət zı drop ıv ı hət» — tərəddüd etmədən, anında hərəkətə keçmək",
+      "partOfSpeech": "phrase",
+      "icon": "zap",
+      "collocationEn": "ready to travel at the drop of a hat",
+      "collocationAz": "dərhal səyahətə hazır",
+      "exampleEn": "Whenever a friend needs airport pickup, Kamran helps out at the drop of a hat.",
+      "exampleAz": "Dostunun hava limanından qarşılanmağa ehtiyacı olanda Kamran bir göz qırpımında kömək edir.",
+      "clozeBlankEn": "at the drop of a hat",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_back_to_square_one",
+      "en": "back to square one",
+      "az": "sıfır nöqtəsinə qayıtmaq",
+      "ipa": "/bæk tuː skweə wʌn/",
+      "phoneticHintAz": "«bək tu skweə wan» — plan uğursuz olduqdan sonra hər şeyə yenidən başlamaq",
+      "partOfSpeech": "phrase",
+      "icon": "repeat",
+      "collocationEn": "go back to square one",
+      "collocationAz": "əvvələ qayıtmaq",
+      "exampleEn": "When the venue canceled our booking, the festival committee went back to square one.",
+      "exampleAz": "Məkan rezervasiyamızı ləğv edəndə festival komitəsi sıfır nöqtəsinə qayıtdı.",
+      "clozeBlankEn": "back to square one",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_idm_by_and_large",
+      "en": "by and large",
+      "az": "ümumilikdə (əsas etibarilə)",
+      "ipa": "/baɪ ənd lɑːdʒ/",
+      "phoneticHintAz": "«bay ınd lac» — kiçik istisnaları nəzərə almadan ümumi nəticə söyləmək",
+      "partOfSpeech": "phrase",
+      "icon": "globe",
+      "collocationEn": "by and large, public transit works",
+      "collocationAz": "ümumilikdə ictimai nəqliyyat yaxşı işləyir",
+      "exampleEn": "Residents are, by and large, satisfied with the renovated neighborhood parks.",
+      "exampleAz": "Sakinlər ümumilikdə yenilənmiş məhəllə parklarından razıdırlar.",
+      "clozeBlankEn": "by and large",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_idm_food_for_thought",
+      "en": "food for thought",
+      "az": "düşündürücü məqam (fikir qidası)",
+      "ipa": "/fuːd fə θɔːt/",
+      "phoneticHintAz": "«fud fı sot» — üzərində ciddi düşünməyə dəyər maraqlı ideya",
+      "partOfSpeech": "phrase",
+      "icon": "lightbulb",
+      "collocationEn": "provide plenty of food for thought",
+      "collocationAz": "xeyli düşündürücü material vermək",
+      "exampleEn": "Her talk about urban loneliness gave all of us plenty of food for thought.",
+      "exampleAz": "Onun şəhər tənhalığı haqqında çıxışı hamımıza xeyli düşündürücü məqam verdi.",
+      "clozeBlankEn": "food for thought",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_idm_benefit_of_the_doubt",
+      "en": "give someone the benefit of the doubt",
+      "az": "xoş niyyətə inanmaq (güzəştlə yanaşmaq)",
+      "ipa": "/ɡɪv ˈsʌmwʌn ðə ˈbenɪfɪt əv ðə daʊt/",
+      "phoneticHintAz": "«qiv SAM-wan zı BEN-i-fit ıv zı daut» — sübut olmadan qarşı tərəfi günahlandırmamaq",
+      "partOfSpeech": "phrase",
+      "icon": "heart",
+      "collocationEn": "give colleagues the benefit of the doubt",
+      "collocationAz": "həmkarlara xoş niyyətlə yanaşmaq",
+      "exampleEn": "When an email sounds abrupt, I try to give the sender the benefit of the doubt.",
+      "exampleAz": "Elektron məktub kəskin səslənəndə göndərənə xoş niyyətlə yanaşmağa çalışıram.",
+      "clozeBlankEn": "the benefit of the doubt",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_in_a_nutshell",
+      "en": "in a nutshell",
+      "az": "qısası (bir sözlə)",
+      "ipa": "/ɪn ə ˈnʌtʃel/",
+      "phoneticHintAz": "«in ı NAT-şel» — uzun mövzunu bir-iki cümlə ilə yekunlaşdırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "minimize",
+      "collocationEn": "put it in a nutshell",
+      "collocationAz": "qısa ifadə etmək",
+      "exampleEn": "To put it in a nutshell, the city needs cleaner buses and safer cycling lanes.",
+      "exampleAz": "Qısası, şəhərin daha təmiz avtobuslara və təhlükəsiz velosiped zolaqlarına ehtiyacı var.",
+      "clozeBlankEn": "in a nutshell",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_idm_keep_your_fingers_crossed",
+      "en": "keep your fingers crossed",
+      "az": "uğur diləmək (ümid etmək)",
+      "ipa": "/kiːp jɔː ˈfɪŋɡəz krɒst/",
+      "phoneticHintAz": "«kip yo FİN-qız krost» — qarşıdakı hadisənin yaxşı keçməsini arzulamaq",
+      "partOfSpeech": "phrase",
+      "icon": "sparkles",
+      "collocationEn": "keep my fingers crossed for the interview",
+      "collocationAz": "müsahibə üçün uğur diləmək",
+      "exampleEn": "I sent my scholarship application today, so please keep your fingers crossed for me.",
+      "exampleAz": "Bu gün təqaüd ərizəmi göndərdim, ona görə zəhmət olmasa mənə uğur dilə.",
+      "clozeBlankEn": "keep your fingers crossed",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_idm_second_to_none",
+      "en": "second to none",
+      "az": "tay-bərabəri olmayan (ən yaxşı)",
+      "ipa": "/ˈsekənd tuː nʌn/",
+      "phoneticHintAz": "«SEK-ınd tu nan» — keyfiyyət baxımından heç kimdən geri qalmayan",
+      "partOfSpeech": "phrase",
+      "icon": "trophy",
+      "collocationEn": "hospitality second to none",
+      "collocationAz": "tay-bərabəri olmayan qonaqpərvərlik",
+      "exampleEn": "When it comes to warm hospitality, small mountain guesthouses are second to none.",
+      "exampleAz": "Səmimi qonaqpərvərliyə gəlincə, kiçik dağ qonaq evlərinin tay-bərabəri yoxdur.",
+      "clozeBlankEn": "second to none",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_idm_stand_the_test_of_time",
+      "en": "stand the test of time",
+      "az": "zamanın sınağından çıxmaq",
+      "ipa": "/stænd ðə test əv taɪm/",
+      "phoneticHintAz": "«stənd zı test ıv taym» — onilliklər keçsə də dəyərini və aktuallığını qorumaq",
+      "partOfSpeech": "phrase",
+      "icon": "landmark",
+      "collocationEn": "architecture that stands the test of time",
+      "collocationAz": "zamanın sınağından çıxan memarlıq",
+      "exampleEn": "Well-built stone bridges stand the test of time far better than cheap steel.",
+      "exampleAz": "Keyfiyyətli tikilmiş daş körpülər zamanın sınağından ucuz poladdan qat-qat yaxşı çıxır.",
+      "clozeBlankEn": "stand the test of time",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "arts"
+      ]
+    }
+  ]
+}

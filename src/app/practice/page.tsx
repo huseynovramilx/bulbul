@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, RefreshCw } from "lucide-react";
+import { ArrowLeft, BookOpen, RefreshCw } from "lucide-react";
 import {
   buildGeneralReviewExercises,
   buildSrsPracticeExercises,
@@ -212,6 +212,20 @@ function HydratedPracticeSession() {
             <RefreshCw size={18} />
             Ümumi təkrar məşqi başlat (+10 XP)
           </button>
+
+          <Link
+            href="/reading"
+            id="practice-open-reading-btn"
+            className="btn btn-secondary"
+            style={{
+              backgroundColor: "var(--brand-50)",
+              borderColor: "var(--brand-500)",
+              color: "var(--brand-600)",
+            }}
+          >
+            <BookOpen size={18} />
+            IELTS Oxu və Dinləmə Mətnləri (+20 XP)
+          </Link>
 
           <Link
             href="/learn"

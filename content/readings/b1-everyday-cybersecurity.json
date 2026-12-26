@@ -1,0 +1,183 @@
+{
+  "id": "b1-everyday-cybersecurity",
+  "cefrLevel": "B1",
+  "titleEn": "Simple Habits for Everyday Digital Security",
+  "titleAz": "Gündəlik Rəqəmsal Təhlükəsizlik üçün Sadə Vərdişlər",
+  "summaryAz": "Fişinq tələləri, şifrələmə, ehtiyat nüsxə və şəxsi hesabların qorunması haqqında B1 mətni.",
+  "topic": "technology",
+  "ieltsBandHintAz": "B1 Oxu • IELTS 5.0 → 6.5",
+  "theme": "caspian",
+  "icon": "shield",
+  "estimatedMinutes": 4,
+  "paragraphs": [
+    "Every day, millions of people check their inbox, pay bills through a mobile browser, and save family photos in cloud storage. Because so much of daily life happens online, basic cybersecurity is no longer just a concern for software engineers; it is an essential life skill for everyone.",
+    "One of the most common threats is phishing—a deceptive email or text message pretending to come from your bank or delivery service. These messages urge you to click a suspicious hyperlink immediately or enter your username and password on a fake login page. Pausing for ten seconds to inspect the sender address prevents most account takeovers.",
+    "Three simple routines protect your devices reliably. First, update your phone and laptop promptly so security patches block new malware. Second, turn on two-step verification inside your account settings and rely on strong encryption for private chats. Finally, keep an offline backup of vital documents so even a sudden laptop crash or hardware glitch never erases years of work."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_tch_inbox",
+      "wordEn": "inbox",
+      "az": "gələn qutusu",
+      "ipa": "/ˈɪnbɒks/",
+      "phoneticHintAz": "«İN-boks» — yeni məktubların toplandığı yer",
+      "collocationEn": "check your inbox",
+      "collocationAz": "məktub qutusuna baxmaq"
+    },
+    {
+      "lexemeId": "vlex_tch_browser",
+      "wordEn": "browser",
+      "az": "brauzer",
+      "ipa": "/ˈbraʊzə/",
+      "phoneticHintAz": "«BRAU-zır» — veb səhifələri açan proqram",
+      "collocationEn": "a web browser",
+      "collocationAz": "internet proqramı"
+    },
+    {
+      "lexemeId": "vlex_tch_cloud_storage",
+      "wordEn": "cloud storage",
+      "az": "bulud yaddaşı",
+      "ipa": "/klaʊd ˈstɔːrɪdʒ/",
+      "phoneticHintAz": "«KLAUD STOR-ic» — faylları onlayn saxlama xidməti",
+      "collocationEn": "use cloud storage",
+      "collocationAz": "onlayn saxlama işlətmək"
+    },
+    {
+      "lexemeId": "vlex_tch_cybersecurity",
+      "wordEn": "cybersecurity",
+      "az": "kibertəhlükəsizlik",
+      "ipa": "/ˌsaɪbəsɪˈkjʊərəti/",
+      "phoneticHintAz": "«say-bır-si-KYUR-ı-ti» — rəqəmsal sistemlərin mühafizəsi",
+      "collocationEn": "invest in cybersecurity",
+      "collocationAz": "rəqəmsal müdafiəyə yatırım etmək"
+    },
+    {
+      "lexemeId": "vlex_tch_phishing",
+      "wordEn": "phishing",
+      "az": "fişinq (saxta tələ)",
+      "ipa": "/ˈfɪʃɪŋ/",
+      "phoneticHintAz": "«FİŞ-in» — şifrə oğurlamaq üçün saxta məktub üsulu",
+      "collocationEn": "a phishing email",
+      "collocationAz": "saxta tələ məktubu"
+    },
+    {
+      "lexemeId": "vlex_tch_hyperlink",
+      "wordEn": "hyperlink",
+      "az": "keçid linki",
+      "ipa": "/ˈhaɪpəlɪŋk/",
+      "phoneticHintAz": "«HAY-pır-link» — başqa səhifəyə aparan kliklənən yazı",
+      "collocationEn": "click a hyperlink",
+      "collocationAz": "bağlantıya klikləmək"
+    },
+    {
+      "lexemeId": "vlex_tch_username",
+      "wordEn": "username",
+      "az": "istifadəçi adı",
+      "ipa": "/ˈjuːzəneɪm/",
+      "phoneticHintAz": "«YUU-zır-neym» — hesabın unikal adı",
+      "collocationEn": "choose a username",
+      "collocationAz": "hesab adı seçmək"
+    },
+    {
+      "lexemeId": "vlex_tch_update",
+      "wordEn": "update",
+      "az": "yeniləmək",
+      "ipa": "/ʌpˈdeɪt/",
+      "phoneticHintAz": "«ap-DEYT» — proqramın yeni versiyasını qurmaq",
+      "collocationEn": "update software",
+      "collocationAz": "versiyanı yeniləmək"
+    },
+    {
+      "lexemeId": "vlex_tch_malware",
+      "wordEn": "malware",
+      "az": "zərərli proqram",
+      "ipa": "/ˈmælweə/",
+      "phoneticHintAz": "«MƏL-weyr» — cihaza zərər vuran gizli kod",
+      "collocationEn": "block malware",
+      "collocationAz": "zərərli kodu əngəlləmək"
+    },
+    {
+      "lexemeId": "vlex_tch_encryption",
+      "wordEn": "encryption",
+      "az": "şifrələmə",
+      "ipa": "/ɪnˈkrɪpʃən/",
+      "phoneticHintAz": "«in-KRİP-şın» — məlumatı məxfi koda çevirmə",
+      "collocationEn": "end-to-end encryption",
+      "collocationAz": "tam məxfi qoruma"
+    },
+    {
+      "lexemeId": "vlex_tch_backup",
+      "wordEn": "backup",
+      "az": "ehtiyat nüsxə",
+      "ipa": "/ˈbækʌp/",
+      "phoneticHintAz": "«BƏK-ap» — faylların qoruyucu kopyası",
+      "collocationEn": "make a backup",
+      "collocationAz": "kopya saxlamaq"
+    },
+    {
+      "lexemeId": "vlex_tch_glitch",
+      "wordEn": "glitch",
+      "az": "kiçik nasazlıq",
+      "ipa": "/ɡlɪtʃ/",
+      "phoneticHintAz": "«QLİÇ» — müvəqqəti texniki xəta",
+      "collocationEn": "a minor glitch",
+      "collocationAz": "xırda xəta"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r7-q1",
+      "type": "true_false_ng",
+      "statementEn": "The passage suggests that only software engineers need to learn cybersecurity habits.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "1-ci abzas: «basic cybersecurity is no longer just a concern for software engineers; it is an essential life skill for everyone.»"
+    },
+    {
+      "id": "r7-q2",
+      "type": "true_false_ng",
+      "statementEn": "Checking the sender's address carefully can stop most phishing attacks.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "True",
+      "explanationAz": "2-ci abzas: «Pausing for ten seconds to inspect the sender address prevents most account takeovers.»"
+    },
+    {
+      "id": "r7-q3",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "update your phone and laptop promptly so security patches block new malware",
+      "promptAz": "Bu cümlənin ən dəqiq parafrazını seçin:",
+      "options": [
+        "Install software upgrades quickly to defend devices against fresh harmful programs.",
+        "Buy a new smartphone every year to avoid slow browser speeds.",
+        "Delete all photos from cloud storage before restarting your laptop.",
+        "Turn off notifications whenever you receive an email attachment."
+      ],
+      "correctAnswer": "Install software upgrades quickly to defend devices against fresh harmful programs.",
+      "explanationAz": "«update promptly» = yeniləmələri tez quraşdırmaq; «block new malware» = yeni zərərli proqramlara qarşı qorunmaq."
+    },
+    {
+      "id": "r7-q4",
+      "type": "multiple_choice",
+      "questionEn": "Why does the author recommend keeping an offline backup?",
+      "promptAz": "Müəllif niyə oflayn ehtiyat nüsxə saxlamağı məsləhət görür?",
+      "options": [
+        "So a sudden computer crash or glitch cannot permanently destroy important files.",
+        "Because cloud storage is illegal in most countries.",
+        "To increase the Wi-Fi bandwidth of a home router.",
+        "So you never have to remember your account username."
+      ],
+      "correctAnswer": "So a sudden computer crash or glitch cannot permanently destroy important files.",
+      "explanationAz": "3-cü abzas: «so even a sudden laptop crash or hardware glitch never erases years of work.»"
+    },
+    {
+      "id": "r7-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
+      "sentenceBefore": "Strong",
+      "sentenceAfter": "protects private chats during online transfer.",
+      "hintAz": "İpucu: şifrələmə (e...)",
+      "correctAnswer": "encryption",
+      "explanationAz": "3-cü abzas: «rely on strong encryption for private chats.»"
+    }
+  ]
+}

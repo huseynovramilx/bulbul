@@ -1,0 +1,183 @@
+{
+  "id": "b1-sheki-silk-heritage",
+  "cefrLevel": "B1",
+  "titleEn": "Silk Road Craftsmanship and Hospitality in Sheki",
+  "titleAz": "Şəkidə İpək Yolu Sənətkarlığı və Qonaqpərvərlik",
+  "summaryAz": "Şəki Xan Sarayı, ənənəvi sənətkarlıq, yerli mətbəx və mədəni turizm haqqında B1 mətni.",
+  "topic": "travel",
+  "ieltsBandHintAz": "B1 Oxu • IELTS 5.0 → 6.0",
+  "theme": "saffron",
+  "icon": "plane",
+  "estimatedMinutes": 4,
+  "paragraphs": [
+    "Nestled beneath the forested slopes of the Greater Caucasus, Sheki is one of the most scenic stops on any Azerbaijan travel itinerary. For centuries, Silk Road merchants rested in its stone caravanserais after crossing remote mountain passes. Today, visitors stay in a historic guesthouse and begin their morning sightseeing along cobblestone lanes.",
+    "The town's most famous landmark is the eighteenth-century Khans' palace, celebrated for its stained-glass shebeke windows assembled without a single drop of glue or nail. A knowledgeable local tour guide often leads small groups to nearby workshops where artisans still practice traditional silk weaving and copper craft, keeping centuries-old folklore alive.",
+    "No excursion to Sheki feels complete without sampling its regional cuisine. Families gather in shaded courtyards to try piti cooked in clay pots, followed by sweet layered halva—a beloved regional specialty. Many travelers take home a hand-dyed silk scarf as a souvenir, yet what stays longest in their memory is the warm hospitality of the townspeople."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_trv_scenic",
+      "wordEn": "scenic",
+      "az": "mənzərəli",
+      "ipa": "/ˈsiːnɪk/",
+      "phoneticHintAz": "«Sİİ-nik» — gözəl görünüşlü yol və ya yer",
+      "collocationEn": "a scenic drive",
+      "collocationAz": "gözəl görüntülü yol"
+    },
+    {
+      "lexemeId": "vlex_trv_itinerary",
+      "wordEn": "itinerary",
+      "az": "səyahət planı",
+      "ipa": "/aɪˈtɪnərəri/",
+      "phoneticHintAz": "«ay-TİN-ı-rı-ri» — gün-gün gəzinti cədvəli",
+      "collocationEn": "plan an itinerary",
+      "collocationAz": "gəzinti cədvəli qurmaq"
+    },
+    {
+      "lexemeId": "vlex_trv_remote",
+      "wordEn": "remote",
+      "az": "ucqar",
+      "ipa": "/rɪˈməʊt/",
+      "phoneticHintAz": "«ri-MOUT» — mərkəzdən çox uzaq məkan",
+      "collocationEn": "a remote village",
+      "collocationAz": "uzaq kənd"
+    },
+    {
+      "lexemeId": "vlex_trv_guesthouse",
+      "wordEn": "guesthouse",
+      "az": "qonaq evi",
+      "ipa": "/ˈɡesthaʊs/",
+      "phoneticHintAz": "«QEST-haus» — kiçik ailə tipli mehmanxana",
+      "collocationEn": "a cozy guesthouse",
+      "collocationAz": "səmimi kiçik otel"
+    },
+    {
+      "lexemeId": "vlex_trv_sightseeing",
+      "wordEn": "sightseeing",
+      "az": "görməli yerləri gəzmək",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "phoneticHintAz": "«SAYT-sii-in» — şəhərin məşhur məkanlarını ziyarət",
+      "collocationEn": "go sightseeing",
+      "collocationAz": "şəhəri gəzmək"
+    },
+    {
+      "lexemeId": "vlex_trv_landmark",
+      "wordEn": "landmark",
+      "az": "görməli abidə",
+      "ipa": "/ˈlændmɑːk/",
+      "phoneticHintAz": "«LƏND-maak» — şəhərin rəmzinə çevrilmiş tikili",
+      "collocationEn": "an iconic landmark",
+      "collocationAz": "məşhur rəmz"
+    },
+    {
+      "lexemeId": "vlex_trv_palace",
+      "wordEn": "palace",
+      "az": "saray",
+      "ipa": "/ˈpælɪs/",
+      "phoneticHintAz": "«PƏL-is» — ilk hecada açıq «ə» səsi var",
+      "collocationEn": "a royal palace",
+      "collocationAz": "şah sarayı"
+    },
+    {
+      "lexemeId": "vlex_trv_tour_guide",
+      "wordEn": "tour guide",
+      "az": "tur bələdçisi",
+      "ipa": "/tʊə ɡaɪd/",
+      "phoneticHintAz": "«TUR qayd» — turistlərə məkanları tanıdan şəxs",
+      "collocationEn": "hire a tour guide",
+      "collocationAz": "bələdçi tutmaq"
+    },
+    {
+      "lexemeId": "vlex_trv_craft",
+      "wordEn": "craft",
+      "az": "sənətkarlıq",
+      "ipa": "/krɑːft/",
+      "phoneticHintAz": "«KRAAFT» — ənənəvi əl sənəti",
+      "collocationEn": "traditional craft",
+      "collocationAz": "ənənəvi əl işi"
+    },
+    {
+      "lexemeId": "vlex_trv_excursion",
+      "wordEn": "excursion",
+      "az": "ekskursiya",
+      "ipa": "/ɪkˈskɜːʃən/",
+      "phoneticHintAz": "«ik-SKÖR-şın» — qısa təşkil olunmuş gəzinti",
+      "collocationEn": "a day excursion",
+      "collocationAz": "birgünlük gəzinti"
+    },
+    {
+      "lexemeId": "vlex_trv_cuisine",
+      "wordEn": "cuisine",
+      "az": "milli mətbəx",
+      "ipa": "/kwɪˈziːn/",
+      "phoneticHintAz": "«kwi-ZİİN» — vurğu ikinci uzun hecadadır",
+      "collocationEn": "local cuisine",
+      "collocationAz": "yerli yemək mədəniyyəti"
+    },
+    {
+      "lexemeId": "vlex_trv_hospitality",
+      "wordEn": "hospitality",
+      "az": "qonaqpərvərlik",
+      "ipa": "/ˌhɒspɪˈtæləti/",
+      "phoneticHintAz": "«hos-pi-TƏL-ı-ti» — vurğu açıq «ə» hecasındadır",
+      "collocationEn": "warm hospitality",
+      "collocationAz": "səmimi qarşılama"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r6-q1",
+      "type": "true_false_ng",
+      "statementEn": "The stained-glass shebeke windows of the Khans' palace were built using iron nails and glue.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "2-ci abzasda şəbəkə pəncərələrinin bir damla yapışqan və ya mismar olmadan («without a single drop of glue or nail») yığıldığı deyilir."
+    },
+    {
+      "id": "r6-q2",
+      "type": "true_false_ng",
+      "statementEn": "Sheki used to be a resting stop for Silk Road traders.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "True",
+      "explanationAz": "1-ci abzas: «For centuries, Silk Road merchants rested in its stone caravanserais...»"
+    },
+    {
+      "id": "r6-q3",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "what stays longest in their memory is the warm hospitality",
+      "promptAz": "Mətndəki bu fikrin ən dəqiq parafrazını seçin:",
+      "options": [
+        "Tourists remember the friendly welcome of local people more than anything else.",
+        "Visitors usually forget to buy souvenirs before leaving the guesthouse.",
+        "Summer weather in Sheki is warmer than along the Caspian coast.",
+        "Local tour guides ask guests to write long hotel reviews."
+      ],
+      "correctAnswer": "Tourists remember the friendly welcome of local people more than anything else.",
+      "explanationAz": "«warm hospitality» = yerli insanların səmimi qarşılaması («friendly welcome»); «stays longest in their memory» = yaddaşda ən uzun qalan şey."
+    },
+    {
+      "id": "r6-q4",
+      "type": "multiple_choice",
+      "questionEn": "Which sweet treat is described as a regional specialty of Sheki?",
+      "promptAz": "Mətndə Şəkinin hansı şirniyyatı xüsusi təam kimi təsvir olunur?",
+      "options": [
+        "Sweet layered halva.",
+        "Apricot jam on toast.",
+        "Saffron rice with lamb.",
+        "Homemade fig cake."
+      ],
+      "correctAnswer": "Sweet layered halva.",
+      "explanationAz": "3-cü abzas: «followed by sweet layered halva—a beloved regional specialty.»"
+    },
+    {
+      "id": "r6-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
+      "sentenceBefore": "Artisans in Sheki still practice traditional silk weaving and copper",
+      "sentenceAfter": ".",
+      "hintAz": "İpucu: sənətkarlıq (c...)",
+      "correctAnswer": "craft",
+      "explanationAz": "2-ci abzas: «where artisans still practice traditional silk weaving and copper craft...»"
+    }
+  ]
+}

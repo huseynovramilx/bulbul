@@ -1,0 +1,183 @@
+{
+  "id": "a2-city-commuting",
+  "cefrLevel": "A2",
+  "titleEn": "Getting Around a Busy Modern City",
+  "titleAz": "İzdihamlı Müasir Şəhərdə Hərəkət",
+  "summaryAz": "Metro, avtobus, piyada keçidi və şəhərdə tıxacdan yayınma yolları barədə praktik A2 mətni.",
+  "topic": "cities",
+  "ieltsBandHintAz": "A2 Oxu • IELTS 3.5 → 4.5",
+  "theme": "lapis",
+  "icon": "bus",
+  "estimatedMinutes": 3,
+  "paragraphs": [
+    "Murad works in an office downtown, ten kilometers away from his quiet suburb. Two years ago, he drove his car every weekday and sat inside a long morning traffic jam. Waiting at every red traffic light made him tired before his workday even started.",
+    "Last autumn, Murad decided to change his daily route and take the subway instead. Now he walks five minutes along a shady sidewalk, crosses the main avenue at the crosswalk, and enters the station. He pays the low fare with his phone, checks the digital timetable, and waits on a clean platform.",
+    "The ride takes only eighteen minutes, and Murad reads English stories on his phone during the trip. On sunny Fridays, he sometimes rents a bicycle along the seafront after work. Leaving his car in the garage saves money on petrol and keeps him relaxed."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_city_downtown",
+      "wordEn": "downtown",
+      "az": "şəhər mərkəzi",
+      "ipa": "/ˌdaʊnˈtaʊn/",
+      "phoneticHintAz": "«daun-TAUN» — hər iki heca «au» səsi ilə açılır",
+      "collocationEn": "shop downtown",
+      "collocationAz": "mərkəzdə alış-veriş etmək"
+    },
+    {
+      "lexemeId": "vlex_city_suburb",
+      "wordEn": "suburb",
+      "az": "şəhərətrafı",
+      "ipa": "/ˈsʌbɜːb/",
+      "phoneticHintAz": "«SAB-örb» — ilk heca qısa «a», ikinci «ö» səsidir",
+      "collocationEn": "a quiet suburb",
+      "collocationAz": "sakit şəhərətrafı qəsəbə"
+    },
+    {
+      "lexemeId": "vlex_city_traffic_jam",
+      "wordEn": "traffic jam",
+      "az": "tıxac",
+      "ipa": "/ˈtræfɪk dʒæm/",
+      "phoneticHintAz": "«TRƏF-ik cəm» — hər iki sözdə açıq «ə» səsi var",
+      "collocationEn": "stuck in a traffic jam",
+      "collocationAz": "tıxacda qalmaq"
+    },
+    {
+      "lexemeId": "vlex_city_traffic_light",
+      "wordEn": "traffic light",
+      "az": "işıqfor",
+      "ipa": "/ˈtræfɪk laɪt/",
+      "phoneticHintAz": "«TRƏF-ik layt» — ikinci sözdə «gh» oxunmur",
+      "collocationEn": "wait at the traffic light",
+      "collocationAz": "işıqforda gözləmək"
+    },
+    {
+      "lexemeId": "vlex_city_route",
+      "wordEn": "route",
+      "az": "marşrut",
+      "ipa": "/ruːt/",
+      "phoneticHintAz": "«RUUT» — uzun «u» kimi (ABŞ-da «raut» da deyilir)",
+      "collocationEn": "the shortest route",
+      "collocationAz": "ən qısa yol"
+    },
+    {
+      "lexemeId": "vlex_city_subway",
+      "wordEn": "subway",
+      "az": "metro",
+      "ipa": "/ˈsʌbweɪ/",
+      "phoneticHintAz": "«SAB-wey» — Britaniyada «underground» da deyilir",
+      "collocationEn": "take the subway",
+      "collocationAz": "metroya minmək"
+    },
+    {
+      "lexemeId": "vlex_city_sidewalk",
+      "wordEn": "sidewalk",
+      "az": "səki",
+      "ipa": "/ˈsaɪdwɔːk/",
+      "phoneticHintAz": "«SAYD-wok» — Britaniyada «pavement» də deyilir",
+      "collocationEn": "walk on the sidewalk",
+      "collocationAz": "səkidə yerimək"
+    },
+    {
+      "lexemeId": "vlex_city_avenue",
+      "wordEn": "avenue",
+      "az": "prospekt",
+      "ipa": "/ˈævənjuː/",
+      "phoneticHintAz": "«ƏV-ı-nyuu» — ilk hecada açıq «ə» səsi var",
+      "collocationEn": "a wide avenue",
+      "collocationAz": "geniş prospekt"
+    },
+    {
+      "lexemeId": "vlex_city_crosswalk",
+      "wordEn": "crosswalk",
+      "az": "piyada keçidi",
+      "ipa": "/ˈkrɒswɔːk/",
+      "phoneticHintAz": "«KROS-wok» — «cross» + «walk» birləşməsidir",
+      "collocationEn": "use the crosswalk",
+      "collocationAz": "piyada keçidindən istifadə etmək"
+    },
+    {
+      "lexemeId": "vlex_city_fare",
+      "wordEn": "fare",
+      "az": "gediş haqqı",
+      "ipa": "/feə/",
+      "phoneticHintAz": "«FEYR» — nəqliyyat bileti qiyməti",
+      "collocationEn": "pay the bus fare",
+      "collocationAz": "gediş haqqını ödəmək"
+    },
+    {
+      "lexemeId": "vlex_city_platform",
+      "wordEn": "platform",
+      "az": "perron",
+      "ipa": "/ˈplætfɔːm/",
+      "phoneticHintAz": "«PLƏT-form» — qatarın dayandığı yer",
+      "collocationEn": "wait on the platform",
+      "collocationAz": "perronda gözləmək"
+    },
+    {
+      "lexemeId": "vlex_city_garage",
+      "wordEn": "garage",
+      "az": "qaraj",
+      "ipa": "/ˈɡærɑːʒ/",
+      "phoneticHintAz": "«QƏR-aaj» — avtomobil saxlama və ya təmir yeri",
+      "collocationEn": "park in the garage",
+      "collocationAz": "qarajda saxlamaq"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r2-q1",
+      "type": "true_false_ng",
+      "statementEn": "Murad lives in the busy city center next to his office.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "1-ci abzasda deyilir ki, ofisi mərkəzdə (downtown), evi isə on kilometr uzaqdakı sakit şəhərətrafında (suburb) yerləşir."
+    },
+    {
+      "id": "r2-q2",
+      "type": "true_false_ng",
+      "statementEn": "The subway journey to Murad's office lasts less than twenty minutes.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "True",
+      "explanationAz": "3-cü abzas: «The ride takes only eighteen minutes» — 18 dəqiqə 20 dəqiqədən azdır."
+    },
+    {
+      "id": "r2-q3",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "saves money on petrol and keeps him relaxed",
+      "promptAz": "Mətndəki bu ifadənin ən dəqiq parafrazını seçin:",
+      "options": [
+        "Cuts fuel expenses and reduces his daily stress.",
+        "Helps him buy a brand-new bicycle every autumn.",
+        "Makes the subway timetable run twice as fast.",
+        "Forces him to wake up much earlier on Fridays."
+      ],
+      "correctAnswer": "Cuts fuel expenses and reduces his daily stress.",
+      "explanationAz": "«saves money on petrol» = yanacaq xərclərini azaldır («cuts fuel expenses»); «keeps him relaxed» = stressini azaldır."
+    },
+    {
+      "id": "r2-q4",
+      "type": "multiple_choice",
+      "questionEn": "What does Murad do while riding the subway?",
+      "promptAz": "Murad metroda gedərkən nə edir?",
+      "options": [
+        "He reads English stories on his phone.",
+        "He writes emails to his office manager.",
+        "He checks petrol prices near his garage.",
+        "He listens to the morning radio news."
+      ],
+      "correctAnswer": "He reads English stories on his phone.",
+      "explanationAz": "3-cü abzas: «Murad reads English stories on his phone during the trip.»"
+    },
+    {
+      "id": "r2-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
+      "sentenceBefore": "Murad now keeps his car in the",
+      "sentenceAfter": "and uses public transport on weekdays.",
+      "hintAz": "İpucu: avtomobil saxlanan yer (g...)",
+      "correctAnswer": "garage",
+      "explanationAz": "Son cümlə: «Leaving his car in the garage saves money on petrol...»"
+    }
+  ]
+}

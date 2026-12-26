@@ -21,6 +21,13 @@ export interface CompletedLessonRecord {
   completedAt: string;
 }
 
+export interface CompletedReadingRecord {
+  readingId: string;
+  bestAccuracy: number;
+  completedCount: number;
+  completedAt: string;
+}
+
 export interface ContentReportRecord {
   id: string;
   lessonId: string;
@@ -55,6 +62,7 @@ export interface LearnerSnapshot {
   gems: number;
   streakFreezes: number;
   completedLessons: Record<string, CompletedLessonRecord>;
+  completedReadings: Record<string, CompletedReadingRecord>;
   srs: Record<string, LexemeSrsState>;
   reports: ContentReportRecord[];
   soundEnabled: boolean;
@@ -211,6 +219,7 @@ export const INITIAL_SNAPSHOT: LearnerSnapshot = {
   gems: 50,
   streakFreezes: 1,
   completedLessons: {},
+  completedReadings: {},
   srs: {},
   reports: [],
   soundEnabled: true,
@@ -371,7 +380,20 @@ export const useLearnerStore = create<LearnerStore>()(
         };
 
         const nextCompletedLessons = { ...state.completedLessons };
-        if (lessonId !== "practice" && !lessonId.startsWith("pack:")) {
+        const nextCompletedReadings = { ...(state.completedReadings ?? {}) };
+
+        if (lessonId.startsWith("reading:")) {
+          const readingId = lessonId.slice("reading:".length);
+          const prevRead = nextCompletedReadings[readingId];
+          nextCompletedReadings[readingId] = {
+            readingId,
+            bestAccuracy: prevRead
+              ? Math.max(prevRead.bestAccuracy, accuracy)
+              : accuracy,
+            completedCount: prevRead ? prevRead.completedCount + 1 : 1,
+            completedAt: now.toISOString(),
+          };
+        } else if (lessonId !== "practice" && !lessonId.startsWith("pack:")) {
           const prevRec = nextCompletedLessons[lessonId];
           nextCompletedLessons[lessonId] = {
             lessonId,
@@ -406,6 +428,7 @@ export const useLearnerStore = create<LearnerStore>()(
           gems: state.gems + gemsEarned,
           streakFreezes: nextFreezes,
           completedLessons: nextCompletedLessons,
+          completedReadings: nextCompletedReadings,
           unlockedUnit: nextUnlockedUnit,
         });
 
@@ -482,6 +505,7 @@ export const useLearnerStore = create<LearnerStore>()(
         gems: state.gems,
         streakFreezes: state.streakFreezes,
         completedLessons: state.completedLessons,
+        completedReadings: state.completedReadings,
         srs: state.srs,
         reports: state.reports,
         soundEnabled: state.soundEnabled,

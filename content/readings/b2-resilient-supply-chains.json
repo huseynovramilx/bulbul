@@ -1,0 +1,183 @@
+{
+  "id": "b2-resilient-supply-chains",
+  "cefrLevel": "B2",
+  "titleEn": "Resilient Supply Chains and Local Producers",
+  "titleAz": "Dayanıqlı Təchizat Zəncirləri və Yerli İstehsalçılar",
+  "summaryAz": "Qlobal logistika, inflyasiya, anbar idarəetməsi və regional biznes strategiyası haqqında IELTS B2 mətni.",
+  "topic": "economy",
+  "ieltsBandHintAz": "IELTS Reading • Band 7.0 → 8.0",
+  "theme": "indigo",
+  "icon": "briefcase",
+  "estimatedMinutes": 5,
+  "paragraphs": [
+    "For decades, global retail giants chased the lowest possible unit price by outsourcing production to a single distant region and holding minimal inventory. While this lean model boosted short-term profit margin during calm years, a single port bottleneck and extreme weather exposed how fragile an overstretched supply chain can become. When one shipping corridor stalls, delays ripple across factories and push consumer inflation upward.",
+    "In response, pragmatic executives are rethinking procurement and logistics. Rather than relying exclusively on distant wholesale hubs, many manufacturers now combine global suppliers with regional partners closer to their core customers. Maintaining a moderate safety stock entails slightly higher warehouse overhead, yet it protects cash flow and shields brands from sudden market volatility.",
+    "This strategic shift also creates a compelling case for supporting small domestic workshops and modern regional transit hubs. Local artisans and agricultural producers gain steadier wholesale contracts, while buyers enjoy fresher goods and lower transport emissions. Ultimately, the most competitive enterprises recognize that true efficiency is not merely the cheapest route on a spreadsheet, but the agility to deliver reliably under pressure."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_biz_retail",
+      "wordEn": "retail",
+      "az": "pərakəndə satış",
+      "ipa": "/ˈriːteɪl/",
+      "phoneticHintAz": "«Rİİ-teyl» — məhsulların birbaşa istehlakçıya satışı",
+      "collocationEn": "online retail",
+      "collocationAz": "onlayn mağaza satışı"
+    },
+    {
+      "lexemeId": "vlex_biz_outsourcing",
+      "wordEn": "outsourcing",
+      "az": "autsorinq (kənar icra)",
+      "ipa": "/ˈaʊtsɔːsɪŋ/",
+      "phoneticHintAz": "«AUT-sor-sin» — bəzi xidmətlərin kənar şirkətə verilməsi",
+      "collocationEn": "IT outsourcing",
+      "collocationAz": "kənar İT xidməti"
+    },
+    {
+      "lexemeId": "vlex_biz_inventory",
+      "wordEn": "inventory",
+      "az": "anbar ehtiyatı",
+      "ipa": "/ˈɪnvəntri/",
+      "phoneticHintAz": "«İN-vın-tri» — satış üçün saxlanılan malların siyahısı",
+      "collocationEn": "track inventory",
+      "collocationAz": "mal qalığını izləmək"
+    },
+    {
+      "lexemeId": "vlex_biz_margin",
+      "wordEn": "margin",
+      "az": "marja (mənfəət fərqi)",
+      "ipa": "/ˈmɑːdʒɪn/",
+      "phoneticHintAz": "«MAA-cin» — satış qiyməti ilə maya dəyəri arasındakı pay",
+      "collocationEn": "a healthy margin",
+      "collocationAz": "yaxşı gəlir payı"
+    },
+    {
+      "lexemeId": "vlex_urb_bottleneck",
+      "wordEn": "bottleneck",
+      "az": "dar boğaz (maneə nöqtəsi)",
+      "ipa": "/ˈbɒtlnek/",
+      "phoneticHintAz": "«BOT-ıl-nek» — axını ləngidən ən dar keçid",
+      "collocationEn": "remove a bottleneck",
+      "collocationAz": "axın maneəsini açmaq"
+    },
+    {
+      "lexemeId": "vlex_biz_supply_chain",
+      "wordEn": "supply chain",
+      "az": "təchizat zənciri",
+      "ipa": "/səˈplaɪ tʃeɪn/",
+      "phoneticHintAz": "«sı-PLAY çeyn» — xammaldan müştəriyə qədər bütün mərhələlər",
+      "collocationEn": "a resilient supply chain",
+      "collocationAz": "dayanıqlı daşıma şəbəkəsi"
+    },
+    {
+      "lexemeId": "vlex_eco_inflation",
+      "wordEn": "inflation",
+      "az": "inflyasiya",
+      "ipa": "/ɪnˈfleɪʃən/",
+      "phoneticHintAz": "«in-FLEY-şın» — vurğu ikinci hecadadır",
+      "collocationEn": "curb inflation",
+      "collocationAz": "qiymət artımını cilovlamaq"
+    },
+    {
+      "lexemeId": "vlex_biz_pragmatic",
+      "wordEn": "pragmatic",
+      "az": "praqmatik (praktik düşüncəli)",
+      "ipa": "/præɡˈmætɪk/",
+      "phoneticHintAz": "«prəq-MƏT-ik» — nəzəriyyədən çox real nəticəyə üstünlük verən",
+      "collocationEn": "a pragmatic approach",
+      "collocationAz": "realist yanaşma"
+    },
+    {
+      "lexemeId": "vlex_biz_procurement",
+      "wordEn": "procurement",
+      "az": "satınalma prosesi",
+      "ipa": "/prəˈkjʊəmənt/",
+      "phoneticHintAz": "«prı-KYUR-mınt» — şirkət üçün avadanlıq və xidmət tədarükü",
+      "collocationEn": "transparent procurement",
+      "collocationAz": "şəffaf tədarük"
+    },
+    {
+      "lexemeId": "vlex_biz_overhead",
+      "wordEn": "overhead",
+      "az": "sabit əməliyyat xərci",
+      "ipa": "/ˌəʊvəˈhed/",
+      "phoneticHintAz": "«ou-vır-HED» — kirayə, işıq və inzibati sabit xərclər",
+      "collocationEn": "lower overhead",
+      "collocationAz": "sabit xərcləri azaltmaq"
+    },
+    {
+      "lexemeId": "vlex_eco_volatility",
+      "wordEn": "volatility",
+      "az": "dəyişkənlik (bazar)",
+      "ipa": "/ˌvɒləˈtɪləti/",
+      "phoneticHintAz": "«vo-lı-TİL-ı-ti» — qiymətlərin kəskin enib-qalxması",
+      "collocationEn": "price volatility",
+      "collocationAz": "qiymət oynaklığı"
+    },
+    {
+      "lexemeId": "vlex_lnk_ultimately",
+      "wordEn": "ultimately",
+      "az": "son nəticədə",
+      "ipa": "/ˈʌltɪmətli/",
+      "phoneticHintAz": "«AL-ti-mıt-li» — uzun prosesin yekun nöqtəsini göstərir",
+      "collocationEn": "ultimately decide",
+      "collocationAz": "yekunda qərar vermək"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r12-q1",
+      "type": "true_false_ng",
+      "statementEn": "Holding minimal inventory made global supply chains completely immune to port bottlenecks.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "1-ci abzasda liman dar boğazları və hava şəraitinin həddən artıq uzanmış təchizat zəncirinin nə qədər kövrək olduğunu üzə çıxardığı qeyd edilir."
+    },
+    {
+      "id": "r12-q2",
+      "type": "true_false_ng",
+      "statementEn": "Keeping a moderate safety stock raises warehouse costs slightly but helps protect cash flow.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "True",
+      "explanationAz": "2-ci abzas: «Maintaining a moderate safety stock entails slightly higher warehouse overhead, yet it protects cash flow...»"
+    },
+    {
+      "id": "r12-q3",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "pragmatic executives are rethinking procurement and logistics",
+      "promptAz": "Bu cümlənin ən dəqiq parafrazını seçin:",
+      "options": [
+        "Practical company leaders are redesigning how they source and transport goods.",
+        "Shareholders are closing all regional warehouses to avoid taxes.",
+        "Retail stores plan to stop selling agricultural goods entirely.",
+        "Shipping companies no longer follow international safety rules."
+      ],
+      "correctAnswer": "Practical company leaders are redesigning how they source and transport goods.",
+      "explanationAz": "«pragmatic executives» = praktik rəhbərlər; «procurement and logistics» = satınalma və daşıma prosesi («source and transport goods»)."
+    },
+    {
+      "id": "r12-q4",
+      "type": "multiple_choice",
+      "questionEn": "What double benefit of regional sourcing is highlighted in paragraph 3?",
+      "promptAz": "3-cü abzasda regional tədarükün hansı ikiqat faydası vurğulanır?",
+      "options": [
+        "Local producers win steadier contracts while buyers get fresher goods with lower emissions.",
+        "Warehouse rent drops to zero and foreign tariffs disappear completely.",
+        "Companies eliminate all staff training and automate every shop.",
+        "Consumers pay higher retail prices in exchange for slower delivery."
+      ],
+      "correctAnswer": "Local producers win steadier contracts while buyers get fresher goods with lower emissions.",
+      "explanationAz": "3-cü abzas: yerli istehsalçılar daha sabit müqavilələr qazanır, alıcılar isə daha təzə mallar və daha az nəqliyyat emissiyası əldə edir."
+    },
+    {
+      "id": "r12-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
+      "sentenceBefore": "Safety stock protects cash flow and shields firms from sudden market",
+      "sentenceAfter": ".",
+      "hintAz": "İpucu: bazar dəyişkənliyi (v...)",
+      "correctAnswer": "volatility",
+      "explanationAz": "2-ci abzas: «yet it protects cash flow and shields brands from sudden market volatility.»"
+    }
+  ]
+}

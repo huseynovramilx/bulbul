@@ -1,0 +1,183 @@
+{
+  "id": "b2-media-literacy-ai",
+  "cefrLevel": "B2",
+  "titleEn": "Digital Misinformation and Media Literacy in the AI Era",
+  "titleAz": "Süni İntellekt Dövründə Dezinformasiya və Media Savadlılığı",
+  "summaryAz": "Alqoritmik əks-səda qabığı, jurnalistika dürüstlüyü və məlumat yoxlama bacarıqları haqqında IELTS B2 mətni.",
+  "topic": "media",
+  "ieltsBandHintAz": "IELTS Reading • Band 6.5 → 8.0",
+  "theme": "plum",
+  "icon": "newspaper",
+  "estimatedMinutes": 5,
+  "paragraphs": [
+    "Social platforms have transformed how citizens follow breaking news, enabling eyewitness photos and local journalism to travel across continents in seconds. Conversely, the same recommendation tools can amplify unverified rumors far faster than corrections ever spread. Automated clips and misleading headlines blur the line between accidental misinformation and deliberate disinformation campaigns designed to polarize voters.",
+    "A central challenge stems from how engagement feeds reward emotional outrage. When users interact repeatedly with one-sided posts, platforms narrow their feed into an echo chamber that reinforces existing bias rather than inviting scrutiny. Over time, repeated exposure to fabricated claims can undermine public trust even in rigorous, peer-reviewed reporting.",
+    "It could be argued that strict regulation alone will fix online trust, yet censorship carries serious risks for free inquiry. Most media scholars advocate a balanced strategy combining transparent platform audits with school-level media literacy. Teaching teenagers to scrutinize sources, corroborate surprising quotes across independent outlets, and check empirical dates before sharing offers a viable alternative that empowers citizens rather than restricting speech."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_soc_journalism",
+      "wordEn": "journalism",
+      "az": "jurnalistika",
+      "ipa": "/ˈdʒɜːnəlɪzəm/",
+      "phoneticHintAz": "«CÖR-nı-li-zım» — peşəkar xəbər və araşdırma işi",
+      "collocationEn": "investigative journalism",
+      "collocationAz": "araşdırmaçı mətbuat"
+    },
+    {
+      "lexemeId": "vlex_lnk_conversely",
+      "wordEn": "conversely",
+      "az": "əksinə",
+      "ipa": "/ˈkɒnvɜːsli/",
+      "phoneticHintAz": "«KON-vörs-li» — tam əks vəziyyəti göstərən bağlayıcı",
+      "collocationEn": "conversely, rural areas",
+      "collocationAz": "digər tərəfdən"
+    },
+    {
+      "lexemeId": "vlex_soc_misinformation",
+      "wordEn": "misinformation",
+      "az": "yanlış məlumat",
+      "ipa": "/ˌmɪsɪnfəˈmeɪʃən/",
+      "phoneticHintAz": "«mis-in-fır-MEY-şın» — bilmədən yayılan səhv xəbər",
+      "collocationEn": "combat misinformation",
+      "collocationAz": "saxta xəbərlə mübarizə"
+    },
+    {
+      "lexemeId": "vlex_soc_disinformation",
+      "wordEn": "disinformation",
+      "az": "dezinformasiya",
+      "ipa": "/ˌdɪsɪnfəˈmeɪʃən/",
+      "phoneticHintAz": "«dis-in-fır-MEY-şın» — bilərəkdən yayılan aldadıcı məlumat",
+      "collocationEn": "spread disinformation",
+      "collocationAz": "qəsdən yalan yaymaq"
+    },
+    {
+      "lexemeId": "vlex_soc_echo_chamber",
+      "wordEn": "echo chamber",
+      "az": "əks-səda qabığı (qapalı mühit)",
+      "ipa": "/ˈekəʊ ˌtʃeɪmbə/",
+      "phoneticHintAz": "«EK-ou ÇEYM-bır» — yalnız eyni fikirlərin eşidildiyi mühit",
+      "collocationEn": "an online echo chamber",
+      "collocationAz": "birtərəfli sosial lent"
+    },
+    {
+      "lexemeId": "vlex_sci_bias",
+      "wordEn": "bias",
+      "az": "qərəz (meyillilik)",
+      "ipa": "/ˈbaɪəs/",
+      "phoneticHintAz": "«BAY-ıs» — obyektivliyi pozan birtərəfli yanaşma",
+      "collocationEn": "avoid bias",
+      "collocationAz": "birtərəflilikdən qaçmaq"
+    },
+    {
+      "lexemeId": "vlex_acv_undermine",
+      "wordEn": "undermine",
+      "az": "sarsıtmaq (zəiflətmək)",
+      "ipa": "/ˌʌndəˈmaɪn/",
+      "phoneticHintAz": "«an-dır-MAYN» — etibarı və ya təməli tədricən zəiflətmək",
+      "collocationEn": "undermine trust",
+      "collocationAz": "inamı zəiflətmək"
+    },
+    {
+      "lexemeId": "vlex_sci_peer_reviewed",
+      "wordEn": "peer-reviewed",
+      "az": "elmi ekspertizadan keçmiş",
+      "ipa": "/ˌpɪərɪˈvjuːd/",
+      "phoneticHintAz": "«pir-ri-VYUUD» — başqa alimlər tərəfindən yoxlanılmış",
+      "collocationEn": "a peer-reviewed journal",
+      "collocationAz": "nüfuzlu elmi jurnal"
+    },
+    {
+      "lexemeId": "vlex_lnk_it_could_be_argued",
+      "wordEn": "it could be argued",
+      "az": "belə arqument irəli sürmək olar",
+      "ipa": "/ɪt kʊd biː ˈɑːɡjuːd/",
+      "phoneticHintAz": "«it kud bi AA-qyuud» — neytral akademik mövqe təqdimatı",
+      "collocationEn": "it could be argued that",
+      "collocationAz": "iddia oluna bilər ki"
+    },
+    {
+      "lexemeId": "vlex_acv_advocate",
+      "wordEn": "advocate",
+      "az": "müdafiə edib təşviq etmək",
+      "ipa": "/ˈædvəkeɪt/",
+      "phoneticHintAz": "«ƏD-vı-keyt» — bir fikrin və ya siyasətin tərəfdarı çıxmaq",
+      "collocationEn": "advocate reform",
+      "collocationAz": "islahatı dəstəkləmək"
+    },
+    {
+      "lexemeId": "vlex_acv_scrutinize",
+      "wordEn": "scrutinize",
+      "az": "dərindən araşdırmaq",
+      "ipa": "/ˈskruːtənaɪz/",
+      "phoneticHintAz": "«SKRUU-tı-nayz» — Britaniyada «scrutinise» yazılır",
+      "collocationEn": "scrutinize the data",
+      "collocationAz": "rəqəmləri incələmək"
+    },
+    {
+      "lexemeId": "vlex_acv_corroborate",
+      "wordEn": "corroborate",
+      "az": "təsdiqləmək (əlavə sübutla)",
+      "ipa": "/kəˈrɒbəreɪt/",
+      "phoneticHintAz": "«kı-ROB-ı-reyt» — başqa mənbənin verdiyi məlumatı gücləndirmək",
+      "collocationEn": "corroborate a report",
+      "collocationAz": "hesabatı gücləndirmək"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r10-q1",
+      "type": "true_false_ng",
+      "statementEn": "Corrections usually travel faster across social platforms than unverified rumors.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "1-ci abzas: «recommendation tools can amplify unverified rumors far faster than corrections ever spread.»"
+    },
+    {
+      "id": "r10-q2",
+      "type": "true_false_ng",
+      "statementEn": "Media scholars believe teaching young people to verify sources is better than relying solely on censorship.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "True",
+      "explanationAz": "3-cü abzasda alimlərin şəffaf audit və media savadlılığını birləşdirən balanslı strategiyanı müdafiə etdiyi bildirilir."
+    },
+    {
+      "id": "r10-q3",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "corroborate surprising quotes across independent outlets",
+      "promptAz": "Bu ifadənin ən uyğun parafrazını seçin:",
+      "options": [
+        "Confirm shocking statements by checking multiple separate news sources.",
+        "Share viral headlines immediately before checking the date.",
+        "Block every editorial column written by investigative reporters.",
+        "Write anonymous comments inside an online echo chamber."
+      ],
+      "correctAnswer": "Confirm shocking statements by checking multiple separate news sources.",
+      "explanationAz": "«corroborate» = əlavə mənbə ilə təsdiqləmək («confirm»); «independent outlets» = müstəqil xəbər mənbələri."
+    },
+    {
+      "id": "r10-q4",
+      "type": "multiple_choice",
+      "questionEn": "How does an online echo chamber form according to paragraph 2?",
+      "promptAz": "2-ci abzasa görə onlayn əks-səda qabığı necə yaranır?",
+      "options": [
+        "Algorithms repeatedly show one-sided posts matching what users already clicked.",
+        "Newspapers refuse to publish articles online.",
+        "Schools ban students from reading peer-reviewed science journals.",
+        "Users manually turn off all mobile notifications."
+      ],
+      "correctAnswer": "Algorithms repeatedly show one-sided posts matching what users already clicked.",
+      "explanationAz": "2-ci abzas: istifadəçilər birtərəfli paylaşımlarla qarşılıqlı əlaqədə olduqca platformalar lenti daraldıb əks-səda qabığı yaradır."
+    },
+    {
+      "id": "r10-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
+      "sentenceBefore": "Repeated exposure to fabricated stories can",
+      "sentenceAfter": "public trust in rigorous reporting.",
+      "hintAz": "İpucu: sarsıtmaq / zəiflətmək (u...)",
+      "correctAnswer": "undermine",
+      "explanationAz": "2-ci abzas: «repeated exposure to fabricated claims can undermine public trust...»"
+    }
+  ]
+}

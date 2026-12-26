@@ -207,4 +207,51 @@ describe("Learner Store: Placement Reward Guard & Streak Expiration (store.ts)",
     expect(after.completedLessons["pack:a2-home-everyday"]).toBeUndefined();
     expect(Object.keys(after.completedLessons)).toHaveLength(0);
   });
+
+  it("records reading:* completions in completedReadings with XP/gems/streak without polluting completedLessons", () => {
+    const beforeXp = useLearnerStore.getState().totalXp;
+    const beforeGems = useLearnerStore.getState().gems;
+
+    const first = useLearnerStore.getState().completeLessonSession({
+      lessonId: "reading:b2-cooling-megacities",
+      baseXp: 20,
+      comboBonusXp: 5,
+      accuracy: 80,
+      todayOverride: "2026-12-26",
+    });
+
+    const afterFirst = useLearnerStore.getState();
+    expect(first.totalEarnedXp).toBe(25);
+    expect(afterFirst.totalXp).toBe(beforeXp + 25);
+    expect(afterFirst.gems).toBe(beforeGems + 5);
+    expect(afterFirst.currentStreak).toBeGreaterThanOrEqual(1);
+    expect(Object.keys(afterFirst.completedLessons)).toHaveLength(0);
+    expect(afterFirst.completedReadings["b2-cooling-megacities"]).toMatchObject(
+      {
+        readingId: "b2-cooling-megacities",
+        bestAccuracy: 80,
+        completedCount: 1,
+      }
+    );
+
+    // Repeating with 100% accuracy updates bestAccuracy, increments completedCount, and awards +10 gems
+    useLearnerStore.getState().completeLessonSession({
+      lessonId: "reading:b2-cooling-megacities",
+      baseXp: 20,
+      comboBonusXp: 0,
+      accuracy: 100,
+      todayOverride: "2026-12-26",
+    });
+
+    const afterSecond = useLearnerStore.getState();
+    expect(afterSecond.gems).toBe(beforeGems + 15);
+    expect(afterSecond.completedReadings["b2-cooling-megacities"]).toMatchObject(
+      {
+        readingId: "b2-cooling-megacities",
+        bestAccuracy: 100,
+        completedCount: 2,
+      }
+    );
+    expect(Object.keys(afterSecond.completedLessons)).toHaveLength(0);
+  });
 });

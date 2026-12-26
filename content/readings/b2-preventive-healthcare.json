@@ -1,0 +1,177 @@
+{
+  "id": "b2-preventive-healthcare",
+  "cefrLevel": "B2",
+  "titleEn": "Preventive Healthcare for Aging Populations",
+  "titleAz": "Yaşlanan Əhali üçün Profilaktik Səhiyyə",
+  "summaryAz": "Orta ömür uzunluğu, oturaq həyat tərzi, erkən diaqnoz və ictimai səhiyyə xərcləri barədə IELTS B2 mətni.",
+  "topic": "health",
+  "ieltsBandHintAz": "IELTS Reading • Band 6.5 → 8.0",
+  "theme": "pomegranate",
+  "icon": "stethoscope",
+  "estimatedMinutes": 5,
+  "paragraphs": [
+    "Thanks to clean water, safer hospitals, and childhood vaccines, global life expectancy has risen remarkably over the past sixty years. Yet this triumph creates a new fiscal challenge: an aging population naturally experiences higher rates of chronic illnesses such as hypertension and type two diabetes. Left unmanaged, these conditions place immense financial pressure on public healthcare expenditure.",
+    "Historically, medical budgets focused predominantly on treating acute emergencies once patients were already hospitalized. Increasingly, however, health economists underscore the superior return on investing in preventive medicine. Routine community screening catches early warning signs years before a heart attack occurs, allowing early diagnosis and simpler outpatient therapy instead of costly emergency surgery.",
+    "Equally vital are everyday environments that counter sedentary office routines. Subsidizing fresh school nutrition, designing walkable neighborhoods, and offering mental well-being counseling help citizens maintain physical stamina well into retirement. All things considered, preventing illness before it begins not only extends longevity, but also preserves dignity and keeps national health systems financially sustainable."
+  ],
+  "glosses": [
+    {
+      "lexemeId": "vlex_med_life_expectancy",
+      "wordEn": "life expectancy",
+      "az": "orta ömür uzunluğu",
+      "ipa": "/ˈlaɪf ɪkˌspektənsi/",
+      "phoneticHintAz": "«LAYF ik-SPEK-tın-si» — əhalinin gözlənilən yaşama müddəti",
+      "collocationEn": "rising life expectancy",
+      "collocationAz": "artan yaş həddi"
+    },
+    {
+      "lexemeId": "vlex_soc_aging_population",
+      "wordEn": "aging population",
+      "az": "yaşlanan əhali",
+      "ipa": "/ˈeɪdʒɪŋ ˌpɒpjəˈleɪʃən/",
+      "phoneticHintAz": "«EY-cin pop-yu-LEY-şın» — yaşlıların payının artması",
+      "collocationEn": "support an aging population",
+      "collocationAz": "yaşlı nəslə qayğı"
+    },
+    {
+      "lexemeId": "vlex_med_chronic",
+      "wordEn": "chronic",
+      "az": "xroniki",
+      "ipa": "/ˈkrɒnɪk/",
+      "phoneticHintAz": "«KRON-ik» — uzunmüddətli və ya təkrarlanan",
+      "collocationEn": "chronic pain",
+      "collocationAz": "davamlı ağrı"
+    },
+    {
+      "lexemeId": "vlex_med_hypertension",
+      "wordEn": "hypertension",
+      "az": "yüksək təzyiq (hipertoniya)",
+      "ipa": "/ˌhaɪpəˈtenʃən/",
+      "phoneticHintAz": "«hay-pır-TEN-şın» — xroniki yüksək qan təzyiqi",
+      "collocationEn": "control hypertension",
+      "collocationAz": "qan təzyiqini nizamlamaq"
+    },
+    {
+      "lexemeId": "vlex_med_healthcare",
+      "wordEn": "healthcare",
+      "az": "səhiyyə xidməti",
+      "ipa": "/ˈhelθkeə/",
+      "phoneticHintAz": "«HELZ-keyr» — ortada dişarası «th» səsi var",
+      "collocationEn": "universal healthcare",
+      "collocationAz": "ümumi tibbi xidmət"
+    },
+    {
+      "lexemeId": "vlex_med_acute",
+      "wordEn": "acute",
+      "az": "kəskin (tibbi)",
+      "ipa": "/əˈkjuːt/",
+      "phoneticHintAz": "«ı-KYUUT» — qəfil başlayan və şiddətli",
+      "collocationEn": "acute care",
+      "collocationAz": "təcili tibbi yardım"
+    },
+    {
+      "lexemeId": "vlex_acv_underscore",
+      "wordEn": "underscore",
+      "az": "xüsusi vurğulamaq",
+      "ipa": "/ˌʌndəˈskɔː/",
+      "phoneticHintAz": "«an-dır-SKOR» — məsələnin əhəmiyyətini qabartmaq",
+      "collocationEn": "underscore the importance",
+      "collocationAz": "vacibliyi qabartmaq"
+    },
+    {
+      "lexemeId": "vlex_med_preventive",
+      "wordEn": "preventive",
+      "az": "profilaktik",
+      "ipa": "/prɪˈventɪv/",
+      "phoneticHintAz": "«pri-VEN-tiv» — xəstəliyi öncədən önləyən",
+      "collocationEn": "preventive medicine",
+      "collocationAz": "önləyici tibb"
+    },
+    {
+      "lexemeId": "vlex_med_screening",
+      "wordEn": "screening",
+      "az": "profilaktik müayinə",
+      "ipa": "/ˈskriːnɪŋ/",
+      "phoneticHintAz": "«SKRİİ-nin» — xəstəliyi simptomsuz aşkarlama testi",
+      "collocationEn": "routine screening",
+      "collocationAz": "planlı yoxlama"
+    },
+    {
+      "lexemeId": "vlex_med_diagnosis",
+      "wordEn": "diagnosis",
+      "az": "diaqnoz",
+      "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+      "phoneticHintAz": "«day-ıq-NOU-sis» — xəstəliyin tibbi müəyyən edilməsi",
+      "collocationEn": "early diagnosis",
+      "collocationAz": "erkən aşkarlama"
+    },
+    {
+      "lexemeId": "vlex_med_sedentary",
+      "wordEn": "sedentary",
+      "az": "oturaq (hərəkətsiz)",
+      "ipa": "/ˈsedntri/",
+      "phoneticHintAz": "«SED-ın-tri» — günün çoxunu oturaraq keçirən",
+      "collocationEn": "a sedentary lifestyle",
+      "collocationAz": "hərəkətsiz həyat tərzi"
+    },
+    {
+      "lexemeId": "vlex_lnk_all_things_considered",
+      "wordEn": "all things considered",
+      "az": "hər şeyi nəzərə alsaq",
+      "ipa": "/ɔːl θɪŋz kənˈsɪdəd/",
+      "phoneticHintAz": "«ol SİNZ kın-SİD-ırd» — yekun abzas üçün təbii IELTS girişi",
+      "collocationEn": "all things considered, it succeeded",
+      "collocationAz": "yekunda uğurlu oldu"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r11-q1",
+      "type": "true_false_ng",
+      "statementEn": "Longer life expectancy has reduced the need to manage chronic illnesses.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "False",
+      "explanationAz": "1-ci abzasda yaşlanan əhalidə hipertoniya və diabet kimi xroniki xəstəliklərin daha yüksək nisbətdə görüldüyü qeyd edilir."
+    },
+    {
+      "id": "r11-q2",
+      "type": "true_false_ng",
+      "statementEn": "Early community screening can prevent some patients from needing expensive emergency surgery.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "True",
+      "explanationAz": "2-ci abzas: müntəzəm profilaktik müayinə erkən diaqnoz və daha sadə terapiyaya imkan verərək bahalı təcili əməliyyatın qarşısını alır."
+    },
+    {
+      "id": "r11-q3",
+      "type": "true_false_ng",
+      "statementEn": "Japan spends a larger share of its budget on outpatient therapy than any European country.",
+      "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
+      "correctAnswer": "Not Given",
+      "explanationAz": "Mətndə Yaponiya və ya Avropa ölkələrinin büdcə müqayisəsi verilməyib."
+    },
+    {
+      "id": "r11-q4",
+      "type": "paraphrase_match",
+      "passageQuoteEn": "everyday environments that counter sedentary office routines",
+      "promptAz": "Bu ifadənin ən dəqiq parafrazını seçin:",
+      "options": [
+        "Daily spaces that encourage movement for people who sit at desks all day.",
+        "Strict office policies that forbid workers from taking lunch breaks.",
+        "Hospital wards reserved exclusively for retired athletes.",
+        "Medical prescriptions designed to cure seasonal allergies."
+      ],
+      "correctAnswer": "Daily spaces that encourage movement for people who sit at desks all day.",
+      "explanationAz": "«sedentary office routines» = masa arxasında oturaq iş rejimi; «counter» = onu tarazlayan və hərəkəti təşviq edən mühit."
+    },
+    {
+      "id": "r11-q5",
+      "type": "gap_summary",
+      "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
+      "sentenceBefore": "Routine community",
+      "sentenceAfter": "detects warning signs years before major emergencies occur.",
+      "hintAz": "İpucu: profilaktik müayinə (s...)",
+      "correctAnswer": "screening",
+      "explanationAz": "2-ci abzas: «Routine community screening catches early warning signs years before a heart attack occurs...»"
+    }
+  ]
+}
