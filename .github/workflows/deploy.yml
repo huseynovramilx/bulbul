@@ -33,8 +33,12 @@ jobs:
       - name: Run unit tests (grader & SRS)
         run: npm test
 
-      - name: Validate curriculum JSON
-        run: npm run validate:curriculum
+      - name: Validate curriculum, packs, readings, and studio JSON
+        run: |
+          npm run validate:curriculum
+          npm run validate:packs
+          npm run validate:readings
+          npm run validate:studio
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5

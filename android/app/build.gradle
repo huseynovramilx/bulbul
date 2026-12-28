@@ -18,7 +18,7 @@ def hasReleaseSigning = Boolean.valueOf(
     releaseKeyPassword != null && !releaseKeyPassword.isEmpty()
 )
 
-def resolvedVersionCode = (project.findProperty('versionCode') ?: '1').toString().toInteger()
+def resolvedVersionCode = (project.findProperty('versionCode') ?: '4').toString().toInteger()
 
 android {
     namespace = "az.bulbul.app"
@@ -29,7 +29,7 @@ android {
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode resolvedVersionCode
-        versionName "1.0.0"
+        versionName "1.1.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.

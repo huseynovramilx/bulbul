@@ -12,7 +12,7 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   android-aab:
@@ -37,10 +37,13 @@ jobs:
       - name: Install npm dependencies
         run: npm ci
 
-      - name: Run unit tests, curriculum validation, and lint
+      - name: Run unit tests, content validators, and lint
         run: |
           npm test
           npm run validate:curriculum
+          npm run validate:packs
+          npm run validate:readings
+          npm run validate:studio
           npm run lint
 
       - name: Build static Next.js mobile export (./out)
@@ -87,3 +90,20 @@ jobs:
           name: bulbul-android-release-aab
           path: android/app/build/outputs/bundle/release/*.aab
           retention-days: 30
+
+      - name: Publish GitHub Release with signed .aab (on tag push)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG_NAME="${GITHUB_REF_NAME}"
+          AAB_PATH="android/app/build/outputs/bundle/release/app-release.aab"
+          NAMED_AAB="android/app/build/outputs/bundle/release/bulbul-${TAG_NAME}-release.aab"
+          cp "$AAB_PATH" "$NAMED_AAB"
+          if gh release view "$TAG_NAME" >/dev/null 2>&1; then
+            gh release upload "$TAG_NAME" "$NAMED_AAB" --clobber
+          else
+            gh release create "$TAG_NAME" "$NAMED_AAB" \
+              --title "Bülbül ${TAG_NAME}" \
+              --generate-notes
+          fi

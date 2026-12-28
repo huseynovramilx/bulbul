@@ -121,16 +121,16 @@ Internal testing lets you upload your signed `.aab` and install Bülbül via Goo
 3. Under **Releases**, click **Create new release**:
    - If prompted for **App signing**, keep the default **Use Google-generated key (Play App Signing)**.
    - Drag and drop your signed `app-release.aab` (from Section 2).
-   - **Release name:** `1.0.0` *(or keep Play Console's auto-filled `1 (1.0.0)`)*
+   - **Release name:** `1.1.0` *(or keep Play Console's auto-filled `4 (1.1.0)`)*
    - **Release notes (`az-AZ`, ≤ 500 chars):**
      ```text
      <az-AZ>
-     Bülbül 1.0.0 — İlk buraxılış!
-     • 32 tam CEFR A1–B2 bölməsi, 160 dərs və 961 söz (Azərbaycanca → İngiliscə izahlarla)
-     • 32 suallıq səviyyə yoxlaması (A1, A2, B1 və B2)
-     • 6 tapşırıq növü: söz bankı, dinlə və qur (1.0x və 0.72x yavaş), uyğunlaşdırma, boşluq və yazma (ə, ı, ö, ü, ğ, ş, ç)
-     • SM-2 aralıqlı təkrar məşqi, cəzasız və fasiləsiz öyrənmə
-     • 100% oflayn işləmə, gündəlik xatırlatma və seriya paylaşım kartı
+     Bülbül 1.1.0 — Böyük lüğət, IELTS məşqi və səviyyə yeniləməsi!
+     • 41 tematik və bonus lüğət paketi (cəmi 3 011 söz + SM-2 ağıllı təkrar)
+     • Dəqiq CEFR (A1–B2) və IELTS (< 4.0 → 6.0) səviyyə izləmə şkalası
+     • 12 qısa IELTS Oxu & Dinləmə mətni (True/False/Not Given və parafraz)
+     • 12 IELTS Writing Task 2 və Speaking Part 2–3 məşqi (taymer + səsli nümunə)
+     • 32 CEFR A1–B2 bölməsi (160 dərs) üzrə tələffüz və cavab yoxlayıcısı təkmilləşdirildi
      </az-AZ>
      ```
    - Click **Next → Save → Start rollout to Internal testing**.
@@ -146,11 +146,11 @@ Internal testing lets you upload your signed `.aab` and install Bülbül via Goo
 
 ### Stage 2: Finish setting up your app *(Required Before Closed Testing)*
 
-Open **Dashboard → Finish setting up your app → View tasks** and complete every item below for the **v1.0 Guest-only** release:
+Open **Dashboard → Finish setting up your app → View tasks** and complete every item below for the **Guest-only** release:
 
 #### A. App Content Declarations
 
-| Play Console Task | Exact Answer for Bülbül v1.0 |
+| Play Console Task | Exact Answer for Bülbül |
 |---|---|
 | **Privacy policy** | `https://huseynovramilx.github.io/bulbul/privacy/` |
 | **App access** | **All functionality in my app is available without any access restrictions** *(Guest mode works immediately with no login).* |
@@ -159,7 +159,7 @@ Open **Dashboard → Finish setting up your app → View tasks** and complete ev
 | **Target audience** | Select **13–15**, **16–17**, and **18 and over** *(do NOT select under-13 unless doing Designed for Families certification)*. For *"Could your store listing unintentionally appeal to children?"*, select **No**. |
 | **News apps** | **No.** |
 | **COVID-19 contact tracing / status** *(if shown)* | **My app is not a publicly available COVID-19 contact tracing or status app.** |
-| **Data safety** | *"Does your app collect or share any of the required user data types?"* → **No** *(v1.0 Guest-only has Supabase & PostHog unset; progress lives only in local IndexedDB)*. Confirm **"My app does not allow users to create an account"** if prompted. |
+| **Data safety** | *"Does your app collect or share any of the required user data types?"* → **No** *(Guest-only build has Supabase & PostHog unset; progress lives only in local IndexedDB)*. Confirm **"My app does not allow users to create an account"** if prompted. |
 | **Government apps** | **No.** |
 | **Financial features** | **My app doesn't provide any financial features.** |
 | **Health apps** | **My app does not have any health features.** |
@@ -198,7 +198,8 @@ Open **Dashboard → Finish setting up your app → View tasks** and complete ev
     – Cins əvəzlikləri («o / onun» vs. he / she / it, his / her)
     – Artikllar («alma» — an apple vs. «almanı» — the apple)
     – Fonetik körpülər (bizim «ə» səsimizlə /æ/ tələffüzü və th, w/v qeydləri)
-  • 32 Tam CEFR A1, A2, B1 & B2 Bölməsi (160 Dərs, 961 Söz, 1 873 Tapşırıq): Başlanğıc, təməl, orta və yuxarı orta səviyyə yoxlaması, söz bankı, dinlə və qur (normal 1.0x və yavaş 0.72x sürət), cütləri uyğunlaşdır, boşluğu doldur və klaviatura ilə yazma (ekranüstü ə, ı, ö, ü, ğ, ş, ç düymələri ilə).
+  • 32 Tam CEFR A1–B2 Bölməsi (160 Dərs, 1 873 Tapşırıq) + 41 Tematik və Bonus Lüğət Paketi (3 011 Söz): 32 suallıq səviyyə yoxlaması, söz bankı, dinlə və qur (1.0x və 0.72x yavaş sürət), cütləri uyğunlaşdır, boşluğu doldur və klaviatura ilə yazma (ekranüstü ə, ı, ö, ü, ğ, ş, ç düymələri ilə).
+  • CEFR (A1–B2) və IELTS (< 4.0 → 6.0) Hazırlıq Məşqləri: 12 qısa IELTS Oxu & Dinləmə mətni (True/False/Not Given və parafraz) və 12 IELTS Writing Task 2 & Speaking Part 2–3 məşqi (struktur planı, taymer, səsli nümunə cavab və özünüqiymətləndirmə).
   • Ağıllı SM-2 Təkrar Sistemi: Çətinlik çəkdiyin sözlər elmi aralıqlı təkrar alqoritmi ilə vaxtında qarşına çıxır.
   • Cəzasız, Fasiləsiz Öyrənmə: Səhv cavablar səni bloklamır (can/limit yoxdur) — dərsin sonunda yenidən qarşına çıxır ki, 100% mənimsəyəsən.
   • 100% Oflayn və Qeydiyyatsız: İnternet olmadan metroda, yolda və istənilən yerdə gündə cəmi 5 dəqiqə məşq et.
