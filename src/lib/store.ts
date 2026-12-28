@@ -28,6 +28,13 @@ export interface CompletedReadingRecord {
   completedAt: string;
 }
 
+export interface CompletedStudioRecord {
+  promptId: string;
+  bestScore: number;
+  completedCount: number;
+  completedAt: string;
+}
+
 export interface ContentReportRecord {
   id: string;
   lessonId: string;
@@ -63,6 +70,7 @@ export interface LearnerSnapshot {
   streakFreezes: number;
   completedLessons: Record<string, CompletedLessonRecord>;
   completedReadings: Record<string, CompletedReadingRecord>;
+  completedStudioPrompts: Record<string, CompletedStudioRecord>;
   srs: Record<string, LexemeSrsState>;
   reports: ContentReportRecord[];
   soundEnabled: boolean;
@@ -220,6 +228,7 @@ export const INITIAL_SNAPSHOT: LearnerSnapshot = {
   streakFreezes: 1,
   completedLessons: {},
   completedReadings: {},
+  completedStudioPrompts: {},
   srs: {},
   reports: [],
   soundEnabled: true,
@@ -381,6 +390,9 @@ export const useLearnerStore = create<LearnerStore>()(
 
         const nextCompletedLessons = { ...state.completedLessons };
         const nextCompletedReadings = { ...(state.completedReadings ?? {}) };
+        const nextCompletedStudioPrompts = {
+          ...(state.completedStudioPrompts ?? {}),
+        };
 
         if (lessonId.startsWith("reading:")) {
           const readingId = lessonId.slice("reading:".length);
@@ -391,6 +403,17 @@ export const useLearnerStore = create<LearnerStore>()(
               ? Math.max(prevRead.bestAccuracy, accuracy)
               : accuracy,
             completedCount: prevRead ? prevRead.completedCount + 1 : 1,
+            completedAt: now.toISOString(),
+          };
+        } else if (lessonId.startsWith("studio:")) {
+          const promptId = lessonId.slice("studio:".length);
+          const prevStudio = nextCompletedStudioPrompts[promptId];
+          nextCompletedStudioPrompts[promptId] = {
+            promptId,
+            bestScore: prevStudio
+              ? Math.max(prevStudio.bestScore, accuracy)
+              : accuracy,
+            completedCount: prevStudio ? prevStudio.completedCount + 1 : 1,
             completedAt: now.toISOString(),
           };
         } else if (lessonId !== "practice" && !lessonId.startsWith("pack:")) {
@@ -429,6 +452,7 @@ export const useLearnerStore = create<LearnerStore>()(
           streakFreezes: nextFreezes,
           completedLessons: nextCompletedLessons,
           completedReadings: nextCompletedReadings,
+          completedStudioPrompts: nextCompletedStudioPrompts,
           unlockedUnit: nextUnlockedUnit,
         });
 
@@ -506,6 +530,7 @@ export const useLearnerStore = create<LearnerStore>()(
         streakFreezes: state.streakFreezes,
         completedLessons: state.completedLessons,
         completedReadings: state.completedReadings,
+        completedStudioPrompts: state.completedStudioPrompts,
         srs: state.srs,
         reports: state.reports,
         soundEnabled: state.soundEnabled,

@@ -1,0 +1,962 @@
+{
+  "id": "c1-precise-adjectives",
+  "cefrLevel": "C1",
+  "titleAz": "C1 Dəqiq Sifətlər və Nüanslı Təsvirlər",
+  "titleEn": "C1 Precision Adjectives & Nuanced Description",
+  "descriptionAz": "«Good, big, hard» kimi sadə sözləri əvəz edib IELTS Lexical Resource balını Band 8-ə qaldıran 50 seçmə C1 sifəti.",
+  "theme": "plum",
+  "icon": "sparkles",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Lexis",
+  "words": [
+    {
+      "id": "vlex_adj_ubiquitous",
+      "en": "ubiquitous",
+      "az": "hər yerdə rast gəlinən",
+      "ipa": "/juːˈbɪkwɪtəs/",
+      "phoneticHintAz": "«yu-BİK-wi-tıs» — müasir həyatda demək olar ki, hər küncdə mövcud olan",
+      "partOfSpeech": "adjective",
+      "icon": "globe",
+      "collocationEn": "become ubiquitous",
+      "collocationAz": "hər yerdə yayılmaq",
+      "exampleEn": "Contactless payment terminals have become ubiquitous across city cafés.",
+      "exampleAz": "Təmassız ödəniş terminalları şəhər kafelərində hər yerdə rast gəlinən hal alıb.",
+      "clozeBlankEn": "ubiquitous",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_adj_ephemeral",
+      "en": "ephemeral",
+      "az": "keçici (qısaömürlü)",
+      "ipa": "/ɪˈfemərəl/",
+      "phoneticHintAz": "«i-FEM-ı-rıl» — çox tez solub gedən, davamsız",
+      "partOfSpeech": "adjective",
+      "icon": "clock",
+      "collocationEn": "ephemeral trend",
+      "collocationAz": "qısa sürən dəb",
+      "exampleEn": "Viral social media fads are usually ephemeral compared with classic literature.",
+      "exampleAz": "Viral sosial media dəbləri klassik ədəbiyyatla müqayisədə adətən keçicidir.",
+      "clozeBlankEn": "ephemeral",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_adj_pervasive",
+      "en": "pervasive",
+      "az": "hər tərəfə yayılmış (dərin kök salmış)",
+      "ipa": "/pəˈveɪsɪv/",
+      "phoneticHintAz": "«pı-VEY-siv» — cəmiyyətin və ya sistemin bütün qatlarına hopmuş",
+      "partOfSpeech": "adjective",
+      "icon": "waves",
+      "collocationEn": "pervasive influence",
+      "collocationAz": "geniş nüfuz",
+      "exampleEn": "Smartphone notifications exert a pervasive influence on teenage sleep patterns.",
+      "exampleAz": "Smartfon bildirişləri yeniyetmələrin yuxu rejiminə hər tərəfə yayılmış təsir göstərir.",
+      "clozeBlankEn": "pervasive",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_adj_rudimentary",
+      "en": "rudimentary",
+      "az": "ibtidai (çox sadə başlanğıc)",
+      "ipa": "/ˌruːdɪˈmentəri/",
+      "phoneticHintAz": "«ru-di-MEN-tı-ri» — hələ inkişaf etməmiş, ən təməl səviyyədə olan",
+      "partOfSpeech": "adjective",
+      "icon": "wrench",
+      "collocationEn": "rudimentary tools",
+      "collocationAz": "sadə başlanğıc alətlər",
+      "exampleEn": "Early weather balloons provided only rudimentary temperature measurements.",
+      "exampleAz": "İlk hava şarları yalnız ibtidai temperatur ölçmələri təqdim edirdi.",
+      "clozeBlankEn": "rudimentary",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_adj_intricate",
+      "en": "intricate",
+      "az": "incə və mürəkkəb işlənmiş",
+      "ipa": "/ˈɪntrɪkət/",
+      "phoneticHintAz": "«İN-tri-kıt» — çoxlu xırda, bir-birinə bağlı detallardan ibarət",
+      "partOfSpeech": "adjective",
+      "icon": "sparkles",
+      "collocationEn": "intricate patterns",
+      "collocationAz": "zərif mürəkkəb naxışlar",
+      "exampleEn": "Traditional shebeke windows rely on intricate wooden joints without nails.",
+      "exampleAz": "Ənənəvi şəbəkə pəncərələri mismarsız incə və mürəkkəb taxta birləşmələrinə əsaslanır.",
+      "clozeBlankEn": "intricate",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_adj_stringent",
+      "en": "stringent",
+      "az": "sərt və tələbkar (qayda)",
+      "ipa": "/ˈstrɪndʒənt/",
+      "phoneticHintAz": "«STRİN-cınt» — təhlükəsizlik və ya keyfiyyət üzrə güzəştsiz norma",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "stringent regulations",
+      "collocationAz": "sərt nizamnamələr",
+      "exampleEn": "Aviation relies on stringent inspection checklists before every takeoff.",
+      "exampleAz": "Aviasiya hər uçuşdan əvvəl sərt və tələbkar yoxlama siyahılarına əsaslanır.",
+      "clozeBlankEn": "stringent",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_adj_lenient",
+      "en": "lenient",
+      "az": "yumşaq (güzəştli cəza)",
+      "ipa": "/ˈliːniənt/",
+      "phoneticHintAz": "«Lİ-ni-ınt» — gözləniləndən daha mülayim və tolerant yanaşan",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "lenient sentence",
+      "collocationAz": "yüngül hökm",
+      "exampleEn": "Some residents argued that fines for illegal dumping were far too lenient.",
+      "exampleAz": "Bəzi sakinlər qanunsuz zibil tökmə cərimələrinin həddən artıq yumşaq olduğunu bildirdilər.",
+      "clozeBlankEn": "lenient",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_adj_arduous",
+      "en": "arduous",
+      "az": "çox çətin və yorucu",
+      "ipa": "/ˈɑːdʒuəs/",
+      "phoneticHintAz": "«A-cu-ıs» — uzun fiziki və ya zehni zəhmət tələb edən",
+      "partOfSpeech": "adjective",
+      "icon": "footprints",
+      "collocationEn": "arduous journey",
+      "collocationAz": "ağır yolçuluq",
+      "exampleEn": "Translating medieval manuscripts is a slow, arduous task requiring patience.",
+      "exampleAz": "Orta əsr əlyazmalarını tərcümə etmək səbir tələb edən yavaş və yorucu işdir.",
+      "clozeBlankEn": "arduous",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_adj_lucrative",
+      "en": "lucrative",
+      "az": "gəlirli (yüksək qazanclı)",
+      "ipa": "/ˈluːkrətɪv/",
+      "phoneticHintAz": "«LU-krı-tiv» — ciddi maliyyə mənfəəti gətirən sahə və ya müqavilə",
+      "partOfSpeech": "adjective",
+      "icon": "coin",
+      "collocationEn": "lucrative market",
+      "collocationAz": "qazanclı bazar",
+      "exampleEn": "Renewable engineering has rapidly become a lucrative career for graduates.",
+      "exampleAz": "Bərpaolunan enerji mühəndisliyi məzunlar üçün sürətlə gəlirli karyeraya çevrilib.",
+      "clozeBlankEn": "lucrative",
+      "register": "formal",
+      "ieltsTopics": [
+        "economy",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_adj_detrimental",
+      "en": "detrimental",
+      "az": "zərərli (ziyanverici)",
+      "ipa": "/ˌdetrɪˈmentəl/",
+      "phoneticHintAz": "«de-tri-MEN-tıl» — sağlamlığa, təhsilə və ya mühitə mənfi təsir göstərən",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "detrimental effect",
+      "collocationAz": "mənfi fəsad",
+      "exampleEn": "Prolonged sitting without breaks is detrimental to cardiovascular health.",
+      "exampleAz": "Fasiləsiz uzun müddət oturmaq ürək-damar sağlamlığı üçün zərərlidir.",
+      "clozeBlankEn": "detrimental",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_adj_salient",
+      "en": "salient",
+      "az": "ən mühüm (diqqətçəkən)",
+      "ipa": "/ˈseɪliənt/",
+      "phoneticHintAz": "«SEY-li-ınt» — məruzədə və ya məsələdə ilk nəzərə çarpan əsas cəhət",
+      "partOfSpeech": "adjective",
+      "icon": "star",
+      "collocationEn": "salient features",
+      "collocationAz": "əsas xüsusiyyətlər",
+      "exampleEn": "A strong Task 1 overview highlights the chart's most salient features.",
+      "exampleAz": "Güclü Task 1 icmalı qrafikin ən mühüm xüsusiyyətlərini önə çıxarır.",
+      "clozeBlankEn": "salient",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_adj_pivotal",
+      "en": "pivotal",
+      "az": "həlledici (mərkəzi əhəmiyyətli)",
+      "ipa": "/ˈpɪvətəl/",
+      "phoneticHintAz": "«PİV-ı-tıl» — hadisələrin dönüş nöqtəsini müəyyən edən",
+      "partOfSpeech": "adjective",
+      "icon": "key",
+      "collocationEn": "pivotal moment",
+      "collocationAz": "dönüş anı",
+      "exampleEn": "Early primary teachers play a pivotal role in shaping reading habits.",
+      "exampleAz": "İbtidai sinif müəllimləri mütaliə vərdişlərini formalaşdırmaqda həlledici rol oynayırlar.",
+      "clozeBlankEn": "pivotal",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_adj_tangential",
+      "en": "tangential",
+      "az": "kənar (əsas mövzuya zəif bağlı)",
+      "ipa": "/tænˈdʒenʃəl/",
+      "phoneticHintAz": "«tən-CEN-şıl» — əsas məsələyə yalnız ötəri toxunan",
+      "partOfSpeech": "adjective",
+      "icon": "arrow",
+      "collocationEn": "tangential remark",
+      "collocationAz": "mövzudan uzaq qeyd",
+      "exampleEn": "Try to avoid tangential examples that distract from your main thesis.",
+      "exampleAz": "Əsas tezisinizdən diqqəti yayındıran kənar nümunələrdən qaçmağa çalışın.",
+      "clozeBlankEn": "tangential",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_adj_paramount",
+      "en": "paramount",
+      "az": "ən ali (birinci dərəcəli)",
+      "ipa": "/ˈpærəmaʊnt/",
+      "phoneticHintAz": "«PƏR-ı-maunt» — digər bütün amillərdən üstün tutulan vacib məsələ",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "of paramount importance",
+      "collocationAz": "birinci dərəcəli önəmli",
+      "exampleEn": "Passenger safety remains of paramount importance on every metro line.",
+      "exampleAz": "Hər metro xəttində sərnişin təhlükəsizliyi ən ali əhəmiyyət daşıyır.",
+      "clozeBlankEn": "paramount",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_adj_shrewd",
+      "en": "shrewd",
+      "az": "uzaqgörən və fərasətli (zirək)",
+      "ipa": "/ʃruːd/",
+      "phoneticHintAz": "«şrud» — vəziyyəti tez qiymətləndirib praktik, ağıllı qərar verən",
+      "partOfSpeech": "adjective",
+      "icon": "lightbulb",
+      "collocationEn": "shrewd investment",
+      "collocationAz": "ağıllı sərmayə",
+      "exampleEn": "Buying energy-efficient insulation proved to be a shrewd financial decision.",
+      "exampleAz": "Enerji qənaətli izolyasiya almaq uzaqgörən və fərasətli maliyyə qərarı çıxdı.",
+      "clozeBlankEn": "shrewd",
+      "register": "formal",
+      "ieltsTopics": [
+        "business",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_adj_nascent",
+      "en": "nascent",
+      "az": "yeni yaranan (cücərən)",
+      "ipa": "/ˈneɪsənt/",
+      "phoneticHintAz": "«NEY-sınt» — inkişafının lap başlanğıc mərhələsində olan sahə",
+      "partOfSpeech": "adjective",
+      "icon": "sunrise",
+      "collocationEn": "nascent industry",
+      "collocationAz": "yeni formalaşan sahə",
+      "exampleEn": "Tax breaks can help a nascent clean-tech sector attract skilled engineers.",
+      "exampleAz": "Vergi güzəştləri yeni yaranan təmiz texnologiya sektoruna ixtisaslı mühəndislər cəlb etməyə kömək edə bilər.",
+      "clozeBlankEn": "nascent",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_adj_burgeoning",
+      "en": "burgeoning",
+      "az": "sürətlə böyüyən (çiçəklənən)",
+      "ipa": "/ˈbɜːdʒənɪŋ/",
+      "phoneticHintAz": "«BÖ-cı-nin» — qısa müddətdə dinamik genişlənən bazar və ya şəhər",
+      "partOfSpeech": "adjective",
+      "icon": "zap",
+      "collocationEn": "burgeoning demand",
+      "collocationAz": "sürətli tələbat artımı",
+      "exampleEn": "Baku's burgeoning specialty coffee scene has created hundreds of youth jobs.",
+      "exampleAz": "Bakının sürətlə böyüyən xüsusi qəhvə mədəniyyəti gənclər üçün yüzlərlə iş yeri yaradıb.",
+      "clozeBlankEn": "burgeoning",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_adj_prohibitive",
+      "en": "prohibitive",
+      "az": "əlçatmaz dərəcədə baha",
+      "ipa": "/prəˈhɪbətɪv/",
+      "phoneticHintAz": "«prı-HİB-ı-tiv» — yüksək qiyməti ucbatından almanı əngəlləyən",
+      "partOfSpeech": "adjective",
+      "icon": "wallet",
+      "collocationEn": "prohibitive cost",
+      "collocationAz": "imkansız dərəcədə yüksək xərc",
+      "exampleEn": "For many families, the prohibitive price of childcare limits dual careers.",
+      "exampleAz": "Bir çox ailə üçün uşaq baxımının əlçatmaz dərəcədə baha olması hər iki valideynin işləməsini məhdudlaşdırır.",
+      "clozeBlankEn": "prohibitive",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_adj_viable",
+      "en": "viable",
+      "az": "yaşarlı (praktik olaraq mümkün)",
+      "ipa": "/ˈvaɪəbəl/",
+      "phoneticHintAz": "«VAY-ı-bıl» — real şəraitdə uğurla işləyə biləcək həll yolu",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "economically viable",
+      "collocationAz": "iqtisadi cəhətdən işlək",
+      "exampleEn": "Electric ferries are now a viable alternative on short coastal routes.",
+      "exampleAz": "Elektrik bərələri artıq qısa sahil marşrutlarında yaşarlı alternativdir.",
+      "clozeBlankEn": "viable",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_adj_feasible",
+      "en": "feasible",
+      "az": "icra edilə bilən (real)",
+      "ipa": "/ˈfiːzəbəl/",
+      "phoneticHintAz": "«Fİ-zı-bıl» — mövcud resurslarla həyata keçirilməsi mümkün olan",
+      "partOfSpeech": "adjective",
+      "icon": "wrench",
+      "collocationEn": "technically feasible",
+      "collocationAz": "texniki baxımdan mümkün",
+      "exampleEn": "Engineers confirmed that solar roofs on all district schools are feasible.",
+      "exampleAz": "Mühəndislər rayonun bütün məktəblərində günəş damlarının icra edilə bilən olduğunu təsdiqlədilər.",
+      "clozeBlankEn": "feasible",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_adj_tenacious",
+      "en": "tenacious",
+      "az": "inadkar (əzmli)",
+      "ipa": "/təˈneɪʃəs/",
+      "phoneticHintAz": "«tı-NEY-şıs» — çətinliklər qarşısında təslim olmayan, məqsədindən dönməyən",
+      "partOfSpeech": "adjective",
+      "icon": "trophy",
+      "collocationEn": "tenacious spirit",
+      "collocationAz": "sarsılmaz qətiyyət",
+      "exampleEn": "Investigative reporters need a tenacious mindset to uncover complex fraud.",
+      "exampleAz": "Araşdırmaçı jurnalistlər mürəkkəb dələduzluğu üzə çıxarmaq üçün inadkar düşüncəyə ehtiyac duyurlar.",
+      "clozeBlankEn": "tenacious",
+      "register": "formal",
+      "ieltsTopics": [
+        "people",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_adj_meticulous",
+      "en": "meticulous",
+      "az": "son dərəcə diqqətli (dəqiq)",
+      "ipa": "/məˈtɪkjʊləs/",
+      "phoneticHintAz": "«mı-TİK-yu-lıs» — hər xırda detalı səliqə ilə yoxlayan",
+      "partOfSpeech": "adjective",
+      "icon": "search",
+      "collocationEn": "meticulous planning",
+      "collocationAz": "incəliklə planlaşdırma",
+      "exampleEn": "Restoring historic carpets requires meticulous hand stitching under bright lamps.",
+      "exampleAz": "Tarixi xalçaların bərpası parlaq lampalar altında son dərəcə diqqətli əl tikişi tələb edir.",
+      "clozeBlankEn": "meticulous",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "arts"
+      ]
+    },
+    {
+      "id": "vlex_adj_erratic",
+      "en": "erratic",
+      "az": "qeyri-sabit (dəyişkən)",
+      "ipa": "/ɪˈrætɪk/",
+      "phoneticHintAz": "«i-RƏT-ik» — müntəzəm ritmi olmayan, gözlənilməz davranış göstərən",
+      "partOfSpeech": "adjective",
+      "icon": "waves",
+      "collocationEn": "erratic rainfall",
+      "collocationAz": "nizamsız yağıntı",
+      "exampleEn": "Farmers struggle to schedule planting when spring rainfall becomes erratic.",
+      "exampleAz": "Yaz yağıntıları qeyri-sabitləşdikdə fermerlər əkin vaxtını planlaşdırmaqda çətinlik çəkirlər.",
+      "clozeBlankEn": "erratic",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_adj_sporadic",
+      "en": "sporadic",
+      "az": "ara-sıra baş verən (seyrək)",
+      "ipa": "/spəˈrædɪk/",
+      "phoneticHintAz": "«spı-RƏD-ik» — daimi yox, yalnız fasilələrlə təkrarlanan",
+      "partOfSpeech": "adjective",
+      "icon": "clock",
+      "collocationEn": "sporadic effort",
+      "collocationAz": "davamlı olmayan cəhd",
+      "exampleEn": "Daily ten-minute review beats sporadic weekend cramming every time.",
+      "exampleAz": "Gündəlik on dəqiqəlik təkrar hər zaman ara-sıra həftəsonu əzbərləməsini üstələyir.",
+      "clozeBlankEn": "sporadic",
+      "register": "academic",
+      "ieltsTopics": [
+        "education",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_adj_incessant",
+      "en": "incessant",
+      "az": "fasiləsiz (dayanmayan)",
+      "ipa": "/ɪnˈsesənt/",
+      "phoneticHintAz": "«in-SES-ınt» — narahatlıq doğuran dərəcədə ardı kəsilməyən",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "incessant noise",
+      "collocationAz": "kəsilməyən səs-küy",
+      "exampleEn": "Residents near ring roads complained about incessant nighttime traffic noise.",
+      "exampleAz": "Dairəvi yolların yaxınlığındakı sakinlər fasiləsiz gecə nəqliyyat səs-küyündən şikayətləndilər.",
+      "clozeBlankEn": "incessant",
+      "register": "formal",
+      "ieltsTopics": [
+        "cities",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_adj_astute",
+      "en": "astute",
+      "az": "itizəkalı (incə müşahidəli)",
+      "ipa": "/əˈstjuːt/",
+      "phoneticHintAz": "«ı-STYUT» — başqalarının gözdən qaçırdığı əlaqələri sürətlə sezən",
+      "partOfSpeech": "adjective",
+      "icon": "search",
+      "collocationEn": "astute observation",
+      "collocationAz": "dəqiq müşahidə",
+      "exampleEn": "Her astute question during the symposium revealed a hidden flaw in the dataset.",
+      "exampleAz": "Simpoziumda onun itizəkalı sualı məlumat bazasındakı gizli qüsuru üzə çıxardı.",
+      "clozeBlankEn": "astute",
+      "register": "formal",
+      "ieltsTopics": [
+        "education",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_adj_benign",
+      "en": "benign",
+      "az": "zərərsiz (xoşxassəli)",
+      "ipa": "/bɪˈnaɪn/",
+      "phoneticHintAz": "«bi-NAYN» — təhlükə yaratmayan, mülayim (səssiz «g» ilə)",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "benign tumor",
+      "collocationAz": "xoşxassəli şiş",
+      "exampleEn": "Early screening relieved the patient by confirming the growth was benign.",
+      "exampleAz": "Erkən müayinə törəmənin zərərsiz olduğunu təsdiqləyərək pasiyenti rahatlatdı.",
+      "clozeBlankEn": "benign",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_adj_volatile",
+      "en": "volatile",
+      "az": "tez dəyişən (sabit olmayan)",
+      "ipa": "/ˈvɒlətaɪl/",
+      "phoneticHintAz": "«VOL-ı-tayl» — qəfil yüksəlib-enə bilən bazar və ya vəziyyət",
+      "partOfSpeech": "adjective",
+      "icon": "flame",
+      "collocationEn": "volatile energy prices",
+      "collocationAz": "dəyişkən enerji qiymətləri",
+      "exampleEn": "Countries dependent on one export remain exposed to volatile commodity prices.",
+      "exampleAz": "Tək ixracdan asılı ölkələr tez dəyişən xammal qiymətlərinə qarşı həssas qalırlar.",
+      "clozeBlankEn": "volatile",
+      "register": "academic",
+      "ieltsTopics": [
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "id": "vlex_adj_fragile",
+      "en": "fragile",
+      "az": "kövrək (həssas)",
+      "ipa": "/ˈfrædʒaɪl/",
+      "phoneticHintAz": "«FRƏC-ayl» — asanlıqla zədələnə və ya pozula bilən ekosistem və ya razılıq",
+      "partOfSpeech": "adjective",
+      "icon": "leaf",
+      "collocationEn": "fragile ecosystem",
+      "collocationAz": "həssas ekosistem",
+      "exampleEn": "Unregulated tourism can quickly damage fragile alpine meadows.",
+      "exampleAz": "Nəzarətsiz turizm kövrək alp çəmənliklərinə tez zərər vura bilər.",
+      "clozeBlankEn": "fragile",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_adj_robust",
+      "en": "robust",
+      "az": "möhkəm (dayanıqlı)",
+      "ipa": "/rəʊˈbʌst/",
+      "phoneticHintAz": "«rou-BAST» — çətin şərtlərə dözən etibarlı sistem və ya iqtisadiyyat",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "robust framework",
+      "collocationAz": "güclü sistem",
+      "exampleEn": "Healthy democracies depend on robust independent courts and local journalism.",
+      "exampleAz": "Sağlam demokratiyalar möhkəm müstəqil məhkəmələrdən və yerli jurnalistikadan asılıdır.",
+      "clozeBlankEn": "robust",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_adj_austere",
+      "en": "austere",
+      "az": "sadə və sərt (təmtəraqsız)",
+      "ipa": "/ɔːˈstɪə/",
+      "phoneticHintAz": "«o-STİ-ı» — bəzəksiz, qənaətcil və ciddi görünüşlü",
+      "partOfSpeech": "adjective",
+      "icon": "building",
+      "collocationEn": "austere interior",
+      "collocationAz": "bəzəksiz interyer",
+      "exampleEn": "The museum's austere stone halls keep visitors focused on the artifacts.",
+      "exampleAz": "Muzeyin sadə və sərt daş zalları ziyarətçilərin diqqətini artefaktlarda saxlayır.",
+      "clozeBlankEn": "austere",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_adj_opulent",
+      "en": "opulent",
+      "az": "dəbdəbəli (çox zəngin)",
+      "ipa": "/ˈɒpjʊlənt/",
+      "phoneticHintAz": "«OP-yu-lınt» — böyük var-dövlət və lüks nümayiş etdirən",
+      "partOfSpeech": "adjective",
+      "icon": "star",
+      "collocationEn": "opulent palace",
+      "collocationAz": "təmtəraqlı saray",
+      "exampleEn": "Nineteenth-century oil barons commissioned opulent mansions across downtown Baku.",
+      "exampleAz": "On doqquzuncu əsr neft maqnatları Bakının mərkəzində dəbdəbəli malikanələr tikdirdilər.",
+      "clozeBlankEn": "opulent",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_adj_candid",
+      "en": "candid",
+      "az": "səmimi və açıqsözlü",
+      "ipa": "/ˈkændɪd/",
+      "phoneticHintAz": "«KƏN-did» — gizlətmədən, dürüst və birbaşa danışan",
+      "partOfSpeech": "adjective",
+      "icon": "message",
+      "collocationEn": "candid feedback",
+      "collocationAz": "açıq rəy",
+      "exampleEn": "Teams improve fastest when managers invite candid feedback without blame.",
+      "exampleAz": "Menecerlər qınamadan səmimi və açıqsözlü rəy istədikdə komandalar ən sürətli inkişaf edir.",
+      "clozeBlankEn": "candid",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_adj_tactful",
+      "en": "tactful",
+      "az": "nəzakətli (incə davranan)",
+      "ipa": "/ˈtæktfəl/",
+      "phoneticHintAz": "«TƏKT-fıl» — həssas məqamda qarşı tərəfi incitmədən fikir bildirən",
+      "partOfSpeech": "adjective",
+      "icon": "smile",
+      "collocationEn": "tactful response",
+      "collocationAz": "incə cavab",
+      "exampleEn": "A tactful diplomat can voice disagreement while preserving mutual respect.",
+      "exampleAz": "Nəzakətli diplomat qarşılıqlı hörməti qoruyaraq fikir ayrılığını ifadə edə bilər.",
+      "clozeBlankEn": "tactful",
+      "register": "formal",
+      "ieltsTopics": [
+        "people",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_adj_eloquent",
+      "en": "eloquent",
+      "az": "bəlağətli (səlis və təsirli)",
+      "ipa": "/ˈeləkwənt/",
+      "phoneticHintAz": "«EL-ı-kwınt» — fikirlərini gözəl, aydın və inandırıcı çatdıran",
+      "partOfSpeech": "adjective",
+      "icon": "mic",
+      "collocationEn": "eloquent speaker",
+      "collocationAz": "təsirli natiq",
+      "exampleEn": "Her eloquent speech persuaded donors to double the scholarship budget.",
+      "exampleAz": "Onun bəlağətli nitqi donorları təqaüd büdcəsini ikiqat artırmağa inandırdı.",
+      "clozeBlankEn": "eloquent",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "arts"
+      ]
+    },
+    {
+      "id": "vlex_adj_terse",
+      "en": "terse",
+      "az": "qısa və sərt (kəsik)",
+      "ipa": "/tɜːs/",
+      "phoneticHintAz": "«tös» — çox az sözlə, bəzən soyuq təsir bağışlayan cavab",
+      "partOfSpeech": "adjective",
+      "icon": "minimize",
+      "collocationEn": "terse reply",
+      "collocationAz": "qısa soyuq cavab",
+      "exampleEn": "Busy executives sometimes send terse emails that colleagues misread as anger.",
+      "exampleAz": "Məşğul rəhbərlər bəzən həmkarların qəzəb kimi başa düşdüyü qısa və sərt məktublar göndərirlər.",
+      "clozeBlankEn": "terse",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_adj_verbose",
+      "en": "verbose",
+      "az": "uzunçu (artıq sözlərlə dolu)",
+      "ipa": "/vɜːˈbəʊs/",
+      "phoneticHintAz": "«vö-BOUS» — sadə fikri gərəyindən artıq sözlə uzadan mətn",
+      "partOfSpeech": "adjective",
+      "icon": "book",
+      "collocationEn": "verbose report",
+      "collocationAz": "uzadılmış hesabat",
+      "exampleEn": "Cutting verbose phrases makes academic introductions sharper and easier to read.",
+      "exampleAz": "Uzunçu ifadələri qısaltmaq akademik girişləri daha kəskin və oxunaqlı edir.",
+      "clozeBlankEn": "verbose",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_adj_lucid",
+      "en": "lucid",
+      "az": "aydın və şəffaf (anlaşıqlı)",
+      "ipa": "/ˈluːsɪd/",
+      "phoneticHintAz": "«LU-sid» — çətin elmi mövzunu sadə və məntiqli təqdim edən",
+      "partOfSpeech": "adjective",
+      "icon": "lightbulb",
+      "collocationEn": "lucid explanation",
+      "collocationAz": "anlaşıqlı izah",
+      "exampleEn": "Great science writers turn dense research into lucid stories for everyone.",
+      "exampleAz": "Yaxşı elm yazarları mürəkkəb tədqiqatları hamı üçün aydın və şəffaf hekayələrə çevirirlər.",
+      "clozeBlankEn": "lucid",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_adj_opaque",
+      "en": "opaque",
+      "az": "qeyri-şəffaf (anlaşılmaz)",
+      "ipa": "/əʊˈpeɪk/",
+      "phoneticHintAz": "«ou-PEYK» — daxili mexanizmi və ya qərar prosesi gizli qalan",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "opaque algorithm",
+      "collocationAz": "qapalı alqoritm",
+      "exampleEn": "Borrowers worry when banks rely on opaque automated credit scoring.",
+      "exampleAz": "Banklar qeyri-şəffaf avtomatlaşdırılmış kredit qiymətləndirməsinə güvənəndə borcalanlar narahat olurlar.",
+      "clozeBlankEn": "opaque",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "finance"
+      ]
+    },
+    {
+      "id": "vlex_adj_arcane",
+      "en": "arcane",
+      "az": "çox az adamın bildiyi (mürəkkəb)",
+      "ipa": "/ɑːˈkeɪn/",
+      "phoneticHintAz": "«a-KEYN» — yalnız dar mütəxəssislər üçün anlaşılan köhnə və ya qəliz qayda",
+      "partOfSpeech": "adjective",
+      "icon": "book",
+      "collocationEn": "arcane rules",
+      "collocationAz": "qəliz qaydalar",
+      "exampleEn": "Simplifying arcane tax forms saves small business owners dozens of hours.",
+      "exampleAz": "Qəliz vergi formalarını sadələşdirmək kiçik biznes sahiblərinə onlarca saat qənaət edir.",
+      "clozeBlankEn": "arcane",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_adj_mundane",
+      "en": "mundane",
+      "az": "adi (gündəlik darıxdırıcı)",
+      "ipa": "/mʌnˈdeɪn/",
+      "phoneticHintAz": "«man-DEYN» — fövqəladə olmayan, təkrarlanan rutin işlər",
+      "partOfSpeech": "adjective",
+      "icon": "clock",
+      "collocationEn": "mundane chores",
+      "collocationAz": "gündəlik rutin işlər",
+      "exampleEn": "Software tools can automate mundane invoicing so staff focus on clients.",
+      "exampleAz": "Proqram alətləri adi faktura işlərini avtomatlaşdıra bilər ki, heyət müştərilərə fokuslansın.",
+      "clozeBlankEn": "mundane",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_adj_unprecedented",
+      "en": "unprecedented",
+      "az": "misli görünməmiş",
+      "ipa": "/ʌnˈpresɪdentɪd/",
+      "phoneticHintAz": "«an-PRES-i-den-tid» — tarixdə əvvəllər heç yaşanmamış miqyasda",
+      "partOfSpeech": "adjective",
+      "icon": "zap",
+      "collocationEn": "unprecedented scale",
+      "collocationAz": "görünməmiş miqyas",
+      "exampleEn": "Remote tools enabled unprecedented collaboration across continents.",
+      "exampleAz": "Uzaqdan iş alətləri qitələrarası misli görünməmiş əməkdaşlığa imkan yaratdı.",
+      "clozeBlankEn": "unprecedented",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_adj_fervent",
+      "en": "fervent",
+      "az": "coşğun və səmimi (alovlu)",
+      "ipa": "/ˈfɜːvənt/",
+      "phoneticHintAz": "«FÖ-vınt» — bir dəyərə və ya məqsədə dərin ürəklə bağlı olan",
+      "partOfSpeech": "adjective",
+      "icon": "flame",
+      "collocationEn": "fervent advocate",
+      "collocationAz": "həvəsli müdafiəçi",
+      "exampleEn": "He remained a fervent supporter of free neighborhood music academies throughout his life.",
+      "exampleAz": "O, ömrü boyu pulsuz məhəllə musiqi akademiyalarının coşğun və səmimi tərəfdarı olaraq qaldı.",
+      "clozeBlankEn": "fervent",
+      "register": "formal",
+      "ieltsTopics": [
+        "arts",
+        "people"
+      ]
+    },
+    {
+      "id": "vlex_adj_imminent",
+      "en": "imminent",
+      "az": "yaxınlaşan (az qala baş verəcək)",
+      "ipa": "/ˈɪmɪnənt/",
+      "phoneticHintAz": "«İM-i-nınt» — çox yaxın zamanda reallaşması gözlənilən hadisə",
+      "partOfSpeech": "adjective",
+      "icon": "clock",
+      "collocationEn": "imminent deadline",
+      "collocationAz": "yaxın son tarix",
+      "exampleEn": "Coastal sensors warn ferries when an imminent storm approaches the bay.",
+      "exampleAz": "Sahil sensorları yaxınlaşan tufan körfəzə çatmazdan əvvəl bərələrə xəbərdarlıq edir.",
+      "clozeBlankEn": "imminent",
+      "register": "formal",
+      "ieltsTopics": [
+        "environment",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_adj_latent",
+      "en": "latent",
+      "az": "gizli qalan (potensial)",
+      "ipa": "/ˈleɪtənt/",
+      "phoneticHintAz": "«LEY-tınt» — hazırda görünməyən, amma uyğun şəraitdə üzə çıxa bilən",
+      "partOfSpeech": "adjective",
+      "icon": "lightbulb",
+      "collocationEn": "latent talent",
+      "collocationAz": "üzə çıxmamış istedad",
+      "exampleEn": "Community music schools often unlock latent talent in quiet neighborhoods.",
+      "exampleAz": "İcma musiqi məktəbləri tez-tez sakit məhəllələrdə gizli qalan istedadı üzə çıxarır.",
+      "clozeBlankEn": "latent",
+      "register": "academic",
+      "ieltsTopics": [
+        "psychology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_adj_overt",
+      "en": "overt",
+      "az": "açıq-aşkar (gizlədilməyən)",
+      "ipa": "/əʊˈvɜːt/",
+      "phoneticHintAz": "«ou-VÖT» — hamının görə biləcəyi tərzdə gizlədilmədən bildirilən",
+      "partOfSpeech": "adjective",
+      "icon": "search",
+      "collocationEn": "overt discrimination",
+      "collocationAz": "açıq ayrı-seçkilik",
+      "exampleEn": "Modern hiring rules ban overt bias, yet subtle prejudice can linger.",
+      "exampleAz": "Müasir işə qəbul qaydaları açıq-aşkar qərəzi qadağan edir, amma gizli önyarqı qala bilər.",
+      "clozeBlankEn": "overt",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_adj_covert",
+      "en": "covert",
+      "az": "gizli (pərdəarxası)",
+      "ipa": "/ˈkəʊvɜːt/",
+      "phoneticHintAz": "«KOU-vöt» — ictimaiyyətdən saxlanılan, xəlvəti aparılan",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "covert tracking",
+      "collocationAz": "gizli izləmə",
+      "exampleEn": "Privacy regulators fined apps for covert location tracking without consent.",
+      "exampleAz": "Məxfilik qurumları tətbiqləri icazəsiz gizli məkan izləməsinə görə cərimələdi.",
+      "clozeBlankEn": "covert",
+      "register": "formal",
+      "ieltsTopics": [
+        "technology",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_adj_staunch",
+      "en": "staunch",
+      "az": "sadiq və qətiyyətli",
+      "ipa": "/stɔːntʃ/",
+      "phoneticHintAz": "«stonç» — bir prinsipi və ya təşəbbüsü ardıcıl müdafiə edən",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "staunch advocate",
+      "collocationAz": "qətiyyətli müdafiəçi",
+      "exampleEn": "She has long been a staunch supporter of free public science museums.",
+      "exampleAz": "O, uzun müddətdir pulsuz ictimai elm muzeylərinin sadiq və qətiyyətli tərəfdarıdır.",
+      "clozeBlankEn": "staunch",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_adj_complacent",
+      "en": "complacent",
+      "az": "arxayınlaşmış (özündən razı)",
+      "ipa": "/kəmˈpleɪsənt/",
+      "phoneticHintAz": "«kım-PLEY-sınt» — əvvəlki uğura güvənib riskləri görməzdən gələn",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "grow complacent",
+      "collocationAz": "ayıqlığı itirmək",
+      "exampleEn": "Market leaders often lose ground once they grow complacent about customer needs.",
+      "exampleAz": "Bazar liderləri müştəri ehtiyaclarına qarşı arxayınlaşdıqdan sonra tez-tez mövqelərini itirirlər.",
+      "clozeBlankEn": "complacent",
+      "register": "academic",
+      "ieltsTopics": [
+        "business",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_adj_discerning",
+      "en": "discerning",
+      "az": "seçici və zövqlü (incə fərqləndirən)",
+      "ipa": "/dɪˈsɜːnɪŋ/",
+      "phoneticHintAz": "«di-SÖ-nin» — yüksək keyfiyyəti asanlıqla ayırd edən",
+      "partOfSpeech": "adjective",
+      "icon": "star",
+      "collocationEn": "discerning reader",
+      "collocationAz": "tələbkar oxucu",
+      "exampleEn": "A discerning reader checks original citations before sharing viral graphs.",
+      "exampleAz": "Seçici oxucu viral qrafikləri paylaşmazdan əvvəl ilkin istinadları yoxlayır.",
+      "clozeBlankEn": "discerning",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "arts"
+      ]
+    }
+  ]
+}

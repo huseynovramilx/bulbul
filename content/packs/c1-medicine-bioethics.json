@@ -1,0 +1,965 @@
+{
+  "id": "c1-medicine-bioethics",
+  "cefrLevel": "C1",
+  "titleAz": "Müasir Tibb, Genetika və Bioetika",
+  "titleEn": "Modern Medicine, Genetics & Bioethics",
+  "descriptionAz": "Klinik tədqiqatlar, epidemiologiya, genomika, ictimai səhiyyə və tibbi etika üçün 50 C1 sözü.",
+  "theme": "pomegranate",
+  "icon": "stethoscope",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Medicine",
+  "words": [
+    {
+      "id": "vlex_bio_endocrinology",
+      "en": "endocrinology",
+      "az": "endokrinologiya (hormon təbabəti)",
+      "ipa": "/ˌendəʊkrɪˈnɒlədʒi/",
+      "phoneticHintAz": "«en-dou-kri-NOL-ı-ci» — tiroid, insulin və hormonal tarazlığı öyrənən tibb bölməsi",
+      "partOfSpeech": "noun",
+      "icon": "stethoscope",
+      "collocationEn": "clinical endocrinology",
+      "collocationAz": "hormon sistemləri elmi",
+      "exampleEn": "Early diabetes education is a core responsibility of outpatient endocrinology clinics.",
+      "exampleAz": "Erkən diabet maarifləndirməsi ambulator endokrinologiya klinikalarının əsas vəzifəsidir.",
+      "clozeBlankEn": "endocrinology",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_microbiome",
+      "en": "microbiome",
+      "az": "mikrobiom (faydalı bakteriya aləmi)",
+      "ipa": "/ˌmaɪkrəʊˈbaɪəʊm/",
+      "phoneticHintAz": "«may-krou-BAY-oum» — həzm sistemində yaşayan və immuniteti dəstəkləyən mikroorqanizmlər",
+      "partOfSpeech": "noun",
+      "icon": "salad",
+      "collocationEn": "gut microbiome",
+      "collocationAz": "bağırsaq florası",
+      "exampleEn": "Fiber-rich diets help nourish a balanced gut microbiome throughout adulthood.",
+      "exampleAz": "Liflə zəngin qidalanma yetkinlik boyu balanslı bağırsaq mikrobiomunu qidalandırmağa kömək edir.",
+      "clozeBlankEn": "microbiome",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_antibiotic_resistance",
+      "en": "antibiotic resistance",
+      "az": "antibiotiklərə davamlılıq",
+      "ipa": "/ˌæntibaɪˈɒtɪk rɪˈzɪstəns/",
+      "phoneticHintAz": "«ən-ti-bay-OT-ik ri-ZİS-tıns» — bakteriyaların dərmanların təsirinə qarşı immunitet qazanması",
+      "partOfSpeech": "phrase",
+      "icon": "pill",
+      "collocationEn": "slow antibiotic resistance",
+      "collocationAz": "dərmana davamlılığı ləngitmək",
+      "exampleEn": "Curbing unnecessary prescriptions is critical to slowing global antibiotic resistance.",
+      "exampleAz": "Lazımsız reseptləri azaltmaq qlobal antibiotiklərə davamlılığı ləngitmək üçün həlledicidir.",
+      "clozeBlankEn": "antibiotic resistance",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_bio_immunotherapy",
+      "en": "immunotherapy",
+      "az": "immunoterapiya",
+      "ipa": "/ˌɪmjʊnəʊˈθerəpi/",
+      "phoneticHintAz": "«i-myu-nou-SE-rı-pi» — bədənin öz müdafiə hüceyrələrini xəstəliyə qarşı aktivləşdirən müalicə",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "targeted immunotherapy",
+      "collocationAz": "hədəfli immun müalicəsi",
+      "exampleEn": "Advances in targeted immunotherapy have improved survival rates for several cancers.",
+      "exampleAz": "Hədəfli immunoterapiyadakı irəliləyişlər bir neçə xərçəng növündə sağalma faizini yüksəldib.",
+      "clozeBlankEn": "immunotherapy",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_gene_editing",
+      "en": "gene editing",
+      "az": "gen redaktəsi",
+      "ipa": "/dʒiːn ˈedɪtɪŋ/",
+      "phoneticHintAz": "«cin ED-i-tin» — DNT ardıcıllığında konkret irsi xətanı dəqiq düzəltmə texnologiyası",
+      "partOfSpeech": "phrase",
+      "icon": "sparkles",
+      "collocationEn": "regulate gene editing",
+      "collocationAz": "genetik müdaxiləni tənzimləmək",
+      "exampleEn": "Bioethics boards draw strict boundaries around human embryo gene editing.",
+      "exampleAz": "Bioetika şuraları insan embrionunda gen redaktəsi ətrafında sərt sərhədlər qoyur.",
+      "clozeBlankEn": "gene editing",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_bio_genomics",
+      "en": "genomics",
+      "az": "genomika (genetika elmi)",
+      "ipa": "/dʒɪˈnəʊmɪks/",
+      "phoneticHintAz": "«ci-NOU-miks» — orqanizmin bütöv genetik xəritəsini araşdıran müasir sahə",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "precision genomics",
+      "collocationAz": "dəqiq genetik təhlil",
+      "exampleEn": "Lower sequencing costs have brought clinical genomics into regional hospitals.",
+      "exampleAz": "Düzülüş xərclərinin düşməsi klinik genomikanı regional xəstəxanalara gətirib.",
+      "clozeBlankEn": "genomics",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_biomarker",
+      "en": "biomarker",
+      "az": "biomarker (bioloji göstərici)",
+      "ipa": "/ˈbaɪəʊmɑːkə/",
+      "phoneticHintAz": "«BAY-ou-ma-kı» — qanda və ya toxumada xəstəliyi erkən göstərən ölçülə bilən işarə",
+      "partOfSpeech": "noun",
+      "icon": "activity",
+      "collocationEn": "early biomarker",
+      "collocationAz": "erkən diaqnoz əlaməti",
+      "exampleEn": "Researchers discovered a reliable blood biomarker for early kidney strain.",
+      "exampleAz": "Tədqiqatçılar böyrək yüklənməsini erkən göstərən etibarlı qan biomarkeri kəşf etdilər.",
+      "clozeBlankEn": "biomarker",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_epidemiology",
+      "en": "epidemiology",
+      "az": "epidemiologiya",
+      "ipa": "/ˌepɪdiːmiˈɒlədʒi/",
+      "phoneticHintAz": "«e-pi-di-mi-OL-ı-ci» — xəstəliklərin əhali arasında yayılma səbəblərini öyrənən elm",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "public health epidemiology",
+      "collocationAz": "ictimai səhiyyə statistikası",
+      "exampleEn": "Modern epidemiology links air particulate levels directly to asthma admissions.",
+      "exampleAz": "Müasir epidemiologiya havadakı zərrəcik səviyyəsini birbaşa astma müraciətləri ilə əlaqələndirir.",
+      "clozeBlankEn": "epidemiology",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_bio_morbidity",
+      "en": "morbidity",
+      "az": "xəstələnmə səviyyəsi",
+      "ipa": "/mɔːˈbɪdəti/",
+      "phoneticHintAz": "«mo-BİD-ı-ti» — müəyyən əhali qrupunda xroniki və ya kəskin xəstəlik yükü",
+      "partOfSpeech": "noun",
+      "icon": "hospital",
+      "collocationEn": "reduce chronic morbidity",
+      "collocationAz": "xroniki xəstəlik yükünü azaltmaq",
+      "exampleEn": "Walking-friendly neighborhoods significantly reduce cardiovascular morbidity over decades.",
+      "exampleAz": "Piyada dostu məhəllələr onilliklər ərzində ürək-damar xəstələnmə səviyyəsini xeyli azaldır.",
+      "clozeBlankEn": "morbidity",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_bio_mortality_rate",
+      "en": "mortality rate",
+      "az": "ölüm göstəricisi (faizi)",
+      "ipa": "/mɔːˈtæləti reɪt/",
+      "phoneticHintAz": "«mo-TƏL-ı-ti reyt» — müəyyən dövrdə əhalinin hər min nəfərinə düşən itki sayı",
+      "partOfSpeech": "phrase",
+      "icon": "hash",
+      "collocationEn": "lower infant mortality rate",
+      "collocationAz": "körpə itkisini azaltmaq",
+      "exampleEn": "Better maternal clinics sharply lowered the rural infant mortality rate.",
+      "exampleAz": "Daha yaxşı ana klinikaları kəndlərdə körpə ölüm göstəricisini kəskin aşağı saldı.",
+      "clozeBlankEn": "mortality rate",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_bio_prevalence",
+      "en": "prevalence",
+      "az": "yayılma tezliyi",
+      "ipa": "/ˈprevələns/",
+      "phoneticHintAz": "«PREV-ı-lıns» — müəyyən anda əhalinin neçə faizində bir xəstəliyin mövcud olması",
+      "partOfSpeech": "noun",
+      "icon": "hash",
+      "collocationEn": "rising prevalence",
+      "collocationAz": "artan yayılma payı",
+      "exampleEn": "Nutritionists track the rising prevalence of childhood myopia in dense cities.",
+      "exampleAz": "Mütəxəssislər sıx şəhərlərdə uşaq yaxındangörməsinin artan yayılma tezliyini izləyirlər.",
+      "clozeBlankEn": "prevalence",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_bio_double_blind",
+      "en": "double-blind",
+      "az": "ikiqat gizli (obyektiv sınaq)",
+      "ipa": "/ˌdʌbəlˈblaɪnd/",
+      "phoneticHintAz": "«dab-ıl BLAYND» — nə həkimin, nə də könüllünün hansı dozanı aldığını bildiyi təcrübə",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "double-blind study",
+      "collocationAz": "tam qərəzsiz klinik yoxlama",
+      "exampleEn": "A double-blind design prevents unconscious expectations from skewing medical trial results.",
+      "exampleAz": "İkiqat gizli dizayn şüuraltı gözləntilərin tibbi sınaq nəticələrini təhrif etməsinin qarşısını alır.",
+      "clozeBlankEn": "double-blind",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_bio_endemic",
+      "en": "endemic",
+      "az": "endemik (müəyyən bölgədə daimi mövcud)",
+      "ipa": "/enˈdemɪk/",
+      "phoneticHintAz": "«en-DEM-ik» — konkret coğrafiyada mütəmadi rast gəlinən hal",
+      "partOfSpeech": "adjective",
+      "icon": "map",
+      "collocationEn": "become endemic",
+      "collocationAz": "daimi mövsümi hala keçmək",
+      "exampleEn": "Public health teams monitor seasonal viruses long after they become endemic.",
+      "exampleAz": "İctimai səhiyyə qrupları mövsümi viruslar endemik olduqdan sonra da onları izləyir.",
+      "clozeBlankEn": "endemic",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_quarantine",
+      "en": "quarantine",
+      "az": "karantin (təcridetmə)",
+      "ipa": "/ˈkwɒrəntiːn/",
+      "phoneticHintAz": "«KWO-rın-tin» — yoluxmanın yayılmasını önləmək üçün müvəqqəti ayrılma rejimi",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "brief quarantine",
+      "collocationAz": "qısamüddətli təcrid",
+      "exampleEn": "Port inspectors place imported saplings under brief quarantine to stop crop blight.",
+      "exampleAz": "Liman müfəttişləri bitki xəstəliklərini önləmək üçün idxal olunan tingləri qısa karantinə alırlar.",
+      "clozeBlankEn": "quarantine",
+      "register": "neutral",
+      "ieltsTopics": [
+        "health",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_bio_triage",
+      "en": "triage",
+      "az": "təcili növbələşdirmə (triaj)",
+      "ipa": "/ˈtriːɑːʒ/",
+      "phoneticHintAz": "«TRİ-aj» — xəstələri vəziyyətin ağırlıq dərəcəsinə görə qəbul sırasına ayırma",
+      "partOfSpeech": "noun",
+      "icon": "hospital",
+      "collocationEn": "emergency triage",
+      "collocationAz": "təcili yardım sıralaması",
+      "exampleEn": "Clear triage rules ensure stroke patients see neurologists within minutes.",
+      "exampleAz": "Aydın triaj qaydaları insult pasiyentlərinin dəqiqələr içində nevroloqa çatmasını təmin edir.",
+      "clozeBlankEn": "triage",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_bio_contraindication",
+      "en": "contraindication",
+      "az": "əks-göstəriş (qəbul qadağası)",
+      "ipa": "/ˌkɒntrəɪndɪˈkeɪʃən/",
+      "phoneticHintAz": "«kon-trı-in-di-KEY-şın» — konkret dərmanın müəyyən xəstəyə zərərli ola biləcəyi tibbi hal",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "check for contraindications",
+      "collocationAz": "tibbi qadağaları yoxlamaq",
+      "exampleEn": "Electronic pharmacy records automatically flag any serious drug contraindication before dispensing.",
+      "exampleAz": "Elektron aptek sistemləri dərmanı verməzdən əvvəl istənilən ciddi əks-göstərişi avtomatik işarələyir.",
+      "clozeBlankEn": "contraindication",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_remission",
+      "en": "remission",
+      "az": "remissiya (əlamətlərin çəkilməsi)",
+      "ipa": "/rɪˈmɪʃən/",
+      "phoneticHintAz": "«ri-Mİ-şın» — ağır xəstəliyin əlamətlərinin müvəqqəti və ya uzunmüddətli dayanması",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "long-term remission",
+      "collocationAz": "uzunmüddətli sağalma mərhələsi",
+      "exampleEn": "Follow-up scans confirmed that the patient had remained in remission for five years.",
+      "exampleAz": "Nəzarət müayinələri pasiyentin beş il boyunca remissiyada qaldığını təsdiqlədi.",
+      "clozeBlankEn": "remission",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_relapse",
+      "en": "relapse",
+      "az": "təkrarlanma (geriləmə)",
+      "ipa": "/ˈriːlæps/",
+      "phoneticHintAz": "«Rİ-ləps» — sağalmaq üzrə olan xəstəliyin və ya köhnə vərdişin yenidən qayıtması",
+      "partOfSpeech": "noun",
+      "icon": "repeat",
+      "collocationEn": "prevent a relapse",
+      "collocationAz": "qayıdışın qarşısını almaq",
+      "exampleEn": "Peer support groups substantially lower the risk of a smoking relapse.",
+      "exampleAz": "Dəstək qrupları siqaretə qayıtma təkrarlanması riskini xeyli azaldır.",
+      "clozeBlankEn": "relapse",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_bio_comorbidity",
+      "en": "comorbidity",
+      "az": "yanaşı xəstəlik (komorbidlik)",
+      "ipa": "/ˌkəʊmɔːˈbɪdəti/",
+      "phoneticHintAz": "«kou-mo-BİD-ı-ti» — eyni insanda iki xroniki problemin paralel mövcud olması",
+      "partOfSpeech": "noun",
+      "icon": "hospital",
+      "collocationEn": "manage comorbidity",
+      "collocationAz": "yanaşı halları idarə etmək",
+      "exampleEn": "Family doctors coordinate prescriptions carefully when an older patient has a comorbidity.",
+      "exampleAz": "Ailə həkimləri yaşlı pasiyentdə yanaşı xəstəlik olduqda reseptləri diqqətlə uzlaşdırırlar.",
+      "clozeBlankEn": "comorbidity",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_palliative_care",
+      "en": "palliative care",
+      "az": "palliativ qayğı (ağrını yüngülləşdirən)",
+      "ipa": "/ˈpæliətɪv keə/",
+      "phoneticHintAz": "«PƏL-i-ı-tiv keə» — ağır xəstələrin həyat keyfiyyətini və rahatlığını qoruyan tibbi dəstək",
+      "partOfSpeech": "phrase",
+      "icon": "heart",
+      "collocationEn": "expand palliative care",
+      "collocationAz": "rahatlıq qayğısını genişləndirmək",
+      "exampleEn": "Home-based palliative care allows families to stay together with dignity and relief.",
+      "exampleAz": "Evdə göstərilən palliativ qayğı ailələrə ləyaqət və rahatlıqla bir arada qalmağa imkan verir.",
+      "clozeBlankEn": "palliative care",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_bio_preventive_screening",
+      "en": "preventive screening",
+      "az": "profilaktik müayinə",
+      "ipa": "/prɪˈventɪv ˈskriːnɪŋ/",
+      "phoneticHintAz": "«pri-VEN-tiv SKRİ-nin» — simptom yaranmadan əvvəl aparılan erkən yoxlama",
+      "partOfSpeech": "phrase",
+      "icon": "stethoscope",
+      "collocationEn": "annual preventive screening",
+      "collocationAz": "illik erkən yoxlama",
+      "exampleEn": "Mobile vans bring free preventive screening directly to remote farming villages.",
+      "exampleAz": "Səyyar avtomobillər pulsuz profilaktik müayinəni birbaşa ucqar kəndlərə çatdırır.",
+      "clozeBlankEn": "preventive screening",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_bio_diagnostic_imaging",
+      "en": "diagnostic imaging",
+      "az": "diaqnostik görüntüləmə (MRT/KT)",
+      "ipa": "/ˌdaɪəɡˈnɒstɪk ˈɪmɪdʒɪŋ/",
+      "phoneticHintAz": "«day-ıq-NOS-tik İM-i-cin» — bədən daxilini əməliyyatsız göstərən skan texnologiyaları",
+      "partOfSpeech": "phrase",
+      "icon": "camera",
+      "collocationEn": "modern diagnostic imaging",
+      "collocationAz": "müasir tibbi skan",
+      "exampleEn": "High-resolution diagnostic imaging lets surgeons plan minimally invasive procedures.",
+      "exampleAz": "Yüksək dəqiqlikli diaqnostik görüntüləmə cərrahlara az müdaxiləli əməliyyatlar planlamağa imkan verir.",
+      "clozeBlankEn": "diagnostic imaging",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_bio_biopsy",
+      "en": "biopsy",
+      "az": "biopsiya (toxuma analizi)",
+      "ipa": "/ˈbaɪɒpsi/",
+      "phoneticHintAz": "«BAY-op-si» — dəqiq diaqnoz üçün kiçik hüceyrə nümunəsinin laboratoriyada yoxlanması",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "perform a biopsy",
+      "collocationAz": "toxuma nümunəsi yoxlamaq",
+      "exampleEn": "Pathologists examine every biopsy sample under digital microscopes for accuracy.",
+      "exampleAz": "Patoloqlar dəqiqlik üçün hər biopsiya nümunəsini rəqəmsal mikroskop altında yoxlayırlar.",
+      "clozeBlankEn": "biopsy",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_oncology",
+      "en": "oncology",
+      "az": "onkologiya",
+      "ipa": "/ɒŋˈkɒlədʒi/",
+      "phoneticHintAz": "«on-KOL-ı-ci» — şiş xəstəliklərinin diaqnostikası və müalicəsi ilə məşğul olan tibb sahəsi",
+      "partOfSpeech": "noun",
+      "icon": "hospital",
+      "collocationEn": "oncology research",
+      "collocationAz": "şiş müalicəsi tədqiqatı",
+      "exampleEn": "Regional hospitals partnered with university oncology centers to share protocols.",
+      "exampleAz": "Regional xəstəxanalar protokolları paylaşmaq üçün universitet onkologiya mərkəzləri ilə tərəfdaşlıq etdilər.",
+      "clozeBlankEn": "oncology",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_cardiology",
+      "en": "cardiology",
+      "az": "kardiologiya",
+      "ipa": "/ˌkɑːdiˈɒlədʒi/",
+      "phoneticHintAz": "«ka-di-OL-ı-ci» — ürək və qan dövranı sistemini öyrənən tibb bölməsi",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "preventive cardiology",
+      "collocationAz": "ürək sağlamlığı sahəsi",
+      "exampleEn": "Wearable heart monitors send rhythm alerts straight to outpatient cardiology nurses.",
+      "exampleAz": "Taxılan ürək monitorları ritm bildirişlərini birbaşa ambulator kardiologiya tibb bacılarına göndərir.",
+      "clozeBlankEn": "cardiology",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_bio_neurology",
+      "en": "neurology",
+      "az": "nevrologiya",
+      "ipa": "/njʊəˈrɒlədʒi/",
+      "phoneticHintAz": "«nyu-ROL-ı-ci» — beyin və sinir sistemi pozuntularını araşdıran sahə",
+      "partOfSpeech": "noun",
+      "icon": "lightbulb",
+      "collocationEn": "clinical neurology",
+      "collocationAz": "sinir sistemi təbabəti",
+      "exampleEn": "Sleep labs collaborate closely with neurology specialists on memory disorders.",
+      "exampleAz": "Yuxu laboratoriyaları yaddaş pozuntuları üzrə nevrologiya mütəxəssisləri ilə sıx əməkdaşlıq edir.",
+      "clozeBlankEn": "neurology",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_pediatrics",
+      "en": "pediatrics",
+      "az": "pediatriya (uşaq təbabəti)",
+      "ipa": "/ˌpiːdiˈætrɪks/",
+      "phoneticHintAz": "«pi-di-ƏT-riks» — körpə və yeniyetmələrin inkişafı və sağlamlığı ilə məşğul olan sahə",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "community pediatrics",
+      "collocationAz": "uşaq poliklinikası sahəsi",
+      "exampleEn": "Preventive nutrition is a central pillar of modern primary pediatrics.",
+      "exampleAz": "Profilaktik qidalanma müasir ilkin pediatriyanın mərkəzi dayağıdır.",
+      "clozeBlankEn": "pediatrics",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "family"
+      ],
+      "acceptedEn": [
+        "paediatrics"
+      ]
+    },
+    {
+      "id": "vlex_bio_geriatrics",
+      "en": "geriatrics",
+      "az": "geriatriya (yaşlılar təbabəti)",
+      "ipa": "/ˌdʒeriˈætrɪks/",
+      "phoneticHintAz": "«ce-ri-ƏT-riks» — uzunömürlü və yaşlı insanların qayğısına yönəlmiş tibb sahəsi",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "specialize in geriatrics",
+      "collocationAz": "yaşlı qayğısı üzrə ixtisaslaşmaq",
+      "exampleEn": "Aging societies urgently need more physicians trained in modern geriatrics.",
+      "exampleAz": "Yaşlanan cəmiyyətlər müasir geriatriya üzrə hazırlıqlı daha çox həkimə təcili ehtiyac duyur.",
+      "clozeBlankEn": "geriatrics",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_bio_biosimilar",
+      "en": "biosimilar",
+      "az": "bioloji ekvivalent dərman",
+      "ipa": "/ˌbaɪəʊˈsɪmɪlə/",
+      "phoneticHintAz": "«bay-ou-SİM-i-lı» — orijinal bioloji preparatla eyni təsiri verən daha əlçatan alternativ",
+      "partOfSpeech": "noun",
+      "icon": "pill",
+      "collocationEn": "approve a biosimilar",
+      "collocationAz": "əlçatan bioloji preparatı təsdiqləmək",
+      "exampleEn": "Approving a safe biosimilar helps public hospitals treat twice as many arthritis patients.",
+      "exampleAz": "Təhlükəsiz bioloji ekvivalent dərmanın təsdiqi dövlət xəstəxanalarına iki dəfə çox artrit pasiyentini müalicə etməyə kömək edir.",
+      "clozeBlankEn": "biosimilar",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_bio_efficacy",
+      "en": "efficacy",
+      "az": "təsir gücü (səmərəlilik)",
+      "ipa": "/ˈefɪkəsi/",
+      "phoneticHintAz": "«EF-i-kı-si» — dərmanın və ya peyvəndin nəzarətli şəraitdə nəticə vermə qabiliyyəti",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "prove clinical efficacy",
+      "collocationAz": "tibbi təsiri sübut etmək",
+      "exampleEn": "Independent regulators evaluate both long-term safety and real-world efficacy.",
+      "exampleAz": "Müstəqil qurumlar həm uzunmüddətli təhlükəsizliyi, həm də real təsir gücünü qiymətləndirirlər.",
+      "clozeBlankEn": "efficacy",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_adverse_effect",
+      "en": "adverse effect",
+      "az": "yan təsir (mənfi reaksiya)",
+      "ipa": "/ˈædvɜːs ɪˈfekt/",
+      "phoneticHintAz": "«ƏD-vös i-FEKT» — dərman və ya prosedur zamanı gözlənilməyən zərərli hal",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "report an adverse effect",
+      "collocationAz": "arzuolunmaz reaksiyanı bildirmək",
+      "exampleEn": "Patients are advised to log any unexpected adverse effect with their pharmacist.",
+      "exampleAz": "Pasiyentlərə gözlənilməz yan təsir olduqda əczaçısına bildirmək tövsiyə olunur.",
+      "clozeBlankEn": "adverse effect",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_pathology",
+      "en": "pathology",
+      "az": "patologiya (xəstəlik mexanizmi elmi)",
+      "ipa": "/pəˈθɒlədʒi/",
+      "phoneticHintAz": "«pı-SOL-ı-ci» — toxuma və laboratoriya analizləri ilə xəstəliyin səbəbini araşdıran sahə",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "digital pathology",
+      "collocationAz": "rəqəmsal laboratoriya diaqnostikası",
+      "exampleEn": "Digital pathology slides let specialists in Baku consult instantly with rural labs.",
+      "exampleAz": "Rəqəmsal patologiya slaydları Bakıdakı mütəxəssislərə kənd laboratoriyaları ilə anında məsləhətləşmə imkanı verir.",
+      "clozeBlankEn": "pathology",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_generic_drug",
+      "en": "generic drug",
+      "az": "generik dərman (ekvivalent preparat)",
+      "ipa": "/dʒəˈnerɪk drʌɡ/",
+      "phoneticHintAz": "«cı-NE-rik draq» — patent müddəti bitdikdən sonra eyni tərkiblə ucuz buraxılan dərman",
+      "partOfSpeech": "phrase",
+      "icon": "pill",
+      "collocationEn": "prescribe a generic drug",
+      "collocationAz": "əlçatan ekvivalent yazmaq",
+      "exampleEn": "Approving a quality-tested generic drug can slash annual prescription costs by seventy percent.",
+      "exampleAz": "Keyfiyyəti yoxlanılmış generik dərmanın təsdiqi illik resept xərclərini yetmiş faiz azalda bilər.",
+      "clozeBlankEn": "generic drug",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_bio_vaccine_hesitancy",
+      "en": "vaccine hesitancy",
+      "az": "peyvəndə tərəddüd",
+      "ipa": "/ˈvæksiːn ˈhezɪtənsi/",
+      "phoneticHintAz": "«VƏK-sin HEZ-i-tın-si» — etimadsızlıq və ya yanlış məlumat üzündən peyvəndi gecikdirmə",
+      "partOfSpeech": "phrase",
+      "icon": "question",
+      "collocationEn": "address vaccine hesitancy",
+      "collocationAz": "peyvənd şübhələrini cavablamaq",
+      "exampleEn": "Patient dialogue with trusted family doctors reduces local vaccine hesitancy.",
+      "exampleAz": "Etibarlı ailə həkimləri ilə səbirli ünsiyyət yerli peyvəndə tərəddüdü azaldır.",
+      "clozeBlankEn": "vaccine hesitancy",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_bio_herd_immunity",
+      "en": "herd immunity",
+      "az": "kollektiv immunitet",
+      "ipa": "/hɜːd ɪˈmjuːnəti/",
+      "phoneticHintAz": "«höd i-MYU-nı-ti» — əhalinin böyük hissəsi qorunduqda yoluxma zəncirinin qırılması",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "maintain herd immunity",
+      "collocationAz": "ümumi qorunma həddini saxlamaq",
+      "exampleEn": "High routine measles coverage maintains herd immunity for infants too young for shots.",
+      "exampleAz": "Qızılcaya qarşı yüksək əhatə peyvənd yaşı çatmamış körpələr üçün kollektiv immuniteti qoruyur.",
+      "clozeBlankEn": "herd immunity",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_informed_consent",
+      "en": "informed consent",
+      "az": "məlumatlı razılıq",
+      "ipa": "/ɪnˈfɔːmd kənˈsent/",
+      "phoneticHintAz": "«in-FOMD kın-SENT» — risk və faydalar aydın izah edildikdən sonra pasiyentin verdiyi icazə",
+      "partOfSpeech": "phrase",
+      "icon": "check",
+      "collocationEn": "obtain informed consent",
+      "collocationAz": "aydın izahla razılıq almaq",
+      "exampleEn": "Ethical trials always obtain written informed consent in the participant's native language.",
+      "exampleAz": "Etik sınaqlar həmişə iştirakçının ana dilində yazılı məlumatlı razılıq alır.",
+      "clozeBlankEn": "informed consent",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_bio_patient_confidentiality",
+      "en": "patient confidentiality",
+      "az": "pasiyent sirri (tibbi məxfilik)",
+      "ipa": "/ˈpeɪʃənt ˌkɒnfɪdenʃiˈæləti/",
+      "phoneticHintAz": "«PEY-şınt kon-fi-den-şi-ƏL-ı-ti» — insanın sağlamlıq qeydlərinin icazəsiz açıqlanmaması",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "uphold patient confidentiality",
+      "collocationAz": "tibbi məxfiliyi qorumaq",
+      "exampleEn": "Encrypted hospital portals are vital to safeguard patient confidentiality online.",
+      "exampleAz": "Şifrələnmiş xəstəxana portalları onlayn mühitdə pasiyent sirrini qorumaq üçün vacibdir.",
+      "clozeBlankEn": "patient confidentiality",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_bio_organ_transplant",
+      "en": "organ transplant",
+      "az": "orqan köçürülməsi",
+      "ipa": "/ˈɔːɡən ˈtrænsplɑːnt/",
+      "phoneticHintAz": "«O-qın TRƏNS-plant» — sıradan çıxmış orqanın donor orqanı ilə əvəz edilməsi əməliyyatı",
+      "partOfSpeech": "phrase",
+      "icon": "heart",
+      "collocationEn": "successful organ transplant",
+      "collocationAz": "uğurlu köçürmə əməliyyatı",
+      "exampleEn": "Transparent national registries ensure fair waiting lists for every organ transplant.",
+      "exampleAz": "Şəffaf milli reyestrlər hər orqan köçürülməsi üçün ədalətli növbə siyahısını təmin edir.",
+      "clozeBlankEn": "organ transplant",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_bio_stem_cell",
+      "en": "stem cell",
+      "az": "kök hüceyrə",
+      "ipa": "/stem sel/",
+      "phoneticHintAz": "«stem sel» — müxtəlif bədən toxumalarına çevrilə bilən bərpaedici hüceyrə",
+      "partOfSpeech": "phrase",
+      "icon": "sparkles",
+      "collocationEn": "stem cell therapy",
+      "collocationAz": "hüceyrə bərpası müalicəsi",
+      "exampleEn": "Researchers study adult stem cell treatments to repair damaged cartilage safely.",
+      "exampleAz": "Tədqiqatçılar zədələnmiş qığırdağı təhlükəsiz bərpa etmək üçün yetkin kök hüceyrə müalicələrini araşdırırlar.",
+      "clozeBlankEn": "stem cell",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_bioethics",
+      "en": "bioethics",
+      "az": "bioetika (tibbi əxlaq elmi)",
+      "ipa": "/ˌbaɪəʊˈeθɪks/",
+      "phoneticHintAz": "«bay-ou-ES-iks» — genetika, süni intellekt və tibb sahəsində etik sərhədləri araşdıran fənn",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "committees on bioethics",
+      "collocationAz": "tibbi əxlaq şuraları",
+      "exampleEn": "University medical faculties now require every student to complete a bioethics seminar.",
+      "exampleAz": "Universitet tibb fakültələri indi hər tələbədən bioetika seminarını bitirməyi tələb edir.",
+      "clozeBlankEn": "bioethics",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_bio_health_equity",
+      "en": "health equity",
+      "az": "səhiyyədə bərabərlik",
+      "ipa": "/helθ ˈekwəti/",
+      "phoneticHintAz": "«hels EK-wı-ti» — yaşayış yerindən və gəlirdən asılı olmayaraq keyfiyyətli tibbi qayğı imkanı",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "advance health equity",
+      "collocationAz": "bərabər tibbi çıxışı artırmaq",
+      "exampleEn": "Funding rural maternity centers is a direct investment in national health equity.",
+      "exampleAz": "Kənd doğum mərkəzlərini maliyyələşdirmək milli səhiyyədə bərabərliyə birbaşa sərmayədir.",
+      "clozeBlankEn": "health equity",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_bio_mental_wellbeing",
+      "en": "mental wellbeing",
+      "az": "psixoloji rifah",
+      "ipa": "/ˈmentəl ˌwelˈbiːɪŋ/",
+      "phoneticHintAz": "«MEN-tıl wel-Bİ-in» — stresə davamlı, balanslı və məhsuldar emosional sağlamlıq",
+      "partOfSpeech": "phrase",
+      "icon": "smile",
+      "collocationEn": "support mental wellbeing",
+      "collocationAz": "emosional tarazlığı dəstəkləmək",
+      "exampleEn": "Access to green neighborhood parks measurably improves urban mental wellbeing.",
+      "exampleAz": "Yaşıl məhəllə parklarına çıxış şəhər sakinlərinin psixoloji rifahını ölçülə bilən dərəcədə yaxşılaşdırır.",
+      "clozeBlankEn": "mental wellbeing",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_bio_psychotherapy",
+      "en": "psychotherapy",
+      "az": "psixoterapiya",
+      "ipa": "/ˌsaɪkəʊˈθerəpi/",
+      "phoneticHintAz": "«say-kou-SE-rı-pi» — peşəkar söhbət və sübutlu metodlarla emosional çətinliklərin müalicəsi",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "accessible psychotherapy",
+      "collocationAz": "əlçatan psixoloji dəstək",
+      "exampleEn": "Insurance coverage for outpatient psychotherapy helps people seek care early.",
+      "exampleAz": "Ambulator psixoterapiyanın sığorta ilə qarşılanması insanların erkən yardım axtarmasına kömək edir.",
+      "clozeBlankEn": "psychotherapy",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_bio_sedentary_lifestyle",
+      "en": "sedentary lifestyle",
+      "az": "oturaq həyat tərzi",
+      "ipa": "/ˈsedəntəri ˈlaɪfstaɪl/",
+      "phoneticHintAz": "«SED-ın-tı-ri LAYF-stayl» — gündəlik fiziki hərəkətin çox az olduğu iş və yaşayış rejimi",
+      "partOfSpeech": "phrase",
+      "icon": "battery_low",
+      "collocationEn": "counter a sedentary lifestyle",
+      "collocationAz": "hərəkətsiz rejimi dəyişmək",
+      "exampleEn": "Safe bicycle lanes encourage office commuters to break a sedentary lifestyle.",
+      "exampleAz": "Təhlükəsiz velosiped zolaqları ofis işçilərini oturaq həyat tərzindən çıxmağa təşviq edir.",
+      "clozeBlankEn": "sedentary lifestyle",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_bio_pharmacokinetics",
+      "en": "pharmacokinetics",
+      "az": "farmakokinetika (dərmanın bədəndə hərəkəti)",
+      "ipa": "/ˌfɑːməkəʊkɪˈnetɪks/",
+      "phoneticHintAz": "«fa-mı-kou-ki-NET-iks» — preparatın orqanizmdə sorulma, yayılma və xaric olma sürəti",
+      "partOfSpeech": "noun",
+      "icon": "activity",
+      "collocationEn": "study pharmacokinetics",
+      "collocationAz": "dərman sorulmasını araşdırmaq",
+      "exampleEn": "Age-specific pharmacokinetics guide safer pediatric and geriatric prescribing standards.",
+      "exampleAz": "Yaşa uyğun farmakokinetika uşaq və yaşlılar üçün daha təhlükəsiz resept standartlarını yönləndirir.",
+      "clozeBlankEn": "pharmacokinetics",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_micronutrient",
+      "en": "micronutrient",
+      "az": "mikroelement (vitamin və mineral)",
+      "ipa": "/ˌmaɪkrəʊˈnjuːtriənt/",
+      "phoneticHintAz": "«may-krou-NYU-tri-ınt» — immunitet və inkişaf üçün kiçik dozalarda zəruri dəmir, yod kimi maddələr",
+      "partOfSpeech": "noun",
+      "icon": "salad",
+      "collocationEn": "micronutrient deficiency",
+      "collocationAz": "vitamin-mineral əskikliyi",
+      "exampleEn": "Fortified flour supplies essential iron and other micronutrient support affordably.",
+      "exampleAz": "Zənginləşdirilmiş un zəruri dəmir və digər mikroelement dəstəyini əlçatan şəkildə təmin edir.",
+      "clozeBlankEn": "micronutrient",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_metabolic",
+      "en": "metabolic",
+      "az": "metabolik (maddələr mübadiləsinə aid)",
+      "ipa": "/ˌmetəˈbɒlɪk/",
+      "phoneticHintAz": "«me-tı-BOL-ik» — bədənin qidanı enerjiyə çevirmə prosesləri ilə bağlı",
+      "partOfSpeech": "adjective",
+      "icon": "activity",
+      "collocationEn": "metabolic health",
+      "collocationAz": "maddələr mübadiləsi sağlamlığı",
+      "exampleEn": "Consistent sleep schedules protect both cognitive focus and metabolic health.",
+      "exampleAz": "Sabit yuxu rejimi həm zehni diqqəti, həm də metabolik sağlamlığı qoruyur.",
+      "clozeBlankEn": "metabolic",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_autoimmune",
+      "en": "autoimmune",
+      "az": "autoimmun",
+      "ipa": "/ˌɔːtəʊɪˈmjuːn/",
+      "phoneticHintAz": "«o-tou-i-MYUN» — immun sisteminin səhvən bədənin öz sağlam toxumalarına reaksiya verməsi",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "autoimmune condition",
+      "collocationAz": "immun sisteminin özünə reaksiyası",
+      "exampleEn": "New biologic therapies offer gentler symptom relief for many autoimmune conditions.",
+      "exampleAz": "Yeni bioloji müalicələr bir çox autoimmun vəziyyət üçün daha yumşaq simptom rahatlığı təqdim edir.",
+      "clozeBlankEn": "autoimmune",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_regenerative_medicine",
+      "en": "regenerative medicine",
+      "az": "regenerativ (bərpaedici) təbabət",
+      "ipa": "/rɪˈdʒenərətɪv ˈmedsən/",
+      "phoneticHintAz": "«ri-CEN-ı-rı-tiv MED-sın» — zədələnmiş toxumaları yenidən böyütməyə yönələn qabaqcıl tibb",
+      "partOfSpeech": "phrase",
+      "icon": "sparkles",
+      "collocationEn": "breakthroughs in regenerative medicine",
+      "collocationAz": "toxuma bərpasında yeniliklər",
+      "exampleEn": "Tissue engineering stands at the heart of modern regenerative medicine research.",
+      "exampleAz": "Toxuma mühəndisliyi müasir regenerativ təbabət araşdırmalarının mərkəzində dayanır.",
+      "clozeBlankEn": "regenerative medicine",
+      "register": "academic",
+      "ieltsTopics": [
+        "health",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_bio_hospice",
+      "en": "hospice",
+      "az": "hospis (xüsusi qayğı mərkəzi)",
+      "ipa": "/ˈhɒspɪs/",
+      "phoneticHintAz": "«HOS-pis» — ağır mərhələdə olan xəstələrə şəfqətli ağrıkəsici və psixoloji xidmət göstərən müəssisə",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "hospice support",
+      "collocationAz": "şəfqətli baxım xidməti",
+      "exampleEn": "Trained volunteers work alongside nurses to provide compassionate hospice support.",
+      "exampleAz": "Təlimli könüllülər şəfqətli hospis dəstəyi göstərmək üçün tibb bacıları ilə birlikdə çalışırlar.",
+      "clozeBlankEn": "hospice",
+      "register": "formal",
+      "ieltsTopics": [
+        "health",
+        "ethics"
+      ]
+    }
+  ]
+}

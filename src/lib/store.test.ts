@@ -254,4 +254,32 @@ describe("Learner Store: Placement Reward Guard & Streak Expiration (store.ts)",
     );
     expect(Object.keys(afterSecond.completedLessons)).toHaveLength(0);
   });
+
+  it("records studio:* completions in completedStudioPrompts with XP/gems/streak without polluting lessons or readings", () => {
+    const beforeXp = useLearnerStore.getState().totalXp;
+    const beforeGems = useLearnerStore.getState().gems;
+
+    const first = useLearnerStore.getState().completeLessonSession({
+      lessonId: "studio:wt2-ai-education-teachers",
+      baseXp: 25,
+      comboBonusXp: 5,
+      accuracy: 92,
+      todayOverride: "2026-12-28",
+    });
+
+    const after = useLearnerStore.getState();
+    expect(first.totalEarnedXp).toBe(30);
+    expect(after.totalXp).toBe(beforeXp + 30);
+    expect(after.gems).toBe(beforeGems + 10);
+    expect(after.currentStreak).toBeGreaterThanOrEqual(1);
+    expect(Object.keys(after.completedLessons)).toHaveLength(0);
+    expect(Object.keys(after.completedReadings)).toHaveLength(0);
+    expect(
+      after.completedStudioPrompts["wt2-ai-education-teachers"]
+    ).toMatchObject({
+      promptId: "wt2-ai-education-teachers",
+      bestScore: 92,
+      completedCount: 1,
+    });
+  });
 });

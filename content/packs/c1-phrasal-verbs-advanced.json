@@ -1,0 +1,962 @@
+{
+  "id": "c1-phrasal-verbs-advanced",
+  "cefrLevel": "C1",
+  "titleAz": "Yüksək Səviyyəli Frazeoloji Feillər (C1)",
+  "titleEn": "Advanced C1 Phrasal Verbs for IELTS",
+  "descriptionAz": "IELTS Speaking Part 3 və Writing Task 2-də təbii səlislik və yüksək leksik dəqiqlik verən 50 C1 frazeoloji feili.",
+  "theme": "saffron",
+  "icon": "zap",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Fluency",
+  "words": [
+    {
+      "id": "vlex_pva_account_for",
+      "en": "account for",
+      "az": "izah etmək / payını təşkil etmək",
+      "ipa": "/əˈkaʊnt fɔː/",
+      "phoneticHintAz": "«ı-KAUNT fo» — qrafikdə faiz payını və ya hadisənin səbəbini göstərmək",
+      "partOfSpeech": "phrase",
+      "icon": "hash",
+      "collocationEn": "account for forty percent",
+      "collocationAz": "qırx faizini əhatə etmək",
+      "exampleEn": "Heating and cooling together account for nearly half of residential energy use.",
+      "exampleAz": "İsitmə və sərinlətmə birlikdə yaşayış enerjisinin demək olar ki, yarısını təşkil edir.",
+      "clozeBlankEn": "account for",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_pva_adhere_to",
+      "en": "adhere to",
+      "az": "ciddi riayət etmək",
+      "ipa": "/ədˈhɪə tuː/",
+      "phoneticHintAz": "«ıd-Hİ-ı tu» — təhlükəsizlik standartlarına və ya prinsiplərə tam əməl etmək",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "adhere to strict guidelines",
+      "collocationAz": "sərt qaydalara əməl etmək",
+      "exampleEn": "Certified food exporters must adhere to strict cold-chain temperature rules.",
+      "exampleAz": "Sertifikatlı qida ixracatçıları sərt soyuq zəncir temperatur qaydalarına ciddi riayət etməlidirlər.",
+      "clozeBlankEn": "adhere to",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pva_allude_to",
+      "en": "allude to",
+      "az": "dolayı işarə vurmaq",
+      "ipa": "/əˈluːd tuː/",
+      "phoneticHintAz": "«ı-LUD tu» — bir faktı açıq demədən üstüörtülü xatırlatmaq",
+      "partOfSpeech": "phrase",
+      "icon": "message",
+      "collocationEn": "allude to earlier findings",
+      "collocationAz": "əvvəlki tapıntılara toxunmaq",
+      "exampleEn": "In her closing remarks, the dean seemed to allude to upcoming scholarship reforms.",
+      "exampleAz": "Yekun çıxışında dekan qarşıdakı təqaüd islahatlarına dolayı işarə vurdu.",
+      "clozeBlankEn": "allude to",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_pva_amount_to",
+      "en": "amount to",
+      "az": "bərabər olmaq (gəlib çıxmaq)",
+      "ipa": "/əˈmaʊnt tuː/",
+      "phoneticHintAz": "«ı-MAUNT tu» — ümumi yekunda müəyyən məbləğ və ya nəticə təşkil etmək",
+      "partOfSpeech": "phrase",
+      "icon": "hash",
+      "collocationEn": "amount to significant savings",
+      "collocationAz": "böyük qənaətə çatmaq",
+      "exampleEn": "Small daily leaks can amount to thousands of wasted liters every year.",
+      "exampleAz": "Kiçik gündəlik sızmalar hər il minlərlə litr su itkisinə bərabər ola bilər.",
+      "clozeBlankEn": "amount to",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_pva_bear_out",
+      "en": "bear out",
+      "az": "təsdiqləmək (doğruluğunu göstərmək)",
+      "ipa": "/beər aʊt/",
+      "phoneticHintAz": "«beər aut» — yeni sübutların əvvəlki fərziyyəni haqlı çıxarması",
+      "partOfSpeech": "phrase",
+      "icon": "check",
+      "collocationEn": "data bear out the claim",
+      "collocationAz": "rəqəmlər iddianı doğrulayır",
+      "exampleEn": "Recent transit figures bear out the claim that bus lanes speed up commutes.",
+      "exampleAz": "Son nəqliyyat rəqəmləri avtobus zolaqlarının gediş-gəlişi sürətləndirdiyi iddiasını təsdiqləyir.",
+      "clozeBlankEn": "bear out",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_pva_boil_down_to",
+      "en": "boil down to",
+      "az": "mahiyyətcə buna gəlib çıxmaq",
+      "ipa": "/bɔɪl daʊn tuː/",
+      "phoneticHintAz": "«boyl daun tu» — mürəkkəb məsələnin ən əsas səbəbini yekunlaşdırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "minimize",
+      "collocationEn": "ultimately boil down to trust",
+      "collocationAz": "nəticədə etimada söykənmək",
+      "exampleEn": "Successful remote leadership tends to boil down to clear goals and mutual trust.",
+      "exampleAz": "Uğurlu uzaqdan liderlik mahiyyətcə aydın hədəflərə və qarşılıqlı etimada gəlib çıxır.",
+      "clozeBlankEn": "boil down to",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_pva_bring_about",
+      "en": "bring about",
+      "az": "həyata keçirmək (dəyişiklik yaratmaq)",
+      "ipa": "/brɪŋ əˈbaʊt/",
+      "phoneticHintAz": "«brin ı-BAUT» — böyük sosial və ya texnoloji dönüşə səbəb olmaq",
+      "partOfSpeech": "phrase",
+      "icon": "zap",
+      "collocationEn": "bring about lasting reform",
+      "collocationAz": "davamlı islahat yaratmaq",
+      "exampleEn": "Public libraries helped bring about rapid literacy gains across rural provinces.",
+      "exampleAz": "İctimai kitabxanalar kənd vilayətlərində sürətli savadlılıq artımını həyata keçirməyə kömək etdi.",
+      "clozeBlankEn": "bring about",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_pva_brush_aside",
+      "en": "brush aside",
+      "az": "ciddiyə almamaq (kənara itələmək)",
+      "ipa": "/brʌʃ əˈsaɪd/",
+      "phoneticHintAz": "«braş ı-SAYD» — haqlı narahatlığı və ya tənqidi dinləmədən rədd etmək",
+      "partOfSpeech": "phrase",
+      "icon": "close",
+      "collocationEn": "brush aside safety concerns",
+      "collocationAz": "təhlükəsizlik iradlarını rədd etmək",
+      "exampleEn": "Engineers should never brush aside quiet warnings from maintenance technicians.",
+      "exampleAz": "Mühəndislər texniki xidmət ustalarının sakit xəbərdarlıqlarını heç vaxt ciddiyə almamaq etməməlidirlər.",
+      "clozeBlankEn": "brush aside",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_pva_call_for",
+      "en": "call for",
+      "az": "tələb etmək (zəruri qılmaq)",
+      "ipa": "/kɔːl fɔː/",
+      "phoneticHintAz": "«kol fo» — vəziyyətin konkret reaksiya və ya islahat istəməsi",
+      "partOfSpeech": "phrase",
+      "icon": "mic",
+      "collocationEn": "call for urgent investment",
+      "collocationAz": "təcili sərmayə istəmək",
+      "exampleEn": "Hotter summers clearly call for smarter building insulation standards.",
+      "exampleAz": "Daha isti yaylar açıq şəkildə daha ağıllı bina izolyasiya standartları tələb edir.",
+      "clozeBlankEn": "call for",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_pva_clamp_down_on",
+      "en": "clamp down on",
+      "az": "sərt tədbirlə qarşısını almaq",
+      "ipa": "/klæmp daʊn ɒn/",
+      "phoneticHintAz": "«kləmp daun on» — qanunsuz fəaliyyətə qarşı qəti nəzarət tətbiq etmək",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "clamp down on illegal dumping",
+      "collocationAz": "qanunsuz tullantıya sərt nəzarət qoymaq",
+      "exampleEn": "Inspectors pledged to clamp down on unlicensed factories polluting local rivers.",
+      "exampleAz": "Müfəttişlər yerli çayları çirkləndirən lisenziyasız fabriklərə qarşı sərt tədbirlər görəcəklərinə söz verdilər.",
+      "clozeBlankEn": "clamp down on",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pva_comply_with",
+      "en": "comply with",
+      "az": "qaydaya tabe olmaq (uyğunlaşmaq)",
+      "ipa": "/kəmˈplaɪ wɪð/",
+      "phoneticHintAz": "«kım-PLAY wiz» — hüquqi tələbləri və təhlükəsizlik normalarını yerinə yetirmək",
+      "partOfSpeech": "phrase",
+      "icon": "check",
+      "collocationEn": "comply with privacy laws",
+      "collocationAz": "məxfilik qanunlarına əməl etmək",
+      "exampleEn": "Every app serving teenagers must comply with strict data protection rules.",
+      "exampleAz": "Yeniyetmələrə xidmət edən hər tətbiq sərt məlumat qoruma qaydalarına tabe olmalıdır.",
+      "clozeBlankEn": "comply with",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pva_contend_with",
+      "en": "contend with",
+      "az": "çətinliklə mübarizə aparmaq (üzləşmək)",
+      "ipa": "/kənˈtend wɪð/",
+      "phoneticHintAz": "«kın-TEND wiz» — böyük maneə və ya rəqabət şəraitində iş görmək",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "contend with rising costs",
+      "collocationAz": "artan xərclərlə baş etmək",
+      "exampleEn": "Coastal farmers now contend with both soil salinity and hotter spring winds.",
+      "exampleAz": "Sahil fermerləri indi həm torpaq şoranlığı, həm də daha isti yaz küləkləri ilə mübarizə aparırlar.",
+      "clozeBlankEn": "contend with",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_pva_cut_back_on",
+      "en": "cut back on",
+      "az": "istehlakı və ya xərci azaltmaq",
+      "ipa": "/kʌt bæk ɒn/",
+      "phoneticHintAz": "«kat bək on» — büdcə və ya sağlamlıq naminə bir şeydən daha az istifadə etmək",
+      "partOfSpeech": "phrase",
+      "icon": "minimize",
+      "collocationEn": "cut back on refined sugar",
+      "collocationAz": "şəkər istehlakını azaltmaq",
+      "exampleEn": "Families can cut back on food waste simply by planning three dinners ahead.",
+      "exampleAz": "Ailələr sadəcə üç axşam yeməyini əvvəlcədən planlamaqla qida israfını azalda bilərlər.",
+      "clozeBlankEn": "cut back on",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_pva_delve_into",
+      "en": "delve into",
+      "az": "dərindən araşdırmaq",
+      "ipa": "/delv ˈɪntuː/",
+      "phoneticHintAz": "«delv İN-tu» — arxivləri, faktları və ya səbəbləri ətraflı öyrənmək",
+      "partOfSpeech": "phrase",
+      "icon": "search",
+      "collocationEn": "delve into the archives",
+      "collocationAz": "arxivləri dərindən öyrənmək",
+      "exampleEn": "Her documentary begins to delve into why traditional silk weaving survived in Sheki.",
+      "exampleAz": "Onun sənədli filmi ənənəvi ipəkçiliyin Şəkidə niyə qorunduğunu dərindən araşdırmağa başlayır.",
+      "clozeBlankEn": "delve into",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_pva_deviate_from",
+      "en": "deviate from",
+      "az": "kənara çıxmaq (sapmaq)",
+      "ipa": "/ˈdiːvieɪt frɒm/",
+      "phoneticHintAz": "«Dİ-vi-eyt from» — razılaşdırılmış plandan və ya normadan uzaqlaşmaq",
+      "partOfSpeech": "phrase",
+      "icon": "compass",
+      "collocationEn": "deviate from the plan",
+      "collocationAz": "qrafikdən uzaqlaşmaq",
+      "exampleEn": "Good interviewers follow up naturally when guests deviate from prepared talking points.",
+      "exampleAz": "Yaxşı müsahibəçilər qonaqlar hazır məqamdan kənara çıxdıqda təbii davam sualları verirlər.",
+      "clozeBlankEn": "deviate from",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_pva_do_away_with",
+      "en": "do away with",
+      "az": "tamamilə aradan qaldırmaq (ləğv etmək)",
+      "ipa": "/duː əˈweɪ wɪð/",
+      "phoneticHintAz": "«du ı-WEY wiz» — köhnəlmiş qayda və ya kağız prosedurunu birdəfəlik bitirmək",
+      "partOfSpeech": "phrase",
+      "icon": "close",
+      "collocationEn": "do away with paper forms",
+      "collocationAz": "kağız blankları ləğv etmək",
+      "exampleEn": "Many clinics managed to do away with paper clipboards by adopting tablets.",
+      "exampleAz": "Bir çox klinika planşetlərə keçərək kağız qeydiyyat blanklarını tamamilə aradan qaldırdı.",
+      "clozeBlankEn": "do away with",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_pva_draw_on",
+      "en": "draw on",
+      "az": "təcrübə və ya mənbədən yararlanmaq",
+      "ipa": "/drɔː ɒn/",
+      "phoneticHintAz": "«dro on» — mövcud bilik, ehtiyat və ya məlumat bazasına söykənmək",
+      "partOfSpeech": "phrase",
+      "icon": "book",
+      "collocationEn": "draw on local expertise",
+      "collocationAz": "yerli təcrübədən istifadə etmək",
+      "exampleEn": "Urban architects increasingly draw on historic courtyard designs to cool new blocks.",
+      "exampleAz": "Şəhər memarları yeni məhəllələri sərinlətmək üçün getdikcə daha çox tarixi həyət dizaynlarından yararlanırlar.",
+      "clozeBlankEn": "draw on",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_pva_embark_on",
+      "en": "embark on",
+      "az": "böyük işə başlamaq (qədəm qoymaq)",
+      "ipa": "/ɪmˈbɑːk ɒn/",
+      "phoneticHintAz": "«im-BAK on» — uzunmüddətli layihəyə, təhsilə və ya səfərə start vermək",
+      "partOfSpeech": "phrase",
+      "icon": "compass",
+      "collocationEn": "embark on a career",
+      "collocationAz": "yeni peşə yoluna çıxmaq",
+      "exampleEn": "Mid-career professionals increasingly embark on data science degrees after age thirty.",
+      "exampleAz": "Karyerasının ortasında olan mütəxəssislər otuz yaşdan sonra getdikcə daha çox data elmi təhsilinə başlayırlar.",
+      "clozeBlankEn": "embark on",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_pva_factor_in",
+      "en": "factor in",
+      "az": "hesablamada nəzərə almaq",
+      "ipa": "/ˈfæktər ɪn/",
+      "phoneticHintAz": "«FƏK-tır in» — plan və ya büdcə qurarkən mühüm dəyişəni daxil etmək",
+      "partOfSpeech": "phrase",
+      "icon": "hash",
+      "collocationEn": "factor in maintenance costs",
+      "collocationAz": "təmir xərclərini hesaba qatmaq",
+      "exampleEn": "City budgets must factor in twenty years of upkeep when approving new stadiums.",
+      "exampleAz": "Şəhər büdcələri yeni stadionları təsdiqləyərkən iyirmi illik baxım xərcini hesablamada nəzərə almalıdır.",
+      "clozeBlankEn": "factor in",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pva_fall_short_of",
+      "en": "fall short of",
+      "az": "hədəfə çatmamaq (geri qalmaq)",
+      "ipa": "/fɔːl ʃɔːt əv/",
+      "phoneticHintAz": "«fol şot ıv» — gözlənilən səviyyə və ya standartdan aşağı nəticə göstərmək",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "fall short of expectations",
+      "collocationAz": "gözləntiləri qarşılamamaq",
+      "exampleEn": "Voluntary recycling pledges often fall short of national targets without clear incentives.",
+      "exampleAz": "Könüllü təkrar emal vədləri aydın təşviqlər olmadan tez-tez milli hədəflərə çatmır.",
+      "clozeBlankEn": "fall short of",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_pva_fend_off",
+      "en": "fend off",
+      "az": "dəf etmək (özünü qorumaq)",
+      "ipa": "/fend ɒf/",
+      "phoneticHintAz": "«fend of» — hücumu, tənqidi və ya rəqabət təzyiqini uğurla geri oturtmaq",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "fend off phishing scams",
+      "collocationAz": "dələduz cəhdlərini dəf etmək",
+      "exampleEn": "Two-factor codes help everyday users fend off automated password theft.",
+      "exampleAz": "İki mərhələli kodlar gündəlik istifadəçilərə avtomatlaşdırılmış şifrə oğurluğunu dəf etməyə kömək edir.",
+      "clozeBlankEn": "fend off",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_pva_follow_through",
+      "en": "follow through",
+      "az": "sona qədər çatdırmaq",
+      "ipa": "/ˈfɒləʊ θruː/",
+      "phoneticHintAz": "«FOL-ou sru» — verdiyi sözü və ya başladığı planı yarıda qoymadan tamamlamaq",
+      "partOfSpeech": "phrase",
+      "icon": "check",
+      "collocationEn": "follow through on pledges",
+      "collocationAz": "verilən vədləri icra etmək",
+      "exampleEn": "Voters judge leaders by whether they follow through on transit promises after elections.",
+      "exampleAz": "Seçicilər liderləri seçkidən sonra nəqliyyat vədlərini sona qədər çatdırıb-çatdırmamalarına görə qiymətləndirirlər.",
+      "clozeBlankEn": "follow through",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_pva_gloss_over",
+      "en": "gloss over",
+      "az": "üstündən sükutla keçmək (ört-basdır etmək)",
+      "ipa": "/ɡlɒs ˈəʊvə/",
+      "phoneticHintAz": "«qlos OU-vı» — narahatlıq doğuran detalı tələsik və səthi ötüb keçmək",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "gloss over key risks",
+      "collocationAz": "əsas riskləri gizlətmək",
+      "exampleEn": "Balanced essays never gloss over the practical costs of ambitious reforms.",
+      "exampleAz": "Balanslı esselər iddialı islahatların praktik xərclərinin üstündən heç vaxt sükutla keçmir.",
+      "clozeBlankEn": "gloss over",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_pva_grapple_with",
+      "en": "grapple with",
+      "az": "çətin problemlə baş-başa qalmaq",
+      "ipa": "/ˈɡræpəl wɪð/",
+      "phoneticHintAz": "«QRƏP-ıl wiz» — mürəkkəb dilemmaya həll tapmağa səylə çalışmaq",
+      "partOfSpeech": "phrase",
+      "icon": "wrench",
+      "collocationEn": "grapple with housing costs",
+      "collocationAz": "mənzil məsələsi ilə əlləşmək",
+      "exampleEn": "Growing capitals worldwide grapple with balancing historic preservation and density.",
+      "exampleAz": "Dünyanın böyüyən paytaxtları tarixi irsin qorunması ilə sıxlığı tarazlamaq problemi ilə baş-başa qalıb.",
+      "clozeBlankEn": "grapple with",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_pva_hinge_on",
+      "en": "hinge on",
+      "az": "birbaşa asılı olmaq",
+      "ipa": "/hɪndʒ ɒn/",
+      "phoneticHintAz": "«hinc on» — bütün nəticənin bir həlledici şərtə bağlı olması",
+      "partOfSpeech": "phrase",
+      "icon": "key",
+      "collocationEn": "hinge on public trust",
+      "collocationAz": "ictimai inama bağlı olmaq",
+      "exampleEn": "The success of any recycling law will hinge on convenient neighborhood drop-off bins.",
+      "exampleAz": "İstənilən təkrar emal qanununun uğuru rahat məhəllə toplama qutularından birbaşa asılı olacaq.",
+      "clozeBlankEn": "hinge on",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_pva_iron_out",
+      "en": "iron out",
+      "az": "xırda əngəlləri hamarlamaq (yoluna qoymaq)",
+      "ipa": "/ˈaɪən aʊt/",
+      "phoneticHintAz": "«AY-ın aut» — razılaşmadakı kiçik anlaşılmazlıqları aradan qaldırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "wrench",
+      "collocationEn": "iron out final details",
+      "collocationAz": "son xırdalıqları razılaşdırmaq",
+      "exampleEn": "Both universities met online to iron out credit transfer rules for exchange students.",
+      "exampleAz": "Hər iki universitet mübadilə tələbələri üçün kredit köçürmə qaydalarını yoluna qoymaq üçün onlayn görüşdü.",
+      "clozeBlankEn": "iron out",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_pva_lay_out",
+      "en": "lay out",
+      "az": "aydın şəkildə izah edib təqdim etmək",
+      "ipa": "/leɪ aʊt/",
+      "phoneticHintAz": "«ley aut» — planı, arqumenti və ya büdcəni ardıcıl şəkildə ortaya qoymaq",
+      "partOfSpeech": "phrase",
+      "icon": "layers",
+      "collocationEn": "lay out a clear roadmap",
+      "collocationAz": "aydın yol xəritəsi göstərmək",
+      "exampleEn": "A strong introduction should lay out your central thesis in two crisp sentences.",
+      "exampleAz": "Güclü giriş əsas tezisinizi iki yığcam cümlədə aydın şəkildə təqdim etməlidir.",
+      "clozeBlankEn": "lay out",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_pva_narrow_down",
+      "en": "narrow down",
+      "az": "seçim dairəsini daraltmaq",
+      "ipa": "/ˈnærəʊ daʊn/",
+      "phoneticHintAz": "«NƏR-ou daun» — uyğun olmayan variantları çıxarıb əsas namizədləri saxlamaq",
+      "partOfSpeech": "phrase",
+      "icon": "search",
+      "collocationEn": "narrow down the shortlist",
+      "collocationAz": "siyahını dəqiqləşdirmək",
+      "exampleEn": "Visiting campus labs helped her narrow down her degree choices to two cities.",
+      "exampleAz": "Kampus laboratoriyalarını gəzmək ona universitet seçim dairəsini iki şəhərə daraltmağa kömək etdi.",
+      "clozeBlankEn": "narrow down",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_pva_opt_out_of",
+      "en": "opt out of",
+      "az": "iştirakdan imtina etmək (çıxmaq)",
+      "ipa": "/ɒpt aʊt əv/",
+      "phoneticHintAz": "«opt aut ıv» — avtomatik daxil edilmiş xidmət və ya izləmədən rəsmi ayrılmaq",
+      "partOfSpeech": "phrase",
+      "icon": "close",
+      "collocationEn": "opt out of tracking",
+      "collocationAz": "izləmədən imtina etmək",
+      "exampleEn": "Privacy laws give users one-click controls to opt out of targeted advertising.",
+      "exampleAz": "Məxfilik qanunları istifadəçilərə hədəfli reklamdan bir kliklə imtina etmək imkanı verir.",
+      "clozeBlankEn": "opt out of",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_pva_pan_out",
+      "en": "pan out",
+      "az": "nəticələnmək (uğurlu çıxmaq)",
+      "ipa": "/pæn aʊt/",
+      "phoneticHintAz": "«pən aut» — planın və ya sərmayənin sonunda necə alınmasını göstərmək",
+      "partOfSpeech": "phrase",
+      "icon": "compass",
+      "collocationEn": "see how plans pan out",
+      "collocationAz": "planların necə alınacağını görmək",
+      "exampleEn": "Even when a first startup fails to pan out, founders gain priceless operational skills.",
+      "exampleAz": "İlk startap istənilən kimi nəticələnməsə də, qurucular qiymətsiz idarəetmə bacarıqları qazanırlar.",
+      "clozeBlankEn": "pan out",
+      "register": "informal",
+      "ieltsTopics": [
+        "speaking",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_pva_crack_down_on",
+      "en": "crack down on",
+      "az": "sərt mübarizə aparmaq (ciddi cəza vermək)",
+      "ipa": "/kræk daʊn ɒn/",
+      "phoneticHintAz": "«krək daun on» — qayda pozuntularına qarşı təcili və güzəştsiz nəzarət tətbiq etmək",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "crack down on speeding",
+      "collocationAz": "sürət həddini aşanlara sərt tədbir görmək",
+      "exampleEn": "Traffic cameras helped the city crack down on dangerous speeding near school crossings.",
+      "exampleAz": "Yol kameraları şəhərə məktəb keçidləri yaxınlığında təhlükəli sürət aşımına qarşı sərt mübarizə aparmağa kömək etdi.",
+      "clozeBlankEn": "crack down on",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pva_pin_down",
+      "en": "pin down",
+      "az": "dəqiq müəyyənləşdirmək",
+      "ipa": "/pɪn daʊn/",
+      "phoneticHintAz": "«pin daun» — qeyri-müəyyən səbəbi, tarixi və ya faktı dəqiqliklə tutmaq",
+      "partOfSpeech": "phrase",
+      "icon": "target",
+      "collocationEn": "pin down the root cause",
+      "collocationAz": "dəqiq səbəbi tapmaq",
+      "exampleEn": "Nutrition studies often struggle to pin down the isolated effect of a single food.",
+      "exampleAz": "Qidalanma tədqiqatları çox vaxt tək bir qidanın ayrıca təsirini dəqiq müəyyənləşdirməkdə çətinlik çəkir.",
+      "clozeBlankEn": "pin down",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_pva_play_down",
+      "en": "play down",
+      "az": "əhəmiyyətini kiçiltmək (az göstərmək)",
+      "ipa": "/pleɪ daʊn/",
+      "phoneticHintAz": "«pley daun» — problemin və ya riskin ciddiliyini qəsdən yumşaltmaq",
+      "partOfSpeech": "phrase",
+      "icon": "minimize",
+      "collocationEn": "play down the delay",
+      "collocationAz": "gecikməni əhəmiyyətsiz göstərmək",
+      "exampleEn": "Spokespeople sometimes play down supply shortages to avoid panic buying.",
+      "exampleAz": "Sözçülər təşvişli alışların qarşısını almaq üçün bəzən təchizat çatışmazlığını kiçildib göstərirlər.",
+      "clozeBlankEn": "play down",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_pva_dwell_on",
+      "en": "dwell on",
+      "az": "üzərində həddən artıq dayanmaq",
+      "ipa": "/dwel ɒn/",
+      "phoneticHintAz": "«dwel on» — keçmiş səhvi və ya mənfi detalı təkrar-təkrar fikirləşib uzatmaq",
+      "partOfSpeech": "phrase",
+      "icon": "clock",
+      "collocationEn": "avoid dwelling on setbacks",
+      "collocationAz": "uğursuzluğa ilişib qalmamaq",
+      "exampleEn": "During Speaking exams, keep moving forward rather than trying to dwell on a minor slip.",
+      "exampleAz": "Danışıq imtahanlarında kiçik səhv üzərində həddən artıq dayanmaq əvəzinə irəli davam edin.",
+      "clozeBlankEn": "dwell on",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_pva_push_back",
+      "en": "push back",
+      "az": "müqavimət göstərmək / təxirə salmaq",
+      "ipa": "/pʊʃ bæk/",
+      "phoneticHintAz": "«puş bək» — ədalətsiz tələbə etiraz etmək və ya son tarixi geri çəkmək",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "push back against fees",
+      "collocationAz": "rüsumlara qarşı çıxmaq",
+      "exampleEn": "Parents organized a petition to push back against closing the neighborhood library.",
+      "exampleAz": "Valideynlər məhəllə kitabxanasının bağlanmasına qarşı müqavimət göstərmək üçün petisiya təşkil etdilər.",
+      "clozeBlankEn": "push back",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_pva_ramp_up",
+      "en": "ramp up",
+      "az": "sürətlə artırmaq (gücləndirmək)",
+      "ipa": "/ræmp ʌp/",
+      "phoneticHintAz": "«rəmp ap» — istehsalı, təlimi və ya sərmayəni qısa müddətdə yüksəltmək",
+      "partOfSpeech": "phrase",
+      "icon": "zap",
+      "collocationEn": "ramp up production",
+      "collocationAz": "istehsalı sürətləndirmək",
+      "exampleEn": "Factories had to ramp up solar panel output to meet regional grid orders.",
+      "exampleAz": "Zavodlar regional şəbəkə sifarişlərini qarşılamaq üçün günəş paneli istehsalını sürətlə artırmalı oldular.",
+      "clozeBlankEn": "ramp up",
+      "register": "formal",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pva_rule_out",
+      "en": "rule out",
+      "az": "ehtimaldan çıxarmaq (istisna etmək)",
+      "ipa": "/ruːl aʊt/",
+      "phoneticHintAz": "«rul aut» — bir variantın və ya səbəbin mümkün olmadığını qəti bildirmək",
+      "partOfSpeech": "phrase",
+      "icon": "close",
+      "collocationEn": "rule out an infection",
+      "collocationAz": "infeksiyanı istisna etmək",
+      "exampleEn": "Doctors ordered a quick blood test to rule out a bacterial infection.",
+      "exampleAz": "Həkimlər bakterial infeksiyanı ehtimaldan çıxarmaq üçün sürətli qan analizi təyin etdilər.",
+      "clozeBlankEn": "rule out",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_pva_scale_up",
+      "en": "scale up",
+      "az": "miqyasını böyütmək",
+      "ipa": "/skeɪl ʌp/",
+      "phoneticHintAz": "«skeyl ap» — uğurlu sınaq layihəsini bütün ölkəyə və ya bazara genişləndirmək",
+      "partOfSpeech": "phrase",
+      "icon": "maximize",
+      "collocationEn": "scale up a pilot program",
+      "collocationAz": "sınaq modelini genişləndirmək",
+      "exampleEn": "After encouraging results in two schools, the ministry decided to scale up the reading lab.",
+      "exampleAz": "İki məktəbdəki ümidverici nəticələrdən sonra nazirlik oxu laboratoriyasının miqyasını böyütməyə qərar verdi.",
+      "clozeBlankEn": "scale up",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_pva_scale_back",
+      "en": "scale back",
+      "az": "miqyasını azaltmaq (kiçiltmək)",
+      "ipa": "/skeɪl bæk/",
+      "phoneticHintAz": "«skeyl bək» — büdcə sıxıldıqda planın ölçüsünü daha real həddə endirmək",
+      "partOfSpeech": "phrase",
+      "icon": "minimize",
+      "collocationEn": "scale back expansion",
+      "collocationAz": "genişlənməni daraltmaq",
+      "exampleEn": "Higher steel prices forced contractors to scale back decorative station entrances.",
+      "exampleAz": "Polad qiymətlərinin artması podratçıları bəzəkli stansiya girişlərinin miqyasını azaltmağa məcbur etdi.",
+      "clozeBlankEn": "scale back",
+      "register": "formal",
+      "ieltsTopics": [
+        "business",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pva_single_out",
+      "en": "single out",
+      "az": "xüsusi ayırıb göstərmək",
+      "ipa": "/ˈsɪŋɡəl aʊt/",
+      "phoneticHintAz": "«SİN-qıl aut» — ümumi qrupdan konkret bir şəxsi və ya amili ayrıca vurğulamaq",
+      "partOfSpeech": "phrase",
+      "icon": "target",
+      "collocationEn": "single out for praise",
+      "collocationAz": "tərif üçün ayrıca seçmək",
+      "exampleEn": "Examiners often single out natural collocations as a hallmark of Band 8 fluency.",
+      "exampleAz": "İmtahan götürənlər tez-tez təbii sabit birləşmələri Band 8 səlisliyinin nişanəsi kimi xüsusi ayırıb göstərirlər.",
+      "clozeBlankEn": "single out",
+      "register": "formal",
+      "ieltsTopics": [
+        "speaking",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_pva_spell_out",
+      "en": "spell out",
+      "az": "hər detalını açıq izah etmək",
+      "ipa": "/spel aʊt/",
+      "phoneticHintAz": "«spel aut» — qeyri-müəyyənlik qoymadan qaydaları bənd-bənd aydınlaşdırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "book",
+      "collocationEn": "spell out the terms",
+      "collocationAz": "şərtləri açıq yazmaq",
+      "exampleEn": "Rental contracts should spell out deposit refund timelines in plain language.",
+      "exampleAz": "Kirayə müqavilələri depozitin qaytarılma müddətlərini sadə dildə hər detalı ilə açıq izah etməlidir.",
+      "clozeBlankEn": "spell out",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pva_stamp_out",
+      "en": "stamp out",
+      "az": "kökünü kəsmək (tam yox etmək)",
+      "ipa": "/stæmp aʊt/",
+      "phoneticHintAz": "«stəmp aut» — zərərli vərdişi, korrupsiyanı və ya xəstəliyi qətiyyətlə aradan qaldırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "stamp out counterfeit drugs",
+      "collocationAz": "saxta dərmanların kökünü kəsmək",
+      "exampleEn": "Digital barcode tracking helps pharmacies stamp out counterfeit medicines.",
+      "exampleAz": "Rəqəmsal ştrix-kod izləməsi apteklərə saxta dərmanların kökünü kəsməyə kömək edir.",
+      "clozeBlankEn": "stamp out",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pva_zero_in_on",
+      "en": "zero in on",
+      "az": "dəqiq hədəfə fokuslanmaq",
+      "ipa": "/ˈzɪərəʊ ɪn ɒn/",
+      "phoneticHintAz": "«Zİ-rou in on» — bütün diqqəti bir əsas səbəbə və ya problemə cəmləmək",
+      "partOfSpeech": "phrase",
+      "icon": "target",
+      "collocationEn": "zero in on bottlenecks",
+      "collocationAz": "əsas maneəyə fokuslanmaq",
+      "exampleEn": "Auditors helped the hospital zero in on the exact step delaying lab results.",
+      "exampleAz": "Auditorlar xəstəxanaya laboratoriya nəticələrini ləngidən dəqiq mərhələyə fokuslanmağa kömək etdilər.",
+      "clozeBlankEn": "zero in on",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_pva_step_up",
+      "en": "step up",
+      "az": "səyləri gücləndirmək (irəli çıxmaq)",
+      "ipa": "/step ʌp/",
+      "phoneticHintAz": "«step ap» — vacib məqamda fəaliyyət tempini və ya məsuliyyəti artırmaq",
+      "partOfSpeech": "phrase",
+      "icon": "zap",
+      "collocationEn": "step up conservation efforts",
+      "collocationAz": "qoruma səylərini gücləndirmək",
+      "exampleEn": "Coastal municipalities must step up stormwater preparations before autumn rains.",
+      "exampleAz": "Sahil bələdiyyələri payız yağışlarından əvvəl yağış suları hazırlıqlarını gücləndirməlidirlər.",
+      "clozeBlankEn": "step up",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_pva_taper_off",
+      "en": "taper off",
+      "az": "tədricən azalıb sönmək",
+      "ipa": "/ˈteɪpər ɒf/",
+      "phoneticHintAz": "«TEY-pır of» — artımın və ya tələbatın yavaş-yavaş səngiməsi",
+      "partOfSpeech": "phrase",
+      "icon": "minimize",
+      "collocationEn": "sales taper off",
+      "collocationAz": "satışlar tədricən səngiyir",
+      "exampleEn": "Beach hotel bookings naturally taper off once schools reopen in mid-September.",
+      "exampleAz": "Sentyabrın ortasında məktəblər yenidən açıldıqdan sonra çimərlik oteli sifarişləri təbii olaraq tədricən azalır.",
+      "clozeBlankEn": "taper off",
+      "register": "formal",
+      "ieltsTopics": [
+        "data",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_pva_usher_in",
+      "en": "usher in",
+      "az": "yeni dövr açmaq (başlatmaq)",
+      "ipa": "/ˈʌʃər ɪn/",
+      "phoneticHintAz": "«A-şır in» — böyük texnoloji və ya mədəni mərhələnin qapısını açmaq",
+      "partOfSpeech": "phrase",
+      "icon": "sunrise",
+      "collocationEn": "usher in a clean era",
+      "collocationAz": "yeni təmiz mərhələ başlatmaq",
+      "exampleEn": "Affordable grid batteries could usher in a quieter era for city transportation.",
+      "exampleAz": "Əlçatan şəbəkə batareyaları şəhər nəqliyyatı üçün daha sakit yeni dövr aça bilər.",
+      "clozeBlankEn": "usher in",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_pva_water_down",
+      "en": "water down",
+      "az": "yumşaldıb zəiflətmək",
+      "ipa": "/ˈwɔːtə daʊn/",
+      "phoneticHintAz": "«WO-tı daun» — sərt qanunun və ya təklifin təsirini güzəştlərlə azaltmaq",
+      "partOfSpeech": "phrase",
+      "icon": "droplet",
+      "collocationEn": "water down safety rules",
+      "collocationAz": "təhlükəsizlik normalarını yumşaltmaq",
+      "exampleEn": "Lobbyists often try to water down strict industrial emission standards.",
+      "exampleAz": "Lobbiçilər tez-tez sərt sənaye emissiya standartlarını yumşaldıb zəiflətməyə çalışırlar.",
+      "clozeBlankEn": "water down",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_pva_weigh_in_on",
+      "en": "weigh in on",
+      "az": "müzakirədə öz rəyini bildirmək",
+      "ipa": "/weɪ ɪn ɒn/",
+      "phoneticHintAz": "«wey in on» — ictimai debatda mövqeyini və təcrübəsini bölüşmək",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "weigh in on the debate",
+      "collocationAz": "debata rəy qatmaq",
+      "exampleEn": "Parents, teachers, and psychologists were invited to weigh in on school phone rules.",
+      "exampleAz": "Valideynlər, müəllimlər və psixoloqlar məktəb telefon qaydaları barədə rəy bildirməyə dəvət olundular.",
+      "clozeBlankEn": "weigh in on",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_pva_keep_pace_with",
+      "en": "keep pace with",
+      "az": "ayaqlaşmaq (sürətdən geri qalmamaq)",
+      "ipa": "/kiːp peɪs wɪð/",
+      "phoneticHintAz": "«kip peys wiz» — sürətli texnoloji və ya iqtisadi dəyişikliklə paralel irəliləmək",
+      "partOfSpeech": "phrase",
+      "icon": "footprints",
+      "collocationEn": "keep pace with innovation",
+      "collocationAz": "yeniliklərlə ayaqlaşmaq",
+      "exampleEn": "University labs need steady equipment grants to keep pace with global research.",
+      "exampleAz": "Universitet laboratoriyaları qlobal tədqiqatlarla ayaqlaşmaq üçün sabit avadanlıq qrantlarına ehtiyac duyur.",
+      "clozeBlankEn": "keep pace with",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_pva_live_up_to",
+      "en": "live up to",
+      "az": "gözləntiləri doğrultmaq",
+      "ipa": "/lɪv ʌp tuː/",
+      "phoneticHintAz": "«liv ap tu» — vəd edilən yüksək keyfiyyətə və ya nüfuza layiq olmaq",
+      "partOfSpeech": "phrase",
+      "icon": "trophy",
+      "collocationEn": "live up to expectations",
+      "collocationAz": "ümidləri doğrultmaq",
+      "exampleEn": "The renovated national theater managed to live up to the city's high expectations.",
+      "exampleAz": "Yenilənmiş milli teatr şəhərin yüksək gözləntilərini doğrultmağı bacardı.",
+      "clozeBlankEn": "live up to",
+      "register": "neutral",
+      "ieltsTopics": [
+        "speaking",
+        "arts"
+      ]
+    }
+  ]
+}

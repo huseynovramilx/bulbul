@@ -1,0 +1,962 @@
+{
+  "id": "c1-ai-future-work",
+  "cefrLevel": "C1",
+  "titleAz": "Süni İntellekt, Avtomatlaşdırma və Gələcək İş",
+  "titleEn": "AI, Automation & the Future of Work",
+  "descriptionAz": "Generativ süni intellekt, alqoritmik etika, kibertəhlükəsizlik və müasir iş modelləri üçün 50 C1 ifadəsi.",
+  "theme": "indigo",
+  "icon": "laptop",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Tech & Work",
+  "words": [
+    {
+      "id": "vlex_aif_generative_ai",
+      "en": "generative AI",
+      "az": "generativ süni intellekt",
+      "ipa": "/ˈdʒenərətɪv eɪˈaɪ/",
+      "phoneticHintAz": "«CEN-ı-rı-tiv ey-AY» — yeni mətn, kod, səs və ya təsvir yarada bilən sistem",
+      "partOfSpeech": "phrase",
+      "icon": "sparkles",
+      "collocationEn": "adopt generative AI",
+      "collocationAz": "yaradıcı süni intellekt tətbiq etmək",
+      "exampleEn": "Schools are drafting clear policies for the responsible use of generative AI.",
+      "exampleAz": "Məktəblər generativ süni intellektdən məsuliyyətli istifadə üçün aydın qaydalar hazırlayırlar.",
+      "clozeBlankEn": "generative AI",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_aif_large_language_model",
+      "en": "large language model",
+      "az": "böyük dil modeli",
+      "ipa": "/lɑːdʒ ˈlæŋɡwɪdʒ ˈmɒdəl/",
+      "phoneticHintAz": "«lac LƏN-qwic MOD-ıl» — milyardlarla mətn əsasında təlim keçmiş süni intellekt arxitekturası",
+      "partOfSpeech": "phrase",
+      "icon": "laptop",
+      "collocationEn": "train a large language model",
+      "collocationAz": "dil modelini öyrətmək",
+      "exampleEn": "Engineers fine-tuned a large language model to summarize clinical notes safely.",
+      "exampleAz": "Mühəndislər klinik qeydləri təhlükəsiz xülasə etmək üçün böyük dil modelini incə tənzimlədilər.",
+      "clozeBlankEn": "large language model",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_aif_training_data",
+      "en": "training data",
+      "az": "təlim məlumatları",
+      "ipa": "/ˈtreɪnɪŋ ˈdeɪtə/",
+      "phoneticHintAz": "«TREY-nin DEY-tı» — alqoritmin nümunələri öyrənməsi üçün istifadə etdiyi baza",
+      "partOfSpeech": "phrase",
+      "icon": "layers",
+      "collocationEn": "diverse training data",
+      "collocationAz": "müxtəlif tərkibli öyrənmə bazası",
+      "exampleEn": "Balanced training data help speech tools recognize regional accents accurately.",
+      "exampleAz": "Balanslı təlim məlumatları nitq alətlərinə regional ləhcələri dəqiq tanımağa kömək edir.",
+      "clozeBlankEn": "training data",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_aif_algorithmic_bias",
+      "en": "algorithmic bias",
+      "az": "alqoritmik qərəz",
+      "ipa": "/ˌælɡəˈrɪðmɪk ˈbaɪəs/",
+      "phoneticHintAz": "«əl-qı-RİZ-mik BAY-ıs» — proqram qərarlarında sistematik ədalətsiz meyllilik",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "audit for algorithmic bias",
+      "collocationAz": "alqoritmi qərəzə görə yoxlamaq",
+      "exampleEn": "Independent audits can uncover algorithmic bias in automated hiring screens.",
+      "exampleAz": "Müstəqil yoxlamalar avtomatlaşdırılmış işə qəbul filtrlərində alqoritmik qərəzi üzə çıxara bilər.",
+      "clozeBlankEn": "algorithmic bias",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_aif_hallucination",
+      "en": "hallucination",
+      "az": "uydurma xətası (hallüsinasiya)",
+      "ipa": "/həˌluːsɪˈneɪʃən/",
+      "phoneticHintAz": "«hı-lu-si-NEY-şın» — süni intellektin əminliklə yanlış fakt uydurması halı",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "reduce AI hallucination",
+      "collocationAz": "yanlış uydurmanı azaltmaq",
+      "exampleEn": "Checking original citations prevents AI hallucination from entering legal briefs.",
+      "exampleAz": "İlkin mənbələri yoxlamaq uydurma xətasının hüquqi sənədlərə düşməsinin qarşısını alır.",
+      "clozeBlankEn": "hallucination",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_aif_deepfake",
+      "en": "deepfake",
+      "az": "dipfeyk (saxta sintetik video/səs)",
+      "ipa": "/ˈdiːpfeɪk/",
+      "phoneticHintAz": "«DİP-feyk» — real insanın üzünü və ya səsini təqlid edən saxta rəqəmsal material",
+      "partOfSpeech": "noun",
+      "icon": "camera",
+      "collocationEn": "detect a deepfake",
+      "collocationAz": "saxta videonu aşkarlamaq",
+      "exampleEn": "Newsrooms train reporters to verify election clips against deepfake manipulation.",
+      "exampleAz": "Redaksiyalar müxbirlərə seçki videolarını dipfeyk manipulyasiyasına qarşı yoxlamağı öyrədir.",
+      "clozeBlankEn": "deepfake",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_aif_synthetic_media",
+      "en": "synthetic media",
+      "az": "sintetik media (süni məzmun)",
+      "ipa": "/sɪnˈθetɪk ˈmiːdiə/",
+      "phoneticHintAz": "«sin-SET-ik Mİ-di-ı» — alqoritmlərlə yaradılmış şəkil, audio və ya video material",
+      "partOfSpeech": "phrase",
+      "icon": "tv",
+      "collocationEn": "label synthetic media",
+      "collocationAz": "süni məzmunu nişanlamaq",
+      "exampleEn": "Watermarking laws increasingly require platforms to label synthetic media clearly.",
+      "exampleAz": "Nişanlama qanunları platformalardan sintetik medianı aydın işarələməyi getdikcə daha çox tələb edir.",
+      "clozeBlankEn": "synthetic media",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_aif_prompt_engineering",
+      "en": "prompt engineering",
+      "az": "sorğu mühəndisliyi (prompt qurma)",
+      "ipa": "/prɒmpt ˌendʒɪˈnɪərɪŋ/",
+      "phoneticHintAz": "«prompt en-ci-Nİ-ı-rin» — süni intellektdən dəqiq cavab almaq üçün təlimatı düzgün yazma bacarığı",
+      "partOfSpeech": "phrase",
+      "icon": "pen",
+      "collocationEn": "practical prompt engineering",
+      "collocationAz": "səmərəli təlimat yazma",
+      "exampleEn": "Clear prompt engineering turns vague questions into structured study plans.",
+      "exampleAz": "Dəqiq sorğu mühəndisliyi qeyri-müəyyən sualları sistemli təhsil planlarına çevirir.",
+      "clozeBlankEn": "prompt engineering",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_aif_fine_tuning",
+      "en": "fine-tuning",
+      "az": "incə tənzimləmə",
+      "ipa": "/ˌfaɪnˈtjuːnɪŋ/",
+      "phoneticHintAz": "«fayn-TYU-nin» — hazır modeli konkret peşə sahəsinə uyğun əlavə öyrətmə",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "domain fine-tuning",
+      "collocationAz": "sahəyə özəl tənzimləmə",
+      "exampleEn": "Careful fine-tuning improved Azerbaijani medical translation accuracy noticeably.",
+      "exampleAz": "Diqqətli incə tənzimləmə Azərbaycan dilində tibbi tərcümə dəqiqliyini nəzərəçarpan dərəcədə artırdı.",
+      "clozeBlankEn": "fine-tuning",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_aif_compute",
+      "en": "compute",
+      "az": "hesablama gücü (resursu)",
+      "ipa": "/kəmˈpjuːt/",
+      "phoneticHintAz": "«kım-PYUT» — iri modelləri işlətmək üçün tələb olunan server və çip gücü",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "cloud compute",
+      "collocationAz": "bulud server resursu",
+      "exampleEn": "Efficient algorithms let smaller labs train models using far less compute.",
+      "exampleAz": "Səmərəli alqoritmlər kiçik laboratoriyalara qat-qat az hesablama gücü ilə model öyrətməyə imkan verir.",
+      "clozeBlankEn": "compute",
+      "register": "formal",
+      "ieltsTopics": [
+        "technology",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_aif_quantum_computing",
+      "en": "quantum computing",
+      "az": "kvant hesablaması",
+      "ipa": "/ˈkwɒntəm kəmˈpjuːtɪŋ/",
+      "phoneticHintAz": "«KWON-tım kım-PYU-tin» — mürəkkəb molekulyar məsələləri həll etməyi hədəfləyən yeni hesablama sahəsi",
+      "partOfSpeech": "phrase",
+      "icon": "sparkles",
+      "collocationEn": "advances in quantum computing",
+      "collocationAz": "kvant texnologiyasında irəliləyiş",
+      "exampleEn": "Pharmaceutical labs monitor quantum computing for future battery and drug discovery.",
+      "exampleAz": "Əczaçılıq laboratoriyaları gələcək batareya və dərman kəşfi üçün kvant hesablamasını izləyir.",
+      "clozeBlankEn": "quantum computing",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_aif_autonomous_vehicle",
+      "en": "autonomous vehicle",
+      "az": "avtonom (sürücüsüz) nəqliyyat",
+      "ipa": "/ɔːˈtɒnəməs ˈviːəkəl/",
+      "phoneticHintAz": "«o-TON-ı-mıs Vİ-ı-kıl» — sensor və proqramla özü idarə olunan avtomobil və ya şatl",
+      "partOfSpeech": "phrase",
+      "icon": "car",
+      "collocationEn": "test an autonomous vehicle",
+      "collocationAz": "sürücüsüz maşını sınaqdan keçirmək",
+      "exampleEn": "Cities require strict pedestrian safety tests before licensing any autonomous vehicle.",
+      "exampleAz": "Şəhərlər istənilən avtonom nəqliyyata lisenziya verməzdən əvvəl sərt piyada təhlükəsizliyi sınaqları tələb edir.",
+      "clozeBlankEn": "autonomous vehicle",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_aif_facial_recognition",
+      "en": "facial recognition",
+      "az": "üz tanıma texnologiyası",
+      "ipa": "/ˈfeɪʃəl ˌrekəɡˈnɪʃən/",
+      "phoneticHintAz": "«FEY-şıl re-kıq-Nİ-şın» — kamera görüntüsündən şəxsin kimliyini avtomatik müəyyən edən sistem",
+      "partOfSpeech": "phrase",
+      "icon": "camera",
+      "collocationEn": "regulate facial recognition",
+      "collocationAz": "üz tanımaya məhdudiyyət qoymaq",
+      "exampleEn": "Privacy advocates question the widespread use of facial recognition in public squares.",
+      "exampleAz": "Məxfilik müdafiəçiləri ictimai meydanlarda üz tanıma texnologiyasının geniş tətbiqini sorğulayırlar.",
+      "clozeBlankEn": "facial recognition",
+      "register": "formal",
+      "ieltsTopics": [
+        "technology",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_aif_data_mining",
+      "en": "data mining",
+      "az": "məlumat hasilatı (dərin təhlil)",
+      "ipa": "/ˈdeɪtə ˈmaɪnɪŋ/",
+      "phoneticHintAz": "«DEY-tı MAY-nin» — böyük rəqəmsal bazalardan gizli qanunauyğunluqları çıxarma",
+      "partOfSpeech": "phrase",
+      "icon": "search",
+      "collocationEn": "ethical data mining",
+      "collocationAz": "məsuliyyətli baza təhlili",
+      "exampleEn": "Retailers use data mining to forecast seasonal demand and reduce food spoilage.",
+      "exampleAz": "Pərakəndəçilər mövsümi tələbatı proqnozlaşdırmaq və qida israfını azaltmaq üçün məlumat hasilatından yararlanırlar.",
+      "clozeBlankEn": "data mining",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_aif_predictive_analytics",
+      "en": "predictive analytics",
+      "az": "proqnozlaşdırıcı analitika",
+      "ipa": "/prɪˈdɪktɪv ˌænəˈlɪtɪks/",
+      "phoneticHintAz": "«pri-DİK-tiv ə-nı-LİT-iks» — tarixi məlumatlarla gələcək nasazlıq və ya meyli öncədən hesablama",
+      "partOfSpeech": "phrase",
+      "icon": "compass",
+      "collocationEn": "deploy predictive analytics",
+      "collocationAz": "qabaqcadan hesablama tətbiq etmək",
+      "exampleEn": "Rail operators apply predictive analytics to replace worn tracks before failures occur.",
+      "exampleAz": "Dəmir yolu operatorları nasazlıq yaranmazdan əvvəl köhnəlmiş relsləri dəyişmək üçün proqnozlaşdırıcı analitika tətbiq edirlər.",
+      "clozeBlankEn": "predictive analytics",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_aif_cloud_infrastructure",
+      "en": "cloud infrastructure",
+      "az": "bulud infrastrukturu",
+      "ipa": "/klaʊd ˈɪnfrəstrʌktʃə/",
+      "phoneticHintAz": "«klaud İN-frı-strak-çı» — internet üzərindən paylanmış server və yaddaş şəbəkəsi",
+      "partOfSpeech": "phrase",
+      "icon": "wifi",
+      "collocationEn": "resilient cloud infrastructure",
+      "collocationAz": "dayanıqlı server şəbəkəsi",
+      "exampleEn": "Local hospitals upgraded their cloud infrastructure to protect patient backups.",
+      "exampleAz": "Yerli xəstəxanalar pasiyent ehtiyat nüsxələrini qorumaq üçün bulud infrastrukturunu yenilədilər.",
+      "clozeBlankEn": "cloud infrastructure",
+      "register": "formal",
+      "ieltsTopics": [
+        "technology",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_aif_proprietary",
+      "en": "proprietary",
+      "az": "özəl mülkiyyətli (qapalı kodlu)",
+      "ipa": "/prəˈpraɪətəri/",
+      "phoneticHintAz": "«prı-PRAY-ı-tı-ri» — bir şirkətə məxsus, açıq paylaşılmayan proqram və ya texnologiya",
+      "partOfSpeech": "adjective",
+      "icon": "key",
+      "collocationEn": "proprietary software",
+      "collocationAz": "qapalı lisenziyalı proqram",
+      "exampleEn": "Schools sometimes prefer open tools over expensive proprietary platforms.",
+      "exampleAz": "Məktəblər bəzən bahalı özəl mülkiyyətli platformalardan çox açıq alətlərə üstünlük verirlər.",
+      "clozeBlankEn": "proprietary",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_aif_interoperability",
+      "en": "interoperability",
+      "az": "sistemlərarası uyğunluq",
+      "ipa": "/ˌɪntərˌɒpərəˈbɪləti/",
+      "phoneticHintAz": "«in-tı-ro-pı-rı-BİL-ı-ti» — müxtəlif tətbiq və cihazların bir-biri ilə problemsiz işləməsi",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "ensure interoperability",
+      "collocationAz": "qarşılıqlı işləkliyi təmin etmək",
+      "exampleEn": "Charging network interoperability lets drivers plug in without five separate apps.",
+      "exampleAz": "Doldurma şəbəkələrinin uyğunluğu sürücülərə beş ayrı tətbiq olmadan enerji yığmağa imkan verir.",
+      "clozeBlankEn": "interoperability",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_aif_latency",
+      "en": "latency",
+      "az": "gecikmə müddəti (siqnal ləngiməsi)",
+      "ipa": "/ˈleɪtənsi/",
+      "phoneticHintAz": "«LEY-tın-si» — əmr veriləndən cavab gələnədək keçən millisaniyəlik fasilə",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "low latency",
+      "collocationAz": "minimum ləngimə",
+      "exampleEn": "Fiber cables provide low latency essential for real-time surgical consultations.",
+      "exampleAz": "Fiber kabellər canlı cərrahi məsləhətləşmələr üçün vacib olan aşağı gecikmə müddəti təmin edir.",
+      "clozeBlankEn": "latency",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_aif_cyberattack",
+      "en": "cyberattack",
+      "az": "kiberhücum",
+      "ipa": "/ˈsaɪbərətæk/",
+      "phoneticHintAz": "«SAY-bır-ı-tək» — kompüter şəbəkələrini sıradan çıxarmaq və ya məlumat oğurlamaq cəhdi",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "fend off a cyberattack",
+      "collocationAz": "rəqəmsal hücumu dəf etmək",
+      "exampleEn": "A single cyberattack on a port terminal can delay cargo across three countries.",
+      "exampleAz": "Liman terminalına edilən tək kiberhücum üç ölkə üzrə yük daşınmasını ləngidə bilər.",
+      "clozeBlankEn": "cyberattack",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_aif_ransomware",
+      "en": "ransomware",
+      "az": "fidyə proqramı (məlumatı kilidləyən virus)",
+      "ipa": "/ˈrænsəmweə/",
+      "phoneticHintAz": "«RƏN-sım-weə» — faylları şifrələyib açmaq üçün pul tələb edən zərərli proqram",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "ransomware defense",
+      "collocationAz": "kilidləyici virusdan qorunma",
+      "exampleEn": "Offline backups remain the most reliable recovery tool against hospital ransomware.",
+      "exampleAz": "Oflayn ehtiyat nüsxələr xəstəxana fidyə proqramlarına qarşı ən etibarlı bərpa vasitəsi olaraq qalır.",
+      "clozeBlankEn": "ransomware",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_aif_zero_trust",
+      "en": "zero trust",
+      "az": "sıfır etibar modeli (kibertəhlükəsizlik)",
+      "ipa": "/ˈzɪərəʊ trʌst/",
+      "phoneticHintAz": "«Zİ-rou trast» — şəbəkə daxilində belə hər girişin yenidən təsdiqləndiyi təhlükəsizlik prinsipi",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "adopt zero trust",
+      "collocationAz": "hər girişi təsdiqləyən sistem qurmaq",
+      "exampleEn": "Banks adopted a zero trust architecture after remote laptops multiplied.",
+      "exampleAz": "Uzaqdan işləyən noutbuklar artdıqdan sonra banklar sıfır etibar arxitekturasını tətbiq etdilər.",
+      "clozeBlankEn": "zero trust",
+      "register": "formal",
+      "ieltsTopics": [
+        "technology",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_aif_upskilling",
+      "en": "upskilling",
+      "az": "ixtisasın artırılması (yeni bacarıq qazanma)",
+      "ipa": "/ˈʌpskɪlɪŋ/",
+      "phoneticHintAz": "«AP-ski-lin» — mövcud peşədə müasir alətləri öyrənərək səviyyəni yüksəltmə",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "workforce upskilling",
+      "collocationAz": "işçi heyətinin təkmilləşdirilməsi",
+      "exampleEn": "Employers who invest in staff upskilling retain experienced talent longer.",
+      "exampleAz": "İşçi heyətinin ixtisasının artırılmasına sərmayə qoyan işəgötürənlər təcrübəli kadrları daha uzun saxlayırlar.",
+      "clozeBlankEn": "upskilling",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_aif_reskilling",
+      "en": "reskilling",
+      "az": "yenidən ixtisaslaşma (peşə dəyişmə)",
+      "ipa": "/ˌriːˈskɪlɪŋ/",
+      "phoneticHintAz": "«ri-SKİ-lin» — avtomatlaşan sahədən tam yeni peşə istiqamətinə keçid təlimi",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "national reskilling program",
+      "collocationAz": "peşə yeniləmə proqramı",
+      "exampleEn": "Public colleges launched subsidized reskilling courses for displaced factory workers.",
+      "exampleAz": "Dövlət kollecləri ixtisara düşən fabrik işçiləri üçün güzəştli yenidən ixtisaslaşma kursları açdı.",
+      "clozeBlankEn": "reskilling",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_aif_job_displacement",
+      "en": "job displacement",
+      "az": "iş yerlərinin sıxışdırılması (itkisi)",
+      "ipa": "/dʒɒb dɪsˈpleɪsmənt/",
+      "phoneticHintAz": "«cob dis-PLEYS-mınt» — avtomatlaşdırma səbəbindən müəyyən vəzifələrin azalması",
+      "partOfSpeech": "phrase",
+      "icon": "briefcase",
+      "collocationEn": "cushion job displacement",
+      "collocationAz": "məşğulluq itkisini yumşaltmaq",
+      "exampleEn": "Social safety nets and training grants help cushion rapid job displacement.",
+      "exampleAz": "Sosial təminat şəbəkələri və təlim qrantları sürətli iş yerlərinin sıxışdırılmasını yumşaltmağa kömək edir.",
+      "clozeBlankEn": "job displacement",
+      "register": "academic",
+      "ieltsTopics": [
+        "work",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_aif_gig_economy",
+      "en": "gig economy",
+      "az": "qısa tapşırıqlı iş bazarı (giq iqtisadiyyatı)",
+      "ipa": "/ɡɪɡ ɪˈkɒnəmi/",
+      "phoneticHintAz": "«qiq i-KON-ı-mi» — kuryer və frilanser kimi platforma əsaslı müvəqqəti əmək modeli",
+      "partOfSpeech": "phrase",
+      "icon": "briefcase",
+      "collocationEn": "workers in the gig economy",
+      "collocationAz": "platforma işçiləri",
+      "exampleEn": "Policy makers are debating pension protections for couriers in the gig economy.",
+      "exampleAz": "Siyasətçilər giq iqtisadiyyatında çalışan kuryerlər üçün pensiya təminatını müzakirə edirlər.",
+      "clozeBlankEn": "gig economy",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_aif_asynchronous_work",
+      "en": "asynchronous work",
+      "az": "asinxron iş rejimi",
+      "ipa": "/ˌeɪsɪŋˈkrɒnəs wɜːk/",
+      "phoneticHintAz": "«ey-sin-KRO-nıs wök» — komanda üzvlərinin eyni saatda onlayn olmadan tapşırıqları irəlilətməsi",
+      "partOfSpeech": "phrase",
+      "icon": "clock",
+      "collocationEn": "embrace asynchronous work",
+      "collocationAz": "sərbəst saatlı əməkdaşlıq qurmaq",
+      "exampleEn": "Global software teams rely on clear writing to make asynchronous work productive.",
+      "exampleAz": "Qlobal proqram komandaları asinxron iş rejimini məhsuldar etmək üçün aydın yazılı ünsiyyətə güvənirlər.",
+      "clozeBlankEn": "asynchronous work",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_aif_digital_nomad",
+      "en": "digital nomad",
+      "az": "rəqəmsal köçəri (səyahətdən işləyən)",
+      "ipa": "/ˈdɪdʒɪtəl ˈnəʊmæd/",
+      "phoneticHintAz": "«Dİ-ci-tıl NOU-məd» — internet vasitəsilə müxtəlif ölkələrdən uzaqdan işləyən mütəxəssis",
+      "partOfSpeech": "phrase",
+      "icon": "luggage",
+      "collocationEn": "digital nomad visa",
+      "collocationAz": "uzaqdan iş vizası",
+      "exampleEn": "Several coastal towns created coworking hubs to attract the growing digital nomad market.",
+      "exampleAz": "Bir neçə sahil şəhəri artan rəqəmsal köçəri bazarını cəlb etmək üçün kovorkinq mərkəzləri açdı.",
+      "clozeBlankEn": "digital nomad",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_aif_universal_basic_income",
+      "en": "universal basic income",
+      "az": "universal əsas gəlir",
+      "ipa": "/ˌjuːnɪˈvɜːsəl ˈbeɪsɪk ˈɪnkʌm/",
+      "phoneticHintAz": "«yu-ni-VÖ-sıl BEY-sik İN-kam» — bütün vətəndaşlara şərtsiz ödənilməsi müzakirə olunan sabit aylıq dəstək",
+      "partOfSpeech": "phrase",
+      "icon": "wallet",
+      "collocationEn": "pilot universal basic income",
+      "collocationAz": "şərtsiz aylıq dəstəyi sınaqdan keçirmək",
+      "exampleEn": "Economists study small trials of universal basic income as automation expands.",
+      "exampleAz": "Avtomatlaşdırma genişləndikcə iqtisadçılar universal əsas gəlirin kiçik sınaqlarını araşdırırlar.",
+      "clozeBlankEn": "universal basic income",
+      "register": "academic",
+      "ieltsTopics": [
+        "work",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_aif_human_in_the_loop",
+      "en": "human-in-the-loop",
+      "az": "insan nəzarətli dövrə",
+      "ipa": "/ˌhjuːmən ɪn ðə ˈluːp/",
+      "phoneticHintAz": "«HYU-mın in zı lup» — son qərarın avtomatik yox, mütəxəssis təsdiqi ilə verildiyi sistem",
+      "partOfSpeech": "adjective",
+      "icon": "user",
+      "collocationEn": "human-in-the-loop review",
+      "collocationAz": "mütəxəssis təsdiqli yoxlama",
+      "exampleEn": "Medical regulators insist on human-in-the-loop checks for radiology algorithms.",
+      "exampleAz": "Tibbi tənzimləyicilər radiologiya alqoritmləri üçün insan nəzarətli dövrə yoxlamalarında israr edirlər.",
+      "clozeBlankEn": "human-in-the-loop",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_aif_guardrail",
+      "en": "guardrail",
+      "az": "təhlükəsizlik çərçivəsi (qoruyucu sədd)",
+      "ipa": "/ˈɡɑːdreɪl/",
+      "phoneticHintAz": "«QAD-reyl» — süni intellektin zərərli nəticə verməsini əngəlləyən texniki məhdudiyyət",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "safety guardrail",
+      "collocationAz": "qoruyucu limit",
+      "exampleEn": "Every classroom tutoring tool needs a strict privacy guardrail for minors.",
+      "exampleAz": "Hər sinif tədris aləti yetkinlik yaşına çatmayanlar üçün sərt məxfilik çərçivəsinə ehtiyac duyur.",
+      "clozeBlankEn": "guardrail",
+      "register": "formal",
+      "ieltsTopics": [
+        "technology",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_aif_explainability",
+      "en": "explainability",
+      "az": "izaholunma qabiliyyəti",
+      "ipa": "/ɪkˌspleɪnəˈbɪləti/",
+      "phoneticHintAz": "«ik-spley-nı-BİL-ı-ti» — alqoritmin hansı səbəblə müəyyən nəticəyə gəldiyinin anlaşıqlı olması",
+      "partOfSpeech": "noun",
+      "icon": "lightbulb",
+      "collocationEn": "demand explainability",
+      "collocationAz": "qərarın aydın izahını istəmək",
+      "exampleEn": "Loan officers require model explainability so applicants understand why credit was denied.",
+      "exampleAz": "Kredit mütəxəssisləri müraciətçilərin rədd səbəbini anlaması üçün modelin izaholunma qabiliyyətini tələb edirlər.",
+      "clozeBlankEn": "explainability",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_aif_workflow_automation",
+      "en": "workflow automation",
+      "az": "iş axınının avtomatlaşdırılması",
+      "ipa": "/ˈwɜːkfləʊ ˌɔːtəˈmeɪʃən/",
+      "phoneticHintAz": "«WÖK-flou o-tı-MEY-şın» — təkrarlanan ofis addımlarının proqramla icra olunması",
+      "partOfSpeech": "phrase",
+      "icon": "repeat",
+      "collocationEn": "streamline via workflow automation",
+      "collocationAz": "təkrarlanan prosesləri avtomatlaşdırmaq",
+      "exampleEn": "Simple workflow automation cut weekly clinic appointment scheduling errors in half.",
+      "exampleAz": "Sadə iş axınının avtomatlaşdırılması həftəlik klinika növbə səhvlərini yarıya endirdi.",
+      "clozeBlankEn": "workflow automation",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_aif_knowledge_worker",
+      "en": "knowledge worker",
+      "az": "intellektual əmək işçisi",
+      "ipa": "/ˈnɒlɪdʒ ˈwɜːkə/",
+      "phoneticHintAz": "«NOL-ic WÖ-kı» — əsas işi məlumat analizi, dizayn və qərarvermə olan mütəxəssis",
+      "partOfSpeech": "phrase",
+      "icon": "briefcase",
+      "collocationEn": "modern knowledge worker",
+      "collocationAz": "müasir ofis mütəxəssisi",
+      "exampleEn": "Even a seasoned knowledge worker must now learn to verify AI-assisted drafts.",
+      "exampleAz": "Hətta təcrübəli intellektual əmək işçisi indi süni intellektlə hazırlanan qaralamaları yoxlamağı öyrənməlidir.",
+      "clozeBlankEn": "knowledge worker",
+      "register": "formal",
+      "ieltsTopics": [
+        "work",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_aif_telemedicine",
+      "en": "telemedicine",
+      "az": "teletibb (məsafədən tibbi xidmət)",
+      "ipa": "/ˌtelɪˈmedsən/",
+      "phoneticHintAz": "«te-li-MED-sın» — video əlaqə və sensorlarla uzaqdan həkim məsləhəti vermə",
+      "partOfSpeech": "noun",
+      "icon": "stethoscope",
+      "collocationEn": "expand telemedicine",
+      "collocationAz": "uzaqdan həkim xidmətini genişləndirmək",
+      "exampleEn": "Rural clinics rely on telemedicine to connect patients with urban cardiologists.",
+      "exampleAz": "Kənd klinikaları pasiyentləri şəhər kardioloqları ilə əlaqələndirmək üçün teletibbdən istifadə edir.",
+      "clozeBlankEn": "telemedicine",
+      "register": "formal",
+      "ieltsTopics": [
+        "technology",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_aif_edtech",
+      "en": "edtech",
+      "az": "təhsil texnologiyaları",
+      "ipa": "/ˈedtek/",
+      "phoneticHintAz": "«ED-tek» — öyrənməni fərdiləşdirən rəqəmsal tətbiq və platformalar sahəsi",
+      "partOfSpeech": "noun",
+      "icon": "graduation",
+      "collocationEn": "evidence-based edtech",
+      "collocationAz": "sübuta əsaslanan tədris tətbiqləri",
+      "exampleEn": "Effective edtech tools support classroom teachers rather than replacing dialogue.",
+      "exampleAz": "Səmərəli təhsil texnologiyaları dialoqu əvəz etmək əvəzinə sinif müəllimlərini dəstəkləyir.",
+      "clozeBlankEn": "edtech",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_aif_smart_factory",
+      "en": "smart factory",
+      "az": "ağıllı fabrik (rəqəmsal istehsal)",
+      "ipa": "/smɑːt ˈfæktəri/",
+      "phoneticHintAz": "«smat FƏK-tı-ri» — sensorlar, robotlar və canlı məlumatla idarə olunan müasir zavod",
+      "partOfSpeech": "phrase",
+      "icon": "wrench",
+      "collocationEn": "transition to a smart factory",
+      "collocationAz": "rəqəmsal istehsala keçmək",
+      "exampleEn": "A smart factory adjusts motor power automatically whenever assembly demand dips.",
+      "exampleAz": "Ağıllı fabrik yığım tələbatı azaldıqda mühərrik gücünü avtomatik tənzimləyir.",
+      "clozeBlankEn": "smart factory",
+      "register": "formal",
+      "ieltsTopics": [
+        "technology",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_aif_foundation_model",
+      "en": "foundation model",
+      "az": "təməl model (çoxməqsədli süni intellekt)",
+      "ipa": "/faʊnˈdeɪʃən ˈmɒdəl/",
+      "phoneticHintAz": "«faun-DEY-şın MOD-ıl» — geniş məlumatla öyrədilib çoxlu fərqli sahəyə uyğunlaşdırılan əsas sistem",
+      "partOfSpeech": "phrase",
+      "icon": "layers",
+      "collocationEn": "adapt a foundation model",
+      "collocationAz": "əsas modeli uyğunlaşdırmaq",
+      "exampleEn": "Researchers adapted an open foundation model to detect crop pests from phone photos.",
+      "exampleAz": "Tədqiqatçılar telefon şəkillərindən bitki zərərvericilərini tanımaq üçün açıq təməl modeli uyğunlaşdırdılar.",
+      "clozeBlankEn": "foundation model",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_aif_computer_vision",
+      "en": "computer vision",
+      "az": "kompüter görməsi",
+      "ipa": "/kəmˈpjuːtə ˈvɪʒən/",
+      "phoneticHintAz": "«kım-PYU-tı Vİ-jın» — maşınların foto və video görüntüləri analiz etmə qabiliyyəti",
+      "partOfSpeech": "phrase",
+      "icon": "camera",
+      "collocationEn": "apply computer vision",
+      "collocationAz": "təsvir analizi tətbiq etmək",
+      "exampleEn": "Recycling plants use computer vision cameras to sort clear glass from plastics.",
+      "exampleAz": "Təkrar emal zavodları şəffaf şüşəni plastikdən ayırmaq üçün kompüter görməsi kameralarından yararlanır.",
+      "clozeBlankEn": "computer vision",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_aif_natural_language_processing",
+      "en": "natural language processing",
+      "az": "təbii dilin emalı",
+      "ipa": "/ˈnætʃrəl ˈlæŋɡwɪdʒ ˈprəʊsesɪŋ/",
+      "phoneticHintAz": "«NƏÇ-rıl LƏN-qwic PROU-se-sin» — kompüterlərin insan nitqini və mətnini anlaması sahəsi",
+      "partOfSpeech": "phrase",
+      "icon": "message",
+      "collocationEn": "advances in natural language processing",
+      "collocationAz": "dil texnologiyasında tərəqqi",
+      "exampleEn": "Breakthroughs in natural language processing have dramatically improved bilingual voice tutors.",
+      "exampleAz": "Təbii dilin emalındakı yeniliklər ikidilli səsli tədris köməkçilərini kəskin yaxşılaşdırıb.",
+      "clozeBlankEn": "natural language processing",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_aif_synthetic_data",
+      "en": "synthetic data",
+      "az": "sintetik (süni yaradılmış) məlumat",
+      "ipa": "/sɪnˈθetɪk ˈdeɪtə/",
+      "phoneticHintAz": "«sin-SET-ik DEY-tı» — real insan gizliliyini qorumaq üçün simulyasiya ilə hazırlanan baza",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "generate synthetic data",
+      "collocationAz": "təhlükəsiz simulyasiya bazası qurmaq",
+      "exampleEn": "Hospitals test fraud filters on synthetic data before touching real medical files.",
+      "exampleAz": "Xəstəxanalar real tibbi qeydlərə toxunmazdan əvvəl fırıldaq filtrlərini sintetik məlumat üzərində sınayırlar.",
+      "clozeBlankEn": "synthetic data",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_aif_data_privacy",
+      "en": "data privacy",
+      "az": "məlumat məxfiliyi",
+      "ipa": "/ˈdeɪtə ˈprɪvəsi/",
+      "phoneticHintAz": "«DEY-tı PRİV-ı-si» — istifadəçilərin rəqəmsal izlərinin icazəsiz toplanmasından qorunması",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "strict data privacy",
+      "collocationAz": "etibarlı fərdi məlumat mühafizəsi",
+      "exampleEn": "Strong data privacy rules build citizen confidence in digital government portals.",
+      "exampleAz": "Güclü məlumat məxfiliyi qaydaları vətəndaşların rəqəmsal dövlət portallarına inamını artırır.",
+      "clozeBlankEn": "data privacy",
+      "register": "formal",
+      "ieltsTopics": [
+        "technology",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_aif_algorithmic_transparency",
+      "en": "algorithmic transparency",
+      "az": "alqoritmik şəffaflıq",
+      "ipa": "/ˌælɡəˈrɪðmɪk trænsˈpærənsi/",
+      "phoneticHintAz": "«əl-qı-RİZ-mik trəns-PƏR-ın-si» — avtomatik sistemlərin iş prinsipinin ictimai nəzarətə açıq olması",
+      "partOfSpeech": "phrase",
+      "icon": "search",
+      "collocationEn": "mandate algorithmic transparency",
+      "collocationAz": "sistemlərin açıqlığını tələb etmək",
+      "exampleEn": "Consumer watchdogs call for algorithmic transparency in dynamic airline ticket pricing.",
+      "exampleAz": "İstehlakçı qurumları dinamik aviabilet qiymətlərində alqoritmik şəffaflıq tələb edirlər.",
+      "clozeBlankEn": "algorithmic transparency",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_aif_cyber_resilience",
+      "en": "cyber resilience",
+      "az": "kiberdavamlılıq",
+      "ipa": "/ˈsaɪbə rɪˈzɪljəns/",
+      "phoneticHintAz": "«SAY-bı ri-ZİL-yıns» — hücum zamanı belə kritik xidmətlərin tez bərpa olunma bacarığı",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "strengthen cyber resilience",
+      "collocationAz": "şəbəkə davamlılığını artırmaq",
+      "exampleEn": "Regular outage drills strengthen the cyber resilience of national power grids.",
+      "exampleAz": "Müntəzəm kəsinti təlimləri milli elektrik şəbəkələrinin kiberdavamlılığını gücləndirir.",
+      "clozeBlankEn": "cyber resilience",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_aif_automation_bias",
+      "en": "automation bias",
+      "az": "avtomatlaşdırmaya kor-koranə inam",
+      "ipa": "/ˌɔːtəˈmeɪʃən ˈbaɪəs/",
+      "phoneticHintAz": "«o-tı-MEY-şın BAY-ıs» — insanın öz mühakiməsi əvəzinə kompüter tövsiyəsinə sorğusuz güvənməsi",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "guard against automation bias",
+      "collocationAz": "kor-koranə etibardan yayınmaq",
+      "exampleEn": "Pilot training explicitly warns crews to guard against dangerous automation bias.",
+      "exampleAz": "Pilot təlimləri heyətlərə təhlükəli avtomatlaşdırmaya kor-koranə inamdan qorunmağı açıq öyrədir.",
+      "clozeBlankEn": "automation bias",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_aif_remote_first",
+      "en": "remote-first",
+      "az": "əsasən uzaqdan işləyən",
+      "ipa": "/rɪˌməʊtˈfɜːst/",
+      "phoneticHintAz": "«ri-mout FÖST» — fiziki ofisdən çox onlayn əməkdaşlıq üçün qurulmuş şirkət mədəniyyəti",
+      "partOfSpeech": "adjective",
+      "icon": "laptop",
+      "collocationEn": "remote-first company",
+      "collocationAz": "ofissiz qurulan təşkilat",
+      "exampleEn": "A remote-first engineering team can recruit specialists from every regional city.",
+      "exampleAz": "Əsasən uzaqdan işləyən mühəndislik komandası bütün regional şəhərlərdən mütəxəssislər cəlb edə bilər.",
+      "clozeBlankEn": "remote-first",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_aif_four_day_week",
+      "en": "four-day week",
+      "az": "dördgünlük iş həftəsi",
+      "ipa": "/ˌfɔːdeɪ ˈwiːk/",
+      "phoneticHintAz": "«fo-dey WİK» — maaş azalmadan həftədə dörd gün məhsuldar işləmə modeli",
+      "partOfSpeech": "phrase",
+      "icon": "calendar",
+      "collocationEn": "trial a four-day week",
+      "collocationAz": "qısaldılmış iş həftəsini sınamaq",
+      "exampleEn": "Several service firms trialed a four-day week and reported lower staff burnout.",
+      "exampleAz": "Bir neçə xidmət şirkəti dördgünlük iş həftəsini sınaqdan keçirdi və işçi tükənməsinin azaldığını bildirdi.",
+      "clozeBlankEn": "four-day week",
+      "register": "neutral",
+      "ieltsTopics": [
+        "work",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_aif_digital_twin",
+      "en": "digital twin",
+      "az": "rəqəmsal əkiz (virtual surət)",
+      "ipa": "/ˈdɪdʒɪtəl twɪn/",
+      "phoneticHintAz": "«Dİ-ci-tıl twin» — real bina, şəhər və ya mühərrikin canlı məlumatla işləyən 3D modeli",
+      "partOfSpeech": "phrase",
+      "icon": "city",
+      "collocationEn": "build a digital twin",
+      "collocationAz": "virtual şəhər surəti yaratmaq",
+      "exampleEn": "Planners used a city digital twin to simulate summer shade before planting trees.",
+      "exampleAz": "Planlaşdırıcılar ağac əkməzdən əvvəl yay kölgəsini modelləşdirmək üçün şəhərin rəqəmsal əkizindən istifadə etdilər.",
+      "clozeBlankEn": "digital twin",
+      "register": "academic",
+      "ieltsTopics": [
+        "technology",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_aif_cloud_migration",
+      "en": "cloud migration",
+      "az": "buluda köçürülmə",
+      "ipa": "/klaʊd maɪˈɡreɪʃən/",
+      "phoneticHintAz": "«klaud may-QREY-şın» — köhnə yerli serverlərin müasir bulud sistemlərinə keçirilməsi",
+      "partOfSpeech": "phrase",
+      "icon": "wifi",
+      "collocationEn": "plan a cloud migration",
+      "collocationAz": "bulud keçidini planlamaq",
+      "exampleEn": "Careful cloud migration minimized downtime for the university's student portal.",
+      "exampleAz": "Diqqətli buluda köçürülmə universitetin tələbə portalında fasilə vaxtını minimuma endirdi.",
+      "clozeBlankEn": "cloud migration",
+      "register": "formal",
+      "ieltsTopics": [
+        "technology",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_aif_tech_literacy",
+      "en": "tech literacy",
+      "az": "texnoloji savadlılıq",
+      "ipa": "/tek ˈlɪtərəsi/",
+      "phoneticHintAz": "«tek LİT-ı-rı-si» — rəqəmsal alətləri təhlükəsiz, tənqidi və səmərəli işlətmə bacarığı",
+      "partOfSpeech": "phrase",
+      "icon": "graduation",
+      "collocationEn": "raise tech literacy",
+      "collocationAz": "rəqəmsal bacarıqları yüksəltmək",
+      "exampleEn": "Community centers offer free tech literacy sessions to help seniors bank safely.",
+      "exampleAz": "İcma mərkəzləri yaşlıların təhlükəsiz bankçılıq etməsi üçün ödənişsiz texnoloji savadlılıq dərsləri keçirir.",
+      "clozeBlankEn": "tech literacy",
+      "register": "neutral",
+      "ieltsTopics": [
+        "technology",
+        "education"
+      ]
+    }
+  ]
+}

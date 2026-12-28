@@ -1,0 +1,962 @@
+{
+  "id": "c1-data-trends",
+  "cefrLevel": "C1",
+  "titleAz": "IELTS Task 1: Qrafiklər, Dəyişikliklər və Statistika",
+  "titleEn": "IELTS Task 1: Data, Trends & Statistics",
+  "descriptionAz": "Xətti qrafiklər, cədvəllər, faiz fərqləri və statistik meylləri Band 8.0 dəqiqliyi ilə təsvir edən 50 C1 ifadəsi.",
+  "theme": "caspian",
+  "icon": "hash",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Task 1",
+  "words": [
+    {
+      "id": "vlex_dat_tumble",
+      "en": "tumble",
+      "az": "kəskin enmək (yuvarlanmaq)",
+      "ipa": "/ˈtʌmbəl/",
+      "phoneticHintAz": "«TAM-bıl» — rəqəmlərin qəfil aşağı düşməsini ifadə edən canlı feil",
+      "partOfSpeech": "verb",
+      "icon": "arrow_left",
+      "collocationEn": "prices tumble sharply",
+      "collocationAz": "qiymətlər sürətlə düşür",
+      "exampleEn": "Coal imports began to tumble after solar plants entered service.",
+      "exampleAz": "Günəş stansiyaları işə düşdükdən sonra kömür idxalı kəskin enməyə başladı.",
+      "clozeBlankEn": "tumble",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_rebound",
+      "en": "rebound",
+      "az": "yenidən dirçəlmək (qalxmaq)",
+      "ipa": "/rɪˈbaʊnd/",
+      "phoneticHintAz": "«ri-BAUND» — enişdən sonra göstəricinin təkrar yüksəlməsi",
+      "partOfSpeech": "verb",
+      "icon": "arrow",
+      "collocationEn": "rebound strongly",
+      "collocationAz": "güclü şəkildə bərpa olunmaq",
+      "exampleEn": "Tourist arrivals started to rebound in the second quarter of 2023.",
+      "exampleAz": "Turist axını 2023-cü ilin ikinci rübündə yenidən dirçəlməyə başladı.",
+      "clozeBlankEn": "rebound",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_dip",
+      "en": "dip",
+      "az": "qısamüddətli eniş",
+      "ipa": "/dɪp/",
+      "phoneticHintAz": "«dip» — qrafikdə kiçik və müvəqqəti aşağı əyilmə",
+      "partOfSpeech": "noun",
+      "icon": "minimize",
+      "collocationEn": "a slight dip",
+      "collocationAz": "yüngül aşağı enmə",
+      "exampleEn": "The chart records a brief dip in library visits during July.",
+      "exampleAz": "Diaqram iyul ayında kitabxana ziyarətlərində qısamüddətli eniş göstərir.",
+      "clozeBlankEn": "dip",
+      "register": "neutral",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_peak",
+      "en": "peak",
+      "az": "zirvə nöqtəsi (maksimum)",
+      "ipa": "/piːk/",
+      "phoneticHintAz": "«pik» — xəttin çatdığı ən yüksək göstərici",
+      "partOfSpeech": "noun",
+      "icon": "maximize",
+      "collocationEn": "reach a peak",
+      "collocationAz": "ən yüksək həddə çatmaq",
+      "exampleEn": "Electricity demand reached a peak of nine gigawatts at dusk.",
+      "exampleAz": "Elektrik tələbatı alaqaranlıqda doqquz giqavatlıq zirvə nöqtəsinə çatdı.",
+      "clozeBlankEn": "peak",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_trough",
+      "en": "trough",
+      "az": "ən aşağı nöqtə (minimum)",
+      "ipa": "/trɒf/",
+      "phoneticHintAz": "«trof» — dövri qrafikdə göstəricinin düşdüyü dib həddi",
+      "partOfSpeech": "noun",
+      "icon": "minimize",
+      "collocationEn": "hit a trough",
+      "collocationAz": "dib həddə enmək",
+      "exampleEn": "Hotel occupancy hit a seasonal trough in late February.",
+      "exampleAz": "Otel doluluğu fevralın sonunda mövsümi minimuma düşdü.",
+      "clozeBlankEn": "trough",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_trajectory",
+      "en": "trajectory",
+      "az": "inkişaf xətti (trayektoriya)",
+      "ipa": "/trəˈdʒektəri/",
+      "phoneticHintAz": "«trı-CEK-tı-ri» — göstəricinin illər üzrə ümumi gediş istiqaməti",
+      "partOfSpeech": "noun",
+      "icon": "arrow",
+      "collocationEn": "upward trajectory",
+      "collocationAz": "yüksələn xətt",
+      "exampleEn": "Both countries followed a similar growth trajectory until 2015.",
+      "exampleAz": "Hər iki ölkə 2015-ci ilə qədər oxşar artım trayektoriyası izlədi.",
+      "clozeBlankEn": "trajectory",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_uptick",
+      "en": "uptick",
+      "az": "yüngül artım",
+      "ipa": "/ˈʌptɪk/",
+      "phoneticHintAz": "«AP-tik» — uzun sabitlikdən sonra nəzərəçarpan kiçik yüksəliş",
+      "partOfSpeech": "noun",
+      "icon": "arrow",
+      "collocationEn": "a modest uptick",
+      "collocationAz": "mülayim canlanma",
+      "exampleEn": "Survey data show a modest uptick in evening rail commuting.",
+      "exampleAz": "Sorğu məlumatları axşam qatar səfərlərində yüngül artım göstərir.",
+      "clozeBlankEn": "uptick",
+      "register": "formal",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_downturn",
+      "en": "downturn",
+      "az": "geriləmə (tənəzzül)",
+      "ipa": "/ˈdaʊntɜːn/",
+      "phoneticHintAz": "«DAUN-tön» — iqtisadi və ya satış göstəricilərinin zəifləmə dövrü",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "economic downturn",
+      "collocationAz": "iqtisadi zəifləmə",
+      "exampleEn": "Retail sales recovered swiftly following the brief regional downturn.",
+      "exampleAz": "Pərakəndə satışlar qısa regional geriləmədən sonra tez bərpa olundu.",
+      "clozeBlankEn": "downturn",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_outlier",
+      "en": "outlier",
+      "az": "kənar göstərici (istisna dəyər)",
+      "ipa": "/ˈaʊtlaɪə/",
+      "phoneticHintAz": "«AUT-lay-ı» — ümumi nümunədən kəskin fərqlənən tək rəqəm",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "statistical outlier",
+      "collocationAz": "statistik istisna",
+      "exampleEn": "One rural province stood out as an outlier with triple the average rainfall.",
+      "exampleAz": "Bir kənd vilayəti orta yağıntıdan üç dəfə çox göstərici ilə istisna kimi seçildi.",
+      "clozeBlankEn": "outlier",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_dat_median",
+      "en": "median",
+      "az": "ortancıl dəyər (median)",
+      "ipa": "/ˈmiːdiən/",
+      "phoneticHintAz": "«Mİ-di-ın» — sıralanmış məlumatların tam mərkəzində dayanan rəqəm",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "median household income",
+      "collocationAz": "ortancıl ailə gəliri",
+      "exampleEn": "Analysts prefer median income because extreme salaries distort simple averages.",
+      "exampleAz": "Analitiklər ortancıl gəlirə üstünlük verirlər, çünki yüksək maaşlar adi ortalamanı təhrif edir.",
+      "clozeBlankEn": "median",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_proportion",
+      "en": "proportion",
+      "az": "pay (nisbət)",
+      "ipa": "/prəˈpɔːʃən/",
+      "phoneticHintAz": "«prı-PO-şın» — ümumi bütövdə bir qrupun tutduğu hissə",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "a rising proportion",
+      "collocationAz": "artan hissə",
+      "exampleEn": "The proportion of graduates choosing engineering rose steadily over the decade.",
+      "exampleAz": "Mühəndisliyi seçən məzunların payı onillik boyu sabit artdı.",
+      "clozeBlankEn": "proportion",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_disparity",
+      "en": "disparity",
+      "az": "kəskin fərq (bərabərsizlik)",
+      "ipa": "/dɪˈspærəti/",
+      "phoneticHintAz": "«di-SPƏR-ı-ti» — iki rəqəm və ya bölgə arasındakı böyük uçurum",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "regional disparity",
+      "collocationAz": "bölgələrarası uçurum",
+      "exampleEn": "The table reveals a stark disparity between urban and rural broadband speeds.",
+      "exampleAz": "Cədvəl şəhər və kənd internet sürətləri arasında kəskin fərqi üzə çıxarır.",
+      "clozeBlankEn": "disparity",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_dat_ratio",
+      "en": "ratio",
+      "az": "nisbət (tənasüb)",
+      "ipa": "/ˈreɪʃiəʊ/",
+      "phoneticHintAz": "«REY-şi-ou» — iki kəmiyyətin bir-birinə riyazi müqayisəsi",
+      "partOfSpeech": "noun",
+      "icon": "hash",
+      "collocationEn": "student-to-teacher ratio",
+      "collocationAz": "tələbə-müəllim tənasübü",
+      "exampleEn": "Smaller districts improved outcomes by lowering the student-to-teacher ratio.",
+      "exampleAz": "Kiçik rayonlar tələbə-müəllim nisbətini azaltmaqla nəticələri yaxşılaşdırdı.",
+      "clozeBlankEn": "ratio",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_dat_percentage_point",
+      "en": "percentage point",
+      "az": "faiz bəndi",
+      "ipa": "/pəˈsentɪdʒ pɔɪnt/",
+      "phoneticHintAz": "«pı-SEN-tic poynt» — iki faiz rəqəmi arasındakı birbaşa fərq vahidi",
+      "partOfSpeech": "phrase",
+      "icon": "hash",
+      "collocationEn": "rose by three percentage points",
+      "collocationAz": "üç faiz vahidi yüksəldi",
+      "exampleEn": "Home ownership climbed by four percentage points between 2010 and 2020.",
+      "exampleAz": "Ev sahibliyi 2010–2020-ci illər arasında dörd faiz bəndi yüksəldi.",
+      "clozeBlankEn": "percentage points",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_twofold",
+      "en": "twofold",
+      "az": "ikiqat",
+      "ipa": "/ˈtuːfəʊld/",
+      "phoneticHintAz": "«TU-fould» — dəyərin tam iki dəfə artmasını bildirən C1 sözü",
+      "partOfSpeech": "adjective",
+      "icon": "maximize",
+      "collocationEn": "a twofold increase",
+      "collocationAz": "iki dəfə artım",
+      "exampleEn": "Solar capacity experienced a twofold expansion within five years.",
+      "exampleAz": "Günəş enerjisi gücü beş il ərzində ikiqat genişlənmə yaşadı.",
+      "clozeBlankEn": "twofold",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_threefold",
+      "en": "threefold",
+      "az": "üçqat",
+      "ipa": "/ˈθriːfəʊld/",
+      "phoneticHintAz": "«SRİ-fould» — rəqəmin üç dəfə böyüməsini göstərən akademik zərf/sifət",
+      "partOfSpeech": "adjective",
+      "icon": "maximize",
+      "collocationEn": "grow threefold",
+      "collocationAz": "üç dəfə böyümək",
+      "exampleEn": "Parcel deliveries increased threefold after contactless lockers appeared.",
+      "exampleAz": "Təmassız poçt qutuları yarandıqdan sonra bağlama çatdırılması üçqat artdı.",
+      "clozeBlankEn": "threefold",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_dramatically",
+      "en": "dramatically",
+      "az": "kəskin şəkildə (kökündən)",
+      "ipa": "/drəˈmætɪkli/",
+      "phoneticHintAz": "«drı-MƏT-ik-li» — çox sürətli və böyük dəyişikliyi vurğulayan zərf",
+      "partOfSpeech": "adverb",
+      "icon": "zap",
+      "collocationEn": "drop dramatically",
+      "collocationAz": "sürətlə aşağı düşmək",
+      "exampleEn": "Landline subscriptions fell dramatically once smartphones became affordable.",
+      "exampleAz": "Smartfonlar əlçatan olduqdan sonra stasionar telefon abunəliyi kəskin şəkildə azaldı.",
+      "clozeBlankEn": "dramatically",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_markedly",
+      "en": "markedly",
+      "az": "nəzərəçarpacaq dərəcədə",
+      "ipa": "/ˈmɑːkɪdli/",
+      "phoneticHintAz": "«MA-kid-li» — açıq-aydın seçilən fərqi bildirən Band 8 zərfi",
+      "partOfSpeech": "adverb",
+      "icon": "target",
+      "collocationEn": "differ markedly",
+      "collocationAz": "açıq şəkildə fərqlənmək",
+      "exampleEn": "Energy use varied markedly across winter and summer quarters.",
+      "exampleAz": "Enerji istehlakı qış və yay rübləri arasında nəzərəçarpacaq dərəcədə dəyişdi.",
+      "clozeBlankEn": "markedly",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_steadily",
+      "en": "steadily",
+      "az": "sabit şəkildə (müntəzəm)",
+      "ipa": "/ˈstedɪli/",
+      "phoneticHintAz": "«STED-i-li» — qəfil sıçrayış olmadan davamlı artım və ya azalma",
+      "partOfSpeech": "adverb",
+      "icon": "arrow",
+      "collocationEn": "climb steadily",
+      "collocationAz": "davamlı qalxmaq",
+      "exampleEn": "Recycling rates rose steadily from twelve percent to nearly half.",
+      "exampleAz": "Təkrar emal göstəriciləri on iki faizdən təxminən yarıya qədər sabit şəkildə artdı.",
+      "clozeBlankEn": "steadily",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_abruptly",
+      "en": "abruptly",
+      "az": "qəfildən (kəskin dönüşlə)",
+      "ipa": "/əˈbrʌptli/",
+      "phoneticHintAz": "«ı-BRAPT-li» — xəbərdarlıqsız, bir anda baş verən dəyişiklik",
+      "partOfSpeech": "adverb",
+      "icon": "alert",
+      "collocationEn": "end abruptly",
+      "collocationAz": "birdən kəsilmək",
+      "exampleEn": "Passenger numbers dropped abruptly when the bridge closed for repairs.",
+      "exampleAz": "Körpü təmirə bağlandıqda sərnişin sayı qəfildən azaldı.",
+      "clozeBlankEn": "abruptly",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_erratically",
+      "en": "erratically",
+      "az": "qeyri-sabit şəkildə (nizamsız)",
+      "ipa": "/ɪˈrætɪkli/",
+      "phoneticHintAz": "«i-RƏT-ik-li» — proqnozlaşdırılmayan şəkildə tez-tez qalxıb-enmə",
+      "partOfSpeech": "adverb",
+      "icon": "waves",
+      "collocationEn": "fluctuate erratically",
+      "collocationAz": "nizamsız dalğalanmaq",
+      "exampleEn": "Raw coffee prices moved erratically throughout the drought season.",
+      "exampleAz": "Quraqlıq mövsümündə xam qəhvə qiymətləri qeyri-sabit şəkildə dəyişdi.",
+      "clozeBlankEn": "erratically",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_negligible",
+      "en": "negligible",
+      "az": "cüzi (nəzərə alınmayacaq qədər kiçik)",
+      "ipa": "/ˈneɡlɪdʒəbəl/",
+      "phoneticHintAz": "«NEQ-li-cı-bıl» — ümumi nəticəyə təsirsiz dərəcədə az miqdar",
+      "partOfSpeech": "adjective",
+      "icon": "minimize",
+      "collocationEn": "a negligible share",
+      "collocationAz": "çox kiçik hissə",
+      "exampleEn": "Only a negligible fraction of respondents still mailed paper checks.",
+      "exampleAz": "Respondentlərin yalnız cüzi hissəsi hələ də kağız çek göndərirdi.",
+      "clozeBlankEn": "negligible",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_substantial",
+      "en": "substantial",
+      "az": "əhəmiyyətli (xeyli böyük)",
+      "ipa": "/səbˈstænʃəl/",
+      "phoneticHintAz": "«sıb-STƏN-şıl» — ciddi ölçüdə və diqqətəlayiq miqdarı bildirir",
+      "partOfSpeech": "adjective",
+      "icon": "maximize",
+      "collocationEn": "a substantial rise",
+      "collocationAz": "böyük artım",
+      "exampleEn": "The northern region recorded a substantial gain in wind output.",
+      "exampleAz": "Şimal bölgəsi külək enerjisi hasilatında əhəmiyyətli artım qeydə aldı.",
+      "clozeBlankEn": "substantial",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_pronounced",
+      "en": "pronounced",
+      "az": "qabarıq (aydın seçilən)",
+      "ipa": "/prəˈnaʊnst/",
+      "phoneticHintAz": "«prı-NAUNST» — müqayisədə çox kəskin görünən fərq və ya əyilmə",
+      "partOfSpeech": "adjective",
+      "icon": "target",
+      "collocationEn": "a pronounced gap",
+      "collocationAz": "aydın görünən boşluq",
+      "exampleEn": "The gender gap was most pronounced in mechanical engineering cohorts.",
+      "exampleAz": "Gender fərqi ən qabarıq şəkildə mexanika mühəndisliyi qruplarında özünü göstərdi.",
+      "clozeBlankEn": "pronounced",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_steep",
+      "en": "steep",
+      "az": "dik (sürətli qalxış/eniş)",
+      "ipa": "/stiːp/",
+      "phoneticHintAz": "«stip» — qrafik xəttinin kəskin bucaqla yüksəlməsi və ya enməsi",
+      "partOfSpeech": "adjective",
+      "icon": "arrow",
+      "collocationEn": "a steep decline",
+      "collocationAz": "sürətli enmə",
+      "exampleEn": "Newspapers suffered a steep drop in print circulation after 2008.",
+      "exampleAz": "Qəzetlər 2008-ci ildən sonra çap tirajında dik eniş yaşadılar.",
+      "clozeBlankEn": "steep",
+      "register": "neutral",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_gradual",
+      "en": "gradual",
+      "az": "tədrici (yavaş-yavaş)",
+      "ipa": "/ˈɡrædʒuəl/",
+      "phoneticHintAz": "«QRƏC-u-ıl» — uzun zaman ərzində sakit ritmlə baş verən dəyişiklik",
+      "partOfSpeech": "adjective",
+      "icon": "clock",
+      "collocationEn": "a gradual shift",
+      "collocationAz": "mərhələli keçid",
+      "exampleEn": "The pie charts illustrate a gradual transition toward public transport.",
+      "exampleAz": "Dairəvi diaqramlar ictimai nəqliyyata doğru tədrici keçidi göstərir.",
+      "clozeBlankEn": "gradual",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_upward_trend",
+      "en": "upward trend",
+      "az": "yüksələn meyil",
+      "ipa": "/ˈʌpwəd trend/",
+      "phoneticHintAz": "«AP-wıd trend» — rəqəmlərin ümumilikdə artıma doğru yönəlməsi",
+      "partOfSpeech": "phrase",
+      "icon": "arrow",
+      "collocationEn": "maintain an upward trend",
+      "collocationAz": "artım xəttini qorumaq",
+      "exampleEn": "Despite minor dips, bicycle commuting maintained a clear upward trend.",
+      "exampleAz": "Kiçik enişlərə baxmayaraq, velosipedlə gediş-gəliş aydın yüksələn meyilini qorudu.",
+      "clozeBlankEn": "upward trend",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_downward_trend",
+      "en": "downward trend",
+      "az": "azalan meyil",
+      "ipa": "/ˈdaʊnwəd trend/",
+      "phoneticHintAz": "«DAUN-wıd trend» — göstəricinin illər boyu geriləmə istiqaməti",
+      "partOfSpeech": "phrase",
+      "icon": "arrow_left",
+      "collocationEn": "reverse a downward trend",
+      "collocationAz": "geriləməni dayandırmaq",
+      "exampleEn": "Smoking rates among teenagers followed a consistent downward trend.",
+      "exampleAz": "Yeniyetmələr arasında siqaret çəkmə göstəriciləri davamlı azalan meyil izlədi.",
+      "clozeBlankEn": "downward trend",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_sharp_contrast",
+      "en": "sharp contrast",
+      "az": "kəskin təzad",
+      "ipa": "/ʃɑːp ˈkɒntrɑːst/",
+      "phoneticHintAz": "«şap KON-trast» — iki kateqoriyanın tam əks mənzərə yaratması",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "in sharp contrast to",
+      "collocationAz": "tam əksinə olaraq",
+      "exampleEn": "In sharp contrast to rail travel, domestic air traffic doubled.",
+      "exampleAz": "Dəmir yolu səfərləri ilə kəskin təzad təşkil edərək daxili hava nəqliyyatı ikiqat artdı.",
+      "clozeBlankEn": "sharp contrast",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_surpass",
+      "en": "surpass",
+      "az": "ötüb keçmək (üstələmək)",
+      "ipa": "/səˈpɑːs/",
+      "phoneticHintAz": "«sı-PAS» — bir göstəricinin digərini rəsmi olaraq geridə qoyması",
+      "partOfSpeech": "verb",
+      "icon": "trophy",
+      "collocationEn": "surpass the previous record",
+      "collocationAz": "əvvəlki rekordu qırmaq",
+      "exampleEn": "Mobile web traffic managed to surpass desktop traffic in 2016.",
+      "exampleAz": "Mobil internet trafiki 2016-cı ildə masaüstü trafiki ötüb keçməyi bacardı.",
+      "clozeBlankEn": "surpass",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_outpace",
+      "en": "outpace",
+      "az": "sürətcə qabaqlamaq",
+      "ipa": "/aʊtˈpeɪs/",
+      "phoneticHintAz": "«aut-PEYS» — bir göstəricinin o birindən daha tez böyüməsi",
+      "partOfSpeech": "verb",
+      "icon": "zap",
+      "collocationEn": "outpace inflation",
+      "collocationAz": "inflyasiyanı üstələmək",
+      "exampleEn": "Housing prices continued to outpace wage growth in coastal cities.",
+      "exampleAz": "Sahil şəhərlərində mənzil qiymətləri əməkhaqqı artımını sürətcə qabaqlamağa davam etdi.",
+      "clozeBlankEn": "outpace",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_lag_behind",
+      "en": "lag behind",
+      "az": "geridə qalmaq",
+      "ipa": "/læɡ bɪˈhaɪnd/",
+      "phoneticHintAz": "«ləq bi-HAYND» — müqayisədə daha zəif templə irəliləmək",
+      "partOfSpeech": "phrase",
+      "icon": "clock",
+      "collocationEn": "lag behind peers",
+      "collocationAz": "həmyaşıdlardan geri qalmaq",
+      "exampleEn": "Rural charging stations still lag behind urban hubs in installation speed.",
+      "exampleAz": "Kənd enerji doldurma məntəqələri quraşdırma sürətində şəhər mərkəzlərindən hələ də geridə qalır.",
+      "clozeBlankEn": "lag behind",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_exceed",
+      "en": "exceed",
+      "az": "həddi aşmaq (çox olmaq)",
+      "ipa": "/ɪkˈsiːd/",
+      "phoneticHintAz": "«ik-SİD» — müəyyən rəqəmdən və ya normadan yuxarı çıxmaq",
+      "partOfSpeech": "verb",
+      "icon": "maximize",
+      "collocationEn": "exceed expectations",
+      "collocationAz": "gözləntiləri aşmaq",
+      "exampleEn": "Annual renewable output is projected to exceed forty terawatt-hours.",
+      "exampleAz": "İllik bərpaolunan enerji istehsalının qırx teravat-saatı aşacağı proqnozlaşdırılır.",
+      "clozeBlankEn": "exceed",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_converge",
+      "en": "converge",
+      "az": "yaxınlaşmaq (bir nöqtədə birləşmək)",
+      "ipa": "/kənˈvɜːdʒ/",
+      "phoneticHintAz": "«kın-VÖC» — iki ayrı qrafik xəttinin tədricən eyni səviyyəyə gəlməsi",
+      "partOfSpeech": "verb",
+      "icon": "link",
+      "collocationEn": "rates converge",
+      "collocationAz": "göstəricilər bərabərləşir",
+      "exampleEn": "Male and female graduation rates began to converge after 2005.",
+      "exampleAz": "Kişi və qadın məzuniyyət faizləri 2005-ci ildən sonra yaxınlaşmağa başladı.",
+      "clozeBlankEn": "converge",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_diverge",
+      "en": "diverge",
+      "az": "ayrılmaq (fərqli istiqamətə getmək)",
+      "ipa": "/daɪˈvɜːdʒ/",
+      "phoneticHintAz": "«day-VÖC» — əvvəl oxşar olan iki xəttin bir-birindən uzaqlaşması",
+      "partOfSpeech": "verb",
+      "icon": "arrow",
+      "collocationEn": "trends diverge sharply",
+      "collocationAz": "meyllər kəskin şəkildə fərqlənir",
+      "exampleEn": "Productivity and real wages started to diverge during the late 1990s.",
+      "exampleAz": "Məhsuldarlıq və real əməkhaqları 1990-cı illərin sonunda fərqli istiqamətlərə ayrılmağa başladı.",
+      "clozeBlankEn": "diverge",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_cluster",
+      "en": "cluster",
+      "az": "toplaşmaq (sıx qrup yaratmaq)",
+      "ipa": "/ˈklʌstə/",
+      "phoneticHintAz": "«KLAS-tı» — məlumat nöqtələrinin müəyyən aralıqda cəmləşməsi",
+      "partOfSpeech": "verb",
+      "icon": "layers",
+      "collocationEn": "cluster around the mean",
+      "collocationAz": "orta dəyər ətrafında cəmləşmək",
+      "exampleEn": "Most exam scores tend to cluster between Band 6.0 and Band 7.0.",
+      "exampleAz": "İmtahan ballarının əksəriyyəti Band 6.0 ilə 7.0 arasında toplaşmağa meyllidir.",
+      "clozeBlankEn": "cluster",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_dat_increment",
+      "en": "increment",
+      "az": "addım-addım artım vahidi",
+      "ipa": "/ˈɪŋkrəmənt/",
+      "phoneticHintAz": "«İN-krı-mınt» — müntəzəm bərabər ölçülü əlavə",
+      "partOfSpeech": "noun",
+      "icon": "hash",
+      "collocationEn": "small increments",
+      "collocationAz": "kiçik bərabər paylar",
+      "exampleEn": "The vertical axis marks population in increments of five million.",
+      "exampleAz": "Şaquli ox əhalini beş milyonluq artım addımları ilə göstərir.",
+      "clozeBlankEn": "increments",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_dat_baseline",
+      "en": "baseline",
+      "az": "başlanğıc səviyyəsi (istinad nöqtəsi)",
+      "ipa": "/ˈbeɪslaɪn/",
+      "phoneticHintAz": "«BEYS-layn» — sonrakı dəyişikliklərin müqayisə olunduğu ilk göstərici",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "above baseline",
+      "collocationAz": "ilkin həddən yuxarı",
+      "exampleEn": "Researchers used 2010 emissions as the baseline for all climate targets.",
+      "exampleAz": "Tədqiqatçılar bütün iqlim hədəfləri üçün 2010-cu il emissiyalarını başlanğıc səviyyəsi kimi götürdülər.",
+      "clozeBlankEn": "baseline",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_dat_aggregate",
+      "en": "aggregate",
+      "az": "ümumi cəm (toplanmış)",
+      "ipa": "/ˈæɡrɪɡət/",
+      "phoneticHintAz": "«ƏQ-ri-qıt» — bütün alt kateqoriyaların birləşdirilmiş göstəricisi",
+      "partOfSpeech": "adjective",
+      "icon": "layers",
+      "collocationEn": "aggregate demand",
+      "collocationAz": "ümumi tələb",
+      "exampleEn": "Total aggregate household spending remained steady even as air travel dipped.",
+      "exampleAz": "Hava səfərləri azalsa da, ümumi yekun ailə xərcləri sabit qaldı.",
+      "clozeBlankEn": "aggregate",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_per_capita",
+      "en": "per capita",
+      "az": "adambaşına",
+      "ipa": "/pɜː ˈkæpɪtə/",
+      "phoneticHintAz": "«pö KƏP-i-tı» — göstəricinin ölkə əhalisinin sayına bölünmüş forması",
+      "partOfSpeech": "phrase",
+      "icon": "user",
+      "collocationEn": "per capita consumption",
+      "collocationAz": "adambaşına istehlak",
+      "exampleEn": "Water use per capita fell by fifteen percent after smart meters rolled out.",
+      "exampleAz": "Ağıllı sayğaclar quraşdırıldıqdan sonra adambaşına su istifadəsi on beş faiz azaldı.",
+      "clozeBlankEn": "per capita",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_cumulative",
+      "en": "cumulative",
+      "az": "kumulyativ (yığılan cəm)",
+      "ipa": "/ˈkjuːmjʊlətɪv/",
+      "phoneticHintAz": "«KYU-myu-lı-tiv» — ardıcıl dövrlərin üst-üstə toplanan ümumi nəticəsi",
+      "partOfSpeech": "adjective",
+      "icon": "layers",
+      "collocationEn": "cumulative impact",
+      "collocationAz": "toplanan təsir",
+      "exampleEn": "The cumulative savings from roof insulation exceeded ten thousand dollars.",
+      "exampleAz": "Dam izolyasiyasından yığılan kumulyativ qənaət on min dolları ötdü.",
+      "clozeBlankEn": "cumulative",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_dat_exponential",
+      "en": "exponential",
+      "az": "eksponensial (sürətlə qatlanan)",
+      "ipa": "/ˌekspəˈnenʃəl/",
+      "phoneticHintAz": "«ek-spı-NEN-şıl» — hər mərhələdə getdikcə daha sürətli böyüyən artım",
+      "partOfSpeech": "adjective",
+      "icon": "zap",
+      "collocationEn": "exponential growth",
+      "collocationAz": "qatlanan artım",
+      "exampleEn": "Cloud data storage saw exponential growth across the last decade.",
+      "exampleAz": "Bulud məlumat saxlaması son onillikdə eksponensial artım gördü.",
+      "clozeBlankEn": "exponential",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_dat_linear",
+      "en": "linear",
+      "az": "xətti (bərabər sürətli)",
+      "ipa": "/ˈlɪniə/",
+      "phoneticHintAz": "«LİN-i-ı» — düz xətt üzrə dəyişməz nisbətdə davam edən",
+      "partOfSpeech": "adjective",
+      "icon": "arrow",
+      "collocationEn": "linear progression",
+      "collocationAz": "düzxətli irəliləyiş",
+      "exampleEn": "Learning a language rarely follows a neat linear path.",
+      "exampleAz": "Dil öyrənmək nadir hallarda səliqəli xətti yol izləyir.",
+      "clozeBlankEn": "linear",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_dat_correlate",
+      "en": "correlate",
+      "az": "əlaqəli olmaq (korrelyasiya göstərmək)",
+      "ipa": "/ˈkɒrəleɪt/",
+      "phoneticHintAz": "«KO-rı-leyt» — iki dəyişənin birlikdə artıb-azalması",
+      "partOfSpeech": "verb",
+      "icon": "link",
+      "collocationEn": "correlate closely with",
+      "collocationAz": "sıx əlaqə göstərmək",
+      "exampleEn": "Higher greenery density appears to correlate with cooler summer street temperatures.",
+      "exampleAz": "Daha sıx yaşıllıq yay küçə temperaturunun sərin olması ilə əlaqəli görünür.",
+      "clozeBlankEn": "correlate",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_dat_skewed",
+      "en": "skewed",
+      "az": "tərəfli əyilmiş (asimmetrik)",
+      "ipa": "/skjuːd/",
+      "phoneticHintAz": "«skyud» — məlumatların bir uca doğru qeyri-bərabər yığılması",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "skewed distribution",
+      "collocationAz": "asimmetrik paylanma",
+      "exampleEn": "Average salaries looked inflated because the dataset was skewed by executives.",
+      "exampleAz": "Məlumat bazası rəhbərlər tərəfindən asimmetrik əyildiyi üçün orta maaşlar şişirdilmiş göründü.",
+      "clozeBlankEn": "skewed",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_dat_quartile",
+      "en": "quartile",
+      "az": "kvartil (dörddəbir hissə)",
+      "ipa": "/ˈkwɔːtaɪl/",
+      "phoneticHintAz": "«KWO-tayl» — sıralanmış göstəriciləri dörd bərabər qrupa bölən kəsik",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "top quartile",
+      "collocationAz": "yuxarı dörddəbir qrup",
+      "exampleEn": "Students in the top quartile read twice as many nonfiction books.",
+      "exampleAz": "Yuxarı kvartildə olan şagirdlər iki dəfə çox qeyri-bədii kitab oxuyurdular.",
+      "clozeBlankEn": "quartile",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_dat_percentile",
+      "en": "percentile",
+      "az": "persentil (yüzdəlik mövqe)",
+      "ipa": "/pəˈsentaɪl/",
+      "phoneticHintAz": "«pı-SEN-tayl» — bir nəticənin bütün iştirakçıların neçə faizini qabaqladığını göstərir",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "ninetieth percentile",
+      "collocationAz": "doxsanıncı mövqe",
+      "exampleEn": "Her reading score placed her in the ninety-fifth percentile nationwide.",
+      "exampleAz": "Onun oxu balı onu ölkə üzrə doxsan beşinci persentilə yüksəltdi.",
+      "clozeBlankEn": "percentile",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_dat_margin_of_error",
+      "en": "margin of error",
+      "az": "xəta payı",
+      "ipa": "/ˈmɑːdʒɪn əv ˈerə/",
+      "phoneticHintAz": "«MA-cin ıv E-rı» — sorğu nəticəsində ehtimal edilən plus-minus sapma həddi",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "within the margin of error",
+      "collocationAz": "icazəli sapma daxilində",
+      "exampleEn": "A two-point poll lead falls well within the survey's margin of error.",
+      "exampleAz": "Sorğuda iki ballıq üstünlük ölçmənin xəta payı daxilində qalır.",
+      "clozeBlankEn": "margin of error",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_dat_inflection_point",
+      "en": "inflection point",
+      "az": "dönüş nöqtəsi",
+      "ipa": "/ɪnˈflekʃən pɔɪnt/",
+      "phoneticHintAz": "«in-FLEK-şın poynt» — uzunmüddətli trendin istiqamət dəyişdiyi kritik an",
+      "partOfSpeech": "phrase",
+      "icon": "compass",
+      "collocationEn": "reach an inflection point",
+      "collocationAz": "kritik mərhələyə çatmaq",
+      "exampleEn": "Falling battery costs marked an inflection point for electric buses.",
+      "exampleAz": "Batareya qiymətlərinin düşməsi elektrik avtobusları üçün dönüş nöqtəsi oldu.",
+      "clozeBlankEn": "inflection point",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dat_upswing",
+      "en": "upswing",
+      "az": "yüksəliş dalğası",
+      "ipa": "/ˈʌpswɪŋ/",
+      "phoneticHintAz": "«AP-swin» — durğunluqdan sonra başlayan aydın canlanma dövrü",
+      "partOfSpeech": "noun",
+      "icon": "arrow",
+      "collocationEn": "economic upswing",
+      "collocationAz": "iqtisadi canlanma",
+      "exampleEn": "Manufacturing orders entered a steady upswing after export tariffs eased.",
+      "exampleAz": "İxrac rüsumları yumşaldıqdan sonra istehsal sifarişləri sabit yüksəliş dalğasına daxil oldu.",
+      "clozeBlankEn": "upswing",
+      "register": "academic",
+      "ieltsTopics": [
+        "data",
+        "economy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,971 @@
+{
+  "id": "c1-finance-markets",
+  "cefrLevel": "C1",
+  "titleAz": "Maliyyə, İnvestisiya və Qlobal Bazarlar",
+  "titleEn": "Finance, Investing & Global Markets",
+  "descriptionAz": "Mərkəzi bank siyasəti, sərmayə alətləri, borc böhranları və korporativ maliyyə üçün 50 C1 sözü.",
+  "theme": "saffron",
+  "icon": "coin",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Finance",
+  "words": [
+    {
+      "id": "vlex_fin_insolvency",
+      "en": "insolvency",
+      "az": "ödəmə qabiliyyətinin itirilməsi",
+      "ipa": "/ɪnˈsɒlvənsi/",
+      "phoneticHintAz": "«in-SOL-vın-si» — şirkətin vaxtı çatmış borclarını qaytara bilməməsi halı",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "face insolvency",
+      "collocationAz": "borcları ödəyə bilməmək",
+      "exampleEn": "Rising interest charges pushed several over-borrowed retailers toward insolvency.",
+      "exampleAz": "Artan faiz xərcləri həddən artıq borclanmış bir neçə pərakəndəçini ödəmə qabiliyyətinin itirilməsinə yaxınlaşdırdı.",
+      "clozeBlankEn": "insolvency",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_bailout",
+      "en": "bailout",
+      "az": "maliyyə xilasetmə paketi",
+      "ipa": "/ˈbeɪlaʊt/",
+      "phoneticHintAz": "«BEYL-aut» — böhrandakı bankı və ya sahəni xilas etmək üçün dövlət dəstəyi",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "public bailout",
+      "collocationAz": "dövlət xilasetmə yardımı",
+      "exampleEn": "Taxpayers often resent a bank bailout if executives keep large bonuses.",
+      "exampleAz": "Rəhbərlər böyük bonusları saxladıqda vergiödəyiciləri tez-tez bank xilasetmə paketinə etiraz edirlər.",
+      "clozeBlankEn": "bailout",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_fin_derivative",
+      "en": "derivative",
+      "az": "törəmə maliyyə aləti",
+      "ipa": "/dɪˈrɪvətɪv/",
+      "phoneticHintAz": "«di-RİV-ı-tiv» — dəyəri səhm, valyuta və ya neft qiymətindən asılı müqavilə",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "complex derivative",
+      "collocationAz": "mürəkkəb bazar müqaviləsi",
+      "exampleEn": "Airlines use fuel derivative contracts to shield budgets from oil spikes.",
+      "exampleAz": "Aviaşirkətlər büdcələri neft sıçrayışlarından qorumaq üçün yanacaq törəmə müqavilələrindən istifadə edirlər.",
+      "clozeBlankEn": "derivative",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_capitalization",
+      "en": "capitalization",
+      "az": "bazar kapitallaşması",
+      "ipa": "/ˌkæpɪtəlaɪˈzeɪʃən/",
+      "phoneticHintAz": "«kə-pi-tı-lay-ZEY-şın» — şirkətin bütün səhmlərinin ümumi bazar dəyəri",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "market capitalization",
+      "collocationAz": "ümumi səhm dəyəri",
+      "exampleEn": "Clean energy firms doubled their combined market capitalization within five years.",
+      "exampleAz": "Təmiz enerji şirkətləri beş il ərzində ümumi bazar kapitallaşmasını ikiqat artırdı.",
+      "clozeBlankEn": "capitalization",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ],
+      "acceptedEn": [
+        "capitalisation"
+      ]
+    },
+    {
+      "id": "vlex_fin_collateral",
+      "en": "collateral",
+      "az": "girov (təminat əmlakı)",
+      "ipa": "/kəˈlætərəl/",
+      "phoneticHintAz": "«kı-LƏT-ı-rıl» — kreditin qaytarılmasına zəmanət kimi qoyulan daşınmaz və ya digər əmlak",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "pledge collateral",
+      "collocationAz": "zəmanət əmlakı qoymaq",
+      "exampleEn": "First-time entrepreneurs often lack property collateral needed for bank loans.",
+      "exampleAz": "İlk dəfə biznes quranlar tez-tez bank kreditləri üçün tələb olunan girovdan məhrum olurlar.",
+      "clozeBlankEn": "collateral",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fin_default",
+      "en": "default",
+      "az": "defolt (borc öhdəliyini pozma)",
+      "ipa": "/dɪˈfɔːlt/",
+      "phoneticHintAz": "«di-FOLT» — kredit və ya istiqraz üzrə vaxtında ödəniş edə bilməmə",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "sovereign default",
+      "collocationAz": "dövlət borcunun ödənməməsi",
+      "exampleEn": "Early debt restructuring helped the municipality avoid a costly default.",
+      "exampleAz": "Erkən borc yenidənqurması bələdiyyəyə baha başa gələn defoltdan yayınmağa kömək etdi.",
+      "clozeBlankEn": "default",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_arrears",
+      "en": "arrears",
+      "az": "gecikmiş borc qalığı",
+      "ipa": "/əˈrɪəz/",
+      "phoneticHintAz": "«ı-Rİ-ız» — ödəmə müddəti ötmüş kirayə, kommunal və ya kredit məbləği",
+      "partOfSpeech": "noun",
+      "icon": "clock",
+      "collocationEn": "fall into arrears",
+      "collocationAz": "ödənişləri gecikdirmək",
+      "exampleEn": "Utility payment plans help low-income households clear winter heating arrears.",
+      "exampleAz": "Kommunal ödəniş planları aztəminatlı ailələrə qış istilik gecikmiş borc qalığını bağlamağa kömək edir.",
+      "clozeBlankEn": "arrears",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_amortization",
+      "en": "amortization",
+      "az": "borcun hissə-hissə silinməsi (amortizasiya)",
+      "ipa": "/ˌæmətaɪˈzeɪʃən/",
+      "phoneticHintAz": "«ə-mı-tay-ZEY-şın» — kreditin və ya aktiv dəyərinin illər üzrə bərabər ödənilməsi",
+      "partOfSpeech": "noun",
+      "icon": "calendar",
+      "collocationEn": "amortization schedule",
+      "collocationAz": "ödəmə cədvəli",
+      "exampleEn": "A clear amortization table shows how much monthly payment reduces principal.",
+      "exampleAz": "Aydın amortizasiya cədvəli aylıq ödənişin əsas məbləği nə qədər azaltdığını göstərir.",
+      "clozeBlankEn": "amortization",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ],
+      "acceptedEn": [
+        "amortisation"
+      ]
+    },
+    {
+      "id": "vlex_fin_depreciation",
+      "en": "depreciation",
+      "az": "dəyərdən düşmə (ucuzlaşma)",
+      "ipa": "/dɪˌpriːʃiˈeɪʃən/",
+      "phoneticHintAz": "«di-pri-şi-EY-şın» — valyutanın və ya avadanlığın zamanla qiymət itirməsi",
+      "partOfSpeech": "noun",
+      "icon": "arrow_left",
+      "collocationEn": "currency depreciation",
+      "collocationAz": "valyutanın ucuzlaşması",
+      "exampleEn": "Rapid currency depreciation raises the domestic cost of imported medicines.",
+      "exampleAz": "Valyutanın sürətli dəyərdən düşməsi idxal olunan dərmanların daxili qiymətini artırır.",
+      "clozeBlankEn": "depreciation",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_appreciation",
+      "en": "appreciation",
+      "az": "dəyər artımı (bahalaşma)",
+      "ipa": "/əˌpriːʃiˈeɪʃən/",
+      "phoneticHintAz": "«ı-pri-şi-EY-şın» — əmlakın və ya valyutanın bazar qiymətinin yüksəlməsi",
+      "partOfSpeech": "noun",
+      "icon": "arrow",
+      "collocationEn": "capital appreciation",
+      "collocationAz": "sərmayə dəyərinin artması",
+      "exampleEn": "Long-term investors seek steady capital appreciation rather than overnight speculation.",
+      "exampleAz": "Uzunmüddətli investorlar ani spekulyasiyadan çox sabit dəyər artımı axtarırlar.",
+      "clozeBlankEn": "appreciation",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_arbitrage",
+      "en": "arbitrage",
+      "az": "arbitraj (qiymət fərqindən qazanc)",
+      "ipa": "/ˈɑːbɪtrɑːʒ/",
+      "phoneticHintAz": "«A-bi-traj» — iki bazardakı ani qiymət fərqindən eyni vaxtda mənfəət götürmə",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "price arbitrage",
+      "collocationAz": "bazarlararası fərq əməliyyatı",
+      "exampleEn": "Automated trading software closes small arbitrage gaps within milliseconds.",
+      "exampleAz": "Avtomatlaşdırılmış ticarət proqramları kiçik arbitraj fərqlərini millisaniyələr içində bağlayır.",
+      "clozeBlankEn": "arbitrage",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_hedging",
+      "en": "hedging",
+      "az": "riskdən sığortalanma (hecləmə)",
+      "ipa": "/ˈhedʒɪŋ/",
+      "phoneticHintAz": "«HEC-in» — valyuta və ya qiymət itkilərini məhdudlaşdırmaq üçün qoruyucu mövqe tutma",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "currency hedging",
+      "collocationAz": "valyuta riskinin sığortalanması",
+      "exampleEn": "Agricultural exporters rely on currency hedging to stabilize annual revenue.",
+      "exampleAz": "Aqrar ixracatçılar illik gəliri sabitləşdirmək üçün valyuta hecləməsinə güvənirlər.",
+      "clozeBlankEn": "hedging",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fin_diversification",
+      "en": "diversification",
+      "az": "şaxələndirmə (diversifikasiya)",
+      "ipa": "/daɪˌvɜːsɪfɪˈkeɪʃən/",
+      "phoneticHintAz": "«day-vö-si-fi-KEY-şın» — riski azaltmaq üçün sərmayəni müxtəlif sahələrə bölmə",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "economic diversification",
+      "collocationAz": "iqtisadiyyatın şaxələndirilməsi",
+      "exampleEn": "Economic diversification shields energy-exporting nations from sudden oil swings.",
+      "exampleAz": "İqtisadi şaxələndirmə enerji ixrac edən ölkələri qəfil neft dalğalanmalarından qoruyur.",
+      "clozeBlankEn": "diversification",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_benchmark_rate",
+      "en": "benchmark rate",
+      "az": "uçot dərəcəsi (əsas faiz)",
+      "ipa": "/ˈbentʃmɑːk reɪt/",
+      "phoneticHintAz": "«BENÇ-mak reyt» — mərkəzi bankın bütün kredit bazarına yön verən baza faizi",
+      "partOfSpeech": "phrase",
+      "icon": "hash",
+      "collocationEn": "raise the benchmark rate",
+      "collocationAz": "əsas faiz dərəcəsini qaldırmaq",
+      "exampleEn": "Raising the benchmark rate cools inflation but increases mortgage repayments.",
+      "exampleAz": "Uçot dərəcəsini qaldırmaq inflyasiyanı soyudur, amma ipoteka ödənişlərini artırır.",
+      "clozeBlankEn": "benchmark rate",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_central_bank",
+      "en": "central bank",
+      "az": "mərkəzi bank",
+      "ipa": "/ˈsentrəl bæŋk/",
+      "phoneticHintAz": "«SEN-trıl bənk» — pul siyasətinə və milli valyuta sabitliyinə cavabdeh ali qurum",
+      "partOfSpeech": "phrase",
+      "icon": "landmark",
+      "collocationEn": "independent central bank",
+      "collocationAz": "müstəqil ali bank qurumu",
+      "exampleEn": "The central bank lowered reserve requirements to ease credit for farmers.",
+      "exampleAz": "Mərkəzi bank fermerlər üçün krediti yüngülləşdirmək məqsədilə ehtiyat tələblərini azaltdı.",
+      "clozeBlankEn": "central bank",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_fin_deflation",
+      "en": "deflation",
+      "az": "deflyasiya (ümumi qiymət enişi)",
+      "ipa": "/dɪˈfleɪʃən/",
+      "phoneticHintAz": "«di-FLEY-şın» — qiymətlərin davamlı düşərək istehlakı və istehsalı ləngitməsi",
+      "partOfSpeech": "noun",
+      "icon": "arrow_left",
+      "collocationEn": "prolonged deflation",
+      "collocationAz": "uzunmüddətli qiymət düşməsi",
+      "exampleEn": "Prolonged deflation can stall growth as shoppers postpone big purchases.",
+      "exampleAz": "Uzunmüddətli deflyasiya alıcıların böyük alışları təxirə salması səbəbindən artımı dayandıra bilər.",
+      "clozeBlankEn": "deflation",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_stagflation",
+      "en": "stagflation",
+      "az": "staqflyasiya (durğunluq + inflyasiya)",
+      "ipa": "/stæɡˈfleɪʃən/",
+      "phoneticHintAz": "«stəq-FLEY-şın» — iqtisadi artımın dayanması ilə yüksək qiymət artımının üst-üstə düşməsi",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "risk of stagflation",
+      "collocationAz": "durğun bahalaşma təhlükəsi",
+      "exampleEn": "Policy makers dread stagflation because rate hikes risk deepening unemployment.",
+      "exampleAz": "Siyasətçilər staqflyasiyadan çəkinirlər, çünki faiz artımı işsizliyi dərinləşdirmək riski daşıyır.",
+      "clozeBlankEn": "stagflation",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_hyperinflation",
+      "en": "hyperinflation",
+      "az": "hiperinflyasiya (nəzarətsiz bahalaşma)",
+      "ipa": "/ˌhaɪpərɪnˈfleɪʃən/",
+      "phoneticHintAz": "«hay-pır-in-FLEY-şın» — pulun sürətlə dəyərini itirdiyi ekstremal iqtisadi böhran",
+      "partOfSpeech": "noun",
+      "icon": "flame",
+      "collocationEn": "trigger hyperinflation",
+      "collocationAz": "nəzarətsiz qiymət sıçrayışı yaratmaq",
+      "exampleEn": "Uncontrolled money printing historically triggered severe hyperinflation and wiped out savings.",
+      "exampleAz": "Nəzarətsiz pul çapı tarixən kəskin hiperinflyasiya doğurub və yığımları silib.",
+      "clozeBlankEn": "hyperinflation",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_bubble",
+      "en": "bubble",
+      "az": "maliyyə köpüyü (şişirdilmiş qiymət)",
+      "ipa": "/ˈbʌbəl/",
+      "phoneticHintAz": "«BAB-ıl» — aktiv qiymətlərinin real dəyərdən çox yuxarı qalxıb partlama riski yaratması",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "housing bubble",
+      "collocationAz": "mənzil bazarında şişkinlik",
+      "exampleEn": "Speculative buying fueled a real estate bubble that burst three years later.",
+      "exampleAz": "Spekulyativ alışlar üç il sonra partlayan daşınmaz əmlak köpüyünü qızışdırdı.",
+      "clozeBlankEn": "bubble",
+      "register": "neutral",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_creditworthy",
+      "en": "creditworthy",
+      "az": "kreditə etibarlı (ödəmə qabiliyyətli)",
+      "ipa": "/ˈkredɪtwɜːði/",
+      "phoneticHintAz": "«KRED-it-wö-zi» — borcu vaxtında qaytarma tarixçəsi güclü olan şəxs və ya şirkət",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "creditworthy borrower",
+      "collocationAz": "etibarlı borcalan",
+      "exampleEn": "Transparent bookkeeping helps small bakeries appear creditworthy to local lenders.",
+      "exampleAz": "Şəffaf mühasibatlıq kiçik çörəkxanaların yerli kreditorlar üçün etibarlı görünməsinə kömək edir.",
+      "clozeBlankEn": "creditworthy",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fin_underwrite",
+      "en": "underwrite",
+      "az": "maliyyə zəmanəti vermək (sığortalamaq)",
+      "ipa": "/ˌʌndəˈraɪt/",
+      "phoneticHintAz": "«an-dı-RAYT» — investisiya bankının və ya sığortaçının riski öz üzərinə götürməsi",
+      "partOfSpeech": "verb",
+      "icon": "shield",
+      "collocationEn": "underwrite green bonds",
+      "collocationAz": "yaşıl istiqrazlara zəmanət vermək",
+      "exampleEn": "Development banks stepped in to underwrite rural wind farm loans.",
+      "exampleAz": "İnkişaf bankları kənd külək stansiyası kreditlərinə maliyyə zəmanəti vermək üçün qoşuldular.",
+      "clozeBlankEn": "underwrite",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fin_disburse",
+      "en": "disburse",
+      "az": "vəsaiti ödəmək (paylamaq)",
+      "ipa": "/dɪsˈbɜːs/",
+      "phoneticHintAz": "«dis-BÖS» — təsdiqlənmiş fonddan qrant və ya kredit pullarını köçürmək",
+      "partOfSpeech": "verb",
+      "icon": "wallet",
+      "collocationEn": "disburse relief funds",
+      "collocationAz": "yardım vəsaitini köçürmək",
+      "exampleEn": "Digital accounts let agencies disburse flood relief within forty-eight hours.",
+      "exampleAz": "Rəqəmsal hesablar qurumlara daşqın yardımını qırx səkkiz saat ərzində ödəməyə imkan verir.",
+      "clozeBlankEn": "disburse",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_fin_fintech",
+      "en": "fintech",
+      "az": "fintex (maliyyə texnologiyası)",
+      "ipa": "/ˈfɪntek/",
+      "phoneticHintAz": "«FİN-tek» — mobil bankçılıq və rəqəmsal ödəniş həlləri yaradan sektor",
+      "partOfSpeech": "noun",
+      "icon": "phone",
+      "collocationEn": "fintech startup",
+      "collocationAz": "rəqəmsal maliyyə startapı",
+      "exampleEn": "Mobile fintech apps expanded banking access across remote mountain villages.",
+      "exampleAz": "Mobil fintex tətbiqləri ucqar dağ kəndlərində bank xidmətlərinə çıxışı genişləndirdi.",
+      "clozeBlankEn": "fintech",
+      "register": "neutral",
+      "ieltsTopics": [
+        "finance",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_fin_cryptocurrency",
+      "en": "cryptocurrency",
+      "az": "kriptovalyuta",
+      "ipa": "/ˌkrɪptəʊˈkʌrənsi/",
+      "phoneticHintAz": "«krip-tou-KA-rın-si» — mərkəzi banksız, şifrələnmiş rəqəmsal mübadilə vahidi",
+      "partOfSpeech": "noun",
+      "icon": "coin",
+      "collocationEn": "regulate cryptocurrency",
+      "collocationAz": "rəqəmsal valyutanı tənzimləmək",
+      "exampleEn": "Regulators debated consumer safeguards for retail cryptocurrency exchanges.",
+      "exampleAz": "Tənzimləyicilər pərakəndə kriptovalyuta birjaları üçün istehlakçı qoruma mexanizmlərini müzakirə etdilər.",
+      "clozeBlankEn": "cryptocurrency",
+      "register": "neutral",
+      "ieltsTopics": [
+        "finance",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_fin_blockchain",
+      "en": "blockchain",
+      "az": "blokçeyn (paylanmış reyestr)",
+      "ipa": "/ˈblɒktʃeɪn/",
+      "phoneticHintAz": "«BLOK-çeyn» — dəyişdirilməsi çətin olan zəncirvari rəqəmsal qeydiyyat bazası",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "blockchain ledger",
+      "collocationAz": "paylanmış məlumat bazası",
+      "exampleEn": "Shipping ports tested blockchain records to verify organic food origins.",
+      "exampleAz": "Limanlar orqanik qida mənşəyini təsdiqləmək üçün blokçeyn qeydlərini sınaqdan keçirdilər.",
+      "clozeBlankEn": "blockchain",
+      "register": "neutral",
+      "ieltsTopics": [
+        "finance",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_fin_ledger",
+      "en": "ledger",
+      "az": "mühasibat dəftəri (reyestr)",
+      "ipa": "/ˈledʒə/",
+      "phoneticHintAz": "«LEC-ı» — bütün gəlir və xərclərin ardıcıl yazıldığı rəsmi hesab kitabı",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "public ledger",
+      "collocationAz": "açıq hesab reyestri",
+      "exampleEn": "Every municipal contract is now logged in a searchable public ledger.",
+      "exampleAz": "Hər bələdiyyə müqaviləsi indi axtarış edilə bilən açıq reyestrdə qeydə alınır.",
+      "clozeBlankEn": "ledger",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fin_audit",
+      "en": "audit",
+      "az": "audit (müstəqil maliyyə yoxlaması)",
+      "ipa": "/ˈɔːdɪt/",
+      "phoneticHintAz": "«O-dit» — hesabların düzgünlüyünün kənar ekspertlərcə yoxlanılması",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "independent audit",
+      "collocationAz": "kənar yoxlama",
+      "exampleEn": "An annual independent audit reassures donors that charity funds reach schools.",
+      "exampleAz": "İllik müstəqil audit donorları xeyriyyə vəsaitlərinin məktəblərə çatdığına əmin edir.",
+      "clozeBlankEn": "audit",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fin_insider_trading",
+      "en": "insider trading",
+      "az": "insayder ticarəti (gizli məlumatla alqı-satqı)",
+      "ipa": "/ɪnˈsaɪdə ˈtreɪdɪŋ/",
+      "phoneticHintAz": "«in-SAY-dı TREY-din» — açıqlanmamış korporativ sirlərdən qanunsuz birja qazancı götürmə",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "prosecute insider trading",
+      "collocationAz": "gizli məlumatla birja əməliyyatını cəzalandırmaq",
+      "exampleEn": "Strict penalties for insider trading protect ordinary savers in stock markets.",
+      "exampleAz": "İnsayder ticarətinə qarşı sərt cəzalar birjada adi əmanətçiləri qoruyur.",
+      "clozeBlankEn": "insider trading",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_fin_oligopoly",
+      "en": "oligopoly",
+      "az": "oliqopoliya (azsaylı şirkət hökmranlığı)",
+      "ipa": "/ˌɒlɪˈɡɒpəli/",
+      "phoneticHintAz": "«o-li-QOP-ı-li» — bütöv bazara yalnız üç-dörd nəhəng şirkətin nəzarət etməsi",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "telecom oligopoly",
+      "collocationAz": "bir neçə nəhəngin bazar nəzarəti",
+      "exampleEn": "When a tight oligopoly dominates mobile data, consumers face steeper tariffs.",
+      "exampleAz": "Dar oliqopoliya mobil internetə nəzarət etdikdə istehlakçılar daha baha tariflərlə üzləşirlər.",
+      "clozeBlankEn": "oligopoly",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_cartel",
+      "en": "cartel",
+      "az": "kartel (gizli qiymət sövdələşməsi)",
+      "ipa": "/kɑːˈtel/",
+      "phoneticHintAz": "«ka-TEL» — rəqabəti boğub qiyməti süni yüksək saxlayan şirkətlər birliyi",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "break up a cartel",
+      "collocationAz": "qiymət sövdələşməsini dağıtmaq",
+      "exampleEn": "Competition watchdogs fined four cement suppliers for running an illegal cartel.",
+      "exampleAz": "Rəqabət qurumları dörd sement təchizatçısını qanunsuz kartel qurduqlarına görə cərimələdi.",
+      "clozeBlankEn": "cartel",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_fin_antitrust",
+      "en": "antitrust",
+      "az": "antiinhisar (rəqabəti qoruyan)",
+      "ipa": "/ˌæntiˈtrʌst/",
+      "phoneticHintAz": "«ən-ti-TRAST» — bazar monopoliyalarının yaranmasını əngəlləyən hüquqi nəzarət",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "antitrust investigation",
+      "collocationAz": "rəqabət araşdırması",
+      "exampleEn": "Regulators launched an antitrust review of digital app-store commissions.",
+      "exampleAz": "Tənzimləyicilər rəqəmsal tətbiq mağazası komissiyaları üzrə antiinhisar araşdırması başlatdılar.",
+      "clozeBlankEn": "antitrust",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_fin_nationalization",
+      "en": "nationalization",
+      "az": "milliləşdirmə (dövlət mülkiyyətinə keçirmə)",
+      "ipa": "/ˌnæʃənəlaɪˈzeɪʃən/",
+      "phoneticHintAz": "«nə-şın-ı-lay-ZEY-şın» — özəl strateji müəssisənin dövlət idarəsinə alınması",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "railway nationalization",
+      "collocationAz": "dəmir yollarının dövlətə keçməsi",
+      "exampleEn": "Debates over rail nationalization hinge on ticket affordability versus efficiency.",
+      "exampleAz": "Dəmir yollarının milliləşdirilməsi mübahisələri bilet əlçatanlığı ilə səmərəlilik arasında gedir.",
+      "clozeBlankEn": "nationalization",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "government"
+      ],
+      "acceptedEn": [
+        "nationalisation"
+      ]
+    },
+    {
+      "id": "vlex_fin_trade_deficit",
+      "en": "trade deficit",
+      "az": "ticarət kəsiri",
+      "ipa": "/treɪd ˈdefɪsɪt/",
+      "phoneticHintAz": "«treyd DEF-i-sit» — ölkənin idxalının ixracından çox olması vəziyyəti",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "narrow the trade deficit",
+      "collocationAz": "idxal-ixrac fərqini azaltmaq",
+      "exampleEn": "Expanding local software exports helped narrow the country's trade deficit.",
+      "exampleAz": "Yerli proqram təminatı ixracının artması ölkənin ticarət kəsirini azaltmağa kömək etdi.",
+      "clozeBlankEn": "trade deficit",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_sovereign_debt",
+      "en": "sovereign debt",
+      "az": "dövlət borcu (xarici/daxili öhdəlik)",
+      "ipa": "/ˈsɒvrɪn det/",
+      "phoneticHintAz": "«SOV-rin det» — hökumətin büdcə layihələri üçün buraxdığı rəsmi istiqraz borcu",
+      "partOfSpeech": "phrase",
+      "icon": "landmark",
+      "collocationEn": "manage sovereign debt",
+      "collocationAz": "milli borcu idarə etmək",
+      "exampleEn": "Sustainable sovereign debt depends on investing borrowed funds in productive assets.",
+      "exampleAz": "Davamlı dövlət borcu borc alınan vəsaitin məhsuldar aktivlərə yatırılmasından asılıdır.",
+      "clozeBlankEn": "sovereign debt",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_fin_angel_investor",
+      "en": "angel investor",
+      "az": "mələk investor (ilkin mərhələ sərmayəçisi)",
+      "ipa": "/ˈeɪndʒəl ɪnˈvestə/",
+      "phoneticHintAz": "«EYN-cıl in-VES-tı» — gənc startapa lap başlanğıcda öz kapitalını yatıran fərdi şəxs",
+      "partOfSpeech": "phrase",
+      "icon": "sparkles",
+      "collocationEn": "pitch an angel investor",
+      "collocationAz": "ilkin sərmayəçiyə təqdimat etmək",
+      "exampleEn": "A local angel investor funded the robotics prototype before big funds noticed.",
+      "exampleAz": "Böyük fondlar fərqinə varmazdan əvvəl yerli mələk investor robototexnika prototipini maliyyələşdirdi.",
+      "clozeBlankEn": "angel investor",
+      "register": "neutral",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fin_capital_flight",
+      "en": "capital flight",
+      "az": "kapital axını (ölkədən çıxış)",
+      "ipa": "/ˈkæpɪtəl flaɪt/",
+      "phoneticHintAz": "«KƏP-i-tıl flayt» — qeyri-sabitlik zamanı sərmayənin sürətlə xarici bazarlara köçməsi",
+      "partOfSpeech": "phrase",
+      "icon": "plane",
+      "collocationEn": "prevent capital flight",
+      "collocationAz": "sərmayənin xaricə çıxışını önləmək",
+      "exampleEn": "Predictable property laws are the surest defense against sudden capital flight.",
+      "exampleAz": "Proqnozlaşdırılan mülkiyyət qanunları qəfil kapital axınına qarşı ən etibarlı müdafiədir.",
+      "clozeBlankEn": "capital flight",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_credit_crunch",
+      "en": "credit crunch",
+      "az": "kredit qıtlığı (maliyyə sıxılması)",
+      "ipa": "/ˈkredɪt krʌntʃ/",
+      "phoneticHintAz": "«KRED-it kranç» — bankların birdən borc verməyi kəskin azaltması",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "weather a credit crunch",
+      "collocationAz": "maliyyə daralmasından çıxmaq",
+      "exampleEn": "Small workshops suffered most during the credit crunch when loans froze.",
+      "exampleAz": "Kreditlər donduqda baş verən kredit qıtlığı zamanı ən çox kiçik emalatxanalar zərər çəkdi.",
+      "clozeBlankEn": "credit crunch",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_bull_market",
+      "en": "bull market",
+      "az": "yüksələn bazar (buğa bazarı)",
+      "ipa": "/bʊl ˈmɑːkɪt/",
+      "phoneticHintAz": "«bul MA-kit» — səhm qiymətlərinin uzun müddət optimizmlə qalxdığı dövr",
+      "partOfSpeech": "phrase",
+      "icon": "arrow",
+      "collocationEn": "extended bull market",
+      "collocationAz": "uzun yüksəliş dövrü",
+      "exampleEn": "During a long bull market, novice investors sometimes underestimate downside risk.",
+      "exampleAz": "Uzun yüksələn bazar dövründə yeni investorlar bəzən itki riskini düzgün qiymətləndirmirlər.",
+      "clozeBlankEn": "bull market",
+      "register": "neutral",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_bear_market",
+      "en": "bear market",
+      "az": "enən bazar (ayı bazarı)",
+      "ipa": "/beə ˈmɑːkɪt/",
+      "phoneticHintAz": "«beə MA-kit» — qiymətlərin iyirmi faizdən artıq düşdüyü ehtiyatlı bazar mərhələsi",
+      "partOfSpeech": "phrase",
+      "icon": "arrow_left",
+      "collocationEn": "survive a bear market",
+      "collocationAz": "eniş dövründə dözmək",
+      "exampleEn": "Diversified retirement funds are built to survive a temporary bear market.",
+      "exampleAz": "Şaxələndirilmiş pensiya fondları müvəqqəti enən bazar dövrünə tab gətirmək üçün qurulur.",
+      "clozeBlankEn": "bear market",
+      "register": "neutral",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_hedge_fund",
+      "en": "hedge fund",
+      "az": "hec-fond (yüksək riskli investisiya fondu)",
+      "ipa": "/hedʒ fʌnd/",
+      "phoneticHintAz": "«hec fand» — yalnız iri sərmayəçilər üçün mürəkkəb bazar strategiyaları işlədən özəl investisiya qurumu",
+      "partOfSpeech": "phrase",
+      "icon": "briefcase",
+      "collocationEn": "hedge fund manager",
+      "collocationAz": "özəl fond idarəçisi",
+      "exampleEn": "A global hedge fund took a large position in European grid storage firms.",
+      "exampleAz": "Qlobal hec-fond Avropa şəbəkə saxlama şirkətlərində iri pay aldı.",
+      "clozeBlankEn": "hedge fund",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fin_index_fund",
+      "en": "index fund",
+      "az": "indeks fondu",
+      "ipa": "/ˈɪndeks fʌnd/",
+      "phoneticHintAz": "«İN-deks fand» — bütün bazar göstəricisini aşağı komissiya ilə avtomatik izləyən fond",
+      "partOfSpeech": "phrase",
+      "icon": "layers",
+      "collocationEn": "low-cost index fund",
+      "collocationAz": "aşağı xərcli bazar fondu",
+      "exampleEn": "Financial advisors often recommend a broad index fund for steady long-term saving.",
+      "exampleAz": "Maliyyə məsləhətçiləri sabit uzunmüddətli yığım üçün tez-tez geniş indeks fondu tövsiyə edirlər.",
+      "clozeBlankEn": "index fund",
+      "register": "neutral",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_treasury_bill",
+      "en": "treasury bill",
+      "az": "dövlət xəzinə vekseli",
+      "ipa": "/ˈtreʒəri bɪl/",
+      "phoneticHintAz": "«TRE-jı-ri bil» — hökumətin buraxdığı qısamüddətli və aşağı riskli borc kağızı",
+      "partOfSpeech": "phrase",
+      "icon": "landmark",
+      "collocationEn": "short-term treasury bill",
+      "collocationAz": "qısa müddətli dövlət kağızı",
+      "exampleEn": "Conservative savers parked emergency cash in six-month treasury bill issues.",
+      "exampleAz": "Ehtiyatlı əmanətçilər fövqəladə nağd vəsaiti altıaylıq dövlət xəzinə vekselinə yatırdılar.",
+      "clozeBlankEn": "treasury bill",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_fixed_income",
+      "en": "fixed income",
+      "az": "sabit gəlirli alət (gəlir növü)",
+      "ipa": "/fɪkst ˈɪnkʌm/",
+      "phoneticHintAz": "«fikst İN-kam» — müntəzəm dəyişməz faiz və ya pensiya ödənişi verən gəlir mənbəyi",
+      "partOfSpeech": "phrase",
+      "icon": "wallet",
+      "collocationEn": "retirees on a fixed income",
+      "collocationAz": "dəyişməz pensiyalı yaşlılar",
+      "exampleEn": "Sharp utility hikes hit older households living on a fixed income hardest.",
+      "exampleAz": "Kommunal qiymətlərin kəskin artımı ən ağır zərbəni sabit gəlirlə yaşayan yaşlı ailələrə vurur.",
+      "clozeBlankEn": "fixed income",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_fin_balance_sheet",
+      "en": "balance sheet",
+      "az": "mühasibat balansı",
+      "ipa": "/ˈbæləns ʃiːt/",
+      "phoneticHintAz": "«BƏL-ıns şit» — şirkətin bütün aktivlərini və borclarını əks etdirən əsas hesabat",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "healthy balance sheet",
+      "collocationAz": "sağlam maliyyə cədvəli",
+      "exampleEn": "Auditors praised the hospital group's transparent balance sheet and low debt.",
+      "exampleAz": "Auditorlar xəstəxana qrupunun şəffaf mühasibat balansını və aşağı borcunu təriflədilər.",
+      "clozeBlankEn": "balance sheet",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fin_net_worth",
+      "en": "net worth",
+      "az": "xalis sərvət (aktivlər çıxılsın borclar)",
+      "ipa": "/net wɜːθ/",
+      "phoneticHintAz": "«net wös» — bütün əmlakın ümumi dəyərindən borclar çıxıldıqdan sonra qalan məbləğ",
+      "partOfSpeech": "phrase",
+      "icon": "wallet",
+      "collocationEn": "build household net worth",
+      "collocationAz": "ailənin xalis kapitalını artırmaq",
+      "exampleEn": "Home equity represents the largest share of middle-class household net worth.",
+      "exampleAz": "Mənzil mülkiyyəti orta təbəqə ailələrinin xalis sərvətinin ən böyük hissəsini təşkil edir.",
+      "clozeBlankEn": "net worth",
+      "register": "neutral",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_asset_class",
+      "en": "asset class",
+      "az": "aktiv sinfi (sərmayə kateqoriyası)",
+      "ipa": "/ˈæset klɑːs/",
+      "phoneticHintAz": "«ƏS-et klas» — oxşar risk və gəlir xüsusiyyətli səhm, əmlak və ya istiqraz qrupu",
+      "partOfSpeech": "phrase",
+      "icon": "layers",
+      "collocationEn": "spread across asset classes",
+      "collocationAz": "müxtəlif sərmayə qruplarına bölmək",
+      "exampleEn": "No single asset class outperforms every other option in all economic cycles.",
+      "exampleAz": "Heç bir tək aktiv sinfi bütün iqtisadi dövrlərdə digər variantları üstələmir.",
+      "clozeBlankEn": "asset class",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_price_ceiling",
+      "en": "price ceiling",
+      "az": "maksimum qiymət həddi (tavan)",
+      "ipa": "/praɪs ˈsiːlɪŋ/",
+      "phoneticHintAz": "«prays Sİ-lin» — dövlətin müəyyən məhsul üçün icazə verdiyi ən yuxarı satış qiyməti",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "set a price ceiling",
+      "collocationAz": "yuxarı qiymət limiti qoymaq",
+      "exampleEn": "Economists debate whether a rent price ceiling protects tenants or slows building.",
+      "exampleAz": "İqtisadçılar kirayə üzrə maksimum qiymət həddinin kirayəçiləri qoruyub-qorumadığını müzakirə edirlər.",
+      "clozeBlankEn": "price ceiling",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_fin_fiscal_deficit",
+      "en": "fiscal deficit",
+      "az": "büdcə kəsiri",
+      "ipa": "/ˈfɪskəl ˈdefɪsɪt/",
+      "phoneticHintAz": "«FİS-kıl DEF-i-sit» — dövlət xərclərinin vergi gəlirlərini ötməsi fərqi",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "trim the fiscal deficit",
+      "collocationAz": "dövlət büdcə fərqini azaltmaq",
+      "exampleEn": "Stronger tax collection helped the treasury shrink its annual fiscal deficit.",
+      "exampleAz": "Daha güclü vergi yığımı xəzinəyə illik büdcə kəsirini azaltmağa kömək etdi.",
+      "clozeBlankEn": "fiscal deficit",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_fin_monetary_tightening",
+      "en": "monetary tightening",
+      "az": "sərt pul siyasəti",
+      "ipa": "/ˈmʌnɪtəri ˈtaɪtənɪŋ/",
+      "phoneticHintAz": "«MAN-i-tı-ri TAY-tı-nin» — inflyasiyanı cilovlamaq üçün faizlərin artırılması kursu",
+      "partOfSpeech": "phrase",
+      "icon": "wrench",
+      "collocationEn": "cycle of monetary tightening",
+      "collocationAz": "faiz artımı mərhələsi",
+      "exampleEn": "Prolonged monetary tightening cooled consumer inflation within eighteen months.",
+      "exampleAz": "Uzunmüddətli sərt pul siyasəti on səkkiz ay ərzində istehlak inflyasiyasını soyutdu.",
+      "clozeBlankEn": "monetary tightening",
+      "register": "academic",
+      "ieltsTopics": [
+        "finance",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fin_debt_ceiling",
+      "en": "debt ceiling",
+      "az": "borclanma limiti (tavanı)",
+      "ipa": "/det ˈsiːlɪŋ/",
+      "phoneticHintAz": "«det Sİ-lin» — parlamentin hökumət üçün müəyyən etdiyi ən yüksək borc həddi",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "raise the debt ceiling",
+      "collocationAz": "dövlət borc limitini qaldırmaq",
+      "exampleEn": "Partisan standoffs over the national debt ceiling can rattle global bond investors.",
+      "exampleAz": "Milli borclanma limiti ətrafındakı siyasi çəkişmələr qlobal istiqraz investorlarını narahat edə bilər.",
+      "clozeBlankEn": "debt ceiling",
+      "register": "formal",
+      "ieltsTopics": [
+        "finance",
+        "politics"
+      ]
+    }
+  ]
+}

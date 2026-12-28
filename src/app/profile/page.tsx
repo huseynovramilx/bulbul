@@ -9,8 +9,10 @@ import {
   Cloud,
   Flame,
   Gem,
+  Headphones,
   LogOut,
   Mail,
+  PenLine,
   RefreshCw,
   RotateCcw,
   Share2,
@@ -26,6 +28,8 @@ import {
   TOTAL_PACK_WORDS,
   VOCAB_PACK_CATALOG,
 } from "@/lib/packs";
+import { READING_CATALOG } from "@/lib/readings";
+import { STUDIO_CATALOG } from "@/lib/studio";
 import { getLexemeMasteryTier } from "@/lib/srs";
 import { playTapSfx } from "@/lib/audio";
 import {
@@ -71,6 +75,10 @@ export default function ProfilePage() {
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const dailyReminderEnabled = useLearnerStore((s) => s.dailyReminderEnabled);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
+  const completedReadings = useLearnerStore((s) => s.completedReadings);
+  const completedStudioPrompts = useLearnerStore(
+    (s) => s.completedStudioPrompts
+  );
   const srs = useLearnerStore((s) => s.srs);
   const reports = useLearnerStore((s) => s.reports);
   const setDailyGoalMinutes = useLearnerStore((s) => s.setDailyGoalMinutes);
@@ -535,6 +543,113 @@ export default function ProfilePage() {
               </span>
             )}
           </div>
+        </section>
+
+        <section
+          id="profile-ielts-labs-grid"
+          style={{
+            display: "grid",
+            gridTemplateColumns: "1fr 1fr",
+            gap: 10,
+          }}
+        >
+          <Link
+            href="/reading"
+            id="profile-reading-lab-card"
+            className="card"
+            style={{
+              padding: 14,
+              display: "flex",
+              flexDirection: "column",
+              gap: 4,
+            }}
+          >
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 6,
+                color: "var(--lapis-600)",
+                fontWeight: 800,
+                fontSize: "0.78rem",
+              }}
+            >
+              <Headphones size={15} /> OXU &amp; DİNLƏMƏ
+            </div>
+            <div style={{ fontSize: "1.32rem", fontWeight: 900, marginTop: 2 }}>
+              {Object.keys(completedReadings ?? {}).length}{" "}
+              <span
+                style={{
+                  fontSize: "0.84rem",
+                  fontWeight: 700,
+                  color: "var(--ink-muted)",
+                }}
+              >
+                / {READING_CATALOG.length} mətn
+              </span>
+            </div>
+            <div
+              style={{
+                fontSize: "0.74rem",
+                color: "var(--brand-600)",
+                fontWeight: 800,
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 3,
+              }}
+            >
+              Mətnlərə keç <ArrowRight size={12} />
+            </div>
+          </Link>
+
+          <Link
+            href="/studio"
+            id="profile-studio-lab-card"
+            className="card"
+            style={{
+              padding: 14,
+              display: "flex",
+              flexDirection: "column",
+              gap: 4,
+            }}
+          >
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 6,
+                color: "var(--saffron-600)",
+                fontWeight: 800,
+                fontSize: "0.78rem",
+              }}
+            >
+              <PenLine size={15} /> YAZI &amp; DANIŞIQ
+            </div>
+            <div style={{ fontSize: "1.32rem", fontWeight: 900, marginTop: 2 }}>
+              {Object.keys(completedStudioPrompts ?? {}).length}{" "}
+              <span
+                style={{
+                  fontSize: "0.84rem",
+                  fontWeight: 700,
+                  color: "var(--ink-muted)",
+                }}
+              >
+                / {STUDIO_CATALOG.length} tapşırıq
+              </span>
+            </div>
+            <div
+              style={{
+                fontSize: "0.74rem",
+                color: "var(--brand-600)",
+                fontWeight: 800,
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 3,
+              }}
+            >
+              Studiyanı aç <ArrowRight size={12} />
+            </div>
+          </Link>
         </section>
 
         <LevelScaleSettingCard

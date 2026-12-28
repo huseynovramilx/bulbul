@@ -16,6 +16,8 @@ import {
   GraduationCap,
   Headphones,
   Lock,
+  Mic,
+  PenLine,
   Share2,
   Shield,
   Zap,
@@ -31,6 +33,10 @@ import {
   getRecommendedReadingsForCefr,
   READING_CATALOG,
 } from "@/lib/readings";
+import {
+  getRecommendedStudioPromptsForCefr,
+  STUDIO_CATALOG,
+} from "@/lib/studio";
 import type { CefrLevel, GrammarTip } from "@/lib/schema";
 import {
   computeLiveStreak,
@@ -103,6 +109,9 @@ export default function LearnPage() {
   const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
   const completedReadings = useLearnerStore((s) => s.completedReadings);
+  const completedStudioPrompts = useLearnerStore(
+    (s) => s.completedStudioPrompts
+  );
   const srs = useLearnerStore((s) => s.srs);
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const setLevelScale = useLearnerStore((s) => s.setLevelScale);
@@ -165,8 +174,18 @@ export default function LearnPage() {
   );
 
   const completedReadingsCount = useMemo(
-    () => Object.keys(completedReadings).length,
+    () => Object.keys(completedReadings ?? {}).length,
     [completedReadings]
+  );
+
+  const recommendedStudioPrompts = useMemo(
+    () => getRecommendedStudioPromptsForCefr(levelInfo.cefrLevel, 2),
+    [levelInfo.cefrLevel]
+  );
+
+  const completedStudioCount = useMemo(
+    () => Object.keys(completedStudioPrompts ?? {}).length,
+    [completedStudioPrompts]
   );
 
   const nextActiveLessonId = useMemo(() => {
@@ -806,6 +825,173 @@ export default function LearnPage() {
                       }}
                     >
                       {passage.ieltsBandHintAz} • {passage.summaryAz}
+                    </div>
+                  </div>
+                  <ChevronRight
+                    size={16}
+                    color="var(--ink-muted)"
+                    style={{ flexShrink: 0 }}
+                  />
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* Recommended IELTS Writing & Speaking Studio Prompts */}
+        <section
+          className="card"
+          style={{
+            padding: 14,
+            display: "flex",
+            flexDirection: "column",
+            gap: 10,
+          }}
+        >
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              gap: 8,
+            }}
+          >
+            <div>
+              <h2 style={{ fontSize: "0.96rem", fontWeight: 900 }}>
+                IELTS Yazı və Danışıq Studiyası
+              </h2>
+              <div
+                style={{
+                  fontSize: "0.75rem",
+                  fontWeight: 700,
+                  color: "var(--ink-secondary)",
+                }}
+              >
+                {STUDIO_CATALOG.length} Band 8.0 tapşırıq •{" "}
+                {completedStudioCount} tamamlanıb
+              </div>
+            </div>
+
+            <Link
+              href="/studio"
+              id="learn-all-studio-link"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 4,
+                fontSize: "0.78rem",
+                fontWeight: 900,
+                color: "var(--brand-600)",
+                flexShrink: 0,
+              }}
+            >
+              Hamısı <ArrowRight size={14} />
+            </Link>
+          </div>
+
+          <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+            {recommendedStudioPrompts.map((item) => {
+              const record = completedStudioPrompts?.[item.id];
+              const isWriting = item.mode === "writing_task2";
+              return (
+                <Link
+                  key={item.id}
+                  href={`/studio/${item.id}`}
+                  id={`learn-rec-studio-${item.id}`}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 10,
+                    padding: "10px 11px",
+                    borderRadius: 12,
+                    backgroundColor: "var(--bg-subtle)",
+                    border: "1px solid var(--border-card)",
+                  }}
+                >
+                  <VocabIllustration icon={item.icon} />
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 6,
+                        flexWrap: "wrap",
+                        marginBottom: 2,
+                      }}
+                    >
+                      <span
+                        style={{
+                          fontSize: "0.66rem",
+                          fontWeight: 900,
+                          padding: "1px 6px",
+                          borderRadius: 999,
+                          backgroundColor: isWriting
+                            ? "var(--lapis-50)"
+                            : "var(--saffron-50)",
+                          color: isWriting
+                            ? "var(--lapis-600)"
+                            : "var(--saffron-600)",
+                          border: "1px solid var(--border-card)",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: 3,
+                        }}
+                      >
+                        {isWriting ? <PenLine size={10} /> : <Mic size={10} />}
+                        {isWriting ? "Task 2" : "Speaking"} • {item.cefrLevel}
+                      </span>
+                      <span
+                        style={{
+                          fontSize: "0.7rem",
+                          fontWeight: 700,
+                          color: "var(--ink-muted)",
+                        }}
+                      >
+                        {item.estimatedMinutes} dəq • {item.vocabCount} hədəf söz
+                      </span>
+                      {record && (
+                        <span
+                          style={{
+                            fontSize: "0.66rem",
+                            fontWeight: 900,
+                            padding: "1px 6px",
+                            borderRadius: 999,
+                            backgroundColor: "var(--brand-50)",
+                            color: "var(--brand-600)",
+                            border: "1px solid var(--brand-100)",
+                            display: "inline-flex",
+                            alignItems: "center",
+                            gap: 3,
+                          }}
+                        >
+                          <CheckCircle2 size={10} />
+                          {record.bestScore}%
+                        </span>
+                      )}
+                    </div>
+                    <div
+                      style={{
+                        fontSize: "0.88rem",
+                        fontWeight: 900,
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      {item.titleAz}
+                    </div>
+                    <div
+                      style={{
+                        fontSize: "0.74rem",
+                        fontWeight: 700,
+                        color: "var(--ink-secondary)",
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                        whiteSpace: "nowrap",
+                        marginTop: 1,
+                      }}
+                    >
+                      {item.topicAz} • {item.ieltsBandHintAz}
                     </div>
                   </div>
                   <ChevronRight

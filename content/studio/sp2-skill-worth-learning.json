@@ -1,0 +1,127 @@
+{
+  "id": "sp2-skill-worth-learning",
+  "mode": "speaking_part2",
+  "cefrLevel": "B1",
+  "titleAz": "Öyrənməyə Dəyər Praktiki Bacarıq",
+  "titleEn": "A Practical Skill You Learned and Value",
+  "topicAz": "Şəxsi İnkişaf (Part 2–3)",
+  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Speaking Part 2",
+  "theme": "saffron",
+  "icon": "lightbulb",
+  "estimatedMinutes": 8,
+  "targetWordCount": 160,
+  "promptEn": "Describe a practical skill you learned outside school that has been useful in your daily life.",
+  "promptAz": "Məktəbdən kənarda öyrəndiyiniz və gündəlik həyatınızda çox faydalı olan praktiki bir bacarığı təsvir edin.",
+  "cuePointsEn": [
+    "What the skill is and when you started learning it",
+    "How you practiced and what challenges you faced",
+    "Why this skill is valuable to you today",
+    "Whether you would recommend it to others"
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Giriş (15–20 san)",
+      "tipAz": "Bacarığı konkret adlandırın və niyə məhz onu seçdiyinizi səmimi deyin.",
+      "starterEn": "One practical skill that has turned out to be worth its weight in gold for me is..."
+    },
+    {
+      "headingAz": "2. Öyrənmə prosesi (35–45 san)",
+      "tipAz": "İlk çətinlikləri və necə vərdiş yaratdığınızı keçmiş zamanda danışın.",
+      "starterEn": "At first, I honestly felt I might bite off more than I could chew, so I broke practice into..."
+    },
+    {
+      "headingAz": "3. Gündəlik faydası (35–45 san)",
+      "tipAz": "Real həyatdan qısa bir nümunə («anecdote») danışın.",
+      "starterEn": "These days, it saves me both money and stress whenever..."
+    },
+    {
+      "headingAz": "4. Yekun və tövsiyə (20 san)",
+      "tipAz": "Gələcəkdə bu bacarığı necə inkişaf etdirmək istədiyinizi əlavə edin.",
+      "starterEn": "All in all, once you learn the ropes, it feels liberating..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "worth its weight in gold",
+      "az": "qızıl qiymətində (çox dəyərli)",
+      "phoneticHintAz": "«wös its weyt in qould» — misilsiz faydalı",
+      "lexemeId": "vlex_idm_worth_its_weight_in_gold"
+    },
+    {
+      "phraseEn": "learn the ropes",
+      "az": "işin incəliklərini öyrənmək",
+      "phoneticHintAz": "«lön zı roups» — əsas qaydaları mənimsəmək",
+      "lexemeId": "vlex_idm_learn_the_ropes"
+    },
+    {
+      "phraseEn": "perseverance",
+      "az": "əzmkarlıq",
+      "phoneticHintAz": "«pö-si-Vİ-rıns» — dayanmadan davam etmə",
+      "lexemeId": "vlex_psy_perseverance"
+    },
+    {
+      "phraseEn": "deliberate",
+      "az": "məqsədli (düşünülmüş)",
+      "phoneticHintAz": "«di-LİB-ı-rıt» — planlı şəkildə edilən",
+      "lexemeId": "vlex_psy_deliberate"
+    },
+    {
+      "phraseEn": "lifelong learning",
+      "az": "ömürboyu öyrənmə",
+      "phoneticHintAz": "«LAYF-lon LÖ-nin» — daim yeni bacarıq qazanma",
+      "lexemeId": "vlex_res_lifelong_learning"
+    },
+    {
+      "phraseEn": "in a nutshell",
+      "az": "qısası (bir sözlə)",
+      "phoneticHintAz": "«in ı NAT-şel» — fikri yığcam yekunlaşdırmaq",
+      "lexemeId": "vlex_idm_in_a_nutshell"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "Part 3: Why do some adults hesitate to learn completely new practical skills?",
+    "Part 3: Should high schools teach everyday financial and cooking skills alongside academic exams?"
+  ],
+  "modelAnswerParagraphs": [
+    "One practical skill that has truly been worth its weight in gold for me is cooking balanced everyday meals from scratch. I started teaching myself three years ago when I moved into my first shared apartment and realized that ordering takeaway every evening was draining both my budget and my energy.",
+    "Honestly, it took me a couple of months just to learn the ropes. In the beginning, I burned sauces, misjudged spice quantities, and left the kitchen looking like a storm had passed through. Instead of giving up, I practiced with deliberate focus every Sunday afternoon, mastering one simple technique each week — first chopping safely, then balancing acidity with lemon or herbs, and finally planning three dinners from the same grocery basket.",
+    "That small dose of perseverance paid off far faster than I expected. Today, I can prepare healthy soups, roasted vegetables, and traditional plov for friends without following a recipe step by step. It has even become a relaxing evening ritual that helps me disconnect from screens after work.",
+    "In a nutshell, cooking taught me that lifelong learning does not require expensive courses — just curiosity and steady daily practice."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "worth its weight in gold",
+      "noteAz": "Təbii açılış idiomu — şişirdilmiş deyil, gündəlik mövzuya əla oturur."
+    },
+    {
+      "excerptEn": "left the kitchen looking like a storm had passed through",
+      "noteAz": "Canlı, yumorlu təsvir Speaking Part 2-də dinləyicini dərhal cəlb edir."
+    },
+    {
+      "excerptEn": "In a nutshell, cooking taught me that lifelong learning",
+      "noteAz": "Təbii yekun bağlayıcısı + Part 3 mövzusuna körpü."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "fc",
+      "criterionAz": "Səlislik və Axıcılıq (Fluency & Coherence)",
+      "checkAz": "Uzun fasiləsiz danışdım və hadisəni məntiqi ardıcıllıqla bağladım."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Zənginlik (Lexical Resource)",
+      "checkAz": "Hədəf idiom və təbii ifadələrdən ən azı 4-nü məcbur etmədən istifadə etdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Dəqiqlik (Grammatical Range)",
+      "checkAz": "Keçmiş, indiki və şərt strukturlarını (would / if / used to) qarışdıraraq işlətdim."
+    },
+    {
+      "id": "pr",
+      "criterionAz": "Tələffüz və İntonasiya (Pronunciation)",
+      "checkAz": "Model cavabı dinləyib vurğulu sözləri və fasilələri ucadan təkrarladım."
+    }
+  ]
+}

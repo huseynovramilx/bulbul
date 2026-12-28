@@ -1,0 +1,968 @@
+{
+  "id": "c1-formal-verbs-nouns",
+  "cefrLevel": "C1",
+  "titleAz": "Akademik Nominalizasiya və Rəsmi İfadələr",
+  "titleEn": "Academic Nominalization & Formal Register",
+  "descriptionAz": "IELTS Writing Band 8.0 üslubunu formalaşdıran yüksək səviyyəli rəsmi feillər, isimlər və akademik nominalizasiyalar (50 söz).",
+  "theme": "walnut",
+  "icon": "pen",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Academic Style",
+  "words": [
+    {
+      "id": "vlex_fvn_ameliorate",
+      "en": "ameliorate",
+      "az": "yaxşılaşdırmaq (yüngülləşdirmək)",
+      "ipa": "/əˈmiːliəreɪt/",
+      "phoneticHintAz": "«ı-Mİ-li-ı-reyt» — ağır şəraiti və ya çatışmazlığı nəzərəçarpacaq dərəcədə düzəltmək",
+      "partOfSpeech": "verb",
+      "icon": "heart",
+      "collocationEn": "ameliorate harsh conditions",
+      "collocationAz": "ağır şəraiti yaxşılaşdırmaq",
+      "exampleEn": "Targeted heating grants can ameliorate winter hardship for elderly pensioners.",
+      "exampleAz": "Hədəfli istilik yardımları yaşlı təqaüdçülərin qış çətinliklərini yaxşılaşdıra bilər.",
+      "clozeBlankEn": "ameliorate",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_curtail",
+      "en": "curtail",
+      "az": "məhdudlaşdırmaq (qısaltmaq)",
+      "ipa": "/kɜːˈteɪl/",
+      "phoneticHintAz": "«kö-TEYL» — həddən artıq xərci, istehlakı və ya səlahiyyəti azaltmaq",
+      "partOfSpeech": "verb",
+      "icon": "minimize",
+      "collocationEn": "curtail waste",
+      "collocationAz": "israfı məhdudlaşdırmaq",
+      "exampleEn": "Smart meters help factories curtail peak-hour electricity waste.",
+      "exampleAz": "Ağıllı sayğaclar fabriklərə pik saatlarda elektrik israfını məhdudlaşdırmağa kömək edir.",
+      "clozeBlankEn": "curtail",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_expedite",
+      "en": "expedite",
+      "az": "sürətləndirmək (tezləşdirmək)",
+      "ipa": "/ˈekspədaɪt/",
+      "phoneticHintAz": "«EK-spı-dayt» — rəsmi prosesin və ya çatdırılmanın daha tez bitməsini təmin etmək",
+      "partOfSpeech": "verb",
+      "icon": "zap",
+      "collocationEn": "expedite approval",
+      "collocationAz": "təsdiqi sürətləndirmək",
+      "exampleEn": "Digital portals helped customs officers expedite perishable food shipments.",
+      "exampleAz": "Rəqəmsal portallar gömrük əməkdaşlarına tez xarab olan ərzaq yüklərini sürətləndirməyə kömək etdi.",
+      "clozeBlankEn": "expedite",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fvn_obstruct",
+      "en": "obstruct",
+      "az": "mane olmaq (yolunu kəsmək)",
+      "ipa": "/əbˈstrʌkt/",
+      "phoneticHintAz": "«ıb-STRAKT» — tərəqqiyə və ya hüquqi prosesə qəsdən əngəl törətmək",
+      "partOfSpeech": "verb",
+      "icon": "close",
+      "collocationEn": "obstruct reform",
+      "collocationAz": "islahata mane olmaq",
+      "exampleEn": "Outdated zoning rules can obstruct the construction of affordable apartments.",
+      "exampleAz": "Köhnəlmiş zonalama qaydaları əlçatan mənzillərin tikintisinə mane ola bilər.",
+      "clozeBlankEn": "obstruct",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_fvn_preclude",
+      "en": "preclude",
+      "az": "imkansız etmək (önünü kəsmək)",
+      "ipa": "/prɪˈkluːd/",
+      "phoneticHintAz": "«pri-KLUD» — bir halın baş verməsi ehtimalını tam aradan qaldırmaq",
+      "partOfSpeech": "verb",
+      "icon": "shield",
+      "collocationEn": "preclude future conflict",
+      "collocationAz": "gələcək toqquşmanı önləmək",
+      "exampleEn": "Tight deadlines should not preclude thorough safety verification.",
+      "exampleAz": "Sıx son tarixlər ətraflı təhlükəsizlik yoxlamasını imkansız etməməlidir.",
+      "clozeBlankEn": "preclude",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_precipitate",
+      "en": "precipitate",
+      "az": "sürətlə doğurmaq (tətikləmək)",
+      "ipa": "/prɪˈsɪpɪteɪt/",
+      "phoneticHintAz": "«pri-SİP-i-teyt» — ani böhran və ya ciddi dönüşə yol açmaq",
+      "partOfSpeech": "verb",
+      "icon": "flame",
+      "collocationEn": "precipitate a crisis",
+      "collocationAz": "böhranı sürətləndirmək",
+      "exampleEn": "A sudden bank failure can precipitate wider panic across credit markets.",
+      "exampleAz": "Qəfil bank müflisləşməsi kredit bazarlarında geniş təşviş doğura bilər.",
+      "clozeBlankEn": "precipitate",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_culminate",
+      "en": "culminate",
+      "az": "zirvəyə çatmaq (yekunlaşmaq)",
+      "ipa": "/ˈkʌlmɪneɪt/",
+      "phoneticHintAz": "«KAL-mi-neyt» — uzun prosesin ən yüksək və həlledici nəticə ilə bitməsi",
+      "partOfSpeech": "verb",
+      "icon": "trophy",
+      "collocationEn": "culminate in an agreement",
+      "collocationAz": "sazişlə yekunlaşmaq",
+      "exampleEn": "Months of regional talks managed to culminate in a shared water treaty.",
+      "exampleAz": "Aylarla davam edən regional danışıqlar ortaq su müqaviləsi ilə yekunlaşmağı bacardı.",
+      "clozeBlankEn": "culminate",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_fvn_erode",
+      "en": "erode",
+      "az": "tədricən aşındırmaq (zəiflətmək)",
+      "ipa": "/ɪˈrəʊd/",
+      "phoneticHintAz": "«i-ROUD» — etimadı, torpağı və ya alıcılıq qabiliyyətini yavaş-yavaş azaltmaq",
+      "partOfSpeech": "verb",
+      "icon": "waves",
+      "collocationEn": "erode purchasing power",
+      "collocationAz": "alıcılıq gücünü zəiflətmək",
+      "exampleEn": "Unchecked inflation will steadily erode household savings over time.",
+      "exampleAz": "Nəzarətsiz inflyasiya zamanla ailə yığımlarını tədricən aşındıracaq.",
+      "clozeBlankEn": "erode",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_augment",
+      "en": "augment",
+      "az": "artırmaq (əlavə gücləndirmək)",
+      "ipa": "/ɔːɡˈment/",
+      "phoneticHintAz": "«oq-MENT» — mövcud gəliri, bacarığı və ya resursu daha da böyütmək",
+      "partOfSpeech": "verb",
+      "icon": "maximize",
+      "collocationEn": "augment human judgment",
+      "collocationAz": "insan mühakiməsini gücləndirmək",
+      "exampleEn": "Diagnostic software should augment doctors rather than replace bedside care.",
+      "exampleAz": "Diaqnostik proqramlar həkimləri əvəz etmək əvəzinə onların imkanlarını artırmalıdır.",
+      "clozeBlankEn": "augment",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_fvn_rectify",
+      "en": "rectify",
+      "az": "düzəltmək (xətanı aradan qaldırmaq)",
+      "ipa": "/ˈrektɪfaɪ/",
+      "phoneticHintAz": "«REK-ti-fay» — rəsmi səhvi və ya ədalətsizliyi yoluna qoymaq",
+      "partOfSpeech": "verb",
+      "icon": "wrench",
+      "collocationEn": "rectify an error",
+      "collocationAz": "xətanı aradan qaldırmaq",
+      "exampleEn": "The utility promised to rectify billing mistakes within five business days.",
+      "exampleAz": "Kommunal xidmət beş iş günü ərzində hesab səhvlərini düzəltməyə söz verdi.",
+      "clozeBlankEn": "rectify",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_fvn_remedy",
+      "en": "remedy",
+      "az": "çarə tapmaq (islah etmək)",
+      "ipa": "/ˈremədi/",
+      "phoneticHintAz": "«REM-ı-di» — xroniki qüsuru və ya çatışmazlığı həll etmək",
+      "partOfSpeech": "verb",
+      "icon": "check",
+      "collocationEn": "remedy a shortfall",
+      "collocationAz": "çatışmazlığı aradan qaldırmaq",
+      "exampleEn": "Expanded teacher fellowships could help remedy rural science shortages.",
+      "exampleAz": "Genişləndirilmiş müəllim təqaüdləri kəndlərdə elm müəllimi çatışmazlığına çarə tapmağa kömək edə bilər.",
+      "clozeBlankEn": "remedy",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_revamp",
+      "en": "revamp",
+      "az": "köklü yeniləmək",
+      "ipa": "/ˌriːˈvæmp/",
+      "phoneticHintAz": "«ri-VƏMP» — köhnəlmiş sistemi daha müasir və effektiv formaya salmaq",
+      "partOfSpeech": "verb",
+      "icon": "wrench",
+      "collocationEn": "revamp the curriculum",
+      "collocationAz": "proqramı yeniləmək",
+      "exampleEn": "City officials plan to revamp aging bus depots for electric fleets.",
+      "exampleAz": "Şəhər rəsmiləri elektrik avtobusları üçün köhnəlmiş depoları köklü yeniləməyi planlaşdırırlar.",
+      "clozeBlankEn": "revamp",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_fvn_overhaul",
+      "en": "overhaul",
+      "az": "əsaslı şəkildə yenidən qurmaq",
+      "ipa": "/ˌəʊvəˈhɔːl/",
+      "phoneticHintAz": "«ou-vı-HOL» — bütün quruluşu baştan-ayağa yoxlayıb dəyişdirmək",
+      "partOfSpeech": "verb",
+      "icon": "wrench",
+      "collocationEn": "overhaul the tax code",
+      "collocationAz": "vergi sistemini əsaslı dəyişmək",
+      "exampleEn": "Economists urged parliament to overhaul outdated licensing procedures.",
+      "exampleAz": "İqtisadçılar parlamenti köhnəlmiş lisenziya prosedurlarını əsaslı şəkildə yenidən qurmağa çağırdılar.",
+      "clozeBlankEn": "overhaul",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_fvn_streamline",
+      "en": "streamline",
+      "az": "sadələşdirib sürətləndirmək",
+      "ipa": "/ˈstriːmlaɪn/",
+      "phoneticHintAz": "«STRİM-layn» — artıq bürokratik addımları çıxararaq axını yüngülləşdirmək",
+      "partOfSpeech": "verb",
+      "icon": "zap",
+      "collocationEn": "streamline paperwork",
+      "collocationAz": "sənədləşməni sadələşdirmək",
+      "exampleEn": "One-stop service centers streamline business registration for young founders.",
+      "exampleAz": "Vahid xidmət mərkəzləri gənc qurucular üçün biznes qeydiyyatını sadələşdirib sürətləndirir.",
+      "clozeBlankEn": "streamline",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fvn_consolidate",
+      "en": "consolidate",
+      "az": "birləşdirib möhkəmlətmək",
+      "ipa": "/kənˈsɒlɪdeɪt/",
+      "phoneticHintAz": "«kın-SOL-i-deyt» — dağınıq qurumları və ya qazancları vahid mərkəzdə toplamaq",
+      "partOfSpeech": "verb",
+      "icon": "layers",
+      "collocationEn": "consolidate gains",
+      "collocationAz": "uğurları möhkəmlətmək",
+      "exampleEn": "Weekly reviews help learners consolidate new idioms into active memory.",
+      "exampleAz": "Həftəlik təkrarlar öyrənənlərə yeni idiomları fəal yaddaşda möhkəmlətməyə kömək edir.",
+      "clozeBlankEn": "consolidate",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_fvn_apportion",
+      "en": "apportion",
+      "az": "ədalətli bölüşdürmək",
+      "ipa": "/əˈpɔːʃən/",
+      "phoneticHintAz": "«ı-PO-şın» — büdcəni, resursları və ya məsuliyyəti paylara ayırmaq",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "apportion blame",
+      "collocationAz": "məsuliyyəti bölüşdürmək",
+      "exampleEn": "Independent panels must apportion research grants based on transparent criteria.",
+      "exampleAz": "Müstəqil komissiyalar tədqiqat qrantlarını şəffaf meyarlarla ədalətli bölüşdürməlidirlər.",
+      "clozeBlankEn": "apportion",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_deploy",
+      "en": "deploy",
+      "az": "işə salmaq (yerləşdirmək)",
+      "ipa": "/dɪˈplɔɪ/",
+      "phoneticHintAz": "«di-PLOY» — yeni texnologiyanı və ya heyəti məqsədli şəkildə tətbiq etmək",
+      "partOfSpeech": "verb",
+      "icon": "zap",
+      "collocationEn": "deploy clean energy",
+      "collocationAz": "təmiz enerjini tətbiq etmək",
+      "exampleEn": "Utilities can deploy grid batteries faster than building new power plants.",
+      "exampleAz": "Enerji şirkətləri şəbəkə batareyalarını yeni stansiyalar tikməkdən daha sürətli işə sala bilərlər.",
+      "clozeBlankEn": "deploy",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_fvn_utilize",
+      "en": "utilize",
+      "az": "səmərəli istifadə etmək",
+      "ipa": "/ˈjuːtəlaɪz/",
+      "phoneticHintAz": "«YU-tı-layz» — mövcud resursu praktik fayda üçün tam dəyərləndirmək",
+      "partOfSpeech": "verb",
+      "icon": "wrench",
+      "collocationEn": "utilize empty buildings",
+      "collocationAz": "boş binaları dəyərləndirmək",
+      "exampleEn": "Municipalities can utilize vacant rooftops for community solar arrays.",
+      "exampleAz": "Bələdiyyələr boş damlardan icma günəş panelləri üçün səmərəli istifadə edə bilərlər.",
+      "clozeBlankEn": "utilize",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "cities"
+      ],
+      "acceptedEn": [
+        "utilise"
+      ]
+    },
+    {
+      "id": "vlex_fvn_safeguard",
+      "en": "safeguard",
+      "az": "etibarlı müdafiə etmək",
+      "ipa": "/ˈseɪfɡɑːd/",
+      "phoneticHintAz": "«SEYF-qad» — hüquqları, irsi və ya sağlamlığı zərərdən qorumaq",
+      "partOfSpeech": "verb",
+      "icon": "shield",
+      "collocationEn": "safeguard biodiversity",
+      "collocationAz": "biomüxtəlifliyi qorumaq",
+      "exampleEn": "Strict coastal setbacks safeguard wetlands from speculative construction.",
+      "exampleAz": "Ciddi sahil qoruma zolaqları bataqlıqları spekulyativ tikintidən etibarlı müdafiə edir.",
+      "clozeBlankEn": "safeguard",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_fvn_buttress",
+      "en": "buttress",
+      "az": "dayaq olmaq (dəstəkləmək)",
+      "ipa": "/ˈbʌtrəs/",
+      "phoneticHintAz": "«BAT-rıs» — arqumenti və ya sistemi əlavə güc ilə möhkəmləndirmək",
+      "partOfSpeech": "verb",
+      "icon": "building",
+      "collocationEn": "buttress an argument",
+      "collocationAz": "arqumenti gücləndirmək",
+      "exampleEn": "Historical charts buttress the claim that rail investment boosts trade.",
+      "exampleAz": "Tarixi qrafiklər dəmir yolu sərmayəsinin ticarəti artırdığı iddiasına dayaq olur.",
+      "clozeBlankEn": "buttress",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_fvn_epitomize",
+      "en": "epitomize",
+      "az": "ən parlaq təcəssümü olmaq",
+      "ipa": "/ɪˈpɪtəmaɪz/",
+      "phoneticHintAz": "«i-PİT-ı-mayz» — bir üslubun və ya dəyərin ideal nümunəsini əks etdirmək",
+      "partOfSpeech": "verb",
+      "icon": "star",
+      "collocationEn": "epitomize craftsmanship",
+      "collocationAz": "ustalığın zirvəsi olmaq",
+      "exampleEn": "Hand-woven Karabakh carpets epitomize centuries of regional visual heritage.",
+      "exampleAz": "Əllə toxunmuş Qarabağ xalçaları əsrlərlə davam edən regional vizual irsin ən parlaq təcəssümüdür.",
+      "clozeBlankEn": "epitomize",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "arts"
+      ],
+      "acceptedEn": [
+        "epitomise"
+      ]
+    },
+    {
+      "id": "vlex_fvn_manifest",
+      "en": "manifest",
+      "az": "özünü büruzə vermək (görünmək)",
+      "ipa": "/ˈmænɪfest/",
+      "phoneticHintAz": "«MƏN-i-fest» — gizli problemin açıq əlamətlərlə ortaya çıxması",
+      "partOfSpeech": "verb",
+      "icon": "search",
+      "collocationEn": "manifest clearly",
+      "collocationAz": "açıq üzə çıxmaq",
+      "exampleEn": "Workplace stress can manifest as headaches long before formal burnout occurs.",
+      "exampleAz": "İş yeri stresi rəsmi tükənmədən xeyli əvvəl baş ağrıları şəklində özünü büruzə verə bilər.",
+      "clozeBlankEn": "manifest",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_fvn_proliferation",
+      "en": "proliferation",
+      "az": "sürətli yayılma (çoxalma)",
+      "ipa": "/prəˌlɪfəˈreɪʃən/",
+      "phoneticHintAz": "«prı-li-fı-REY-şın» — yeni cihaz, kanal və ya qurumların qısa müddətdə artması",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "proliferation of platforms",
+      "collocationAz": "platformaların çoxalması",
+      "exampleEn": "The proliferation of short-video apps has reshaped adolescent reading habits.",
+      "exampleAz": "Qısa video tətbiqlərinin sürətli yayılması yeniyetmələrin mütaliə vərdişlərini dəyişdirib.",
+      "clozeBlankEn": "proliferation",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_fvn_deterioration",
+      "en": "deterioration",
+      "az": "pisləşmə (keyfiyyət itkisi)",
+      "ipa": "/dɪˌtɪəriəˈreɪʃən/",
+      "phoneticHintAz": "«di-ti-ri-ı-REY-şın» — şəraitin, sağlamlığın və ya infrastrukturun geriləməsi",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "environmental deterioration",
+      "collocationAz": "ekoloji geriləmə",
+      "exampleEn": "Deferred maintenance inevitably accelerates the deterioration of older bridges.",
+      "exampleAz": "Təxirə salınan təmir köhnə körpülərin pisləşməsini qaçılmaz olaraq sürətləndirir.",
+      "clozeBlankEn": "deterioration",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_fvn_amelioration",
+      "en": "amelioration",
+      "az": "yaxşılaşma (yüngülləşmə)",
+      "ipa": "/əˌmiːliəˈreɪʃən/",
+      "phoneticHintAz": "«ı-mi-li-ı-REY-şın» — ağır sosial və ya ekoloji durumun tədricən düzəlməsi",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "amelioration of poverty",
+      "collocationAz": "çətinliyin azalması",
+      "exampleEn": "Rural electrification brought rapid amelioration to clinic operating hours.",
+      "exampleAz": "Kəndlərin elektrikləşdirilməsi klinikaların iş şəraitində sürətli yaxşılaşma gətirdi.",
+      "clozeBlankEn": "amelioration",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_mitigation",
+      "en": "mitigation",
+      "az": "yumşaltma (zərəri azaltma)",
+      "ipa": "/ˌmɪtɪˈɡeɪʃən/",
+      "phoneticHintAz": "«mi-ti-QEY-şın» — riskin və ya iqlim təsirinin şiddətini öncədən azaltma tədbiri",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "flood mitigation",
+      "collocationAz": "selin zərərini azaltma",
+      "exampleEn": "Urban sponge parks play a vital role in coastal flood mitigation.",
+      "exampleAz": "Şəhər süngər parkları sahil daşqınlarının zərərini yumşaltmaqda mühüm rol oynayır.",
+      "clozeBlankEn": "mitigation",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_fvn_curtailment",
+      "en": "curtailment",
+      "az": "ixtisar (məhdudlaşdırılma)",
+      "ipa": "/kɜːˈteɪlmənt/",
+      "phoneticHintAz": "«kö-TEYL-mınt» — xərclərin, xidmətlərin və ya hüquqların azaldılması",
+      "partOfSpeech": "noun",
+      "icon": "minimize",
+      "collocationEn": "curtailment of services",
+      "collocationAz": "xidmətlərin qısaldılması",
+      "exampleEn": "Commuters protested the sudden curtailment of late-night regional buses.",
+      "exampleAz": "Sərnişinlər gecə regional avtobuslarının qəfil ixtisarına etiraz etdilər.",
+      "clozeBlankEn": "curtailment",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_facilitation",
+      "en": "facilitation",
+      "az": "asanlaşdırma (təşkilati dəstək)",
+      "ipa": "/fəˌsɪlɪˈteɪʃən/",
+      "phoneticHintAz": "«fı-si-li-TEY-şın» — ticarətin, təlimin və ya dialoqun rahat irəliləməsini təmin etmə",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "trade facilitation",
+      "collocationAz": "ticarətin yüngülləşdirilməsi",
+      "exampleEn": "Digital customs facilitation cut border wait times by nearly half.",
+      "exampleAz": "Rəqəmsal gömrük asanlaşdırması sərhəd gözləmə müddətini təxminən yarıya endirdi.",
+      "clozeBlankEn": "facilitation",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_impediment",
+      "en": "impediment",
+      "az": "əngəl (maneə)",
+      "ipa": "/ɪmˈpedɪmənt/",
+      "phoneticHintAz": "«im-PED-i-mınt» — irəliləyişi ləngidən ciddi struktur çətinliyi",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "major impediment",
+      "collocationAz": "böyük maneə",
+      "exampleEn": "High childcare fees remain a major impediment to equal career progression.",
+      "exampleAz": "Yüksək uşaq bağçası xərcləri bərabər karyera yüksəlişinə böyük əngəl olaraq qalır.",
+      "clozeBlankEn": "impediment",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_fvn_culmination",
+      "en": "culmination",
+      "az": "zirvə nöqtəsi (yekun nəticə)",
+      "ipa": "/ˌkʌlmɪˈneɪʃən/",
+      "phoneticHintAz": "«kal-mi-NEY-şın» — illərlə çəkilən əməyin ən ali mərhələsi",
+      "partOfSpeech": "noun",
+      "icon": "trophy",
+      "collocationEn": "culmination of years",
+      "collocationAz": "illərin bəhrəsi",
+      "exampleEn": "The solo exhibition marked the culmination of ten years of ceramic research.",
+      "exampleAz": "Fərdi sərgi onillik keramika araşdırmasının zirvə nöqtəsi oldu.",
+      "clozeBlankEn": "culmination",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "arts"
+      ]
+    },
+    {
+      "id": "vlex_fvn_consolidation",
+      "en": "consolidation",
+      "az": "birləşmə (möhkəmlənmə)",
+      "ipa": "/kənˌsɒlɪˈdeɪʃən/",
+      "phoneticHintAz": "«kın-so-li-DEY-şın» — kiçik hissələrin daha güclü vahid sistemə çevrilməsi",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "memory consolidation",
+      "collocationAz": "yaddaşın möhkəmlənməsi",
+      "exampleEn": "Deep sleep is biologically crucial for long-term memory consolidation.",
+      "exampleAz": "Dərin yuxu uzunmüddətli yaddaşın möhkəmlənməsi üçün bioloji baxımdan həlledicidir.",
+      "clozeBlankEn": "consolidation",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_fvn_implementation",
+      "en": "implementation",
+      "az": "icra (tətbiq prosesi)",
+      "ipa": "/ˌɪmplɪmenˈteɪʃən/",
+      "phoneticHintAz": "«im-pli-men-TEY-şın» — qəbul edilmiş planın və qanunun həyata keçirilməsi",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "effective implementation",
+      "collocationAz": "səmərəli tətbiq",
+      "exampleEn": "Even well-designed reforms fail without consistent local implementation.",
+      "exampleAz": "Hətta yaxşı hazırlanmış islahatlar ardıcıl yerli icra olmadan uğursuz olur.",
+      "clozeBlankEn": "implementation",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_fvn_repercussion",
+      "en": "repercussion",
+      "az": "dolayı mənfi nəticə (əks-səda)",
+      "ipa": "/ˌriːpəˈkʌʃən/",
+      "phoneticHintAz": "«ri-pı-KA-şın» — bir addımın sonradan yaratdığı arzuolunmaz fəsad",
+      "partOfSpeech": "noun",
+      "icon": "waves",
+      "collocationEn": "far-reaching repercussions",
+      "collocationAz": "geniş fəsadlar",
+      "exampleEn": "Cutting preventive clinics today creates costly fiscal repercussions tomorrow.",
+      "exampleAz": "Bu gün profilaktik klinikaları bağlamaq sabah bahalı maliyyə fəsadları yaradır.",
+      "clozeBlankEn": "repercussions",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_ramification",
+      "en": "ramification",
+      "az": "mürəkkəb nəticə (şaxələnən təsir)",
+      "ipa": "/ˌræmɪfɪˈkeɪʃən/",
+      "phoneticHintAz": "«rə-mi-fi-KEY-şın» — qərarın müxtəlif sahələrə yayılan dolayı fəsadı",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "legal ramifications",
+      "collocationAz": "hüquqi təsirlər",
+      "exampleEn": "Lawmakers are still studying the copyright ramifications of synthetic music.",
+      "exampleAz": "Qanunvericilər hələ də sintetik musiqinin müəllif hüququ nəticələrini araşdırırlar.",
+      "clozeBlankEn": "ramifications",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_fvn_precursor",
+      "en": "precursor",
+      "az": "müjdəçi (əvvəl gələn əsas)",
+      "ipa": "/prɪˈkɜːsə/",
+      "phoneticHintAz": "«pri-KÖ-sı» — yeni mərhələyə yol açan əvvəlki hadisə və ya texnologiya",
+      "partOfSpeech": "noun",
+      "icon": "sunrise",
+      "collocationEn": "necessary precursor",
+      "collocationAz": "zəruri ilkin mərhələ",
+      "exampleEn": "Reliable regional railways served as the precursor to rapid industrial trade.",
+      "exampleAz": "Etibarlı regional dəmir yolları sürətli sənaye ticarətinin əvvəl gələn əsası oldu.",
+      "clozeBlankEn": "precursor",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_hallmark",
+      "en": "hallmark",
+      "az": "fərqləndirici əlamət (keyfiyyət nişanı)",
+      "ipa": "/ˈhɔːlmɑːk/",
+      "phoneticHintAz": "«HOL-mak» — yüksək səviyyəli işin və ya dövrün başlıca xüsusiyyəti",
+      "partOfSpeech": "noun",
+      "icon": "award",
+      "collocationEn": "hallmark of excellence",
+      "collocationAz": "üstünlüyün nişanəsi",
+      "exampleEn": "Clear paragraph transitions are the hallmark of Band 8 academic writing.",
+      "exampleAz": "Aydın abzas keçidləri Band 8 akademik yazının fərqləndirici əlamətidir.",
+      "clozeBlankEn": "hallmark",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_fvn_cornerstone",
+      "en": "cornerstone",
+      "az": "təməl daşı (əsas dayaq)",
+      "ipa": "/ˈkɔːnəstəʊn/",
+      "phoneticHintAz": "«KO-nı-stoun» — bütöv sistemin söykəndiyi ən vacib prinsip",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "cornerstone of policy",
+      "collocationAz": "siyasətin əsas dayağı",
+      "exampleEn": "Affordable primary education remains the cornerstone of upward social mobility.",
+      "exampleAz": "Əlçatan ibtidai təhsil sosial yüksəlişin təməl daşı olaraq qalır.",
+      "clozeBlankEn": "cornerstone",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_fvn_linchpin",
+      "en": "linchpin",
+      "az": "əsas bağlayıcı halqa",
+      "ipa": "/ˈlɪntʃpɪn/",
+      "phoneticHintAz": "«LİNÇ-pin» — sistemi bir arada saxlayan əvəzolunmaz şəxs və ya element",
+      "partOfSpeech": "noun",
+      "icon": "key",
+      "collocationEn": "linchpin of the supply chain",
+      "collocationAz": "təchizatın açar halqası",
+      "exampleEn": "Skilled nurses are the linchpin of every effective community hospital.",
+      "exampleAz": "İxtisaslı tibb bacıları hər səmərəli icma xəstəxanasının əsas bağlayıcı halqasıdır.",
+      "clozeBlankEn": "linchpin",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_fvn_panacea",
+      "en": "panacea",
+      "az": "hər dərdə dərman (universal həll)",
+      "ipa": "/ˌpænəˈsiːə/",
+      "phoneticHintAz": "«pə-nı-Sİ-ı» — adətən tənqidi kontekstdə «təkbaşına hər şeyi həll edən vasitə»",
+      "partOfSpeech": "noun",
+      "icon": "pill",
+      "collocationEn": "no magic panacea",
+      "collocationAz": "sehrli universal çarə yoxdur",
+      "exampleEn": "Classroom tablets can assist teachers, yet technology is no panacea.",
+      "exampleAz": "Sinif planşetləri müəllimlərə kömək edə bilər, amma texnologiya hər dərdə dərman deyil.",
+      "clozeBlankEn": "panacea",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_fvn_quandary",
+      "en": "quandary",
+      "az": "çətin seçim vəziyyəti (çıxılmazlıq)",
+      "ipa": "/ˈkwɒndəri/",
+      "phoneticHintAz": "«KWON-dı-ri» — hansı yolun doğru olduğuna qərar verməkdə çətinlik",
+      "partOfSpeech": "noun",
+      "icon": "question",
+      "collocationEn": "ethical quandary",
+      "collocationAz": "etik dilemmalı durum",
+      "exampleEn": "Planners face a quandary when green belts conflict with housing demand.",
+      "exampleAz": "Yaşıl qurşaqlar mənzil tələbatı ilə toqquşanda planlaşdırıcılar çətin seçim qarşısında qalırlar.",
+      "clozeBlankEn": "quandary",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_fvn_predicament",
+      "en": "predicament",
+      "az": "müşkül vəziyyət (çətin durum)",
+      "ipa": "/prɪˈdɪkəmənt/",
+      "phoneticHintAz": "«pri-DİK-ı-mınt» — çıxışı asan olmayan xoşagəlməz vəziyyət",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "financial predicament",
+      "collocationAz": "maliyyə çətinliyi",
+      "exampleEn": "Rising rents have placed young graduates in a tough financial predicament.",
+      "exampleAz": "Artan kirayələr gənc məzunları ağır maliyyə müşkülünə salıb.",
+      "clozeBlankEn": "predicament",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_stalemate",
+      "en": "stalemate",
+      "az": "dalana dirənmə (heç-heçə tıxanıqlıq)",
+      "ipa": "/ˈsteɪlmeɪt/",
+      "phoneticHintAz": "«STEYL-meyt» — heç bir tərəfin irəliləyə bilmədiyi danışıq durğunluğu",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "break the stalemate",
+      "collocationAz": "tıxanıqlığı açmaq",
+      "exampleEn": "Independent mediators stepped in to break the wage negotiation stalemate.",
+      "exampleAz": "Müstəqil vasitəçilər əməkhaqqı danışıqlarındakı dalana dirənməni aradan qaldırmaq üçün qoşuldular.",
+      "clozeBlankEn": "stalemate",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_fvn_impasse",
+      "en": "impasse",
+      "az": "çıxılmaz nöqtə (dayanmış proses)",
+      "ipa": "/ˈɪmpɑːs/",
+      "phoneticHintAz": "«İM-pas» — razılığa gəlmək mümkün olmadığından prosesin donması",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "reach an impasse",
+      "collocationAz": "dalana düşmək",
+      "exampleEn": "Border trade talks reached an impasse over agricultural inspection rules.",
+      "exampleAz": "Sərhəd ticarət danışıqları aqrar yoxlama qaydalarına görə çıxılmaz nöqtəyə çatdı.",
+      "clozeBlankEn": "impasse",
+      "register": "formal",
+      "ieltsTopics": [
+        "writing",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_fvn_watershed",
+      "en": "watershed",
+      "az": "tarixi dönüş mərhələsi",
+      "ipa": "/ˈwɔːtəʃed/",
+      "phoneticHintAz": "«WO-tı-şed» — «əvvəl» və «sonra»nı kəskin ayıran mühüm hadisə",
+      "partOfSpeech": "noun",
+      "icon": "waves",
+      "collocationEn": "watershed moment",
+      "collocationAz": "tarixi mərhələ",
+      "exampleEn": "Cheap battery storage represents a watershed moment for clean energy grids.",
+      "exampleAz": "Ucuz batareya saxlaması təmiz enerji şəbəkələri üçün tarixi dönüş mərhələsidir.",
+      "clozeBlankEn": "watershed",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_benchmarking",
+      "en": "benchmarking",
+      "az": "standartlarla müqayisəli qiymətləndirmə",
+      "ipa": "/ˈbentʃmɑːkɪŋ/",
+      "phoneticHintAz": "«BENÇ-ma-kin» — performansın ən yaxşı nümunələrlə ölçülməsi",
+      "partOfSpeech": "noun",
+      "icon": "target",
+      "collocationEn": "international benchmarking",
+      "collocationAz": "beynəlxalq müqayisə",
+      "exampleEn": "Transparent hospital benchmarking encourages clinics to share best safety practices.",
+      "exampleAz": "Şəffaf xəstəxana müqayisəli qiymətləndirməsi klinikaları ən yaxşı təhlükəsizlik təcrübələrini paylaşmağa təşviq edir.",
+      "clozeBlankEn": "benchmarking",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_fvn_recalibration",
+      "en": "recalibration",
+      "az": "yenidən tənzimləmə",
+      "ipa": "/ˌriːkælɪˈbreɪʃən/",
+      "phoneticHintAz": "«ri-kə-li-BREY-şın» — dəyişən şərtlərə uyğun olaraq strategiyanı dəqiqləşdirmə",
+      "partOfSpeech": "noun",
+      "icon": "wrench",
+      "collocationEn": "strategic recalibration",
+      "collocationAz": "strateji yeniləmə",
+      "exampleEn": "Post-pandemic commuting shifts prompted a full recalibration of bus timetables.",
+      "exampleAz": "Pandemiyadan sonrakı gediş-gəliş dəyişiklikləri avtobus cədvəllərinin tam yenidən tənzimlənməsinə səbəb oldu.",
+      "clozeBlankEn": "recalibration",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_fvn_reconciliation",
+      "en": "reconciliation",
+      "az": "uzlaşma (barışıq)",
+      "ipa": "/ˌrekənsɪliˈeɪʃən/",
+      "phoneticHintAz": "«re-kın-si-li-EY-şın» — ziddiyyətli tərəflərin və ya məlumatların razılığa gətirilməsi",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "reconciliation of interests",
+      "collocationAz": "maraqların uzlaşdırılması",
+      "exampleEn": "Public hearings support the reconciliation of neighborhood and developer priorities.",
+      "exampleAz": "İctimai dinləmələr məhəllə və inşaatçı prioritetlərinin uzlaşmasını dəstəkləyir.",
+      "clozeBlankEn": "reconciliation",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_fvn_dissemination",
+      "en": "dissemination",
+      "az": "geniş yayma (paylaşım)",
+      "ipa": "/dɪˌsemɪˈneɪʃən/",
+      "phoneticHintAz": "«di-se-mi-NEY-şın» — bilik və ya elmi məlumatların kütləyə çatdırılması",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "knowledge dissemination",
+      "collocationAz": "bilik paylaşımı",
+      "exampleEn": "Public libraries accelerate the dissemination of verified digital literacy guides.",
+      "exampleAz": "İctimai kitabxanalar yoxlanılmış rəqəmsal savadlılıq bələdçilərinin geniş yayılmasını sürətləndirir.",
+      "clozeBlankEn": "dissemination",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_fvn_circumvent",
+      "en": "circumvent",
+      "az": "yan keçmək (qaydadan yayınmaq)",
+      "ipa": "/ˌsɜːkəmˈvent/",
+      "phoneticHintAz": "«sö-kım-VENT» — məhdudiyyətə birbaşa tabe olmadan dolayısı yol tapmaq",
+      "partOfSpeech": "verb",
+      "icon": "compass",
+      "collocationEn": "circumvent regulations",
+      "collocationAz": "qaydalardan yayınmaq",
+      "exampleEn": "Shell companies are sometimes created to circumvent environmental safety rules.",
+      "exampleAz": "Saxta şirkətlər bəzən ekoloji təhlükəsizlik qaydalarından yan keçmək üçün yaradılır.",
+      "clozeBlankEn": "circumvent",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_fvn_attenuate",
+      "en": "attenuate",
+      "az": "zəiflətmək (şiddətini azaltmaq)",
+      "ipa": "/əˈtenjueɪt/",
+      "phoneticHintAz": "«ı-TEN-yu-eyt» — səs-küyün, riskin və ya siqnalın gücünü yumşaltmaq",
+      "partOfSpeech": "verb",
+      "icon": "minimize",
+      "collocationEn": "attenuate the shock",
+      "collocationAz": "sarsıntını yumşaltmaq",
+      "exampleEn": "Tree belts along highways help attenuate traffic noise for nearby homes.",
+      "exampleAz": "Magistrallar boyunca ağac zolaqları yaxın evlər üçün nəqliyyat səs-küyünü zəiflətməyə kömək edir.",
+      "clozeBlankEn": "attenuate",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "science"
+      ]
+    }
+  ]
+}

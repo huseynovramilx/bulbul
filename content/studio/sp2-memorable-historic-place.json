@@ -1,0 +1,127 @@
+{
+  "id": "sp2-memorable-historic-place",
+  "mode": "speaking_part2",
+  "cefrLevel": "B2",
+  "titleAz": "Unudulmaz Tarixi Məkan",
+  "titleEn": "A Historic Place That Left a Lasting Impression",
+  "topicAz": "Səyahət və Mədəniyyət (Part 2–3)",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Speaking Part 2",
+  "theme": "plum",
+  "icon": "landmark",
+  "estimatedMinutes": 8,
+  "targetWordCount": 160,
+  "promptEn": "Describe a historic building or old neighborhood you visited that made a strong impression on you.",
+  "promptAz": "Ziyarət etdiyiniz və sizdə güclü təəssürat buraxmış tarixi bir bina və ya qədim məhəlləni təsvir edin.",
+  "cuePointsEn": [
+    "Where the place is and when you visited it",
+    "What architectural or cultural details stood out",
+    "How you felt walking around there",
+    "Why you think places like this should be preserved"
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Məkanı təqdim et (15–20 san)",
+      "tipAz": "Konkret bir məkan (məs., Şəki Xan Sarayı və ya İçərişəhər) seçib səfər vaxtını deyin.",
+      "starterEn": "A historic landmark that has really stayed with me is..."
+    },
+    {
+      "headingAz": "2. Memarlıq və atmosfer (40–45 san)",
+      "tipAz": "Rənglər, səslər, naxışlar kimi hissiyyat detallarını C1 sifətlərlə («ornate, intricate, timeless») təsvir edin.",
+      "starterEn": "What immediately struck me was the intricate craftsmanship..."
+    },
+    {
+      "headingAz": "3. Şəxsi hiss və xatirə (30–40 san)",
+      "tipAz": "Məkanın sizdə yaratdığı əhvalı izah edin.",
+      "starterEn": "Standing in the shaded courtyard felt like a breath of fresh air compared with..."
+    },
+    {
+      "headingAz": "4. Niyə qorunmalıdır (20–25 san)",
+      "tipAz": "Gələcək nəsillər üçün əhəmiyyətini bağlayın.",
+      "starterEn": "Places like this stand the test of time and remind young people..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "craftsmanship",
+      "az": "sənətkarlıq (ustalıq)",
+      "phoneticHintAz": "«KRAFTS-mın-şip» — incə əl işi ustalığı",
+      "lexemeId": "vlex_art_craftsmanship"
+    },
+    {
+      "phraseEn": "intricate",
+      "az": "incə və mürəkkəb",
+      "phoneticHintAz": "«İN-tri-kıt» — zərif detallarla işlənmiş",
+      "lexemeId": "vlex_adj_intricate"
+    },
+    {
+      "phraseEn": "timeless",
+      "az": "zamansız",
+      "phoneticHintAz": "«TAYM-lıs» — həmişə dəyərli qalan",
+      "lexemeId": "vlex_art_timeless"
+    },
+    {
+      "phraseEn": "off the beaten track",
+      "az": "turist kütləsindən uzaq",
+      "phoneticHintAz": "«of zı Bİ-tın trək» — sakit, kəşf olunmamış guşə",
+      "lexemeId": "vlex_idm_off_the_beaten_track"
+    },
+    {
+      "phraseEn": "stand the test of time",
+      "az": "zamanın sınağından çıxmaq",
+      "phoneticHintAz": "«stənd zı test ıv taym» — əsrlərə tab gətirmək",
+      "lexemeId": "vlex_idm_stand_the_test_of_time"
+    },
+    {
+      "phraseEn": "evoke",
+      "az": "xatirə və hiss oyatmaq",
+      "phoneticHintAz": "«i-VOUK» — duyğu canlandırmaq",
+      "lexemeId": "vlex_art_evoke"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "Part 3: Should governments spend taxpayer money restoring old buildings when cities need new apartments?",
+    "Part 3: How does tourism change local people's attitude toward their own history?"
+  ],
+  "modelAnswerParagraphs": [
+    "A historic place that left an unforgettable mark on me is the Palace of the Shaki Khans in northern Azerbaijan. I visited it with two university friends last autumn, taking an early weekend train into the foothills just as the walnut trees were turning golden.",
+    "Although the building itself is fairly compact, the level of craftsmanship is astonishing. Its entire front wall is filled with intricate stained-glass shebeke windows fitted together without a single nail or drop of glue. When afternoon sunlight passed through those tiny red, cobalt, and emerald panes, it cast glowing geometric patterns across the interior frescoes. Walking down the quiet cobbled lanes nearby — a few blocks off the beaten track — felt calm and almost timeless.",
+    "For me, visiting in person managed to evoke a far deeper sense of history than any textbook chapter ever had. You could genuinely picture eighteenth-century artisans spending months perfecting a single wooden frame.",
+    "That is why conserving monuments that stand the test of time matters so much: once delicate regional skills disappear, no modern concrete replica can replace them."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "just as the walnut trees were turning golden",
+      "noteAz": "Təbii zaman bağlaması («just as...») və vizual detal Band 8 təsvir gücü verir."
+    },
+    {
+      "excerptEn": "a few blocks off the beaten track",
+      "noteAz": "Düzgün yerdə işlənmiş səyahət idiomu."
+    },
+    {
+      "excerptEn": "conserving monuments that stand the test of time",
+      "noteAz": "Part 2 çıxışını cəmiyyət səviyyəli ümumiləşdirmə ilə güclü bitirir."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "fc",
+      "criterionAz": "Səlislik və Axıcılıq (Fluency & Coherence)",
+      "checkAz": "Uzun fasiləsiz danışdım və hadisəni məntiqi ardıcıllıqla bağladım."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Zənginlik (Lexical Resource)",
+      "checkAz": "Hədəf idiom və təbii ifadələrdən ən azı 4-nü məcbur etmədən istifadə etdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Dəqiqlik (Grammatical Range)",
+      "checkAz": "Keçmiş, indiki və şərt strukturlarını (would / if / used to) qarışdıraraq işlətdim."
+    },
+    {
+      "id": "pr",
+      "criterionAz": "Tələffüz və İntonasiya (Pronunciation)",
+      "checkAz": "Model cavabı dinləyib vurğulu sözləri və fasilələri ucadan təkrarladım."
+    }
+  ]
+}

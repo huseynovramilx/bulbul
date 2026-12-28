@@ -1,0 +1,138 @@
+{
+  "id": "wt2-cultural-heritage-tourism",
+  "mode": "writing_task2",
+  "cefrLevel": "C1",
+  "titleAz": "Mədəni İrsin Qorunması və Kütləvi Turizm",
+  "titleEn": "Preserving Cultural Heritage Under Mass Tourism",
+  "topicAz": "Mədəniyyət və Turizm",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Task 2 Problem-Solution",
+  "theme": "plum",
+  "icon": "landmark",
+  "estimatedMinutes": 25,
+  "targetWordCount": 250,
+  "promptEn": "Historic cities and ancient monuments attract record numbers of tourists each year, yet mass tourism often damages local heritage and drives out longtime residents. What are the main causes of this problem, and what practical measures can cities take?",
+  "promptAz": "Tarixi şəhərlər və qədim abidələr hər il rekord sayda turist cəlb edir, lakin kütləvi turizm tez-tez yerli irsə zərər vurur və yerli sakinləri sıxışdırır. Bu problemin əsas səbəbləri nələrdir və şəhərlər hansı praktik tədbirlər görə bilər?",
+  "cuePointsEn": [
+    "Identify key drivers such as short-term rentals, seasonal crowding, and viral spots.",
+    "Propose realistic remedies: timed ticketing, artisan support, and regional dispersal.",
+    "Maintain formal academic register throughout."
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Giriş (45–55 söz)",
+      "tipAz": "Turizmin iqtisadi faydası ilə tarixi irsə təzyiq arasındakı ziddiyyəti qısa təsvir edin.",
+      "starterEn": "While cultural tourism generates vital income for historic towns, unchecked visitor flows increasingly threaten fragile monuments..."
+    },
+    {
+      "headingAz": "2. Əsas Abzas 1 — Problemin kökləri (90–100 söz)",
+      "tipAz": "Qısamüddətli kirayə platformaları, sosial media kütləviliyi və yerli sənətkarların sıxışdırılmasını analiz edin.",
+      "starterEn": "Two primary factors underlie this deterioration: unregulated short-term rentals and highly concentrated seasonal demand..."
+    },
+    {
+      "headingAz": "3. Əsas Abzas 2 — Praktik həllər (95–105 söz)",
+      "tipAz": "Saatlıq bilet kvotaları, yerli bərpa fondları və regional marşrutların təşviqini təklif edin.",
+      "starterEn": "To conserve living heritage without sacrificing hospitality jobs, municipalities should implement targeted visitor management..."
+    },
+    {
+      "headingAz": "4. Nəticə (35–45 söz)",
+      "tipAz": "Şəhərin canlı mədəniyyətinin qorunmasını yekunlaşdırın.",
+      "starterEn": "In summary, protecting ancient districts demands firm rental rules and thoughtful dispersal of visitors..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "conserve",
+      "az": "mühafizə etmək",
+      "phoneticHintAz": "«kın-SÖRV» — abidəni dağılmadan qorumaq",
+      "lexemeId": "vlex_art_conserve"
+    },
+    {
+      "phraseEn": "craftsmanship",
+      "az": "sənətkarlıq (ustalıq)",
+      "phoneticHintAz": "«KRAFTS-mın-şip» — ənənəvi əl işi ustalığı",
+      "lexemeId": "vlex_art_craftsmanship"
+    },
+    {
+      "phraseEn": "impose restrictions",
+      "az": "məhdudiyyətlər tətbiq etmək",
+      "phoneticHintAz": "«im-POUZ ri-STRİK-şınz» — qaydalarla çərçivəyə salmaq",
+      "lexemeId": "vlex_col_impose_restrictions"
+    },
+    {
+      "phraseEn": "bolster the economy",
+      "az": "iqtisadiyyatı möhkəmləndirmək",
+      "phoneticHintAz": "«BOUL-stı zi i-KON-ı-mi» — yerli gəliri gücləndirmək",
+      "lexemeId": "vlex_col_bolster_the_economy"
+    },
+    {
+      "phraseEn": "fragile",
+      "az": "kövrək (həssas)",
+      "phoneticHintAz": "«FRƏC-ayl» — asanlıqla zədələnə bilən",
+      "lexemeId": "vlex_adj_fragile"
+    },
+    {
+      "phraseEn": "deterioration",
+      "az": "pisləşmə (aşınma)",
+      "phoneticHintAz": "«di-ti-ri-ı-REY-şın» — keyfiyyətin geriləməsi",
+      "lexemeId": "vlex_fvn_deterioration"
+    },
+    {
+      "phraseEn": "reconcile differences",
+      "az": "maraqları uzlaşdırmaq",
+      "phoneticHintAz": "«REK-ın-sayl DİF-rın-siz» — fərqli tərəfləri barışdırmaq",
+      "lexemeId": "vlex_col_reconcile_differences"
+    },
+    {
+      "phraseEn": "artisan",
+      "az": "sənətkar (usta)",
+      "phoneticHintAz": "«a-ti-ZƏN» — ənənəvi əl işi ustası",
+      "lexemeId": "vlex_art_artisan"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "Should international visitors pay higher entry fees than local citizens at historic sites?",
+    "How can digital virtual tours reduce physical wear on fragile monuments?"
+  ],
+  "modelAnswerParagraphs": [
+    "International travel can bolster the economy of historic cities, funding museums and sustaining local hospitality jobs. However, surging visitor volumes have accelerated the physical deterioration of fragile stone quarters while pricing longtime families out of central neighborhoods. Understanding the structural drivers of overtourism allows municipalities to protect living heritage without closing their doors to guests.",
+    "The root causes stem mainly from unregulated accommodation platforms and viral travel itineraries. When landlords convert residential flats into short-term holiday lets, housing supply shrinks and traditional grocery shops give way to identical souvenir stalls. Simultaneously, social media concentrates millions of sightseers into a handful of iconic alleys during peak summer months, causing severe crowding, noise, and accelerated wear on centuries-old stonework. Without local residents and active artisan workshops, an old town risks becoming an empty stage set.",
+    "Fortunately, cities can reconcile differences between economic vitality and preservation through smart regulation. First, local councils should impose restrictions on the number of days residential homes may be rented to tourists, protecting community stability. Second, timed digital entry tickets for popular monuments spread foot traffic smoothly across seasons while channeling small visitor fees directly into funds that conserve historic facades and support traditional craftsmanship. Promoting regional rail routes to lesser-known craft towns also relieves pressure on crowded capitals. Requiring tour operators to partner with certified local guides also keeps more tourism spending inside neighborhood households.",
+    "In conclusion, overtourism arises when visitor growth outruns local infrastructure and housing rules. By capping short-term rentals, pricing peak access thoughtfully, and championing authentic regional culture, cities can welcome travelers while keeping their heritage vibrant for generations."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "Without local residents and active artisan workshops, an old town risks becoming an empty stage set.",
+      "noteAz": "Yadda qalan bədii metafora («empty stage set») akademik tonda təsirli arqument qurur."
+    },
+    {
+      "excerptEn": "reconcile differences between economic vitality and preservation through smart regulation",
+      "noteAz": "Band 8 problem-həll keçidi — həm iqtisadiyyatı, həm irsi balanslaşdırır."
+    },
+    {
+      "excerptEn": "channeling small visitor fees directly into funds that conserve historic facades",
+      "noteAz": "Konkret, icra edilə bilən siyasət mexanizmi (ümumi şüar yerinə)."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "tr",
+      "criterionAz": "Tapşırığa Tam Cavab (Task Response)",
+      "checkAz": "Sualın bütün hissələrinə aydın mövqe və konkret nümunələrlə cavab verdim."
+    },
+    {
+      "id": "cc",
+      "criterionAz": "Məntiqi Ardıcıllıq (Coherence & Cohesion)",
+      "checkAz": "Hər abzasın aydın giriş cümləsi var və fikirlər təbii bağlayıcılarla axır."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Ehtiyat (Lexical Resource)",
+      "checkAz": "Hədəf akademik sözlərdən və sabit birləşmələrdən ən azı 4-nü yerində işlətdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Çeşidlilik (Grammatical Range)",
+      "checkAz": "Mürəkkəb cümlələr, ehtiyatlı ifadələr (hedging) və düzgün zaman uzlaşması qurdum."
+    }
+  ]
+}

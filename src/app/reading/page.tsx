@@ -166,6 +166,22 @@ export default function ReadingCatalogPage() {
             Hər mətndə kliklənən lüğət izahları, 1.0x / 0.72x səsli dinləmə və
             True / False / Not Given, Parafraz və Xülasə sualları var.
           </p>
+          <div style={{ display: "flex", justifyContent: "flex-end", marginTop: 2 }}>
+            <Link
+              href="/studio"
+              id="reading-to-studio-link"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 4,
+                fontSize: "0.78rem",
+                fontWeight: 900,
+                color: "var(--lapis-600)",
+              }}
+            >
+              Yazı &amp; Danışıq Studiyası <ArrowRight size={13} />
+            </Link>
+          </div>
         </section>
 
         <div style={{ position: "relative" }}>

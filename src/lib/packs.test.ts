@@ -16,10 +16,10 @@ import { gradeAnswer } from "./grader";
 import { createInitialSrsState, type LexemeSrsState, updateSm2 } from "./srs";
 
 describe("Thematic Vocabulary Packs (packs.ts)", () => {
-  it("loads catalog metadata for all 28 packs totaling 1,400 net-new words", () => {
-    expect(VOCAB_PACK_CATALOG.length).toBe(28);
-    expect(TOTAL_PACK_WORDS).toBe(1400);
-    expect(Object.keys(PACK_ID_BY_LEXEME_ID).length).toBe(1400);
+  it("loads catalog metadata for all 41 packs totaling 2,050 net-new words", () => {
+    expect(VOCAB_PACK_CATALOG.length).toBe(41);
+    expect(TOTAL_PACK_WORDS).toBe(2050);
+    expect(Object.keys(PACK_ID_BY_LEXEME_ID).length).toBe(2050);
     expect(VOCAB_PACK_CATALOG.map((p) => p.id)).toEqual([
       "a2-home-everyday",
       "a2-food-cooking",
@@ -49,14 +49,28 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
       "b2-ielts-education-research",
       "b2-idioms-speaking",
       "b2-collocations-writing",
+      "c1-data-trends",
+      "c1-academic-argument",
+      "c1-precise-adjectives",
+      "c1-formal-verbs-nouns",
+      "c1-global-politics",
+      "c1-finance-markets",
+      "c1-law-ethics",
+      "c1-ai-future-work",
+      "c1-climate-sustainability",
+      "c1-medicine-bioethics",
+      "c1-media-rhetoric",
+      "c1-sociology-demographics",
+      "c1-phrasal-verbs-advanced",
     ]);
     expect(isPackLexemeId("vlex_home_kitchen")).toBe(true);
     expect(isPackLexemeId("vlex_acv_allocate")).toBe(true);
     expect(isPackLexemeId("vlex_col_pose_a_threat")).toBe(true);
+    expect(isPackLexemeId("vlex_dat_trajectory")).toBe(true);
     expect(isPackLexemeId("lex_hello")).toBe(false);
   });
 
-  it("lazily loads and validates all 28 packs and keeps hints clean of raw IPA, spoilers, and mid-word clozes", async () => {
+  it("lazily loads and validates all 41 packs and keeps hints clean of raw IPA, spoilers, and mid-word clozes", async () => {
     const rawIpaRe = /[ðθʃʒŋæʌɔʊɪɜɑ]/;
 
     for (const meta of VOCAB_PACK_CATALOG) {
@@ -118,6 +132,10 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
     expect(b2Recs).toHaveLength(3);
     expect(b2Recs.every((p) => p.cefrLevel === "B2")).toBe(true);
 
+    const c1Recs = getRecommendedPacksForCefr("C1", 3);
+    expect(c1Recs).toHaveLength(3);
+    expect(c1Recs.every((p) => p.cefrLevel === "C1")).toBe(true);
+
     const now = new Date("2026-12-22T12:00:00.000Z");
     let strongState = createInitialSrsState("vlex_eco_inflation", now);
     strongState = updateSm2(strongState, "vlex_eco_inflation", 5, now);
@@ -138,7 +156,7 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
       },
       now
     );
-    expect(progress.totalPackWords).toBe(1400);
+    expect(progress.totalPackWords).toBe(2050);
     expect(progress.strongPackWords).toBe(1);
     expect(progress.learnedPackWords).toBe(1);
     expect(progress.weakPackWordIds).toEqual(["vlex_acv_allocate"]);

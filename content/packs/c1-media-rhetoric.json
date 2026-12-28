@@ -1,0 +1,962 @@
+{
+  "id": "c1-media-rhetoric",
+  "cefrLevel": "C1",
+  "titleAz": "Media, Jurnalistika və İnandırma Ritorikası",
+  "titleEn": "Media, Journalism & Persuasive Rhetoric",
+  "descriptionAz": "Fakt yoxlaması, rəqəmsal informasiya mühiti, mətbuat modelləri və ritorik üsullar üçün 50 C1 sözü.",
+  "theme": "copper",
+  "icon": "newspaper",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Media",
+  "words": [
+    {
+      "id": "vlex_mdr_ad_revenue",
+      "en": "ad revenue",
+      "az": "reklam gəliri",
+      "ipa": "/æd ˈrevənjuː/",
+      "phoneticHintAz": "«əd REV-ı-nyu» — qəzet və platformaların elan yerləşdirməkdən qazandığı maliyyə",
+      "partOfSpeech": "phrase",
+      "icon": "coin",
+      "collocationEn": "declining ad revenue",
+      "collocationAz": "azalan elan qazancı",
+      "exampleEn": "Falling print ad revenue pushed regional newspapers to build loyal digital memberships.",
+      "exampleAz": "Çap reklam gəlirinin azalması regional qəzetləri sadiq rəqəmsal üzvlük qurmağa sövq etdi.",
+      "clozeBlankEn": "ad revenue",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_mdr_investigative_journalism",
+      "en": "investigative journalism",
+      "az": "araşdırmaçı jurnalistika",
+      "ipa": "/ɪnˈvestɪɡətɪv ˈdʒɜːnəlɪzəm/",
+      "phoneticHintAz": "«in-VES-ti-qı-tiv CÖ-nı-li-zım» — gizli korrupsiya və ictimai problemləri dərindən üzə çıxaran mətbuat",
+      "partOfSpeech": "phrase",
+      "icon": "search",
+      "collocationEn": "fund investigative journalism",
+      "collocationAz": "dərin araşdırmaları maliyyələşdirmək",
+      "exampleEn": "Subscriber support helps independent newsrooms sustain costly investigative journalism.",
+      "exampleAz": "Abunəçi dəstəyi müstəqil redaksiyalara bahalı araşdırmaçı jurnalistikanı davam etdirməyə kömək edir.",
+      "clozeBlankEn": "investigative journalism",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_mdr_fact_checking",
+      "en": "fact-checking",
+      "az": "fakt yoxlaması",
+      "ipa": "/ˈfæktˌtʃekɪŋ/",
+      "phoneticHintAz": "«FƏKT çe-kin» — dərc olunmazdan əvvəl statistik və tarixi iddiaların etibarlı mənbələrlə təsdiqlənməsi",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "rigorous fact-checking",
+      "collocationAz": "dəqiq fakt təsdiqi",
+      "exampleEn": "Pre-publication fact-checking protects public trust during fast-moving election coverage.",
+      "exampleAz": "Dərcdən əvvəl fakt yoxlaması sürətli seçki işıqlandırması zamanı ictimai etimadı qoruyur.",
+      "clozeBlankEn": "fact-checking",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_mdr_sponsored_content",
+      "en": "sponsored content",
+      "az": "sponsorlu məzmun",
+      "ipa": "/ˈspɒnsəd ˈkɒntent/",
+      "phoneticHintAz": "«SPON-sıd KON-tent» — brendin maliyyələşdirdiyi, açıq qeyd olunmalı tanıtım yazısı",
+      "partOfSpeech": "phrase",
+      "icon": "tag",
+      "collocationEn": "disclose sponsored content",
+      "collocationAz": "ödənişli tanıtımı açıqlamaq",
+      "exampleEn": "Clear disclosure tags ensure followers can separate honest reviews from sponsored content.",
+      "exampleAz": "Aydın nişanlar izləyicilərin səmimi rəyləri sponsorlu məzmundan ayırmasını təmin edir.",
+      "clozeBlankEn": "sponsored content",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_mdr_propaganda",
+      "en": "propaganda",
+      "az": "təbliğat (birtərəfli təsir)",
+      "ipa": "/ˌprɒpəˈɡændə/",
+      "phoneticHintAz": "«pro-pı-QƏN-dı» — kütlənin rəyini yönləndirmək üçün emosional və tərəfli informasiya",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "recognize propaganda",
+      "collocationAz": "birtərəfli təsiri tanımaq",
+      "exampleEn": "History classes teach students to compare primary archives against wartime propaganda.",
+      "exampleAz": "Tarix dərsləri şagirdlərə ilkin arxivləri müharibə dövrü təbliğatı ilə müqayisə etməyi öyrədir.",
+      "clozeBlankEn": "propaganda",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_mdr_deplatforming",
+      "en": "deplatforming",
+      "az": "platformadan uzaqlaşdırılma",
+      "ipa": "/diːˈplætfɔːmɪŋ/",
+      "phoneticHintAz": "«di-PLƏT-fo-min» — qayda pozuntusuna görə hesabın əsas sosial şəbəkələrdən silinməsi",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "debates over deplatforming",
+      "collocationAz": "hesab bloklanması mübahisələri",
+      "exampleEn": "Researchers examine how deplatforming affects the spread of coordinated financial scams.",
+      "exampleAz": "Tədqiqatçılar platformadan uzaqlaşdırılmanın koordinasiyalı maliyyə fırıldaqlarının yayılmasına təsirini araşdırırlar.",
+      "clozeBlankEn": "deplatforming",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_filter_bubble",
+      "en": "filter bubble",
+      "az": "filtr köpüyü (alqoritmik daralma)",
+      "ipa": "/ˈfɪltə ˈbʌbəl/",
+      "phoneticHintAz": "«FİL-tı BAB-ıl» — tövsiyə alqoritmlərinin istifadəçiyə yalnız bəyəndiyi mövzuları göstərməsi",
+      "partOfSpeech": "phrase",
+      "icon": "laptop",
+      "collocationEn": "burst the filter bubble",
+      "collocationAz": "alqoritmik daralmanı aşmaq",
+      "exampleEn": "Recommendation feeds can trap curious teenagers inside a narrow filter bubble.",
+      "exampleAz": "Tövsiyə lentləri maraqlı yeniyetmələri dar filtr köpüyünün içinə sala bilər.",
+      "clozeBlankEn": "filter bubble",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_clickbait",
+      "en": "clickbait",
+      "az": "klik-tələ başlıq",
+      "ipa": "/ˈklɪkbeɪt/",
+      "phoneticHintAz": "«KLİK-beyt» — diqqət çəkib keçid qazanmaq üçün şişirdilmiş, aldadıcı sərlövhə",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "resist clickbait headlines",
+      "collocationAz": "şişirdilmiş sərlövhələrə aldanmamaq",
+      "exampleEn": "Sensational clickbait headlines erode reader loyalty over the long run.",
+      "exampleAz": "Sensasiyalı klik-tələ başlıqlar uzunmüddətli dövrdə oxucu sadiqliyini aşındırır.",
+      "clozeBlankEn": "clickbait",
+      "register": "neutral",
+      "ieltsTopics": [
+        "media",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_sensationalism",
+      "en": "sensationalism",
+      "az": "sensasiyaçılıq (həyəcan şişirtməsi)",
+      "ipa": "/senˈseɪʃənəlɪzəm/",
+      "phoneticHintAz": "«sen-SEY-şın-ı-li-zım» — dəqiqlik əvəzinə şok effekti və qorxu üzərində xəbər qurma",
+      "partOfSpeech": "noun",
+      "icon": "flame",
+      "collocationEn": "avoid sensationalism",
+      "collocationAz": "şok ovçuluğundan qaçmaq",
+      "exampleEn": "Medical reporters must avoid sensationalism when covering early laboratory findings.",
+      "exampleAz": "Tibbi müxbirlər ilkin laboratoriya nəticələrini işıqlandırarkən sensasiyaçılıqdan qaçmalıdırlar.",
+      "clozeBlankEn": "sensationalism",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_mdr_podcasting",
+      "en": "podcasting",
+      "az": "podkast yayımı (səsli proqramçılıq)",
+      "ipa": "/ˈpɒdkɑːstɪŋ/",
+      "phoneticHintAz": "«POD-ka-stin» — dinləyicilərin yolda izlədiyi uzunmüddətli audio müsahibə və dərs formatı",
+      "partOfSpeech": "noun",
+      "icon": "headphones",
+      "collocationEn": "educational podcasting",
+      "collocationAz": "maarifləndirici audio proqramçılıq",
+      "exampleEn": "Independent podcasting has revived long-form science and history interviews worldwide.",
+      "exampleAz": "Müstəqil podkast yayımı dünya üzrə uzun elmi və tarixi müsahibələri yenidən canlandırıb.",
+      "clozeBlankEn": "podcasting",
+      "register": "neutral",
+      "ieltsTopics": [
+        "media",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_mdr_broadsheet",
+      "en": "broadsheet",
+      "az": "ciddi analitik qəzet",
+      "ipa": "/ˈbrɔːdʃiːt/",
+      "phoneticHintAz": "«BROD-şit» — dərin iqtisadi, siyasi və mədəni icmallarla tanınan ənənəvi mətbuat",
+      "partOfSpeech": "noun",
+      "icon": "newspaper",
+      "collocationEn": "quality broadsheet",
+      "collocationAz": "mötəbər nəşr",
+      "exampleEn": "Weekend broadsheet supplements still attract readers who enjoy long-form essays.",
+      "exampleAz": "Həftəsonu ciddi analitik qəzet əlavələri hələ də uzun esseləri sevən oxucuları cəlb edir.",
+      "clozeBlankEn": "broadsheet",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_mdr_paywall",
+      "en": "paywall",
+      "az": "ödənişli giriş səddi",
+      "ipa": "/ˈpeɪwɔːl/",
+      "phoneticHintAz": "«PEY-wol» — məqaləni oxumaq üçün abunəlik tələb edən rəqəmsal məhdudiyyət",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "digital paywall",
+      "collocationAz": "abunəlik məhdudiyyəti",
+      "exampleEn": "A metered paywall lets casual visitors read three articles monthly before subscribing.",
+      "exampleAz": "Limitli ödənişli giriş səddi ziyarətçilərə abunə olmazdan əvvəl ayda üç məqalə oxumağa imkan verir.",
+      "clozeBlankEn": "paywall",
+      "register": "neutral",
+      "ieltsTopics": [
+        "media",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_mdr_native_advertising",
+      "en": "native advertising",
+      "az": "gizli (məzmuna bənzər) reklam",
+      "ipa": "/ˈneɪtɪv ˈædvətaɪzɪŋ/",
+      "phoneticHintAz": "«NEY-tiv ƏD-vı-tay-zin» — xəbər məqaləsi görünüşündə təqdim olunan sponsorlu material",
+      "partOfSpeech": "phrase",
+      "icon": "tag",
+      "collocationEn": "label native advertising",
+      "collocationAz": "sponsorlu yazını aydın göstərmək",
+      "exampleEn": "Media ethics codes demand clear badges so readers immediately spot native advertising.",
+      "exampleAz": "Media etikası qaydaları oxucuların gizli reklamı dərhal seçməsi üçün aydın işarələr tələb edir.",
+      "clozeBlankEn": "native advertising",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_mdr_virality",
+      "en": "virality",
+      "az": "viral yayılma sürəti",
+      "ipa": "/vaɪˈræləti/",
+      "phoneticHintAz": "«vay-RƏL-ı-ti» — məzmunun qısa zamanda milyonlarla paylaşım toplaması xüsusiyyəti",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "chase virality",
+      "collocationAz": "kütləvi paylaşım dalınca qaçmaq",
+      "exampleEn": "Platforms optimized purely for virality tend to reward outrage over calm explanation.",
+      "exampleAz": "Yalnız viral yayılma sürətinə köklənmiş platformalar sakit izahdan çox qəzəbi mükafatlandırmağa meyllidir.",
+      "clozeBlankEn": "virality",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_content_moderation",
+      "en": "content moderation",
+      "az": "məzmun moderasiyası (nəzarəti)",
+      "ipa": "/ˈkɒntent ˌmɒdəˈreɪʃən/",
+      "phoneticHintAz": "«KON-tent mo-dı-REY-şın» — zərərli, saxta və ya təhqiramiz paylaşımların yoxlanıb silinməsi",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "transparent content moderation",
+      "collocationAz": "şəffaf platforma nəzarəti",
+      "exampleEn": "Consistent content moderation in smaller languages remains a challenge for global apps.",
+      "exampleAz": "Kiçik dillərdə ardıcıl məzmun moderasiyası qlobal tətbiqlər üçün hələ də çətinlik olaraq qalır.",
+      "clozeBlankEn": "content moderation",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_censorship",
+      "en": "censorship",
+      "az": "senzura (qadağa)",
+      "ipa": "/ˈsensəʃɪp/",
+      "phoneticHintAz": "«SEN-sı-şip» — kitab, film və ya xəbərin yayılmasına rəsmi nəzarət və məhdudiyyət",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "resist censorship",
+      "collocationAz": "məhdudiyyətlərə qarşı çıxmaq",
+      "exampleEn": "Free public archives guard scientific records against arbitrary censorship.",
+      "exampleAz": "Açıq ictimai arxivlər elmi qeydləri özbaşına senzuradan qoruyur.",
+      "clozeBlankEn": "censorship",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_mdr_self_censorship",
+      "en": "self-censorship",
+      "az": "özünüsenzura",
+      "ipa": "/ˌselfˈsensəʃɪp/",
+      "phoneticHintAz": "«self SEN-sı-şip» — təzyiq və ya tənqid qorxusu ilə müəllifin öz sözlərini məhdudlaşdırması",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "fear-driven self-censorship",
+      "collocationAz": "çəkinmədən doğan susqunluq",
+      "exampleEn": "Harsh online harassment can push thoughtful scholars into reluctant self-censorship.",
+      "exampleAz": "Sərt onlayn təzyiqlər düşüncəli alimləri istəmədən özünüsenzuraya sövq edə bilər.",
+      "clozeBlankEn": "self-censorship",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_anonymous_source",
+      "en": "anonymous source",
+      "az": "anonim mənbə",
+      "ipa": "/əˈnɒnɪməs sɔːs/",
+      "phoneticHintAz": "«ı-NON-i-mıs sos» — təhlükəsizliyi naminə adı gizli saxlanılan məlumat verən şəxs",
+      "partOfSpeech": "phrase",
+      "icon": "user",
+      "collocationEn": "corroborate an anonymous source",
+      "collocationAz": "gizli mənbəni təsdiqləmək",
+      "exampleEn": "Responsible editors corroborate claims from any anonymous source with written records.",
+      "exampleAz": "Məsuliyyətli redaktorlar istənilən anonim mənbənin iddialarını yazılı sənədlərlə təsdiqləyirlər.",
+      "clozeBlankEn": "anonymous source",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_mdr_off_the_record",
+      "en": "off the record",
+      "az": "qeyri-rəsmi (dərc olunmamaq şərtilə)",
+      "ipa": "/ɒf ðə ˈrekɔːd/",
+      "phoneticHintAz": "«of zı REK-od» — jurnalistə yalnız arxa planı anlamaq üçün verilən, sitat gətirilməyən söhbət",
+      "partOfSpeech": "phrase",
+      "icon": "mic",
+      "collocationEn": "speak off the record",
+      "collocationAz": "mətbuatdan kənar danışmaq",
+      "exampleEn": "Officials sometimes brief reporters off the record to clarify technical policy drafts.",
+      "exampleAz": "Rəsmilər texniki siyasət layihələrini aydınlaşdırmaq üçün bəzən müxbirlərlə qeyri-rəsmi danışırlar.",
+      "clozeBlankEn": "off the record",
+      "register": "neutral",
+      "ieltsTopics": [
+        "media",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_mdr_press_briefing",
+      "en": "press briefing",
+      "az": "mətbuat brifinqi",
+      "ipa": "/pres ˈbriːfɪŋ/",
+      "phoneticHintAz": "«pres BRİ-fin» — qurum sözçüsünün jurnalistlərə qısa məlumat verib sualları cavabladığı görüş",
+      "partOfSpeech": "phrase",
+      "icon": "mic",
+      "collocationEn": "daily press briefing",
+      "collocationAz": "gündəlik mətbuat açıqlaması",
+      "exampleEn": "The transport spokesperson answered commuters' questions at the noon press briefing.",
+      "exampleAz": "Nəqliyyat sözçüsü günorta mətbuat brifinqində sərnişinlərin suallarını cavablandırdı.",
+      "clozeBlankEn": "press briefing",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_mdr_framing",
+      "en": "framing",
+      "az": "çərçivələmə (təqdimat bucağı)",
+      "ipa": "/ˈfreɪmɪŋ/",
+      "phoneticHintAz": "«FREY-min» — eyni faktın seçilmiş sözlər və vurğu ilə fərqli təsir yaratması",
+      "partOfSpeech": "noun",
+      "icon": "camera",
+      "collocationEn": "media framing",
+      "collocationAz": "xəbər təqdimat bucağı",
+      "exampleEn": "Studies show that framing a tax as a climate investment raises public support.",
+      "exampleAz": "Araşdırmalar göstərir ki, vergini iqlim sərmayəsi kimi çərçivələmə ictimai dəstəyi artırır.",
+      "clozeBlankEn": "framing",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_agenda_setting",
+      "en": "agenda-setting",
+      "az": "gündəm müəyyənləşdirmə",
+      "ipa": "/əˈdʒendə ˈsetɪŋ/",
+      "phoneticHintAz": "«ı-CEN-dı SET-in» — medianın cəmiyyətin hansı mövzuları vacib sayacağına təsir etməsi",
+      "partOfSpeech": "noun",
+      "icon": "calendar",
+      "collocationEn": "agenda-setting power",
+      "collocationAz": "mövzu prioritetini yönləndirmə gücü",
+      "exampleEn": "Local radio still plays a strong agenda-setting role in regional towns.",
+      "exampleAz": "Yerli radio regional şəhərlərdə hələ də güclü gündəm müəyyənləşdirmə rolu oynayır.",
+      "clozeBlankEn": "agenda-setting",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_mdr_loaded_language",
+      "en": "loaded language",
+      "az": "emosional yüklü dil",
+      "ipa": "/ˈləʊdɪd ˈlæŋɡwɪdʒ/",
+      "phoneticHintAz": "«LOU-did LƏN-qwic» — gizli qiymətləndirmə və qərəz daşıyan güclü boyalı sözlər",
+      "partOfSpeech": "phrase",
+      "icon": "flame",
+      "collocationEn": "strip out loaded language",
+      "collocationAz": "qərəzli ifadələri çıxarmaq",
+      "exampleEn": "Neutral academic writing avoids loaded language and lets clear evidence speak.",
+      "exampleAz": "Neytral akademik yazı emosional yüklü dildən qaçır və aydın sübutların danışmasına imkan verir.",
+      "clozeBlankEn": "loaded language",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_mdr_euphemism",
+      "en": "euphemism",
+      "az": "evfemizm (yumşaldıcı ifadə)",
+      "ipa": "/ˈjuːfəmɪzəm/",
+      "phoneticHintAz": "«YU-fı-mi-zım» — xoşagəlməz reallığı daha nəzakətli və dolayı sözlərlə demə üsulu",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "corporate euphemism",
+      "collocationAz": "rəsmi yumşaldılmış ifadə",
+      "exampleEn": "Calling sudden layoffs «workforce optimization» is a familiar corporate euphemism.",
+      "exampleAz": "Qəfil ixtisarları «işçi optimallaşdırılması» adlandırmaq tanış korporativ evfemizmdir.",
+      "clozeBlankEn": "euphemism",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_mdr_hyperbole",
+      "en": "hyperbole",
+      "az": "mübaliğə (həddən artıq şişirtmə)",
+      "ipa": "/haɪˈpɜːbəli/",
+      "phoneticHintAz": "«hay-PÖ-bı-li» — təsiri gücləndirmək üçün məqsədli şəkildə böyüdülmüş ifadə",
+      "partOfSpeech": "noun",
+      "icon": "maximize",
+      "collocationEn": "rhetorical hyperbole",
+      "collocationAz": "bəlağətli şişirtmə",
+      "exampleEn": "Advertising slogans rely on hyperbole, whereas IELTS essays require measured tone.",
+      "exampleAz": "Reklam şüarları mübaliğəyə söykənir, IELTS esseləri isə ölçülü üslub tələb edir.",
+      "clozeBlankEn": "hyperbole",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_mdr_understatement",
+      "en": "understatement",
+      "az": "kiçiltmə (təvazökar ifadə)",
+      "ipa": "/ˌʌndəˈsteɪtmənt/",
+      "phoneticHintAz": "«an-dı-STEYT-mınt» — əslində böyük olan halı bilərəkdən yumşaq və təmkinli söyləmə",
+      "partOfSpeech": "noun",
+      "icon": "minimize",
+      "collocationEn": "classic understatement",
+      "collocationAz": "təmkinli yumşaq təsvir",
+      "exampleEn": "Calling Baku's winter wind «a gentle breeze» would be a massive understatement.",
+      "exampleAz": "Bakının qış küləyini «xəfif meh» adlandırmaq böyük kiçiltmə olardı.",
+      "clozeBlankEn": "understatement",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_mdr_irony",
+      "en": "irony",
+      "az": "ironiya (kinayəli təzad)",
+      "ipa": "/ˈaɪrəni/",
+      "phoneticHintAz": "«AY-rı-ni» — gözlənilənlə reallıq və ya deyilənlə nəzərdə tutulan arasındakı incə ziddiyyət",
+      "partOfSpeech": "noun",
+      "icon": "smile",
+      "collocationEn": "subtle irony",
+      "collocationAz": "incə kinayə",
+      "exampleEn": "Critics noted the irony of holding an anti-congestion conference in a car-only suburb.",
+      "exampleAz": "Tənqidçilər tıxac əleyhinə konfransın yalnız maşınla gedilən qəsəbədə keçirilməsinin ironiyasını qeyd etdilər.",
+      "clozeBlankEn": "irony",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "arts"
+      ]
+    },
+    {
+      "id": "vlex_mdr_sarcasm",
+      "en": "sarcasm",
+      "az": "sarkazm (acı istehza)",
+      "ipa": "/ˈsɑːkæzəm/",
+      "phoneticHintAz": "«SA-kə-zım» — tərif kimi səslənən, amma əslində tənqid bildirən kəskin ton",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "detect sarcasm",
+      "collocationAz": "istehzanı ayırd etmək",
+      "exampleEn": "Written text messages often make subtle sarcasm easy for readers to misunderstand.",
+      "exampleAz": "Yazılı mesajlarda oxucuların incə sarkazmı səhv başa düşməsi çox asandır.",
+      "clozeBlankEn": "sarcasm",
+      "register": "neutral",
+      "ieltsTopics": [
+        "media",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_mdr_anecdote",
+      "en": "anecdote",
+      "az": "həyati qısa əhvalat (anekdotik nümunə)",
+      "ipa": "/ˈænɪkdəʊt/",
+      "phoneticHintAz": "«ƏN-ik-dout» — çıxışı canlandırmaq üçün danışılan real fərdi hadisə",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "personal anecdote",
+      "collocationAz": "şəxsi əhvalat",
+      "exampleEn": "A single personal anecdote engages listeners, yet policy requires broader statistics.",
+      "exampleAz": "Tək şəxsi əhvalat dinləyicini cəlb edir, amma siyasət daha geniş statistika tələb edir.",
+      "clozeBlankEn": "anecdote",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_mdr_rhetorical_question",
+      "en": "rhetorical question",
+      "az": "ritorik sual",
+      "ipa": "/rɪˈtɒrɪkəl ˈkwestʃən/",
+      "phoneticHintAz": "«ri-TO-ri-kıl KWES-çın» — cavab gözləmədən diqqəti fikrə çəkmək üçün verilən sual",
+      "partOfSpeech": "phrase",
+      "icon": "question",
+      "collocationEn": "pose a rhetorical question",
+      "collocationAz": "vurğu üçün sual vermək",
+      "exampleEn": "Public speakers use a timely rhetorical question to keep audiences actively thinking.",
+      "exampleAz": "Natiqlər auditoriyanı fəal düşündürmək üçün yerində verilmiş ritorik sualdan istifadə edirlər.",
+      "clozeBlankEn": "rhetorical question",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_mdr_straw_man",
+      "en": "straw man",
+      "az": "təhrif edilmiş arqument (müqəvva xətası)",
+      "ipa": "/strɔː mæn/",
+      "phoneticHintAz": "«stro mən» — rəqibin fikrini asan tənqid etmək üçün onu bilərəkdən zəiflədib göstərmə",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "attack a straw man",
+      "collocationAz": "uydurma zəif mövqeyə hücum etmək",
+      "exampleEn": "Debaters lose credibility when they attack a straw man instead of the real proposal.",
+      "exampleAz": "Debatçılar real təklif əvəzinə təhrif edilmiş arqumentə hücum etdikdə etibar itirirlər.",
+      "clozeBlankEn": "straw man",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_mdr_slippery_slope",
+      "en": "slippery slope",
+      "az": "sürüşkən yamac arqumenti",
+      "ipa": "/ˌslɪpəri ˈsləʊp/",
+      "phoneticHintAz": "«SLİP-ı-ri sloup» — kiçik addımın guya qaçılmaz fəlakətə aparacağını sübutsuz iddia etmə",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "slippery slope fallacy",
+      "collocationAz": "zəncirvari fəlakət şişirtməsi",
+      "exampleEn": "Claiming that small parking fees will empty every downtown shop is a slippery slope argument.",
+      "exampleAz": "Kiçik parklanma haqqının mərkəzdəki bütün mağazaları boşaldacağını demək sürüşkən yamac arqumentidir.",
+      "clozeBlankEn": "slippery slope",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_mdr_false_dichotomy",
+      "en": "false dichotomy",
+      "az": "yanlış ikiqat seçim",
+      "ipa": "/fɔːls daɪˈkɒtəmi/",
+      "phoneticHintAz": "«fols day-KOT-ı-mi» — əslində orta yollar olduğu halda yalnız iki kəskin variant təqdim etmə",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "reject a false dichotomy",
+      "collocationAz": "iki qütblü sadələşdirməni rədd etmək",
+      "exampleEn": "Framing libraries as competing with digital apps creates a false dichotomy.",
+      "exampleAz": "Kitabxanaları rəqəmsal tətbiqlərin rəqibi kimi göstərmək yanlış ikiqat seçim yaradır.",
+      "clozeBlankEn": "false dichotomy",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_mdr_cherry_picking",
+      "en": "cherry-picking",
+      "az": "seçmə faktçılıq (yalnız sərfəli dəlil seçmə)",
+      "ipa": "/ˈtʃeriˌpɪkɪŋ/",
+      "phoneticHintAz": "«ÇE-ri Pİ-kin» — ümumi mənzərəni gizlədib yalnız öz fikrinə uyğun rəqəmləri göstərmə",
+      "partOfSpeech": "noun",
+      "icon": "search",
+      "collocationEn": "avoid cherry-picking",
+      "collocationAz": "tərəfli fakt seçimindən qaçmaq",
+      "exampleEn": "Peer reviewers flagged the report for cherry-picking two warm winters out of thirty.",
+      "exampleAz": "Rəyçilər hesabatı otuz qışdan yalnız iki ilıq qışı seçmə faktçılıqla götürdüyünə görə tənqid etdilər.",
+      "clozeBlankEn": "cherry-picking",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_mdr_media_literacy",
+      "en": "media literacy",
+      "az": "media savadlılığı",
+      "ipa": "/ˈmiːdiə ˈlɪtərəsi/",
+      "phoneticHintAz": "«Mİ-di-ı LİT-ı-rı-si» — xəbər mənbəyini, qərəzi və reklamı tənqidi qiymətləndirmə bacarığı",
+      "partOfSpeech": "phrase",
+      "icon": "graduation",
+      "collocationEn": "teach media literacy",
+      "collocationAz": "tənqidi xəbər oxumağı öyrətmək",
+      "exampleEn": "High schools in Finland weave practical media literacy lessons into every subject.",
+      "exampleAz": "Finlandiya liseyləri praktik media savadlılığı dərslərini bütün fənlərə daxil edir.",
+      "clozeBlankEn": "media literacy",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_mdr_citizen_journalism",
+      "en": "citizen journalism",
+      "az": "vətəndaş jurnalistikası",
+      "ipa": "/ˈsɪtɪzən ˈdʒɜːnəlɪzəm/",
+      "phoneticHintAz": "«SİT-i-zın CÖ-nı-li-zım» — hadisə yerindəki sadə insanların foto və məlumat paylaşması",
+      "partOfSpeech": "phrase",
+      "icon": "phone",
+      "collocationEn": "rise of citizen journalism",
+      "collocationAz": "yerində şahid reportajlarının artımı",
+      "exampleEn": "Smartphone cameras turned everyday eyewitnesses into contributors to citizen journalism.",
+      "exampleAz": "Smartfon kameraları gündəlik hadisə şahidlərini vətəndaş jurnalistikasının iştirakçılarına çevirdi.",
+      "clozeBlankEn": "citizen journalism",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_public_broadcaster",
+      "en": "public broadcaster",
+      "az": "ictimai yayımçı (dövlət/ictimai TV-radio)",
+      "ipa": "/ˈpʌblɪk ˈbrɔːdkɑːstə/",
+      "phoneticHintAz": "«PAB-lik BROD-ka-stı» — kommersiya reklamından asılı olmadan maarifləndirici proqramlar hazırlayan kanal",
+      "partOfSpeech": "phrase",
+      "icon": "tv",
+      "collocationEn": "independent public broadcaster",
+      "collocationAz": "müstəqil maarifləndirici yayımçı",
+      "exampleEn": "A trusted public broadcaster produces science documentaries and regional cultural programs.",
+      "exampleAz": "Etibarlı ictimai yayımçı elmi sənədli filmlər və regional mədəniyyət proqramları hazırlayır.",
+      "clozeBlankEn": "public broadcaster",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_mdr_press_freedom",
+      "en": "press freedom",
+      "az": "mətbuat azadlığı",
+      "ipa": "/pres ˈfriːdəm/",
+      "phoneticHintAz": "«pres FRİ-dım» — jurnalistlərin ictimai maraq doğuran mövzuları sərbəst araşdırma hüququ",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "defend press freedom",
+      "collocationAz": "azad mətbuatı qorumaq",
+      "exampleEn": "Strong transparency laws and press freedom help expose municipal procurement errors early.",
+      "exampleAz": "Güclü şəffaflıq qanunları və mətbuat azadlığı bələdiyyə satınalma səhvlərini erkən üzə çıxarmağa kömək edir.",
+      "clozeBlankEn": "press freedom",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_mdr_op_ed",
+      "en": "op-ed",
+      "az": "müəllif köşə yazısı",
+      "ipa": "/ˌɒpˈed/",
+      "phoneticHintAz": "«op-ED» — qəzet heyətinə daxil olmayan ekspert və ya yazıçının rəy məqaləsi",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "publish an op-ed",
+      "collocationAz": "ekspert rəy məqaləsi dərc etmək",
+      "exampleEn": "Two urban architects co-authored an op-ed advocating shaded pedestrian plazas.",
+      "exampleAz": "İki şəhər memarı kölgəli piyada meydanlarını müdafiə edən müəllif köşə yazısı qələmə aldı.",
+      "clozeBlankEn": "op-ed",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_mdr_wire_service",
+      "en": "wire service",
+      "az": "xəbər agentliyi (informasiya şəbəkəsi)",
+      "ipa": "/ˈwaɪə ˈsɜːvɪs/",
+      "phoneticHintAz": "«WAY-ı SÖ-vis» — dünya qəzetlərinə təcili xəbərlər ötürən qlobal agentlik",
+      "partOfSpeech": "phrase",
+      "icon": "globe",
+      "collocationEn": "international wire service",
+      "collocationAz": "beynəlxalq informasiya agentliyi",
+      "exampleEn": "Regional dailies subscribe to an international wire service for verified overseas reporting.",
+      "exampleAz": "Regional qəzetlər təsdiqlənmiş xarici xəbərlər üçün beynəlxalq xəbər agentliyinə abunə olurlar.",
+      "clozeBlankEn": "wire service",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_mdr_syndication",
+      "en": "syndication",
+      "az": "sindikasiya (məzmunun çoxlu nəşrdə yayımı)",
+      "ipa": "/ˌsɪndɪˈkeɪʃən/",
+      "phoneticHintAz": "«sin-di-KEY-şın» — bir sütunun və ya proqramın lisenziya ilə onlarla media orqanında dərc olunması",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "column syndication",
+      "collocationAz": "məqalələrin çoxlu qəzetdə yayımı",
+      "exampleEn": "Digital syndication lets regional science reporters reach readers across twenty countries.",
+      "exampleAz": "Rəqəmsal sindikasiya regional elm müxbirlərinə iyirmi ölkədə oxuculara çatmağa imkan verir.",
+      "clozeBlankEn": "syndication",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_mdr_subscription_model",
+      "en": "subscription model",
+      "az": "abunəlik modeli",
+      "ipa": "/səbˈskrɪpʃən ˈmɒdəl/",
+      "phoneticHintAz": "«sıb-SKRİP-şın MOD-ıl» — reklam əvəzinə oxucuların aylıq ödənişinə söykənən maliyyə strukturu",
+      "partOfSpeech": "phrase",
+      "icon": "wallet",
+      "collocationEn": "shift to a subscription model",
+      "collocationAz": "oxucu abunəliyinə keçmək",
+      "exampleEn": "A reader-funded subscription model reduces newsrooms' reliance on noisy pop-up ads.",
+      "exampleAz": "Oxucu maliyyəli abunəlik modeli redaksiyaların bezdirici reklamlardan asılılığını azaldır.",
+      "clozeBlankEn": "subscription model",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_mdr_engagement_metric",
+      "en": "engagement metric",
+      "az": "qarşılıqlı əlaqə göstəricisi",
+      "ipa": "/ɪnˈɡeɪdʒmənt ˈmetrɪk/",
+      "phoneticHintAz": "«in-QEYC-mınt MET-rik» — oxuma müddəti, şərh və paylaşım kimi auditoriya fəallığı ölçüsü",
+      "partOfSpeech": "phrase",
+      "icon": "hash",
+      "collocationEn": "track an engagement metric",
+      "collocationAz": "auditoriya fəallığını ölçmək",
+      "exampleEn": "Focusing on completion time is a healthier engagement metric than raw clicks.",
+      "exampleAz": "Oxuma müddətinə fokuslanmaq sadə klik sayından daha sağlam qarşılıqlı əlaqə göstəricisidir.",
+      "clozeBlankEn": "engagement metric",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_mdr_algorithmic_feed",
+      "en": "algorithmic feed",
+      "az": "alqoritmik xəbər lenti",
+      "ipa": "/ˌælɡəˈrɪðmɪk fiːd/",
+      "phoneticHintAz": "«əl-qı-RİZ-mik fid» — paylaşımları xronoloji yox, avtomatik sıralama ilə göstərən axın",
+      "partOfSpeech": "phrase",
+      "icon": "laptop",
+      "collocationEn": "curated algorithmic feed",
+      "collocationAz": "avtomatik sıralanan lent",
+      "exampleEn": "Many users prefer chronological updates over an unpredictable algorithmic feed.",
+      "exampleAz": "Bir çox istifadəçi gözlənilməz alqoritmik xəbər lentindən çox xronoloji yeniliklərə üstünlük verir.",
+      "clozeBlankEn": "algorithmic feed",
+      "register": "formal",
+      "ieltsTopics": [
+        "media",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_cancel_culture",
+      "en": "cancel culture",
+      "az": "ictimai boykot mədəniyyəti",
+      "ipa": "/ˈkænsəl ˈkʌltʃə/",
+      "phoneticHintAz": "«KƏN-sıl KAL-çı» — səhv və ya qalmaqal səbəbindən ictimai dəstəyin kütləvi geri çəkilməsi",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "debate cancel culture",
+      "collocationAz": "ictimai boykotu müzakirə etmək",
+      "exampleEn": "Columnists debate whether cancel culture enforces accountability or discourages honest apologies.",
+      "exampleAz": "Köşə yazarları ictimai boykot mədəniyyətinin məsuliyyət yaratdığını, yoxsa səmimi üzr istəməni çətinləşdirdiyini müzakirə edirlər.",
+      "clozeBlankEn": "cancel culture",
+      "register": "neutral",
+      "ieltsTopics": [
+        "media",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_mdr_spin_doctor",
+      "en": "spin doctor",
+      "az": "ictimai rəy manipulyatoru (PR ustası)",
+      "ipa": "/spɪn ˈdɒktə/",
+      "phoneticHintAz": "«spin DOK-tı» — mənfi hadisəni ictimaiyyətə müsbət göstərməyə çalışan kommunikasiya məsləhətçisi",
+      "partOfSpeech": "phrase",
+      "icon": "mic",
+      "collocationEn": "hire a spin doctor",
+      "collocationAz": "rəy yönləndiricisi cəlb etmək",
+      "exampleEn": "Journalists learn to question polished statements drafted by a corporate spin doctor.",
+      "exampleAz": "Jurnalistlər korporativ PR manipulyatorunun hazırladığı bəzədilmiş bəyanatları sorğulamağı öyrənirlər.",
+      "clozeBlankEn": "spin doctor",
+      "register": "informal",
+      "ieltsTopics": [
+        "media",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_mdr_priming",
+      "en": "priming",
+      "az": "psixoloji yönləndirmə (prayminq)",
+      "ipa": "/ˈpraɪmɪŋ/",
+      "phoneticHintAz": "«PRAY-min» — əvvəlcədən göstərilən mövzunun dinləyicinin sonrakı qiymətləndirməsinə təsiri",
+      "partOfSpeech": "noun",
+      "icon": "lightbulb",
+      "collocationEn": "media priming",
+      "collocationAz": "öncədən yönləndirmə təsiri",
+      "exampleEn": "Repeated coverage of one issue creates priming that shapes how voters judge leaders.",
+      "exampleAz": "Bir mövzunun təkrar işıqlandırılması seçicilərin liderləri qiymətləndirməsinə təsir edən psixoloji yönləndirmə yaradır.",
+      "clozeBlankEn": "priming",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_ad_hominem",
+      "en": "ad hominem",
+      "az": "şəxsiyyətə yönəlmiş hücum",
+      "ipa": "/æd ˈhɒmɪnem/",
+      "phoneticHintAz": "«əd HOM-i-nem» — arqumentə cavab vermək əvəzinə danışanın şəxsiyyətini tənqid etmə xətası",
+      "partOfSpeech": "phrase",
+      "icon": "close",
+      "collocationEn": "avoid ad hominem attacks",
+      "collocationAz": "şəxsi tənqiddən uzaq durmaq",
+      "exampleEn": "Moderators step in immediately whenever a panelist resorts to an ad hominem remark.",
+      "exampleAz": "Moderatorlar iştirakçı şəxsiyyətə yönəlmiş hücuma keçən kimi dərhal müdaxilə edirlər.",
+      "clozeBlankEn": "ad hominem",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "writing"
+      ]
+    },
+    {
+      "id": "vlex_mdr_appeal_to_emotion",
+      "en": "appeal to emotion",
+      "az": "emosiyaya xitab etmə",
+      "ipa": "/əˈpiːl tuː ɪˈməʊʃən/",
+      "phoneticHintAz": "«ı-PİL tu i-MOU-şın» — fakt və məntiq əvəzinə qorxu və ya mərhəmət hisslərini işə salma",
+      "partOfSpeech": "phrase",
+      "icon": "heart",
+      "collocationEn": "rely on appeal to emotion",
+      "collocationAz": "hisslərə təsirə söykənmək",
+      "exampleEn": "Charity commercials often blend real outcomes with a carefully crafted appeal to emotion.",
+      "exampleAz": "Xeyriyyə reklamları tez-tez real nəticələri diqqətlə qurulmuş emosiyaya xitabla birləşdirir.",
+      "clozeBlankEn": "appeal to emotion",
+      "register": "academic",
+      "ieltsTopics": [
+        "media",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_mdr_livestreaming",
+      "en": "livestreaming",
+      "az": "canlı yayım (striminq)",
+      "ipa": "/ˈlaɪvstriːmɪŋ/",
+      "phoneticHintAz": "«LAYV-stri-min» — tədbirin internet üzərindən real vaxtda auditoriyaya ötürülməsi",
+      "partOfSpeech": "noun",
+      "icon": "tv",
+      "collocationEn": "interactive livestreaming",
+      "collocationAz": "canlı interaktiv yayım",
+      "exampleEn": "Museums adopted interactive livestreaming so rural classrooms could tour galleries remotely.",
+      "exampleAz": "Muzeylər kənd siniflərinin qalereyaları uzaqdan gəzə bilməsi üçün canlı yayım tətbiq etdilər.",
+      "clozeBlankEn": "livestreaming",
+      "register": "neutral",
+      "ieltsTopics": [
+        "media",
+        "technology"
+      ]
+    }
+  ]
+}

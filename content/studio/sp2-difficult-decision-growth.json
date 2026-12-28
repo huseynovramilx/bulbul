@@ -1,0 +1,127 @@
+{
+  "id": "sp2-difficult-decision-growth",
+  "mode": "speaking_part2",
+  "cefrLevel": "C1",
+  "titleAz": "Səni Böyüdən Çətin Qərar",
+  "titleEn": "A Difficult Decision That Helped You Grow",
+  "topicAz": "Qərarvermə və Psixologiya (Part 2–3)",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Speaking Part 2–3",
+  "theme": "copper",
+  "icon": "compass",
+  "estimatedMinutes": 8,
+  "targetWordCount": 160,
+  "promptEn": "Describe a difficult choice you had to make in your studies or career that taught you something important.",
+  "promptAz": "Təhsil və ya karyeranızda verməli olduğunuz və sizə vacib dərs verən çətin bir qərarı təsvir edin.",
+  "cuePointsEn": [
+    "What the dilemma was and why it felt hard",
+    "How you weighed the pros and cons",
+    "What you eventually decided to do",
+    "What you learned about yourself afterward"
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Dilemmanı izah et (20 san)",
+      "tipAz": "İki fərqli seçim arasında ikili hisslər («ambivalent») keçirdiyinizi səmimi təsvir edin.",
+      "starterEn": "A tough decision that really shaped my perspective came when I had to choose between..."
+    },
+    {
+      "headingAz": "2. Ölçüb-biçmə mərhələsi (35–45 san)",
+      "tipAz": "Necə araşdırdığınızı, kimdən məsləhət aldığınızı və tələsik davranmadığınızı deyin.",
+      "starterEn": "At first I felt quite ambivalent, so rather than making an impulsive choice, I..."
+    },
+    {
+      "headingAz": "3. Nəticə və dönüş (35–40 san)",
+      "tipAz": "Qərarın əvvəl qorxulu, amma sonradan «a blessing in disguise» olduğunu göstərin.",
+      "starterEn": "Looking back, taking that step turned out to be a blessing in disguise because..."
+    },
+    {
+      "headingAz": "4. Dərs və yekun (20 san)",
+      "tipAz": "Özünüdərk («self-awareness») və dözümlülük dərsini yekunlaşdırın.",
+      "starterEn": "Above all, the experience built my self-awareness and taught me..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "ambivalent",
+      "az": "ikili hisslər keçirən (qərarsız)",
+      "phoneticHintAz": "«əm-BİV-ı-lınt» — həm müsbət, həm mənfi hisslərlə qalan",
+      "lexemeId": "vlex_psy_ambivalent"
+    },
+    {
+      "phraseEn": "impulsive",
+      "az": "tələsik (düşünmədən)",
+      "phoneticHintAz": "«im-PAL-siv» — ani qərar verən",
+      "lexemeId": "vlex_psy_impulsive"
+    },
+    {
+      "phraseEn": "a blessing in disguise",
+      "az": "gizli xeyir",
+      "phoneticHintAz": "«ı BLES-in in dis-QAYZ» — əvvəl çətin görünüb sonra fayda verən",
+      "lexemeId": "vlex_idm_blessing_in_disguise"
+    },
+    {
+      "phraseEn": "self-awareness",
+      "az": "özünüdərk",
+      "phoneticHintAz": "«self ı-WE-nıs» — öz güclü və zəif tərəflərini tanıma",
+      "lexemeId": "vlex_psy_self_awareness"
+    },
+    {
+      "phraseEn": "resilience",
+      "az": "psixoloji dözümlülük",
+      "phoneticHintAz": "«ri-ZİL-yıns» — çətinlikdən toparlanma gücü",
+      "lexemeId": "vlex_psy_resilience"
+    },
+    {
+      "phraseEn": "narrow down",
+      "az": "seçim dairəsini daraltmaq",
+      "phoneticHintAz": "«NƏR-ou daun» — variantları dəqiqləşdirmək",
+      "lexemeId": "vlex_pva_narrow_down"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "Part 3: Why do people today sometimes struggle more with major life choices than previous generations did?",
+    "Part 3: Is it better to trust intuition or systematic lists when making career decisions?"
+  ],
+  "modelAnswerParagraphs": [
+    "One of the toughest choices I ever made happened right after graduation, when I had to decide between accepting a comfortable administrative job immediately or spending a year retraining for data analysis while working part-time. For several weeks, I felt genuinely ambivalent because the safe salary promised instant stability, yet the technical route excited me far more.",
+    "To avoid making an impulsive leap, I wrote down my three-year priorities and spoke honestly with two engineers who had switched careers themselves. Those conversations helped me narrow down what truly worried me: not the extra study hours, but the fear of disappointing family expectations.",
+    "In the end, I chose the retraining path. The first six months were undeniably intense, and I occasionally questioned myself during late-night debugging sessions. Yet looking back, that stretch of tight budgets turned out to be a blessing in disguise: it forced me to build real resilience and disciplined time management.",
+    "More than any technical certificate, the decision deepened my self-awareness and gave me the confidence to make big choices intentionally rather than out of habit."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "For several weeks, I felt genuinely ambivalent",
+      "noteAz": "Dəqiq emosional C1 sifəti («ambivalent») sadə «confused» əvəzinə Band 8 təsiri yaradır."
+    },
+    {
+      "excerptEn": "turned out to be a blessing in disguise",
+      "noteAz": "İdiomu şəxsi inkişaf dönüşündə təbii kontekstdə işlədir."
+    },
+    {
+      "excerptEn": "intentionally rather than out of habit",
+      "noteAz": "Güclü paralel təzadla yaddaqalan yekun cümləsi."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "fc",
+      "criterionAz": "Səlislik və Axıcılıq (Fluency & Coherence)",
+      "checkAz": "Uzun fasiləsiz danışdım və hadisəni məntiqi ardıcıllıqla bağladım."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Zənginlik (Lexical Resource)",
+      "checkAz": "Hədəf idiom və təbii ifadələrdən ən azı 4-nü məcbur etmədən istifadə etdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Dəqiqlik (Grammatical Range)",
+      "checkAz": "Keçmiş, indiki və şərt strukturlarını (would / if / used to) qarışdıraraq işlətdim."
+    },
+    {
+      "id": "pr",
+      "criterionAz": "Tələffüz və İntonasiya (Pronunciation)",
+      "checkAz": "Model cavabı dinləyib vurğulu sözləri və fasilələri ucadan təkrarladım."
+    }
+  ]
+}

@@ -1,0 +1,965 @@
+{
+  "id": "c1-climate-sustainability",
+  "cefrLevel": "C1",
+  "titleAz": "İqlim Siyasəti, Ekologiya və Enerji Keçidi",
+  "titleEn": "Climate Policy, Ecology & Energy Transition",
+  "descriptionAz": "Karbonsuzlaşma, bərpaolunan şəbəkələr, dairəvi iqtisadiyyat və biomüxtəliflik üzrə 50 C1 ifadəsi.",
+  "theme": "caspian",
+  "icon": "leaf",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Climate",
+  "words": [
+    {
+      "id": "vlex_clm_decarbonization",
+      "en": "decarbonization",
+      "az": "karbonsuzlaşdırma",
+      "ipa": "/ˌdiːkɑːbənaɪˈzeɪʃən/",
+      "phoneticHintAz": "«di-ka-bı-nay-ZEY-şın» — enerji və sənayedə karbon emissiyasını sıfıra yaxınlaşdırma prosesi",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "industrial decarbonization",
+      "collocationAz": "sənayenin yaşıl keçidi",
+      "exampleEn": "Heavy steel and cement plants pose the toughest challenge for global decarbonization.",
+      "exampleAz": "Ağır polad və sement zavodları qlobal karbonsuzlaşdırma üçün ən çətin sınaqdır.",
+      "clozeBlankEn": "decarbonization",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ],
+      "acceptedEn": [
+        "decarbonisation"
+      ]
+    },
+    {
+      "id": "vlex_clm_net_zero",
+      "en": "net zero",
+      "az": "xalis sıfır emissiya",
+      "ipa": "/net ˈzɪərəʊ/",
+      "phoneticHintAz": "«net Zİ-rou» — buraxılan karbonun tamamilə udaraq tarazlandığı iqlim hədəfi",
+      "partOfSpeech": "phrase",
+      "icon": "target",
+      "collocationEn": "pledge net zero",
+      "collocationAz": "tarazlı sıfır hədəfi götürmək",
+      "exampleEn": "Dozens of European municipalities pledged to reach net zero electricity by 2040.",
+      "exampleAz": "Onlarla Avropa bələdiyyəsi 2040-cı ilə qədər xalis sıfır elektrik enerjisinə çatmağı vəd etdi.",
+      "clozeBlankEn": "net zero",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_clm_carbon_neutral",
+      "en": "carbon neutral",
+      "az": "karbon-neytral",
+      "ipa": "/ˈkɑːbən ˈnjuːtrəl/",
+      "phoneticHintAz": "«KA-bın NYU-trıl» — fəaliyyətinin ümumi istixana təsiri sıfıra bərabərləşdirilmiş",
+      "partOfSpeech": "adjective",
+      "icon": "leaf",
+      "collocationEn": "become carbon neutral",
+      "collocationAz": "sıfır izli hala gəlmək",
+      "exampleEn": "The renovated logistics hub aims to become carbon neutral using rooftop solar.",
+      "exampleAz": "Yenilənmiş logistika mərkəzi dam günəş panelləri ilə karbon-neytral olmağı hədəfləyir.",
+      "clozeBlankEn": "carbon neutral",
+      "register": "formal",
+      "ieltsTopics": [
+        "environment",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_clm_carbon_offset",
+      "en": "carbon offset",
+      "az": "karbon kompensasiyası",
+      "ipa": "/ˈkɑːbən ˈɒfset/",
+      "phoneticHintAz": "«KA-bın OF-set» — emissiyanı tarazlamaq üçün meşəsalma və ya yaşıl layihəyə yatırılan pay",
+      "partOfSpeech": "phrase",
+      "icon": "trees",
+      "collocationEn": "verify a carbon offset",
+      "collocationAz": "yaşıl kompensasiyanı yoxlamaq",
+      "exampleEn": "Auditors warn that weak carbon offset schemes cannot replace direct emission cuts.",
+      "exampleAz": "Auditorlar zəif karbon kompensasiyası sxemlərinin birbaşa emissiya azaldılmasını əvəz edə bilməyəcəyini bildirirlər.",
+      "clozeBlankEn": "carbon offset",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_clm_carbon_tax",
+      "en": "carbon tax",
+      "az": "karbon vergisi",
+      "ipa": "/ˈkɑːbən tæks/",
+      "phoneticHintAz": "«KA-bın təks» — istixana qazı buraxan yanacaqlara tətbiq olunan ekoloji rüsum",
+      "partOfSpeech": "phrase",
+      "icon": "coin",
+      "collocationEn": "introduce a carbon tax",
+      "collocationAz": "ekoloji rüsum tətbiq etmək",
+      "exampleEn": "Economists suggest rebating carbon tax revenues directly to low-income households.",
+      "exampleAz": "İqtisadçılar karbon vergisi gəlirlərinin birbaşa aztəminatlı ailələrə qaytarılmasını təklif edirlər.",
+      "clozeBlankEn": "carbon tax",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_clm_emissions_trading",
+      "en": "emissions trading",
+      "az": "emissiya kvotası ticarəti",
+      "ipa": "/ɪˈmɪʃənz ˈtreɪdɪŋ/",
+      "phoneticHintAz": "«i-Mİ-şınz TREY-din» — çirklənmə icazələrinin bazar mexanizmi ilə alınıb-satılması",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "emissions trading scheme",
+      "collocationAz": "kvota mübadiləsi sistemi",
+      "exampleEn": "Regional emissions trading rewards factories that cut pollution faster than rivals.",
+      "exampleAz": "Regional emissiya kvotası ticarəti çirklənməni rəqiblərdən tez azaldan fabrikləri mükafatlandırır.",
+      "clozeBlankEn": "emissions trading",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_clm_afforestation",
+      "en": "afforestation",
+      "az": "yeni meşəsalma (əvvəl meşəsiz ərazidə)",
+      "ipa": "/əˌfɒrɪˈsteɪʃən/",
+      "phoneticHintAz": "«ı-fo-ri-STEY-şın» — çılpaq yamaclarda ilk dəfə yaşıllıq zolağı salınması",
+      "partOfSpeech": "noun",
+      "icon": "trees",
+      "collocationEn": "regional afforestation",
+      "collocationAz": "yeni yaşıllıq zolağının salınması",
+      "exampleEn": "Thoughtful afforestation along windy plains reduces topsoil loss and cools summers.",
+      "exampleAz": "Küləkli düzənliklərdə düşünülmüş yeni meşəsalma torpaq itkisini azaldır və yayı sərinlədir.",
+      "clozeBlankEn": "afforestation",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "nature"
+      ]
+    },
+    {
+      "id": "vlex_clm_methane",
+      "en": "methane",
+      "az": "metan qazı",
+      "ipa": "/ˈmiːθeɪn/",
+      "phoneticHintAz": "«Mİ-seyn» — qısa müddətdə karbondan qat-qat güclü istilik saxlayan qaz",
+      "partOfSpeech": "noun",
+      "icon": "flame",
+      "collocationEn": "curb methane leaks",
+      "collocationAz": "qaz sızmalarını önləmək",
+      "exampleEn": "Satellite sensors help energy firms repair pipeline methane leaks within days.",
+      "exampleAz": "Peyk sensorları enerji şirkətlərinə boru kəməri metan sızmalarını günlər içində təmir etməyə kömək edir.",
+      "clozeBlankEn": "methane",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_permafrost",
+      "en": "permafrost",
+      "az": "əbədi donuşluq (torpaq qatı)",
+      "ipa": "/ˈpɜːməfrɒst/",
+      "phoneticHintAz": "«PÖ-mı-frost» — arktik bölgələrdə ilboyu donmuş qalan, əridikdə qaz buraxan qat",
+      "partOfSpeech": "noun",
+      "icon": "snowflake",
+      "collocationEn": "thawing permafrost",
+      "collocationAz": "əriyən donuşluq qatı",
+      "exampleEn": "Thawing permafrost damages northern roads and releases trapped greenhouse gases.",
+      "exampleAz": "Əriyən əbədi donuşluq şimal yollarına zərər vurur və yığılmış istixana qazlarını buraxır.",
+      "clozeBlankEn": "permafrost",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_clm_glacier_retreat",
+      "en": "glacier retreat",
+      "az": "buzlaqların geri çəkilməsi",
+      "ipa": "/ˈɡlæsiə rɪˈtriːt/",
+      "phoneticHintAz": "«QLƏS-i-ı ri-TRİT» — istiləşmə səbəbindən dağ buzlaqlarının həcm itirib qısalması",
+      "partOfSpeech": "phrase",
+      "icon": "snowflake",
+      "collocationEn": "accelerating glacier retreat",
+      "collocationAz": "sürətlənən buzlaq əriməsi",
+      "exampleEn": "Caucasus glacier retreat threatens late-summer irrigation supplies in downstream valleys.",
+      "exampleAz": "Qafqazda buzlaqların geri çəkilməsi aşağı vadilərdə yay sonu suvarma ehtiyatlarını təhdid edir.",
+      "clozeBlankEn": "glacier retreat",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "geography"
+      ]
+    },
+    {
+      "id": "vlex_clm_sea_level_rise",
+      "en": "sea-level rise",
+      "az": "dəniz səviyyəsinin qalxması",
+      "ipa": "/ˈsiː levəl raɪz/",
+      "phoneticHintAz": "«si LEV-ıl rayz» — buzların əriməsi və okeanın genişlənməsi ilə sahillərin su altında qalma riski",
+      "partOfSpeech": "phrase",
+      "icon": "waves",
+      "collocationEn": "adapt to sea-level rise",
+      "collocationAz": "sahil sularının artımına uyğunlaşmaq",
+      "exampleEn": "Low-lying deltas invest heavily in storm barriers against long-term sea-level rise.",
+      "exampleAz": "Alçaq deltalar uzunmüddətli dəniz səviyyəsinin qalxmasına qarşı qoruyucu sədlərə böyük sərmayə qoyur.",
+      "clozeBlankEn": "sea-level rise",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "geography"
+      ]
+    },
+    {
+      "id": "vlex_clm_ocean_acidification",
+      "en": "ocean acidification",
+      "az": "okeanların turşulaşması",
+      "ipa": "/ˈəʊʃən əˌsɪdɪfɪˈkeɪʃən/",
+      "phoneticHintAz": "«OU-şın ı-si-di-fi-KEY-şın» — dəniz suyunun artıq karbon qazı udaraq kimyəvi tarazlığını itirməsi",
+      "partOfSpeech": "phrase",
+      "icon": "waves",
+      "collocationEn": "slow ocean acidification",
+      "collocationAz": "dəniz kimyasını qorumaq",
+      "exampleEn": "Rapid ocean acidification weakens the shells of tiny marine organisms.",
+      "exampleAz": "Sürətli okeanların turşulaşması kiçik dəniz canlılarının qabıqlarını zəiflədir.",
+      "clozeBlankEn": "ocean acidification",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_clm_coral_bleaching",
+      "en": "coral bleaching",
+      "az": "mərcanların ağarması (məhvi)",
+      "ipa": "/ˈkɒrəl ˈbliːtʃɪŋ/",
+      "phoneticHintAz": "«KO-rıl BLİ-çin» — suyun həddən artıq isinməsi ilə mərcan riflərinin canlı yosunlarını itirməsi",
+      "partOfSpeech": "phrase",
+      "icon": "waves",
+      "collocationEn": "widespread coral bleaching",
+      "collocationAz": "riflərin kütləvi zədələnməsi",
+      "exampleEn": "Marine heatwaves have triggered repeated episodes of coral bleaching across tropical reefs.",
+      "exampleAz": "Dəniz istilik dalğaları tropik riflərdə təkrarlanan mərcan ağarması hallarına səbəb olub.",
+      "clozeBlankEn": "coral bleaching",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "nature"
+      ]
+    },
+    {
+      "id": "vlex_clm_desertification",
+      "en": "desertification",
+      "az": "səhralaşma",
+      "ipa": "/dɪˌzɜːtɪfɪˈkeɪʃən/",
+      "phoneticHintAz": "«di-zö-ti-fi-KEY-şın» — münbit torpağın quraqlıq və yanlış istifadə ucbatından yararsızlaşması",
+      "partOfSpeech": "noun",
+      "icon": "sun",
+      "collocationEn": "combat desertification",
+      "collocationAz": "torpaq quraqlaşmasına qarşı mübarizə",
+      "exampleEn": "Shelterbelt trees and drip watering help arid plains resist desertification.",
+      "exampleAz": "Qoruyucu ağac zolaqları və damcı suvarma quraq düzənliklərə səhralaşmaya müqavimət göstərməyə kömək edir.",
+      "clozeBlankEn": "desertification",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_clm_agroforestry",
+      "en": "agroforestry",
+      "az": "aqromeşəçilik (ağaclı əkinçilik)",
+      "ipa": "/ˌæɡrəʊˈfɒrɪstri/",
+      "phoneticHintAz": "«əq-rou-FO-ri-stri» — meyvə ağacları ilə kənd təsərrüfatı bitkilərini birgə becərmə",
+      "partOfSpeech": "noun",
+      "icon": "trees",
+      "collocationEn": "adopt agroforestry",
+      "collocationAz": "ağaclı tarla sistemi qurmaq",
+      "exampleEn": "Farmers adopting agroforestry shelter sensitive crops beneath shade-giving walnut trees.",
+      "exampleAz": "Aqromeşəçilik tətbiq edən fermerlər həssas bitkiləri kölgəli qoz ağaclarının altında qoruyurlar.",
+      "clozeBlankEn": "agroforestry",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_clm_rewilding",
+      "en": "rewilding",
+      "az": "təbiətin öz axarına qaytarılması",
+      "ipa": "/ˌriːˈwaɪldɪŋ/",
+      "phoneticHintAz": "«ri-WAYL-din» — ekosistemlərin təbii tarazlığını bərpa etmək üçün müdaxiləni azaltma",
+      "partOfSpeech": "noun",
+      "icon": "trees",
+      "collocationEn": "river rewilding",
+      "collocationAz": "çay ekosisteminin canlanması",
+      "exampleEn": "Wetland rewilding restores bird habitats while soaking up seasonal storm surges.",
+      "exampleAz": "Bataqlıqların təbii hala qaytarılması quş məskənlərini bərpa edərkən mövsümi daşqınları udur.",
+      "clozeBlankEn": "rewilding",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "nature"
+      ]
+    },
+    {
+      "id": "vlex_clm_biodiversity_loss",
+      "en": "biodiversity loss",
+      "az": "biomüxtəlifliyin itirilməsi",
+      "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti lɒs/",
+      "phoneticHintAz": "«bay-ou-day-VÖ-sı-ti los» — bitki və heyvan növlərinin sürətlə azalması",
+      "partOfSpeech": "phrase",
+      "icon": "leaf",
+      "collocationEn": "halt biodiversity loss",
+      "collocationAz": "növlərin azalmasını dayandırmaq",
+      "exampleEn": "Connecting forest corridors is one of the surest ways to slow biodiversity loss.",
+      "exampleAz": "Meşə dəhlizlərini birləşdirmək biomüxtəlifliyin itirilməsini ləngitməyin ən etibarlı yollarından biridir.",
+      "clozeBlankEn": "biodiversity loss",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "nature"
+      ]
+    },
+    {
+      "id": "vlex_clm_invasive_species",
+      "en": "invasive species",
+      "az": "istilaçı (yad) növ",
+      "ipa": "/ɪnˈveɪsɪv ˈspiːʃiːz/",
+      "phoneticHintAz": "«in-VEY-siv SPİ-şiz» — yeni mühitə düşüb yerli flora və faunanı sıxışdıran canlı",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "control invasive species",
+      "collocationAz": "yad növləri nəzarətdə saxlamaq",
+      "exampleEn": "Cargo ballast water can accidentally introduce an invasive species into inland seas.",
+      "exampleAz": "Yük gəmilərinin ballast suyu təsadüfən daxili dənizlərə istilaçı növ gətirə bilər.",
+      "clozeBlankEn": "invasive species",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "nature"
+      ]
+    },
+    {
+      "id": "vlex_clm_pollinator",
+      "en": "pollinator",
+      "az": "tozlandırıcı (arı və həşəratlar)",
+      "ipa": "/ˈpɒlɪneɪtə/",
+      "phoneticHintAz": "«POL-i-ney-tı» — bitkilərin meyvə verməsi üçün tozcuq daşıyan canlı",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "protect wild pollinators",
+      "collocationAz": "vəhşi arıları qorumaq",
+      "exampleEn": "Wildflower strips beside orchards give every native pollinator vital spring nectar.",
+      "exampleAz": "Bağların kənarındakı çöl çiçəyi zolaqları hər yerli tozlandırıcıya vacib yaz nektarı verir.",
+      "clozeBlankEn": "pollinator",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_clm_aquifer",
+      "en": "aquifer",
+      "az": "yeraltı su layı",
+      "ipa": "/ˈækwɪfə/",
+      "phoneticHintAz": "«ƏK-wi-fı» — quyular və kənd təsərrüfatı üçün su saxlayan geoloji qat",
+      "partOfSpeech": "noun",
+      "icon": "droplet",
+      "collocationEn": "deplete an aquifer",
+      "collocationAz": "yeraltı ehtiyatı tükətmək",
+      "exampleEn": "Over-pumping during dry decades can deplete a regional aquifer irreversibly.",
+      "exampleAz": "Quraq onilliklərdə həddən artıq nasoslama regional yeraltı su layını geri dönməz şəkildə tükədə bilər.",
+      "clozeBlankEn": "aquifer",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_clm_desalination",
+      "en": "desalination",
+      "az": "suyun duzsuzlaşdırılması",
+      "ipa": "/ˌdiːsælɪˈneɪʃən/",
+      "phoneticHintAz": "«di-sə-li-NEY-şın» — dəniz suyunun içməli və ya suvarma suyuna çevrilməsi texnologiyası",
+      "partOfSpeech": "noun",
+      "icon": "droplet",
+      "collocationEn": "solar desalination",
+      "collocationAz": "günəş enerjili şirinləşdirmə",
+      "exampleEn": "Modern solar desalination helps arid coastal towns secure drinking water.",
+      "exampleAz": "Müasir günəş enerjili suyun duzsuzlaşdırılması quraq sahil şəhərlərinə içməli su təmin etməyə kömək edir.",
+      "clozeBlankEn": "desalination",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_clm_drip_irrigation",
+      "en": "drip irrigation",
+      "az": "damcı suvarma",
+      "ipa": "/drɪp ˌɪrɪˈɡeɪʃən/",
+      "phoneticHintAz": "«drip i-ri-QEY-şın» — suyu birbaşa bitki kökünə verərək buxarlanma itkisini azaldan üsul",
+      "partOfSpeech": "phrase",
+      "icon": "droplet",
+      "collocationEn": "install drip irrigation",
+      "collocationAz": "qənaətli suvarma qurmaq",
+      "exampleEn": "Switching open canals to drip irrigation can halve farm water consumption.",
+      "exampleAz": "Açıq kanallardan damcı suvarmaya keçid təsərrüfat su istehlakını yarıya endirə bilər.",
+      "clozeBlankEn": "drip irrigation",
+      "register": "formal",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_clm_hydroponics",
+      "en": "hydroponics",
+      "az": "hidroponika (torpaqsız yetişdirmə)",
+      "ipa": "/ˌhaɪdrəˈpɒnɪks/",
+      "phoneticHintAz": "«hay-drı-PON-iks» — bitkilərin mineral su məhlulunda az su ilə becərilməsi",
+      "partOfSpeech": "noun",
+      "icon": "salad",
+      "collocationEn": "urban hydroponics",
+      "collocationAz": "şəhər istixana yetişdirməsi",
+      "exampleEn": "Indoor hydroponics enables year-round leafy greens near northern cities.",
+      "exampleAz": "Qapalı hidroponika şimal şəhərlərinin yaxınlığında ilboyu göyərti yetişdirməyə imkan verir.",
+      "clozeBlankEn": "hydroponics",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_clm_geothermal",
+      "en": "geothermal",
+      "az": "geotermal (yeraltı istilik enerjisi)",
+      "ipa": "/ˌdʒiːəʊˈθɜːməl/",
+      "phoneticHintAz": "«ci-ou-SÖ-mıl» — yerin dərin qatlarındakı təbii istilikdən alınan sabit enerji",
+      "partOfSpeech": "adjective",
+      "icon": "flame",
+      "collocationEn": "geothermal heating",
+      "collocationAz": "yeraltı istilik təchizatı",
+      "exampleEn": "Iceland relies heavily on clean geothermal wells to warm homes and greenhouses.",
+      "exampleAz": "İslandiya evləri və istixanaları isitmək üçün təmiz geotermal quyulara ciddi şəkildə güvənir.",
+      "clozeBlankEn": "geothermal",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_hydropower",
+      "en": "hydropower",
+      "az": "su elektrik enerjisi",
+      "ipa": "/ˈhaɪdrəʊpaʊə/",
+      "phoneticHintAz": "«HAY-drou-pau-ı» — axan çayların və bəndlərin gücü ilə hasil edilən elektrik",
+      "partOfSpeech": "noun",
+      "icon": "waves",
+      "collocationEn": "small-scale hydropower",
+      "collocationAz": "kiçik çay stansiyası",
+      "exampleEn": "Mountain hydropower stations balance solar grids quickly after sunset.",
+      "exampleAz": "Dağ su elektrik enerjisi stansiyaları günəş batdıqdan sonra günəş şəbəkələrini tez tarazlayır.",
+      "clozeBlankEn": "hydropower",
+      "register": "formal",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_offshore_wind",
+      "en": "offshore wind",
+      "az": "dəniz külək enerjisi",
+      "ipa": "/ˌɒfʃɔː ˈwɪnd/",
+      "phoneticHintAz": "«of-şo WİND» — güclü dəniz küləklərindən yararlanmaq üçün sahildən uzaqda qurulan turbinlər",
+      "partOfSpeech": "phrase",
+      "icon": "waves",
+      "collocationEn": "offshore wind potential",
+      "collocationAz": "dəniz turbinləri potensialı",
+      "exampleEn": "The Caspian Sea holds remarkable offshore wind potential for regional clean exports.",
+      "exampleAz": "Xəzər dənizi regional təmiz ixrac üçün diqqətəlayiq dəniz külək enerjisi potensialına malikdir.",
+      "clozeBlankEn": "offshore wind",
+      "register": "formal",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_photovoltaic",
+      "en": "photovoltaic",
+      "az": "fotovoltaik (günəş işığını elektrikə çevirən)",
+      "ipa": "/ˌfəʊtəʊvɒlˈteɪɪk/",
+      "phoneticHintAz": "«fou-tou-vol-TEY-ik» — günəş panellərinin işıqdan cərəyan hasil etmə texnologiyası",
+      "partOfSpeech": "adjective",
+      "icon": "sun",
+      "collocationEn": "photovoltaic panel",
+      "collocationAz": "günəş cərəyan lövhəsi",
+      "exampleEn": "Falling silicon costs made photovoltaic arrays competitive with coal almost everywhere.",
+      "exampleAz": "Silisium xərclərinin düşməsi fotovoltaik sistemləri demək olar ki, hər yerdə kömürlə rəqabətqabiliyyətli etdi.",
+      "clozeBlankEn": "photovoltaic",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_battery_storage",
+      "en": "battery storage",
+      "az": "batareya enerji saxlaması",
+      "ipa": "/ˈbætəri ˈstɔːrɪdʒ/",
+      "phoneticHintAz": "«BƏT-ı-ri STO-ric» — günəşli və küləkli saatlardakı artıq enerjini axşam üçün toplayan sistem",
+      "partOfSpeech": "phrase",
+      "icon": "zap",
+      "collocationEn": "grid-scale battery storage",
+      "collocationAz": "şəbəkə miqyaslı enerji anbarı",
+      "exampleEn": "Grid-scale battery storage prevents solar power from going to waste at noon.",
+      "exampleAz": "Şəbəkə miqyaslı batareya enerji saxlaması günorta günəş enerjisinin israf olunmasının qarşısını alır.",
+      "clozeBlankEn": "battery storage",
+      "register": "formal",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_smart_grid",
+      "en": "smart grid",
+      "az": "ağıllı elektrik şəbəkəsi",
+      "ipa": "/smɑːt ɡrɪd/",
+      "phoneticHintAz": "«smat qrid» — tələbatı və istehsalı rəqəmsal sensorlarla anında tənzimləyən enerji sistemi",
+      "partOfSpeech": "phrase",
+      "icon": "zap",
+      "collocationEn": "modernize into a smart grid",
+      "collocationAz": "rəqəmsal enerji şəbəkəsinə keçmək",
+      "exampleEn": "A smart grid automatically routes surplus rooftop power to nearby charging stations.",
+      "exampleAz": "Ağıllı elektrik şəbəkəsi artıq dam enerjisini avtomatik yaxın doldurma məntəqələrinə yönəldir.",
+      "clozeBlankEn": "smart grid",
+      "register": "formal",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_electrification",
+      "en": "electrification",
+      "az": "elektrikləşdirmə",
+      "ipa": "/ɪˌlektrɪfɪˈkeɪʃən/",
+      "phoneticHintAz": "«i-lek-tri-fi-KEY-şın» — nəqliyyat və istiliyin yanacaqdan təmiz elektrikə keçirilməsi",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "fleet electrification",
+      "collocationAz": "nəqliyyat parkının elektrikə keçidi",
+      "exampleEn": "Rapid bus electrification cuts both urban smog and street-level engine noise.",
+      "exampleAz": "Sürətli avtobus elektrikləşdirilməsi həm şəhər tüstüsünü, həm də küçə mühərrik səsini azaldır.",
+      "clozeBlankEn": "electrification",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_green_hydrogen",
+      "en": "green hydrogen",
+      "az": "yaşıl hidrogen",
+      "ipa": "/ɡriːn ˈhaɪdrədʒən/",
+      "phoneticHintAz": "«qrin HAY-drı-cın» — bərpaolunan elektriklə sudan alınan təmiz sənaye yanacağı",
+      "partOfSpeech": "phrase",
+      "icon": "flame",
+      "collocationEn": "produce green hydrogen",
+      "collocationAz": "təmiz hidrogen hasil etmək",
+      "exampleEn": "Maritime shippers are testing green hydrogen fuels for long-distance cargo vessels.",
+      "exampleAz": "Dəniz daşıyıcıları uzaq məsafəli yük gəmiləri üçün yaşıl hidrogen yanacaqlarını sınaqdan keçirirlər.",
+      "clozeBlankEn": "green hydrogen",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_circular_economy",
+      "en": "circular economy",
+      "az": "dairəvi iqtisadiyyat",
+      "ipa": "/ˈsɜːkjʊlər ɪˈkɒnəmi/",
+      "phoneticHintAz": "«SÖ-kyu-lır i-KON-ı-mi» — tullantısız təmir, yenidən istifadə və təkrar emala söykənən model",
+      "partOfSpeech": "phrase",
+      "icon": "recycle",
+      "collocationEn": "shift to a circular economy",
+      "collocationAz": "tullantısız istehsal modelinə keçmək",
+      "exampleEn": "Designing modular phones is a practical step toward a genuine circular economy.",
+      "exampleAz": "Modul telefonların dizaynı həqiqi dairəvi iqtisadiyyata doğru praktik addımdır.",
+      "clozeBlankEn": "circular economy",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_clm_upcycling",
+      "en": "upcycling",
+      "az": "dəyər artıraraq təkrar istifadə",
+      "ipa": "/ˈʌpsaɪklɪŋ/",
+      "phoneticHintAz": "«AP-say-klin» — köhnə əşyanı əritmədən daha yüksək keyfiyyətli məhsula çevirmə",
+      "partOfSpeech": "noun",
+      "icon": "recycle",
+      "collocationEn": "creative upcycling",
+      "collocationAz": "yaradıcı yenidən dəyərləndirmə",
+      "exampleEn": "Local fashion studios turn surplus denim scraps into sturdy backpacks through upcycling.",
+      "exampleAz": "Yerli moda studiyaları artıq cins parçalarını yaradıcı təkrar istifadə ilə möhkəm çantalara çevirir.",
+      "clozeBlankEn": "upcycling",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "arts"
+      ]
+    },
+    {
+      "id": "vlex_clm_composting",
+      "en": "composting",
+      "az": "kompostlaşdırma (orqanik gübrəyə çevirmə)",
+      "ipa": "/ˈkɒmpɒstɪŋ/",
+      "phoneticHintAz": "«KOM-po-stin» — mətbəx və bağ qalıqlarının təbii münbit torpağa çevrilməsi",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "municipal composting",
+      "collocationAz": "şəhər üzvi tullantı emalı",
+      "exampleEn": "Neighborhood composting bins keep heavy food scraps out of methane-emitting landfills.",
+      "exampleAz": "Məhəllə kompostlaşdırma qutuları qida qalıqlarını metan yayan poliqonlardan kənarda saxlayır.",
+      "clozeBlankEn": "composting",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_clm_microgrid",
+      "en": "microgrid",
+      "az": "yerli mikroşəbəkə (müstəqil enerji şəbəkəsi)",
+      "ipa": "/ˈmaɪkrəʊɡrɪd/",
+      "phoneticHintAz": "«MAY-krou-qrid» — fırtına zamanı əsas xətdən ayrı işləyə bilən lokal enerji sistemi",
+      "partOfSpeech": "noun",
+      "icon": "zap",
+      "collocationEn": "campus microgrid",
+      "collocationAz": "lokal müstəqil elektrik şəbəkəsi",
+      "exampleEn": "A hospital microgrid keeps surgical lighting running even during regional blackouts.",
+      "exampleAz": "Xəstəxana mikroşəbəkəsi regional kəsintilər zamanı belə əməliyyat işıqlarını işlək saxlayır.",
+      "clozeBlankEn": "microgrid",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_microplastics",
+      "en": "microplastics",
+      "az": "mikroplastik hissəciklər",
+      "ipa": "/ˌmaɪkrəʊˈplæstɪks/",
+      "phoneticHintAz": "«may-krou-PLƏS-tiks» — suya və qida zəncirinə qarışan beş millimetrdən kiçik plastik qırıntıları",
+      "partOfSpeech": "noun",
+      "icon": "droplet",
+      "collocationEn": "filter microplastics",
+      "collocationAz": "xırda plastikləri süzmək",
+      "exampleEn": "Washing-machine filters can trap synthetic microplastics before they reach rivers.",
+      "exampleAz": "Paltaryuyan filtrləri sintetik mikroplastikləri çaylara çatmazdan əvvəl tuta bilər.",
+      "clozeBlankEn": "microplastics",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_clm_e_waste",
+      "en": "e-waste",
+      "az": "elektron tullantı",
+      "ipa": "/ˈiːweɪst/",
+      "phoneticHintAz": "«İ-weyst» — sıradan çıxmış telefon, batareya və kompüter qalıqları",
+      "partOfSpeech": "noun",
+      "icon": "recycle",
+      "collocationEn": "recycle e-waste",
+      "collocationAz": "köhnə elektronikanı təkrar emal etmək",
+      "exampleEn": "Certified collection points recover valuable copper and cobalt from household e-waste.",
+      "exampleAz": "Sertifikatlı toplama məntəqələri məişət elektron tullantılarından qiymətli mis və kobalt çıxarır.",
+      "clozeBlankEn": "e-waste",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_clm_planned_obsolescence",
+      "en": "planned obsolescence",
+      "az": "planlı köhnəlmə",
+      "ipa": "/plænd ˌɒbsəˈlesəns/",
+      "phoneticHintAz": "«plənd ob-sı-LES-ıns» — məhsulun tez sıradan çıxması üçün qəsdən qısa ömürlü dizayn edilməsi",
+      "partOfSpeech": "phrase",
+      "icon": "wrench",
+      "collocationEn": "ban planned obsolescence",
+      "collocationAz": "qəsdən qısa ömürlü istehsalı qadağan etmək",
+      "exampleEn": "Right-to-repair laws push appliance makers away from wasteful planned obsolescence.",
+      "exampleAz": "Təmir hüququ qanunları məişət texnikası istehsalçılarını israfçı planlı köhnəlmədən uzaqlaşdırır.",
+      "clozeBlankEn": "planned obsolescence",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_clm_greenwashing",
+      "en": "greenwashing",
+      "az": "saxta yaşıllıq reklamı (qrinvoşinq)",
+      "ipa": "/ˈɡriːnwɒʃɪŋ/",
+      "phoneticHintAz": "«QRİN-wo-şin» — şirkətin özünü real fəaliyyətindən qat-qat ekoloji göstərməsi",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "expose greenwashing",
+      "collocationAz": "saxta ekoloji iddianı ifşa etmək",
+      "exampleEn": "Independent labels help shoppers distinguish true sustainability from corporate greenwashing.",
+      "exampleAz": "Müstəqil nişanlar alıcılara əsl davamlılığı korporativ saxta yaşıllıq reklamından ayırmağa kömək edir.",
+      "clozeBlankEn": "greenwashing",
+      "register": "formal",
+      "ieltsTopics": [
+        "environment",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_clm_climate_resilience",
+      "en": "climate resilience",
+      "az": "iqlim davamlılığı",
+      "ipa": "/ˈklaɪmət rɪˈzɪljəns/",
+      "phoneticHintAz": "«KLAY-mıt ri-ZİL-yıns» — şəhər və ya təsərrüfatın ekstremal havaya tab gətirmə gücü",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "invest in climate resilience",
+      "collocationAz": "ekstremal havaya hazırlığa sərmayə qoymaq",
+      "exampleEn": "Upgrading drainage pipes and tree shade boosts long-term urban climate resilience.",
+      "exampleAz": "Drenaj borularının və ağac kölgəsinin artırılması şəhərlərin uzunmüddətli iqlim davamlılığını yüksəldir.",
+      "clozeBlankEn": "climate resilience",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_clm_heatwave",
+      "en": "heatwave",
+      "az": "istilik dalğası",
+      "ipa": "/ˈhiːtweɪv/",
+      "phoneticHintAz": "«HİT-weyv» — normadan xeyli yüksək temperaturun günlərlə davam etməsi",
+      "partOfSpeech": "noun",
+      "icon": "sun",
+      "collocationEn": "prolonged heatwave",
+      "collocationAz": "uzunsürən qızmar hava",
+      "exampleEn": "Public cooling centers protect elderly residents during a severe summer heatwave.",
+      "exampleAz": "İctimai sərinlətmə mərkəzləri şiddətli yay istilik dalğası zamanı yaşlı sakinləri qoruyur.",
+      "clozeBlankEn": "heatwave",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_clm_biofuel",
+      "en": "biofuel",
+      "az": "bioyanacaq (bitki mənşəli yanacaq)",
+      "ipa": "/ˈbaɪəʊfjuːəl/",
+      "phoneticHintAz": "«BAY-ou-fyu-ıl» — kənd təsərrüfatı qalıqlarından və ya yosunlardan alınan enerji",
+      "partOfSpeech": "noun",
+      "icon": "leaf",
+      "collocationEn": "sustainable aviation biofuel",
+      "collocationAz": "bərpaolunan aviasiya yanacağı",
+      "exampleEn": "Airlines are blending waste-derived biofuel to trim emissions on regional routes.",
+      "exampleAz": "Aviaşirkətlər regional reyslərdə emissiyanı azaltmaq üçün tullantı mənşəli bioyanacaq qatırlar.",
+      "clozeBlankEn": "biofuel",
+      "register": "formal",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_flash_flood",
+      "en": "flash flood",
+      "az": "ani sel daşqını",
+      "ipa": "/flæʃ flʌd/",
+      "phoneticHintAz": "«fləş flad» — güclü leysandan sonra dəqiqələr içində küçələri basan güclü axın",
+      "partOfSpeech": "phrase",
+      "icon": "cloud_rain",
+      "collocationEn": "prevent a flash flood",
+      "collocationAz": "qəfil sel riskini azaltmaq",
+      "exampleEn": "Permeable pavements absorb heavy rainfall and lower the danger of a flash flood.",
+      "exampleAz": "Su keçirən səkilər güclü leysanı udur və ani sel daşqını təhlükəsini azaldır.",
+      "clozeBlankEn": "flash flood",
+      "register": "neutral",
+      "ieltsTopics": [
+        "environment",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_clm_drought_tolerant",
+      "en": "drought-tolerant",
+      "az": "quraqlığa davamlı",
+      "ipa": "/ˌdraʊtˈtɒlərənt/",
+      "phoneticHintAz": "«draut TOL-ı-rınt» — çox az su ilə inkişaf edə bilən bitki və ya əkin növü",
+      "partOfSpeech": "adjective",
+      "icon": "leaf",
+      "collocationEn": "drought-tolerant crops",
+      "collocationAz": "az su tələb edən bitkilər",
+      "exampleEn": "Agronomists bred drought-tolerant wheat varieties suited to hotter southern plains.",
+      "exampleAz": "Aqronomlar daha isti cənub düzənliklərinə uyğun quraqlığa davamlı buğda sortları yetişdirdilər.",
+      "clozeBlankEn": "drought-tolerant",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "vlex_clm_carbon_capture",
+      "en": "carbon capture",
+      "az": "karbonun tutulub saxlanması",
+      "ipa": "/ˈkɑːbən ˈkæptʃə/",
+      "phoneticHintAz": "«KA-bın KƏP-çı» — zavod bacalarından karbonu ayırıb yeraltı qatlarda təcrid etmə",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "industrial carbon capture",
+      "collocationAz": "sənaye qazlarının tutulması",
+      "exampleEn": "Engineers are piloting carbon capture equipment at cement kilns that cannot electrify easily.",
+      "exampleAz": "Mühəndislər asanlıqla elektrikləşdirilə bilməyən sement sobalarında karbon tutulması avadanlığını sınaqdan keçirirlər.",
+      "clozeBlankEn": "carbon capture",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_clm_climate_refugee",
+      "en": "climate refugee",
+      "az": "iqlim köçkünü",
+      "ipa": "/ˈklaɪmət ˌrefjʊˈdʒiː/",
+      "phoneticHintAz": "«KLAY-mıt re-fyu-Cİ» — quraqlıq və ya daşqın səbəbindən yurdunu tərk etməyə məcbur olan şəxs",
+      "partOfSpeech": "phrase",
+      "icon": "luggage",
+      "collocationEn": "support a climate refugee",
+      "collocationAz": "ekoloji köçkünə yardım etmək",
+      "exampleEn": "International law still debates formal protection categories for a climate refugee.",
+      "exampleAz": "Beynəlxalq hüquq hələ də iqlim köçkünü üçün rəsmi mühafizə kateqoriyalarını müzakirə edir.",
+      "clozeBlankEn": "climate refugee",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_clm_energy_efficiency",
+      "en": "energy efficiency",
+      "az": "enerji səmərəliliyi",
+      "ipa": "/ˈenədʒi ɪˈfɪʃənsi/",
+      "phoneticHintAz": "«EN-ı-ci i-Fİ-şın-si» — eyni işıq və istiliyi daha az enerji sərf etməklə almaq",
+      "partOfSpeech": "phrase",
+      "icon": "lightbulb",
+      "collocationEn": "boost energy efficiency",
+      "collocationAz": "sərfiyyatı optimallaşdırmaq",
+      "exampleEn": "Double-glazed windows offer the fastest energy efficiency upgrade for older flats.",
+      "exampleAz": "İkiqat şüşəli pəncərələr köhnə mənzillər üçün ən sürətli enerji səmərəliliyi təkmilləşdirməsidir.",
+      "clozeBlankEn": "energy efficiency",
+      "register": "formal",
+      "ieltsTopics": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "vlex_clm_passive_cooling",
+      "en": "passive cooling",
+      "az": "passiv sərinlətmə (kondisionersiz)",
+      "ipa": "/ˈpæsɪv ˈkuːlɪŋ/",
+      "phoneticHintAz": "«PƏS-iv KU-lin» — kölgə, külək axını və açıq rəngli materiallarla binanı təbii sərin saxlama",
+      "partOfSpeech": "phrase",
+      "icon": "home",
+      "collocationEn": "architectural passive cooling",
+      "collocationAz": "təbii memarlıq sərinliyi",
+      "exampleEn": "Traditional courtyards used thick limestone and shaded galleries for passive cooling.",
+      "exampleAz": "Ənənəvi həyətlər passiv sərinlətmə üçün qalın əhəngdaşı və kölgəli eyvanlardan istifadə edirdi.",
+      "clozeBlankEn": "passive cooling",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_clm_urban_canopy",
+      "en": "urban canopy",
+      "az": "şəhər yaşıllıq çətiri (ağac örtüyü)",
+      "ipa": "/ˈɜːbən ˈkænəpi/",
+      "phoneticHintAz": "«Ö-bın KƏN-ı-pi» — küçə və parkların üstünü örtən kölgəli ağac tacı sistemi",
+      "partOfSpeech": "phrase",
+      "icon": "trees",
+      "collocationEn": "expand the urban canopy",
+      "collocationAz": "kölgəli ağac örtüyünü artırmaq",
+      "exampleEn": "Expanding the urban canopy lowers summer pavement temperatures by several degrees.",
+      "exampleAz": "Şəhər yaşıllıq çətirinin genişləndirilməsi yayda səki temperaturunu bir neçə dərəcə aşağı salır.",
+      "clozeBlankEn": "urban canopy",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_clm_sustainable_forestry",
+      "en": "sustainable forestry",
+      "az": "davamlı meşə təsərrüfatı",
+      "ipa": "/səˈsteɪnəbəl ˈfɒrɪstri/",
+      "phoneticHintAz": "«sı-STEY-nı-bıl FO-ri-stri» — təbii bərpa sürətini aşmadan məsuliyyətli ağac idarəçiliyi",
+      "partOfSpeech": "phrase",
+      "icon": "trees",
+      "collocationEn": "certified sustainable forestry",
+      "collocationAz": "sertifikatlı meşə idarəçiliyi",
+      "exampleEn": "Certified sustainable forestry balances rural timber jobs with long-term watershed health.",
+      "exampleAz": "Sertifikatlı davamlı meşə təsərrüfatı kənd iş yerlərini uzunmüddətli su hövzəsi sağlamlığı ilə tarazlayır.",
+      "clozeBlankEn": "sustainable forestry",
+      "register": "academic",
+      "ieltsTopics": [
+        "environment",
+        "economy"
+      ]
+    }
+  ]
+}

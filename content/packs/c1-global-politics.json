@@ -1,0 +1,965 @@
+{
+  "id": "c1-global-politics",
+  "cefrLevel": "C1",
+  "titleAz": "Beynəlxalq Münasibətlər, Diplomatiya və İdarəetmə",
+  "titleEn": "International Relations, Diplomacy & Governance",
+  "descriptionAz": "Qlobal sammitlər, sülh danışıqları, ticarət blokları və dövlət idarəetməsi üzrə 50 C1 sözü.",
+  "theme": "lapis",
+  "icon": "globe",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Politics",
+  "words": [
+    {
+      "id": "vlex_pol_multilateral",
+      "en": "multilateral",
+      "az": "çoxtərəfli",
+      "ipa": "/ˌmʌltiˈlætərəl/",
+      "phoneticHintAz": "«mal-ti-LƏT-ı-rıl» — üç və ya daha artıq dövlətin ortaq iştirakı ilə qurulan",
+      "partOfSpeech": "adjective",
+      "icon": "globe",
+      "collocationEn": "multilateral accord",
+      "collocationAz": "çoxdövlətli saziş",
+      "exampleEn": "Transboundary river basins require durable multilateral management agreements.",
+      "exampleAz": "Transsərhəd çay hövzələri davamlı çoxtərəfli idarəetmə sazişləri tələb edir.",
+      "clozeBlankEn": "multilateral",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_pol_bilateral",
+      "en": "bilateral",
+      "az": "ikitərəfli",
+      "ipa": "/ˌbaɪˈlætərəl/",
+      "phoneticHintAz": "«bay-LƏT-ı-rıl» — iki ölkə arasında birbaşa bağlanan razılaşma",
+      "partOfSpeech": "adjective",
+      "icon": "link",
+      "collocationEn": "bilateral trade",
+      "collocationAz": "iki ölkə arasında ticarət",
+      "exampleEn": "The two capitals signed a bilateral rail transit corridor deal.",
+      "exampleAz": "İki paytaxt ikitərəfli dəmir yolu tranzit dəhlizi sazişi imzaladı.",
+      "clozeBlankEn": "bilateral",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pol_unilateral",
+      "en": "unilateral",
+      "az": "birtərəfli",
+      "ipa": "/ˌjuːnɪˈlætərəl/",
+      "phoneticHintAz": "«yu-ni-LƏT-ı-rıl» — başqa tərəflərlə razılaşdırmadan təkbaşına atılan addım",
+      "partOfSpeech": "adjective",
+      "icon": "arrow",
+      "collocationEn": "unilateral decision",
+      "collocationAz": "təkbaşına qərar",
+      "exampleEn": "Sudden unilateral border tariffs rarely resolve long-term industrial imbalances.",
+      "exampleAz": "Qəfil birtərəfli sərhəd rüsumları uzunmüddətli sənaye balanssızlıqlarını nadir hallarda həll edir.",
+      "clozeBlankEn": "unilateral",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pol_hegemony",
+      "en": "hegemony",
+      "az": "hegemonluq (üstün nüfuz)",
+      "ipa": "/hɪˈɡeməni/",
+      "phoneticHintAz": "«hi-QEM-ı-ni» — bir gücün iqtisadi və ya siyasi liderlik hökmranlığı",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "regional hegemony",
+      "collocationAz": "regional üstünlük",
+      "exampleEn": "Historians debate how maritime routes shifted global commercial hegemony.",
+      "exampleAz": "Tarixçilər dəniz marşrutlarının qlobal ticarət hegemonluğunu necə dəyişdiyini müzakirə edirlər.",
+      "clozeBlankEn": "hegemony",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_pol_bipartisan",
+      "en": "bipartisan",
+      "az": "partiyalararası (ortaq razılıqlı)",
+      "ipa": "/ˌbaɪpɑːtɪˈzæn/",
+      "phoneticHintAz": "«bay-pa-ti-ZƏN» — iki əsas siyasi düşərgənin birlikdə dəstəklədiyi",
+      "partOfSpeech": "adjective",
+      "icon": "users",
+      "collocationEn": "bipartisan bill",
+      "collocationAz": "ortaq qanun layihəsi",
+      "exampleEn": "Major bridge repairs usually earn broad bipartisan backing in parliament.",
+      "exampleAz": "Böyük körpü təmirləri parlamentdə adətən geniş partiyalararası dəstək qazanır.",
+      "clozeBlankEn": "bipartisan",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_pol_partisan",
+      "en": "partisan",
+      "az": "tərəfkeş (partiya yönümlü)",
+      "ipa": "/ˌpɑːtɪˈzæn/",
+      "phoneticHintAz": "«pa-ti-ZƏN» — obyektivlikdən çox siyasi düşərgəyə sadiq olan",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "partisan divide",
+      "collocationAz": "siyasi düşərgə parçalanması",
+      "exampleEn": "Independent courts must stay insulated from short-term partisan pressure.",
+      "exampleAz": "Müstəqil məhkəmələr qısamüddətli tərəfkeş təzyiqindən kənarda qalmalıdırlar.",
+      "clozeBlankEn": "partisan",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_pol_populism",
+      "en": "populism",
+      "az": "populizm",
+      "ipa": "/ˈpɒpjʊlɪzəm/",
+      "phoneticHintAz": "«POP-yu-li-zım» — mürəkkəb problemlərə sadə şüarlarla kütləni cəlb edən siyasi üslub",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "rise of populism",
+      "collocationAz": "sadə şüarçı siyasətin artımı",
+      "exampleEn": "Economic insecurity often fuels the spread of anti-institution populism.",
+      "exampleAz": "İqtisadi qeyri-sabitlik tez-tez qurumlara qarşı populizmin yayılmasını gücləndirir.",
+      "clozeBlankEn": "populism",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_pol_technocracy",
+      "en": "technocracy",
+      "az": "texnokratiya (ekspert idarəçiliyi)",
+      "ipa": "/tekˈnɒkrəsi/",
+      "phoneticHintAz": "«tek-NOK-rı-si» — siyasi qərarların əsasən texniki mütəxəssislərcə verildiyi model",
+      "partOfSpeech": "noun",
+      "icon": "laptop",
+      "collocationEn": "pure technocracy",
+      "collocationAz": "yalnız ekspert idarəçiliyi",
+      "exampleEn": "Critics warn that unchecked technocracy can feel distant from voters.",
+      "exampleAz": "Tənqidçilər nəzarətsiz texnokratiyanın seçicilərdən uzaq görünə biləcəyini xəbərdar edirlər.",
+      "clozeBlankEn": "technocracy",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_pol_enact",
+      "en": "enact",
+      "az": "qanun kimi qüvvəyə mindirmək",
+      "ipa": "/ɪˈnækt/",
+      "phoneticHintAz": "«i-NƏKT» — parlament tərəfindən rəsmi hüquqi akt qəbul etmək",
+      "partOfSpeech": "verb",
+      "icon": "check",
+      "collocationEn": "enact legislation",
+      "collocationAz": "hüquqi akt qəbul etmək",
+      "exampleEn": "Several coastal states moved to enact stricter marine protection rules.",
+      "exampleAz": "Bir neçə sahil ölkəsi daha sərt dəniz mühafizəsi qaydalarını qüvvəyə mindirdi.",
+      "clozeBlankEn": "enact",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pol_repeal",
+      "en": "repeal",
+      "az": "rəsmən ləğv etmək (qanunu)",
+      "ipa": "/rɪˈpiːl/",
+      "phoneticHintAz": "«ri-PİL» — köhnəlmiş normativ aktın qüvvəsini dayandırmaq",
+      "partOfSpeech": "verb",
+      "icon": "close",
+      "collocationEn": "repeal an outdated rule",
+      "collocationAz": "köhnə normanı dayandırmaq",
+      "exampleEn": "Lawmakers voted to repeal an outdated licensing fee on rural cooperatives.",
+      "exampleAz": "Qanunvericilər kənd kooperativlərinə qoyulan köhnəlmiş lisenziya rüsumunu rəsmən ləğv etməyə səs verdilər.",
+      "clozeBlankEn": "repeal",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pol_mediate",
+      "en": "mediate",
+      "az": "vasitəçilik etmək",
+      "ipa": "/ˈmiːdieɪt/",
+      "phoneticHintAz": "«Mİ-di-eyt» — mübahisə edən tərəflərin barışması üçün neytral rol oynamaq",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "mediate a dispute",
+      "collocationAz": "mübahisədə ara düzəltmək",
+      "exampleEn": "Regional neighbors offered to mediate talks between the trade ministries.",
+      "exampleAz": "Regional qonşular ticarət nazirlikləri arasında danışıqlarda vasitəçilik etməyi təklif etdilər.",
+      "clozeBlankEn": "mediate",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pol_arbitrate",
+      "en": "arbitrate",
+      "az": "hakim kimi həll etmək",
+      "ipa": "/ˈɑːbɪtreɪt/",
+      "phoneticHintAz": "«A-bi-treyt» — tərəflərin öhdəlik götürdüyü müstəqil qərar çıxarmaq",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "arbitrate border tariffs",
+      "collocationAz": "tarif mübahisəsinə qərar vermək",
+      "exampleEn": "An international panel was invited to arbitrate the maritime shipping claim.",
+      "exampleAz": "Dəniz daşımaları iddiasını həll etmək üçün beynəlxalq panel dəvət olundu.",
+      "clozeBlankEn": "arbitrate",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pol_broker",
+      "en": "broker",
+      "az": "danışıq yolu ilə əldə etmək",
+      "ipa": "/ˈbrəʊkə/",
+      "phoneticHintAz": "«BROU-kı» — çətin diplomatik razılığın imzalanmasına nail olmaq",
+      "partOfSpeech": "verb",
+      "icon": "link",
+      "collocationEn": "broker a truce",
+      "collocationAz": "atəşkəs əldə etmək",
+      "exampleEn": "Envoys worked through the night to broker an energy transit corridor.",
+      "exampleAz": "Elçilər enerji tranzit dəhlizi barədə razılıq əldə etmək üçün gecə boyu çalışdılar.",
+      "clozeBlankEn": "broker",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pol_de_escalate",
+      "en": "de-escalate",
+      "az": "gərginliyi azaltmaq",
+      "ipa": "/ˌdiːˈeskəleɪt/",
+      "phoneticHintAz": "«di-ES-kı-leyt» — qarşıdurmanın böyüməsinin qarşısını alıb sakitləşdirmək",
+      "partOfSpeech": "verb",
+      "icon": "waves",
+      "collocationEn": "de-escalate tensions",
+      "collocationAz": "böhranı yumşaltmaq",
+      "exampleEn": "Direct hotlines between capitals help diplomats de-escalate sudden misunderstandings.",
+      "exampleAz": "Paytaxtlar arasında birbaşa əlaqə xətləri diplomatlara ani anlaşılmazlıqlarda gərginliyi azaltmağa kömək edir.",
+      "clozeBlankEn": "de-escalate",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_pol_deterrence",
+      "en": "deterrence",
+      "az": "çəkindirmə (qarşısını alma strategiyası)",
+      "ipa": "/dɪˈterəns/",
+      "phoneticHintAz": "«di-TE-rıns» — qarşı tərəfi aqressiv addımdan daşındıran müdafiə gücü",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "credible deterrence",
+      "collocationAz": "etibarlı müdafiə tarazlığı",
+      "exampleEn": "Cybersecurity alliances strengthen collective deterrence against grid attacks.",
+      "exampleAz": "Kibertəhlükəsizlik ittifaqları şəbəkə hücumlarına qarşı kollektiv çəkindirməni gücləndirir.",
+      "clozeBlankEn": "deterrence",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pol_disarmament",
+      "en": "disarmament",
+      "az": "silahsızlaşdırma",
+      "ipa": "/dɪsˈɑːməmənt/",
+      "phoneticHintAz": "«dis-A-mı-mınt» — hərbi arsenalların müqavilə yolu ilə azaldılması",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "disarmament talks",
+      "collocationAz": "silahların azaldılması danışıqları",
+      "exampleEn": "Verification inspectors remain essential to every international disarmament accord.",
+      "exampleAz": "Yoxlama müfəttişləri hər beynəlxalq silahsızlaşdırma razılaşması üçün vacib olaraq qalır.",
+      "clozeBlankEn": "disarmament",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_pol_peacekeeping",
+      "en": "peacekeeping",
+      "az": "sülhməramlı missiya",
+      "ipa": "/ˈpiːskiːpɪŋ/",
+      "phoneticHintAz": "«PİS-ki-pin» — münaqişə sonrası bölgədə sabitliyi qoruyan beynəlxalq qüvvə",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "peacekeeping mandate",
+      "collocationAz": "sülhün qorunması mandatı",
+      "exampleEn": "Blue-helmet peacekeeping units monitor truces and escort humanitarian convoys.",
+      "exampleAz": "Mavi dəbilqəli sülhməramlı bölmələr atəşkəsi izləyir və humanitar karvanları müşayiət edirlər.",
+      "clozeBlankEn": "peacekeeping",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_pol_repatriation",
+      "en": "repatriation",
+      "az": "vətənə qaytarma (repatriasiya)",
+      "ipa": "/ˌriːpætriˈeɪʃən/",
+      "phoneticHintAz": "«ri-pə-tri-EY-şın» — vətəndaşların və ya mədəni sərvətlərin ölkəsinə qaytarılması",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "cultural repatriation",
+      "collocationAz": "mədəni irsin qaytarılması",
+      "exampleEn": "Museums are negotiating the voluntary repatriation of looted historical bronzes.",
+      "exampleAz": "Muzeylər talan edilmiş tarixi tunc əşyaların könüllü vətənə qaytarılması barədə danışıqlar aparırlar.",
+      "clozeBlankEn": "repatriation",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_pol_diaspora",
+      "en": "diaspora",
+      "az": "diaspor",
+      "ipa": "/daɪˈæspərə/",
+      "phoneticHintAz": "«day-ƏS-pı-rı» — tarixi vətənindən kənarda yaşayan həmvətənlər icması",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "global diaspora",
+      "collocationAz": "xaricdəki icma",
+      "exampleEn": "Skilled engineers in the diaspora increasingly mentor startups back home.",
+      "exampleAz": "Diaspordakı ixtisaslı mühəndislər getdikcə daha çox vətəndəki startaplara mentorluq edirlər.",
+      "clozeBlankEn": "diaspora",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_pol_envoy",
+      "en": "envoy",
+      "az": "xüsusi elçi (nümayəndə)",
+      "ipa": "/ˈenvɔɪ/",
+      "phoneticHintAz": "«EN-voy» — konkret diplomatik missiya ilə göndərilən yüksək rəsmi",
+      "partOfSpeech": "noun",
+      "icon": "user",
+      "collocationEn": "special climate envoy",
+      "collocationAz": "xüsusi iqlim nümayəndəsi",
+      "exampleEn": "The regional envoy met energy ministers to coordinate green corridor investments.",
+      "exampleAz": "Regional elçi yaşıl dəhliz sərmayələrini əlaqələndirmək üçün enerji nazirləri ilə görüşdü.",
+      "clozeBlankEn": "envoy",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_pol_ambassador",
+      "en": "ambassador",
+      "az": "səfir",
+      "ipa": "/æmˈbæsədə/",
+      "phoneticHintAz": "«əm-BƏS-ı-dı» — bir dövləti xarici ölkədə rəsmi təmsil edən ən yüksək diplomat",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "cultural ambassador",
+      "collocationAz": "mədəni təmsilçi",
+      "exampleEn": "The newly appointed ambassador opened a trade forum for small exporters.",
+      "exampleAz": "Yeni təyin olunmuş səfir kiçik ixracatçılar üçün ticarət forumu açdı.",
+      "clozeBlankEn": "ambassador",
+      "register": "neutral",
+      "ieltsTopics": [
+        "politics",
+        "travel"
+      ]
+    },
+    {
+      "id": "vlex_pol_summit",
+      "en": "summit",
+      "az": "zirvə görüşü (sammit)",
+      "ipa": "/ˈsʌmɪt/",
+      "phoneticHintAz": "«SAM-it» — dövlət və hökumət başçılarının ən yüksək səviyyəli toplantısı",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "climate summit",
+      "collocationAz": "iqlim sammiti",
+      "exampleEn": "Over eighty delegations attended the annual climate summit in Baku.",
+      "exampleAz": "Səksəndən artıq nümayəndə heyəti Bakıda keçirilən illik iqlim zirvə görüşündə iştirak etdi.",
+      "clozeBlankEn": "summit",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_pol_communique",
+      "en": "communique",
+      "az": "rəsmi kommünike (bəyanat)",
+      "ipa": "/kəˈmjuːnɪkeɪ/",
+      "phoneticHintAz": "«kı-MYU-ni-key» — beynəlxalq görüşün yekununda yayılan ortaq mətbuat bəyanatı",
+      "partOfSpeech": "noun",
+      "icon": "newspaper",
+      "collocationEn": "joint communique",
+      "collocationAz": "ortaq mətbuat sənədi",
+      "exampleEn": "The closing communique pledged joint funding for cross-border rail electrification.",
+      "exampleAz": "Yekun kommünike sərhədlərarası dəmir yollarının elektrikləşdirilməsinə ortaq maliyyə vəd etdi.",
+      "clozeBlankEn": "communique",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_pol_protocol",
+      "en": "protocol",
+      "az": "diplomatik protokol (rəsmi qayda)",
+      "ipa": "/ˈprəʊtəkɒl/",
+      "phoneticHintAz": "«PROU-tı-kol» — dövlətlərarası sazişə əlavə sənəd və ya rəsmi mərasim qaydaları",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "safety protocol",
+      "collocationAz": "rəsmi icra qaydaları",
+      "exampleEn": "Countries signed an updated protocol setting stricter air quality targets.",
+      "exampleAz": "Ölkələr daha sərt hava keyfiyyəti hədəfləri qoyan yenilənmiş protokol imzaladılar.",
+      "clozeBlankEn": "protocol",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_pol_annexation",
+      "en": "annexation",
+      "az": "ilhaq (zorla birləşdirmə)",
+      "ipa": "/ˌænekˈseɪʃən/",
+      "phoneticHintAz": "«ə-nek-SEY-şın» — başqa dövlətin ərazisini birtərəfli özünə qatma",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "reject annexation",
+      "collocationAz": "ərazi qatılmasını tanımamaq",
+      "exampleEn": "International law strictly prohibits the forcible annexation of neighboring territory.",
+      "exampleAz": "Beynəlxalq hüquq qonşu ərazinin zorla ilhaqını qəti şəkildə qadağan edir.",
+      "clozeBlankEn": "annexation",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pol_secession",
+      "en": "secession",
+      "az": "ayrılma (dövlətdən çıxma)",
+      "ipa": "/sɪˈseʃən/",
+      "phoneticHintAz": "«si-SE-şın» — bir bölgənin mövcud federasiyadan rəsmən qopub müstəqilləşmə cəhdi",
+      "partOfSpeech": "noun",
+      "icon": "map",
+      "collocationEn": "peaceful secession",
+      "collocationAz": "sülh yolu ilə çıxış",
+      "exampleEn": "Constitutional lawyers studied how past federations handled regional secession demands.",
+      "exampleAz": "Konstitusiya hüquqşünasları keçmiş federasiyaların regional ayrılma tələblərini necə idarə etdiyini araşdırdılar.",
+      "clozeBlankEn": "secession",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pol_legitimacy",
+      "en": "legitimacy",
+      "az": "legitimlik (qanuni əsas)",
+      "ipa": "/lɪˈdʒɪtɪməsi/",
+      "phoneticHintAz": "«li-CİT-i-mı-si» — hakimiyyətin xalq və qanun qarşısında tanınmış haqqı",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "democratic legitimacy",
+      "collocationAz": "xalq etimadına söykənən haqq",
+      "exampleEn": "Transparent local elections reinforce the legitimacy of municipal budgets.",
+      "exampleAz": "Şəffaf yerli seçkilər bələdiyyə büdcələrinin legitimliyini gücləndirir.",
+      "clozeBlankEn": "legitimacy",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_pol_decentralization",
+      "en": "decentralization",
+      "az": "mərkəzdənqaçma (yerli səlahiyyətləndirmə)",
+      "ipa": "/ˌdiːsentrəlaɪˈzeɪʃən/",
+      "phoneticHintAz": "«di-sen-trı-lay-ZEY-şın» — qərar səlahiyyətlərinin mərkəzdən bölgələrə ötürülməsi",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "fiscal decentralization",
+      "collocationAz": "büdcə səlahiyyətlərinin bölgələrə verilməsi",
+      "exampleEn": "Supporters argue that decentralization lets towns tailor clinics to local needs.",
+      "exampleAz": "Tərəfdarlar bildirirlər ki, mərkəzdənqaçma şəhərlərə klinikaları yerli ehtiyaclara uyğunlaşdırmağa imkan verir.",
+      "clozeBlankEn": "decentralization",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "government"
+      ],
+      "acceptedEn": [
+        "decentralisation"
+      ]
+    },
+    {
+      "id": "vlex_pol_federalism",
+      "en": "federalism",
+      "az": "federalizm",
+      "ipa": "/ˈfedərəlɪzəm/",
+      "phoneticHintAz": "«FED-ı-rı-li-zım» — hakimiyyətin mərkəzi hökumətlə regional ştatlar arasında bölündüyü sistem",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "cooperative federalism",
+      "collocationAz": "əməkdaşlıq əsaslı federal sistem",
+      "exampleEn": "Under federalism, regional assemblies often control schooling and local policing.",
+      "exampleAz": "Federalizm şəraitində regional məclislər adətən məktəb və yerli polis işlərinə nəzarət edir.",
+      "clozeBlankEn": "federalism",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_pol_supranational",
+      "en": "supranational",
+      "az": "dövlətlərüstü",
+      "ipa": "/ˌsuːprəˈnæʃənəl/",
+      "phoneticHintAz": "«su-prı-NƏ-şın-ıl» — ayrı-ayrı ölkələrin fövqündə ortaq qərar verən qurum",
+      "partOfSpeech": "adjective",
+      "icon": "globe",
+      "collocationEn": "supranational body",
+      "collocationAz": "birgə beynəlxalq qurum",
+      "exampleEn": "Aviation safety relies on supranational standards accepted across borders.",
+      "exampleAz": "Aviasiya təhlükəsizliyi sərhədlərarası qəbul edilən dövlətlərüstü standartlara əsaslanır.",
+      "clozeBlankEn": "supranational",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pol_ceasefire",
+      "en": "ceasefire",
+      "az": "atəşkəs",
+      "ipa": "/ˈsiːsfaɪə/",
+      "phoneticHintAz": "«SİS-fay-ı» — hərbi əməliyyatların dayandırılması haqqında razılaşma",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "fragile ceasefire",
+      "collocationAz": "həssas barışıq",
+      "exampleEn": "Aid trucks entered the flooded valley once a humanitarian ceasefire took hold.",
+      "exampleAz": "Humanitar atəşkəs qüvvəyə mindikdən sonra yardım maşınları daşqın vurmuş vadiyə daxil oldu.",
+      "clozeBlankEn": "ceasefire",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_pol_detente",
+      "en": "detente",
+      "az": "gərginliyin yumşalması (detant)",
+      "ipa": "/deɪˈtɒnt/",
+      "phoneticHintAz": "«dey-TONT» — rəqib dövlətlər arasında münasibətlərin soyuq mərhələdən dialoqa keçidi",
+      "partOfSpeech": "noun",
+      "icon": "waves",
+      "collocationEn": "diplomatic detente",
+      "collocationAz": "münasibətlərin normallaşması",
+      "exampleEn": "Cultural exchanges often signal the early stages of regional detente.",
+      "exampleAz": "Mədəni mübadilələr tez-tez regional gərginliyin yumşalmasının ilk mərhələsindən xəbər verir.",
+      "clozeBlankEn": "detente",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_pol_non_aligned",
+      "en": "non-aligned",
+      "az": "qoşulmayan (bitərəf bloklu)",
+      "ipa": "/ˌnɒn əˈlaɪnd/",
+      "phoneticHintAz": "«non ı-LAYND» — heç bir hərbi ittifaqa daxil olmayan müstəqil xarici siyasət",
+      "partOfSpeech": "adjective",
+      "icon": "compass",
+      "collocationEn": "non-aligned movement",
+      "collocationAz": "bitərəf ölkələr hərəkatı",
+      "exampleEn": "Several non-aligned nations hosted climate financing workshops this spring.",
+      "exampleAz": "Bir neçə qoşulmayan ölkə bu yaz iqlim maliyyələşməsi seminarlarına ev sahibliyi etdi.",
+      "clozeBlankEn": "non-aligned",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_pol_trade_bloc",
+      "en": "trade bloc",
+      "az": "ticarət bloku",
+      "ipa": "/treɪd blɒk/",
+      "phoneticHintAz": "«treyd blok» — gömrük rüsumlarını azaltmaq üçün birləşmiş ölkələr qrupu",
+      "partOfSpeech": "phrase",
+      "icon": "globe",
+      "collocationEn": "regional trade bloc",
+      "collocationAz": "regional iqtisadi birlik",
+      "exampleEn": "Exporters inside a shared trade bloc benefit from unified customs paperwork.",
+      "exampleAz": "Ortaq ticarət bloku daxilindəki ixracatçılar vahid gömrük sənədlərindən yararlanırlar.",
+      "clozeBlankEn": "trade bloc",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pol_customs_union",
+      "en": "customs union",
+      "az": "gömrük ittifaqı",
+      "ipa": "/ˈkʌstəmz ˈjuːnjən/",
+      "phoneticHintAz": "«KAS-tımz YU-nyın» — daxildə sıfır rüsum, kənara vahid tarif tətbiq edən birlik",
+      "partOfSpeech": "phrase",
+      "icon": "briefcase",
+      "collocationEn": "join a customs union",
+      "collocationAz": "vahid rüsum zonasına qoşulmaq",
+      "exampleEn": "Joining a customs union simplifies freight movement across neighboring borders.",
+      "exampleAz": "Gömrük ittifaqına qoşulmaq qonşu sərhədlərdən yük daşınmasını sadələşdirir.",
+      "clozeBlankEn": "customs union",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pol_diplomatic_immunity",
+      "en": "diplomatic immunity",
+      "az": "diplomatik toxunulmazlıq",
+      "ipa": "/ˌdɪpləˈmætɪk ɪˈmjuːnəti/",
+      "phoneticHintAz": "«di-plı-MƏT-ik i-MYU-nı-ti» — səfirlik heyətinin xarici ölkədə xüsusi hüquqi mühafizəsi",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "protected by diplomatic immunity",
+      "collocationAz": "xüsusi səfirlik hüququ altında",
+      "exampleEn": "International treaties define the narrow limits of diplomatic immunity.",
+      "exampleAz": "Beynəlxalq müqavilələr diplomatik toxunulmazlığın dəqiq sərhədlərini müəyyən edir.",
+      "clozeBlankEn": "diplomatic immunity",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pol_foreign_aid",
+      "en": "foreign aid",
+      "az": "xarici yardım",
+      "ipa": "/ˈfɒrən eɪd/",
+      "phoneticHintAz": "«FO-rın eyd» — bir ölkənin digərinə inkişaf və ya fövqəladə dəstək məqsədilə verdiyi vəsait",
+      "partOfSpeech": "phrase",
+      "icon": "heart",
+      "collocationEn": "effective foreign aid",
+      "collocationAz": "səmərəli beynəlxalq dəstək",
+      "exampleEn": "Debates focus on whether foreign aid should fund infrastructure or direct cash.",
+      "exampleAz": "Müzakirələr xarici yardımın infrastrukturumu, yoxsa birbaşa nağd dəstəyimi maliyyələşdirməli olduğuna yönəlir.",
+      "clozeBlankEn": "foreign aid",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pol_soft_power",
+      "en": "soft power",
+      "az": "yumşaq güc (mədəni nüfuz)",
+      "ipa": "/sɒft ˈpaʊə/",
+      "phoneticHintAz": "«soft PAU-ı» — mədəniyyət, təhsil və diplomatiya yolu ilə cəlbedicilik yaratma",
+      "partOfSpeech": "phrase",
+      "icon": "sparkles",
+      "collocationEn": "expand soft power",
+      "collocationAz": "mədəni təsir gücünü artırmaq",
+      "exampleEn": "Scholarships, cinema, and music festivals all strengthen a nation's soft power.",
+      "exampleAz": "Təqaüdlər, kino və musiqi festivalları ölkənin yumşaq gücünü gücləndirir.",
+      "clozeBlankEn": "soft power",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_pol_statecraft",
+      "en": "statecraft",
+      "az": "dövlət idarəçiliyi sənəti",
+      "ipa": "/ˈsteɪtkrɑːft/",
+      "phoneticHintAz": "«STEYT-kraft» — daxili və xarici siyasəti uzaqgörənliklə yönəltmə ustalığı",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "skillful statecraft",
+      "collocationAz": "uzaqgörən siyasət ustalığı",
+      "exampleEn": "Long-term energy corridors demand patient statecraft beyond election cycles.",
+      "exampleAz": "Uzunmüddətli enerji dəhlizləri seçki dövrlərindən kənara çıxan səbirli dövlət idarəçiliyi sənəti tələb edir.",
+      "clozeBlankEn": "statecraft",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_pol_protectionism",
+      "en": "protectionism",
+      "az": "proteksionizm (yerli bazarı qoruma)",
+      "ipa": "/prəˈtekʃənɪzəm/",
+      "phoneticHintAz": "«prı-TEK-şın-i-zım» — yüksək rüsumlarla daxili istehsalçıları idxaldan qoruma siyasəti",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "trade protectionism",
+      "collocationAz": "ticarət məhdudiyyəti siyasəti",
+      "exampleEn": "Economists warn that heavy protectionism can raise prices for domestic consumers.",
+      "exampleAz": "İqtisadçılar sərt proteksionizmin yerli istehlakçılar üçün qiymətləri artıra biləcəyini bildirirlər.",
+      "clozeBlankEn": "protectionism",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pol_isolationism",
+      "en": "isolationism",
+      "az": "təcridçilik (xarici işlərə qarışmama)",
+      "ipa": "/ˌaɪsəˈleɪʃənɪzəm/",
+      "phoneticHintAz": "«ay-sı-LEY-şın-i-zım» — beynəlxalq ittifaqlardan uzaq durma doktrinası",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "economic isolationism",
+      "collocationAz": "iqtisadi qapanma",
+      "exampleEn": "Global supply chains make complete economic isolationism almost impossible.",
+      "exampleAz": "Qlobal təchizat zəncirləri tam iqtisadi təcridçiliyi demək olar ki, mümkünsüz edir.",
+      "clozeBlankEn": "isolationism",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pol_veto_power",
+      "en": "veto power",
+      "az": "veto hüququ",
+      "ipa": "/ˈviːtəʊ ˈpaʊə/",
+      "phoneticHintAz": "«Vİ-tou PAU-ı» — qərarın qəbul olunmasını birtərəfli dayandırma səlahiyyəti",
+      "partOfSpeech": "phrase",
+      "icon": "close",
+      "collocationEn": "exercise veto power",
+      "collocationAz": "qərarı bloklamaq",
+      "exampleEn": "Critics argue that unconditional veto power slows emergency humanitarian resolutions.",
+      "exampleAz": "Tənqidçilər şərtsiz veto hüququnun təcili humanitar qətnamələri ləngitdiyini iddia edirlər.",
+      "clozeBlankEn": "veto power",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_pol_ballot_box",
+      "en": "ballot box",
+      "az": "seçki qutusu (səsvermə yolu)",
+      "ipa": "/ˈbælət bɒks/",
+      "phoneticHintAz": "«BƏL-ıt boks» — vətəndaşların seçkilərdə rəyini bildirməsinin rəmzi",
+      "partOfSpeech": "phrase",
+      "icon": "check",
+      "collocationEn": "at the ballot box",
+      "collocationAz": "səsvermədə",
+      "exampleEn": "Citizens expressed their demand for greener transit clearly at the ballot box.",
+      "exampleAz": "Vətəndaşlar daha yaşıl nəqliyyata tələblərini seçki qutusunda aydın ifadə etdilər.",
+      "clozeBlankEn": "ballot box",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_pol_coalition_government",
+      "en": "coalition government",
+      "az": "koalisiya hökuməti",
+      "ipa": "/ˌkəʊəˈlɪʃən ˈɡʌvənmənt/",
+      "phoneticHintAz": "«kou-ı-Lİ-şın QAV-ın-mınt» — bir neçə partiyanın ortaq razılıqla qurduğu kabinet",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "form a coalition government",
+      "collocationAz": "ortaq kabinet qurmaq",
+      "exampleEn": "Building a stable coalition government often requires weeks of policy compromise.",
+      "exampleAz": "Sabit koalisiya hökuməti qurmaq tez-tez həftələrlə siyasət güzəşti tələb edir.",
+      "clozeBlankEn": "coalition government",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_pol_regional_integration",
+      "en": "regional integration",
+      "az": "regional inteqrasiya",
+      "ipa": "/ˈriːdʒənəl ˌɪntɪˈɡreɪʃən/",
+      "phoneticHintAz": "«Rİ-cı-nıl in-ti-QREY-şın» — qonşu ölkələrin nəqliyyat, ticarət və enerji şəbəkələrini birləşdirməsi",
+      "partOfSpeech": "phrase",
+      "icon": "link",
+      "collocationEn": "deepen regional integration",
+      "collocationAz": "qonşuluq əməkdaşlığını dərinləşdirmək",
+      "exampleEn": "Shared rail gauges and digital visas accelerate regional integration across Eurasia.",
+      "exampleAz": "Ortaq dəmir yolu standartları və rəqəmsal vizalar Avrasiyada regional inteqrasiyanı sürətləndirir.",
+      "clozeBlankEn": "regional integration",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pol_cross_border",
+      "en": "cross-border",
+      "az": "sərhədlərarası",
+      "ipa": "/ˌkrɒsˈbɔːdə/",
+      "phoneticHintAz": "«kros BO-dı» — iki və ya daha çox ölkənin ərazisindən keçən fəaliyyət",
+      "partOfSpeech": "adjective",
+      "icon": "globe",
+      "collocationEn": "cross-border commerce",
+      "collocationAz": "ölkələrarası ticarət",
+      "exampleEn": "Small tech studios rely heavily on smooth cross-border payment gateways.",
+      "exampleAz": "Kiçik texnologiya studiyaları rahat sərhədlərarası ödəniş sistemlərindən ciddi şəkildə asılıdır.",
+      "clozeBlankEn": "cross-border",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_pol_enclave",
+      "en": "enclave",
+      "az": "anklav (kənar ərazi parçası)",
+      "ipa": "/ˈeŋkleɪv/",
+      "phoneticHintAz": "«EN-kleyv» — coğrafi və ya mədəni baxımdan ətrafından fərqlənən qapalı məkan",
+      "partOfSpeech": "noun",
+      "icon": "map",
+      "collocationEn": "cultural enclave",
+      "collocationAz": "mədəni qapalı məhəllə",
+      "exampleEn": "This historic artisan quarter still survives as a quiet pedestrian enclave.",
+      "exampleAz": "Bu tarixi sənətkar məhəlləsi hələ də sakit piyada anklavı kimi qorunub qalır.",
+      "clozeBlankEn": "enclave",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "geography"
+      ]
+    },
+    {
+      "id": "vlex_pol_borderland",
+      "en": "borderland",
+      "az": "sərhədyanı bölgə",
+      "ipa": "/ˈbɔːdəlænd/",
+      "phoneticHintAz": "«BO-dı-lənd» — iki ölkənin qovuşduğu, qarşılıqlı mədəni təsirli zolaq",
+      "partOfSpeech": "noun",
+      "icon": "map",
+      "collocationEn": "mountain borderland",
+      "collocationAz": "dağlıq sərhəd zolağı",
+      "exampleEn": "Multilingual markets have thrived in mountain borderland towns for centuries.",
+      "exampleAz": "Çoxdilli bazarlar əsrlər boyu dağlıq sərhədyanı şəhərlərdə çiçəklənib.",
+      "clozeBlankEn": "borderland",
+      "register": "formal",
+      "ieltsTopics": [
+        "politics",
+        "geography"
+      ]
+    },
+    {
+      "id": "vlex_pol_insurgency",
+      "en": "insurgency",
+      "az": "silahlı üsyan (qiyam)",
+      "ipa": "/ɪnˈsɜːdʒənsi/",
+      "phoneticHintAz": "«in-SÖ-cın-si» — mərkəzi hakimiyyətə qarşı uzunmüddətli qeyri-nizami müqavimət",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "end an insurgency",
+      "collocationAz": "üsyanı dayandırmaq",
+      "exampleEn": "Economic development in neglected provinces often lowers the risk of insurgency.",
+      "exampleAz": "Diqqətdən kənarda qalmış vilayətlərdə iqtisadi inkişaf tez-tez üsyan riskini azaldır.",
+      "clozeBlankEn": "insurgency",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_pol_civic_nationalism",
+      "en": "civic nationalism",
+      "az": "vətəndaş millətçiliyi",
+      "ipa": "/ˈsɪvɪk ˈnæʃənəlɪzəm/",
+      "phoneticHintAz": "«SİV-ik NƏ-şın-ı-li-zım» — etnik mənşəyə yox, ortaq qanun və vətəndaşlığa əsaslanan birlik",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "promote civic nationalism",
+      "collocationAz": "ortaq vətəndaşlıq birliyini gücləndirmək",
+      "exampleEn": "Scholars link inclusive civic nationalism with higher trust across diverse regions.",
+      "exampleAz": "Alimlər inklüziv vətəndaş millətçiliyini müxtəlif bölgələr arasında yüksək etimadla əlaqələndirirlər.",
+      "clozeBlankEn": "civic nationalism",
+      "register": "academic",
+      "ieltsTopics": [
+        "politics",
+        "society"
+      ]
+    }
+  ]
+}

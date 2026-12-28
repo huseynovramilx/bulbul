@@ -1,0 +1,138 @@
+{
+  "id": "wt2-renewable-transition-costs",
+  "mode": "writing_task2",
+  "cefrLevel": "C1",
+  "titleAz": "Yaşıl Enerji Keçidi və İqtisadi Ədalət",
+  "titleEn": "Green Energy Transition & Economic Fairness",
+  "topicAz": "İqlim və İqtisadiyyat",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Task 2 Discussion",
+  "theme": "walnut",
+  "icon": "leaf",
+  "estimatedMinutes": 25,
+  "targetWordCount": 250,
+  "promptEn": "Transitioning rapidly to renewable energy is essential to fight climate change, yet some fear the economic costs will fall unfairly on low-income households and energy-sector workers. Discuss both perspectives and suggest how governments should manage this shift.",
+  "promptAz": "İqlim dəyişikliyi ilə mübarizə üçün bərpaolunan enerjiyə sürətli keçid vacibdir, lakin bəziləri iqtisadi xərclərin aztəminatlı ailələrin və enerji sektoru işçilərinin üzərinə ədalətsiz düşəcəyindən ehtiyatlanır. Hər iki baxışı müzakirə edin və hökumətlərin bu keçidi necə idarə etməli olduğunu izah edin.",
+  "cuePointsEn": [
+    "Explain the urgency of decarbonization and falling clean-tech costs.",
+    "Acknowledge transition risks for household bills and legacy energy workers.",
+    "Propose fair policy safeguards such as reskilling grants and targeted rebates."
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Giriş (45–55 söz)",
+      "tipAz": "İqlim zərurəti ilə sosial ədalət arasında yanlış ziddiyyət («false dichotomy») olmadığını vurğulayın.",
+      "starterEn": "Accelerating the shift toward clean electricity is urgent, yet ensuring that ordinary families do not bear the brunt..."
+    },
+    {
+      "headingAz": "2. Əsas Abzas 1 — Niyə sürətli keçid qaçılmazdır (85–95 söz)",
+      "tipAz": "Ekstremal hava xərcləri, günəş/külək qiymətlərinin düşməsi və enerji müstəqilliyini göstərin.",
+      "starterEn": "Environmental scientists underscore that delaying decarbonization carries steep hidden costs..."
+    },
+    {
+      "headingAz": "3. Əsas Abzas 2 — Sosial ədalət mexanizmləri (95–105 söz)",
+      "tipAz": "Yenidən ixtisaslaşma («reskilling»), izolyasiya yardımları və karbon vergisi geri ödənişlərini irəli sürün.",
+      "starterEn": "At the same time, concerns over household energy bills and regional job losses are entirely legitimate..."
+    },
+    {
+      "headingAz": "4. Nəticə (35–45 söz)",
+      "tipAz": "Ədalətli keçidin ictimai dəstəyi təmin etdiyini yekunlaşdırın.",
+      "starterEn": "In conclusion, clean energy policy succeeds longest when ecological urgency is paired with equitable social support..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "decarbonization",
+      "az": "karbonsuzlaşdırma",
+      "phoneticHintAz": "«di-ka-bı-nay-ZEY-şın» — karbon emissiyasını sıfırlama prosesi",
+      "lexemeId": "vlex_clm_decarbonization"
+    },
+    {
+      "phraseEn": "bear the brunt",
+      "az": "əsas yükü daşımaq",
+      "phoneticHintAz": "«beə zı brant» — dəyişikliyin ən ağır yükünə məruz qalmaq",
+      "lexemeId": "vlex_col_bear_the_brunt"
+    },
+    {
+      "phraseEn": "reskilling",
+      "az": "yenidən ixtisaslaşma",
+      "phoneticHintAz": "«ri-SKİ-lin» — yeni sahəyə keçid təlimi",
+      "lexemeId": "vlex_aif_reskilling"
+    },
+    {
+      "phraseEn": "equitable",
+      "az": "ədalətli və bərabərpaylı",
+      "phoneticHintAz": "«EK-wi-tı-bıl» — bütün qrupları insafla nəzərə alan",
+      "lexemeId": "vlex_law_equitable"
+    },
+    {
+      "phraseEn": "energy efficiency",
+      "az": "enerji səmərəliliyi",
+      "phoneticHintAz": "«EN-ı-ci i-Fİ-şın-si» — az enerji ilə eyni rahatlıq",
+      "lexemeId": "vlex_clm_energy_efficiency"
+    },
+    {
+      "phraseEn": "false dichotomy",
+      "az": "yanlış ikiqat seçim",
+      "phoneticHintAz": "«fols day-KOT-ı-mi» — orta yolu görmədən iki qütbə bölmə",
+      "lexemeId": "vlex_mdr_false_dichotomy"
+    },
+    {
+      "phraseEn": "carbon tax",
+      "az": "karbon vergisi",
+      "phoneticHintAz": "«KA-bın təks» — istixana qazı rüsumu",
+      "lexemeId": "vlex_clm_carbon_tax"
+    },
+    {
+      "phraseEn": "garner support",
+      "az": "dəstək toplamaq",
+      "phoneticHintAz": "«QA-nı sı-POT» — geniş ictimai razılıq qazanmaq",
+      "lexemeId": "vlex_col_garner_support"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "How can traditional energy-exporting economies diversify smoothly into clean industries?",
+    "Should wealthy nations co-finance grid upgrades in developing regions?"
+  ],
+  "modelAnswerParagraphs": [
+    "Accelerating global decarbonization is vital to limit heatwaves, droughts, and coastal damage, yet the pace of change has raised legitimate concerns about economic fairness. While some worry that green policies will squeeze household budgets and legacy energy jobs, I believe framing climate action against social welfare creates a false dichotomy that smart policy design can overcome.",
+    "Supporters of a rapid energy transition emphasize that inaction is far from free. Extreme weather already disrupts harvests, floods rail corridors, and drives up food and insurance costs, hitting poorer families hardest. Meanwhile, utility-scale solar, wind, and battery storage have dropped dramatically in price, promising cleaner city air and protection from volatile fossil-fuel imports once initial grid upgrades are completed. Over the medium term, locally generated solar and wind electricity stabilizes municipal budgets and creates skilled regional maintenance careers across rural provinces.",
+    "Nonetheless, transition anxieties must be taken seriously so working communities do not bear the brunt of structural change. If fuel fees rise before affordable electric buses or home insulation exist, rural commuters naturally feel penalized. Governments can build an equitable transition through three practical steps: returning a portion of carbon tax revenues as direct rebates to lower-income families, subsidizing home energy efficiency upgrades like double-glazed windows, and funding paid reskilling programs that help oil and coal technicians move into offshore wind and grid engineering.",
+    "In conclusion, clean energy reforms only garner support when citizens experience tangible improvements in daily affordability and job security. By combining ambitious renewable targets with proactive worker training and household rebates, nations can achieve both climate stability and shared prosperity."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "framing climate action against social welfare creates a false dichotomy",
+      "noteAz": "C1 arqumentasiya termini ilə essenin intellektual səviyyəsini dərhal Band 8-ə qaldırır."
+    },
+    {
+      "excerptEn": "so working communities do not bear the brunt of structural change",
+      "noteAz": "Təbii akademik sabit birləşmə — mənanı güclü və yığcam ifadə edir."
+    },
+    {
+      "excerptEn": "funding paid reskilling programs that help oil and coal technicians",
+      "noteAz": "Konkret həll nümunəsi (Azərbaycan kontekstinə də tam uyğun, qlobal IELTS mövzusu)."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "tr",
+      "criterionAz": "Tapşırığa Tam Cavab (Task Response)",
+      "checkAz": "Sualın bütün hissələrinə aydın mövqe və konkret nümunələrlə cavab verdim."
+    },
+    {
+      "id": "cc",
+      "criterionAz": "Məntiqi Ardıcıllıq (Coherence & Cohesion)",
+      "checkAz": "Hər abzasın aydın giriş cümləsi var və fikirlər təbii bağlayıcılarla axır."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Ehtiyat (Lexical Resource)",
+      "checkAz": "Hədəf akademik sözlərdən və sabit birləşmələrdən ən azı 4-nü yerində işlətdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Çeşidlilik (Grammatical Range)",
+      "checkAz": "Mürəkkəb cümlələr, ehtiyatlı ifadələr (hedging) və düzgün zaman uzlaşması qurdum."
+    }
+  ]
+}

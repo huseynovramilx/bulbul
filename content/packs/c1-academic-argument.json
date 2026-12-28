@@ -1,0 +1,965 @@
+{
+  "id": "c1-academic-argument",
+  "cefrLevel": "C1",
+  "titleAz": "Akademik Arqumentasiya və Tənqidi Mühakimə",
+  "titleEn": "Academic Argumentation & Critical Reasoning",
+  "descriptionAz": "IELTS Writing Task 2 və akademik esselərdə güclü tezis, əks-arqument və məntiqi qiymətləndirmə üçün 50 C1 sözü.",
+  "theme": "indigo",
+  "icon": "scale",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Argument",
+  "words": [
+    {
+      "id": "vlex_arg_premise",
+      "en": "premise",
+      "az": "əsas müddəa (çıxış nöqtəsi)",
+      "ipa": "/ˈpremɪs/",
+      "phoneticHintAz": "«PREM-is» — bütöv arqumentin üzərində qurulduğu ilkin fikir",
+      "partOfSpeech": "noun",
+      "icon": "key",
+      "collocationEn": "central premise",
+      "collocationAz": "əsas dayaq fikri",
+      "exampleEn": "The essay challenges the premise that longer school hours guarantee higher scores.",
+      "exampleAz": "Esse daha uzun məktəb saatlarının yüksək balı təmin etməsi müddəasını sual altına alır.",
+      "clozeBlankEn": "premise",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_contention",
+      "en": "contention",
+      "az": "iddia (mübahisəli tezis)",
+      "ipa": "/kənˈtenʃən/",
+      "phoneticHintAz": "«kın-TEN-şın» — müəllifin müdafiə etdiyi əsas mövqe",
+      "partOfSpeech": "noun",
+      "icon": "message",
+      "collocationEn": "bone of contention",
+      "collocationAz": "mübahisə obyekti",
+      "exampleEn": "My main contention is that preventive medicine deserves equal budget priority.",
+      "exampleAz": "Mənim əsas iddiam odur ki, profilaktik tibb bərabər büdcə prioritetinə layiqdir.",
+      "clozeBlankEn": "contention",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_arg_assertion",
+      "en": "assertion",
+      "az": "qəti bəyanat (iddia)",
+      "ipa": "/əˈsɜːʃən/",
+      "phoneticHintAz": "«ı-SÖ-şın» — əminliklə irəli sürülən, sübut tələb edən fikir",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "unsupported assertion",
+      "collocationAz": "dəlilsiz bəyanat",
+      "exampleEn": "Without regional data, that bold assertion remains difficult to verify.",
+      "exampleAz": "Regional məlumatlar olmadan həmin cəsarətli bəyanatı yoxlamaq çətin qalır.",
+      "clozeBlankEn": "assertion",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_rebuttal",
+      "en": "rebuttal",
+      "az": "təkzib (əks cavab)",
+      "ipa": "/rɪˈbʌtəl/",
+      "phoneticHintAz": "«ri-BAT-ıl» — qarşı tərəfin arqumentini sübutla çürütmə",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "convincing rebuttal",
+      "collocationAz": "inandırıcı cavab",
+      "exampleEn": "Her rebuttal exposed two major flaws in the committee's cost estimate.",
+      "exampleAz": "Onun təkzibi komitənin xərc smetasında iki ciddi qüsuru üzə çıxardı.",
+      "clozeBlankEn": "rebuttal",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_arg_counterargument",
+      "en": "counterargument",
+      "az": "əks-arqument",
+      "ipa": "/ˈkaʊntərˌɑːɡjʊmənt/",
+      "phoneticHintAz": "«KAUN-tır A-qyu-mınt» — müəllifin öz mövqeyinə zidd baxış bucağı",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "address a counterargument",
+      "collocationAz": "qarşı fikri cavablamaq",
+      "exampleEn": "Addressing a realistic counterargument strengthens any Band 8 IELTS essay.",
+      "exampleAz": "Realist əks-arqumenti nəzərdən keçirmək istənilən Band 8 IELTS essesini gücləndirir.",
+      "clozeBlankEn": "counterargument",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_arg_nuance",
+      "en": "nuance",
+      "az": "incə məna çaları (nüans)",
+      "ipa": "/ˈnjuːɑːns/",
+      "phoneticHintAz": "«NYU-ans» — sadə ağ-qara bölgüdən kənara çıxan həssas fərq",
+      "partOfSpeech": "noun",
+      "icon": "sparkles",
+      "collocationEn": "capture the nuance",
+      "collocationAz": "incə fərqi tutmaq",
+      "exampleEn": "Short headlines often strip away the nuance needed for fair policy debate.",
+      "exampleAz": "Qısa başlıqlar tez-tez ədalətli siyasət müzakirəsi üçün lazım olan nüansı aradan qaldırır.",
+      "clozeBlankEn": "nuance",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_arg_caveat",
+      "en": "caveat",
+      "az": "mühüm qeyd-şərt (xəbərdarlıq)",
+      "ipa": "/ˈkæviæt/",
+      "phoneticHintAz": "«KƏV-i-ət» — bir nəticəni qəbul edərkən nəzərə alınmalı məhdudiyyət",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "an important caveat",
+      "collocationAz": "vacib məhdudiyyət",
+      "exampleEn": "Remote learning boosts access, with the caveat that reliable internet is essential.",
+      "exampleAz": "Uzaqdan təhsil çıxışı artırır, lakin etibarlı internetin vacib olması qeyd-şərti ilə.",
+      "clozeBlankEn": "caveat",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_implication",
+      "en": "implication",
+      "az": "dolayı nəticə (təsir)",
+      "ipa": "/ˌɪmplɪˈkeɪʃən/",
+      "phoneticHintAz": "«im-pli-KEY-şın» — bir qərarın gələcəkdə doğura biləcəyi geniş məna",
+      "partOfSpeech": "noun",
+      "icon": "arrow",
+      "collocationEn": "long-term implications",
+      "collocationAz": "uzunmüddətli fəsadlar",
+      "exampleEn": "Policy makers must weigh the fiscal implications of an aging workforce.",
+      "exampleAz": "Siyasətçilər yaşlanan işçi qüvvəsinin maliyyə nəticələrini ölçüb-biçməlidirlər.",
+      "clozeBlankEn": "implications",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_arg_deduction",
+      "en": "deduction",
+      "az": "məntiqi nəticə çıxarma (deduksiya)",
+      "ipa": "/dɪˈdʌkʃən/",
+      "phoneticHintAz": "«di-DAK-şın» — ümumi prinsiplərdən konkret hökmə gəlmə üsulu",
+      "partOfSpeech": "noun",
+      "icon": "lightbulb",
+      "collocationEn": "logical deduction",
+      "collocationAz": "məntiqi yekun",
+      "exampleEn": "Through careful deduction, investigators narrowed the outage to one transformer.",
+      "exampleAz": "Diqqətli deduksiya yolu ilə araşdırmaçılar kəsintini bir transformatorla əlaqələndirdilər.",
+      "clozeBlankEn": "deduction",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_arg_rationale",
+      "en": "rationale",
+      "az": "məntiqi əsaslandırma",
+      "ipa": "/ˌræʃəˈnɑːl/",
+      "phoneticHintAz": "«rə-şı-NAL» — bir qərarın arxasında duran əsas səbəblər sistemi",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "clear rationale",
+      "collocationAz": "aydın əsas",
+      "exampleEn": "The ministry published a clear rationale for delaying the congestion fee.",
+      "exampleAz": "Nazirlik tıxac haqqını təxirə salmaq üçün aydın məntiqi əsaslandırma dərc etdi.",
+      "clozeBlankEn": "rationale",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_arg_paradigm",
+      "en": "paradigm",
+      "az": "paradiqma (əsas model)",
+      "ipa": "/ˈpærədaɪm/",
+      "phoneticHintAz": "«PƏR-ı-daym» — bir sahədə uzun müddət hökm sürən düşüncə çərçivəsi",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "paradigm shift",
+      "collocationAz": "köklü düşüncə dəyişikliyi",
+      "exampleEn": "Preventive wellness represents a genuine paradigm shift in modern healthcare.",
+      "exampleAz": "Profilaktik sağlamlıq müasir səhiyyədə əsl paradiqma dəyişikliyini təmsil edir.",
+      "clozeBlankEn": "paradigm",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_arg_rhetoric",
+      "en": "rhetoric",
+      "az": "ritorika (natiqlik üslubu)",
+      "ipa": "/ˈretərɪk/",
+      "phoneticHintAz": "«RET-ı-rik» — dinləyicini inandırmağa yönəlmiş bəlağətli nitq tərzi",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "empty rhetoric",
+      "collocationAz": "boş bəlağət",
+      "exampleEn": "Voters increasingly demand measurable housing targets rather than campaign rhetoric.",
+      "exampleAz": "Seçicilər kampaniya ritorikasından çox ölçülə bilən mənzil hədəfləri tələb edirlər.",
+      "clozeBlankEn": "rhetoric",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_arg_objectivity",
+      "en": "objectivity",
+      "az": "obyektivlik (qərəzsizlik)",
+      "ipa": "/ˌɒbdʒekˈtɪvəti/",
+      "phoneticHintAz": "«ob-cek-TİV-ı-ti» — şəxsi hissləri kənara qoyub faktlara əsaslanma",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "maintain objectivity",
+      "collocationAz": "qərəzsizliyi qorumaq",
+      "exampleEn": "Peer reviewers help journals maintain objectivity when evaluating controversial studies.",
+      "exampleAz": "Ekspert rəyçilər mübahisəli tədqiqatları qiymətləndirərkən jurnallara obyektivliyi qorumağa kömək edir.",
+      "clozeBlankEn": "objectivity",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_empirical_evidence",
+      "en": "empirical evidence",
+      "az": "təcrübi sübut",
+      "ipa": "/ɪmˈpɪrɪkəl ˈevɪdəns/",
+      "phoneticHintAz": "«im-Pİ-ri-kıl EV-i-dıns» — müşahidə və ölçmələrə söykənən faktiki əsas",
+      "partOfSpeech": "phrase",
+      "icon": "check",
+      "collocationEn": "backed by empirical evidence",
+      "collocationAz": "müşahidə dəlillərinə söykənən",
+      "exampleEn": "Policy proposals should rest on solid empirical evidence rather than untested assumptions.",
+      "exampleAz": "Siyasət təklifləri sınanmamış fərziyyələrə deyil, möhkəm təcrübi sübutlara əsaslanmalıdır.",
+      "clozeBlankEn": "empirical evidence",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_coherence",
+      "en": "coherence",
+      "az": "məntiqi ardıcıllıq (bütövlük)",
+      "ipa": "/kəʊˈhɪərəns/",
+      "phoneticHintAz": "«kou-Hİ-rıns» — abzasların və ideyaların bir-birinə axıcı bağlanması",
+      "partOfSpeech": "noun",
+      "icon": "link",
+      "collocationEn": "essay coherence",
+      "collocationAz": "mətn bütövlüyü",
+      "exampleEn": "Clear topic sentences dramatically improve the coherence of an IELTS essay.",
+      "exampleAz": "Aydın giriş cümlələri IELTS essesinin məntiqi ardıcıllığını kəskin yaxşılaşdırır.",
+      "clozeBlankEn": "coherence",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_arg_credibility",
+      "en": "credibility",
+      "az": "etibar (inandırıcılıq)",
+      "ipa": "/ˌkredəˈbɪləti/",
+      "phoneticHintAz": "«kre-dı-BİL-ı-ti» — mənbəyə və ya ekspertə duyulan güvən dərəcəsi",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "lend credibility",
+      "collocationAz": "güvən qazandırmaq",
+      "exampleEn": "Transparent methods lend credibility to climate forecasts.",
+      "exampleAz": "Şəffaf metodlar iqlim proqnozlarına etibar qazandırır.",
+      "clozeBlankEn": "credibility",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_arg_plausibility",
+      "en": "plausibility",
+      "az": "ağlabatanlıq (ehtimal gücü)",
+      "ipa": "/ˌplɔːzəˈbɪləti/",
+      "phoneticHintAz": "«plo-zı-BİL-ı-ti» — fərziyyənin inandırıcı və real görünmə səviyyəsi",
+      "partOfSpeech": "noun",
+      "icon": "lightbulb",
+      "collocationEn": "assess plausibility",
+      "collocationAz": "real olma ehtimalını ölçmək",
+      "exampleEn": "Economists tested the plausibility of achieving zero rail emissions by 2040.",
+      "exampleAz": "İqtisadçılar 2040-cı ilə qədər sıfır dəmir yolu emissiyasına çatmağın ağlabatanlığını yoxladılar.",
+      "clozeBlankEn": "plausibility",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_debatable",
+      "en": "debatable",
+      "az": "mübahisəli (müzakirəyə açıq)",
+      "ipa": "/dɪˈbeɪtəbəl/",
+      "phoneticHintAz": "«di-BEY-tı-bıl» — barəsində fərqli əsaslı rəylər mövcud olan",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "remain debatable",
+      "collocationAz": "müzakirəyə açıq qalmaq",
+      "exampleEn": "Whether longer summer vacations benefit student learning remains highly debatable.",
+      "exampleAz": "Daha uzun yay tətillərinin şagirdlərin öyrənməsinə xeyir verib-verməməsi hələ də mübahisəlidir.",
+      "clozeBlankEn": "debatable",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_arg_contend",
+      "en": "contend",
+      "az": "müdafiə etmək (iddia sürmək)",
+      "ipa": "/kənˈtend/",
+      "phoneticHintAz": "«kın-TEND» — ciddi debatda öz tezisini əsaslandırmaq",
+      "partOfSpeech": "verb",
+      "icon": "mic",
+      "collocationEn": "contend that",
+      "collocationAz": "belə mövqe tutmaq ki",
+      "exampleEn": "Several urban economists contend that dense transit hubs lower living costs.",
+      "exampleAz": "Bir sıra şəhər iqtisadçıları sıx nəqliyyat qovşaqlarının yaşayış xərclərini azaltdığını müdafiə edirlər.",
+      "clozeBlankEn": "contend",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_assert",
+      "en": "assert",
+      "az": "qətiyyətlə bildirmək",
+      "ipa": "/əˈsɜːt/",
+      "phoneticHintAz": "«ı-SÖT» — mövqeyini açıq və inamlı ifadə etmək",
+      "partOfSpeech": "verb",
+      "icon": "message",
+      "collocationEn": "assert clearly",
+      "collocationAz": "açıq bəyan etmək",
+      "exampleEn": "Proponents assert that bilingual schooling boosts long-term cognitive flexibility.",
+      "exampleAz": "Tərəfdarlar ikidilli təhsilin uzunmüddətli zehni çevikliyi artırdığını qətiyyətlə bildirirlər.",
+      "clozeBlankEn": "assert",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_arg_rebut",
+      "en": "rebut",
+      "az": "dəlillə çürütmək (təkzib etmək)",
+      "ipa": "/rɪˈbʌt/",
+      "phoneticHintAz": "«ri-BAT» — yanlış iddiaya əks sübutla cavab vermək",
+      "partOfSpeech": "verb",
+      "icon": "shield",
+      "collocationEn": "rebut a claim",
+      "collocationAz": "iddianı çürütmək",
+      "exampleEn": "Official audit figures quickly helped the mayor rebut rumors of overspending.",
+      "exampleAz": "Rəsmi audit rəqəmləri merə artıq xərcləmə şayiələrini tez çürütməyə kömək etdi.",
+      "clozeBlankEn": "rebut",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_arg_corollary",
+      "en": "corollary",
+      "az": "məntiqi davam (qaçılmaz nəticə)",
+      "ipa": "/kəˈrɒləri/",
+      "phoneticHintAz": "«kı-RO-lı-ri» — bir faktdan təbii olaraq doğan ikinci müddəa",
+      "partOfSpeech": "noun",
+      "icon": "arrow",
+      "collocationEn": "natural corollary",
+      "collocationAz": "təbii davam nəticəsi",
+      "exampleEn": "A natural corollary of cheaper solar power is rising demand for grid batteries.",
+      "exampleAz": "Daha ucuz günəş enerjisinin məntiqi davamı şəbəkə batareyalarına artan tələbatdır.",
+      "clozeBlankEn": "corollary",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_falsifiable",
+      "en": "falsifiable",
+      "az": "təkzib oluna bilən (sınağa açıq)",
+      "ipa": "/ˈfɔːlsɪfaɪəbəl/",
+      "phoneticHintAz": "«FOL-si-fay-ı-bıl» — elmi eksperimentlə yoxlanılıb yanlışlığı sübut edilə bilən",
+      "partOfSpeech": "adjective",
+      "icon": "search",
+      "collocationEn": "falsifiable hypothesis",
+      "collocationAz": "yoxlanıla bilən fərziyyə",
+      "exampleEn": "Scientific theories must make clear, falsifiable predictions that experiments can test.",
+      "exampleAz": "Elmi nəzəriyyələr eksperimentlərin yoxlaya biləcəyi aydın və təkzib oluna bilən proqnozlar verməlidir.",
+      "clozeBlankEn": "falsifiable",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_arg_discredit",
+      "en": "discredit",
+      "az": "etibardan salmaq (təkzib etmək)",
+      "ipa": "/dɪsˈkredɪt/",
+      "phoneticHintAz": "«dis-KRED-it» — yeni faktlarla yanlış iddianın nüfuzunu yox etmək",
+      "partOfSpeech": "verb",
+      "icon": "close",
+      "collocationEn": "discredit a myth",
+      "collocationAz": "yanlış mifi çürütmək",
+      "exampleEn": "Independent hospital records quickly helped researchers discredit the viral health rumor.",
+      "exampleAz": "Müstəqil xəstəxana qeydləri tədqiqatçılara viral sağlamlıq şayiəsini tez etibardan salmağa kömək etdi.",
+      "clozeBlankEn": "discredit",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_arg_presuppose",
+      "en": "presuppose",
+      "az": "əvvəlcədən fərz etmək",
+      "ipa": "/ˌpriːsəˈpəʊz/",
+      "phoneticHintAz": "«pri-sı-POUZ» — bir nəticənin doğru olması üçün öncədən şərt saymaq",
+      "partOfSpeech": "verb",
+      "icon": "question",
+      "collocationEn": "presuppose equality",
+      "collocationAz": "ilkin şərt kimi götürmək",
+      "exampleEn": "Fair online exams presuppose that every student has quiet space at home.",
+      "exampleAz": "Ədalətli onlayn imtahanlar hər tələbənin evdə sakit guşəyə malik olduğunu əvvəlcədən fərz edir.",
+      "clozeBlankEn": "presuppose",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_arg_corroboration",
+      "en": "corroboration",
+      "az": "əlavə sübutla təsdiq",
+      "ipa": "/kəˌrɒbəˈreɪʃən/",
+      "phoneticHintAz": "«kı-ro-bı-REY-şın» — ilk məlumatın başqa müstəqil mənbə tərəfindən doğrulanması",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "independent corroboration",
+      "collocationAz": "müstəqil mənbə doğrulaması",
+      "exampleEn": "Historians look for archival corroboration before treating oral legends as fact.",
+      "exampleAz": "Tarixçilər şifahi rəvayətləri fakt saymazdan əvvəl arxiv təsdiqi axtarırlar.",
+      "clozeBlankEn": "corroboration",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_counterfactual",
+      "en": "counterfactual",
+      "az": "alternativ ssenari (əks-faktiki)",
+      "ipa": "/ˌkaʊntəˈfæktʃuəl/",
+      "phoneticHintAz": "«kaun-tı-FƏK-çu-ıl» — «əgər başqa qərar verilsəydi nə olardı?» təhlili",
+      "partOfSpeech": "adjective",
+      "icon": "compass",
+      "collocationEn": "counterfactual scenario",
+      "collocationAz": "alternativ ehtimal modeli",
+      "exampleEn": "Economists model a counterfactual baseline to measure whether subsidies created new jobs.",
+      "exampleAz": "İqtisadçılar subsidiyaların yeni iş yerləri yaradıb-yaratmadığını ölçmək üçün alternativ ssenari qururlar.",
+      "clozeBlankEn": "counterfactual",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_contextualize",
+      "en": "contextualize",
+      "az": "kontekstdə izah etmək",
+      "ipa": "/kənˈtekstʃuəlaɪz/",
+      "phoneticHintAz": "«kın-TEKS-çu-ı-layz» — hadisəni tarixi və sosial mühiti ilə birlikdə göstərmək",
+      "partOfSpeech": "verb",
+      "icon": "book",
+      "collocationEn": "contextualize the data",
+      "collocationAz": "rəqəmləri mühitinə oturtmaq",
+      "exampleEn": "Good teachers contextualize historical treaties rather than listing dates alone.",
+      "exampleAz": "Yaxşı müəllimlər yalnız tarixləri sadalamaq əvəzinə tarixi müqavilələri kontekstdə izah edirlər.",
+      "clozeBlankEn": "contextualize",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ],
+      "acceptedEn": [
+        "contextualise"
+      ]
+    },
+    {
+      "id": "vlex_arg_juxtapose",
+      "en": "juxtapose",
+      "az": "yan-yana qoyub müqayisə etmək",
+      "ipa": "/ˌdʒʌkstəˈpəʊz/",
+      "phoneticHintAz": "«cak-stı-POUZ» — təzadı qabartmaq üçün iki fərqli obrazı qarşılaşdırmaq",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "juxtapose two perspectives",
+      "collocationAz": "iki baxışı qarşılaşdırmaq",
+      "exampleEn": "The documentary chose to juxtapose luxury resorts with nearby drought-hit farms.",
+      "exampleAz": "Sənədli film lüks kurortları yaxınlıqdakı quraqlıq vurmuş təsərrüfatlarla yan-yana qoyub müqayisə etdi.",
+      "clozeBlankEn": "juxtapose",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "arts"
+      ]
+    },
+    {
+      "id": "vlex_arg_tenable",
+      "en": "tenable",
+      "az": "əsaslı (müdafiə oluna bilən)",
+      "ipa": "/ˈtenəbəl/",
+      "phoneticHintAz": "«TEN-ı-bıl» — tənqid qarşısında davam gətirən sağlam mövqe",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "economically tenable",
+      "collocationAz": "iqtisadi baxımdan davamlı",
+      "exampleEn": "Without cheaper storage, relying on a single weather source is barely tenable.",
+      "exampleAz": "Ucuz enerji saxlaması olmadan tək hava mənbəyinə güvənmək çətin ki əsaslı olsun.",
+      "clozeBlankEn": "tenable",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_arg_untenable",
+      "en": "untenable",
+      "az": "əsassız (davam etdirilə bilməyən)",
+      "ipa": "/ʌnˈtenəbəl/",
+      "phoneticHintAz": "«an-TEN-ı-bıl» — məntiq və ya praktika baxımından müdafiəsi mümkünsüz",
+      "partOfSpeech": "adjective",
+      "icon": "close",
+      "collocationEn": "become untenable",
+      "collocationAz": "davamlılığını itirmək",
+      "exampleEn": "Soaring fuel subsidies quickly proved financially untenable for the municipality.",
+      "exampleAz": "Sürətlə artan yanacaq subsidiyaları bələdiyyə üçün maliyyə baxımından tezliklə əsassız çıxdı.",
+      "clozeBlankEn": "untenable",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_arg_compelling",
+      "en": "compelling",
+      "az": "çox inandırıcı (güclü)",
+      "ipa": "/kəmˈpelɪŋ/",
+      "phoneticHintAz": "«kım-PEL-in» — oxucunu və ya münsifi dərhal razı salan güclü sübut",
+      "partOfSpeech": "adjective",
+      "icon": "thumbs_up",
+      "collocationEn": "compelling evidence",
+      "collocationAz": "təkzibolunmaz dəlil",
+      "exampleEn": "Long-term health data offer a compelling case for cleaner urban buses.",
+      "exampleAz": "Uzunmüddətli sağlamlıq məlumatları təmiz şəhər avtobusları üçün çox inandırıcı əsas verir.",
+      "clozeBlankEn": "compelling",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_flawed",
+      "en": "flawed",
+      "az": "qüsurlu (səhv əsaslı)",
+      "ipa": "/flɔːd/",
+      "phoneticHintAz": "«flod» — daxili məntiqində və ya dizaynında ciddi boşluq olan",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "fundamentally flawed",
+      "collocationAz": "kökündən yanlış",
+      "exampleEn": "Ranking schools purely by exam averages relies on a flawed assumption.",
+      "exampleAz": "Məktəbləri yalnız imtahan ortalamasına görə sıralamaq qüsurlu fərziyyəyə əsaslanır.",
+      "clozeBlankEn": "flawed",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_arg_specious",
+      "en": "specious",
+      "az": "zahirən doğru görünən (aldadıcı)",
+      "ipa": "/ˈspiːʃəs/",
+      "phoneticHintAz": "«SPİ-şıs» — ilk baxışda ağıllı səslənən, amma əslində saxta arqument",
+      "partOfSpeech": "adjective",
+      "icon": "question",
+      "collocationEn": "specious reasoning",
+      "collocationAz": "aldadıcı mühakimə",
+      "exampleEn": "Critical readers easily spot specious statistics used in clickbait ads.",
+      "exampleAz": "Tənqidi oxucular klik-tələ reklamlarda işlənən zahirən doğru görünən statistikanı asanlıqla seçirlər.",
+      "clozeBlankEn": "specious",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_arg_rigorous",
+      "en": "rigorous",
+      "az": "ciddi və dəqiq (tələbkar)",
+      "ipa": "/ˈrɪɡərəs/",
+      "phoneticHintAz": "«RİQ-ı-rıs» — yüksək elmi standartlarla və xırda detallara diqqətlə aparılan",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "rigorous testing",
+      "collocationAz": "sərt sınaq",
+      "exampleEn": "Every new vaccine undergoes rigorous clinical safety evaluation before approval.",
+      "exampleAz": "Hər yeni peyvənd təsdiqdən əvvəl ciddi və dəqiq klinik təhlükəsizlik qiymətləndirməsindən keçir.",
+      "clozeBlankEn": "rigorous",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_arg_cogent",
+      "en": "cogent",
+      "az": "məntiqli və tutarlı",
+      "ipa": "/ˈkəʊdʒənt/",
+      "phoneticHintAz": "«KOU-cınt» — aydın, qısa və təsirli qurulan yüksək səviyyəli arqument",
+      "partOfSpeech": "adjective",
+      "icon": "award",
+      "collocationEn": "cogent analysis",
+      "collocationAz": "tutarlı təhlil",
+      "exampleEn": "She presented a cogent defense of public libraries during the budget hearing.",
+      "exampleAz": "O, büdcə dinləməsində ictimai kitabxanaların məntiqli və tutarlı müdafiəsini təqdim etdi.",
+      "clozeBlankEn": "cogent",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_arg_concise",
+      "en": "concise",
+      "az": "yığcam (lakonik)",
+      "ipa": "/kənˈsaɪs/",
+      "phoneticHintAz": "«kın-SAYS» — artıq sözsüz, az kəlmə ilə dolğun məna verən üslub",
+      "partOfSpeech": "adjective",
+      "icon": "minimize",
+      "collocationEn": "concise summary",
+      "collocationAz": "qısa xülasə",
+      "exampleEn": "Academic writing rewards concise phrasing over needlessly long sentences.",
+      "exampleAz": "Akademik yazı gərəksiz uzun cümlələrdən çox yığcam ifadə tərzini dəyərləndirir.",
+      "clozeBlankEn": "concise",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_arg_exhaustive",
+      "en": "exhaustive",
+      "az": "hərtərəfli (tam əhatəli)",
+      "ipa": "/ɪɡˈzɔːstɪv/",
+      "phoneticHintAz": "«iq-ZO-stiv» — heç bir detalı kənarda qoymayan dərin araşdırma",
+      "partOfSpeech": "adjective",
+      "icon": "search",
+      "collocationEn": "exhaustive review",
+      "collocationAz": "tam əhatəli icmal",
+      "exampleEn": "The panel conducted an exhaustive audit of municipal bridge safety.",
+      "exampleAz": "Komissiya bələdiyyə körpülərinin təhlükəsizliyi üzrə hərtərəfli audit apardı.",
+      "clozeBlankEn": "exhaustive",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_superficial",
+      "en": "superficial",
+      "az": "səthi (dərin olmayan)",
+      "ipa": "/ˌsuːpəˈfɪʃəl/",
+      "phoneticHintAz": "«su-pı-Fİ-şıl» — yalnız zahiri qata toxunan, mahiyyətə enməyən",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "superficial understanding",
+      "collocationAz": "dayaz anlayış",
+      "exampleEn": "Memorizing templates produces superficial essays that rarely pass Band 7.",
+      "exampleAz": "Şablonları əzbərləmək nadir hallarda Band 7 keçən səthi esselər yaradır.",
+      "clozeBlankEn": "superficial",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_arg_unequivocal",
+      "en": "unequivocal",
+      "az": "birmənalı (şübhəsiz)",
+      "ipa": "/ˌʌnɪˈkwɪvəkəl/",
+      "phoneticHintAz": "«an-i-KWİV-ı-kıl» — iki fərqli yozuma yer qoymayan açıq hökm",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "unequivocal support",
+      "collocationAz": "qəti dəstək",
+      "exampleEn": "Medical studies provide unequivocal evidence linking tobacco to lung disease.",
+      "exampleAz": "Tibbi tədqiqatlar tütünü ağciyər xəstəliyi ilə əlaqələndirən birmənalı sübut verir.",
+      "clozeBlankEn": "unequivocal",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "science"
+      ]
+    },
+    {
+      "id": "vlex_arg_ambiguous",
+      "en": "ambiguous",
+      "az": "ikimənalı (qeyri-müəyyən)",
+      "ipa": "/æmˈbɪɡjuəs/",
+      "phoneticHintAz": "«əm-BİQ-yu-ıs» — bir neçə fərqli şəkildə başa düşülə bilən ifadə",
+      "partOfSpeech": "adjective",
+      "icon": "question",
+      "collocationEn": "ambiguous wording",
+      "collocationAz": "qeyri-dəqiq ifadə",
+      "exampleEn": "Contracts should avoid ambiguous clauses that invite expensive disputes.",
+      "exampleAz": "Müqavilələr bahalı mübahisələrə yol açan ikimənalı bəndlərdən qaçmalıdır.",
+      "clozeBlankEn": "ambiguous",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "law"
+      ]
+    },
+    {
+      "id": "vlex_arg_contentious",
+      "en": "contentious",
+      "az": "mübahisəli (qızğın debat doğuran)",
+      "ipa": "/kənˈtenʃəs/",
+      "phoneticHintAz": "«kın-TEN-şıs» — cəmiyyətdə kəskin fikir ayrılığı yaradan mövzu",
+      "partOfSpeech": "adjective",
+      "icon": "flame",
+      "collocationEn": "contentious issue",
+      "collocationAz": "qızğın mübahisə mövzusu",
+      "exampleEn": "Congestion tolls remain a contentious policy in car-dependent capitals.",
+      "exampleAz": "Tıxac ödənişləri avtomobildən asılı paytaxtlarda mübahisəli siyasət olaraq qalır.",
+      "clozeBlankEn": "contentious",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_arg_indisputable",
+      "en": "indisputable",
+      "az": "təkzibolunmaz (inkarolunmaz)",
+      "ipa": "/ˌɪndɪˈspjuːtəbəl/",
+      "phoneticHintAz": "«in-di-SPYU-tı-bıl» — dəlilləri o qədər güclüdür ki, mübahisə edilə bilməz",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "indisputable fact",
+      "collocationAz": "inkarolunmaz fakt",
+      "exampleEn": "Clean drinking water is an indisputable foundation of public health.",
+      "exampleAz": "Təmiz içməli su ictimai səhiyyənin təkzibolunmaz təməlidir.",
+      "clozeBlankEn": "indisputable",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_arg_axiomatic",
+      "en": "axiomatic",
+      "az": "aksiomatik (öz-özünə aydın)",
+      "ipa": "/ˌæksiəˈmætɪk/",
+      "phoneticHintAz": "«ək-si-ı-MƏT-ik» — əlavə sübuta ehtiyac qalmadan qəbul edilən prinsip",
+      "partOfSpeech": "adjective",
+      "icon": "key",
+      "collocationEn": "almost axiomatic",
+      "collocationAz": "demək olar ki, bəlli prinsip",
+      "exampleEn": "In modern ergonomics, it is axiomatic that well-rested staff make fewer errors.",
+      "exampleAz": "Müasir erqonomikada yaxşı dincəlmiş işçilərin daha az səhv etməsi aksiomatikdir.",
+      "clozeBlankEn": "axiomatic",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_arg_counterpoint",
+      "en": "counterpoint",
+      "az": "əks baxış (tarazlayıcı fikir)",
+      "ipa": "/ˈkaʊntəpɔɪnt/",
+      "phoneticHintAz": "«KAUN-tı-poynt» — müzakirəyə balans gətirən fərqli mövqe",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "offer a counterpoint",
+      "collocationAz": "alternativ fikir irəli sürmək",
+      "exampleEn": "Regional case studies offer a useful counterpoint to national averages.",
+      "exampleAz": "Regional nümunə təhlilləri milli ortalamalara faydalı əks baxış təqdim edir.",
+      "clozeBlankEn": "counterpoint",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_arg_overarching",
+      "en": "overarching",
+      "az": "əhatəedici (başlıca)",
+      "ipa": "/ˌəʊvərˈɑːtʃɪŋ/",
+      "phoneticHintAz": "«ou-vır-A-çin» — bütün alt hissələri birləşdirən əsas məqsəd və ya mövzu",
+      "partOfSpeech": "adjective",
+      "icon": "globe",
+      "collocationEn": "overarching goal",
+      "collocationAz": "başlıca məqsəd",
+      "exampleEn": "The strategy's overarching aim is to halve commuting times by 2035.",
+      "exampleAz": "Strategiyanın əhatəedici məqsədi 2035-ci ilə qədər işə gediş vaxtını yarıya endirməkdir.",
+      "clozeBlankEn": "overarching",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_arg_nuanced",
+      "en": "nuanced",
+      "az": "incəliklə düşünülmüş (çoxşaxəli)",
+      "ipa": "/ˈnjuːɑːnst/",
+      "phoneticHintAz": "«NYU-anst» — sadələşdirmədən bütün tərəfləri nəzərə alan yanaşma",
+      "partOfSpeech": "adjective",
+      "icon": "sparkles",
+      "collocationEn": "nuanced perspective",
+      "collocationAz": "balanslı baxış",
+      "exampleEn": "Band 8 writers adopt a nuanced tone instead of extreme generalizations.",
+      "exampleAz": "Band 8 yazarları kəskin ümumiləşdirmələr əvəzinə incəliklə düşünülmüş üslub seçirlər.",
+      "clozeBlankEn": "nuanced",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "speaking"
+      ]
+    },
+    {
+      "id": "vlex_arg_dichotomy",
+      "en": "dichotomy",
+      "az": "ikili bölgü (kəskin ziddiyyət)",
+      "ipa": "/daɪˈkɒtəmi/",
+      "phoneticHintAz": "«day-KOT-ı-mi» — bir məsələnin yalnız iki qarşı qütbə bölünməsi",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "false dichotomy",
+      "collocationAz": "yanlış ikiqat seçim",
+      "exampleEn": "Treating economic growth and clean air as enemies creates a false dichotomy.",
+      "exampleAz": "İqtisadi artım ilə təmiz havanı düşmən saymaq yanlış ikili bölgü yaradır.",
+      "clozeBlankEn": "dichotomy",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_arg_paradox",
+      "en": "paradox",
+      "az": "paradoks (zahirən zidd həqiqət)",
+      "ipa": "/ˈpærədɒks/",
+      "phoneticHintAz": "«PƏR-ı-doks» — ilk baxışda məntiqsiz görünən, lakin real vəziyyət",
+      "partOfSpeech": "noun",
+      "icon": "question",
+      "collocationEn": "modern paradox",
+      "collocationAz": "müasir ziddiyyət",
+      "exampleEn": "It is a modern paradox that constant connectivity can deepen loneliness.",
+      "exampleAz": "Daimi əlaqənin tənhalığı dərinləşdirməsi müasir bir paradoksdur.",
+      "clozeBlankEn": "paradox",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_arg_dialectic",
+      "en": "dialectic",
+      "az": "dialektik müzakirə (qarşılaşdırma)",
+      "ipa": "/ˌdaɪəˈlektɪk/",
+      "phoneticHintAz": "«day-ı-LEK-tik» — əks fikirlərin toqquşması yolu ilə həqiqətə yaxınlaşma",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "intellectual dialectic",
+      "collocationAz": "elmi fikir mübadiləsi",
+      "exampleEn": "Healthy university seminars rely on open dialectic between competing theories.",
+      "exampleAz": "Sağlam universitet seminarları rəqabət aparan nəzəriyyələr arasında açıq dialektik müzakirəyə söykənir.",
+      "clozeBlankEn": "dialectic",
+      "register": "academic",
+      "ieltsTopics": [
+        "writing",
+        "education"
+      ]
+    }
+  ]
+}

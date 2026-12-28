@@ -1,0 +1,138 @@
+{
+  "id": "wt2-remote-work-cities",
+  "mode": "writing_task2",
+  "cefrLevel": "B2",
+  "titleAz": "Uzaqdan İşin Şəhərlərə və Cəmiyyətə Təsiri",
+  "titleEn": "How Remote & Hybrid Work Reshapes Cities",
+  "topicAz": "İş Həyatı və Şəhər Cəmiyyəti",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Task 2 Advantages",
+  "theme": "lapis",
+  "icon": "city",
+  "estimatedMinutes": 25,
+  "targetWordCount": 250,
+  "promptEn": "In many countries, a growing share of office employees now work remotely or follow hybrid schedules. Do the advantages of this trend outweigh the disadvantages for cities and workers?",
+  "promptAz": "Bir çox ölkədə ofis işçilərinin artan hissəsi uzaqdan və ya hibrid cədvəllə işləyir. Bu meylin şəhərlər və işçilər üçün üstünlükləri çatışmazlıqlarını üstələyirmi?",
+  "cuePointsEn": [
+    "Analyze benefits for commuting time, regional towns, and work-life balance.",
+    "Examine drawbacks such as urban loneliness, mentoring gaps, and downtown service losses.",
+    "Reach a clear judgment on whether benefits outweigh drawbacks."
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Giriş (45–55 söz)",
+      "tipAz": "Hibrid işin yayılmasını qeyd edib üstünlüklərin daha ağır basdığını (şərtlərlə) bildirin.",
+      "starterEn": "The widespread shift toward remote and hybrid employment has transformed daily urban life..."
+    },
+    {
+      "headingAz": "2. Əsas Abzas 1 — Çatışmazlıqlar (85–95 söz)",
+      "tipAz": "Gənc işçilər üçün mentorluq itkisi, sosial təcrid və mərkəzi kafelərin gəlir azalmasını izah edin.",
+      "starterEn": "Admittedly, moving work out of central offices carries tangible drawbacks for both junior staff and downtown businesses..."
+    },
+    {
+      "headingAz": "3. Əsas Abzas 2 — Üstünlüklər (95–105 söz)",
+      "tipAz": "Yolda itən saatlara qənaət, regional şəhərlərin canlanması və məhsuldarlıq artımını qabardın.",
+      "starterEn": "Nevertheless, the collective gains for families and regional economies clearly outweigh these challenges..."
+    },
+    {
+      "headingAz": "4. Nəticə (35–45 söz)",
+      "tipAz": "Hibrid tarazlığın ən sağlam model olduğunu vurğulayın.",
+      "starterEn": "In conclusion, while full-time isolation should be avoided, well-managed hybrid work brings net gains..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "boost productivity",
+      "az": "məhsuldarlığı artırmaq",
+      "phoneticHintAz": "«bust pro-dak-TİV-ı-ti» — eyni vaxtda daha çox dəyər yaratmaq",
+      "lexemeId": "vlex_col_boost_productivity"
+    },
+    {
+      "phraseEn": "promote social cohesion",
+      "az": "ictimai həmrəyliyi gücləndirmək",
+      "phoneticHintAz": "«prı-MOUT SOU-şıl kou-Hİ-jın» — icma birliyini artırmaq",
+      "lexemeId": "vlex_col_promote_social_cohesion"
+    },
+    {
+      "phraseEn": "housing affordability",
+      "az": "mənzil əlçatanlığı",
+      "phoneticHintAz": "«HAU-zin ı-fo-dı-BİL-ı-ti» — ev qiymətlərinin gəlirə uyğunluğu",
+      "lexemeId": "vlex_dem_housing_affordability"
+    },
+    {
+      "phraseEn": "mentorship",
+      "az": "mentorluq",
+      "phoneticHintAz": "«MEN-to-şip» — təcrübəli mütəxəssisin yol göstərməsi",
+      "lexemeId": "vlex_res_mentorship"
+    },
+    {
+      "phraseEn": "asynchronous work",
+      "az": "asinxron iş rejimi",
+      "phoneticHintAz": "«ey-sin-KRO-nıs wök» — eyni anda onlayn olmadan əməkdaşlıq",
+      "lexemeId": "vlex_aif_asynchronous_work"
+    },
+    {
+      "phraseEn": "widen the divide",
+      "az": "uçurumu dərinləşdirmək",
+      "phoneticHintAz": "«WAY-dın zı di-VAYD» — qruplararası fərqi böyütmək",
+      "lexemeId": "vlex_col_widen_the_divide"
+    },
+    {
+      "phraseEn": "rural depopulation",
+      "az": "kəndlərin boşalması",
+      "phoneticHintAz": "«RU-rıl di-po-pyu-LEY-şın» — bölgələrdən paytaxta köç",
+      "lexemeId": "vlex_dem_rural_depopulation"
+    },
+    {
+      "phraseEn": "conversely",
+      "az": "əksinə",
+      "phoneticHintAz": "«KON-vörs-li» — qarşılaşdırma bağlayıcısı",
+      "lexemeId": "vlex_lnk_conversely"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "How can companies protect junior employees' career growth in hybrid workplaces?",
+    "Should empty downtown office towers be converted into affordable housing?"
+  ],
+  "modelAnswerParagraphs": [
+    "Over the past decade, cloud software and fast broadband have enabled millions of knowledge workers to perform their duties from home at least part of the week. Although this shift poses genuine challenges for downtown service districts and informal mentoring, I believe its advantages for workers, families, and balanced regional growth clearly outweigh the drawbacks.",
+    "Critics rightly highlight several negative side effects. When office towers stand half-empty on Mondays and Fridays, central sandwich shops, dry cleaners, and commuter rail operators lose steady revenue. Inside organizations, full-time remote schedules can weaken informal mentorship, leaving recent graduates isolated when complex problems arise. Moreover, because hospital nurses, bus drivers, and builders cannot work from laptops, poorly designed remote perks can occasionally widen the divide between desk-based and frontline workers.",
+    "Conversely, structured hybrid arrangements deliver substantial gains. Eliminating two hours of daily rush-hour travel lowers stress, restores family evenings, and helps focused staff boost productivity through uninterrupted asynchronous work. At the urban scale, allowing professionals to live outside overcrowded capitals improves housing affordability and can even slow rural depopulation by bringing steady salaries to smaller regional towns. Revitalized neighborhood cafés and libraries then emerge as daytime hubs that promote social cohesion closer to home. Furthermore, cutting millions of weekday car trips eases rush-hour congestion and lowers harmful urban air pollution across metropolitan corridors.",
+    "In conclusion, while permanent isolation carries real professional costs, thoughtful hybrid schedules capture the flexibility of digital work without erasing human collaboration. Overall, the savings in time, commuting emissions, and regional vitality make this transformation distinctly positive."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "Critics rightly highlight several negative side effects.",
+      "noteAz": "Qısa, aydın abzas girişi («topic sentence») oxucuya dərhal istiqamət verir."
+    },
+    {
+      "excerptEn": "improves housing affordability and can even slow rural depopulation",
+      "noteAz": "İki C1 demoqrafiya terminini təbii səbəb-nəticə zəncirində birləşdirir."
+    },
+    {
+      "excerptEn": "Overall, the savings in time, commuting emissions, and regional vitality make this transformation distinctly positive.",
+      "noteAz": "Üç əsas qazancı ümumiləşdirərək yekun suala qəti cavab verir."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "tr",
+      "criterionAz": "Tapşırığa Tam Cavab (Task Response)",
+      "checkAz": "Sualın bütün hissələrinə aydın mövqe və konkret nümunələrlə cavab verdim."
+    },
+    {
+      "id": "cc",
+      "criterionAz": "Məntiqi Ardıcıllıq (Coherence & Cohesion)",
+      "checkAz": "Hər abzasın aydın giriş cümləsi var və fikirlər təbii bağlayıcılarla axır."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Ehtiyat (Lexical Resource)",
+      "checkAz": "Hədəf akademik sözlərdən və sabit birləşmələrdən ən azı 4-nü yerində işlətdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Çeşidlilik (Grammatical Range)",
+      "checkAz": "Mürəkkəb cümlələr, ehtiyatlı ifadələr (hedging) və düzgün zaman uzlaşması qurdum."
+    }
+  ]
+}

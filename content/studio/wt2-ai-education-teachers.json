@@ -1,0 +1,138 @@
+{
+  "id": "wt2-ai-education-teachers",
+  "mode": "writing_task2",
+  "cefrLevel": "C1",
+  "titleAz": "Süni İntellekt və Müəllimlərin Rolu",
+  "titleEn": "Generative AI and the Future Role of Teachers",
+  "topicAz": "Təhsil və Texnologiya",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Task 2 Extent",
+  "theme": "indigo",
+  "icon": "laptop",
+  "estimatedMinutes": 25,
+  "targetWordCount": 250,
+  "promptEn": "As artificial intelligence tutoring systems become more advanced, some argue that human classroom teachers will eventually become unnecessary. To what extent do you agree or disagree?",
+  "promptAz": "Süni intellekt əsaslı fərdi öyrətmə sistemləri inkişaf etdikcə bəziləri sinif müəllimlərinə gələcəkdə ehtiyac qalmayacağını iddia edir. Bu fikirlə nə dərəcədə razısınız və ya razı deyilsiniz?",
+  "cuePointsEn": [
+    "Acknowledge genuine strengths of adaptive AI study tools.",
+    "Argue why mentorship, emotional intelligence, and critical inquiry need human teachers.",
+    "Propose a balanced hybrid classroom model."
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Giriş və Mövqe (45–55 söz)",
+      "tipAz": "Süni intellektin imkanlarını qəbul edin, amma müəllimləri tam əvəz edəcəyi fikrinə qəti etiraz edin.",
+      "starterEn": "Rapid breakthroughs in generative AI have transformed how learners practice, yet the claim that algorithms will replace teachers is fundamentally flawed..."
+    },
+    {
+      "headingAz": "2. Əsas Abzas 1 — Süni intellektin real dəstək rolu (85–95 söz)",
+      "tipAz": "Fərdi templə tapşırıq, sürətli rəy və inzibati yükün azalmasını qeyd edin.",
+      "starterEn": "Undeniably, adaptive software can augment classroom instruction by offering immediate feedback..."
+    },
+    {
+      "headingAz": "3. Əsas Abzas 2 — Niyə insan müəllim əvəzolunmazdır (95–105 söz)",
+      "tipAz": "Emosional zəka, motivasiya, qrup müzakirəsi və alqoritmik xətaların yoxlanmasını vurğulayın.",
+      "starterEn": "However, genuine education extends far beyond information delivery; it relies on emotional intelligence and critical inquiry..."
+    },
+    {
+      "headingAz": "4. Nəticə (35–45 söz)",
+      "tipAz": "İnsan mərkəzli əməkdaşlıq («human-in-the-loop») yekunu verin.",
+      "starterEn": "In summary, rather than making educators obsolete, intelligent tools work best as assistants..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "generative AI",
+      "az": "generativ süni intellekt",
+      "phoneticHintAz": "«CEN-ı-rı-tiv ey-AY» — yeni mətn və izah yaradan sistem",
+      "lexemeId": "vlex_aif_generative_ai"
+    },
+    {
+      "phraseEn": "augment",
+      "az": "gücləndirmək (artırmaq)",
+      "phoneticHintAz": "«oq-MENT» — əvəz etmədən əlavə dəstək vermək",
+      "lexemeId": "vlex_fvn_augment"
+    },
+    {
+      "phraseEn": "emotional intelligence",
+      "az": "emosional zəka",
+      "phoneticHintAz": "«i-MOU-şın-ıl in-TEL-i-cıns» — duyğuları anlama və idarə etmə",
+      "lexemeId": "vlex_psy_emotional_intelligence"
+    },
+    {
+      "phraseEn": "critical inquiry",
+      "az": "tənqidi araşdırma",
+      "phoneticHintAz": "«KRİT-i-kıl in-KWAY-ı-ri» — sübutları sorğulayaraq öyrənmə",
+      "lexemeId": "vlex_res_critical_inquiry"
+    },
+    {
+      "phraseEn": "panacea",
+      "az": "hər dərdə dərman (universal həll)",
+      "phoneticHintAz": "«pə-nı-Sİ-ı» — təkbaşına hər problemi həll edən vasitə",
+      "lexemeId": "vlex_fvn_panacea"
+    },
+    {
+      "phraseEn": "play a pivotal role",
+      "az": "həlledici rol oynamaq",
+      "phoneticHintAz": "«pley ı PİV-ı-tıl roul» — mərkəzi əhəmiyyət daşımaq",
+      "lexemeId": "vlex_col_play_a_pivotal_role"
+    },
+    {
+      "phraseEn": "flawed",
+      "az": "qüsurlu (səhv əsaslı)",
+      "phoneticHintAz": "«flod» — məntiqində ciddi boşluq olan",
+      "lexemeId": "vlex_arg_flawed"
+    },
+    {
+      "phraseEn": "academic integrity",
+      "az": "akademik dürüstlük",
+      "phoneticHintAz": "«ə-kı-DEM-ik in-TEQ-rı-ti» — ədalətli elmi iş etikası",
+      "lexemeId": "vlex_res_academic_integrity"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "How should schools redesign homework assessments in the era of generative AI?",
+    "What risks arise if low-income schools rely solely on automated tutoring apps?"
+  ],
+  "modelAnswerParagraphs": [
+    "Rapid progress in generative AI has sparked bold predictions that personalized tutoring software will eventually replace classroom teachers altogether. While intelligent digital tools clearly offer valuable practice opportunities, I strongly disagree with the notion that human educators will become redundant, as this assumption rests on a flawed view of how children actually learn.",
+    "Admittedly, well-designed software can augment daily instruction in practical ways. Adaptive platforms tailor vocabulary drills to each learner's pace, mark routine exercises instantaneously, and translate explanations for students studying in a second language. By trimming repetitive grading workloads, technology can free educators to focus more closely on individual bottlenecks. Yet software remains a tool rather than a panacea; automated models still produce factual errors and cannot recognize when a quiet teenager is struggling with family stress or low confidence.",
+    "More importantly, authentic schooling involves far more than transferring facts. Teachers play a pivotal role in nurturing curiosity, guiding collaborative debates, and fostering independent critical inquiry. Navigating classroom disagreements, encouraging a nervous speaker, and modeling ethical behavior all demand genuine empathy and emotional intelligence that machines cannot replicate. Furthermore, experienced mentors uphold academic integrity by teaching students how to question automated answers rather than copying them blindly. In addition, lively peer debates led by an attentive educator cultivate spoken fluency, social patience, and ethical reasoning that isolated screen sessions simply cannot recreate.",
+    "In conclusion, artificial intelligence will reshape teaching methods, not eliminate the profession. The most effective future classrooms will combine the efficiency of adaptive software with the irreplaceable judgment, warmth, and mentorship of skilled human teachers."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "rests on a flawed view of how children actually learn",
+      "noteAz": "Sualın fərziyyəsini C1 akademik ifadə ilə birbaşa tənqid edir."
+    },
+    {
+      "excerptEn": "Yet software remains a tool rather than a panacea;",
+      "noteAz": "Nöqtəli vergül + C1 «panacea» sözü ilə balanslı təzad yaradır."
+    },
+    {
+      "excerptEn": "demand genuine empathy and emotional intelligence that machines cannot replicate",
+      "noteAz": "Təbii nisbi budaq cümlə ilə əsas arqumenti gücləndirir."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "tr",
+      "criterionAz": "Tapşırığa Tam Cavab (Task Response)",
+      "checkAz": "Sualın bütün hissələrinə aydın mövqe və konkret nümunələrlə cavab verdim."
+    },
+    {
+      "id": "cc",
+      "criterionAz": "Məntiqi Ardıcıllıq (Coherence & Cohesion)",
+      "checkAz": "Hər abzasın aydın giriş cümləsi var və fikirlər təbii bağlayıcılarla axır."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Ehtiyat (Lexical Resource)",
+      "checkAz": "Hədəf akademik sözlərdən və sabit birləşmələrdən ən azı 4-nü yerində işlətdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Çeşidlilik (Grammatical Range)",
+      "checkAz": "Mürəkkəb cümlələr, ehtiyatlı ifadələr (hedging) və düzgün zaman uzlaşması qurdum."
+    }
+  ]
+}

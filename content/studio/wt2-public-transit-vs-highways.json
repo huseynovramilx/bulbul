@@ -1,0 +1,138 @@
+{
+  "id": "wt2-public-transit-vs-highways",
+  "mode": "writing_task2",
+  "cefrLevel": "B2",
+  "titleAz": "İctimai Nəqliyyat vs. Magistral Yollar",
+  "titleEn": "Public Transit vs. Expanding Urban Highways",
+  "topicAz": "Şəhərsalma və Nəqliyyat",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Task 2 Opinion",
+  "theme": "caspian",
+  "icon": "bus",
+  "estimatedMinutes": 25,
+  "targetWordCount": 250,
+  "promptEn": "Some people believe that governments should invest primarily in expanding roads and highways to reduce traffic congestion, while others argue that funding reliable public transport is a far better solution. Discuss both views and give your own opinion.",
+  "promptAz": "Bəziləri tıxacı azaltmaq üçün dövlətin əsasən yeni yollar və magistrallara sərmayə qoymasını, digərləri isə etibarlı ictimai nəqliyyatın maliyyələşdirilməsinin daha doğru olduğunu düşünür. Hər iki baxışı müzakirə edin və öz mövqeyinizi bildirin.",
+  "cuePointsEn": [
+    "Explain why proponents favor expanding road infrastructure.",
+    "Analyze why metro, rail, and bus lanes solve congestion more sustainably.",
+    "State a clear, nuanced personal position with a realistic city example."
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Giriş və Tezis (45–55 söz)",
+      "tipAz": "Sualı öz sözlərinizlə parafraz edin və hansı tərəfə daha çox üstünlük verdiyinizi açıq yazın.",
+      "starterEn": "While widening urban highways may offer temporary relief, I contend that sustained investment in public transit..."
+    },
+    {
+      "headingAz": "2. Əsas Abzas 1 — Yolların genişləndirilməsi (85–95 söz)",
+      "tipAz": "Avtomobil yollarının logistika və şəhərətrafı əlaqə üçün faydalarını etiraf edin, amma «induced demand» limitini qeyd edin.",
+      "starterEn": "Admittedly, expanding arterial roads can expedite freight movement in the short term; nonetheless..."
+    },
+    {
+      "headingAz": "3. Əsas Abzas 2 — İctimai nəqliyyat üstünlüyü (90–100 söz)",
+      "tipAz": "Metro, ayrılmış avtobus zolaqları, hava keyfiyyəti və ədalətli çıxış üstünlüklərini nümunə ilə gücləndirin.",
+      "starterEn": "Conversely, funding integrated metro networks and dedicated bus corridors delivers far greater long-term value..."
+    },
+    {
+      "headingAz": "4. Nəticə (35–45 söz)",
+      "tipAz": "Yeni arqument açmadan balanslı yekun çıxarın.",
+      "starterEn": "In conclusion, although targeted road upgrades remain useful for regional trade, prioritizing public transport..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "alleviate congestion",
+      "az": "tıxacı azaltmaq",
+      "phoneticHintAz": "«ı-Lİ-vi-eyt kın-CES-çın» — yol sıxlığını yüngülləşdirmək",
+      "lexemeId": "vlex_col_alleviate_congestion"
+    },
+    {
+      "phraseEn": "exacerbate the problem",
+      "az": "problemi dərinləşdirmək",
+      "phoneticHintAz": "«iq-ZƏS-ı-beyt zı PROB-lım» — çətinliyi daha da böyütmək",
+      "lexemeId": "vlex_col_exacerbate_the_problem"
+    },
+    {
+      "phraseEn": "allocate funding",
+      "az": "maliyyə vəsaiti ayırmaq",
+      "phoneticHintAz": "«ƏL-ı-keyt FAN-din» — büdcədən məqsədli pul bölmək",
+      "lexemeId": "vlex_col_allocate_funding"
+    },
+    {
+      "phraseEn": "curb emissions",
+      "az": "emissiyaları məhdudlaşdırmaq",
+      "phoneticHintAz": "«köb i-Mİ-şınz» — zərərli qazları azaltmaq",
+      "lexemeId": "vlex_col_curb_emissions"
+    },
+    {
+      "phraseEn": "strike a balance",
+      "az": "tarazlıq yaratmaq",
+      "phoneticHintAz": "«strayk ı BƏL-ıns» — iki prioritet arasında orta yol tapmaq",
+      "lexemeId": "vlex_col_strike_a_balance"
+    },
+    {
+      "phraseEn": "viable",
+      "az": "yaşarlı (praktik mümkün)",
+      "phoneticHintAz": "«VAY-ı-bıl» — real şəraitdə uğurla işləyən",
+      "lexemeId": "vlex_adj_viable"
+    },
+    {
+      "phraseEn": "urban sprawl",
+      "az": "şəhərin nəzarətsiz genişlənməsi",
+      "phoneticHintAz": "«Ö-bın sprol» — şəhərin dağınıq yayılması",
+      "lexemeId": "vlex_dem_urban_sprawl"
+    },
+    {
+      "phraseEn": "nonetheless",
+      "az": "buna baxmayaraq",
+      "phoneticHintAz": "«nan-zı-LES» — rəsmi qarşılaşdırma bağlayıcısı",
+      "lexemeId": "vlex_lnk_nonetheless"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "How could cities encourage private car owners to switch to buses and trains voluntarily?",
+    "Should congestion charges be used to fund metro extensions in capital cities?"
+  ],
+  "modelAnswerParagraphs": [
+    "Severe urban traffic jams have prompted intense debate over how municipal budgets should be spent. While some citizens argue that governments ought to allocate funding primarily toward wider roads and highways, others believe that modern public transit offers a far more durable remedy. Although targeted highway upgrades remain useful for regional logistics, I firmly agree that prioritizing mass transport is the only truly viable long-term strategy.",
+    "Advocates of road expansion point out that bottlenecks on ring roads slow commercial deliveries and frustrate suburban commuters. Adding lanes can indeed speed up journeys for a year or two after construction finishes. Nonetheless, urban transport studies consistently show that wider highways quickly attract additional private vehicles, a phenomenon known as induced demand. Within a few years, new lanes fill up again, leaving cities with higher maintenance bills, deeper urban sprawl, and worse air quality. Rather than solving gridlock, unrestrained road building often tends to exacerbate the problem.",
+    "By contrast, investing in frequent metro lines, electric tramways, and dedicated bus lanes moves exponentially more passengers per square meter of street space. When trains run reliably every four minutes at an affordable fare, office workers and students willingly leave private cars at home. Cities such as Vienna and Singapore demonstrate that seamless public transport can alleviate congestion while simultaneously helping governments curb emissions and lower household commuting expenses.",
+    "In conclusion, city planners must strike a balance by maintaining essential freight roads without sacrificing neighborhood livability. Ultimately, directing the bulk of public investment toward clean, dependable mass transit delivers lasting economic, social, and environmental dividends that asphalt alone can never match."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "Although targeted highway upgrades remain useful for regional logistics, I firmly agree",
+      "noteAz": "Band 8 tezis: qarşı tərəfi qısaca qəbul edib («Although...») öz mövqeyini birmənalı bildirir."
+    },
+    {
+      "excerptEn": "Rather than solving gridlock, unrestrained road building often tends to exacerbate the problem.",
+      "noteAz": "Ehtiyatlı akademik ton («often tends to») + sabit birləşmə («exacerbate the problem»)."
+    },
+    {
+      "excerptEn": "alleviate congestion while simultaneously helping governments curb emissions",
+      "noteAz": "İki güclü IELTS sabit birləşməsini bir mürəkkəb cümlədə təbii birləşdirir."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "tr",
+      "criterionAz": "Tapşırığa Tam Cavab (Task Response)",
+      "checkAz": "Sualın bütün hissələrinə aydın mövqe və konkret nümunələrlə cavab verdim."
+    },
+    {
+      "id": "cc",
+      "criterionAz": "Məntiqi Ardıcıllıq (Coherence & Cohesion)",
+      "checkAz": "Hər abzasın aydın giriş cümləsi var və fikirlər təbii bağlayıcılarla axır."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Ehtiyat (Lexical Resource)",
+      "checkAz": "Hədəf akademik sözlərdən və sabit birləşmələrdən ən azı 4-nü yerində işlətdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Çeşidlilik (Grammatical Range)",
+      "checkAz": "Mürəkkəb cümlələr, ehtiyatlı ifadələr (hedging) və düzgün zaman uzlaşması qurdum."
+    }
+  ]
+}

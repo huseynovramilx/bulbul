@@ -150,6 +150,26 @@ const PACK_LOADERS: Record<string, () => Promise<{ default: unknown }>> = {
   "b2-idioms-speaking": () => import("@content/packs/b2-idioms-speaking.json"),
   "b2-collocations-writing": () =>
     import("@content/packs/b2-collocations-writing.json"),
+  "c1-data-trends": () => import("@content/packs/c1-data-trends.json"),
+  "c1-academic-argument": () =>
+    import("@content/packs/c1-academic-argument.json"),
+  "c1-precise-adjectives": () =>
+    import("@content/packs/c1-precise-adjectives.json"),
+  "c1-formal-verbs-nouns": () =>
+    import("@content/packs/c1-formal-verbs-nouns.json"),
+  "c1-global-politics": () => import("@content/packs/c1-global-politics.json"),
+  "c1-finance-markets": () => import("@content/packs/c1-finance-markets.json"),
+  "c1-law-ethics": () => import("@content/packs/c1-law-ethics.json"),
+  "c1-ai-future-work": () => import("@content/packs/c1-ai-future-work.json"),
+  "c1-climate-sustainability": () =>
+    import("@content/packs/c1-climate-sustainability.json"),
+  "c1-medicine-bioethics": () =>
+    import("@content/packs/c1-medicine-bioethics.json"),
+  "c1-media-rhetoric": () => import("@content/packs/c1-media-rhetoric.json"),
+  "c1-sociology-demographics": () =>
+    import("@content/packs/c1-sociology-demographics.json"),
+  "c1-phrasal-verbs-advanced": () =>
+    import("@content/packs/c1-phrasal-verbs-advanced.json"),
 };
 
 const packCache = new Map<string, VocabPack>();

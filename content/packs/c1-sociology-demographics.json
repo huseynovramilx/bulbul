@@ -1,0 +1,968 @@
+{
+  "id": "c1-sociology-demographics",
+  "cefrLevel": "C1",
+  "titleAz": "Sosiologiya, Demoqrafiya və Miqrasiya",
+  "titleEn": "Sociology, Demographics & Migration",
+  "descriptionAz": "Əhali strukturu, nəsillərarası fərqlər, sosial təbəqələşmə, miqrasiya və şəhər həyatı üçün 50 C1 sözü.",
+  "theme": "plum",
+  "icon": "users",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Society",
+  "words": [
+    {
+      "id": "vlex_dem_demography",
+      "en": "demography",
+      "az": "demoqrafiya (əhali elmi)",
+      "ipa": "/dɪˈmɒɡrəfi/",
+      "phoneticHintAz": "«di-MOQ-rı-fi» — doğum, yaşlanma və miqrasiya meyllərini öyrənən sosial elm",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "shifting demography",
+      "collocationAz": "dəyişən əhali strukturu",
+      "exampleEn": "School districts study local demography closely before building new classrooms.",
+      "exampleAz": "Təhsil rayonları yeni sinif otaqları tikməzdən əvvəl yerli demoqrafiyanı diqqətlə araşdırırlar.",
+      "clozeBlankEn": "demography",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_dem_fertility_rate",
+      "en": "fertility rate",
+      "az": "doğum əmsalı",
+      "ipa": "/fɜːˈtɪləti reɪt/",
+      "phoneticHintAz": "«fö-TİL-ı-ti reyt» — bir ölkədə orta hesabla hər qadına düşən uşaq sayı",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "declining fertility rate",
+      "collocationAz": "azalan doğum göstəricisi",
+      "exampleEn": "Affordable family housing is often cited in debates over a declining fertility rate.",
+      "exampleAz": "Əlçatan ailə mənzili azalan doğum əmsalı barədə müzakirələrdə tez-tez qeyd olunur.",
+      "clozeBlankEn": "fertility rate",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_dem_dependency_ratio",
+      "en": "dependency ratio",
+      "az": "himayə yükü əmsalı",
+      "ipa": "/dɪˈpendənsi ˈreɪʃiəʊ/",
+      "phoneticHintAz": "«di-PEN-dın-si REY-şi-ou» — işləməyən uşaq və yaşlıların əmək qabiliyyətli əhaliyə nisbəti",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "rising dependency ratio",
+      "collocationAz": "artan sosial yük nisbəti",
+      "exampleEn": "A rising dependency ratio puts extra pressure on pay-as-you-go pension budgets.",
+      "exampleAz": "Artan himayə yükü əmsalı cari pensiya büdcələrinə əlavə təzyiq göstərir.",
+      "clozeBlankEn": "dependency ratio",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dem_baby_boom",
+      "en": "baby boom",
+      "az": "doğum partlayışı (nəsil artımı)",
+      "ipa": "/ˈbeɪbi buːm/",
+      "phoneticHintAz": "«BEY-bi bum» — iqtisadi rifah və ya müharibə sonrası dövrdə kəskin doğum artımı",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "postwar baby boom",
+      "collocationAz": "müharibədən sonrakı nəsil artımı",
+      "exampleEn": "The postwar baby boom drove rapid school and suburb construction in the 1950s.",
+      "exampleAz": "Müharibədən sonrakı doğum partlayışı 1950-ci illərdə sürətli məktəb və qəsəbə tikintisinə səbəb oldu.",
+      "clozeBlankEn": "baby boom",
+      "register": "neutral",
+      "ieltsTopics": [
+        "society",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_dem_generational_divide",
+      "en": "generational divide",
+      "az": "nəsillərarası uçurum (fərq)",
+      "ipa": "/ˌdʒenəˈreɪʃənəl dɪˈvaɪd/",
+      "phoneticHintAz": "«ce-nı-REY-şın-ıl di-VAYD» — gənclərlə yaşlıların dəyər, iş və media vərdişlərindəki fərqlilik",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "bridge the generational divide",
+      "collocationAz": "nəsillər arasındakı fərqi azaltmaq",
+      "exampleEn": "Intergenerational volunteer clubs help bridge the generational divide in modern apartments.",
+      "exampleAz": "Nəsillərarası könüllü klubları müasir binalarda nəsillərarası uçurumu azaltmağa kömək edir.",
+      "clozeBlankEn": "generational divide",
+      "register": "formal",
+      "ieltsTopics": [
+        "society",
+        "family"
+      ]
+    },
+    {
+      "id": "vlex_dem_upward_mobility",
+      "en": "upward mobility",
+      "az": "sosial yüksəliş (pillə qalxma)",
+      "ipa": "/ˈʌpwəd məʊˈbɪləti/",
+      "phoneticHintAz": "«AP-wıd mou-BİL-ı-ti» — insanın təhsil və əməklə daha yüksək rifah səviyyəsinə çatması",
+      "partOfSpeech": "phrase",
+      "icon": "arrow",
+      "collocationEn": "engine of upward mobility",
+      "collocationAz": "yüksəliş mühərriki",
+      "exampleEn": "Strong public universities have historically served as a powerful ladder of upward mobility.",
+      "exampleAz": "Güclü dövlət universitetləri tarixən sosial yüksəlişin güclü pilləkəni rolunu oynayıb.",
+      "clozeBlankEn": "upward mobility",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_dem_stratification",
+      "en": "stratification",
+      "az": "sosial təbəqələşmə",
+      "ipa": "/ˌstrætɪfɪˈkeɪʃən/",
+      "phoneticHintAz": "«strə-ti-fi-KEY-şın» — cəmiyyətin gəlir, təhsil və imkanlara görə qatlara bölünməsi",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "social stratification",
+      "collocationAz": "təbəqələrə bölünmə",
+      "exampleEn": "Unequal neighborhood school funding can deepen urban social stratification over generations.",
+      "exampleAz": "Qeyri-bərabər məktəb maliyyələşməsi nəsillər boyu şəhər sosial təbəqələşməsini dərinləşdirə bilər.",
+      "clozeBlankEn": "stratification",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dem_socioeconomic",
+      "en": "socioeconomic",
+      "az": "sosial-iqtisadi",
+      "ipa": "/ˌsəʊsiəʊˌekəˈnɒmɪk/",
+      "phoneticHintAz": "«sou-si-ou-e-kı-NOM-ik» — gəlir, peşə və ictimai mövqe amillərini birlikdə əhatə edən",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "socioeconomic background",
+      "collocationAz": "maddi-ictimai mühit",
+      "exampleEn": "Public preschools help narrow achievement gaps linked to socioeconomic background.",
+      "exampleAz": "Dövlət bağçaları sosial-iqtisadi mühitlə bağlı nailiyyət fərqlərini azaltmağa kömək edir.",
+      "clozeBlankEn": "socioeconomic",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_dem_disenfranchised",
+      "en": "disenfranchised",
+      "az": "hüquqlardan məhrum edilmiş (kənarda qalan)",
+      "ipa": "/ˌdɪsɪnˈfræntʃaɪzd/",
+      "phoneticHintAz": "«dis-in-FRƏN-çayzd» — qərarvermə və ya səsvermə imkanından kənarda saxlanılmış",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "feel disenfranchised",
+      "collocationAz": "təmsil olunmadığını hiss etmək",
+      "exampleEn": "Town-hall consultations help disenfranchised rural districts shape regional transport plans.",
+      "exampleAz": "Yerli dinləmələr kənarda qalmış kənd rayonlarına regional nəqliyyat planlarını formalaşdırmağa kömək edir.",
+      "clozeBlankEn": "disenfranchised",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_dem_underrepresented",
+      "en": "underrepresented",
+      "az": "az təmsil olunan",
+      "ipa": "/ˌʌndəˌreprɪˈzentɪd/",
+      "phoneticHintAz": "«an-dı-re-pri-ZEN-tid» — əhalidəki payına nisbətən bir sahədə az sayda olan qrup",
+      "partOfSpeech": "adjective",
+      "icon": "users",
+      "collocationEn": "underrepresented groups",
+      "collocationAz": "az iştirak edən qruplar",
+      "exampleEn": "Coding bootcamps offer scholarships for underrepresented youth from mountain regions.",
+      "exampleAz": "Proqramlaşdırma düşərgələri dağlıq bölgələrdən az təmsil olunan gənclər üçün təqaüdlər təklif edir.",
+      "clozeBlankEn": "underrepresented",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_dem_assimilation",
+      "en": "assimilation",
+      "az": "assimilyasiya (tam uyğunlaşma)",
+      "ipa": "/əˌsɪməˈleɪʃən/",
+      "phoneticHintAz": "«ı-si-mı-LEY-şın» — gəlmə icmanın əksəriyyətin dil və adətlərinə tam qovuşması",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "linguistic assimilation",
+      "collocationAz": "dil uyğunlaşması",
+      "exampleEn": "Sociologists contrast full assimilation with multicultural models that preserve heritage languages.",
+      "exampleAz": "Sosioloqlar tam assimilyasiyanı irs dillərini qoruyan multikultural modellərlə müqayisə edirlər.",
+      "clozeBlankEn": "assimilation",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_dem_acculturation",
+      "en": "acculturation",
+      "az": "mədəni uyğunlaşma (qarşılıqlı öyrənmə)",
+      "ipa": "/əˌkʌltʃəˈreɪʃən/",
+      "phoneticHintAz": "«ı-kal-çı-REY-şın» — öz kimliyini qoruyaraq yeni cəmiyyətin normalarına alışma",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "smooth acculturation",
+      "collocationAz": "rahat mədəni alışma",
+      "exampleEn": "Neighborhood language exchanges support smoother acculturation for international students.",
+      "exampleAz": "Məhəllə dil mübadilələri beynəlxalq tələbələr üçün daha rahat mədəni uyğunlaşmanı dəstəkləyir.",
+      "clozeBlankEn": "acculturation",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_dem_multiculturalism",
+      "en": "multiculturalism",
+      "az": "multikulturalizm (çoxmədəniyyətlilik)",
+      "ipa": "/ˌmʌltiˈkʌltʃərəlɪzəm/",
+      "phoneticHintAz": "«mal-ti-KAL-çı-rı-li-zım» — müxtəlif mədəni ənənələrin qarşılıqlı hörmətlə birgə yaşaması",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "celebrate multiculturalism",
+      "collocationAz": "mədəni müxtəlifliyi qorumaq",
+      "exampleEn": "Baku's historic districts reflect centuries of peaceful urban multiculturalism.",
+      "exampleAz": "Bakının tarixi məhəllələri əsrlər boyu davam edən dinc şəhər multikulturalizmini əks etdirir.",
+      "clozeBlankEn": "multiculturalism",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_dem_pluralism",
+      "en": "pluralism",
+      "az": "plüralizm (çoxfikirlilik)",
+      "ipa": "/ˈplʊərəlɪzəm/",
+      "phoneticHintAz": "«PLU-rı-li-zım» — fərqli baxışların və icmaların sülh şəraitində bərabər mövcudluğu",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "civic pluralism",
+      "collocationAz": "ictimai çoxsəslilik",
+      "exampleEn": "Healthy civic pluralism relies on mutual respect and shared legal safeguards.",
+      "exampleAz": "Sağlam vətəndaş plüralizmi qarşılıqlı hörmətə və ortaq hüquqi təminatlara söykənir.",
+      "clozeBlankEn": "pluralism",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_dem_xenophobia",
+      "en": "xenophobia",
+      "az": "ksenofobiya (yadlara qarşı qorxu/qərəz)",
+      "ipa": "/ˌzenəˈfəʊbiə/",
+      "phoneticHintAz": "«ze-nı-FOU-bi-ı» — fərqli ölkə və ya mədəniyyətdən olan insanlara qarşı əsassız düşmənçilik",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "combat xenophobia",
+      "collocationAz": "yadlara qarşı qərəzlə mübarizə",
+      "exampleEn": "Student exchange programs effectively counter xenophobia by building everyday friendships.",
+      "exampleAz": "Tələbə mübadilə proqramları gündəlik dostluqlar quraraq ksenofobiyaya qarşı səmərəli təsir göstərir.",
+      "clozeBlankEn": "xenophobia",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_dem_systemic",
+      "en": "systemic",
+      "az": "sistemli (bütöv quruluşa xas)",
+      "ipa": "/sɪˈstemɪk/",
+      "phoneticHintAz": "«si-STEM-ik» — tək fərdin yox, bütöv infrastrukturun və ya institutun xüsusiyyəti olan",
+      "partOfSpeech": "adjective",
+      "icon": "layers",
+      "collocationEn": "systemic challenge",
+      "collocationAz": "köklü struktur məsələsi",
+      "exampleEn": "Solving chronic bus delays requires systemic lane redesign rather than blaming drivers.",
+      "exampleAz": "Xroniki avtobus gecikmələrini həll etmək sürücüləri qınamaq əvəzinə sistemli zolaq yeniləməsi tələb edir.",
+      "clozeBlankEn": "systemic",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_dem_suburbanization",
+      "en": "suburbanization",
+      "az": "şəhərətrafına köç (suburbanizasiya)",
+      "ipa": "/səˌbɜːbənaɪˈzeɪʃən/",
+      "phoneticHintAz": "«sı-bö-bı-nay-ZEY-şın» — ailələrin mərkəzdən daha sakit ətraf qəsəbələrə yayılması",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "rapid suburbanization",
+      "collocationAz": "ətraf qəsəbələrin böyüməsi",
+      "exampleEn": "Rapid suburbanization increased commuting distances until commuter rail lines expanded.",
+      "exampleAz": "Şəhərətrafı qatar xətləri genişlənənə qədər sürətli şəhərətrafına köç işə gediş məsafələrini artırdı.",
+      "clozeBlankEn": "suburbanization",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "cities"
+      ],
+      "acceptedEn": [
+        "suburbanisation"
+      ]
+    },
+    {
+      "id": "vlex_dem_urban_sprawl",
+      "en": "urban sprawl",
+      "az": "şəhərin nəzarətsiz genişlənməsi",
+      "ipa": "/ˈɜːbən sprɔːl/",
+      "phoneticHintAz": "«Ö-bın sprol» — sıxlıq olmadan şəhərin kənd təsərrüfatı torpaqlarına doğru dağınıq yayılması",
+      "partOfSpeech": "phrase",
+      "icon": "city",
+      "collocationEn": "curb urban sprawl",
+      "collocationAz": "dağınıq tikintini məhdudlaşdırmaq",
+      "exampleEn": "Compact transit-oriented districts help curb costly urban sprawl and protect farmland.",
+      "exampleAz": "Yığcam nəqliyyat yönümlü məhəllələr baha başa gələn şəhərin nəzarətsiz genişlənməsini məhdudlaşdırır.",
+      "clozeBlankEn": "urban sprawl",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_dem_rural_depopulation",
+      "en": "rural depopulation",
+      "az": "kəndlərin boşalması",
+      "ipa": "/ˈrʊərəl ˌdiːpɒpjʊˈleɪʃən/",
+      "phoneticHintAz": "«RU-rıl di-po-pyu-LEY-şın» — gənclərin şəhərlərə axını nəticəsində kənd əhalisinin azalması",
+      "partOfSpeech": "phrase",
+      "icon": "map",
+      "collocationEn": "reverse rural depopulation",
+      "collocationAz": "kəndlərdən köçü dayandırmaq",
+      "exampleEn": "High-speed internet and agro-tourism can help reverse rural depopulation.",
+      "exampleAz": "Yüksək sürətli internet və aqroturizm kəndlərin boşalmasını tərsinə çevirməyə kömək edə bilər.",
+      "clozeBlankEn": "rural depopulation",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "geography"
+      ]
+    },
+    {
+      "id": "vlex_dem_brain_drain",
+      "en": "brain drain",
+      "az": "beyin axını (mütəxəssislərin xaricə getməsi)",
+      "ipa": "/breɪn dreɪn/",
+      "phoneticHintAz": "«breyn dreyn» — yüksək ixtisaslı həkim və mühəndislərin daha yüksək maaşlı ölkələrə köçməsi",
+      "partOfSpeech": "phrase",
+      "icon": "plane",
+      "collocationEn": "stem brain drain",
+      "collocationAz": "ixtisaslı kadr köçünü azaltmaq",
+      "exampleEn": "Research fellowships and competitive lab salaries help slow scientific brain drain.",
+      "exampleAz": "Tədqiqat təqaüdləri və rəqabətli laboratoriya maaşları elmi beyin axınını ləngitməyə kömək edir.",
+      "clozeBlankEn": "brain drain",
+      "register": "formal",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dem_brain_gain",
+      "en": "brain gain",
+      "az": "beyin qazancı (istedadların qayıdışı/cəlbi)",
+      "ipa": "/breɪn ɡeɪn/",
+      "phoneticHintAz": "«breyn qeyn» — xaricdə təcrübə toplamış mütəxəssislərin ölkəyə bilik gətirməsi",
+      "partOfSpeech": "phrase",
+      "icon": "graduation",
+      "collocationEn": "turn exodus into brain gain",
+      "collocationAz": "mütəxəssis qayıdışı yaratmaq",
+      "exampleEn": "Returning engineers turned earlier migration into a lasting brain gain for local startups.",
+      "exampleAz": "Qayıdan mühəndislər əvvəlki miqrasiyanı yerli startaplar üçün davamlı beyin qazancına çevirdilər.",
+      "clozeBlankEn": "brain gain",
+      "register": "formal",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dem_internal_migration",
+      "en": "internal migration",
+      "az": "daxili miqrasiya (ölkədaxili köç)",
+      "ipa": "/ɪnˈtɜːnəl maɪˈɡreɪʃən/",
+      "phoneticHintAz": "«in-TÖ-nıl may-QREY-şın» — vətəndaşların iş və ya təhsil üçün başqa bölgəyə yerləşməsi",
+      "partOfSpeech": "phrase",
+      "icon": "train",
+      "collocationEn": "patterns of internal migration",
+      "collocationAz": "ölkədaxili köç istiqamətləri",
+      "exampleEn": "Regional industrial parks balance internal migration so capital cities do not overheat.",
+      "exampleAz": "Regional sənaye parkları paytaxtların həddən artıq yüklənməməsi üçün daxili miqrasiyanı tarazlayır.",
+      "clozeBlankEn": "internal migration",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_dem_informal_settlement",
+      "en": "informal settlement",
+      "az": "qeyri-rəsmi yaşayış massivi",
+      "ipa": "/ɪnˈfɔːməl ˈsetəlmənt/",
+      "phoneticHintAz": "«in-FO-mıl SET-ıl-mınt» — şəhər planı və tam kommunal şəbəkə olmadan salınmış məhəllə",
+      "partOfSpeech": "phrase",
+      "icon": "home",
+      "collocationEn": "upgrade an informal settlement",
+      "collocationAz": "planlaşdırılmamış massivi yeniləmək",
+      "exampleEn": "Installing clean water pipes transforms living standards inside an informal settlement.",
+      "exampleAz": "Təmiz su borularının çəkilməsi qeyri-rəsmi yaşayış massivində yaşayış standartlarını dəyişdirir.",
+      "clozeBlankEn": "informal settlement",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "housing"
+      ]
+    },
+    {
+      "id": "vlex_dem_social_safety_net",
+      "en": "social safety net",
+      "az": "sosial müdafiə şəbəkəsi",
+      "ipa": "/ˈsəʊʃəl ˈseɪfti net/",
+      "phoneticHintAz": "«SOU-şıl SEYF-ti net» — işsizlik, xəstəlik və yaşlılıq dövründə ailələri qoruyan dövlət dəstəyi",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "strengthen the social safety net",
+      "collocationAz": "sosial qoruma sistemini gücləndirmək",
+      "exampleEn": "A reliable social safety net encourages workers to retrain without risking poverty.",
+      "exampleAz": "Etibarlı sosial müdafiə şəbəkəsi işçiləri yoxsulluq riski olmadan yenidən təlim almağa cəsarətləndirir.",
+      "clozeBlankEn": "social safety net",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_dem_welfare_state",
+      "en": "welfare state",
+      "az": "sosial dövlət modeli",
+      "ipa": "/ˈwelfeə steɪt/",
+      "phoneticHintAz": "«WEL-feə steyt» — səhiyyə, təhsil və pensiyanı ümumi vergilərlə təmin edən quruluş",
+      "partOfSpeech": "phrase",
+      "icon": "landmark",
+      "collocationEn": "Nordic welfare state",
+      "collocationAz": "Skandinaviya sosial modeli",
+      "exampleEn": "Aging demographics require thoughtful funding adjustments across every modern welfare state.",
+      "exampleAz": "Yaşlanan demoqrafiya hər müasir sosial dövlət modelində düşünülmüş maliyyə tənzimləmələri tələb edir.",
+      "clozeBlankEn": "welfare state",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_dem_civil_society",
+      "en": "civil society",
+      "az": "vətəndaş cəmiyyəti",
+      "ipa": "/ˈsɪvəl səˈsaɪəti/",
+      "phoneticHintAz": "«SİV-ıl sı-SAY-ı-ti» — hökumət və biznesdən kənar icma birlikləri, fondlar və könüllü təşkilatlar",
+      "partOfSpeech": "phrase",
+      "icon": "users",
+      "collocationEn": "vibrant civil society",
+      "collocationAz": "fəal ictimai birliklər mühiti",
+      "exampleEn": "Active civil society groups often spot neighborhood accessibility problems first.",
+      "exampleAz": "Fəal vətəndaş cəmiyyəti qrupları tez-tez məhəllə əlçatanlığı problemlərini ilk sezənlər olur.",
+      "clozeBlankEn": "civil society",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_dem_nonprofit",
+      "en": "nonprofit",
+      "az": "qeyri-kommersiya təşkilatı",
+      "ipa": "/ˌnɒnˈprɒfɪt/",
+      "phoneticHintAz": "«non-PROF-it» — mənfəət əvəzinə ictimai, elmi və ya xeyriyyə məqsədinə çalışan qurum",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "education nonprofit",
+      "collocationAz": "təhsil yönümlü ictimai qurum",
+      "exampleEn": "A local nonprofit refurbished donated laptops for village middle schools.",
+      "exampleAz": "Yerli qeyri-kommersiya təşkilatı kənd orta məktəbləri üçün bağışlanan noutbukları bərpa etdi.",
+      "clozeBlankEn": "nonprofit",
+      "register": "neutral",
+      "ieltsTopics": [
+        "society",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_dem_voluntarism",
+      "en": "voluntarism",
+      "az": "könüllülük mədəniyyəti",
+      "ipa": "/ˈvɒləntərɪzəm/",
+      "phoneticHintAz": "«VOL-ın-tı-ri-zım» — icma faydası üçün şəxsi vaxt və bacarığını təmənnasız bölüşmə ənənəsi",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "youth voluntarism",
+      "collocationAz": "gənclərin ictimai fəallığı",
+      "exampleEn": "Coastal cleanups foster a lasting spirit of civic voluntarism among teenagers.",
+      "exampleAz": "Sahil təmizliyi aksiyaları yeniyetmələr arasında davamlı könüllülük mədəniyyəti formalaşdırır.",
+      "clozeBlankEn": "voluntarism",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_dem_social_capital",
+      "en": "social capital",
+      "az": "sosial kapital (etimad və əlaqə şəbəkəsi)",
+      "ipa": "/ˈsəʊʃəl ˈkæpɪtəl/",
+      "phoneticHintAz": "«SOU-şıl KƏP-i-tıl» — qonşular və qurumlar arasındakı qarşılıqlı güvən və əməkdaşlıq dəyəri",
+      "partOfSpeech": "phrase",
+      "icon": "link",
+      "collocationEn": "build social capital",
+      "collocationAz": "icma etimadını gücləndirmək",
+      "exampleEn": "Neighborhood libraries and parks quietly build social capital across income groups.",
+      "exampleAz": "Məhəllə kitabxanaları və parklar gəlir qrupları arasında səssizcə sosial kapital qurur.",
+      "clozeBlankEn": "social capital",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_dem_kinship",
+      "en": "kinship",
+      "az": "qohumluq bağları",
+      "ipa": "/ˈkɪnʃɪp/",
+      "phoneticHintAz": "«KİN-şip» — geniş ailə üzvləri arasındakı ənənəvi həmrəylik və qarşılıqlı dəstək sistemi",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "strong kinship ties",
+      "collocationAz": "möhkəm ailə bağları",
+      "exampleEn": "Close kinship networks still provide vital informal childcare in many societies.",
+      "exampleAz": "Sıx qohumluq bağları bir çox cəmiyyətdə hələ də mühüm qeyri-rəsmi uşaq baxımı dəstəyi verir.",
+      "clozeBlankEn": "kinship",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "family"
+      ]
+    },
+    {
+      "id": "vlex_dem_single_parent",
+      "en": "single-parent",
+      "az": "təkvalideynli",
+      "ipa": "/ˌsɪŋɡəlˈpeərənt/",
+      "phoneticHintAz": "«SİN-qıl PE-rınt» — uşaqları bir ana və ya atanın böyütdüyü ailə quruluşu",
+      "partOfSpeech": "adjective",
+      "icon": "home",
+      "collocationEn": "single-parent household",
+      "collocationAz": "tək valideynli ailə",
+      "exampleEn": "Flexible office hours make an enormous difference for any single-parent household.",
+      "exampleAz": "Çevik ofis saatları istənilən təkvalideynli ailə üçün böyük fərq yaradır.",
+      "clozeBlankEn": "single-parent",
+      "register": "neutral",
+      "ieltsTopics": [
+        "society",
+        "family"
+      ]
+    },
+    {
+      "id": "vlex_dem_cohabitation",
+      "en": "cohabitation",
+      "az": "birgə yaşayış",
+      "ipa": "/kəʊˌhæbɪˈteɪʃən/",
+      "phoneticHintAz": "«kou-hə-bi-TEY-şın» — rəsmi nikahdan əvvəl və ya ayrı ailələrin ortaq mənzildə yaşaması",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "rates of cohabitation",
+      "collocationAz": "birgə yaşama göstəriciləri",
+      "exampleEn": "Demographic surveys note rising cohabitation alongside later average marriage ages.",
+      "exampleAz": "Demoqrafik sorğular orta evlilik yaşının artması ilə yanaşı birgə yaşayışın çoxaldığını qeyd edir.",
+      "clozeBlankEn": "cohabitation",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "family"
+      ]
+    },
+    {
+      "id": "vlex_dem_childcare",
+      "en": "childcare",
+      "az": "uşaq baxımı xidməti",
+      "ipa": "/ˈtʃaɪldkeə/",
+      "phoneticHintAz": "«ÇAYLD-keə» — valideynlər işləyərkən uşaqlara peşəkar bağça və dayə qayğısı",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "affordable childcare",
+      "collocationAz": "əlçatan bağça xidməti",
+      "exampleEn": "Expanding affordable childcare boosts female workforce participation almost immediately.",
+      "exampleAz": "Əlçatan uşaq baxımının genişləndirilməsi qadınların əmək bazarında iştirakını dərhal artırır.",
+      "clozeBlankEn": "childcare",
+      "register": "neutral",
+      "ieltsTopics": [
+        "society",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_dem_eldercare",
+      "en": "eldercare",
+      "az": "yaşlılara qayğı xidməti",
+      "ipa": "/ˈeldəkeə/",
+      "phoneticHintAz": "«EL-dı-keə» — təqaüdçü və yaşlı ailə üzvləri üçün tibbi və məişət dəstək sistemi",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "community eldercare",
+      "collocationAz": "icma daxilində yaşlı dəstəyi",
+      "exampleEn": "Daytime eldercare centers reduce loneliness while giving family caregivers breathing room.",
+      "exampleAz": "Gündüz yaşlılara qayğı mərkəzləri tənhalığı azaldır və ailə üzvlərinə nəfəs almaq imkanı verir.",
+      "clozeBlankEn": "eldercare",
+      "register": "formal",
+      "ieltsTopics": [
+        "society",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_dem_intergenerational",
+      "en": "intergenerational",
+      "az": "nəsillərarası",
+      "ipa": "/ˌɪntədʒenəˈreɪʃənəl/",
+      "phoneticHintAz": "«in-tı-ce-nı-REY-şın-ıl» — uşaqlar, gənclər və yaşlılar arasında körpü quran",
+      "partOfSpeech": "adjective",
+      "icon": "users",
+      "collocationEn": "intergenerational fairness",
+      "collocationAz": "nəsillər arası ədalət",
+      "exampleEn": "Long-term climate budgets are fundamentally a question of intergenerational fairness.",
+      "exampleAz": "Uzunmüddətli iqlim büdcələri mahiyyətcə nəsillərarası ədalət məsələsidir.",
+      "clozeBlankEn": "intergenerational",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_dem_digital_divide",
+      "en": "digital divide",
+      "az": "rəqəmsal uçurum",
+      "ipa": "/ˈdɪdʒɪtəl dɪˈvaɪd/",
+      "phoneticHintAz": "«Dİ-ci-tıl di-VAYD» — sürətli internetə çıxışı olanlarla olmayanlar arasındakı imkan fərqi",
+      "partOfSpeech": "phrase",
+      "icon": "wifi",
+      "collocationEn": "narrow the digital divide",
+      "collocationAz": "internet fərqini azaltmaq",
+      "exampleEn": "Free library Wi-Fi hotspots help narrow the digital divide for homework research.",
+      "exampleAz": "Pulsuz kitabxana Wi-Fi nöqtələri ev tapşırıqları üçün rəqəmsal uçurumu azaltmağa kömək edir.",
+      "clozeBlankEn": "digital divide",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_dem_food_desert",
+      "en": "food desert",
+      "az": "təzə qida qıtlığı zonası",
+      "ipa": "/fuːd ˈdezət/",
+      "phoneticHintAz": "«fud DEZ-ıt» — piyada məsafədə təzə meyvə-tərəvəz mağazası olmayan məhəllə",
+      "partOfSpeech": "phrase",
+      "icon": "apple",
+      "collocationEn": "transform a food desert",
+      "collocationAz": "sağlam ərzaq çıxışı yaratmaq",
+      "exampleEn": "Weekly farmers' markets can turn a suburban food desert into a healthier neighborhood.",
+      "exampleAz": "Həftəlik fermer bazarları şəhərətrafı təzə qida qıtlığı zonasını daha sağlam məhəlləyə çevirə bilər.",
+      "clozeBlankEn": "food desert",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_dem_housing_affordability",
+      "en": "housing affordability",
+      "az": "mənzil əlçatanlığı",
+      "ipa": "/ˈhaʊzɪŋ əˌfɔːdəˈbɪləti/",
+      "phoneticHintAz": "«HAU-zin ı-fo-dı-BİL-ı-ti» — ev qiymətlərinin və kirayənin orta ailə gəlirinə uyğunluq dərəcəsi",
+      "partOfSpeech": "phrase",
+      "icon": "home",
+      "collocationEn": "improve housing affordability",
+      "collocationAz": "ev xərclərini münasib etmək",
+      "exampleEn": "Permitting mid-rise apartments near metro stops improves urban housing affordability.",
+      "exampleAz": "Metro stansiyaları yaxınlığında orta mərtəbəli binalara icazə vermək şəhərdə mənzil əlçatanlığını artırır.",
+      "clozeBlankEn": "housing affordability",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "housing"
+      ]
+    },
+    {
+      "id": "vlex_dem_income_disparity",
+      "en": "income disparity",
+      "az": "gəlir bərabərsizliyi",
+      "ipa": "/ˈɪnkʌm dɪˈspærəti/",
+      "phoneticHintAz": "«İN-kam di-SPƏR-ı-ti» — cəmiyyətdə ən yüksək və ən aşağı maaşlar arasındakı böyük fərq",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "widening income disparity",
+      "collocationAz": "böyüyən maaş fərqi",
+      "exampleEn": "Regional university hubs help reduce income disparity between capitals and provinces.",
+      "exampleAz": "Regional universitet mərkəzləri paytaxtlarla əyalətlər arasında gəlir bərabərsizliyini azaltmağa kömək edir.",
+      "clozeBlankEn": "income disparity",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dem_wealth_gap",
+      "en": "wealth gap",
+      "az": "sərvət uçurumu",
+      "ipa": "/welθ ɡæp/",
+      "phoneticHintAz": "«wels qəp» — mülkiyyət və yığım baxımından qruplar arasındakı uzunmüddətli məsafə",
+      "partOfSpeech": "phrase",
+      "icon": "coin",
+      "collocationEn": "close the wealth gap",
+      "collocationAz": "mülkiyyət fərqini kiçiltmək",
+      "exampleEn": "Economists note that inherited property often widens the wealth gap faster than salaries.",
+      "exampleAz": "İqtisadçılar qeyd edirlər ki, miras əmlak çox vaxt sərvət uçurumunu maaşlardan daha sürətli böyüdür.",
+      "clozeBlankEn": "wealth gap",
+      "register": "formal",
+      "ieltsTopics": [
+        "society",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_dem_social_contract",
+      "en": "social contract",
+      "az": "ictimai müqavilə",
+      "ipa": "/ˈsəʊʃəl ˈkɒntrækt/",
+      "phoneticHintAz": "«SOU-şıl KON-trəkt» — vətəndaşların vergi və qayda öhdəliyi ilə dövlətin xidmət borcu arasındakı anlaşma",
+      "partOfSpeech": "phrase",
+      "icon": "landmark",
+      "collocationEn": "renew the social contract",
+      "collocationAz": "vətəndaş-dövlət etimadını yeniləmək",
+      "exampleEn": "Transparent public services reinforce the unspoken social contract between citizens and government.",
+      "exampleAz": "Şəffaf dövlət xidmətləri vətəndaşlarla hökumət arasındakı ictimai müqaviləni möhkəmləndirir.",
+      "clozeBlankEn": "social contract",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_dem_anomie",
+      "en": "anomie",
+      "az": "sosial yadlaşma (norma boşluğu)",
+      "ipa": "/ˈænəmi/",
+      "phoneticHintAz": "«ƏN-ı-mi» — sürətli şəhər dəyişikliyi zamanı icma bağlarının və ortaq dəyərlərin zəifləməsi",
+      "partOfSpeech": "noun",
+      "icon": "frown",
+      "collocationEn": "sense of anomie",
+      "collocationAz": "icmadan qopma hissi",
+      "exampleEn": "Sociologists link sudden neighborhood turnover to feelings of urban anomie.",
+      "exampleAz": "Sosioloqlar qəfil məhəllə dəyişikliyini şəhər sosial yadlaşması hissi ilə əlaqələndirirlər.",
+      "clozeBlankEn": "anomie",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "psychology"
+      ]
+    },
+    {
+      "id": "vlex_dem_ethnocentrism",
+      "en": "ethnocentrism",
+      "az": "etnosentrizm (öz mədəniyyətini meyar sayma)",
+      "ipa": "/ˌeθnəʊˈsentrɪzəm/",
+      "phoneticHintAz": "«es-nou-SEN-tri-zım» — başqa xalqların adətlərini yalnız öz dəyərləri ilə mühakimə etmə meyli",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "overcome ethnocentrism",
+      "collocationAz": "tək mədəni prizmadan çıxmaq",
+      "exampleEn": "Comparative literature courses encourage students to question unconscious ethnocentrism.",
+      "exampleAz": "Müqayisəli ədəbiyyat kursları tələbələri şüuraltı etnosentrizmi sorğulamağa təşviq edir.",
+      "clozeBlankEn": "ethnocentrism",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "culture"
+      ]
+    },
+    {
+      "id": "vlex_dem_institutionalized",
+      "en": "institutionalized",
+      "az": "institutlaşmış (sistemə oturmuş)",
+      "ipa": "/ˌɪnstɪˈtjuːʃənəlaɪzd/",
+      "phoneticHintAz": "«in-sti-TYU-şın-ı-layzd» — rəsmi qaydalar və uzun ənənə ilə qurumlara hopmuş",
+      "partOfSpeech": "adjective",
+      "icon": "building",
+      "collocationEn": "institutionalized support",
+      "collocationAz": "rəsmi qurumlaşmış dəstək",
+      "exampleEn": "Long-term scholarship funds turn individual charity into institutionalized opportunity.",
+      "exampleAz": "Uzunmüddətli təqaüd fondları fərdi xeyriyyəçiliyi institutlaşmış imkana çevirir.",
+      "clozeBlankEn": "institutionalized",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "government"
+      ],
+      "acceptedEn": [
+        "institutionalised"
+      ]
+    },
+    {
+      "id": "vlex_dem_meritocratic",
+      "en": "meritocratic",
+      "az": "ləyaqətə əsaslanan (meritokratik)",
+      "ipa": "/ˌmerɪtəˈkrætɪk/",
+      "phoneticHintAz": "«me-ri-tı-KRƏT-ik» — irəliləyişin yalnız bilik və nəticə ilə ölçüldüyü",
+      "partOfSpeech": "adjective",
+      "icon": "trophy",
+      "collocationEn": "meritocratic selection",
+      "collocationAz": "bacarığa əsaslanan seçim",
+      "exampleEn": "Blind grading rubrics make scholarship competitions genuinely more meritocratic.",
+      "exampleAz": "Anonim qiymətləndirmə meyarları təqaüd müsabiqələrini həqiqətən daha meritokratik edir.",
+      "clozeBlankEn": "meritocratic",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "education"
+      ]
+    },
+    {
+      "id": "vlex_dem_intersectionality",
+      "en": "intersectionality",
+      "az": "kəsişən sosial amillər",
+      "ipa": "/ˌɪntəsekʃəˈnæləti/",
+      "phoneticHintAz": "«in-tı-sek-şı-NƏL-ı-ti» — gəlir, yaş, bölgə və genderin insanın imkanlarına birgə təsiri",
+      "partOfSpeech": "noun",
+      "icon": "layers",
+      "collocationEn": "apply intersectionality",
+      "collocationAz": "çoxamilli təsiri nəzərə almaq",
+      "exampleEn": "Public health studies use intersectionality to understand why rural seniors delay care.",
+      "exampleAz": "İctimai səhiyyə tədqiqatları kənd yaşlılarının müalicəni niyə gecikdirdiyini anlamaq üçün kəsişən sosial amillərdən yararlanır.",
+      "clozeBlankEn": "intersectionality",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "research"
+      ]
+    },
+    {
+      "id": "vlex_dem_urbanite",
+      "en": "urbanite",
+      "az": "şəhər sakini (meqapolis insanı)",
+      "ipa": "/ˈɜːbənaɪt/",
+      "phoneticHintAz": "«Ö-bı-nayt» — böyük şəhər ritminə və mədəniyyətinə öyrəşmiş sakin",
+      "partOfSpeech": "noun",
+      "icon": "city",
+      "collocationEn": "modern urbanite",
+      "collocationAz": "müasir meqapolis sakini",
+      "exampleEn": "Even a lifelong urbanite benefits from weekend walks in quiet mountain forests.",
+      "exampleAz": "Hətta ömürboyu şəhər sakini olan biri belə sakit dağ meşələrində həftəsonu gəzintilərindən faydalanır.",
+      "clozeBlankEn": "urbanite",
+      "register": "formal",
+      "ieltsTopics": [
+        "society",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_dem_suburbia",
+      "en": "suburbia",
+      "az": "şəhərətrafı yaşayış zonası",
+      "ipa": "/səˈbɜːbiə/",
+      "phoneticHintAz": "«sı-BÖ-bi-ı» — şəhər mərkəzindən kənarda yerləşən həyət evləri və sakit qəsəbələr mühiti",
+      "partOfSpeech": "noun",
+      "icon": "home",
+      "collocationEn": "quiet suburbia",
+      "collocationAz": "sakit ətraf qəsəbələr",
+      "exampleEn": "Remote work encouraged young families to trade noisy flats for green suburbia.",
+      "exampleAz": "Uzaqdan iş gənc ailələri səs-küylü mənzilləri yaşıl şəhərətrafı yaşayış zonası ilə dəyişməyə həvəsləndirdi.",
+      "clozeBlankEn": "suburbia",
+      "register": "neutral",
+      "ieltsTopics": [
+        "society",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_dem_death_rate",
+      "en": "death rate",
+      "az": "ölüm əmsalı",
+      "ipa": "/deθ reɪt/",
+      "phoneticHintAz": "«des reyt» — demoqrafik cədvəllərdə illik əhali itkisi göstəricisi",
+      "partOfSpeech": "phrase",
+      "icon": "hash",
+      "collocationEn": "declining death rate",
+      "collocationAz": "azalan illik itki faizi",
+      "exampleEn": "Clean water infrastructure cut the urban death rate dramatically in the twentieth century.",
+      "exampleAz": "Təmiz su infrastrukturu iyirminci əsrdə şəhər ölüm əmsalını kəskin şəkildə azaltdı.",
+      "clozeBlankEn": "death rate",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "data"
+      ]
+    },
+    {
+      "id": "vlex_dem_household_size",
+      "en": "household size",
+      "az": "ailə təsərrüfatının ölçüsü",
+      "ipa": "/ˈhaʊshəʊld saɪz/",
+      "phoneticHintAz": "«HAUS-hould sayz» — eyni mənzildə birlikdə yaşayan insanların orta sayı",
+      "partOfSpeech": "phrase",
+      "icon": "home",
+      "collocationEn": "average household size",
+      "collocationAz": "orta ailə tərkibi sayı",
+      "exampleEn": "Shrinking average household size has increased demand for compact two-room apartments.",
+      "exampleAz": "Kiçilən orta ailə təsərrüfatı ölçüsü yığcam ikiotaqlı mənzillərə tələbatı artırıb.",
+      "clozeBlankEn": "household size",
+      "register": "academic",
+      "ieltsTopics": [
+        "society",
+        "housing"
+      ]
+    }
+  ]
+}

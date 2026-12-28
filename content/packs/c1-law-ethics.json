@@ -1,0 +1,962 @@
+{
+  "id": "c1-law-ethics",
+  "cefrLevel": "C1",
+  "titleAz": "Hüquq, Etika və İnsan Haqları",
+  "titleEn": "Law, Ethics & Human Rights",
+  "descriptionAz": "Məhkəmə prosesi, ədalət prinsipləri, mülkiyyət hüququ və müasir etik dilemmalar üçün 50 C1 sözü.",
+  "theme": "pomegranate",
+  "icon": "shield",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Law & Ethics",
+  "words": [
+    {
+      "id": "vlex_law_jurisprudence",
+      "en": "jurisprudence",
+      "az": "hüquqşünaslıq (hüquq fəlsəfəsi)",
+      "ipa": "/ˌdʒʊərɪsˈpruːdəns/",
+      "phoneticHintAz": "«cu-ris-PRU-dıns» — qanunların nəzəri əsaslarını və məhkəmə təcrübəsini öyrənən elm",
+      "partOfSpeech": "noun",
+      "icon": "book",
+      "collocationEn": "modern jurisprudence",
+      "collocationAz": "müasir hüquq nəzəriyyəsi",
+      "exampleEn": "Digital privacy cases are reshaping twenty-first-century constitutional jurisprudence.",
+      "exampleAz": "Rəqəmsal məxfilik işləri iyirmi birinci əsr konstitusiya hüquqşünaslığını yenidən formalaşdırır.",
+      "clozeBlankEn": "jurisprudence",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_law_ordinance",
+      "en": "ordinance",
+      "az": "yerli qərar (bələdiyyə norması)",
+      "ipa": "/ˈɔːdɪnəns/",
+      "phoneticHintAz": "«O-di-nıns» — şəhər şurasının qəbul etdiyi rəsmi yerli qayda",
+      "partOfSpeech": "noun",
+      "icon": "building",
+      "collocationEn": "noise ordinance",
+      "collocationAz": "səs-küy qaydası",
+      "exampleEn": "A new municipal ordinance restricts late-night construction near hospitals.",
+      "exampleAz": "Yeni bələdiyyə qərarı xəstəxanaların yaxınlığında gecə tikintisini məhdudlaşdırır.",
+      "clozeBlankEn": "ordinance",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_law_injunction",
+      "en": "injunction",
+      "az": "məhkəmə qadağası (icra dayandırma)",
+      "ipa": "/ɪnˈdʒʌŋkʃən/",
+      "phoneticHintAz": "«in-CANK-şın» — zərərli fəaliyyəti dərhal saxlamaq üçün hakimin verdiyi rəsmi əmr",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "issue an injunction",
+      "collocationAz": "dayandırma qərarı çıxarmaq",
+      "exampleEn": "Conservation groups sought a court injunction to halt illegal wetland drainage.",
+      "exampleAz": "Təbiəti mühafizə qrupları qanunsuz bataqlıq qurutmasını dayandırmaq üçün məhkəmə qadağası istədilər.",
+      "clozeBlankEn": "injunction",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "environment"
+      ]
+    },
+    {
+      "id": "vlex_law_subpoena",
+      "en": "subpoena",
+      "az": "məhkəmə çağırış vərəqəsi",
+      "ipa": "/səˈpiːnə/",
+      "phoneticHintAz": "«sı-Pİ-nı» — şahidin ifadə və ya sənəd təqdim etməsini məcburi edən rəsmi əmr",
+      "partOfSpeech": "noun",
+      "icon": "mail",
+      "collocationEn": "comply with a subpoena",
+      "collocationAz": "rəsmi çağırışa əməl etmək",
+      "exampleEn": "The inquiry issued a subpoena requiring the firm to release safety logs.",
+      "exampleAz": "Araşdırma komissiyası şirkətdən təhlükəsizlik jurnallarını təqdim etməsi üçün məhkəmə çağırışı göndərdi.",
+      "clozeBlankEn": "subpoena",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_law_affidavit",
+      "en": "affidavit",
+      "az": "notarial yazılı ifadə",
+      "ipa": "/ˌæfɪˈdeɪvɪt/",
+      "phoneticHintAz": "«ə-fi-DEY-vit» — şəxsin doğruluğuna and içərək imzaladığı rəsmi bəyanat",
+      "partOfSpeech": "noun",
+      "icon": "pen",
+      "collocationEn": "sworn affidavit",
+      "collocationAz": "təsdiqlənmiş yazılı bəyanat",
+      "exampleEn": "Witnesses submitted a signed affidavit detailing the workplace safety violation.",
+      "exampleAz": "Şahidlər iş yerində təhlükəsizlik pozuntusunu əks etdirən imzalanmış notarial ifadə təqdim etdilər.",
+      "clozeBlankEn": "affidavit",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_law_indictment",
+      "en": "indictment",
+      "az": "rəsmi ittiham aktı",
+      "ipa": "/ɪnˈdaɪtmənt/",
+      "phoneticHintAz": "«in-DAYT-mınt» — ciddi cinayət üzrə məhkəməyə təqdim olunan rəsmi suçlama (səssiz «c»)",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "formal indictment",
+      "collocationAz": "rəsmi ittiham sənədi",
+      "exampleEn": "The financial indictment followed eighteen months of forensic accounting checks.",
+      "exampleAz": "Rəsmi maliyyə ittiham aktı on səkkiz aylıq ekspert mühasibat yoxlamasından sonra verildi.",
+      "clozeBlankEn": "indictment",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_law_clemency",
+      "en": "clemency",
+      "az": "əfv (cəzanın yüngülləşdirilməsi)",
+      "ipa": "/ˈklemənsi/",
+      "phoneticHintAz": "«KLEM-ın-si» — humanitar səbəblərlə məhkuma göstərilən mərhəmət",
+      "partOfSpeech": "noun",
+      "icon": "heart",
+      "collocationEn": "appeal for clemency",
+      "collocationAz": "yüngülləşdirmə xahişi etmək",
+      "exampleEn": "Human rights lawyers petitioned for executive clemency in nonviolent cases.",
+      "exampleAz": "İnsan haqları vəkilləri zorakılıqsız işlərdə əfv üçün müraciət etdilər.",
+      "clozeBlankEn": "clemency",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_law_amnesty",
+      "en": "amnesty",
+      "az": "amnistiya (ümumi bağışlanma)",
+      "ipa": "/ˈæmnəsti/",
+      "phoneticHintAz": "«ƏM-nı-sti» — müəyyən qrup şəxslərin rəsmi olaraq məsuliyyətdən azad edilməsi",
+      "partOfSpeech": "noun",
+      "icon": "check",
+      "collocationEn": "tax amnesty",
+      "collocationAz": "vergi bağışlanması",
+      "exampleEn": "Libraries held a fine amnesty week so families could return overdue books freely.",
+      "exampleAz": "Kitabxanalar ailələrin gecikmiş kitabları sərbəst qaytara bilməsi üçün cərimə amnistiyası həftəsi keçirdi.",
+      "clozeBlankEn": "amnesty",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_law_extradition",
+      "en": "extradition",
+      "az": "ekstradisiya (təhvil vermə)",
+      "ipa": "/ˌekstrəˈdɪʃən/",
+      "phoneticHintAz": "«ek-strı-Dİ-şın» — təqsirləndirilən şəxsin başqa dövlətin ədliyyəsinə verilməsi",
+      "partOfSpeech": "noun",
+      "icon": "globe",
+      "collocationEn": "extradition treaty",
+      "collocationAz": "təhvilvermə sazişi",
+      "exampleEn": "Cross-border cybercrime squads rely on swift extradition agreements.",
+      "exampleAz": "Sərhədlərarası kibercinayətkarlıq bölmələri sürətli ekstradisiya sazişlərinə güvənirlər.",
+      "clozeBlankEn": "extradition",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_law_arbitration",
+      "en": "arbitration",
+      "az": "arbitraj (məhkəmədənkənar həll)",
+      "ipa": "/ˌɑːbɪˈtreɪʃən/",
+      "phoneticHintAz": "«a-bi-TREY-şın» — kommersiya mübahisələrinin neytral mütəxəssislərcə operativ həlli",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "binding arbitration",
+      "collocationAz": "məcburi kənar qərar",
+      "exampleEn": "Commercial contracts often prefer private arbitration to avoid years of court delays.",
+      "exampleAz": "Kommersiya müqavilələri illərlə sürən məhkəmə gecikmələrindən qaçmaq üçün tez-tez arbitraja üstünlük verir.",
+      "clozeBlankEn": "arbitration",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_law_mediation",
+      "en": "mediation",
+      "az": "mediasiya (barışdırıcı danışıq)",
+      "ipa": "/ˌmiːdiˈeɪʃən/",
+      "phoneticHintAz": "«mi-di-EY-şın» — tərəflərin qarşılıqlı razılıq tapması üçün könüllü vasitəçilik",
+      "partOfSpeech": "noun",
+      "icon": "users",
+      "collocationEn": "family mediation",
+      "collocationAz": "ailədaxili barışıq prosesi",
+      "exampleEn": "Community mediation centers resolve neighborhood disputes faster than civil trials.",
+      "exampleAz": "İcma mediasiya mərkəzləri qonşuluq mübahisələrini mülki məhkəmələrdən daha tez həll edir.",
+      "clozeBlankEn": "mediation",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_law_negligence",
+      "en": "negligence",
+      "az": "səhlənkarlıq (etinasızlıq)",
+      "ipa": "/ˈneɡlɪdʒəns/",
+      "phoneticHintAz": "«NEQ-li-cıns» — zəruri diqqət göstərməmə nəticəsində başqasına zərər vurma",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "medical negligence",
+      "collocationAz": "peşə etinasızlığı",
+      "exampleEn": "The court ruled that collapsing scaffolding resulted from contractor negligence.",
+      "exampleAz": "Məhkəmə tikinti ayaqaltısının uçmasının podratçı səhlənkarlığından qaynaqlandığına hökm verdi.",
+      "clozeBlankEn": "negligence",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_law_indemnity",
+      "en": "indemnity",
+      "az": "zərər ödəmə zəmanəti",
+      "ipa": "/ɪnˈdemnəti/",
+      "phoneticHintAz": "«in-DEM-nı-ti» — gələcək maliyyə itkisinin qarşılanmasını təmin edən müqavilə şərti",
+      "partOfSpeech": "noun",
+      "icon": "shield",
+      "collocationEn": "professional indemnity",
+      "collocationAz": "peşə sığorta zəmanəti",
+      "exampleEn": "Architects carry professional indemnity insurance to cover structural design claims.",
+      "exampleAz": "Memarlar konstruksiya dizaynı iddialarını qarşılamaq üçün peşə zərər ödəmə sığortası saxlayırlar.",
+      "clozeBlankEn": "indemnity",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "finance"
+      ]
+    },
+    {
+      "id": "vlex_law_fiduciary",
+      "en": "fiduciary",
+      "az": "etimad öhdəliyi daşıyan",
+      "ipa": "/fɪˈdjuːʃəri/",
+      "phoneticHintAz": "«fi-DYU-şı-ri» — müştərinin mənafeyini öz marağından üstün tutmağa hüquqən borclu",
+      "partOfSpeech": "adjective",
+      "icon": "shield",
+      "collocationEn": "fiduciary duty",
+      "collocationAz": "qanuni etimad borcu",
+      "exampleEn": "Pension fund trustees have a strict fiduciary obligation to protect retirees.",
+      "exampleAz": "Pensiya fondu qəyyumlarının təqaüdçüləri qorumaq üçün ciddi etimad öhdəliyi var.",
+      "clozeBlankEn": "fiduciary",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "finance"
+      ]
+    },
+    {
+      "id": "vlex_law_breach_of_contract",
+      "en": "breach of contract",
+      "az": "müqavilə pozuntusu",
+      "ipa": "/briːtʃ əv ˈkɒntrækt/",
+      "phoneticHintAz": "«briç ıv KON-trəkt» — imzalanmış razılaşma şərtlərinin yerinə yetirilməməsi",
+      "partOfSpeech": "phrase",
+      "icon": "close",
+      "collocationEn": "sue for breach of contract",
+      "collocationAz": "şərt pozuntusuna görə iddia qaldırmaq",
+      "exampleEn": "Failing to deliver equipment by June constituted a clear breach of contract.",
+      "exampleAz": "Avadanlığı iyuna qədər çatdırmamaq açıq müqavilə pozuntusu təşkil etdi.",
+      "clozeBlankEn": "breach of contract",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_law_trademark",
+      "en": "trademark",
+      "az": "əmtəə nişanı (qeydiyyatlı brend)",
+      "ipa": "/ˈtreɪdmɑːk/",
+      "phoneticHintAz": "«TREYD-mak» — məhsulu rəqiblərdən fərqləndirən qorunan ad və ya loqo",
+      "partOfSpeech": "noun",
+      "icon": "tag",
+      "collocationEn": "register a trademark",
+      "collocationAz": "brend adını qeydiyyata salmaq",
+      "exampleEn": "Small tea growers registered a geographic trademark to protect regional quality.",
+      "exampleAz": "Kiçik çay istehsalçıları regional keyfiyyəti qorumaq üçün coğrafi əmtəə nişanı qeydiyyatdan keçirdilər.",
+      "clozeBlankEn": "trademark",
+      "register": "neutral",
+      "ieltsTopics": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_law_infringement",
+      "en": "infringement",
+      "az": "hüquq pozuntusu (icazəsiz istifadə)",
+      "ipa": "/ɪnˈfrɪndʒmənt/",
+      "phoneticHintAz": "«in-FRİNC-mınt» — müəlliflik, patent və ya mülki hüquqların pozulması",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "copyright infringement",
+      "collocationAz": "müəllif hüququ pozuntusu",
+      "exampleEn": "Streaming platforms deployed automated tools to curb music copyright infringement.",
+      "exampleAz": "Striminq platformaları musiqi müəllif hüququ pozuntusunu azaltmaq üçün avtomatlaşdırılmış alətlər işə saldı.",
+      "clozeBlankEn": "infringement",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_law_defamation",
+      "en": "defamation",
+      "az": "böhtan (şərəf və ləyaqətə zərər)",
+      "ipa": "/ˌdefəˈmeɪʃən/",
+      "phoneticHintAz": "«de-fı-MEY-şın» — bir şəxsin nüfuzunu zədələyən yalan məlumat yayma",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "defamation lawsuit",
+      "collocationAz": "nüfuz müdafiəsi iddiası",
+      "exampleEn": "Responsible editors verify accusations carefully to avoid defamation claims.",
+      "exampleAz": "Məsuliyyətli redaktorlar böhtan iddialarından yayınmaq üçün ittihamları diqqətlə yoxlayırlar.",
+      "clozeBlankEn": "defamation",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_law_perjury",
+      "en": "perjury",
+      "az": "yalan şahidlik",
+      "ipa": "/ˈpɜːdʒəri/",
+      "phoneticHintAz": "«PÖ-cı-ri» — məhkəmədə and içdikdən sonra bilərəkdən yanlış ifadə vermə",
+      "partOfSpeech": "noun",
+      "icon": "close",
+      "collocationEn": "commit perjury",
+      "collocationAz": "məhkəmədə yalan danışmaq",
+      "exampleEn": "Deliberately altering dates under oath carries severe penalties for perjury.",
+      "exampleAz": "And altında tarixləri qəsdən dəyişdirmək yalan şahidlik üçün ağır cəzalar doğurur.",
+      "clozeBlankEn": "perjury",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_law_fraudulent",
+      "en": "fraudulent",
+      "az": "saxtakar (dələduzluq xarakterli)",
+      "ipa": "/ˈfrɔːdʒʊlənt/",
+      "phoneticHintAz": "«FRO-cu-lınt» — pul və ya üstünlük qazanmaq üçün aldatma məqsədli",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "fraudulent invoice",
+      "collocationAz": "saxta ödəniş qəbzi",
+      "exampleEn": "Banks froze the account after detecting three fraudulent overseas transfers.",
+      "exampleAz": "Banklar üç saxtakar xarici köçürmə aşkarladıqdan sonra hesabı dondurdu.",
+      "clozeBlankEn": "fraudulent",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "finance"
+      ]
+    },
+    {
+      "id": "vlex_law_culpable",
+      "en": "culpable",
+      "az": "təqsirli (məsuliyyət daşıyan)",
+      "ipa": "/ˈkʌlpəbəl/",
+      "phoneticHintAz": "«KAL-pı-bıl» — baş vermiş səhv və ya zərərə görə qınanmağa layiq",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "morally culpable",
+      "collocationAz": "mənəvi məsuliyyət daşıyan",
+      "exampleEn": "Investigators found the management culpable for ignoring repeated fire warnings.",
+      "exampleAz": "Araşdırmaçılar təkrarlanan yanğın xəbərdarlıqlarını görməzdən gələn rəhbərliyi təqsirli saydılar.",
+      "clozeBlankEn": "culpable",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_law_complicit",
+      "en": "complicit",
+      "az": "əlbir (şərik olan)",
+      "ipa": "/kəmˈplɪsɪt/",
+      "phoneticHintAz": "«kım-PLİS-it» — yanlış əməlin baş verməsinə susaraq və ya kömək edərək qoşulan",
+      "partOfSpeech": "adjective",
+      "icon": "alert",
+      "collocationEn": "complicit in silence",
+      "collocationAz": "susqunluqla şərik olmaq",
+      "exampleEn": "Suppliers that hide unsafe workshops become complicit in labor abuse.",
+      "exampleAz": "Təhlükəsiz olmayan sexləri gizlədən təchizatçılar əmək pozuntularında əlbir olurlar.",
+      "clozeBlankEn": "complicit",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_law_exonerated",
+      "en": "exonerated",
+      "az": "bəraət almış (günahsızlığı sübut olunmuş)",
+      "ipa": "/ɪɡˈzɒnəreɪtɪd/",
+      "phoneticHintAz": "«iq-ZON-ı-rey-tid» — yeni dəlillərlə ittihamdan tam azad edilmiş",
+      "partOfSpeech": "adjective",
+      "icon": "check",
+      "collocationEn": "fully exonerated",
+      "collocationAz": "tam təmizə çıxmış",
+      "exampleEn": "DNA evidence exonerated the wrongly accused worker after six years.",
+      "exampleAz": "DNT sübutları altı ildən sonra haqsız ittiham olunan işçinin günahsızlığını təsdiqlədi.",
+      "clozeBlankEn": "exonerated",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_law_impartial",
+      "en": "impartial",
+      "az": "qərəzsiz (bitərəf)",
+      "ipa": "/ɪmˈpɑːʃəl/",
+      "phoneticHintAz": "«im-PA-şıl» — heç bir tərəfə meyil etmədən ədalətlə qərar verən",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "impartial jury",
+      "collocationAz": "ədalətli heyət",
+      "exampleEn": "Every citizen deserves a fair hearing before an impartial judge.",
+      "exampleAz": "Hər vətəndaş qərəzsiz hakim qarşısında ədalətli dinləmə hüququna layiqdir.",
+      "clozeBlankEn": "impartial",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_law_due_process",
+      "en": "due process",
+      "az": "ədalətli hüquqi prosedur",
+      "ipa": "/djuː ˈprəʊses/",
+      "phoneticHintAz": "«dyu PROU-ses» — dövlətin hər vətəndaşın qanuni müdafiə haqlarına riayət etməsi",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "guarantee due process",
+      "collocationAz": "qanuni müdafiə prosedurunu təmin etmək",
+      "exampleEn": "Clear appeals mechanisms guarantee due process in administrative disputes.",
+      "exampleAz": "Aydın apellyasiya mexanizmləri inzibati mübahisələrdə ədalətli hüquqi proseduru təmin edir.",
+      "clozeBlankEn": "due process",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_law_presumption_of_innocence",
+      "en": "presumption of innocence",
+      "az": "təqsirsizlik prezumpsiyası",
+      "ipa": "/prɪˈzʌmpʃən əv ˈɪnəsəns/",
+      "phoneticHintAz": "«pri-ZAMP-şın ıv İN-ı-sıns» — məhkəmə hökmü olmadan şəxsin günahsız sayılması prinsipi",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "uphold the presumption of innocence",
+      "collocationAz": "günahsızlıq prinsipini qorumaq",
+      "exampleEn": "Sensational headlines should never erode the legal presumption of innocence.",
+      "exampleAz": "Sensasiyalı başlıqlar heç vaxt hüquqi təqsirsizlik prezumpsiyasını sarsıtmamalıdır.",
+      "clozeBlankEn": "presumption of innocence",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_law_burden_of_proof",
+      "en": "burden of proof",
+      "az": "sübutetmə öhdəliyi",
+      "ipa": "/ˈbɜːdən əv pruːf/",
+      "phoneticHintAz": "«BÖ-dın ıv pruf» — iddianı dəlillərlə təsdiqləmək vəzifəsinin hansı tərəfdə olması",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "shift the burden of proof",
+      "collocationAz": "dəlil yükünü dəyişmək",
+      "exampleEn": "In criminal courts, the burden of proof rests firmly on the prosecution.",
+      "exampleAz": "Cinayət məhkəmələrində sübutetmə öhdəliyi qəti şəkildə ittiham tərəfinin üzərindədir.",
+      "clozeBlankEn": "burden of proof",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_law_precedent",
+      "en": "precedent",
+      "az": "hüquqi presedent (nümunə qərar)",
+      "ipa": "/ˈpresɪdənt/",
+      "phoneticHintAz": "«PRES-i-dınt» — sonrakı oxşar işlər üçün yol göstərən əvvəlki məhkəmə qərarı",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "binding precedent",
+      "collocationAz": "məcburi istinad qərarı",
+      "exampleEn": "The environmental ruling established a vital precedent for river protection.",
+      "exampleAz": "Ekoloji hökm çayların mühafizəsi üçün mühüm hüquqi presedent yaratdı.",
+      "clozeBlankEn": "precedent",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_law_constitutional",
+      "en": "constitutional",
+      "az": "konstitusion (əsas qanuna uyğun)",
+      "ipa": "/ˌkɒnstɪˈtjuːʃənəl/",
+      "phoneticHintAz": "«kon-sti-TYU-şın-ıl» — ölkənin ali qanununun prinsiplərinə söykənən",
+      "partOfSpeech": "adjective",
+      "icon": "landmark",
+      "collocationEn": "constitutional right",
+      "collocationAz": "əsas qanun haqqı",
+      "exampleEn": "Free primary education is enshrined as a constitutional guarantee in many nations.",
+      "exampleAz": "Pulsuz ibtidai təhsil bir çox ölkədə konstitusion təminat kimi təsbit olunub.",
+      "clozeBlankEn": "constitutional",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_law_judicial_review",
+      "en": "judicial review",
+      "az": "məhkəmə nəzarəti",
+      "ipa": "/dʒuːˈdɪʃəl rɪˈvjuː/",
+      "phoneticHintAz": "«cu-Dİ-şıl ri-VYU» — məhkəmənin icra qərarlarının qanuniliyini yoxlama səlahiyyəti",
+      "partOfSpeech": "phrase",
+      "icon": "scale",
+      "collocationEn": "subject to judicial review",
+      "collocationAz": "məhkəmə yoxlamasına tabe",
+      "exampleEn": "Independent judicial review checks whether new regulations respect citizens' statutory rights.",
+      "exampleAz": "Müstəqil məhkəmə nəzarəti yeni qaydaların vətəndaşların qanuni hüquqlarına uyğunluğunu yoxlayır.",
+      "clozeBlankEn": "judicial review",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "government"
+      ]
+    },
+    {
+      "id": "vlex_law_civil_liberties",
+      "en": "civil liberties",
+      "az": "vətəndaş azadlıqları",
+      "ipa": "/ˈsɪvəl ˈlɪbətiz/",
+      "phoneticHintAz": "«SİV-ıl LİB-ı-tiz» — söz, toplaşma və şəxsi toxunulmazlıq kimi təməl haqlar",
+      "partOfSpeech": "phrase",
+      "icon": "shield",
+      "collocationEn": "protect civil liberties",
+      "collocationAz": "təməl azadlıqları qorumaq",
+      "exampleEn": "Emergency surveillance tools must include sunset clauses to protect civil liberties.",
+      "exampleAz": "Fövqəladə müşahidə alətləri vətəndaş azadlıqlarını qorumaq üçün müddət məhdudiyyəti daşımalıdır.",
+      "clozeBlankEn": "civil liberties",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_law_ethical_framework",
+      "en": "ethical framework",
+      "az": "etik çərçivə (əxlaqi meyarlar sistemi)",
+      "ipa": "/ˈeθɪkəl ˈfreɪmwɜːk/",
+      "phoneticHintAz": "«ES-i-kıl FREYM-wök» — çətin texnoloji və sosial qərarları yönləndirən prinsiplər toplusu",
+      "partOfSpeech": "phrase",
+      "icon": "compass",
+      "collocationEn": "clear ethical framework",
+      "collocationAz": "aydın dəyərlər sistemi",
+      "exampleEn": "Hospitals adopted a shared ethical framework before introducing AI triage tools.",
+      "exampleAz": "Xəstəxanalar süni intellekt çeşidləmə alətlərini tətbiq etməzdən əvvəl ortaq etik çərçivə qəbul etdilər.",
+      "clozeBlankEn": "ethical framework",
+      "register": "academic",
+      "ieltsTopics": [
+        "ethics",
+        "technology"
+      ]
+    },
+    {
+      "id": "vlex_law_moral_hazard",
+      "en": "moral hazard",
+      "az": "mənəvi risk (məsuliyyətsizlik təhlükəsi)",
+      "ipa": "/ˈmɒrəl ˈhæzəd/",
+      "phoneticHintAz": "«MO-rıl HƏZ-ıd» — itkini başqası ödəyəcəyi üçün həddən artıq riskə getmə meyli",
+      "partOfSpeech": "phrase",
+      "icon": "alert",
+      "collocationEn": "create moral hazard",
+      "collocationAz": "məsuliyyətsiz risk yaratmaq",
+      "exampleEn": "Unconditional bailouts can create moral hazard across reckless financial firms.",
+      "exampleAz": "Şərtsiz xilasetmə paketləri ehtiyatsız maliyyə şirkətlərində mənəvi risk yarada bilər.",
+      "clozeBlankEn": "moral hazard",
+      "register": "academic",
+      "ieltsTopics": [
+        "ethics",
+        "finance"
+      ]
+    },
+    {
+      "id": "vlex_law_whistleblower",
+      "en": "whistleblower",
+      "az": "pozuntunu ifşa edən əməkdaş",
+      "ipa": "/ˈwɪsəlbləʊə/",
+      "phoneticHintAz": "«WİS-ıl-blou-ı» — təşkilat daxilindəki qanunsuzluğu ictimaiyyətə bildirən şəxs",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "whistleblower protection",
+      "collocationAz": "ifşaçı mühafizəsi",
+      "exampleEn": "Strong whistleblower laws encourage engineers to report hidden safety flaws early.",
+      "exampleAz": "Güclü qoruma qanunları mühəndisləri gizli təhlükəsizlik qüsurlarını erkən bildirməyə təşviq edir.",
+      "clozeBlankEn": "whistleblower",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_law_utilitarian",
+      "en": "utilitarian",
+      "az": "utilitar (ən çox insan üçün fayda yönümlü)",
+      "ipa": "/ˌjuːtɪlɪˈteəriən/",
+      "phoneticHintAz": "«yu-ti-li-TE-ri-ın» — qərarı ümumi rifahın miqdarına görə dəyərləndirən etik baxış",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "utilitarian calculus",
+      "collocationAz": "ümumi fayda hesabı",
+      "exampleEn": "A purely utilitarian approach might overlook the needs of small rural minorities.",
+      "exampleAz": "Sırf utilitar yanaşma kiçik kənd icmalarının ehtiyaclarını nəzərdən qaçıra bilər.",
+      "clozeBlankEn": "utilitarian",
+      "register": "academic",
+      "ieltsTopics": [
+        "ethics",
+        "policy"
+      ]
+    },
+    {
+      "id": "vlex_law_equitable",
+      "en": "equitable",
+      "az": "ədalətli və bərabərpaylı",
+      "ipa": "/ˈekwɪtəbəl/",
+      "phoneticHintAz": "«EK-wi-tı-bıl» — bütün qrupların ehtiyacını insafla nəzərə alan",
+      "partOfSpeech": "adjective",
+      "icon": "scale",
+      "collocationEn": "equitable access",
+      "collocationAz": "bərabər imkanlı çıxış",
+      "exampleEn": "Public scholarships promote equitable access to laboratory-intensive science degrees.",
+      "exampleAz": "Dövlət təqaüdləri laboratoriya tələb edən elm ixtisaslarına ədalətli çıxışı dəstəkləyir.",
+      "clozeBlankEn": "equitable",
+      "register": "academic",
+      "ieltsTopics": [
+        "ethics",
+        "society"
+      ]
+    },
+    {
+      "id": "vlex_law_restitution",
+      "en": "restitution",
+      "az": "dəymiş zərərin bərpası (kompensasiya)",
+      "ipa": "/ˌrestɪˈtjuːʃən/",
+      "phoneticHintAz": "«res-ti-TYU-şın» — zərərçəkənə itirilmiş əmlakın və ya haqqın qaytarılması",
+      "partOfSpeech": "noun",
+      "icon": "wallet",
+      "collocationEn": "pay restitution",
+      "collocationAz": "zərəri ödəmək",
+      "exampleEn": "The settlement ordered full restitution for families affected by water contamination.",
+      "exampleAz": "Razılaşma su çirklənməsindən zərər çəkmiş ailələrə tam zərər bərpası ödənilməsini əmr etdi.",
+      "clozeBlankEn": "restitution",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "ethics"
+      ]
+    },
+    {
+      "id": "vlex_law_codify",
+      "en": "codify",
+      "az": "məcəllələşdirmək (qanuniləşdirmək)",
+      "ipa": "/ˈkəʊdɪfaɪ/",
+      "phoneticHintAz": "«KOU-di-fay» — dağınıq qaydaları vahid yazılı hüquq sisteminə salmaq",
+      "partOfSpeech": "verb",
+      "icon": "book",
+      "collocationEn": "codify data rights",
+      "collocationAz": "məlumat hüquqlarını sistemləşdirmək",
+      "exampleEn": "Parliament moved to codify remote workers' right to disconnect after hours.",
+      "exampleAz": "Parlament uzaqdan işləyənlərin iş saatından sonra əlaqəni kəsmək hüququnu məcəllələşdirdi.",
+      "clozeBlankEn": "codify",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_law_adjudicate",
+      "en": "adjudicate",
+      "az": "məhkəmə hökmü çıxarmaq",
+      "ipa": "/əˈdʒuːdɪkeɪt/",
+      "phoneticHintAz": "«ı-CU-di-keyt» — tərəflərin sübutlarını dinləyib rəsmi qərar vermək",
+      "partOfSpeech": "verb",
+      "icon": "scale",
+      "collocationEn": "adjudicate a claim",
+      "collocationAz": "iddia üzrə qərar vermək",
+      "exampleEn": "Specialized tribunals adjudicate trademark disputes faster than general courts.",
+      "exampleAz": "İxtisaslaşmış məhkəmələr əmtəə nişanı mübahisələri üzrə ümumi məhkəmələrdən daha tez hökm çıxarır.",
+      "clozeBlankEn": "adjudicate",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "id": "vlex_law_prosecute",
+      "en": "prosecute",
+      "az": "məhkəmə məsuliyyətinə cəlb etmək",
+      "ipa": "/ˈprɒsɪkjuːt/",
+      "phoneticHintAz": "«PROS-i-kyut» — dövlət adından cinayət işi açıb ittiham irəli sürmək",
+      "partOfSpeech": "verb",
+      "icon": "shield",
+      "collocationEn": "prosecute fraud",
+      "collocationAz": "dələduzluğu təqib etmək",
+      "exampleEn": "Special units cooperate internationally to prosecute online banking scams.",
+      "exampleAz": "Xüsusi bölmələr onlayn bank fırıldaqçılarını məhkəmə məsuliyyətinə cəlb etmək üçün beynəlxalq əməkdaşlıq edir.",
+      "clozeBlankEn": "prosecute",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_law_statutory",
+      "en": "statutory",
+      "az": "qanunla müəyyən edilmiş",
+      "ipa": "/ˈstætʃətəri/",
+      "phoneticHintAz": "«STƏÇ-ı-tı-ri» — parlament tərəfindən yazılı aktla təsbit olunmuş məcburi norma",
+      "partOfSpeech": "adjective",
+      "icon": "book",
+      "collocationEn": "statutory minimum",
+      "collocationAz": "qanuni minimum hədd",
+      "exampleEn": "Every employer must provide statutory paid annual leave to full-time staff.",
+      "exampleAz": "Hər işəgötürən tam ştatlı işçilərə qanunla müəyyən edilmiş ödənişli məzuniyyət verməlidir.",
+      "clozeBlankEn": "statutory",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_law_covenant",
+      "en": "covenant",
+      "az": "təntənəli öhdəlik (beynəlxalq pakt)",
+      "ipa": "/ˈkʌvənənt/",
+      "phoneticHintAz": "«KAV-ı-nınt» — dövlətlər və ya tərəflər arasında bağlanan rəsmi ali müqavilə",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "international covenant",
+      "collocationAz": "beynəlxalq pakt",
+      "exampleEn": "Dozens of states ratified the international covenant on economic and social rights.",
+      "exampleAz": "Onlarla dövlət iqtisadi və sosial hüquqlar haqqında beynəlxalq paktı ratifikasiya etdi.",
+      "clozeBlankEn": "covenant",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "vlex_law_recourse",
+      "en": "recourse",
+      "az": "hüquqi müraciət imkanı (çıxış yolu)",
+      "ipa": "/rɪˈkɔːs/",
+      "phoneticHintAz": "«ri-KOS» — pozulmuş hüququ bərpa etmək üçün əlçatan qanuni vasitə",
+      "partOfSpeech": "noun",
+      "icon": "compass",
+      "collocationEn": "legal recourse",
+      "collocationAz": "qanuni müdafiə yolu",
+      "exampleEn": "Consumers need clear legal recourse when airlines refuse valid refund requests.",
+      "exampleAz": "Aviaşirkətlər əsaslı geri ödəmə tələbini rədd etdikdə istehlakçılara aydın hüquqi müraciət imkanı lazımdır.",
+      "clozeBlankEn": "recourse",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "economy"
+      ]
+    },
+    {
+      "id": "vlex_law_malpractice",
+      "en": "malpractice",
+      "az": "peşə səhlənkarlığı (səhv icra)",
+      "ipa": "/ˌmælˈpræktɪs/",
+      "phoneticHintAz": "«məl-PRƏK-tis» — həkim, vəkil və ya mühasibin peşə standartlarını ciddi pozması",
+      "partOfSpeech": "noun",
+      "icon": "alert",
+      "collocationEn": "medical malpractice",
+      "collocationAz": "tibbi səhlənkarlıq",
+      "exampleEn": "Peer audits reduce the risk of surgical malpractice in busy trauma hospitals.",
+      "exampleAz": "Ekspert yoxlamaları sıx travmatologiya xəstəxanalarında cərrahi peşə səhlənkarlığı riskini azaldır.",
+      "clozeBlankEn": "malpractice",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "health"
+      ]
+    },
+    {
+      "id": "vlex_law_conscientious",
+      "en": "conscientious",
+      "az": "vicdanlı (məsuliyyətli)",
+      "ipa": "/ˌkɒnʃiˈenʃəs/",
+      "phoneticHintAz": "«kon-şi-EN-şıs» — işini yüksək əxlaqi məsuliyyət və diqqətlə yerinə yetirən",
+      "partOfSpeech": "adjective",
+      "icon": "heart",
+      "collocationEn": "conscientious citizen",
+      "collocationAz": "məsuliyyətli vətəndaş",
+      "exampleEn": "Every conscientious reviewer double-checks each footnote before approving a manuscript.",
+      "exampleAz": "Hər vicdanlı rəyçi əlyazmanı təsdiqləməzdən əvvəl bütün qeydləri iki dəfə yoxlayır.",
+      "clozeBlankEn": "conscientious",
+      "register": "formal",
+      "ieltsTopics": [
+        "ethics",
+        "work"
+      ]
+    },
+    {
+      "id": "vlex_law_libel",
+      "en": "libel",
+      "az": "yazılı böhtan (mətbuatda şər)",
+      "ipa": "/ˈlaɪbəl/",
+      "phoneticHintAz": "«LAY-bıl» — qəzetdə və ya onlayn nəşrdə dərc edilən böhtan xarakterli iddia",
+      "partOfSpeech": "noun",
+      "icon": "newspaper",
+      "collocationEn": "libel suit",
+      "collocationAz": "yazılı böhtan iddiası",
+      "exampleEn": "Media law courses teach young journalists how to avoid accidental libel.",
+      "exampleAz": "Media hüququ kursları gənc jurnalistlərə təsadüfi yazılı böhtandan yayınmağı öyrədir.",
+      "clozeBlankEn": "libel",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_law_slander",
+      "en": "slander",
+      "az": "şifahi böhtan (qarayaxma)",
+      "ipa": "/ˈslɑːndə/",
+      "phoneticHintAz": "«SLAN-dı» — şifahi nitqdə və ya efirdə başqasına qarşı yalan ittiham yayma",
+      "partOfSpeech": "noun",
+      "icon": "mic",
+      "collocationEn": "spoken slander",
+      "collocationAz": "şifahi qarayaxma",
+      "exampleEn": "Unlike printed libel, slander refers specifically to spoken false statements.",
+      "exampleAz": "Çap olunmuş böhtandan fərqli olaraq, şifahi böhtan konkret olaraq deyilmiş yalan iddialara aiddir.",
+      "clozeBlankEn": "slander",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "media"
+      ]
+    },
+    {
+      "id": "vlex_law_tort",
+      "en": "tort",
+      "az": "mülki hüquq pozuntusu (delikt)",
+      "ipa": "/tɔːt/",
+      "phoneticHintAz": "«tot» — cinayət sayılmayan, lakin zərər ödənilməsi tələb olunan qeyri-qanuni əməl",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "tort law",
+      "collocationAz": "zərər ödəmə hüququ",
+      "exampleEn": "Under tort law, negligent drivers must compensate injured pedestrians.",
+      "exampleAz": "Mülki hüquq pozuntusu qanununa görə səhlənkar sürücülər zərərçəkmiş piyadalara təzminat ödəməlidirlər.",
+      "clozeBlankEn": "tort",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "cities"
+      ]
+    },
+    {
+      "id": "vlex_law_arraignment",
+      "en": "arraignment",
+      "az": "ittihamın elan olunması iclası",
+      "ipa": "/əˈreɪnmənt/",
+      "phoneticHintAz": "«ı-REYN-mınt» — təqsirləndirilən şəxsin hakim qarşısında rəsmi ittihamı dinlədiyi ilk iclas",
+      "partOfSpeech": "noun",
+      "icon": "landmark",
+      "collocationEn": "initial arraignment",
+      "collocationAz": "ilk məhkəmə iclası",
+      "exampleEn": "During the morning arraignment, the defense attorney requested bail review.",
+      "exampleAz": "Səhərki ittihamın elan olunması iclasında müdafiə vəkili girovun nəzərdən keçirilməsini istədi.",
+      "clozeBlankEn": "arraignment",
+      "register": "formal",
+      "ieltsTopics": [
+        "law",
+        "crime"
+      ]
+    },
+    {
+      "id": "vlex_law_reparations",
+      "en": "reparations",
+      "az": "tarixi təzminat (bərpa ödənişi)",
+      "ipa": "/ˌrepəˈreɪʃənz/",
+      "phoneticHintAz": "«re-pı-REY-şınz» — genişmiqyaslı haqsızlıq və ya dağıntıya görə dövlətlərarası ödəniş",
+      "partOfSpeech": "noun",
+      "icon": "scale",
+      "collocationEn": "environmental reparations",
+      "collocationAz": "ekoloji bərpa ödənişi",
+      "exampleEn": "Climate summits increasingly discuss loss funds alongside historical reparations.",
+      "exampleAz": "İqlim sammitlərində itki fondları ilə yanaşı tarixi təzminatlar da getdikcə daha çox müzakirə olunur.",
+      "clozeBlankEn": "reparations",
+      "register": "academic",
+      "ieltsTopics": [
+        "law",
+        "politics"
+      ]
+    }
+  ]
+}

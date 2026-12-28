@@ -1,0 +1,127 @@
+{
+  "id": "sp2-inspiring-mentor-teacher",
+  "mode": "speaking_part2",
+  "cefrLevel": "B2",
+  "titleAz": "Sənə İlham Verən Müəllim və ya Mentor",
+  "titleEn": "A Teacher or Mentor Who Inspired You",
+  "topicAz": "İnsanlar və Təhsil (Part 2–3)",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Speaking Part 2",
+  "theme": "caspian",
+  "icon": "graduation",
+  "estimatedMinutes": 8,
+  "targetWordCount": 160,
+  "promptEn": "Describe a teacher, coach, or mentor who had a positive impact on how you learn or think.",
+  "promptAz": "Öyrənmə və ya düşünmə tərzinizə müsbət təsir göstərmiş bir müəllimi, məşqçini və ya mentoru təsvir edin.",
+  "cuePointsEn": [
+    "Who this person was and how you met them",
+    "What made their teaching style different",
+    "A specific moment when they encouraged you",
+    "How their advice still guides you today"
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Şəxsi tanıtdır (15–20 san)",
+      "tipAz": "Müəllimin adını/fənnini və xarakterini iki canlı sifətlə («down to earth, attentive») təsvir edin.",
+      "starterEn": "A mentor who exerted a profound influence on my confidence was..."
+    },
+    {
+      "headingAz": "2. Fərqli yanaşma (35–45 san)",
+      "tipAz": "Əzbərçilikdən («rote learning») uzaq olub necə maraq oyatdığını danışın.",
+      "starterEn": "Unlike classes built around rote learning, she always went the extra mile to..."
+    },
+    {
+      "headingAz": "3. Unudulmaz an (35–45 san)",
+      "tipAz": "Həyəcanlandığınız və ya uğursuz olduğunuz konkret bir hadisəni bölüşün.",
+      "starterEn": "I still vividly remember the day I got cold feet before presenting..."
+    },
+    {
+      "headingAz": "4. Bugünkü təsir (20 san)",
+      "tipAz": "Onun məsləhətinin bu gün sizə necə kömək etdiyini yekunlaşdırın.",
+      "starterEn": "Even years later, her candid feedback still shapes how I approach..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "down to earth",
+      "az": "səmimi və təvazökar",
+      "phoneticHintAz": "«daun tu ös» — sadə, təkəbbürsüz insan",
+      "lexemeId": "vlex_idm_down_to_earth"
+    },
+    {
+      "phraseEn": "go the extra mile",
+      "az": "əlavə səy göstərmək",
+      "phoneticHintAz": "«qou zi EK-strı mayl» — tələb olunandan artığını etmək",
+      "lexemeId": "vlex_idm_go_the_extra_mile"
+    },
+    {
+      "phraseEn": "rote learning",
+      "az": "əzbərçilik",
+      "phoneticHintAz": "«rout LÖ-nin» — anlamadan mexaniki əzbər",
+      "lexemeId": "vlex_res_rote_learning"
+    },
+    {
+      "phraseEn": "candid",
+      "az": "səmimi və açıqsözlü",
+      "phoneticHintAz": "«KƏN-did» — dürüst və birbaşa",
+      "lexemeId": "vlex_adj_candid"
+    },
+    {
+      "phraseEn": "exert a profound influence",
+      "az": "dərin təsir göstərmək",
+      "phoneticHintAz": "«iq-ZÖT ı prı-FAUND İN-flu-ıns» — köklü iz buraxmaq",
+      "lexemeId": "vlex_col_exert_a_profound_influence"
+    },
+    {
+      "phraseEn": "get cold feet",
+      "az": "son anda tərəddüd etmək",
+      "phoneticHintAz": "«qet kould fit» — həyəcandan geri çəkilmək istəmək",
+      "lexemeId": "vlex_idm_get_cold_feet"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "Part 3: What personal qualities matter more in a teacher: deep subject mastery or patience?",
+    "Part 3: How can workplaces encourage experienced staff to mentor younger colleagues?"
+  ],
+  "modelAnswerParagraphs": [
+    "A teacher who managed to exert a profound influence on my academic confidence was Mr. Rashad, my tenth-grade history and debate instructor. Despite having published two books himself, he was remarkably down to earth and treated teenagers like thoughtful equals.",
+    "At the time, many of us were used to rote learning — memorizing dates the night before quizzes and forgetting them a week later. Mr. Rashad completely flipped that script. He would go the extra mile to bring old newspaper clippings into class and ask us to argue both sides of a historical decision before checking what actually happened.",
+    "I vividly remember getting ready for my first regional speech competition and beginning to get cold feet backstage. He quietly pulled me aside, gave me candid feedback on my opening sentence, and reminded me that listeners care about curiosity, not perfection.",
+    "That conversation shifted how I handle public speaking and tough exams to this day. Whenever I tackle an intimidating subject, I still hear him asking, «What is the most interesting question hidden inside this topic?»"
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "Despite having published two books himself, he was remarkably down to earth",
+      "noteAz": "«Despite + having + V3» mürəkkəb qrammatik quruluşu Band 8+ balı dəstəkləyir."
+    },
+    {
+      "excerptEn": "completely flipped that script",
+      "noteAz": "Təbii danışıq ifadəsi cavaba canlı ritm verir."
+    },
+    {
+      "excerptEn": "«What is the most interesting question hidden inside this topic?»",
+      "noteAz": "Qısa birbaşa sitat («direct speech») intonasiya müxtəlifliyi nümayiş etdirməyə kömək edir."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "fc",
+      "criterionAz": "Səlislik və Axıcılıq (Fluency & Coherence)",
+      "checkAz": "Uzun fasiləsiz danışdım və hadisəni məntiqi ardıcıllıqla bağladım."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Zənginlik (Lexical Resource)",
+      "checkAz": "Hədəf idiom və təbii ifadələrdən ən azı 4-nü məcbur etmədən istifadə etdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Dəqiqlik (Grammatical Range)",
+      "checkAz": "Keçmiş, indiki və şərt strukturlarını (would / if / used to) qarışdıraraq işlətdim."
+    },
+    {
+      "id": "pr",
+      "criterionAz": "Tələffüz və İntonasiya (Pronunciation)",
+      "checkAz": "Model cavabı dinləyib vurğulu sözləri və fasilələri ucadan təkrarladım."
+    }
+  ]
+}

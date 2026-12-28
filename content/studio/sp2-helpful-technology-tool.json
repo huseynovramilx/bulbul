@@ -1,0 +1,126 @@
+{
+  "id": "sp2-helpful-technology-tool",
+  "mode": "speaking_part2",
+  "cefrLevel": "B2",
+  "titleAz": "Həyatını Asanlaşdıran Texnologiya",
+  "titleEn": "A Piece of Technology That Simplifies Your Life",
+  "topicAz": "Texnologiya və Gündəlik Həyat (Part 2–3)",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Speaking Part 2",
+  "theme": "indigo",
+  "icon": "phone",
+  "estimatedMinutes": 8,
+  "targetWordCount": 160,
+  "promptEn": "Describe an app, device, or digital tool that you use regularly and find genuinely helpful.",
+  "promptAz": "Müntəzəm istifadə etdiyiniz və həqiqətən faydalı hesab etdiyiniz bir tətbiqi, cihazı və ya rəqəmsal aləti təsvir edin.",
+  "cuePointsEn": [
+    "What the tool is and how you discovered it",
+    "How you use it in your daily routine",
+    "What limitations or drawbacks it has",
+    "Why you prefer it over older alternatives"
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Aləti təqdim et (15–20 san)",
+      "tipAz": "Sadəcə «my phone» demək əvəzinə konkret bir alət (məs., e-reader və ya aralıqlı təkrar tətbiqi) seçin.",
+      "starterEn": "Rather than talking about smartphones in general, I would like to describe..."
+    },
+    {
+      "headingAz": "2. Gündəlik istifadə (40–45 san)",
+      "tipAz": "Harada və necə işlətdiyinizi, vaxta necə qənaət etdiyini danışın.",
+      "starterEn": "I mostly rely on it during my morning commute because it cuts down cognitive load..."
+    },
+    {
+      "headingAz": "3. Balanslı baxış (30–35 san)",
+      "tipAz": "Kiçik bir çatışmazlığı da qeyd edin (Band 8 tənqidi düşüncə işarəsi!).",
+      "starterEn": "By and large it works smoothly, although I have to make sure I don't..."
+    },
+    {
+      "headingAz": "4. Yekun müqayisə (20 san)",
+      "tipAz": "Köhnə üsulla müqayisə edib çıxışı tamamlayın.",
+      "starterEn": "Compared with carrying thick notebooks everywhere, it gives me the best of both worlds..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "the best of both worlds",
+      "az": "hər iki tərəfin üstünlüyü",
+      "phoneticHintAz": "«zı best ıv bous wöldz» — iki yaxşı xüsusiyyəti birləşdirmək",
+      "lexemeId": "vlex_idm_best_of_both_worlds"
+    },
+    {
+      "phraseEn": "by and large",
+      "az": "ümumilikdə",
+      "phoneticHintAz": "«bay ınd lac» — əsas etibarilə",
+      "lexemeId": "vlex_idm_by_and_large"
+    },
+    {
+      "phraseEn": "distracted",
+      "az": "fikri dağılmış",
+      "phoneticHintAz": "«di-STRƏK-tid» — diqqəti yayınmış",
+      "lexemeId": "vlex_psy_distracted"
+    },
+    {
+      "phraseEn": "reinforce",
+      "az": "möhkəmləndirmək",
+      "phoneticHintAz": "«ri-in-FOS» — vərdişi və ya yaddaşı gücləndirmək",
+      "lexemeId": "vlex_psy_reinforce"
+    },
+    {
+      "phraseEn": "ubiquitous",
+      "az": "hər yerdə rast gəlinən",
+      "phoneticHintAz": "«yu-BİK-wi-tıs» — geniş yayılmış",
+      "lexemeId": "vlex_adj_ubiquitous"
+    },
+    {
+      "phraseEn": "cut back on",
+      "az": "istifadəsini azaltmaq",
+      "phoneticHintAz": "«kat bək on» — bir şeyi məhdudlaşdırmaq",
+      "lexemeId": "vlex_pva_cut_back_on"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "Part 3: Do people today rely too heavily on digital tools for tasks like navigation and memory?",
+    "Part 3: How can older generations be helped to feel confident using new digital services?"
+  ],
+  "modelAnswerParagraphs": [
+    "Instead of describing smartphones in general — which are completely ubiquitous nowadays — I want to talk about my pocket e-ink reader. I bought it two years ago after realizing I kept getting distracted by chat notifications whenever I tried to read English articles on my phone.",
+    "What makes this lightweight gadget so useful is its calm, paper-like screen with zero social media apps. I carry it on the metro every morning and tap any unfamiliar academic phrase to save it for later review, which really helps reinforce new vocabulary before exams. It also holds dozens of books without adding weight to my backpack, so for travelers it genuinely offers the best of both worlds.",
+    "By and large, it has helped me cut back on mindless late-night scrolling and double the number of nonfiction books I finish each year. Its only minor drawback is that black-and-white charts do not look as sharp as printed magazines, yet for focused reading I would never trade it back."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "Instead of describing smartphones in general — which are completely ubiquitous nowadays",
+      "noteAz": "Təbii daxili ara cümlə («which are...») yüksək qrammatik çeviklik göstərir."
+    },
+    {
+      "excerptEn": "genuinely offers the best of both worlds",
+      "noteAz": "İdiomu məntiqi müqayisənin yekunu kimi yerində işlədir."
+    },
+    {
+      "excerptEn": "Its only minor drawback is that",
+      "noteAz": "Balanslı qiymətləndirmə (Band 8+ Speaking cavablarının əsas fərqi)."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "fc",
+      "criterionAz": "Səlislik və Axıcılıq (Fluency & Coherence)",
+      "checkAz": "Uzun fasiləsiz danışdım və hadisəni məntiqi ardıcıllıqla bağladım."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Zənginlik (Lexical Resource)",
+      "checkAz": "Hədəf idiom və təbii ifadələrdən ən azı 4-nü məcbur etmədən istifadə etdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Dəqiqlik (Grammatical Range)",
+      "checkAz": "Keçmiş, indiki və şərt strukturlarını (would / if / used to) qarışdıraraq işlətdim."
+    },
+    {
+      "id": "pr",
+      "criterionAz": "Tələffüz və İntonasiya (Pronunciation)",
+      "checkAz": "Model cavabı dinləyib vurğulu sözləri və fasilələri ucadan təkrarladım."
+    }
+  ]
+}

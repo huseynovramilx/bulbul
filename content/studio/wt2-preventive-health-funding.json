@@ -1,0 +1,138 @@
+{
+  "id": "wt2-preventive-health-funding",
+  "mode": "writing_task2",
+  "cefrLevel": "B2",
+  "titleAz": "Profilaktik Səhiyyə vs. Xəstəxana Büdcəsi",
+  "titleEn": "Preventive Healthcare vs. Hospital Treatment Budgets",
+  "topicAz": "Səhiyyə və Dövlət Siyasəti",
+  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Task 2 Opinion",
+  "theme": "pomegranate",
+  "icon": "stethoscope",
+  "estimatedMinutes": 25,
+  "targetWordCount": 250,
+  "promptEn": "Some argue that governments should spend a larger share of healthcare budgets on preventing illness through education and healthy environments rather than treating patients after they fall sick. To what extent do you agree?",
+  "promptAz": "Bəziləri hökumətlərin səhiyyə büdcəsinin daha böyük hissəsini xəstəlikləri sonradan müalicə etməyə deyil, maarifləndirmə və sağlam mühit vasitəsilə önləməyə yönəltməli olduğunu düşünür. Bu fikirlə nə dərəcədə razısınız?",
+  "cuePointsEn": [
+    "Explain why preventive screening, clean air, and nutrition cut long-term hospital pressure.",
+    "Recognize why emergency hospitals and acute care cannot be underfunded.",
+    "Conclude with a balanced funding proportion."
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Giriş (45–55 söz)",
+      "tipAz": "Xroniki xəstəliklərin artan xərcini qeyd edin və profilaktikaya payın artırılmasını dəstəkləyin.",
+      "starterEn": "As chronic conditions place a growing strain on national clinics, shifting greater investment toward preventive care..."
+    },
+    {
+      "headingAz": "2. Əsas Abzas 1 — Profilaktikanın üstünlükləri (90–100 söz)",
+      "tipAz": "Erkən müayinə, təmiz hava, məktəb yeməkləri və uzunmüddətli qənaətdən bəhs edin.",
+      "starterEn": "Preventive screening and healthier urban spaces address the root cause of lifestyle illnesses..."
+    },
+    {
+      "headingAz": "3. Əsas Abzas 2 — Xəstəxana qayğısının əvəzolunmazlığı (85–95 söz)",
+      "tipAz": "Təcili cərrahiyyə və gözlənilməz xəstəliklər üçün klinikaların güclü qalmasının şərt olduğunu qeyd edin.",
+      "starterEn": "Nevertheless, expanding prevention must never come at the expense of urgent hospital capacity..."
+    },
+    {
+      "headingAz": "4. Nəticə (35–45 söz)",
+      "tipAz": "Kompleks yanaşmanı («adopt a holistic approach») vurğulayaraq bitirin.",
+      "starterEn": "In conclusion, governments should adopt a holistic approach that steadily expands preventive budgets..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "place a strain on",
+      "az": "ağır yük salmaq",
+      "phoneticHintAz": "«pleys ı streyn on» — sistemi həddən artıq yükləmək",
+      "lexemeId": "vlex_col_place_a_strain_on"
+    },
+    {
+      "phraseEn": "address the root cause",
+      "az": "kök səbəbi aradan qaldırmaq",
+      "phoneticHintAz": "«ı-DRES zı rut koz» — problemin əsas mənbəyini həll etmək",
+      "lexemeId": "vlex_col_address_the_root_cause"
+    },
+    {
+      "phraseEn": "preventive screening",
+      "az": "profilaktik müayinə",
+      "phoneticHintAz": "«pri-VEN-tiv SKRİ-nin» — erkən tibbi yoxlama",
+      "lexemeId": "vlex_bio_preventive_screening"
+    },
+    {
+      "phraseEn": "sedentary lifestyle",
+      "az": "oturaq həyat tərzi",
+      "phoneticHintAz": "«SED-ın-tı-ri LAYF-stayl» — az hərəkətli rejim",
+      "lexemeId": "vlex_bio_sedentary_lifestyle"
+    },
+    {
+      "phraseEn": "adopt a holistic approach",
+      "az": "kompleks yanaşma tətbiq etmək",
+      "phoneticHintAz": "«ı-DOPT ı hou-LİS-tik ı-PROUÇ» — bütün amilləri birlikdə görmək",
+      "lexemeId": "vlex_col_adopt_a_holistic_approach"
+    },
+    {
+      "phraseEn": "yield results",
+      "az": "nəticə vermək",
+      "phoneticHintAz": "«yild ri-ZALTS» — ölçülə bilən bəhrə gətirmək",
+      "lexemeId": "vlex_col_yield_results"
+    },
+    {
+      "phraseEn": "reap the benefits",
+      "az": "bəhrəsini görmək",
+      "phoneticHintAz": "«rip zı BEN-i-fits» — sərmayənin faydasını toplamaq",
+      "lexemeId": "vlex_col_reap_the_benefits"
+    },
+    {
+      "phraseEn": "detrimental",
+      "az": "zərərli",
+      "phoneticHintAz": "«de-tri-MEN-tıl» — sağlamlığa mənfi təsirli",
+      "lexemeId": "vlex_adj_detrimental"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "Should sugary drinks and ultra-processed foods be taxed to finance community sports centers?",
+    "How can employers encourage workers to stay active during long office weeks?"
+  ],
+  "modelAnswerParagraphs": [
+    "Rising rates of diabetes, heart disease, and respiratory illness currently place a strain on public hospitals around the world. I largely agree that ministries should allocate a bigger proportion of health funding to prevention and public education, provided that acute hospital treatment remains well resourced for patients who need immediate care.",
+    "The primary case for prevention is both humane and financially sound. Many chronic illnesses stem from air pollution, poor nutrition, and a sedentary lifestyle, all of which are far cheaper to prevent than to treat in intensive wards. Free preventive screening, walkable neighborhood parks, and nutritious school meals address the root cause of avoidable disease before complications arise. Although public health campaigns often take a decade to yield results, countries that invest consistently in early habits eventually reap the benefits through healthier workforces and lower surgical demand. Moreover, community clinics that teach practical cooking, stress management, and early warning signs empower families to protect their own long-term wellbeing.",
+    "At the same time, redirecting funds carelessly away from hospitals would be deeply detrimental. Accidents, genetic conditions, and sudden infections occur even in the healthiest societies, meaning emergency rooms, diagnostic laboratories, and trained nurses cannot suffer budget cuts. Instead of treating prevention and clinical care as rival priorities, health ministries should increase preventive funding gradually using savings from smarter digital administration and tobacco taxes.",
+    "In conclusion, preventing illness before it begins is indisputably wiser than waiting for wards to overflow. Governments should adopt a holistic approach that protects vital hospital services while building healthier cities, cleaner air, and routine early checkups for every citizen."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "I largely agree that ministries should allocate a bigger proportion",
+      "noteAz": "Nüanslı mövqe («largely agree... provided that») yüksək Task Response balı gətirir."
+    },
+    {
+      "excerptEn": "address the root cause of avoidable disease before complications arise",
+      "noteAz": "Akademik sabit birləşmə + aydın səbəb-nəticə əlaqəsi."
+    },
+    {
+      "excerptEn": "Instead of treating prevention and clinical care as rival priorities,",
+      "noteAz": "Yanlış ikili seçimdən qaçaraq yetkin, balanslı siyasət təklifi verir."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "tr",
+      "criterionAz": "Tapşırığa Tam Cavab (Task Response)",
+      "checkAz": "Sualın bütün hissələrinə aydın mövqe və konkret nümunələrlə cavab verdim."
+    },
+    {
+      "id": "cc",
+      "criterionAz": "Məntiqi Ardıcıllıq (Coherence & Cohesion)",
+      "checkAz": "Hər abzasın aydın giriş cümləsi var və fikirlər təbii bağlayıcılarla axır."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Ehtiyat (Lexical Resource)",
+      "checkAz": "Hədəf akademik sözlərdən və sabit birləşmələrdən ən azı 4-nü yerində işlətdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Çeşidlilik (Grammatical Range)",
+      "checkAz": "Mürəkkəb cümlələr, ehtiyatlı ifadələr (hedging) və düzgün zaman uzlaşması qurdum."
+    }
+  ]
+}

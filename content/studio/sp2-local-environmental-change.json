@@ -1,0 +1,127 @@
+{
+  "id": "sp2-local-environmental-change",
+  "mode": "speaking_part2",
+  "cefrLevel": "C1",
+  "titleAz": "Şəhərində Görmək İstədiyin Ekoloji Dəyişiklik",
+  "titleEn": "An Environmental Improvement You Want in Your City",
+  "topicAz": "Ətraf Mühit və Şəhər (Part 2–3)",
+  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Speaking Part 2–3",
+  "theme": "caspian",
+  "icon": "trees",
+  "estimatedMinutes": 8,
+  "targetWordCount": 160,
+  "promptEn": "Describe a practical environmental change you would like to see implemented in your neighborhood or city.",
+  "promptAz": "Məhəllənizdə və ya şəhərinizdə həyata keçirilməsini arzuladığınız praktik bir ekoloji dəyişikliyi təsvir edin.",
+  "cuePointsEn": [
+    "What environmental issue exists right now",
+    "What specific improvement you would introduce",
+    "How residents and local authorities could collaborate",
+    "What difference it would make in five years"
+  ],
+  "outlineStepsAz": [
+    {
+      "headingAz": "1. Problemi konkretləşdir (15–20 san)",
+      "tipAz": "Yay istisi, kölgə çatışmazlığı və ya məhəllə təkrar emalı kimi real yerli məsələ seçin.",
+      "starterEn": "If I could champion one practical environmental upgrade in my district, it would be..."
+    },
+    {
+      "headingAz": "2. Praktik təklif (40–45 san)",
+      "tipAz": "Şəhər yaşıllıq çətiri («urban canopy»), passiv sərinlətmə və ya avtobus elektrikləşməsini izah edin.",
+      "starterEn": "Specifically, expanding the urban canopy with drought-tolerant native trees would..."
+    },
+    {
+      "headingAz": "3. İcma iştirakı (30–35 san)",
+      "tipAz": "Sakinlərin və məktəblərin necə qoşula biləcəyini söyləyin.",
+      "starterEn": "Of course, success would hinge on local residents feeling genuine ownership..."
+    },
+    {
+      "headingAz": "4. Beşillik mənzərə (20–25 san)",
+      "tipAz": "Müsbət nəticəni şərti struktur («would + verb») ilə yekunlaşdırın.",
+      "starterEn": "Within five years, neighborhoods would reap the benefits of cooler streets and..."
+    }
+  ],
+  "targetVocab": [
+    {
+      "phraseEn": "urban canopy",
+      "az": "şəhər yaşıllıq çətiri",
+      "phoneticHintAz": "«Ö-bın KƏN-ı-pi» — kölgəli ağac örtüyü",
+      "lexemeId": "vlex_clm_urban_canopy"
+    },
+    {
+      "phraseEn": "drought-tolerant",
+      "az": "quraqlığa davamlı",
+      "phoneticHintAz": "«draut TOL-ı-rınt» — az su ilə inkişaf edən",
+      "lexemeId": "vlex_clm_drought_tolerant"
+    },
+    {
+      "phraseEn": "heatwave",
+      "az": "istilik dalğası",
+      "phoneticHintAz": "«HİT-weyv» — uzun sürən qızmar dövr",
+      "lexemeId": "vlex_clm_heatwave"
+    },
+    {
+      "phraseEn": "hinge on",
+      "az": "birbaşa asılı olmaq",
+      "phoneticHintAz": "«hinc on» — əsas şərtə bağlı olmaq",
+      "lexemeId": "vlex_pva_hinge_on"
+    },
+    {
+      "phraseEn": "mental wellbeing",
+      "az": "psixoloji rifah",
+      "phoneticHintAz": "«MEN-tıl wel-Bİ-in» — emosional rahatlıq",
+      "lexemeId": "vlex_bio_mental_wellbeing"
+    },
+    {
+      "phraseEn": "passive cooling",
+      "az": "passiv sərinlətmə",
+      "phoneticHintAz": "«PƏS-iv KU-lin» — təbii kölgə və havalandırma",
+      "lexemeId": "vlex_clm_passive_cooling"
+    }
+  ],
+  "followUpQuestionsEn": [
+    "Part 3: Who bears greater responsibility for greener cities: individual residents or municipal governments?",
+    "Part 3: Why do some well-intentioned environmental policies face public resistance at first?"
+  ],
+  "modelAnswerParagraphs": [
+    "If I could introduce one practical environmental upgrade in my district, it would be a neighborhood-wide shaded street program. Every July, whenever a prolonged summer heatwave hits, wide asphalt sidewalks become so hot that elderly residents and young parents simply stop walking outdoors until sunset.",
+    "Instead of planting ornamental lawns that waste water, the municipality could systematically expand our urban canopy using drought-tolerant native trees — such as plane trees, olives, and mulberries — paired with drip watering beneath permeable paving stones. That kind of natural passive cooling can drop street-level temperatures dramatically while reducing apartment air-conditioning bills.",
+    "Naturally, keeping young saplings healthy would hinge on community care rather than contractors alone. Local schools and courtyard committees could adopt newly planted blocks, turning weekend tree care into a shared civic habit.",
+    "Within five years, shaded walking routes would not only clean dusty air and cut electricity peaks, they would visibly lift everyday mental wellbeing by bringing neighbors back onto lively evening streets."
+  ],
+  "modelAnnotations": [
+    {
+      "excerptEn": "If I could introduce one practical environmental upgrade",
+      "noteAz": "İkinci şərt budaq cümləsi («If I could... it would be») hipotez suallarında təbii səslənir."
+    },
+    {
+      "excerptEn": "expand our urban canopy using drought-tolerant native trees",
+      "noteAz": "Dəqiq mövzu leksikası — IELTS Band 8 Lexical Resource üçün ideal nümunə."
+    },
+    {
+      "excerptEn": "would hinge on community care rather than contractors alone",
+      "noteAz": "C1 frazeoloji feil («hinge on») cavabı akademik-təbii balansda saxlayır."
+    }
+  ],
+  "rubricChecks": [
+    {
+      "id": "fc",
+      "criterionAz": "Səlislik və Axıcılıq (Fluency & Coherence)",
+      "checkAz": "Uzun fasiləsiz danışdım və hadisəni məntiqi ardıcıllıqla bağladım."
+    },
+    {
+      "id": "lr",
+      "criterionAz": "Leksik Zənginlik (Lexical Resource)",
+      "checkAz": "Hədəf idiom və təbii ifadələrdən ən azı 4-nü məcbur etmədən istifadə etdim."
+    },
+    {
+      "id": "gr",
+      "criterionAz": "Qrammatik Dəqiqlik (Grammatical Range)",
+      "checkAz": "Keçmiş, indiki və şərt strukturlarını (would / if / used to) qarışdıraraq işlətdim."
+    },
+    {
+      "id": "pr",
+      "criterionAz": "Tələffüz və İntonasiya (Pronunciation)",
+      "checkAz": "Model cavabı dinləyib vurğulu sözləri və fasilələri ucadan təkrarladım."
+    }
+  ]
+}
