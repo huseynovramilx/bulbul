@@ -30,7 +30,7 @@ import { VocabIllustration } from "@/components/VocabIllustration";
 
 type ActiveTab = "core" | "packs";
 type PrimaryFilter = "all" | "weak" | CefrLevel;
-type PackCefrFilter = "all" | CefrLevel;
+type PackCefrFilter = "all" | CefrLevel | "bonus";
 
 const PAGE_SIZE = 40;
 
@@ -150,7 +150,7 @@ export default function VocabularyPage() {
     const seen = new Set<CefrLevel>();
     const ordered: CefrLevel[] = [];
     for (const p of VOCAB_PACK_CATALOG) {
-      if (!seen.has(p.cefrLevel)) {
+      if (!p.isBonus && !seen.has(p.cefrLevel)) {
         seen.add(p.cefrLevel);
         ordered.push(p.cefrLevel);
       }
@@ -158,11 +158,18 @@ export default function VocabularyPage() {
     return ordered;
   }, []);
 
+  const bonusPackCount = useMemo(
+    () => VOCAB_PACK_CATALOG.filter((p) => p.isBonus).length,
+    []
+  );
+
   const filteredPacks = useMemo(() => {
     const q = packQuery.trim().toLocaleLowerCase("az");
     return VOCAB_PACK_CATALOG.filter((p) => {
-      if (packCefrFilter !== "all" && p.cefrLevel !== packCefrFilter) {
-        return false;
+      if (packCefrFilter === "bonus") {
+        if (!p.isBonus) return false;
+      } else if (packCefrFilter !== "all") {
+        if (p.isBonus || p.cefrLevel !== packCefrFilter) return false;
       }
       if (q) {
         return (
@@ -170,7 +177,8 @@ export default function VocabularyPage() {
           p.titleEn.toLowerCase().includes(q) ||
           p.descriptionAz.toLocaleLowerCase("az").includes(q) ||
           p.ieltsBandHintAz.toLocaleLowerCase("az").includes(q) ||
-          p.cefrLevel.toLowerCase().includes(q)
+          (!p.isBonus && p.cefrLevel.toLowerCase().includes(q)) ||
+          (p.isBonus && "bonus əlavə".includes(q))
         );
       }
       return true;
@@ -383,7 +391,7 @@ export default function VocabularyPage() {
               {packCefrLevels.map((lvl) => {
                 const active = packCefrFilter === lvl;
                 const count = VOCAB_PACK_CATALOG.filter(
-                  (p) => p.cefrLevel === lvl
+                  (p) => !p.isBonus && p.cefrLevel === lvl
                 ).length;
                 return (
                   <button
@@ -401,6 +409,21 @@ export default function VocabularyPage() {
                   </button>
                 );
               })}
+
+              {bonusPackCount > 0 && (
+                <button
+                  type="button"
+                  id="pack-cefr-bonus"
+                  className="chip-pill"
+                  aria-pressed={packCefrFilter === "bonus"}
+                  onClick={() => setPackCefrFilter("bonus")}
+                >
+                  {packCefrFilter === "bonus" && (
+                    <Check size={13} strokeWidth={3} />
+                  )}
+                  <span>✨ Bonus ({bonusPackCount})</span>
+                </button>
+              )}
             </div>
 
             {filteredPacks.length === 0 ? (
@@ -478,7 +501,9 @@ export default function VocabularyPage() {
                               border: `1px solid ${colors.border}`,
                             }}
                           >
-                            CEFR {pack.cefrLevel}
+                            {pack.isBonus
+                              ? "✨ Bonus Lüğət"
+                              : `CEFR ${pack.cefrLevel}`}
                           </span>
                           <span
                             style={{
@@ -776,11 +801,7 @@ export default function VocabularyPage() {
                                   padding: "2px 7px",
                                   borderRadius: 999,
                                   backgroundColor:
-                                    lexCefr === "C2"
-                                      ? "var(--copper-50)"
-                                      : lexCefr === "C1"
-                                      ? "var(--plum-50)"
-                                      : lexCefr === "B2"
+                                    lexCefr === "B2"
                                       ? "var(--lapis-50)"
                                       : lexCefr === "B1"
                                       ? "var(--pomegranate-50)"
@@ -788,11 +809,7 @@ export default function VocabularyPage() {
                                       ? "var(--saffron-50)"
                                       : "var(--brand-50)",
                                   color:
-                                    lexCefr === "C2"
-                                      ? "var(--copper-600)"
-                                      : lexCefr === "C1"
-                                      ? "var(--plum-600)"
-                                      : lexCefr === "B2"
+                                    lexCefr === "B2"
                                       ? "var(--lapis-600)"
                                       : lexCefr === "B1"
                                       ? "var(--pomegranate-600)"

@@ -1,12 +1,13 @@
 {
   "id": "c1-climate-sustainability",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "İqlim Siyasəti, Ekologiya və Enerji Keçidi",
   "titleEn": "Climate Policy, Ecology & Energy Transition",
-  "descriptionAz": "Karbonsuzlaşma, bərpaolunan şəbəkələr, dairəvi iqtisadiyyat və biomüxtəliflik üzrə 50 C1 ifadəsi.",
+  "descriptionAz": "Karbonsuzlaşma, bərpaolunan şəbəkələr, dairəvi iqtisadiyyat və biomüxtəliflik üzrə 50 B2 ifadəsi.",
   "theme": "caspian",
   "icon": "leaf",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Climate",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • İqlim & Enerji",
   "words": [
     {
       "id": "vlex_clm_decarbonization",

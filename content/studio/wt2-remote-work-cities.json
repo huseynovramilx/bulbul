@@ -1,11 +1,11 @@
 {
   "id": "wt2-remote-work-cities",
   "mode": "writing_task2",
-  "cefrLevel": "B2",
+  "cefrLevel": "B1",
   "titleAz": "Uzaqdan İşin Şəhərlərə və Cəmiyyətə Təsiri",
   "titleEn": "How Remote & Hybrid Work Reshapes Cities",
   "topicAz": "İş Həyatı və Şəhər Cəmiyyəti",
-  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Task 2 Advantages",
+  "ieltsBandHintAz": "IELTS 4.5 → 5.0 • Task 2 Advantages",
   "theme": "lapis",
   "icon": "city",
   "estimatedMinutes": 25,
@@ -106,7 +106,7 @@
     },
     {
       "excerptEn": "improves housing affordability and can even slow rural depopulation",
-      "noteAz": "İki C1 demoqrafiya terminini təbii səbəb-nəticə zəncirində birləşdirir."
+      "noteAz": "İki mövzu terminini təbii səbəb-nəticə zəncirində birləşdirir."
     },
     {
       "excerptEn": "Overall, the savings in time, commuting emissions, and regional vitality make this transformation distinctly positive.",

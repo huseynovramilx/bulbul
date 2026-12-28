@@ -1,12 +1,13 @@
 {
   "id": "a2-city-transport",
   "cefrLevel": "A2",
+  "isBonus": false,
   "titleAz": "Şəhər, Nəqliyyat və İstiqamətlər",
   "titleEn": "City, Transport & Directions",
   "descriptionAz": "Küçələr, ictimai nəqliyyat, yol işarələri və şəhər məkanları üzrə 50 əsas A2 sözü.",
   "theme": "lapis",
   "icon": "bus",
-  "ieltsBandHintAz": "Gündəlik A2 • IELTS 3.5 → 4.5",
+  "ieltsBandHintAz": "Gündəlik A2 • IELTS < 4.0 → 4.0",
   "words": [
     {
       "id": "vlex_city_avenue",

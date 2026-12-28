@@ -1,12 +1,13 @@
 {
   "id": "c1-law-ethics",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
+  "isBonus": true,
   "titleAz": "Hüquq, Etika və İnsan Haqları",
   "titleEn": "Law, Ethics & Human Rights",
-  "descriptionAz": "Məhkəmə prosesi, ədalət prinsipləri, mülkiyyət hüququ və müasir etik dilemmalar üçün 50 C1 sözü.",
+  "descriptionAz": "Məhkəmə terminologiyası, ədalət prinsipləri, mülkiyyət hüququ və etik dilemmalar üçün 50 əlavə söz.",
   "theme": "pomegranate",
   "icon": "shield",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Law & Ethics",
+  "ieltsBandHintAz": "Bonus • Hüquq & Etika",
   "words": [
     {
       "id": "vlex_law_jurisprudence",

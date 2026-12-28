@@ -1,12 +1,13 @@
 {
   "id": "c1-ai-future-work",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Süni İntellekt, Avtomatlaşdırma və Gələcək İş",
   "titleEn": "AI, Automation & the Future of Work",
-  "descriptionAz": "Generativ süni intellekt, alqoritmik etika, kibertəhlükəsizlik və müasir iş modelləri üçün 50 C1 ifadəsi.",
+  "descriptionAz": "Generativ süni intellekt, alqoritmik etika, kibertəhlükəsizlik və müasir iş modelləri üçün 50 B2 ifadəsi.",
   "theme": "indigo",
   "icon": "laptop",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Tech & Work",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Texnologiya & İş",
   "words": [
     {
       "id": "vlex_aif_generative_ai",

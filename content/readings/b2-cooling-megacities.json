@@ -5,7 +5,7 @@
   "titleAz": "Meqaşəhərləri Sərinlətmək: İstilik Adaları və Yaşıl Qurşaqlar",
   "summaryAz": "Şəhərləşmə, istilik adası effekti, yaşıl məkanlar və davamlı infrastruktur haqqında IELTS B2 mətni.",
   "topic": "cities",
-  "ieltsBandHintAz": "IELTS Reading • Band 6.5 → 7.5",
+  "ieltsBandHintAz": "B2 Qısa Oxu • IELTS 5.5 → 6.0",
   "theme": "copper",
   "icon": "city",
   "estimatedMinutes": 5,
@@ -136,10 +136,10 @@
     {
       "id": "r8-q2",
       "type": "true_false_ng",
-      "statementEn": "Using more air conditioners completely solves urban street heat without any negative side effects.",
+      "statementEn": "Expanding air-conditioning use lowers street-level temperatures across dense city districts.",
       "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
       "correctAnswer": "False",
-      "explanationAz": "2-ci abzasda kondisionerlərin elektrik şəbəkəsini yüklədiyi və çıxan isti havanın küçələri daha da qızdırdığı («double-edged sword») qeyd olunur."
+      "explanationAz": "2-ci abzasda kondisionerlərdən çıxan tullantı istiliyin izdihamlı küçələri daha da qızdırdığı («warms crowded streets even further») bildirilir."
     },
     {
       "id": "r8-q3",
@@ -156,9 +156,9 @@
       "promptAz": "Mətndəki bu akademik ifadənin ən dəqiq parafrazını seçin:",
       "options": [
         "Depending only on air conditioning creates new drawbacks alongside its benefits.",
-        "Mechanical cooling devices break down twice as quickly during winter.",
-        "Cities should ban every electric fan from residential apartments.",
-        "Nature-based cooling works only in small coastal villages."
+        "Air-conditioning systems cool outdoor streets just as effectively as indoor rooms.",
+        "Mechanical cooling reduces summer electricity peaks across metropolitan grids.",
+        "Older residents benefit less from shaded parks than from dark asphalt streets."
       ],
       "correctAnswer": "Depending only on air conditioning creates new drawbacks alongside its benefits.",
       "explanationAz": "«a double-edged sword» = həm faydası, həm də mənfi təsiri olan həll («new drawbacks alongside its benefits»)."
@@ -169,7 +169,7 @@
       "promptAz": "Mətndən İKİ SÖZ yazaraq xülasəni tamamlayın:",
       "sentenceBefore": "Simultaneous air conditioner demand during heatwaves places heavy strain on the",
       "sentenceAfter": ".",
-      "hintAz": "İpucu: elektrik şəbəkəsi (p... g...)",
+      "hintAz": "İpucu: 2-ci abzasda enerjini paylayan ümumi sistem (2 söz)",
       "correctAnswer": "power grid",
       "explanationAz": "2-ci abzas: «as millions of air conditioners strain the power grid simultaneously.»"
     }

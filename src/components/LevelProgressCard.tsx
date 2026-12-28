@@ -32,7 +32,7 @@ export function LevelProgressCard({
       : 0;
   const initialPct =
     transition && transition.after.scale === levelInfo.scale
-      ? leveledUp
+      ? leveledUp && !levelInfo.isMaxLevel
         ? 0
         : transition.before.percentToNext
       : levelInfo.percentToNext;
@@ -66,7 +66,7 @@ export function LevelProgressCard({
       };
 
   const toggleTargetLabel =
-    levelInfo.scale === "cefr" ? "IELTS / 9.0" : "A1–C2";
+    levelInfo.scale === "cefr" ? "IELTS Hədəf" : "A1–B2";
 
   return (
     <div className={embedded ? undefined : "card"} style={containerStyle}>
@@ -246,9 +246,10 @@ export function LevelProgressCard({
               cursor: "pointer",
               flexShrink: 0,
             }}
-            title="Səviyyə şkalasını dəyiş (A1–C2 / IELTS)"
+            aria-label={`${toggleTargetLabel} — şkalanı dəyiş`}
+            title="Səviyyə şkalasını dəyiş (A1–B2 / IELTS)"
           >
-            <ArrowLeftRight size={12} />
+            <ArrowLeftRight size={12} aria-hidden="true" />
             <span>{toggleTargetLabel}</span>
           </button>
         )}
@@ -269,13 +270,13 @@ const SCALE_OPTIONS: Array<{
 }> = [
   {
     value: "cefr",
-    titleAz: "A1 – C2",
+    titleAz: "A1 – B2",
     descAz: "Ümumi İngiliscə (CEFR)",
   },
   {
     value: "ielts",
-    titleAz: "IELTS / 9.0",
-    descAz: "9.0 bal üzərindən",
+    titleAz: "IELTS Hədəf",
+    descAz: "< 4.0 təməl → 6.0 hədəf",
   },
 ];
 
@@ -298,8 +299,8 @@ export function LevelScaleSettingCard({
             marginTop: 2,
           }}
         >
-          İrəliləyişini Ümumi İngiliscə (A1–C2) və ya IELTS (9.0 üzərindən)
-          şkalası ilə izlə.
+          İrəliləyişini Ümumi İngiliscə (A1–B2) və ya IELTS (&lt; 4.0 təməl →
+          6.0 hədəf) şkalası ilə izlə.
         </p>
       </div>
 

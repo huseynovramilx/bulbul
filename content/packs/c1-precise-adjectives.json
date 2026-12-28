@@ -1,12 +1,13 @@
 {
   "id": "c1-precise-adjectives",
-  "cefrLevel": "C1",
-  "titleAz": "C1 Dəqiq Sifətlər və Nüanslı Təsvirlər",
-  "titleEn": "C1 Precision Adjectives & Nuanced Description",
-  "descriptionAz": "«Good, big, hard» kimi sadə sözləri əvəz edib IELTS Lexical Resource balını Band 8-ə qaldıran 50 seçmə C1 sifəti.",
+  "cefrLevel": "B2",
+  "isBonus": true,
+  "titleAz": "Dəqiq Akademik Sifətlər və Təsvirlər",
+  "titleEn": "Precision Adjectives & Nuanced Description",
+  "descriptionAz": "«Good, big, hard» kimi sadə sözləri əvəz edən 50 əlavə rəsmi və akademik sifət.",
   "theme": "plum",
   "icon": "sparkles",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Lexis",
+  "ieltsBandHintAz": "Bonus • Akademik Sifətlər",
   "words": [
     {
       "id": "vlex_adj_ubiquitous",

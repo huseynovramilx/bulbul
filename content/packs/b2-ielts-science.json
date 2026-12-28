@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-science",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Elm, Süni İntellekt və İnnovasiya",
   "titleEn": "Science, AI & Innovation",
   "descriptionAz": "Elmi metod, avtomatlaşdırma, biotexnologiya və süni intellekt mövzuları üçün 50 B2 sözü.",
   "theme": "indigo",
   "icon": "lightbulb",
-  "ieltsBandHintAz": "IELTS 6.5 → 8.0 • Akademik",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Elm & Texnologiya",
   "words": [
     {
       "id": "vlex_sci_automation",

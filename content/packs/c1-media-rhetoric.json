@@ -1,12 +1,13 @@
 {
   "id": "c1-media-rhetoric",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Media, Jurnalistika və İnandırma Ritorikası",
   "titleEn": "Media, Journalism & Persuasive Rhetoric",
-  "descriptionAz": "Fakt yoxlaması, rəqəmsal informasiya mühiti, mətbuat modelləri və ritorik üsullar üçün 50 C1 sözü.",
+  "descriptionAz": "Fakt yoxlaması, rəqəmsal informasiya mühiti, mətbuat modelləri və ritorik üsullar üçün 50 B2 sözü.",
   "theme": "copper",
   "icon": "newspaper",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Media",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Media & İnformasiya",
   "words": [
     {
       "id": "vlex_mdr_ad_revenue",

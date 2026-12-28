@@ -371,7 +371,7 @@ export function StudioPlayerClient({ prompt }: StudioPlayerClientProps) {
               }}
             >
               <BookOpen size={17} />
-              Band 8.0 model cavaba yenidən bax
+              Nümunə cavaba yenidən bax
             </button>
 
             <Link
@@ -743,7 +743,7 @@ export function StudioPlayerClient({ prompt }: StudioPlayerClientProps) {
             <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
               <Sparkles size={16} color="var(--brand-600)" />
               <h2 style={{ fontSize: "0.92rem", fontWeight: 900 }}>
-                Hədəf Band 8.0 Sözləri
+                Hədəf İfadələr və Sözlər
               </h2>
             </div>
             <span
@@ -904,7 +904,7 @@ export function StudioPlayerClient({ prompt }: StudioPlayerClientProps) {
             }}
           >
             <span style={{ fontSize: "0.92rem", fontWeight: 900 }}>
-              🧭 Band 8.0 Struktur Planı (4 addım)
+              🧭 IELTS Struktur Planı (4 addım)
             </span>
             {showOutline ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
           </button>
@@ -1058,7 +1058,7 @@ export function StudioPlayerClient({ prompt }: StudioPlayerClientProps) {
             rows={isWriting ? 10 : 6}
             placeholder={
               isWriting
-                ? "Start writing your IELTS Task 2 essay here. Try weaving in at least 4 target Band 8.0 phrases..."
+                ? "Start writing your IELTS Task 2 essay here. Try weaving in at least 4 target phrases..."
                 : "Write bullet notes or key sentences for your 2-minute talk, then practice speaking aloud with the timer..."
             }
             style={{
@@ -1169,7 +1169,7 @@ export function StudioPlayerClient({ prompt }: StudioPlayerClientProps) {
           ))}
         </section>
 
-        {/* Band 8.0 Model Response + Shadowing Audio */}
+        {/* Model Response + Shadowing Audio */}
         <section
           className="card"
           style={{
@@ -1189,7 +1189,7 @@ export function StudioPlayerClient({ prompt }: StudioPlayerClientProps) {
           >
             <div>
               <h2 style={{ fontSize: "0.94rem", fontWeight: 900 }}>
-                ⭐ Band 8.0 Model Cavab &amp; Audio
+                ⭐ Nümunə Cavab &amp; Audio
               </h2>
               <div
                 style={{
@@ -1384,7 +1384,7 @@ export function StudioPlayerClient({ prompt }: StudioPlayerClientProps) {
                     color: "var(--lapis-600)",
                   }}
                 >
-                  🔍 Niyə bu cavab Band 8.0 alır?
+                  🔍 Niyə bu nümunə cavab güclüdür?
                 </div>
                 {prompt.modelAnnotations.map((ann) => (
                   <div

@@ -107,12 +107,10 @@ const CEFR_TIER_META: Record<
   CefrLevel,
   { nameAz: string; ieltsRangeAz: string }
 > = {
-  A1: { nameAz: "Başlanğıc", ieltsRangeAz: "IELTS 1.0 → 3.0" },
-  A2: { nameAz: "Təməl", ieltsRangeAz: "IELTS 3.0 → 4.0" },
-  B1: { nameAz: "Orta", ieltsRangeAz: "IELTS 4.0 → 5.5" },
-  B2: { nameAz: "Yuxarı Orta", ieltsRangeAz: "IELTS 5.5 → 7.0" },
-  C1: { nameAz: "İrəli", ieltsRangeAz: "IELTS 7.0 → 8.5" },
-  C2: { nameAz: "Sərbəst", ieltsRangeAz: "IELTS 8.5 → 9.0" },
+  A1: { nameAz: "Başlanğıc", ieltsRangeAz: "IELTS < 4.0 (Başlanğıc)" },
+  A2: { nameAz: "Təməl", ieltsRangeAz: "IELTS < 4.0 → 4.0" },
+  B1: { nameAz: "Orta", ieltsRangeAz: "IELTS 4.0 → 5.0" },
+  B2: { nameAz: "Yuxarı Orta", ieltsRangeAz: "IELTS 5.0 → 6.0" },
 };
 
 export const CEFR_TIER_GROUPS: CefrTierGroup[] = CEFR_LEVEL_VALUES.flatMap(

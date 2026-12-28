@@ -1,11 +1,11 @@
 {
   "id": "sp2-inspiring-mentor-teacher",
   "mode": "speaking_part2",
-  "cefrLevel": "B2",
+  "cefrLevel": "B1",
   "titleAz": "Sənə İlham Verən Müəllim və ya Mentor",
   "titleEn": "A Teacher or Mentor Who Inspired You",
   "topicAz": "İnsanlar və Təhsil (Part 2–3)",
-  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Speaking Part 2",
+  "ieltsBandHintAz": "IELTS 4.5 → 5.0 • Speaking Part 2",
   "theme": "caspian",
   "icon": "graduation",
   "estimatedMinutes": 8,
@@ -91,7 +91,7 @@
   "modelAnnotations": [
     {
       "excerptEn": "Despite having published two books himself, he was remarkably down to earth",
-      "noteAz": "«Despite + having + V3» mürəkkəb qrammatik quruluşu Band 8+ balı dəstəkləyir."
+      "noteAz": "«Despite + having + V3» mürəkkəb qrammatik quruluşu yüksək qrammatik çeşidliliyi dəstəkləyir."
     },
     {
       "excerptEn": "completely flipped that script",

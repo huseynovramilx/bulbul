@@ -1,12 +1,13 @@
 {
   "id": "c1-medicine-bioethics",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
+  "isBonus": true,
   "titleAz": "Müasir Tibb, Genetika və Bioetika",
   "titleEn": "Modern Medicine, Genetics & Bioethics",
-  "descriptionAz": "Klinik tədqiqatlar, epidemiologiya, genomika, ictimai səhiyyə və tibbi etika üçün 50 C1 sözü.",
+  "descriptionAz": "Klinik tədqiqatlar, epidemiologiya, genomika, ictimai səhiyyə və tibbi etika üçün 50 əlavə söz.",
   "theme": "pomegranate",
   "icon": "stethoscope",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Medicine",
+  "ieltsBandHintAz": "Bonus • Tibb & Bioetika",
   "words": [
     {
       "id": "vlex_bio_endocrinology",

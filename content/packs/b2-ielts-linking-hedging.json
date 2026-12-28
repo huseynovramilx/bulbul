@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-linking-hedging",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "IELTS Bağlayıcılar, Ehtiyatlı İfadələr və Parafraz",
   "titleEn": "IELTS Discourse Markers & Hedging",
-  "descriptionAz": "Band 7.0+ yazı axıcılığı, müqayisə, ziddiyyət və balanslı rəy üçün 50 seçmə ifadə.",
+  "descriptionAz": "IELTS B2 yazı axıcılığı, müqayisə, ziddiyyət və balanslı rəy üçün 50 seçmə ifadə.",
   "theme": "lapis",
   "icon": "link",
-  "ieltsBandHintAz": "IELTS 7.0 → 8.5 • Cohesion",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Bağlayıcılar",
   "words": [
     {
       "id": "vlex_lnk_nonetheless",
@@ -49,7 +50,7 @@
       "en": "notwithstanding",
       "az": "baxmayaraq ki (rəsmi)",
       "ipa": "/ˌnɒtwɪθˈstændɪŋ/",
-      "phoneticHintAz": "«not-wiz-STƏN-din» — çox rəsmi IELTS Band 8 bağlayıcısı",
+      "phoneticHintAz": "«not-wiz-STƏN-din» — çox rəsmi rəsmi IELTS bağlayıcısı",
       "partOfSpeech": "preposition",
       "icon": "scale",
       "collocationEn": "notwithstanding the cost",
@@ -343,7 +344,7 @@
       "en": "predominantly",
       "az": "əsasən (üstünlük təşkil edərək)",
       "ipa": "/prɪˈdɒmɪnəntli/",
-      "phoneticHintAz": "«pri-DOM-i-nınt-li» — «mostly» sözünün Band 7+ sinonimi",
+      "phoneticHintAz": "«pri-DOM-i-nınt-li» — «mostly» sözünün akademik B2 sinonimi",
       "partOfSpeech": "adverb",
       "icon": "layers",
       "collocationEn": "predominantly urban",

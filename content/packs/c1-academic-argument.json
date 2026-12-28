@@ -1,12 +1,13 @@
 {
   "id": "c1-academic-argument",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
+  "isBonus": true,
   "titleAz": "Akademik Arqumentasiya və Tənqidi Mühakimə",
   "titleEn": "Academic Argumentation & Critical Reasoning",
-  "descriptionAz": "IELTS Writing Task 2 və akademik esselərdə güclü tezis, əks-arqument və məntiqi qiymətləndirmə üçün 50 C1 sözü.",
+  "descriptionAz": "Akademik məqalə və esselərdə tezis, əks-arqument və məntiqi qiymətləndirmə üçün 50 əlavə akademik söz.",
   "theme": "indigo",
   "icon": "scale",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Argument",
+  "ieltsBandHintAz": "Bonus • Akademik Arqument",
   "words": [
     {
       "id": "vlex_arg_premise",

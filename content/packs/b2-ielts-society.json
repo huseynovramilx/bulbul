@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-society",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Media, Cəmiyyət və Qloballaşma",
   "titleEn": "Media, Society & Globalization",
   "descriptionAz": "Media savadlılığı, demoqrafiya, miqrasiya və sosial trendlər üzrə 50 IELTS B2 sözü.",
   "theme": "plum",
   "icon": "globe",
-  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Cəmiyyət & Media",
   "words": [
     {
       "id": "vlex_soc_misinformation",

@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-export const CEFR_LEVEL_VALUES = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
+export const CEFR_LEVEL_VALUES = ["A1", "A2", "B1", "B2"] as const;
 export const CefrLevelSchema = z.enum(CEFR_LEVEL_VALUES);
 export type CefrLevel = z.infer<typeof CefrLevelSchema>;
 

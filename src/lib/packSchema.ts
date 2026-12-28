@@ -35,6 +35,7 @@ export type PackWord = z.infer<typeof PackWordSchema>;
 export const VocabPackMetaSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   cefrLevel: CefrLevelSchema,
+  isBonus: z.boolean().default(false),
   titleAz: z.string().min(1),
   titleEn: z.string().min(1),
   descriptionAz: z.string().min(1),
@@ -50,6 +51,7 @@ export type VocabPackMeta = z.infer<typeof VocabPackMetaSchema>;
 export const VocabPackSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   cefrLevel: CefrLevelSchema,
+  isBonus: z.boolean().default(false),
   titleAz: z.string().min(1),
   titleEn: z.string().min(1),
   descriptionAz: z.string().min(1),

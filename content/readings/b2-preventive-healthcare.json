@@ -5,7 +5,7 @@
   "titleAz": "Yaşlanan Əhali üçün Profilaktik Səhiyyə",
   "summaryAz": "Orta ömür uzunluğu, oturaq həyat tərzi, erkən diaqnoz və ictimai səhiyyə xərcləri barədə IELTS B2 mətni.",
   "topic": "health",
-  "ieltsBandHintAz": "IELTS Reading • Band 6.5 → 8.0",
+  "ieltsBandHintAz": "B2 Qısa Oxu • IELTS 5.5 → 6.0",
   "theme": "pomegranate",
   "icon": "stethoscope",
   "estimatedMinutes": 5,
@@ -156,9 +156,9 @@
       "promptAz": "Bu ifadənin ən dəqiq parafrazını seçin:",
       "options": [
         "Daily spaces that encourage movement for people who sit at desks all day.",
-        "Strict office policies that forbid workers from taking lunch breaks.",
-        "Hospital wards reserved exclusively for retired athletes.",
-        "Medical prescriptions designed to cure seasonal allergies."
+        "Outpatient clinics that treat acute emergencies inside office buildings.",
+        "Workplace rules that shorten retirement age for desk employees.",
+        "Hospital programs focused primarily on post-surgery recovery."
       ],
       "correctAnswer": "Daily spaces that encourage movement for people who sit at desks all day.",
       "explanationAz": "«sedentary office routines» = masa arxasında oturaq iş rejimi; «counter» = onu tarazlayan və hərəkəti təşviq edən mühit."
@@ -169,7 +169,7 @@
       "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
       "sentenceBefore": "Routine community",
       "sentenceAfter": "detects warning signs years before major emergencies occur.",
-      "hintAz": "İpucu: profilaktik müayinə (s...)",
+      "hintAz": "İpucu: 2-ci abzasda erkən əlamətləri üzə çıxaran müntəzəm yoxlama",
       "correctAnswer": "screening",
       "explanationAz": "2-ci abzas: «Routine community screening catches early warning signs years before a heart attack occurs...»"
     }

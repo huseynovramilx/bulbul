@@ -1,12 +1,13 @@
 {
   "id": "a2-home-everyday",
-  "cefrLevel": "A2",
+  "cefrLevel": "A1",
+  "isBonus": false,
   "titleAz": "Ev, Məişət və Gündəlik Həyat",
   "titleEn": "Home, Chores & Everyday Life",
-  "descriptionAz": "Otaqlar, mətbəx avadanlıqları, mebel və gündəlik ev işləri üçün 50 praktik A2 sözü.",
+  "descriptionAz": "Otaqlar, mətbəx avadanlıqları, mebel və gündəlik ev işləri üçün 50 praktik A1 sözü.",
   "theme": "saffron",
   "icon": "home",
-  "ieltsBandHintAz": "Gündəlik A2 • IELTS 3.5 → 4.5",
+  "ieltsBandHintAz": "Təməl A1 • IELTS < 4.0 hazırlıq",
   "words": [
     {
       "id": "vlex_home_kitchen",

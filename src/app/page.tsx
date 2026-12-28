@@ -45,6 +45,11 @@ export default function HomePage() {
   const lastActiveDate = useLearnerStore((s) => s.lastActiveDate);
   const streakFreezes = useLearnerStore((s) => s.streakFreezes);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
+  const completedReadings = useLearnerStore((s) => s.completedReadings);
+  const completedStudioPrompts = useLearnerStore(
+    (s) => s.completedStudioPrompts
+  );
+  const srs = useLearnerStore((s) => s.srs);
   const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
   const levelScale = useLearnerStore((s) => s.levelScale);
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
@@ -64,6 +69,9 @@ export default function HomePage() {
     completedLessons,
     unlockedUnit,
     scale: levelScale,
+    srs,
+    completedReadings,
+    completedStudioPrompts,
   });
 
   const handleStartFromScratch = () => {

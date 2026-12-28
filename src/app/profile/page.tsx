@@ -114,6 +114,9 @@ export default function ProfilePage() {
     completedLessons,
     unlockedUnit,
     scale: levelScale,
+    srs,
+    completedReadings,
+    completedStudioPrompts,
   });
   const liveStreak = computeLiveStreak({
     currentStreak,

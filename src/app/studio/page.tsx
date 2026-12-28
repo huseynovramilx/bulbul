@@ -149,7 +149,7 @@ export default function StudioCatalogPage() {
                 color: "var(--brand-600)",
               }}
             >
-              Band 7.0 → 8.5 Yazı və Danışıq Məşqi
+              IELTS 4.5 → 6.0 Yazı və Danışıq Məşqi
             </h2>
           </div>
           <p
@@ -160,8 +160,8 @@ export default function StudioCatalogPage() {
               lineHeight: 1.45,
             }}
           >
-            Hər tapşırıqda 4 addımlıq struktur planı, canlı B2–C1 söz izləyicisi,
-            Danışıq taymeri, Band 8.0 model cavab + audio kölgələmə və 4 meyarlı
+            Hər tapşırıqda 4 addımlıq struktur planı, canlı B1–B2 söz izləyicisi,
+            Danışıq taymeri, nümunə cavab + audio kölgələmə və 4 meyarlı
             özünüqiymətləndirmə mövcuddur.
           </p>
           <div
@@ -256,7 +256,7 @@ export default function StudioCatalogPage() {
             id="studio-search-input"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Mövzu və ya səviyyə axtar (məs. AI, turizm, C1)..."
+            placeholder="Mövzu və ya səviyyə axtar (məs. AI, turizm, B2)..."
             style={{
               width: "100%",
               padding: "10px 12px 10px 36px",

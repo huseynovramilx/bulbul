@@ -1,11 +1,11 @@
 {
   "id": "sp2-difficult-decision-growth",
   "mode": "speaking_part2",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
   "titleAz": "Səni Böyüdən Çətin Qərar",
   "titleEn": "A Difficult Decision That Helped You Grow",
   "topicAz": "Qərarvermə və Psixologiya (Part 2–3)",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Speaking Part 2–3",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Speaking Part 2–3",
   "theme": "copper",
   "icon": "compass",
   "estimatedMinutes": 8,
@@ -91,7 +91,7 @@
   "modelAnnotations": [
     {
       "excerptEn": "For several weeks, I felt genuinely ambivalent",
-      "noteAz": "Dəqiq emosional C1 sifəti («ambivalent») sadə «confused» əvəzinə Band 8 təsiri yaradır."
+      "noteAz": "Dəqiq emosional B2 sifəti («ambivalent») sadə «confused» əvəzinə dəqiq və təbii üslub yaradır."
     },
     {
       "excerptEn": "turned out to be a blessing in disguise",

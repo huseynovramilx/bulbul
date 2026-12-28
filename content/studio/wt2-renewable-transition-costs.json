@@ -1,11 +1,11 @@
 {
   "id": "wt2-renewable-transition-costs",
   "mode": "writing_task2",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
   "titleAz": "Yaşıl Enerji Keçidi və İqtisadi Ədalət",
   "titleEn": "Green Energy Transition & Economic Fairness",
   "topicAz": "İqlim və İqtisadiyyat",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Task 2 Discussion",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Task 2 Discussion",
   "theme": "walnut",
   "icon": "leaf",
   "estimatedMinutes": 25,
@@ -102,7 +102,7 @@
   "modelAnnotations": [
     {
       "excerptEn": "framing climate action against social welfare creates a false dichotomy",
-      "noteAz": "C1 arqumentasiya termini ilə essenin intellektual səviyyəsini dərhal Band 8-ə qaldırır."
+      "noteAz": "Akademik arqumentasiya termini ilə essenin arqument gücünü və aydınlığını artırır."
     },
     {
       "excerptEn": "so working communities do not bear the brunt of structural change",

@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-urban-housing",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Şəhərsalma, Mənzil və İnfrastruktur",
   "titleEn": "Urbanization, Housing & Infrastructure",
   "descriptionAz": "Şəhər planlaşdırması, mənzil bazarı, nəqliyyat sıxlığı və kommunal sistemlər üzrə 50 B2 sözü.",
   "theme": "copper",
   "icon": "city",
-  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Şəhərsalma",
   "words": [
     {
       "id": "vlex_urb_urbanization",

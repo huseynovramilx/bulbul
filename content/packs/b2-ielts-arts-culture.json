@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-arts-culture",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "İncəsənət, Ədəbiyyat və Mədəni İrs",
   "titleEn": "Arts, Literature & Cultural Heritage",
   "descriptionAz": "Bədii yaradıcılıq, ədəbi tənqid, memarlıq və mədəni irsin qorunması üzrə 50 yüksək səviyyəli B2 sözü.",
   "theme": "plum",
   "icon": "landmark",
-  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Arts & Heritage",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • İncəsənət & İrs",
   "words": [
     {
       "id": "vlex_art_aesthetic",

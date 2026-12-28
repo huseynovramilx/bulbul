@@ -18,11 +18,13 @@ describe("IELTS Writing & Speaking Studio Engine (studio.ts)", () => {
     expect(
       STUDIO_CATALOG.filter((p) => p.mode === "speaking_part2")
     ).toHaveLength(6);
-    expect(getStudioMetaById("wt2-ai-education-teachers")?.cefrLevel).toBe("C1");
+    expect(STUDIO_CATALOG.filter((p) => p.cefrLevel === "B1")).toHaveLength(4);
+    expect(STUDIO_CATALOG.filter((p) => p.cefrLevel === "B2")).toHaveLength(8);
+    expect(getStudioMetaById("wt2-ai-education-teachers")?.cefrLevel).toBe("B2");
     expect(getStudioMetaById("does-not-exist")).toBeUndefined();
   });
 
-  it("lazily loads all 12 prompts with Band 8.0 models, clean hints, verbatim annotations, and modeled target vocab", async () => {
+  it("lazily loads all 12 prompts with model responses, clean hints, verbatim annotations, and modeled target vocab", async () => {
     const rawIpaRe = /[ðθʃʒŋæʌɔʊɪɜɑ]/;
 
     for (const meta of STUDIO_CATALOG) {
@@ -113,15 +115,20 @@ describe("IELTS Writing & Speaking Studio Engine (studio.ts)", () => {
       })
     ).toBe(50);
 
-    const b2Recs = getRecommendedStudioPromptsForCefr("B2", 2);
-    expect(b2Recs).toHaveLength(2);
-    expect(b2Recs.map((r) => r.mode)).toEqual([
+    const b1Recs = getRecommendedStudioPromptsForCefr("B1", 2);
+    expect(b1Recs).toHaveLength(2);
+    expect(b1Recs.every((r) => r.cefrLevel === "B1")).toBe(true);
+    expect(b1Recs.map((r) => r.mode)).toEqual([
       "writing_task2",
       "speaking_part2",
     ]);
 
-    const c1Recs = getRecommendedStudioPromptsForCefr("C1", 2);
-    expect(c1Recs).toHaveLength(2);
-    expect(c1Recs.every((r) => r.cefrLevel === "C1")).toBe(true);
+    const b2Recs = getRecommendedStudioPromptsForCefr("B2", 2);
+    expect(b2Recs).toHaveLength(2);
+    expect(b2Recs.every((r) => r.cefrLevel === "B2")).toBe(true);
+    expect(b2Recs.map((r) => r.mode)).toEqual([
+      "writing_task2",
+      "speaking_part2",
+    ]);
   });
 });

@@ -5,7 +5,7 @@
   "titleAz": "Dayanıqlı Təchizat Zəncirləri və Yerli İstehsalçılar",
   "summaryAz": "Qlobal logistika, inflyasiya, anbar idarəetməsi və regional biznes strategiyası haqqında IELTS B2 mətni.",
   "topic": "economy",
-  "ieltsBandHintAz": "IELTS Reading • Band 7.0 → 8.0",
+  "ieltsBandHintAz": "B2 Qısa Oxu • IELTS 5.5 → 6.0",
   "theme": "indigo",
   "icon": "briefcase",
   "estimatedMinutes": 5,
@@ -128,10 +128,10 @@
     {
       "id": "r12-q1",
       "type": "true_false_ng",
-      "statementEn": "Holding minimal inventory made global supply chains completely immune to port bottlenecks.",
+      "statementEn": "Concentrating production in one distant region with minimal stock protected retailers during port disruptions.",
       "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
       "correctAnswer": "False",
-      "explanationAz": "1-ci abzasda liman dar boğazları və hava şəraitinin həddən artıq uzanmış təchizat zəncirinin nə qədər kövrək olduğunu üzə çıxardığı qeyd edilir."
+      "explanationAz": "1-ci abzasda tək bir liman maneəsi və kəskin hava şəraitinin az ehtiyatlı və uzanmış təchizat zəncirinin nə qədər kövrək olduğunu üzə çıxardığı qeyd edilir."
     },
     {
       "id": "r12-q2",
@@ -148,9 +148,9 @@
       "promptAz": "Bu cümlənin ən dəqiq parafrazını seçin:",
       "options": [
         "Practical company leaders are redesigning how they source and transport goods.",
-        "Shareholders are closing all regional warehouses to avoid taxes.",
-        "Retail stores plan to stop selling agricultural goods entirely.",
-        "Shipping companies no longer follow international safety rules."
+        "Executives are cutting warehouse safety stock to maximize short-term margins.",
+        "Manufacturers are replacing all global suppliers with a single domestic hub.",
+        "Retailers are raising unit prices to offset declining consumer demand."
       ],
       "correctAnswer": "Practical company leaders are redesigning how they source and transport goods.",
       "explanationAz": "«pragmatic executives» = praktik rəhbərlər; «procurement and logistics» = satınalma və daşıma prosesi («source and transport goods»)."
@@ -162,9 +162,9 @@
       "promptAz": "3-cü abzasda regional tədarükün hansı ikiqat faydası vurğulanır?",
       "options": [
         "Local producers win steadier contracts while buyers get fresher goods with lower emissions.",
-        "Warehouse rent drops to zero and foreign tariffs disappear completely.",
-        "Companies eliminate all staff training and automate every shop.",
-        "Consumers pay higher retail prices in exchange for slower delivery."
+        "Warehouse overhead disappears while distant ports increase shipping capacity.",
+        "Retail giants achieve the lowest spreadsheet unit price with zero inventory.",
+        "Domestic workshops export luxury goods while cutting agricultural wages."
       ],
       "correctAnswer": "Local producers win steadier contracts while buyers get fresher goods with lower emissions.",
       "explanationAz": "3-cü abzas: yerli istehsalçılar daha sabit müqavilələr qazanır, alıcılar isə daha təzə mallar və daha az nəqliyyat emissiyası əldə edir."
@@ -175,7 +175,7 @@
       "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
       "sentenceBefore": "Safety stock protects cash flow and shields firms from sudden market",
       "sentenceAfter": ".",
-      "hintAz": "İpucu: bazar dəyişkənliyi (v...)",
+      "hintAz": "İpucu: 2-ci abzasda qəfil qiymət və bazar oynaklığını bildirən isim",
       "correctAnswer": "volatility",
       "explanationAz": "2-ci abzas: «yet it protects cash flow and shields brands from sudden market volatility.»"
     }

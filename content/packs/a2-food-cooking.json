@@ -1,12 +1,13 @@
 {
   "id": "a2-food-cooking",
-  "cefrLevel": "A2",
+  "cefrLevel": "A1",
+  "isBonus": false,
   "titleAz": "Yemək, Mətbəx və Bişirmə",
   "titleEn": "Food, Ingredients & Cooking",
-  "descriptionAz": "Ərzaqlar, tərəvəz-meyvələr, dadlar və mətbəx feilləri üçün 50 praktik A2 sözü.",
+  "descriptionAz": "Ərzaqlar, tərəvəz-meyvələr, dadlar və mətbəx feilləri üçün 50 praktik A1 sözü.",
   "theme": "copper",
   "icon": "utensils",
-  "ieltsBandHintAz": "Gündəlik A2 • IELTS 3.5 → 4.5",
+  "ieltsBandHintAz": "Təməl A1 • IELTS < 4.0 hazırlıq",
   "words": [
     {
       "id": "vlex_food_flour",

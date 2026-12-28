@@ -1,12 +1,13 @@
 {
   "id": "a2-clothes-shopping",
-  "cefrLevel": "A2",
+  "cefrLevel": "A1",
+  "isBonus": false,
   "titleAz": "Geyim, Moda və Alış-veriş",
   "titleEn": "Clothes, Fabrics & Shopping",
-  "descriptionAz": "Geyim növləri, parçalar, aksessuarlar və mağaza danışıqları üçün 50 A2 sözü.",
+  "descriptionAz": "Geyim növləri, parçalar, aksessuarlar və mağaza danışıqları üçün 50 A1 sözü.",
   "theme": "plum",
   "icon": "shirt",
-  "ieltsBandHintAz": "Gündəlik A2 • IELTS 3.5 → 4.5",
+  "ieltsBandHintAz": "Təməl A1 • IELTS < 4.0 hazırlıq",
   "words": [
     {
       "id": "vlex_clth_sweater",

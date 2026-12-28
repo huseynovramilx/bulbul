@@ -1,11 +1,11 @@
 {
   "id": "wt2-ai-education-teachers",
   "mode": "writing_task2",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
   "titleAz": "Süni İntellekt və Müəllimlərin Rolu",
   "titleEn": "Generative AI and the Future Role of Teachers",
   "topicAz": "Təhsil və Texnologiya",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Task 2 Extent",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Task 2 Extent",
   "theme": "indigo",
   "icon": "laptop",
   "estimatedMinutes": 25,
@@ -102,11 +102,11 @@
   "modelAnnotations": [
     {
       "excerptEn": "rests on a flawed view of how children actually learn",
-      "noteAz": "Sualın fərziyyəsini C1 akademik ifadə ilə birbaşa tənqid edir."
+      "noteAz": "Sualın fərziyyəsini akademik B2 ifadəsi ilə birbaşa tənqid edir."
     },
     {
       "excerptEn": "Yet software remains a tool rather than a panacea;",
-      "noteAz": "Nöqtəli vergül + C1 «panacea» sözü ilə balanslı təzad yaradır."
+      "noteAz": "Nöqtəli vergül + akademik «panacea» sözü ilə balanslı təzad yaradır."
     },
     {
       "excerptEn": "demand genuine empathy and emotional intelligence that machines cannot replicate",

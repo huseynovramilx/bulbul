@@ -1,12 +1,13 @@
 {
   "id": "b2-business-leadership",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Strategiya, İdarəetmə və Sahibkarlıq",
   "titleEn": "Strategy, Leadership & Business Operations",
   "descriptionAz": "Korporativ idarəetmə, təchizat zənciri, startap maliyyəsi və liderlik üzrə 50 B2 sözü.",
   "theme": "indigo",
   "icon": "trophy",
-  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Peşəkar",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Peşəkar Biznes",
   "words": [
     {
       "id": "vlex_biz_stakeholder",

@@ -44,17 +44,28 @@ export function getPackMetaById(packId: string): VocabPackMeta | undefined {
   return PACK_META_MAP[packId];
 }
 
+export const CORE_PACK_CATALOG: VocabPackMeta[] = VOCAB_PACK_CATALOG.filter(
+  (pack) => !pack.isBonus
+);
+
+export const BONUS_PACK_CATALOG: VocabPackMeta[] = VOCAB_PACK_CATALOG.filter(
+  (pack) => pack.isBonus
+);
+
+export const CORE_PACK_WORDS: number = CORE_PACK_CATALOG.reduce(
+  (sum, pack) => sum + pack.wordCount,
+  0
+);
+
 const CEFR_RANK: Record<CefrLevel, number> = {
   A1: 0,
   A2: 1,
   B1: 2,
   B2: 3,
-  C1: 4,
-  C2: 5,
 };
 
 /**
- * Selects thematic packs best matched to the learner's current CEFR tier
+ * Selects non-bonus thematic packs best matched to the learner's current CEFR tier
  * (closest CEFR distance first, preserving catalog order on ties).
  */
 export function getRecommendedPacksForCefr(
@@ -62,7 +73,7 @@ export function getRecommendedPacksForCefr(
   limit = 3
 ): VocabPackMeta[] {
   const targetRank = CEFR_RANK[cefrLevel];
-  return [...VOCAB_PACK_CATALOG]
+  return [...CORE_PACK_CATALOG]
     .sort((a, b) => {
       const distA = Math.abs(CEFR_RANK[a.cefrLevel] - targetRank);
       const distB = Math.abs(CEFR_RANK[b.cefrLevel] - targetRank);
@@ -74,8 +85,10 @@ export function getRecommendedPacksForCefr(
 
 export interface PackCatalogProgress {
   totalPackWords: number;
+  corePackWords: number;
   learnedPackWords: number;
   strongPackWords: number;
+  weightedCorePackWords: number;
   weakPackWordIds: string[];
 }
 
@@ -85,6 +98,7 @@ export function computePackCatalogProgress(
 ): PackCatalogProgress {
   let learnedPackWords = 0;
   let strongPackWords = 0;
+  let weightedCorePackWords = 0;
   const weakPackWordIds: string[] = [];
 
   for (const pack of VOCAB_PACK_CATALOG) {
@@ -93,8 +107,14 @@ export function computePackCatalogProgress(
       if (tier === "strong") {
         strongPackWords += 1;
         learnedPackWords += 1;
+        if (!pack.isBonus) {
+          weightedCorePackWords += 1;
+        }
       } else if (tier === "learning") {
         learnedPackWords += 1;
+        if (!pack.isBonus) {
+          weightedCorePackWords += 0.5;
+        }
       } else if (tier === "weak") {
         weakPackWordIds.push(id);
       }
@@ -103,8 +123,10 @@ export function computePackCatalogProgress(
 
   return {
     totalPackWords: TOTAL_PACK_WORDS,
+    corePackWords: CORE_PACK_WORDS,
     learnedPackWords,
     strongPackWords,
+    weightedCorePackWords,
     weakPackWordIds,
   };
 }

@@ -5,7 +5,7 @@
   "titleAz": "Süni İntellekt Dövründə Dezinformasiya və Media Savadlılığı",
   "summaryAz": "Alqoritmik əks-səda qabığı, jurnalistika dürüstlüyü və məlumat yoxlama bacarıqları haqqında IELTS B2 mətni.",
   "topic": "media",
-  "ieltsBandHintAz": "IELTS Reading • Band 6.5 → 8.0",
+  "ieltsBandHintAz": "B2 Qısa Oxu • IELTS 5.5 → 6.0",
   "theme": "plum",
   "icon": "newspaper",
   "estimatedMinutes": 5,
@@ -148,9 +148,9 @@
       "promptAz": "Bu ifadənin ən uyğun parafrazını seçin:",
       "options": [
         "Confirm shocking statements by checking multiple separate news sources.",
-        "Share viral headlines immediately before checking the date.",
-        "Block every editorial column written by investigative reporters.",
-        "Write anonymous comments inside an online echo chamber."
+        "Compare emotional comments within a single social media feed.",
+        "Rely on platform algorithms to filter out unverified eyewitness photos.",
+        "Replace independent journalism with automated government fact-checks."
       ],
       "correctAnswer": "Confirm shocking statements by checking multiple separate news sources.",
       "explanationAz": "«corroborate» = əlavə mənbə ilə təsdiqləmək («confirm»); «independent outlets» = müstəqil xəbər mənbələri."
@@ -162,9 +162,9 @@
       "promptAz": "2-ci abzasa görə onlayn əks-səda qabığı necə yaranır?",
       "options": [
         "Algorithms repeatedly show one-sided posts matching what users already clicked.",
-        "Newspapers refuse to publish articles online.",
-        "Schools ban students from reading peer-reviewed science journals.",
-        "Users manually turn off all mobile notifications."
+        "Verified news outlets restrict breaking stories to paid subscribers.",
+        "Government regulators remove opposing political views from search feeds.",
+        "Readers corroborate headlines across too many international newspapers."
       ],
       "correctAnswer": "Algorithms repeatedly show one-sided posts matching what users already clicked.",
       "explanationAz": "2-ci abzas: istifadəçilər birtərəfli paylaşımlarla qarşılıqlı əlaqədə olduqca platformalar lenti daraldıb əks-səda qabığı yaradır."
@@ -175,7 +175,7 @@
       "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
       "sentenceBefore": "Repeated exposure to fabricated stories can",
       "sentenceAfter": "public trust in rigorous reporting.",
-      "hintAz": "İpucu: sarsıtmaq / zəiflətmək (u...)",
+      "hintAz": "İpucu: 2-ci abzasda ictimai etimadı zəiflətməyi bildirən feil",
       "correctAnswer": "undermine",
       "explanationAz": "2-ci abzas: «repeated exposure to fabricated claims can undermine public trust...»"
     }

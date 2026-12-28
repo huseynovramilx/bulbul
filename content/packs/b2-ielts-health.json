@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-health",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Səhiyyə, Tibb və İctimai Sağlamlıq",
   "titleEn": "Healthcare, Medicine & Public Health",
   "descriptionAz": "Profilaktika, qidalanma, xroniki xəstəliklər və tibbi tədqiqatlar üçün 50 IELTS B2 sözü.",
   "theme": "pomegranate",
   "icon": "stethoscope",
-  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Səhiyyə",
   "words": [
     {
       "id": "vlex_med_epidemic",

@@ -1,12 +1,13 @@
 {
   "id": "b1-education-study",
   "cefrLevel": "B1",
+  "isBonus": false,
   "titleAz": "Təhsil, Universitet və İmtahanlar",
   "titleEn": "Education, University & Exams",
   "descriptionAz": "Universitet həyatı, tədqiqat, imtahan hazırlığı və akademik bacarıqlar üzrə 50 B1 sözü.",
   "theme": "lapis",
   "icon": "graduation",
-  "ieltsBandHintAz": "Akademik B1 • IELTS 5.0 → 6.5",
+  "ieltsBandHintAz": "Akademik B1 • IELTS 4.0 → 5.0",
   "words": [
     {
       "id": "vlex_edu_syllabus",

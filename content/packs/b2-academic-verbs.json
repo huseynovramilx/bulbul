@@ -1,12 +1,13 @@
 {
   "id": "b2-academic-verbs",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Akademik Feillər və Məntiqi Analiz (AWL)",
   "titleEn": "Academic Verbs & Analytical Precision",
   "descriptionAz": "IELTS Task 1 qrafik təsviri və Task 2 esseləri üçün 50 yüksək ballı akademik feil.",
   "theme": "caspian",
   "icon": "pen",
-  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Writing Core",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Yazı Feilləri",
   "words": [
     {
       "id": "vlex_acv_allocate",

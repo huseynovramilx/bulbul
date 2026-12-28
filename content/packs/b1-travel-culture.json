@@ -1,12 +1,13 @@
 {
   "id": "b1-travel-culture",
   "cefrLevel": "B1",
+  "isBonus": false,
   "titleAz": "Səyahət, Turizm və Mədəniyyət",
   "titleEn": "Travel, Tourism & Culture",
   "descriptionAz": "Uçuşlar, otellər, gömrük, görməli yerlər və dünya mədəniyyətləri üçün 50 B1 sözü.",
   "theme": "saffron",
   "icon": "plane",
-  "ieltsBandHintAz": "Səyahət & IELTS • IELTS 5.0 → 6.0",
+  "ieltsBandHintAz": "Səyahət & Mədəniyyət • IELTS 4.0 → 5.0",
   "words": [
     {
       "id": "vlex_trv_itinerary",

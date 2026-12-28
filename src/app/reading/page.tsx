@@ -143,8 +143,8 @@ export default function ReadingCatalogPage() {
                 color: "var(--brand-600)",
               }}
             >
-              <Headphones size={17} />
-              <span>IELTS Oxu, Dinləmə və Parafraz Məşqi</span>
+              <Headphones size={17} aria-hidden="true" />
+              <span>Qısa IELTS Oxu, Dinləmə və Parafraz Məşqi</span>
             </div>
             <span
               style={{
@@ -163,8 +163,9 @@ export default function ReadingCatalogPage() {
               color: "var(--ink-secondary)",
             }}
           >
-            Hər mətndə kliklənən lüğət izahları, 1.0x / 0.72x səsli dinləmə və
-            True / False / Not Given, Parafraz və Xülasə sualları var.
+            A2–B2 (IELTS &lt; 4.0 → 6.0) qısa mətnlər üzərində kliklənən lüğət
+            izahları, 1.0x / 0.72x səsli dinləmə, True / False / Not Given,
+            Parafraz və Xülasə məşqləri.
           </p>
           <div style={{ display: "flex", justifyContent: "flex-end", marginTop: 2 }}>
             <Link

@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-crime-justice",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Cinayətkarlıq, Ədalət və Hüquq-Mühafizə",
   "titleEn": "Crime, Justice & Law Enforcement",
   "descriptionAz": "Məhkəmə prosesi, cəza-islah, kibercinayət və hüquq-mühafizə üzrə 50 IELTS B2 sözü.",
   "theme": "walnut",
   "icon": "scale",
-  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Hüquq & Cəmiyyət",
   "words": [
     {
       "id": "vlex_crm_verdict",

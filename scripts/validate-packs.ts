@@ -75,6 +75,7 @@ async function main() {
     const metaChecks: Array<[string, unknown, unknown]> = [
       ["id", meta.id, pack.id],
       ["cefrLevel", meta.cefrLevel, pack.cefrLevel],
+      ["isBonus", meta.isBonus, pack.isBonus],
       ["titleAz", meta.titleAz, pack.titleAz],
       ["titleEn", meta.titleEn, pack.titleEn],
       ["descriptionAz", meta.descriptionAz, pack.descriptionAz],

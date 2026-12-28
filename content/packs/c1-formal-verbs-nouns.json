@@ -1,12 +1,13 @@
 {
   "id": "c1-formal-verbs-nouns",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
+  "isBonus": true,
   "titleAz": "Akademik Nominalizasiya və Rəsmi İfadələr",
   "titleEn": "Academic Nominalization & Formal Register",
-  "descriptionAz": "IELTS Writing Band 8.0 üslubunu formalaşdıran yüksək səviyyəli rəsmi feillər, isimlər və akademik nominalizasiyalar (50 söz).",
+  "descriptionAz": "Akademik mətnlərdə işlənən rəsmi feillər, isimlər və nominalizasiyalar üzrə 50 əlavə söz.",
   "theme": "walnut",
   "icon": "pen",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Academic Style",
+  "ieltsBandHintAz": "Bonus • Rəsmi Üslub",
   "words": [
     {
       "id": "vlex_fvn_ameliorate",

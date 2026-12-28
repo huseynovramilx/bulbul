@@ -1,11 +1,11 @@
 {
   "id": "sp2-local-environmental-change",
   "mode": "speaking_part2",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
   "titleAz": "Şəhərində Görmək İstədiyin Ekoloji Dəyişiklik",
   "titleEn": "An Environmental Improvement You Want in Your City",
   "topicAz": "Ətraf Mühit və Şəhər (Part 2–3)",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Speaking Part 2–3",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Speaking Part 2–3",
   "theme": "caspian",
   "icon": "trees",
   "estimatedMinutes": 8,
@@ -95,11 +95,11 @@
     },
     {
       "excerptEn": "expand our urban canopy using drought-tolerant native trees",
-      "noteAz": "Dəqiq mövzu leksikası — IELTS Band 8 Lexical Resource üçün ideal nümunə."
+      "noteAz": "Dəqiq mövzu leksikası — IELTS Lexical Resource meyarı üçün güclü nümunə."
     },
     {
       "excerptEn": "would hinge on community care rather than contractors alone",
-      "noteAz": "C1 frazeoloji feil («hinge on») cavabı akademik-təbii balansda saxlayır."
+      "noteAz": "B2 frazeoloji feil («hinge on») cavabı akademik-təbii balansda saxlayır."
     }
   ],
   "rubricChecks": [

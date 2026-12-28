@@ -5,7 +5,7 @@
   "titleAz": "Bərpa Olunan Enerji Şəbəkələri və Keçid İqtisadiyyatı",
   "summaryAz": "Günəş və külək enerjisi, fiskal təşviqlər, karbon emissiyaları və enerji keçidi haqqında IELTS B2 mətni.",
   "topic": "environment",
-  "ieltsBandHintAz": "IELTS Reading • Band 6.5 → 8.0",
+  "ieltsBandHintAz": "B2 Qısa Oxu • IELTS 5.5 → 6.0",
   "theme": "caspian",
   "icon": "leaf",
   "estimatedMinutes": 5,
@@ -20,7 +20,7 @@
       "wordEn": "predominantly",
       "az": "əsasən (üstünlük təşkil edərək)",
       "ipa": "/prɪˈdɒmɪnəntli/",
-      "phoneticHintAz": "«pri-DOM-i-nınt-li» — «mostly» sözünün Band 7+ sinonimi",
+      "phoneticHintAz": "«pri-DOM-i-nınt-li» — «mostly» sözünün akademik B2 sinonimi",
       "collocationEn": "predominantly urban",
       "collocationAz": "əsas hissəsi şəhərli"
     },
@@ -136,10 +136,10 @@
     {
       "id": "r9-q2",
       "type": "true_false_ng",
-      "statementEn": "Battery storage is unnecessary because wind and sunshine stay completely steady all year.",
+      "statementEn": "Solar and wind output remain constant across seasons, reducing the need for new transmission lines.",
       "promptAz": "Mətnə əsasən bu fikir True, False, yoxsa Not Given?",
       "correctAnswer": "False",
-      "explanationAz": "2-ci abzasda günəş və külək hasilatının mövsümi hava ilə dalğalandığı («fluctuate»), ona görə batareya saxlama sistemlərinin lazım olduğu bildirilir."
+      "explanationAz": "2-ci abzasda günəş və külək hasilatının mövsümi hava ilə dalğalandığı («fluctuate»), buna görə batareya saxlama və ağıllı ötürmə xətlərinin vacib olduğu bildirilir."
     },
     {
       "id": "r9-q3",
@@ -148,9 +148,9 @@
       "promptAz": "3-cü abzasa görə maliyyə-büdcə siyasəti enerji keçidində hansı rolu oynayır?",
       "options": [
         "Targeted subsidies and incentives encourage private investors to fund upgrades.",
-        "It bans private companies from manufacturing solar panels domestically.",
-        "It eliminates the need to retrain workers from older power stations.",
-        "It increases household utility bills permanently."
+        "Government grants replace private investment so firms do not spend capital.",
+        "Tax incentives keep older coal plants operating without retraining staff.",
+        "Subsidies temporarily raise household utility bills to reduce electricity demand."
       ],
       "correctAnswer": "Targeted subsidies and incentives encourage private investors to fund upgrades.",
       "explanationAz": "3-cü abzas: düzgün subsidiya və vergi təşviqləri özəl investorların yerli istehsala və şəbəkə yenilənməsinə inamını artırır."
@@ -162,9 +162,9 @@
       "promptAz": "Mətndəki bu akademik ifadənin ən dəqiq parafrazını seçin:",
       "options": [
         "Will unavoidably require large initial financial spending.",
-        "Will completely remove all construction expenses right away.",
-        "May marginally reduce bank interest rates within one week.",
-        "Prevents coastal regions from exporting surplus electricity."
+        "Will gradually lower early construction budgets without state support.",
+        "May postpone grid modernization until fossil fuels run out.",
+        "Allows utilities to avoid investing in battery storage systems."
       ],
       "correctAnswer": "Will unavoidably require large initial financial spending.",
       "explanationAz": "«inevitably» = qaçılmaz olaraq («unavoidably»), «entail» = zəruri etmək («require»), «substantial upfront capital investment» = böyük ilkin maliyyə xərci."
@@ -175,7 +175,7 @@
       "promptAz": "Mətndən YALNIZ BİR SÖZ yazaraq cümləni tamamlayın:",
       "sentenceBefore": "Because sunshine and wind output",
       "sentenceAfter": "with seasonal weather, storage batteries are essential.",
-      "hintAz": "İpucu: dalğalanmaq (f...)",
+      "hintAz": "İpucu: 2-ci abzasda mövsümi dəyişməni bildirən feil",
       "correctAnswer": "fluctuate",
       "explanationAz": "2-ci abzas: «Because sunshine and wind output fluctuate with seasonal weather...»"
     }

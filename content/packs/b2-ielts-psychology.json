@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-psychology",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Psixologiya, Davranış və Qərarvermə",
   "titleEn": "Psychology, Behavior & Decision-Making",
   "descriptionAz": "İdrak, koqnitiv qərəzlər, motivasiya, vərdişlər və emosional zəka üzrə 50 akademik B2 sözü.",
   "theme": "indigo",
   "icon": "lightbulb",
-  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Psychology",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Psixologiya",
   "words": [
     {
       "id": "vlex_psy_cognition",

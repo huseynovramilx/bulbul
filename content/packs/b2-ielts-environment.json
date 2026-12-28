@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-environment",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Ətraf Mühit, İqlim və Davamlılıq",
   "titleEn": "Environment, Climate & Sustainability",
   "descriptionAz": "IELTS Writing və Speaking üçün yüksək ballı 50 ekoloji və akademik B2 termini.",
   "theme": "caspian",
   "icon": "leaf",
-  "ieltsBandHintAz": "IELTS 6.0 → 7.5 • Akademik",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Ətraf Mühit",
   "words": [
     {
       "id": "vlex_env_emissions",

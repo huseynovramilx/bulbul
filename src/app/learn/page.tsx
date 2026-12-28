@@ -81,18 +81,6 @@ const CEFR_STAGE_STYLE: Record<
     pillBg: "var(--lapis-50)",
     pillBorder: "var(--border-card)",
   },
-  C1: {
-    className: "c1",
-    color: "var(--plum-600)",
-    pillBg: "var(--plum-50)",
-    pillBorder: "var(--border-card)",
-  },
-  C2: {
-    className: "c2",
-    color: "var(--copper-600)",
-    pillBg: "var(--copper-50)",
-    pillBorder: "var(--border-card)",
-  },
 };
 
 export default function LearnPage() {
@@ -142,8 +130,18 @@ export default function LearnPage() {
         completedLessons: completedIds,
         unlockedUnit,
         scale: levelScale,
+        srs,
+        completedReadings,
+        completedStudioPrompts,
       }),
-    [completedIds, unlockedUnit, levelScale]
+    [
+      completedIds,
+      unlockedUnit,
+      levelScale,
+      srs,
+      completedReadings,
+      completedStudioPrompts,
+    ]
   );
 
   const handleToggleScale = () => {
@@ -260,9 +258,14 @@ export default function LearnPage() {
             fontSize: "0.81rem",
           }}
           onClick={handleToggleScale}
-          title="Səviyyə şkalasını dəyiş (A1–C2 / IELTS)"
+          aria-label={`${levelInfo.shortBadge} — şkalanı dəyiş`}
+          title="Səviyyə şkalasını dəyiş (A1–B2 / IELTS)"
         >
-          <GraduationCap size={15} color="var(--brand-500)" />
+          <GraduationCap
+            size={15}
+            color="var(--brand-500)"
+            aria-hidden="true"
+          />
           <span>{levelInfo.shortBadge}</span>
         </button>
 
@@ -867,7 +870,7 @@ export default function LearnPage() {
                   color: "var(--ink-secondary)",
                 }}
               >
-                {STUDIO_CATALOG.length} Band 8.0 tapşırıq •{" "}
+                {STUDIO_CATALOG.length} tapşırıq (IELTS 4.5–6.0) •{" "}
                 {completedStudioCount} tamamlanıb
               </div>
             </div>

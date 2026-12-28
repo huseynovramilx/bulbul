@@ -1,12 +1,13 @@
 {
   "id": "c1-phrasal-verbs-advanced",
-  "cefrLevel": "C1",
-  "titleAz": "Yüksək Səviyyəli Frazeoloji Feillər (C1)",
-  "titleEn": "Advanced C1 Phrasal Verbs for IELTS",
-  "descriptionAz": "IELTS Speaking Part 3 və Writing Task 2-də təbii səlislik və yüksək leksik dəqiqlik verən 50 C1 frazeoloji feili.",
+  "cefrLevel": "B2",
+  "isBonus": false,
+  "titleAz": "İrəli Frazeoloji Feillər (IELTS)",
+  "titleEn": "Advanced Phrasal Verbs for IELTS",
+  "descriptionAz": "IELTS Speaking və Writing tapşırıqlarında təbii səlislik və leksik dəqiqlik verən 50 B2 frazal feili.",
   "theme": "saffron",
   "icon": "zap",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Fluency",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Frazal Feillər",
   "words": [
     {
       "id": "vlex_pva_account_for",

@@ -1,12 +1,13 @@
 {
   "id": "c1-global-politics",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
+  "isBonus": true,
   "titleAz": "Beynəlxalq Münasibətlər, Diplomatiya və İdarəetmə",
   "titleEn": "International Relations, Diplomacy & Governance",
-  "descriptionAz": "Qlobal sammitlər, sülh danışıqları, ticarət blokları və dövlət idarəetməsi üzrə 50 C1 sözü.",
+  "descriptionAz": "Qlobal sammitlər, sülh danışıqları, ticarət blokları və dövlət idarəetməsi üzrə 50 əlavə söz.",
   "theme": "lapis",
   "icon": "globe",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Politics",
+  "ieltsBandHintAz": "Bonus • Beynəlxalq Münasibətlər",
   "words": [
     {
       "id": "vlex_pol_multilateral",

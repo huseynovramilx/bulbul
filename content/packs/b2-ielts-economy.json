@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-economy",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "İqtisadiyyat, Maliyyə və İnflyasiya",
   "titleEn": "Economy, Finance & Inflation",
   "descriptionAz": "IELTS Writing və Speaking üçün inflyasiya, büdcə, sərmayə və bazar terminləri (50 B2 sözü).",
   "theme": "saffron",
   "icon": "coin",
-  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • İqtisadiyyat",
   "words": [
     {
       "id": "vlex_eco_inflation",

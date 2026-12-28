@@ -1,12 +1,13 @@
 {
   "id": "c1-finance-markets",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
+  "isBonus": true,
   "titleAz": "Maliyyə, İnvestisiya və Qlobal Bazarlar",
   "titleEn": "Finance, Investing & Global Markets",
-  "descriptionAz": "Mərkəzi bank siyasəti, sərmayə alətləri, borc böhranları və korporativ maliyyə üçün 50 C1 sözü.",
+  "descriptionAz": "Mərkəzi bank siyasəti, sərmayə alətləri, borc bazarları və korporativ maliyyə üçün 50 əlavə söz.",
   "theme": "saffron",
   "icon": "coin",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Finance",
+  "ieltsBandHintAz": "Bonus • Maliyyə Bazarları",
   "words": [
     {
       "id": "vlex_fin_insolvency",

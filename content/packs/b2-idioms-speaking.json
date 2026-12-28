@@ -1,12 +1,13 @@
 {
   "id": "b2-idioms-speaking",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "IELTS Speaking İdiomları və Təbii İfadələr",
   "titleEn": "IELTS Speaking Idioms & Natural Expressions",
   "descriptionAz": "IELTS Speaking Part 2 və 3-də təbii, səlis və yüksək ballı cavablar üçün 50 seçmə idiom və danışıq ifadəsi.",
   "theme": "saffron",
   "icon": "mic",
-  "ieltsBandHintAz": "IELTS 7.0 → 8.5 • Speaking",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Danışıq İdiomları",
   "words": [
     {
       "id": "vlex_idm_once_in_a_blue_moon",

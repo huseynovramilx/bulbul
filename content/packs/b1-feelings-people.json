@@ -1,12 +1,13 @@
 {
   "id": "b1-feelings-people",
   "cefrLevel": "B1",
+  "isBonus": false,
   "titleAz": "Xarakter, Hisslər və Münasibətlər",
   "titleEn": "Personality, Emotions & Relationships",
   "descriptionAz": "Duyğular, xarakter xüsusiyyətləri və insan münasibətləri üçün 50 canlı B1 sözü.",
   "theme": "walnut",
   "icon": "heart",
-  "ieltsBandHintAz": "Danışıq B1 • IELTS 5.0 → 6.5",
+  "ieltsBandHintAz": "Danışıq B1 • IELTS 4.0 → 5.0",
   "words": [
     {
       "id": "vlex_fl_anxious",

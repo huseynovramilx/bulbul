@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-government",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Dövlət, Hüquq və İctimai Siyasət",
   "titleEn": "Government, Law & Public Policy",
   "descriptionAz": "İdarəetmə, şəffaflıq, qanunvericilik, diplomatiya və sosial siyasət üzrə 50 IELTS B2 sözü.",
   "theme": "lapis",
   "icon": "landmark",
-  "ieltsBandHintAz": "IELTS 6.5 → 7.5 • Akademik",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Dövlət & Siyasət",
   "words": [
     {
       "id": "vlex_gov_governance",

@@ -1,5 +1,9 @@
 import { UNITS } from "./curriculum";
+import { computePackCatalogProgress } from "./packs";
+import { READING_CATALOG } from "./readings";
+import { STUDIO_CATALOG } from "./studio";
 import { CEFR_LEVEL_VALUES, type CefrLevel } from "./schema";
+import type { LexemeSrsState } from "./srs";
 
 export type LevelScale = "cefr" | "ielts";
 
@@ -10,23 +14,33 @@ export const CEFR_LEVEL_NAMES_AZ: Record<CefrLevel, string> = {
   A2: "Təməl",
   B1: "Orta",
   B2: "Yuxarı Orta",
-  C1: "İrəli",
-  C2: "Sərbəst",
 };
 
 /**
- * Official Cambridge / IELTS-to-CEFR boundary anchors for continuousCefrScore in [0, 6]:
- * - 0.0 (start of A1) -> 1.0
- * - 1.0 (A1 complete / start of A2) -> 3.0  (A1 spans 1.0, 1.5, 2.0, 2.5)
- * - 2.0 (A2 complete / start of B1) -> 4.0  (A2 spans 3.0, 3.5)
- * - 3.0 (B1 complete / start of B2) -> 5.5  (B1 spans 4.0, 4.5, 5.0)
- * - 4.0 (B2 complete / start of C1) -> 7.0  (B2 spans 5.5, 6.0, 6.5)
- * - 5.0 (C1 complete / start of C2) -> 8.5  (C1 spans 7.0, 7.5, 8.0)
- * - 6.0 (C2 complete / full mastery) -> 9.0 (C2 spans 8.5 -> 9.0)
+ * Honest CEFR-to-IELTS boundary anchors for continuousCefrScore in [0, 4]:
+ * - [0.0, 2.0) (studying A1 & A2) -> Pre-IELTS foundation (< 4.0; internal continuous proxy 2.0 -> 4.0)
+ * - 2.0 (A2 complete / entering B1) -> IELTS 4.0
+ * - 2.5 (mid B1) -> IELTS 4.5
+ * - 3.0 (B1 complete / entering B2) -> IELTS 5.0 (official borderline B1/B2)
+ * - 3.5 (mid B2 / all 32 core units done) -> IELTS 5.5 (official entry B2)
+ * - 4.0 (B2 multi-skill program complete) -> IELTS 6.0 (solid entry/mid-B2 ceiling)
  */
-export const CEFR_TO_IELTS_ANCHORS = [
-  1.0, 3.0, 4.0, 5.5, 7.0, 8.5, 9.0,
-] as const;
+export const CEFR_TO_IELTS_ANCHORS = [2.0, 3.0, 4.0, 5.0, 6.0] as const;
+
+export const DEFAULT_B2_TARGET_PACK_WORDS = 1400;
+
+export const B2_SKILL_WEIGHTS = {
+  lessons: 0.5,
+  vocab: 0.3,
+  readings: 0.1,
+  studio: 0.1,
+} as const;
+
+export interface B2SkillTargets {
+  targetWeightedPackWords: number;
+  targetReadings: number;
+  targetStudioPrompts: number;
+}
 
 export interface LevelUnitLike {
   number: number;
@@ -66,18 +80,19 @@ export interface LevelTransitionSummary {
 const SNAP_EPS = 1e-7;
 
 function toCompletedIdSet(
-  completedLessons: Record<string, unknown> | Iterable<string>
+  items?: Record<string, unknown> | Iterable<string>
 ): Set<string> {
-  if (Symbol.iterator in Object(completedLessons)) {
-    return new Set(completedLessons as Iterable<string>);
+  if (!items) return new Set();
+  if (Symbol.iterator in Object(items)) {
+    return new Set(items as Iterable<string>);
   }
-  return new Set(Object.keys(completedLessons as Record<string, unknown>));
+  return new Set(Object.keys(items as Record<string, unknown>));
 }
 
 /**
  * Maps a strictly incomplete fraction in [0, 1) to an integer percentage in 0..99.
  * Never returns 100 before rollover so e.g. 29/30 displays 97% and 199/200 displays 99%,
- * rolling cleanly to 0% of the next level once the final lesson finishes.
+ * rolling cleanly to 0% of the next level once the tier completes.
  */
 export function clampIncompletePercent(fraction: number): number {
   if (fraction <= SNAP_EPS) return 0;
@@ -85,15 +100,15 @@ export function clampIncompletePercent(fraction: number): number {
 }
 
 /**
- * Converts a continuous CEFR score in [0, 6] to a continuous IELTS score in [1.0, 9.0]
- * using piecewise-linear interpolation across official CEFR-to-IELTS anchors.
+ * Converts a continuous CEFR score in [0, 4] to an internal continuous IELTS score in [2.0, 6.0].
+ * Scores below 4.0 (continuousCefrScore < 2.0) represent pre-B1 foundation (< 4.0).
  */
 export function cefrScoreToIeltsBand(continuousCefrScore: number): number {
-  const clamped = Math.min(6, Math.max(0, continuousCefrScore));
-  if (clamped >= 6 - SNAP_EPS) {
-    return 9.0;
+  const clamped = Math.min(4, Math.max(0, continuousCefrScore));
+  if (clamped >= 4 - SNAP_EPS) {
+    return 6.0;
   }
-  const idx = Math.min(5, Math.floor(clamped + SNAP_EPS));
+  const idx = Math.min(3, Math.floor(clamped + SNAP_EPS));
   const frac = Math.max(0, clamped - idx);
   const low = CEFR_TO_IELTS_ANCHORS[idx];
   const high = CEFR_TO_IELTS_ANCHORS[idx + 1];
@@ -105,6 +120,11 @@ export interface ComputeLearnerLevelParams {
   unlockedUnit?: number;
   scale?: LevelScale;
   units?: ReadonlyArray<LevelUnitLike>;
+  srs?: Record<string, LexemeSrsState>;
+  completedReadings?: Record<string, unknown> | Iterable<string>;
+  completedStudioPrompts?: Record<string, unknown> | Iterable<string>;
+  b2SkillTargets?: Partial<B2SkillTargets>;
+  now?: Date;
 }
 
 export function computeLearnerLevel({
@@ -112,9 +132,22 @@ export function computeLearnerLevel({
   unlockedUnit = 1,
   scale = "cefr",
   units = UNITS,
+  srs = {},
+  completedReadings,
+  completedStudioPrompts,
+  b2SkillTargets,
+  now = new Date(),
 }: ComputeLearnerLevelParams): LevelProgressInfo {
   const completedSet = toCompletedIdSet(completedLessons);
   const safeUnlockedUnit = Math.max(1, unlockedUnit);
+
+  const resolvedTargets: B2SkillTargets = {
+    targetWeightedPackWords:
+      b2SkillTargets?.targetWeightedPackWords ?? DEFAULT_B2_TARGET_PACK_WORDS,
+    targetReadings: b2SkillTargets?.targetReadings ?? READING_CATALOG.length,
+    targetStudioPrompts:
+      b2SkillTargets?.targetStudioPrompts ?? STUDIO_CATALOG.length,
+  };
 
   let continuousCefrScore = 0;
   let activeTierIdx = 0;
@@ -148,40 +181,103 @@ export function computeLearnerLevel({
       }
     }
 
-    if (credited >= totalLessons) {
-      continuousCefrScore = i + 1;
-      if (i === CEFR_LEVELS.length - 1) {
-        activeTierIdx = i;
-        creditedLessonsInCefrTier = totalLessons;
-        totalLessonsInCefrTier = totalLessons;
+    const isTopB2Tier = i === CEFR_LEVELS.length - 1;
+
+    if (!isTopB2Tier) {
+      if (credited >= totalLessons) {
+        continuousCefrScore = i + 1;
+        continue;
       }
-      continue;
+      const ratio = credited / totalLessons;
+      continuousCefrScore = i + ratio;
+      activeTierIdx = i;
+      creditedLessonsInCefrTier = credited;
+      totalLessonsInCefrTier = totalLessons;
+      break;
     }
 
-    const ratio = credited / totalLessons;
-    continuousCefrScore = i + ratio;
+    // Top tier (B2): combine Core B2 Lessons (50%) + Core Pack Vocab (30%) + Readings (10%) + Studio (10%)
+    const lessonRatio = Math.min(1, credited / totalLessons);
+    const hasSkillTargets =
+      resolvedTargets.targetWeightedPackWords > 0 ||
+      resolvedTargets.targetReadings > 0 ||
+      resolvedTargets.targetStudioPrompts > 0;
+
+    let b2Ratio = lessonRatio;
+    if (hasSkillTargets) {
+      const packProgress = computePackCatalogProgress(srs, now);
+      const vocabRatio =
+        resolvedTargets.targetWeightedPackWords > 0
+          ? Math.min(
+              1,
+              packProgress.weightedCorePackWords /
+                resolvedTargets.targetWeightedPackWords
+            )
+          : 1;
+
+      const readingSet = toCompletedIdSet(completedReadings);
+      const validReadingsDone =
+        b2SkillTargets?.targetReadings !== undefined
+          ? Math.min(resolvedTargets.targetReadings, readingSet.size)
+          : READING_CATALOG.filter((r) => readingSet.has(r.id)).length;
+      const readingRatio =
+        resolvedTargets.targetReadings > 0
+          ? Math.min(1, validReadingsDone / resolvedTargets.targetReadings)
+          : 1;
+
+      const studioSet = toCompletedIdSet(completedStudioPrompts);
+      const validStudioDone =
+        b2SkillTargets?.targetStudioPrompts !== undefined
+          ? Math.min(resolvedTargets.targetStudioPrompts, studioSet.size)
+          : STUDIO_CATALOG.filter((p) => studioSet.has(p.id)).length;
+      const studioRatio =
+        resolvedTargets.targetStudioPrompts > 0
+          ? Math.min(1, validStudioDone / resolvedTargets.targetStudioPrompts)
+          : 1;
+
+      b2Ratio =
+        B2_SKILL_WEIGHTS.lessons * lessonRatio +
+        B2_SKILL_WEIGHTS.vocab * vocabRatio +
+        B2_SKILL_WEIGHTS.readings * readingRatio +
+        B2_SKILL_WEIGHTS.studio * studioRatio;
+    }
+
     activeTierIdx = i;
     creditedLessonsInCefrTier = credited;
     totalLessonsInCefrTier = totalLessons;
-    break;
+    continuousCefrScore = b2Ratio >= 1 - SNAP_EPS ? i + 1 : i + b2Ratio;
   }
 
-  const isMaxLevel = continuousCefrScore >= CEFR_LEVELS.length - SNAP_EPS;
+  const maxCefrScore = CEFR_LEVELS.length; // 4.0 (B2 completed)
+  const isMaxLevel = continuousCefrScore >= maxCefrScore - SNAP_EPS;
   const cefrLevel: CefrLevel = isMaxLevel
-    ? "C2"
+    ? "B2"
     : CEFR_LEVELS[Math.min(CEFR_LEVELS.length - 1, activeTierIdx)];
   const cefrNameAz = CEFR_LEVEL_NAMES_AZ[cefrLevel];
-
   const continuousIeltsBand = cefrScoreToIeltsBand(continuousCefrScore);
-  const rawHalfSteps = continuousIeltsBand * 2;
-  const snappedHalfSteps =
-    Math.abs(rawHalfSteps - Math.round(rawHalfSteps)) < SNAP_EPS
-      ? Math.round(rawHalfSteps)
-      : rawHalfSteps;
-  const currentHalfStepInt = isMaxLevel
-    ? 18
-    : Math.min(17, Math.floor(snappedHalfSteps));
-  const currentIeltsBand = currentHalfStepInt / 2;
+  const allTierLessonsDone =
+    totalLessonsInCefrTier > 0 &&
+    creditedLessonsInCefrTier >= totalLessonsInCefrTier;
+
+  const isPreIeltsFoundation = continuousCefrScore < 2 - SNAP_EPS;
+  let currentIeltsBand = 3.5; // Sentinel bucket (< 4.0) prior to official Band 4.0
+  let snappedHalfSteps = 7;
+
+  if (isMaxLevel) {
+    currentIeltsBand = 6.0;
+    snappedHalfSteps = 12;
+  } else if (!isPreIeltsFoundation) {
+    const rawHalfSteps = continuousIeltsBand * 2;
+    snappedHalfSteps =
+      Math.abs(rawHalfSteps - Math.round(rawHalfSteps)) < SNAP_EPS
+        ? Math.round(rawHalfSteps)
+        : rawHalfSteps;
+    const currentHalfStepInt = Math.min(
+      11,
+      Math.max(8, Math.floor(snappedHalfSteps))
+    );
+    currentIeltsBand = currentHalfStepInt / 2;
+  }
 
   if (scale === "cefr") {
     const tierFraction = isMaxLevel
@@ -195,14 +291,26 @@ export function computeLearnerLevel({
       ? null
       : CEFR_LEVELS[activeTierIdx + 1] ?? null;
 
-    const prevCefr = activeTierIdx > 0 ? CEFR_LEVELS[activeTierIdx - 1] : "A1";
-    const subtitleAz = isMaxLevel
-      ? "Ən yüksək C2 səviyyəsinə çatdın!"
-      : awaitingNextTierContent
-      ? `${prevCefr} tam bitdi! ${cefrLevel} bölmələri tezliklə əlavə olunacaq.`
-      : nextCefr
-      ? `Növbəti səviyyəyə (${nextCefr}) ${remainingPercent}% qaldı`
-      : "Maksimum səviyyəyə çatdın!";
+    const prevCefr = activeTierIdx > 0 ? CEFR_LEVELS[activeTierIdx - 1] : null;
+    let subtitleAz: string;
+
+    if (isMaxLevel) {
+      subtitleAz = "Bülbül A1–B2 proqramını tam bitirdin!";
+    } else if (awaitingNextTierContent && prevCefr) {
+      subtitleAz = `${prevCefr} tamamlandı ✓ • ${cefrLevel} bölmələri tezliklə əlavə olunacaq.`;
+    } else if (cefrLevel === "B2") {
+      if (percentToNext === 0) {
+        subtitleAz = "B1 tamamlandı ✓ • B2 təməlinə 100% qaldı";
+      } else if (allTierLessonsDone) {
+        subtitleAz = `B2 dərsləri bitdi ✓ • B2 təməlinə ${remainingPercent}% qaldı (lüğət, oxu və yazı)`;
+      } else {
+        subtitleAz = `B2 təməlini tamamlamağa ${remainingPercent}% qaldı`;
+      }
+    } else if (percentToNext === 0 && prevCefr) {
+      subtitleAz = `${prevCefr} tamamlandı ✓ • ${cefrLevel} səviyyəsinə 100% qaldı`;
+    } else {
+      subtitleAz = `${cefrLevel} səviyyəsini tamamlamağa ${remainingPercent}% qaldı`;
+    }
 
     return {
       scale,
@@ -215,9 +323,11 @@ export function computeLearnerLevel({
       currentLabel: cefrLevel,
       nextLabel: nextCefr,
       shortBadge: `${cefrLevel} · ${percentToNext}%`,
-      titleAz: `${cefrLevel} — ${cefrNameAz}`,
+      titleAz: isMaxLevel
+        ? `${cefrLevel} — ${cefrNameAz} (Tamamlandı)`
+        : `${cefrLevel} — ${cefrNameAz}`,
       subtitleAz,
-      scaleLabelAz: "Ümumi İngiliscə (A1–C2)",
+      scaleLabelAz: "Ümumi İngiliscə (A1–B2)",
       percentToNext,
       remainingPercent,
       creditedLessonsInCefrTier,
@@ -227,7 +337,38 @@ export function computeLearnerLevel({
     };
   }
 
-  // IELTS (out of 9.0) mode stepping in official 0.5-band increments
+  // IELTS mode: honest "< 4.0" foundation bar across A1–A2, then official 0.5-band steps 4.0 -> 6.0
+  if (isPreIeltsFoundation) {
+    const foundationFraction = Math.max(0, continuousCefrScore / 2);
+    const percentToNext = clampIncompletePercent(foundationFraction);
+    const remainingPercent = 100 - percentToNext;
+
+    return {
+      scale,
+      cefrLevel,
+      cefrNameAz,
+      currentIeltsBand,
+      continuousCefrScore,
+      continuousIeltsBand,
+      levelCode: "< 4.0",
+      currentLabel: "IELTS < 4.0",
+      nextLabel: "IELTS 4.0",
+      shortBadge: `IELTS < 4.0 · ${percentToNext}%`,
+      titleAz: "IELTS Təməl (< 4.0)",
+      subtitleAz: `İlk rəsmi IELTS hədəfinə (4.0 / B1) ${remainingPercent}% qaldı`,
+      scaleLabelAz: "IELTS Hədəf (4.0–6.0)",
+      percentToNext,
+      remainingPercent,
+      creditedLessonsInCefrTier,
+      totalLessonsInCefrTier,
+      isMaxLevel: false,
+      awaitingNextTierContent,
+    };
+  }
+
+  const currentHalfStepInt = isMaxLevel
+    ? 12
+    : Math.min(11, Math.max(8, Math.floor(snappedHalfSteps)));
   const bandStepFraction = isMaxLevel
     ? 1
     : Math.max(0, snappedHalfSteps - currentHalfStepInt);
@@ -238,16 +379,20 @@ export function computeLearnerLevel({
   const formattedCurrentBand = currentIeltsBand.toFixed(1);
   const nextBandFormatted = isMaxLevel
     ? null
-    : Math.min(9.0, currentIeltsBand + 0.5).toFixed(1);
+    : Math.min(6.0, currentIeltsBand + 0.5).toFixed(1);
 
-  const prevCefr = activeTierIdx > 0 ? CEFR_LEVELS[activeTierIdx - 1] : "A1";
-  const subtitleAz = isMaxLevel
-    ? "Maksimum IELTS 9.0 balına çatdın!"
-    : awaitingNextTierContent
-    ? `${prevCefr} mərhələsi bitdi (IELTS ${formattedCurrentBand})! Yeni bölmələr tezliklə.`
-    : nextBandFormatted
-    ? `Növbəti IELTS balına (${nextBandFormatted}) ${remainingPercent}% qaldı`
-    : "Maksimum IELTS 9.0 balına çatdın!";
+  let subtitleAz: string;
+  if (isMaxLevel) {
+    subtitleAz = "Bülbül-ün maksimum IELTS 6.0 (B2) hədəfinə çatdın!";
+  } else if (currentIeltsBand === 5.0 && nextBandFormatted === "5.5") {
+    subtitleAz = `Növbəti IELTS hədəfinə (5.5 / B2) ${remainingPercent}% qaldı`;
+  } else if (currentIeltsBand === 5.5 && allTierLessonsDone) {
+    subtitleAz = `B2 dərsləri bitdi ✓ • IELTS 6.0 hədəfinə ${remainingPercent}% qaldı (lüğət, oxu və yazı)`;
+  } else if (nextBandFormatted) {
+    subtitleAz = `Növbəti IELTS hədəfinə (${nextBandFormatted}) ${remainingPercent}% qaldı`;
+  } else {
+    subtitleAz = "Bülbül-ün maksimum IELTS 6.0 (B2) hədəfinə çatdın!";
+  }
 
   return {
     scale,
@@ -260,9 +405,11 @@ export function computeLearnerLevel({
     currentLabel: `IELTS ${formattedCurrentBand}`,
     nextLabel: nextBandFormatted ? `IELTS ${nextBandFormatted}` : null,
     shortBadge: `IELTS ${formattedCurrentBand} · ${percentToNext}%`,
-    titleAz: `IELTS ${formattedCurrentBand} / 9.0`,
+    titleAz: isMaxLevel
+      ? "IELTS 6.0 (B2 Hədəf)"
+      : `IELTS ${formattedCurrentBand} (Maks. 6.0)`,
     subtitleAz,
-    scaleLabelAz: "IELTS (9.0 üzərindən)",
+    scaleLabelAz: "IELTS Hədəf (4.0–6.0)",
     percentToNext,
     remainingPercent,
     creditedLessonsInCefrTier,
@@ -282,8 +429,9 @@ export function compareLevelTransition(
         Math.floor(before.continuousCefrScore + SNAP_EPS)
       : after.currentIeltsBand > before.currentIeltsBand + SNAP_EPS;
 
+  const effectiveAfterPct = after.isMaxLevel ? 0 : after.percentToNext;
   const rawGain = leveledUp
-    ? 100 - before.percentToNext + after.percentToNext
+    ? 100 - before.percentToNext + effectiveAfterPct
     : Math.max(0, after.percentToNext - before.percentToNext);
 
   return {

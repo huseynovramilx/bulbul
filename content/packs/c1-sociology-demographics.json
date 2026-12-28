@@ -1,12 +1,13 @@
 {
   "id": "c1-sociology-demographics",
-  "cefrLevel": "C1",
+  "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Sosiologiya, Demoqrafiya və Miqrasiya",
   "titleEn": "Sociology, Demographics & Migration",
-  "descriptionAz": "Əhali strukturu, nəsillərarası fərqlər, sosial təbəqələşmə, miqrasiya və şəhər həyatı üçün 50 C1 sözü.",
+  "descriptionAz": "Əhali strukturu, nəsillərarası fərqlər, sosial təbəqələşmə, miqrasiya və şəhər həyatı üçün 50 B2 sözü.",
   "theme": "plum",
   "icon": "users",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Society",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Cəmiyyət & Demoqrafiya",
   "words": [
     {
       "id": "vlex_dem_demography",

@@ -263,7 +263,9 @@ export function VocabPackClient({ pack }: VocabPackClientProps) {
               color: themeColors.accent,
             }}
           >
-            CEFR {pack.cefrLevel} • {pack.ieltsBandHintAz}
+            {pack.isBonus
+              ? `✨ ${pack.ieltsBandHintAz}`
+              : `CEFR ${pack.cefrLevel} • ${pack.ieltsBandHintAz}`}
           </div>
         </div>
       </header>

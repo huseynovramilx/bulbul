@@ -93,6 +93,11 @@ export function LessonPlayer({
     lessonId === "practice" || lessonId.startsWith("pack:");
   const hasHydrated = useLearnerStore((s) => s.hasHydrated);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
+  const completedReadings = useLearnerStore((s) => s.completedReadings);
+  const completedStudioPrompts = useLearnerStore(
+    (s) => s.completedStudioPrompts
+  );
+  const srs = useLearnerStore((s) => s.srs);
   const unlockedUnit = useLearnerStore((s) => s.unlockedUnit);
   const levelScale = useLearnerStore((s) => s.levelScale);
   const setLevelScale = useLearnerStore((s) => s.setLevelScale);
@@ -102,6 +107,7 @@ export function LessonPlayer({
   const completeLessonSession = useLearnerStore((s) => s.completeLessonSession);
   const addContentReport = useLearnerStore((s) => s.addContentReport);
   const totalXpInStore = useLearnerStore((s) => s.totalXp);
+  const [initialSrs] = useState(() => useLearnerStore.getState().srs);
 
   const completedIds = useMemo(
     () => Object.keys(completedLessons),
@@ -662,11 +668,17 @@ export function LessonPlayer({
       completedLessons: completionSummary.preCompletedIds,
       unlockedUnit: completionSummary.preUnlockedUnit,
       scale: levelScale,
+      srs: initialSrs,
+      completedReadings,
+      completedStudioPrompts,
     });
     const levelAfter = computeLearnerLevel({
       completedLessons: completedIds,
       unlockedUnit,
       scale: levelScale,
+      srs,
+      completedReadings,
+      completedStudioPrompts,
     });
     const levelTransition = compareLevelTransition(levelBefore, levelAfter);
 

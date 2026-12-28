@@ -1,12 +1,13 @@
 {
   "id": "b1-tech-digital",
   "cefrLevel": "B1",
+  "isBonus": false,
   "titleAz": "Texnologiya, İnternet və Rəqəmsal Həyat",
   "titleEn": "Technology, Internet & Digital Life",
   "descriptionAz": "Tətbiqlər, kibertəhlükəsizlik, bulud yaddaşı və rəqəmsal cihazlar üçün 50 B1 sözü.",
   "theme": "caspian",
   "icon": "laptop",
-  "ieltsBandHintAz": "Texnologiya • IELTS 5.0 → 6.5",
+  "ieltsBandHintAz": "Texnologiya • IELTS 4.0 → 5.0",
   "words": [
     {
       "id": "vlex_tch_browser",

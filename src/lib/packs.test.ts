@@ -1,8 +1,11 @@
 import { describe, expect, it } from "vitest";
 import {
+  BONUS_PACK_CATALOG,
   buildCombinedSrsExercises,
   buildPackSessionExercises,
   computePackCatalogProgress,
+  CORE_PACK_CATALOG,
+  CORE_PACK_WORDS,
   getRecommendedPacksForCefr,
   isPackLexemeId,
   loadPacksForLexemeIds,
@@ -16,53 +19,33 @@ import { gradeAnswer } from "./grader";
 import { createInitialSrsState, type LexemeSrsState, updateSm2 } from "./srs";
 
 describe("Thematic Vocabulary Packs (packs.ts)", () => {
-  it("loads catalog metadata for all 41 packs totaling 2,050 net-new words", () => {
+  it("loads catalog metadata for all 41 packs (34 core A1–B2 + 7 bonus at the end) totaling 2,050 net-new words", () => {
     expect(VOCAB_PACK_CATALOG.length).toBe(41);
+    expect(CORE_PACK_CATALOG.length).toBe(34);
+    expect(BONUS_PACK_CATALOG.length).toBe(7);
     expect(TOTAL_PACK_WORDS).toBe(2050);
+    expect(CORE_PACK_WORDS).toBe(1700);
     expect(Object.keys(PACK_ID_BY_LEXEME_ID).length).toBe(2050);
-    expect(VOCAB_PACK_CATALOG.map((p) => p.id)).toEqual([
-      "a2-home-everyday",
-      "a2-food-cooking",
-      "a2-city-transport",
-      "a2-health-body",
-      "a2-clothes-shopping",
-      "a2-nature-hobbies",
-      "b1-phrasal-verbs",
-      "b1-work-career",
-      "b1-education-study",
-      "b1-travel-culture",
-      "b1-tech-digital",
-      "b1-feelings-people",
-      "b2-ielts-environment",
-      "b2-ielts-economy",
-      "b2-ielts-government",
-      "b2-ielts-health",
-      "b2-ielts-science",
-      "b2-ielts-society",
-      "b2-ielts-crime-justice",
-      "b2-ielts-urban-housing",
-      "b2-academic-verbs",
-      "b2-ielts-linking-hedging",
-      "b2-business-leadership",
-      "b2-ielts-arts-culture",
-      "b2-ielts-psychology",
-      "b2-ielts-education-research",
-      "b2-idioms-speaking",
-      "b2-collocations-writing",
-      "c1-data-trends",
-      "c1-academic-argument",
-      "c1-precise-adjectives",
-      "c1-formal-verbs-nouns",
-      "c1-global-politics",
-      "c1-finance-markets",
-      "c1-law-ethics",
-      "c1-ai-future-work",
-      "c1-climate-sustainability",
-      "c1-medicine-bioethics",
-      "c1-media-rhetoric",
-      "c1-sociology-demographics",
-      "c1-phrasal-verbs-advanced",
-    ]);
+
+    // Bonus packs sit strictly at the very end of the catalog
+    const firstBonusIdx = VOCAB_PACK_CATALOG.findIndex((p) => p.isBonus);
+    expect(firstBonusIdx).toBe(34);
+    expect(VOCAB_PACK_CATALOG.slice(34).every((p) => p.isBonus)).toBe(true);
+    expect(VOCAB_PACK_CATALOG.slice(0, 34).every((p) => !p.isBonus)).toBe(true);
+
+    expect(
+      CORE_PACK_CATALOG.filter((p) => p.cefrLevel === "A1")
+    ).toHaveLength(3);
+    expect(
+      CORE_PACK_CATALOG.filter((p) => p.cefrLevel === "A2")
+    ).toHaveLength(3);
+    expect(
+      CORE_PACK_CATALOG.filter((p) => p.cefrLevel === "B1")
+    ).toHaveLength(6);
+    expect(
+      CORE_PACK_CATALOG.filter((p) => p.cefrLevel === "B2")
+    ).toHaveLength(22);
+
     expect(isPackLexemeId("vlex_home_kitchen")).toBe(true);
     expect(isPackLexemeId("vlex_acv_allocate")).toBe(true);
     expect(isPackLexemeId("vlex_col_pose_a_threat")).toBe(true);
@@ -77,6 +60,7 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
       const pack = await loadVocabPack(meta.id);
       expect(pack, `missing loader for ${meta.id}`).not.toBeNull();
       expect(pack!.words.length).toBe(50);
+      expect(pack!.isBonus).toBe(meta.isBonus);
 
       for (const word of pack!.words) {
         expect(PACK_ID_BY_LEXEME_ID[word.id]).toBe(meta.id);
@@ -119,28 +103,23 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
     }
   });
 
-  it("recommends packs matched to the learner's CEFR tier and computes catalog SRS progress", () => {
-    const a2Recs = getRecommendedPacksForCefr("A2", 3);
-    expect(a2Recs).toHaveLength(3);
-    expect(a2Recs.every((p) => p.cefrLevel === "A2")).toBe(true);
-
-    const b1Recs = getRecommendedPacksForCefr("B1", 3);
-    expect(b1Recs).toHaveLength(3);
-    expect(b1Recs.every((p) => p.cefrLevel === "B1")).toBe(true);
-
-    const b2Recs = getRecommendedPacksForCefr("B2", 3);
-    expect(b2Recs).toHaveLength(3);
-    expect(b2Recs.every((p) => p.cefrLevel === "B2")).toBe(true);
-
-    const c1Recs = getRecommendedPacksForCefr("C1", 3);
-    expect(c1Recs).toHaveLength(3);
-    expect(c1Recs.every((p) => p.cefrLevel === "C1")).toBe(true);
+  it("recommends non-bonus packs matched to the learner's A1–B2 CEFR tier and tracks weighted core vs bonus SRS progress", () => {
+    for (const tier of ["A1", "A2", "B1", "B2"] as const) {
+      const recs = getRecommendedPacksForCefr(tier, 3);
+      expect(recs).toHaveLength(3);
+      expect(recs.every((p) => p.cefrLevel === tier && !p.isBonus)).toBe(true);
+    }
 
     const now = new Date("2026-12-22T12:00:00.000Z");
-    let strongState = createInitialSrsState("vlex_eco_inflation", now);
-    strongState = updateSm2(strongState, "vlex_eco_inflation", 5, now);
-    strongState = updateSm2(strongState, "vlex_eco_inflation", 5, now);
-    strongState = updateSm2(strongState, "vlex_eco_inflation", 5, now);
+    let strongCore = createInitialSrsState("vlex_eco_inflation", now);
+    strongCore = updateSm2(strongCore, "vlex_eco_inflation", 5, now);
+    strongCore = updateSm2(strongCore, "vlex_eco_inflation", 5, now);
+    strongCore = updateSm2(strongCore, "vlex_eco_inflation", 5, now);
+
+    let strongBonus = createInitialSrsState("vlex_law_subpoena", now);
+    strongBonus = updateSm2(strongBonus, "vlex_law_subpoena", 5, now);
+    strongBonus = updateSm2(strongBonus, "vlex_law_subpoena", 5, now);
+    strongBonus = updateSm2(strongBonus, "vlex_law_subpoena", 5, now);
 
     const weakState = updateSm2(
       createInitialSrsState("vlex_acv_allocate", now),
@@ -151,14 +130,17 @@ describe("Thematic Vocabulary Packs (packs.ts)", () => {
 
     const progress = computePackCatalogProgress(
       {
-        vlex_eco_inflation: strongState,
+        vlex_eco_inflation: strongCore,
+        vlex_law_subpoena: strongBonus,
         vlex_acv_allocate: weakState,
       },
       now
     );
     expect(progress.totalPackWords).toBe(2050);
-    expect(progress.strongPackWords).toBe(1);
-    expect(progress.learnedPackWords).toBe(1);
+    expect(progress.corePackWords).toBe(1700);
+    expect(progress.strongPackWords).toBe(2);
+    expect(progress.learnedPackWords).toBe(2);
+    expect(progress.weightedCorePackWords).toBe(1); // Bonus word excluded from weightedCorePackWords
     expect(progress.weakPackWordIds).toEqual(["vlex_acv_allocate"]);
   });
 

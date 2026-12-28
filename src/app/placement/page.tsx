@@ -28,6 +28,11 @@ export default function PlacementPage() {
   const router = useRouter();
   const soundEnabled = useLearnerStore((s) => s.soundEnabled);
   const completedLessons = useLearnerStore((s) => s.completedLessons);
+  const completedReadings = useLearnerStore((s) => s.completedReadings);
+  const completedStudioPrompts = useLearnerStore(
+    (s) => s.completedStudioPrompts
+  );
+  const srs = useLearnerStore((s) => s.srs);
   const unlockedUnitInStore = useLearnerStore((s) => s.unlockedUnit);
   const levelScale = useLearnerStore((s) => s.levelScale);
   const setLevelScale = useLearnerStore((s) => s.setLevelScale);
@@ -176,11 +181,17 @@ export default function PlacementPage() {
       completedLessons: finishedResult.preCompletedIds,
       unlockedUnit: finishedResult.preUnlockedUnit,
       scale: levelScale,
+      srs,
+      completedReadings,
+      completedStudioPrompts,
     });
     const levelAfter = computeLearnerLevel({
       completedLessons,
       unlockedUnit: unlockedUnitInStore,
       scale: levelScale,
+      srs,
+      completedReadings,
+      completedStudioPrompts,
     });
     const levelTransition = compareLevelTransition(levelBefore, levelAfter);
 

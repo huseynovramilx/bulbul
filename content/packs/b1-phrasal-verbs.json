@@ -1,12 +1,13 @@
 {
   "id": "b1-phrasal-verbs",
   "cefrLevel": "B1",
+  "isBonus": false,
   "titleAz": "Ən Vacib Frazal Feillər",
   "titleEn": "Essential Phrasal Verbs",
   "descriptionAz": "Canlı danışıqda və dinləmədə ən çox rast gəlinən 50 vacib B1 frazal feili.",
   "theme": "pomegranate",
   "icon": "zap",
-  "ieltsBandHintAz": "Axıcı Danışıq • IELTS 5.0 → 6.0",
+  "ieltsBandHintAz": "Axıcı Danışıq • IELTS 4.0 → 5.0",
   "words": [
     {
       "id": "vlex_pv_break_down",

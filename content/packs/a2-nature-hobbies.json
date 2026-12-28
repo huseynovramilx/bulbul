@@ -1,12 +1,13 @@
 {
   "id": "a2-nature-hobbies",
   "cefrLevel": "A2",
+  "isBonus": false,
   "titleAz": "Təbiət, Heyvanlar və Hobbilər",
   "titleEn": "Nature, Animals & Hobbies",
   "descriptionAz": "Təbiət mənzərələri, heyvanlar, hava hadisələri və boş vaxt fəaliyyətləri üçün 50 A2 sözü.",
   "theme": "caspian",
   "icon": "trees",
-  "ieltsBandHintAz": "Gündəlik A2 • IELTS 3.5 → 4.5",
+  "ieltsBandHintAz": "Gündəlik A2 • IELTS < 4.0 → 4.0",
   "words": [
     {
       "id": "vlex_nat_forest",

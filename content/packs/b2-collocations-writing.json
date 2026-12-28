@@ -1,12 +1,13 @@
 {
   "id": "b2-collocations-writing",
   "cefrLevel": "B2",
-  "titleAz": "IELTS Writing Band 7.5+ Sabit Birləşmələr",
-  "titleEn": "IELTS Writing Band 7.5+ Collocations",
+  "isBonus": false,
+  "titleAz": "IELTS Writing Sabit Birləşmələr",
+  "titleEn": "IELTS Writing Academic Collocations",
   "descriptionAz": "Task 2 esselərində dəqiq leksik ehtiyat və təbii akademik üslub üçün 50 güclü sabit söz birləşməsi.",
   "theme": "walnut",
   "icon": "pen",
-  "ieltsBandHintAz": "IELTS 7.5 → 8.5 • Writing",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Yazı Birləşmələri",
   "words": [
     {
       "id": "vlex_col_pose_a_threat",
@@ -32,7 +33,7 @@
       "en": "alleviate poverty",
       "az": "yoxsulluğu azaltmaq (yüngülləşdirmək)",
       "ipa": "/əˈliːvieɪt ˈpɒvəti/",
-      "phoneticHintAz": "«ı-Lİ-vi-eyt POV-ı-ti» — sosial rifah mövzularında Band 8 akademik ifadə",
+      "phoneticHintAz": "«ı-Lİ-vi-eyt POV-ı-ti» — sosial rifah mövzularında rəsmi akademik ifadə",
       "partOfSpeech": "phrase",
       "icon": "heart",
       "collocationEn": "policies that alleviate poverty",

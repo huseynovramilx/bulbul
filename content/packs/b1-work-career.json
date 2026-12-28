@@ -1,12 +1,13 @@
 {
   "id": "b1-work-career",
   "cefrLevel": "B1",
+  "isBonus": false,
   "titleAz": "İş Həyatı, Karyera və Müsahibə",
   "titleEn": "Work, Career & Interviews",
   "descriptionAz": "İşə qəbul, vəzifə artımı, iclaslar, müqavilələr və ofis ünsiyyəti üçün 50 B1 sözü.",
   "theme": "indigo",
   "icon": "briefcase",
-  "ieltsBandHintAz": "İş və IELTS • IELTS 5.0 → 6.0",
+  "ieltsBandHintAz": "İş və Karyera • IELTS 4.0 → 5.0",
   "words": [
     {
       "id": "vlex_wrk_resume",

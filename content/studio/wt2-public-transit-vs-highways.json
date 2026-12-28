@@ -5,7 +5,7 @@
   "titleAz": "İctimai Nəqliyyat vs. Magistral Yollar",
   "titleEn": "Public Transit vs. Expanding Urban Highways",
   "topicAz": "Şəhərsalma və Nəqliyyat",
-  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Task 2 Opinion",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Task 2 Opinion",
   "theme": "caspian",
   "icon": "bus",
   "estimatedMinutes": 25,
@@ -102,7 +102,7 @@
   "modelAnnotations": [
     {
       "excerptEn": "Although targeted highway upgrades remain useful for regional logistics, I firmly agree",
-      "noteAz": "Band 8 tezis: qarşı tərəfi qısaca qəbul edib («Although...») öz mövqeyini birmənalı bildirir."
+      "noteAz": "Güclü tezis: qarşı tərəfi qısaca qəbul edib («Although...») öz mövqeyini birmənalı bildirir."
     },
     {
       "excerptEn": "Rather than solving gridlock, unrestrained road building often tends to exacerbate the problem.",

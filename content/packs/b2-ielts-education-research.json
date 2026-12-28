@@ -1,12 +1,13 @@
 {
   "id": "b2-ielts-education-research",
   "cefrLevel": "B2",
+  "isBonus": false,
   "titleAz": "Ali Təhsil, Tədqiqat və Təhsil Siyasəti",
   "titleEn": "Higher Education, Research & Policy",
-  "descriptionAz": "Universitet təhsili, akademik metodologiya, elmi nəşrlər və təhsil islahatları üçün 50 B2–C1 sözü.",
+  "descriptionAz": "Universitet təhsili, akademik metodologiya, elmi nəşrlər və təhsil islahatları üçün 50 akademik B2 sözü.",
   "theme": "caspian",
   "icon": "graduation",
-  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Higher Ed",
+  "ieltsBandHintAz": "IELTS 5.5 → 6.0 • Ali Təhsil",
   "words": [
     {
       "id": "vlex_res_pedagogy",

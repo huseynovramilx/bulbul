@@ -1,11 +1,11 @@
 {
   "id": "sp2-helpful-technology-tool",
   "mode": "speaking_part2",
-  "cefrLevel": "B2",
+  "cefrLevel": "B1",
   "titleAz": "Həyatını Asanlaşdıran Texnologiya",
   "titleEn": "A Piece of Technology That Simplifies Your Life",
   "topicAz": "Texnologiya və Gündəlik Həyat (Part 2–3)",
-  "ieltsBandHintAz": "IELTS 7.0 → 8.0 • Speaking Part 2",
+  "ieltsBandHintAz": "IELTS 4.5 → 5.0 • Speaking Part 2",
   "theme": "indigo",
   "icon": "phone",
   "estimatedMinutes": 8,
@@ -31,7 +31,7 @@
     },
     {
       "headingAz": "3. Balanslı baxış (30–35 san)",
-      "tipAz": "Kiçik bir çatışmazlığı da qeyd edin (Band 8 tənqidi düşüncə işarəsi!).",
+      "tipAz": "Kiçik bir çatışmazlığı da qeyd edin (balanslı tənqidi düşüncə nümunəsi!).",
       "starterEn": "By and large it works smoothly, although I have to make sure I don't..."
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "excerptEn": "Its only minor drawback is that",
-      "noteAz": "Balanslı qiymətləndirmə (Band 8+ Speaking cavablarının əsas fərqi)."
+      "noteAz": "Balanslı qiymətləndirmə (güclü IELTS Speaking cavablarının əsas fərqi)."
     }
   ],
   "rubricChecks": [
